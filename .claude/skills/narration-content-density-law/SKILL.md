@@ -9,7 +9,7 @@ user-invocable: false
 **Authority Tier:** 1 (Domain Authority — Narration)
 **Domain:** Narration — Content Density Law CDL-2: the Ten Founding Principles (CDL2-P1 through CDL2-P10), the Eleven Independent Content Categories (COMBAT, NAMED MOVES & TECHNIQUES, CULTIVATION GROWTH, TECHNOLOGY, LORE & WORLD-BUILDING, DIALOGUE & SOCIAL INTERACTION, INFORMATION & INTRIGUE, EMOTIONS, CHARACTER DEVELOPMENT, TRAVEL & DISCOVERY, POLITICAL & FACTION), Scoring Methodology and the Enforcement Pyramid, the Phase 1 Section × Category Content Density Target Table and Universal Anchor Floor verification, the Completeness Indicator Format, the Seven Governing Laws (CDL2-L1 through CDL2-L7), the Relationship to the Retired CDL-1 Framework, and the Canon Dependency and Cross-Reference Map
 **Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 8, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 36, 38, 39
-**Version:** Canon v10.0 — Last Updated 2026-10-05
+**Version:** Canon v10.0 — Last Updated 2026-10-31
 
 ---
 
@@ -316,7 +316,7 @@ All 32 Anchor values sit at or above the 20% reference line. ✓
 Each Section's CDL-2 targets are derived from Part 30's Section arc definitions. The narrative rationale for each Section's distinctive profile is recorded below.
 
 **Section 1 — Azure Sky and Gale (1yr)**
-Root-planting. The world must be *shown*, relationships *built*, and the ensemble *established as people* before combat can carry weight. Lore & World-Building (55% Anchor) and Dialogue & Social (58% Anchor) dominate — these are the categories that make the world worth protecting. Combat is present through cultivation practice scenes, adult protagonist level-establishment moments and, from the second half of the Section (one earlier raid on Phase Day 9 and one early battle on Phase Day 83 excepted, Canon Amendments 2026-10-18 and 2026-10-22), low-scale raids and skirmishes with rival kingdoms (42% Anchor), though no formal set-piece battle is fought other than the one early battle of Phase Day 83, of about 86 combatants. Named Moves stay modest (18% Anchor): the first named techniques appear in the first half of the Section and become commonplace only in the second half, as the skirmishes begin. Political & Faction begins its cultivation (28% Anchor) through the diplomacy scenes, the alliance establishment and the first pressure from rival kingdoms.
+Root-planting. The world must be *shown*, relationships *built*, and the ensemble *established as people* before combat can carry weight. Lore & World-Building (55% Anchor) and Dialogue & Social (58% Anchor) dominate — these are the categories that make the world worth protecting. Combat is present through cultivation practice scenes, adult protagonist level-establishment moments and, from the second half of the Section (one earlier raid on Phase Day 9, one early battle on Phase Day 83 and one small early attack on Phase Day 136 excepted, Canon Amendments 2026-10-18, 2026-10-22 and 2026-10-31), low-scale raids and skirmishes with rival kingdoms (42% Anchor), though no formal set-piece battle is fought other than the one early battle of Phase Day 83, of about 86 combatants. Named Moves stay modest (18% Anchor): the first named techniques appear in the first half of the Section and become commonplace only in the second half, as the skirmishes begin. Political & Faction begins its cultivation (28% Anchor) through the diplomacy scenes, the alliance establishment and the first pressure from rival kingdoms.
 
 **Section 2 — The First Trial of Blades (1.5yr)**
 First testing. The tournament arc, training deepened, and First Awakening drive Combat (62% Anchor) and Named Moves (40% Anchor) up from Section 1's levels, as named moves become everyday and the raids that began in Section 1 intensify. Cultivation Growth rises sharply (50% Anchor) — the First Awakening at the S1→S2 boundary is Phase 1's first major cultivation event. Lore drops (32% Anchor) — the world is established; now it is tested. Dialogue & Social holds strong (42% Anchor) through training relationships and tournament social dynamics.
@@ -536,6 +536,9 @@ Even outside of Named Move-heavy Sections, the Starward Saga's move architecture
 
 **Law CDL2-L7 — Section 8 Consolidation Exemption for Named Moves.**
 Section 8's NAMED MOVES & TECHNIQUES target of 8–15–25% (the Phase minimum) reflects the canonical consolidation arc of Phase 1's close. Section 8 is the sole Section in which CDL2-L6's consecutive-zero rule is modified: the CDL2-L6 note shows, as information, when the run passes five consecutive Areas (the sixth), and the 8–25% range is an advisory band only. This exemption exists because Section 8's relational and discovery focus is canonical by Part 30 law and does not represent a narrative failure.
+
+**Law CDL2-L8 — Density Never Requires Explaining (Canon Amendment 2026-11-01).**
+A density score is earned by what the Area contains, never by how much it says about what it contains. No category target, floor or lift calls for extra clauses, explaining a gesture or a beat after it has been shown, stacking many gestures onto one moment, restating dialogue in narration, or roundabout, formal or unusual wording. Gestures and body detail at a medium level stay and count as written; the fault is overdoing. Sentence length is not counted: short or long is fine if it reads straight in clean, plain English. The Directness Rule (Part 29 Rule 29.2.1.7b) governs, and a gap in a category is closed by adding a real beat, never by explaining one.
 
 ---
 

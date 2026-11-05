@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Palace Workroom (a small room on the household side of the Azure Sky Palace, within the royal seat)
 **First Area Appearance:** Area 03 — The Palace Wakes Around Him (Ref: 1.1.1.001.03)
-**Last Updated:** 2026-10-17
+**Last Updated:** 2026-11-03
 **Ledger Version:** v1.0
 
 ---
@@ -47,7 +47,7 @@
 
 **Controlling Faction(s):** Azure Sky Kingdom: the royal household's side of the palace (cross-ref: azure-sky-palace.md §3)
 **Contested Status:** Not contested
-**Known Characters Present:** Princess Varya, who is eight and unawakened, alone at the table at first light on 1247.1.1 / PD 1, in a room that is plainly her own (Area 1.1.1.001.03). King Varys crosses the open doorway without entering and she does not turn. Who else uses the room, who arranged it for her (the low pegs, the raised stool) and whether she may be there are not established (OPEN-AREA); the Area states no rule on it.
+**Known Characters Present:** Princess Varya, who is eight and unawakened, alone at the table at first light on 1247.1.1 / PD 1, in a room that is plainly her own (Area 1.1.1.001.03). King Varys crosses the open doorway without entering and she does not turn. Who else uses the room, who arranged it for her (the low pegs, the raised stool) and whether she may be there are not established (OPEN-AREA); the Area states no rule on it. *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area block 06, the night of 1247.5.10 / PD 132: nobody is in the room. Princess Varya passes its open door on her way along the household passage to her stair, and does not go in.)*
 
 *[L — Updated at every control change, character arrival/departure, or battle event]*
 
@@ -58,6 +58,7 @@
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 | 1.1.1.001.03 — The Palace Wakes Around Him | First use of the room, at first light on the first morning (1247.1.1 / PD 1). Princess Varya sits at the table under the high window, on a stool raised on a box, her back half turned to the door, working a small mechanism of metal and pale wood that lies in pieces across the table. The king crosses the doorway and she does not turn; his sense for qi meets nothing of her. Cold reaches her all at once and takes her whole attention; she slides down off the box, drags the long cloak from its peg with both arms, wraps herself in it, climbs back to the stool and goes on working. | Parts 13, 28, 39, 41 | Header; Sections 1 to 5 (file created) |
+| 1.1.2.001 — Azorion & Highgale (1247.5.10 / PD 132, the night; Area block 06; Gate 2 of 2026-11-03) | **The room is on the page a second time, seen from its door at night.** Varya passes the Peg Room's door "standing open on the dark" on her way to her stair: her table is in there "with the gear train in three pieces on it, and the stool on its box, and the long cloak on its peg, and the room smelled of oil and brass". Her hands "knew every part on that table, and they wanted them"; she stands in the doorway "until the smell of oil had settled in her clothes" and does not go in. | Parts 13, 28, 41 | Header; Sections 3 and 4; §5.2; the Changelog |
 
 ---
 
@@ -73,7 +74,7 @@ The Peg Room is a small workroom on the household side of the Azure Sky Palace, 
 
 ### 5.2 — Distinctive Sensory Signature (axis 12)
 
-A visitor at the door first meets the smell of oil and cold metal, then the low pegs, with a cloak too long for the room hanging from the nearest one, and the table under the window with its pieces. The sounds are small ones: the stool creaking and going quiet, and the faint knock of metal on wood and wood on metal as pieces are set against each other. The boards answer under a man's weight. At first light the one high window shows only sky with no colour in it. Nothing is said in the room.
+A visitor at the door first meets the smell of oil and cold metal, then the low pegs, with a cloak too long for the room hanging from the nearest one, and the table under the window with its pieces. The sounds are small ones: the stool creaking and going quiet, and the faint knock of metal on wood and wood on metal as pieces are set against each other. The boards answer under a man's weight. At first light the one high window shows only sky with no colour in it. Nothing is said in the room. *(Added at Chapter 1.1.2.001, Ref: 1.1.2.001, Area block 06, at night, from the doorway: the door stands open on the dark and the room smells of oil and brass; the table holds the gear train in three pieces, the stool stands on its box and the long cloak hangs on its peg.)*
 
 ### 5.3 — Climate and Seasonal Texture (axis 13)
 
@@ -98,3 +99,5 @@ The room lies inside the palace complex, whose location-form block (`azure-sky-p
 ---
 
 **Changelog:** Updated 2026-10-17: Sections 1, 3, 4 and 5 amended at the Gate 2 of the Chapter 001 retrofit (Area 03 rewritten for Part 29 Rule 29.12.1.3, cultivation visibility): the page now gives Princess Varya's age and says that the king's sense for qi meets nothing of her; no Baseline field changed.
+
+**Changelog:** Updated 2026-11-03 at the Gate 2 of the whole-built Chapter 1.1.2.001 (Ref: 1.1.2.001): Section 3 (Known Characters Present), Section 4 (one row) and §5.2 gained dated notes of the room seen from its open door at night, and the header date moved; no Baseline field changed and no open item was set or closed.

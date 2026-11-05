@@ -87,13 +87,14 @@ the date of the write, Coverage `0/6 Areas`.
 
 | Spec File | Ref | Status | Spec Ver | Last Updated | Coverage |
 |---|---|---|---|---|---|
-| phase-1/section-1/section-1-spec.md | 1.1 | CONFIRMED | v1.9 | 2026-10-22 | 0/4 Novel-Parts; 8/31 Chapters |
+| phase-1/section-1/section-1-spec.md | 1.1 | CONFIRMED | v1.10 | 2026-10-31 | 1/4 Novel-Parts; 9/31 Chapters |
 
 ### Novel-Part Specs
 
 | Spec File | Ref | Status | Spec Ver | Last Updated | Coverage |
 |---|---|---|---|---|---|
-| phase-1/section-1/part-1/part-1-spec.md | 1.1.1 | CONFIRMED | v1.11 | 2026-10-22 | 8/9 Chapters |
+| phase-1/section-1/part-1/part-1-spec.md | 1.1.1 | COMPLETED | v1.11 | 2026-10-31 | 9/9 Chapters |
+| phase-1/section-1/part-2/part-2-spec.md | 1.1.2 | CONFIRMED | v1.0 | 2026-10-31 | 0/6 Chapters |
 
 ### Chapter Specs
 
@@ -107,4 +108,5 @@ the date of the write, Coverage `0/6 Areas`.
 | phase-1/section-1/part-1/chapter-006-spec.md | 1.1.1.006 | COMPLETED | v1.0 | 2026-10-20 | 7 / 7 Areas |
 | phase-1/section-1/part-1/chapter-007-spec.md | 1.1.1.007 | COMPLETED | v1.1 | 2026-10-22 | 6/6 Areas |
 | phase-1/section-1/part-1/chapter-008-spec.md | 1.1.1.008 | COMPLETED | v1.0 | 2026-10-22 | 6/6 Areas |
-| phase-1/section-1/part-1/chapter-009-spec.md | 1.1.1.009 | COMPLETED | v1.0 | 2026-10-23 | 8/8 Areas |
+| phase-1/section-1/part-1/chapter-009-spec.md | 1.1.1.009 | COMPLETED | v1.0 | 2026-10-31 | 8/8 Areas |
+| phase-1/section-1/part-2/chapter-001-spec.md | 1.1.2.001 | COMPLETED | v1.0 | 2026-11-03 | 6/6 Areas |

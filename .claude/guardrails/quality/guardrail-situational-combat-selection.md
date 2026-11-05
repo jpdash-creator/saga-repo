@@ -41,7 +41,7 @@ Gate 1 runs **24 checks**. Check #24 sits after Check #23. It runs on every Area
 
 - **Blocking statement.** A break of 24-1 to 24-7 is a FAIL. The finding is quoted from the text with the move, the reading it breaks (posture, ground, hands, order) and the lawful fix. The checker labels it on its usual severity scale. A FAIL goes back through the normal loop (`[REVISE AREA]` or the Whole-Chapter FAIL loop).
 - **Information is not a FAIL.** A 24-8 item is listed with the move, why it is a poor fit and the better options; the author rules at `[CONFIRM WRITE]`.
-- **Builds on, repeats nothing.** Check #23 reads whether the engagement is plausible by level; Check #17(b) the Move-Naming Law; Check #12 the bold-italic form; Check #8 element 8-V the level made known. Check #24 reads the fit of move to moment.
+- **Builds on, repeats nothing.** Check #23 reads whether the engagement is plausible by level; Check #17(b) the Move-Naming Law; Check #12 the bold-italic form; Check #8 element 8-V the level made known once and not restated (Level-Once rule, Canon Amendment 2026-10-31). Check #24 reads the fit of move to moment.
 - **Plan and text.** The checker compares the moves and the Situation of the draft with the Situation line of the Chapter Spec's Fight line. A difference is listed at Check #18; a break of this law is a Check #24 FAIL.
 - **Not retroactive.** Chapters 001 to 005 are not checked against #24, are not redrafted or revised because of it, and a written Area is re-checked only if the author orders its revision.
 - **Hand edits only.** No script writes this check's findings or any ledger line for it.

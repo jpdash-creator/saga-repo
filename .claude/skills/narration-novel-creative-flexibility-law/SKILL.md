@@ -956,6 +956,8 @@ The immersion of the reader is the terminal value. An Area that is technically c
 
 This principle governs every tie-break between Contextual Earning and any other rule that would push the prose toward literal declaration. Where another rule appears to require a declaration that would violate Section 15.1, the declaration must be converted into an earned delivery, or the rule's underlying intent must be satisfied through an alternative mechanism that does not break immersion.
 
+**Directness pointer (Canon Amendment 2026-11-01):** Earning a fact never means explaining it. The Three-Beat Test is met by the scene's own beats, said in plain, clean English with no extra clauses; a gesture is not explained after it is shown, and a beat is not restated in narration. The Directness Rule (Part 29 Rule 29.2.1.7b) governs prose style wherever this Area could be read as asking for more telling.
+
 ### 15.7 — Applicability Scope
 
 This Law applies to all information categories in the canon system, including but not limited to:

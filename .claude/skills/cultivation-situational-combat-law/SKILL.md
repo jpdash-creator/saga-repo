@@ -43,7 +43,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.1.1.7: P45-7: The Author Names a Move When the Author Wants One.** For a generic scene the planner and writer choose by this Part. Where the author names a move or a type (Elite, Signature), the author's word rules, within the Access Table and the Seal; where the author wants options, the planner offers options with the situation reading for each (Rule 45.10.3.3).
 
-**Rule 45.1.1.8: P45-8: Nothing Above Is Weakened.** The Access Table, the Seal, the 3-Level Rule, the Depletion States, the Move-Naming Law, the bold-italic Named Move form, Part 44, Part 29 Rule 29.12.1.3 and every Part 5 rule stand as written. Part 45 chooses among what they allow.
+**Rule 45.1.1.8: P45-8: Nothing Above Is Weakened.** The Access Table, the Seal, the 3-Level Rule, the Depletion States, the Move-Naming Law, the bold-italic Named Move form, Part 44, Part 29 Rule 29.12.1.3 (as amended by the Level-Once Rule, 2026-10-31) and every Part 5 rule stand as written. Part 45 chooses among what they allow.
 
 **Rule 45.1.1.9: P45-9: Arithmetic Stays Off the Page.** Level gaps, steps, percentages and energy figures live in the spec, the ledgers and the gate report. Prose shows what a person in the scene sees, hears and feels: breath, heat, a slowing hand, a blow that finds only air (Part 44 Rule 44.5.3 and Area 5.3 apply unchanged; Check #23 element 23-7 stands).
 
@@ -374,7 +374,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 | 24-7 Faith and intent | A protector keeps their line and protectee; the move fits the stated intent (spare, stop, kill); friends are not in the arc without a cost shown | FAIL |
 | 24-8 Strain | A move that is lawful but a poor fit by the Move Selection Test, with no reason in the text, or a result that rests on a perfect window | Reported to the author as information; never a FAIL |
 
-**Rule 45.12.2.3: Builds On.** Check #23 reads whether the engagement is plausible by level. Check #24 reads whether each move fits its moment. Check #17(b) reads the Named Move name against the Move-Naming Law. Check #12 reads the bold-italic form. Check #8 element 8-V reads the level made known. Check #24 repeats none of them.
+**Rule 45.12.2.3: Builds On.** Check #23 reads whether the engagement is plausible by level. Check #24 reads whether each move fits its moment. Check #17(b) reads the Named Move name against the Move-Naming Law. Check #12 reads the bold-italic form. Check #8 element 8-V reads the level made known once (Level-Once Rule, Canon Amendment 2026-10-31). Check #24 repeats none of them.
 
 ### 12.3: Send-Back
 
@@ -401,7 +401,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 | Canon-Part 40 | Part 45 reads Part 40 | Monster Kinds, traits, attack patterns and bodies for Area 5. |
 | Canon-Part 16, 17, 39 | Part 45 reads | A fighter's combat signature and behavioural style rank the moves that pass (Rule 45.11.3.2). |
 | Canon-Part 27 | Part 45 reads | The cost of exposing power and of mercy. |
-| Canon-Part 29, 28 | Part 45 reads | Plain language; level strings; naming; no arithmetic on the page. |
+| Canon-Part 29, 28 | Part 45 reads | Plain language; level strings shown once and not restated until changed (Canon Amendment 2026-10-31); naming; no arithmetic on the page. |
 | Canon-Part 38 | Part 45 ↔ Part 38 | The Fight line (Rule 2.4.10) carries the Situation line. |
 | Canon-Part 36 | Part 45 reads | Combat texture and the gate's check count. |
 

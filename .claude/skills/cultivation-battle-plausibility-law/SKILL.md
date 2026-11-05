@@ -57,7 +57,7 @@ Across eleven Areas, Part 44 defines: the principles (Area 1); reading the two s
 | The moves a fighter uses and their names | Parts 6 and 42 |
 | A hero's Combat Level Advantage | Parts 16 and 3 |
 | Weapon classes and technology scale | Parts 8, 32 and 33 |
-| That every combatant's level is made known to the reader | Part 29 Rule 29.12.1.3 and Gate 1 Check #8 |
+| That every combatant's level is made known to the reader, once, and not restated until it changes (Level-Once Rule, Canon Amendment 2026-10-31) | Part 29 Rule 29.12.1.3 and Gate 1 Check #8 |
 | What a fight costs a person afterwards | Parts 26 and 27 |
 
 ---
@@ -66,7 +66,7 @@ Across eleven Areas, Part 44 defines: the principles (Area 1); reading the two s
 
 ### 2.1: Where a Level Comes From
 
-**Rule 44.2.1.1: Ledger First.** A fighter's realm, Level and sub-level come from the ledger (or, for a debut, from the Chapter Spec's level table, Part 29 Rule 29.12.1.3). The Relative Power Table (Part 3 Area 1.6, with `powerlevels.csv` at the repo root, whose Early and Medium are Low and Mid) gives the row. A fighter with no known level is an open item for the author and the engagement cannot be checked until it is closed.
+**Rule 44.2.1.1: Ledger First.** A fighter's realm, Level and sub-level come from the ledger (or, for a debut, from the Chapter Spec's level table, Part 29 Rule 29.12.1.3 and Part 38 Rule 2.4.13). The Relative Power Table (Part 3 Area 1.6, with `powerlevels.csv` at the repo root, whose Early and Medium are Low and Mid) gives the row. A fighter with no known level is an open item for the author and the engagement cannot be checked until it is closed.
 
 **Rule 44.2.1.2: A Sealed Fighter Fights at the Current Level.** A sealed or hidden fighter is compared at the current level that actually fights, and the true level counts again the moment the seal opens.
 
@@ -212,7 +212,7 @@ In an Open pairing any reach is lawful. In a Shut pairing a lower fighter cannot
 
 Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome is one of win, hold, delay, lose, wounded, killed, flees.
 
-**Rule 44.5.2.4: The Closing Lines.** After the table: **Price paid** (who pays what); **Level made known** (how the reader learns each level, Part 29 Rule 29.12.1.3); **Registered gifted fighters** (name, steps, ledger reference); **Strain notes for the author**; **Outcome of the engagement** (the end class, Part 5 Area 12).
+**Rule 44.5.2.4: The Closing Lines.** After the table: **Price paid** (who pays what); **Level made known** (how the reader learns each level, or the earlier Chapter or Area where it was last shown when the table says Not mentioned, Part 29 Rule 29.12.1.3 as amended 2026-10-31); **Registered gifted fighters** (name, steps, ledger reference); **Strain notes for the author**; **Outcome of the engagement** (the end class, Part 5 Area 12).
 
 **Rule 44.5.2.5: Where It Lives.** In the Fight line of the Area block of the Chapter Spec, and in the build plan of a whole-built Chapter. A battle that runs over several Areas has one ledger for each Area. At Gate 1 the checker builds a ledger from the draft and the ledgers and compares it with the spec's.
 
@@ -222,7 +222,7 @@ Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome
 
 **Rule 44.5.3.1: The Arithmetic Lives in the Spec.** The power-gap arithmetic (minor-step counts, gaps, percentages, the bands Open, Shut and Barred, anchors, the terms of the Engagement Ledger, the tier of a limit break) lives only in the Chapter Spec, the build plan, the ledgers and the Gate 1 and Gate 2 checks. It never appears as measurement in narration or dialogue.
 
-**Rule 44.5.3.2: What the Page Does Show.** A battle on the page shows soldier counts, formations, ground and battle strategy. Commanders may talk strategy, headcounts, holding a line and flanks. Power is sensed and fought with: pressure, weight, slowed qi, aching knees, a blade that will not move. Level strings (bold-italic, Part 29 Rule 29.12.1.3) are allowed and still required once for each person in a Chapter. Sensed comparison in words is allowed in narration or dialogue as the situation calls: a sensing character may say someone is far above, a little above, about equal, or no match.
+**Rule 44.5.3.2: What the Page Does Show.** A battle on the page shows soldier counts, formations, ground and battle strategy. Commanders may talk strategy, headcounts, holding a line and flanks. Power is sensed and fought with: pressure, weight, slowed qi, aching knees, a blade that will not move. Level strings (bold-italic, Part 29 Rule 29.12.1.3) are allowed where the Level-Once Rule (Canon Amendment 2026-10-31) lets a level be shown: at a person's introduction, when it changes, or where the Chapter Spec's level table says Mention. A level already shown and unchanged is not restated in a fight; each combatant's level must still be KNOWN to the reader. Sensed comparison in words is allowed in narration or dialogue as the situation calls: a sensing character may say someone is far above, a little above, about equal, or no match.
 
 **Rule 44.5.3.3: What the Page Never Shows.** Numbers, minor steps, percentages, multipliers, "N levels above", a computed gap, the band names, "anchor" as a measure, or any ledger term used as a measurement. This reads with Part 3 Rule 3.4.1 (descriptors, not numbers) and Part 29 Rule 29.12.1.3 (the lawful ways to make a level known) and weakens neither: a level string names a place on the ladder and is not a computed gap, and a character who senses or compares uses words, not a count.
 
@@ -235,7 +235,7 @@ Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome
 - Show power through the body and the air: pressure on the chest, weight in the air, qi that slows, knees that ache, a blade that will not move. The lower body gives way before the higher.
 - Show an offset as something people do: the narrow held, the trap sprung, the volley loosed, the tired arm.
 - Show a limit break as a person straining past themselves, and show its price in the beats after: shaking hands, a faint, blood, qi that will not settle.
-- Make every level known by the lawful ways of Part 29 Rule 29.12.1.3; a level string once for each person in a Chapter.
+- Make every level known by the lawful ways of Part 29 Rule 29.12.1.3, once; do not restate a level already shown and unchanged unless the Chapter Spec's level table says Mention (Canon Amendment 2026-10-31).
 - The spec says "28 steps, Shut". The page says that Rask's stroke came down and the shields buckled like wet bark, and that Tregear's knees ached before the blade arrived.
 
 ---
@@ -381,7 +381,7 @@ The following table applies to every Area of Part 44. It is stated once here.
 | Canon-Part 19, 18 | Part 44 reads | Side-character and villain ledgers hold the gifted registration. |
 | Canon-Part 22, 24, 30 | Part 44 reads | Armies, information (an ambush needs it) and the macro story. |
 | Canon-Part 26, 27 | Part 44 reads | What a fight costs afterwards. |
-| Canon-Part 29 | Part 44 ↔ Part 29 | Check #8 element 8-V (Cultivation Visibility) makes every combatant's level known; Part 44 checks what the levels allow. |
+| Canon-Part 29 | Part 44 ↔ Part 29 | Check #8 element 8-V (Cultivation Visibility, Level-Once Rule of 2026-10-31) makes every combatant's level known once and flags a restatement; Part 44 checks what the levels allow. |
 | Canon-Part 37 | Part 44 reads | The side-character and villain ledger Section 2 line (Combat Level Advantage) holds the registration; no schema change. |
 | Canon-Part 38 | Part 44 ↔ Part 38 | The Fight line of Rule 2.4.10 carries the Engagement Ledger. |
 | Canon-Part 40 | Part 44 reads | A monster is compared by its band or exact stage (Rule 40.3.1.4). |
@@ -395,6 +395,7 @@ The following table applies to every Area of Part 44. It is stated once here.
 3. Part 38 Rule 2.4.10, the Fight line: the Engagement Ledger of Part 44 Area 5.
 4. Guardrails, agents, commands, manifest and docs: the Gate 1 count becomes 23 and Check #23 is wired in (see the session log of 2026-10-17).
 5. Second round, 2026-10-17: story and spec kept apart (Rule 44.5.3, Check #23 element 23-7) and offset (f), limit break and striving, defined in Part 3 Area 7.5 (Rule 44.3.4 keeps only the plausibility checks). Pointers in Part 4 Area 1.2, Part 5 Area 7.8 (the combat rules) and Part 6 Area 1.3. No rule of Part 3, Part 4 or Part 29 is weakened.
+6. Canon Amendment 2026-10-31 (Level-Once Rule): Part 29 Rule 29.12.1.3 now shows a level once and restates it only on change or where the Chapter Spec's level table says Mention (Part 38 Rule 2.4.13); the wording "a level string once for each person in a Chapter" (Rules 44.5.3.2, Do-list) is replaced. Engagement Ledger and gap arithmetic unchanged; no other rule weakened.
 
 ## Appendix A: Cross-References (Applies to All 11 Areas)
 
@@ -407,7 +408,7 @@ The following table applies to every Area of Part 44. It is stated once here.
 | `technology-weapon-law`, `technology-scale-law`, `synergy-cultivation-technology-law` | SOFT | Parts 33, 8, 31: the technology offset |
 | `ledger-schema-law` §Area 2.1 | SOFT | Part 37: Section 2, Combat Level Advantage line |
 | `cultivation-affinity-heart-and-soul-law` §Area 1.2 | SOFT | Part 4: the nine affinity levels that set a limit break's reach |
-| `narration-dialogue-and-social-interaction-law` §Rule 29.12.1.3 | SOFT | Part 29: level strings and the lawful ways to make a level known |
+| `narration-dialogue-and-social-interaction-law` §Rule 29.12.1.3 | SOFT | Part 29: level strings, the Level-Once Rule (2026-10-31) and the lawful ways to make a level known |
 
 ## Appendix B: Governing Authority
 

@@ -255,6 +255,12 @@ any time. You edit nothing in this mode either.
   lawful way). A named person with no level shown, a combatant whose level is not known by the first blow, a cross-level
   fight moment not narrated, a sealed character whose current and true level are not both shown where the viewpoint knows,
   a changed level not shown again, or a stat-dump rendering is a Major FAIL. Also compare against the Chapter Spec's level table.
+  Level-once amendment (Canon Amendment 2026-10-31): the element now also flags a RESTATED unchanged level as repetition (a finding, reported; not a FAIL): a named person whose
+  level was already shown in an earlier Area or Chapter (the table's level-last-shown reference) and is unchanged, but whose realm or level string is stated or
+  re-hinted again in narration, dialogue, a sensing passage, a bare level string or 'Ruler Level 2 Mid'-style tag, or fight narration, where the table's Mention
+  column does not say Mention. A missing level at a person's introduction or change, or a Mention row whose level is not shown in the stated way, is also a FAIL. A
+  sensed comparison in words (far above, about equal) is lawful unless the table forbids it. The old reading, that every named person who appears shows their level,
+  is superseded.
   For Checks #3 and #4 (Part 29 Rules 29.2.1.1b and 29.2.1.1c, as amended by the Canon Amendment of 2026-10-16, which reverses the dialogue allowance of 2026-10-08): the
   em-dash FAILs anywhere in the Area body; a contraction FAILs anywhere in the Area body, in narration and inside direct
   speech alike (an italic thought and the plain-type channel forms count too); grep the whole body for apostrophe
@@ -417,6 +423,7 @@ any time. You edit nothing in this mode either.
   of speech or figure of number that does not parse at first read. The single statement: 22-3, 22-6 and
   these four block; 22-1, 22-2 and 22-7, the seed-table hits and the words a stranger might stop on are
   information. Read the draft's `STRANGER PASS` block against the text and report any word it missed.
+  **Element 22-D Directness (Canon Amendment 2026-11-01; `guardrail-plain-language.md` Part "Directness"; the author: statements, narration and dialogue are simple and straightforward, not roundabout; short or long does not matter; plain English, no extra clauses).** Read the Area for: an extra clause that restates what the sentence or scene already makes clear; formal, stiff or unusual wording or word order ("for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; the plain form is "Let me read it standing."); several gestures stacked onto one moment; a gesture that is explained; a simile or comparison that wanders or needs a second clause to land; restating (narration repeating dialogue, a line saying the same thing twice); stiff dialogue (contractions stay barred, but speech must read as something a person would say). Test: could a reader take each sentence in on the first read, and would a person say or write it this way? Sentence length is never counted or capped. A gesture or a simile on its own is never a finding, and medium detail is welcome. Quote each instance with its line. When the pattern runs through an Area block (3 or more instances), 22-D FAILs Check #22; fewer instances are a listed finding with the plain recast. The Contextual Earning Declaration is a planning device and is never read as a reason to explain a beat in the prose.
   For **Check #23 (Battle Plausibility, Part 44, blocking; Canon Amendment 2026-10-17)**: read
   `guardrails/quality/guardrail-battle-plausibility.md` and the skill `cultivation-battle-plausibility-law` (Part 44) in full. It runs on
   every Area whose text holds a fight (any exchange of blows or weapon fire between named or counted sides, and any battle,
@@ -424,11 +431,11 @@ any time. You edit nothing in this mode either.
   draft and the ledgers: each side's anchors (its strongest few), every pairing that meets with its gap in minor steps (Part 3
   Area 1.6) and its band (Open 0 to 2 steps, Shut 3 or more, Barred across a Major Realm), the offset that explains any held gap
   or any lower side doing better than its levels say, its price, and the outcome. Compare it with the Engagement Ledger in the
-  Chapter Spec's Fight line. Elements 23-1 (anchors and levels agree with the ledgers and the spec), 23-2 (the lower side wins no
+  Chapter Spec's Fight line. Elements 23-1 (anchors and levels agree with the ledgers and the spec; Canon Amendment 2026-10-31: a restated unchanged level in the fight prose is flagged as repetition unless the level table says Mention, and a missing level at introduction or change is flagged), 23-2 (the lower side wins no
   Shut pairing in a fair contest and harms no Barred pairing without Part 3 Rule 17.3.3), 23-3 (presence and survival at the stated
   levels), 23-4 (each offset lawful, within its bound and priced in the text; every gifted fighter, who fights as if up to 3 minor
   steps higher and never across a Major Realm, registered in the ledger before the scene; a limit break, defined in Part 3 Area 7.5, within its affinity reach and hard cap and priced on the page afterwards), 23-5 (the result is not one the
-  levels forbid) and 23-7 (no gap arithmetic in prose: narration and dialogue state no minor steps, percentages, multipliers, "N levels above" or computed gap, and use no band name or ledger term as a measurement; level strings and sensed comparison in words such as far above or about equal are lawful, Part 44 Area 5.3, and Part 3 Rule 3.4.1 and Part 29 Rule 29.12.1.3 are not weakened) **block**: quote the text, the pairing and the gap. Element 23-6 (a result reached only through offsets, through
+  levels forbid) and 23-7 (no gap arithmetic in prose: narration and dialogue state no minor steps, percentages, multipliers, "N levels above" or computed gap, and use no band name or ledger term as a measurement; sensed comparison in words such as far above or about equal is lawful, Part 44 Area 5.3, and Part 3 Rule 3.4.1 and Part 29 Rule 29.12.1.3 are not weakened; a level string is lawful only where the Chapter Spec's level table says Mention, at introduction or at a change, and a restated unchanged level is repetition and is flagged under 8-V, Canon Amendment 2026-10-31) **block**: quote the text, the pairing and the gap. Element 23-6 (a result reached only through offsets, through
   several at once, or through one offset carrying a Shut pairing, or through a Tier 2 or Tier 3 limit break) is **reported to the author as a ruling point** with the offset,
   why it is strained and the options, and never blocks. Use no formula for a group; judge in words by the seven-step checklist
   (Part 44 Area 5). Part 3 and Part 5 are not weakened and a hero's Combat Level Advantage is unchanged. Not retroactive:

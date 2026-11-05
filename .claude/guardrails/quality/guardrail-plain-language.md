@@ -1,6 +1,6 @@
 # Guardrail: Plain Language and Narrative Impact
 
-**Source:** Canon v10.0 · cross-referenced into
+**Source:** Canon v10.0 · Canon Amendment 2026-11-01 (the Directness Rule, below) · **Last Updated:** 2026-11-01 · cross-referenced into
 `narration-novel-creative-flexibility-law` Area 13 and `narration-novel-thematic-law`
 **Applies to:** all 4 agents, and every command that puts a question or report to the author.
 Area Maker writes to it; Continuity Checker measures it at **Gate 1 Check #22**.
@@ -46,10 +46,45 @@ governs whether a sentence is *permitted*. This one governs whether it is *reada
   8. *Canon terms are never renamed.* Realm names, Named Moves, place names and Part 3 terms stay as
      they are.
   This changes words, not events, names, order, length or structure, and it does not thin the prose.
+- **The Directness Rule** (Canon Amendment 2026-11-01, author directive, revised the same day). The
+  author's words, verbatim: *"The narration and dialogue are delivered in a round about way... Most
+  statements for narration and dialogue instead of being direct and conversational. They over
+  explain, go round about in telling things instead of being conversational and straightforward."*
+  And: *"Statements, narration, dialogue are expected to be simple and straightforward and not
+  roundabout. It can be short or long, does not matter."* And: *"Gestures and figurative language,
+  comparisons and similes will do but do it straightforward, not roundabout. No extra clauses and no
+  unusual or formal wording."* And: *"Medium detail: do not be rigid; you can use details; just do
+  not do round about. Clean, clear English, plain English, no extra clauses."* Contractions stay
+  forbidden. It binds narration and dialogue alike.
+
+  **Write clean, clear, plain English, the way a person would say or tell it.**
+  1. *No extra clauses.* Do not add words that say what the sentence or the scene already makes clear.
+  2. *No formal, stiff or unusual wording or word order.* Faults: "for the length of a breath",
+     "turned his chest and his feet square to him", "I will give it standing, in the order I was
+     given it". Right: "Let me read it standing."
+  3. *Gestures and body detail are welcome at a medium level.* Do not stack many onto one moment
+     and do not explain them.
+  4. *Similes and comparisons are fine when they are plain and straightforward.* None that wanders
+     or needs a second clause to land.
+  5. *Sentence length is not counted or capped.* Short or long is fine if it reads straight.
+  6. *No contractions* (Part 29 Rule 29.2.1.1c stands).
+  7. *The test:* could a reader take each sentence in on the first read, and would a person say or
+     write it this way?
+
+  **Calibration (the author's picks). They measure the rule; they are not text to reuse.**
+  - Corin: "I have the Grand Marshal's report. Let me read it standing."
+  - Aalia at the Gate, medium detail: "Aalia crossed the threshold first, a pace ahead of her
+    husband. She stopped, hands open at her sides. Valia saw it: not a guest's distance, not a
+    queen's. A new one."
+  - Attribution: "She asked Mear how the roll stood. He answered without looking up."
+  - Names read back: "Mear wrote each name and said it back with its rank."
+
+  This part changes how a line is put, not events, names, order or the facts it carries, and it
+  does not thin the scene: a gesture or a simile that is plain earns its place.
 - **This binds dialogue exactly as it binds narration** (author directive, explicit). A
   character's registered voice governs *how they build a sentence*; it never licenses heavy
   vocabulary inside it.
-- **Sentence rhythm is NOT restricted.** Long, accumulating, multi-clause sentences are permitted and are part of this
+- **Sentence rhythm is NOT restricted** (Directness Rule, 2026-11-01: a long sentence stays lawful when it reads straight; it is flagged only when it is round about). Long, accumulating, multi-clause sentences are permitted and are part of this
   novel's voice. **The plainness lives in the vocabulary, not in the sentence length.** No
   agent may shorten or chop a sentence in the name of this guardrail, and sentence length is
   **not a countable element** of Check #22.
@@ -213,7 +248,7 @@ come out harsh to the reader (element 22-4); no contraction is lawful here (Part
 ## Gate 1 Check #22 — Plain Language and Narrative Impact
 
 Gate 1 runs **24 checks**. Check #22 sits after Check #21 and before Check #23 (Battle Plausibility, Part 44) and Check #24 (Situational Combat Selection, Part 45). (plain vocabulary, 2026-10-06) **Blocking
-statement, made once:** elements **22-3, 22-6, 22-8, 22-9, 22-10 and 22-11 block** (FAIL); elements
+statement, made once:** elements **22-3, 22-6, 22-8, 22-9, 22-10 and 22-11 block** (FAIL), and **22-D** (Directness, 2026-11-01) lists each instance as a finding sent back for a fix and FAILs at three or more in one Area block; elements
 22-1, 22-2, 22-4, 22-5 and 22-7 inform and never block. This replaces the earlier line that no
 Check #22 finding blocks.
 
@@ -230,6 +265,9 @@ Check #22 finding blocks.
 | **22-9** (plain vocabulary, 2026-10-06) | Double meaning — one word carrying two meanings in the same Area | **BLOCKING** |
 | **22-10** (plain vocabulary, 2026-10-06) | Jargon wall — three or more unexplained special terms in one sentence or one speech | **BLOCKING** |
 | **22-11** (plain vocabulary, 2026-10-06) | Unclear figure — a figure of speech the reader cannot parse at first read | **BLOCKING** |
+| **22-D** (Directness Rule, 2026-11-01) | Directness — extra clauses that restate what is clear; formal, stiff or unusual wording or word order; several gestures stacked in one moment; a gesture that is explained; a wandering simile (one that needs a second clause to land); restating (narration repeating the dialogue, or a line saying the same thing twice); stiff dialogue. Each instance is quoted | **FINDING** (sent back for a fix); **FAIL** when three or more instances fall in one Area block |
+
+**Element 22-D (Directness Rule, 2026-11-01).** The auditor quotes each flagged line with a plain fix, measured against the four calibration lines in the rule. One or two instances in an Area block are listed findings that send the text back for a fix. Three or more in one Area block, a sign the pattern runs through the Area, FAIL the check. A gesture or a simile alone is never a finding. Sentence length is not the test: the test is whether a reader takes each sentence in on the first read and whether a person would say or write it this way.
 
 **Sentence length is deliberately absent from this table.** Its absence is the author's ruling,
 not an oversight, and no future pass may add it without a fresh author directive.

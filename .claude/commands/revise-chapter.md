@@ -76,7 +76,7 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
 2. **Gate 1 on the whole revised Chapter** (not a diff-only check). **continuity-checker** runs as two
    read-only instances in parallel: the full **24 checks** adapted to the whole Chapter as `/create-chapter`
    Step 5 sets out (word-band check in place of Check #10; Check #18 per Area block and against the Scene
-   Map; calendar by date segment; Checks #20, #21, #22 and, for each fight Area block, #23 and #24), and the **flow review** (Check #16 dimension 16-J)
+   Map; calendar by date segment; Checks #20, #21, #22 and, for each fight Area block, #23 and #24; Check #8 element 8-V reads the Level-Once rule of 2026-10-31 against the Chapter Spec level table: the chapter-editor adds no restated unchanged level; Check #22 element 22-D Directness, Canon Amendment 2026-11-01, quotes an extra clause that restates what is clear, formal, stiff or unusual wording or word order, stacked gestures, an explained gesture, a wandering simile, restating and stiff dialogue, and 3 or more in an Area block FAIL the check: the revision adds none and writes clean, clear, plain English), and the **flow review** (Check #16 dimension 16-J)
    over the whole Chapter read with its two neighbours in order, so both edges are the **neighbour check**
    under the Area-to-Area carry-over rule. A break of time, place, point of view or character state at an
    edge or a seam FAILs. The instance also lists every fact the old text established that a later Chapter or

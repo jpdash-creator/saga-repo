@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Highland Plateau (within Gale Kingdom, Central Highlands)
 **First Area Appearance:** Chapter 005 — The House With No Walls (Ref: 1.1.1.005), Area block 03 *(the plateau is first read on the page there, by the king's wind from the palace terrace)*
-**Last Updated:** 2026-10-23
-**Ledger Version:** v1.3
+**Last Updated:** 2026-11-03
+**Ledger Version:** v1.4
 
 ---
 
@@ -45,7 +45,7 @@
 
 **Controlling Faction(s):** Gale Kingdom — sovereign territory; Aerie Plateau Governor (direct Wind-Crown appointee)
 **Contested Status:** Not contested at story start
-**Known Characters Present:** King Aeries (Aerie Palace), Queen Aalia (Aerie Palace); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house for the school term, coming home for visits and holidays (Area 1.1.1.001.02). At Chapter 005 (Ref: 1.1.1.005) the plateau's people on the page are the Court's and the Vigil's at the palace (see `aerie-palace.md` Section 3), the terrace farmers Ottar Haug and Knut Dahl, and the old woman Hallgerd Vorn (cross-ref: `ledger-character-side/_index.md`; her stair is recorded at `highgale.md` §5.3). *(Gate 2 of 2026-10-23, Chapter 009, Ref: 1.1.1.009, Area block 07, 1247.3.28 / PD 87: Gunnar Stavik and four Warriors of his escort, of whom Sten Marrick and Finn Hallgren are named, ride across the plateau from its lip to Highgale on the Host's relay horses; the people of the clan holdings and of two villages look up from their doorways at the five riders and ask nothing, and a woman at a wall with a basket of herbs on her hip lowers it an inch; none of them is named.)*
+**Known Characters Present:** King Aeries (Aerie Palace), Queen Aalia (Aerie Palace); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house for the school term, coming home for visits and holidays (Area 1.1.1.001.02). At Chapter 005 (Ref: 1.1.1.005) the plateau's people on the page are the Court's and the Vigil's at the palace (see `aerie-palace.md` Section 3), the terrace farmers Ottar Haug and Knut Dahl, and the old woman Hallgerd Vorn (cross-ref: `ledger-character-side/_index.md`; her stair is recorded at `highgale.md` §5.3). *(Gate 2 of 2026-10-23, Chapter 009, Ref: 1.1.1.009, Area block 07, 1247.3.28 / PD 87: Gunnar Stavik and four Warriors of his escort, of whom Sten Marrick and Finn Hallgren are named, ride across the plateau from its lip to Highgale on the Host's relay horses; the people of the clan holdings and of two villages look up from their doorways at the five riders and ask nothing, and a woman at a wall with a basket of herbs on her hip lowers it an inch; none of them is named.)* *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area block 01, the morning of 1247.5.7 / PD 129: King Aeries and Queen Aalia, Marshal Magnus Dalsen and the Windward Host's escort company are at the far end of the Wind Crossing at first light and leave by the road down through Highgale and over the lip of the plateau (`aerie-palace.md` §5.5; `highgale.md` §5.5; §5.6 below); the Court's steward Ranulf Skeld stays to keep the Court's table, and the Stone Vigil and the keepers of the ward-line stay on the plateau.)*
 
 *[L — Updated at every control change, character arrival/departure, or battle event]*
 
@@ -61,6 +61,7 @@
 | 1.1.1.005 — The House With No Walls (1247.1.12 / PD 12 to 1247.1.14 / PD 14) | The plateau is on the page for the first time. The king reads it by the evening wind from the palace terrace: the press of wind along the foot of the Windward Range, the warmer current off the terraced fields, the line of masts of the Kite Line on the high ground (its last two masts to the north silent under the weather on the Range), and the road down to Highgale. The Kite Line is named for the first time, and the lieutenant's count adds that it does not reach the mine road and that weather stopped it at the plateau's north edge on the night of 1247.1.11 / PD 11. Terraces, a fallen terrace wall and a spring, gliders over the terraced fields and the north road are shown; the Windward Trail is said to have opened to horses only days before 1247.1.9 / PD 9. | Parts 13, 28, 41 | Header; Sections 3 to 5 (§5.1, §5.2, §5.4) |
 | 1.1.1.008 — The Hour Nobody Watches (1247.2.21 / PD 49, Area blocks 03 and 04 of a whole-built Chapter, written at the Gate 2 of 2026-10-22) | The plateau is on the page only as weather, read from the bedroom of the Aerie Palace's family wing in the evening: "The wind had come round" and carries a wet; the king reads that "the plateau would have whatever sat on the Range tonight" by morning, and that the glass at the second ward mark "would stand high" before midnight; a seam of light opens far to the north and closes. Nothing else of the plateau is shown, and the Kite Line, the terraces and Highgale are not named. | Parts 13, 28, 41 | Header; Sections 4 and 5 (§5.4) |
 | 1.1.1.009 — The Pass Holds (1247.3.28 / PD 87, Area block 07; Gate 2 of 2026-10-23) | **The plateau is crossed on the page, by a ride.** At the end of the morning five riders on the Host's relay horses, Gunnar Stavik and four Warriors of his escort, come up the last turn of the south-west road and out onto the plateau at its lip, where "The easterly met them at the lip of the plateau, dry and thin and steady in their faces" and the land opens "in the clear light that never came to the lower country". The clan holdings climb the slopes in long stone steps with wind-breaks and spring-fed drains; herbs lie on racks along the sunward walls; the houses are low and pale, set end-on to the wind, each with a storm-kite frame lashed on its roof "waiting for the autumn"; two villages go by; a glider comes in low over the fields from the west; the first mast of the *Kite Line* stands ahead on the high ground; the road runs into Highgale and, out of it, along the masts to the palace (§5.5; `highgale.md` §5.4). | Parts 13, 25, 28, 41 | Header; Sections 3 to 5 (§5.1, §5.2, §5.5); the Changelog |
+| 1.1.2.001 — Azorion & Highgale (1247.5.7 / PD 129, first light to the lip; Area block 01; Gate 2 of 2026-11-03) | **The plateau is left on the page, by carriage, from first light.** At the far end of the Wind Crossing the east wind brings the Marshal's roll across the gap and "The sky over the Range was white"; the masts of the *Kite Line* stand on their chains on the high ground, "each giving its one thin note"; the road from the palace ends in "a patch of beaten ground marked with old wheel ruts" where the carriages and the wagons wait. The party goes down through Highgale (`highgale.md` §5.5), and "At the lip of the plateau the wind fell away behind them. The road dropped in long steps through thorn and grey rock into the foothills. The air grew warmer and the grass thinner as they went down. By noon the dust lay thick on the carriage windows." At Lee Halt, in the foothills, "There was no note from the masts here" (`lee-halt.md`). | Parts 13, 15, 28, 41 | Header; Sections 3 to 5 (§5.6); the Changelog |
 
 ---
 
@@ -112,8 +113,24 @@ Wind first and last, steady from the east, with a dry rattle in the short grass 
 
 **What the page does not show.** The villages' names and the holdings' names; the Governor; any monastery outside the city; the length of the road from the lip to the city.
 
+### 5.6 — The Leaving at First Light (Chapter 1.1.2.001; Ref: 1.1.2.001, Area block 01; 1247.5.7 / PD 129)
+
+*Queen Aalia stands at the far end of the Wind Crossing as the Marshal's roll of the escort company is called, speaks over the company, and goes down the road in a carriage. Each picture below is the page's own, and nothing is added. Every item is an instance and not a custom.*
+
+**The wind and the sky.** "The east wind brought the roll across the gap." "The sky over the Range was white." Smoke from Highgale's morning fires leans west (`highgale.md` §5.5).
+
+**The masts.** "Up on the high ground the masts of the *Kite Line* stood on their chains, each giving its one thin note. The roll went on under them."
+
+**The road's end.** "On the far side the palace road ended in a patch of beaten ground marked with old wheel ruts. Two carriages stood there, and behind them the covered wagons of the Windward Host." The company stands drawn up beside the wagons in four ranks, faces to the gap, a lieutenant at the end of each; "The air smelled of horses and oiled leather."
+
+**The descent.** "The road ran down through Highgale." "At the lip of the plateau the wind fell away behind them. The road dropped in long steps through thorn and grey rock into the foothills. The air grew warmer and the grass thinner as they went down. By noon the dust lay thick on the carriage windows." At the first halt, in the lee of a ridge, "There was no note from the masts here" (`lee-halt.md`).
+
+**What the page does not show.** The distance from the road's end to the lip; any name for the road, the foothills or the thorn; the weather beyond the wind and the sky.
+
 [Further lore subsections to be populated as prose evidence accumulates — founding history, Oath-Voices tradition]
 
 ---
 
 **Changelog:** Updated 2026-10-23 at the Gate 2 of the whole-built Chapter 009 (Ref: 1.1.1.009; version v1.2 to v1.3): the plateau is crossed on the page for the first time, by Stavik's ride in Area block 07. Section 3 (Known Characters Present), Section 4 (one row), §5.1 and §5.2 (the Terraces and the Kite Line) carry dated notes, and the new §5.5 holds the lip, the clan holdings, the Kite Line and the road from the page only. No Baseline field was changed and no open item was set or closed.
+
+**Changelog:** Updated 2026-11-03 at the Gate 2 of the whole-built Chapter 1.1.2.001 (Ref: 1.1.2.001; version v1.3 to v1.4): the plateau is left on the page, by carriage, from first light in Area block 01. Section 3 (Known Characters Present) gained a dated note, Section 4 a row, and the new §5.6 holds the wind, the sky, the masts, the road's end and the descent from the page only. No Baseline field was changed and no open item was set or closed.

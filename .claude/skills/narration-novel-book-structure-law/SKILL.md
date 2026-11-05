@@ -9,7 +9,7 @@ user-invocable: false
 **Authority Tier:** 1 (Domain Authority — Narration)
 **Domain:** Narration — Novel Book Structure and Output Law: the Five-Tier Narrative Hierarchy (Phase, Section, Novel-Part, Chapter, Area) — the Area as the written unit, a complete scene or one portion of a scene that continues across consecutive Areas — with the Area size range (Rule P2-Area-7), the Area-to-Area carry-over rule (Rule P2-Area-6), the Area depth mandate and the Fast/Medium/Slow pacing vocabulary decided in the Chapter Spec (Rules P2-Pacing-1 through P2-Pacing-3), Conversation Rules (dialogue mandate, double-quotes-plus-italics formatting, the em-dash prohibition and the contraction rule: barred in narration and in dialogue, Canon Amendment 2026-10-16), Combat and Move Rules (bold-italic Named Move and cultivation level formatting, the four mandatory combat elements), Point of View Governance (single stable POV, Deep POV standard), the Novel Output File Structure Law (per-Area area-NN.docx / area-NN.md file pairs in the nested chapter-NNN folder), Book Creation Law for the Area Document (.docx) and the Area Markdown File (.md), the Post-Area Audit Completeness Indicator Law, the Scope Visibility Protocol (non-binding planning guidance), and the Chapter Export Format Specification
 **Governing Canon Parts Cross-Reference:** Parts 3, 5, 6, 12, 27, 28, 29, 30, 35, 36, 38, 41
-**Version:** Canon v10.0 — Last Updated 2026-10-05
+**Version:** Canon v10.0 — Last Updated 2026-10-31
 
 ---
 
@@ -432,7 +432,7 @@ All Named Moves, Named Techniques, and Named Cultivation Practice names (as defi
 **Rule 3.2.1a — Bold-Italic Cultivation Level Designations.**
 Four categories of cultivation level designations that appear in prose must be formatted in ***bold-italic***:
 
-- **Full realm+level+sub-level strings:** The complete designation including realm name, level number, and sub-level — e.g., ***Ruler Level 3 Mid***, ***Champion Level 7 Peak***, ***Warrior Level 1 Low***. Formatted whenever the full string appears.
+- **Full realm+level+sub-level strings:** The complete designation including realm name, level number, and sub-level — e.g., ***Ruler Level 3 Mid***, ***Champion Level 7 Peak***, ***Warrior Level 1 Low***. Formatted whenever the full string appears. Whether a string appears at all is governed by Part 29 Rule 29.12.1.3: a person's level is shown once and not restated until it changes unless the Chapter Spec's level table says Mention (Level-Once Rule, Canon Amendment 2026-10-31).
 - **Full affinity+level designation strings:** The complete affinity designation including affinity name and level number — e.g., ***Swords Affinity Level 3***, ***Fire Affinity Level 5***. Partial affinity references without a level number ("the Sovereignty affinity," "the Sovereignty circuit," "Sovereignty-Swords affinity" without level number) are plain text.
 - **Tier designations:** Mortal Tier labels with or without stage qualifiers — e.g., ***Mortal Tier 2***, ***Mortal Tier 1 Skin Stage***, ***Mortal Tier 1***.
 - **Named meridian designations:** Proper names of meridian roots and named meridian structures — e.g., ***Void Root***. Generic structural terms ("the circuit," "the meridian pathway," "the dantian") are plain text.

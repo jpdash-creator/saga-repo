@@ -27,7 +27,7 @@ every Area without exception:
   `.claude/guardrails/quality/guardrail-plain-language.md` — can be fulfilled multiple ways, Part 36 chooses the
   form (Part 36 Area 14.1), and nothing is waived. (plain vocabulary, 2026-10-06) That guardrail now
   also covers clarity and one meaning per word (a special word explained at first use, no jargon wall,
-  figures clear at first read); its Check #22 elements 22-3, 22-6 and 22-8 to 22-11 block, the rest inform.
+  figures clear at first read); its Check #22 elements 22-3, 22-6 and 22-8 to 22-11 block, the rest inform. (Directness Rule, 2026-11-01) It also holds the Directness Rule: clean, clear, plain English the way a person would say it, with no extra clauses, no formal or stiff wording, and no stacked or explained gestures; element 22-D lists each round-about line and FAILs at three or more in one Area block.
   When it can only be fulfilled one way and that way conflicts with the living-scene
   mandate, **the conflict must be escalated via `AskUserQuestion`, through the orchestrating command, before drafting proceeds —
   there is no silent resolution, even for minimal variance.**

@@ -73,7 +73,7 @@ type, scene anchors, **Pacing** (decided here for the Area and carried at writin
 **Area size** (1,600, 1,800 or 2,000 words; asked per Area, a separate field from pacing and not
 tied to it), carry-over from the previous Area, thread, planned time skips,
 story link and change, setups and payoffs (optional), consequences landing here (optional),
-emotional line, world/setting/people, novel elements carried, optional fight line, the optional sensory anchor,
+emotional line, world/setting/people, novel elements carried, optional fight line, the chapter-level **level table** (Mention column and level last shown in, Level-Once rule, 2026-10-31), the optional sensory anchor,
 tone or voice and content lines (each `unset` until the author sets it), Behavioral Plan (Part 38 section 2.2a), beat, the Area's single Viewpoint (a change of
 viewpoint falls between two Areas),
 entities/debuts, CDL-2 emphasis, status
@@ -422,6 +422,28 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    as `(Recommended)`. Every Area block belongs to exactly one scene of the map before the spec can
    be confirmed. In a `by-area` Chapter the same questions are asked and the Continuation field of
    each Area block agrees with the map.
+   **Level-mention consultation (Canon Amendment 2026-10-31, the Level-Once rule,
+   `.claude/guardrails/quality/guardrail-level-once.md`; Part 29 Rule 29.12.1.3 as amended).** Asked
+   after the Area blocks and the Scene Map are settled, because the cast is then known, at `build` and
+   again at `revise` (for every named character who appears in the Chapter, including one added by the
+   revise), grouped into as few `AskUserQuestion` calls as possible (up to four questions per call, one
+   question per named character, "Is [character]'s power level to be mentioned in this Chapter?").
+   Options at minimum: `Not mentioned (already shown, unchanged)` (the `(Recommended)` default wherever
+   the character's current level was already shown to the reader in an earlier Area or Chapter),
+   `Mention once (new, changed or revealed)`, and `Mention in a stated way (fight, ceremony, sensing)`
+   (the way is then asked in a follow-up or typed under "Other"); plus `SKIP — let AI decide`, which
+   records the `(Recommended)` option and never a blank. A character never yet shown to the reader
+   defaults to `Mention once` at introduction and only the way is asked. A character whose level changes
+   in this Chapter (breakthrough, seal change or reveal, loss, regression) is offered `Mention once` as
+   `(Recommended)`. The planner states the effect in the question: once a level is shown, the prose does
+   not state or hint it again until it changes, unless the author says Mention here. The answers are
+   written to the spec's **level table**, one row per named character, with the ledger level, the
+   **Mention** column (Not mentioned, Mention once, or Mention in a stated way with the way) and the
+   **level last shown in** reference (the Chapter or Area where the reader last saw it, read from the
+   spec chain, the ledger and the written Areas). A fight's combatants are all rows of the table, and each
+   must be known to the reader by an earlier introduction or a Mention; the Engagement Ledger keeps the
+   gap arithmetic. An unanswered character is an open item and is never the planner's silent pick. A
+   level table row changed on `revise` counts as a light amendment unless it changes a core item.
    **Hero arc cells (a Deferred note from a higher spec).** When this Chapter is the first Chapter in
    which one of the eight protagonists appears (viewpoint or on the page) and a higher spec carries a Deferred note for that
    hero's five arc cells (Stated Want, Underlying Need, Deepest Fear, Belief That Blocks the Need, and the Part 30 Section 1.5
