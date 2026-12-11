@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 21, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 1 §1.1 P29-7; Area 2 §2.1 Rules 29.2.1.1b and 29.2.1.1c; Area 4 — Character Voice Architecture, including §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 13 §13.1 N29-1 through N29-13; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Character Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier C, Named Incidental (Part 19); the depth recorded in this file beyond Tier C is plan baseline, not required
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---
@@ -197,7 +197,7 @@
 ## Section 7 — Relationships and Faction Positions (B/L)
 
 **Faction Affiliation (Part 22):** Gale Kingdom — Northern Accord Expeditionary Wing, rank not established; his contingent ("contingent" is a national-contribution word, not a unit rung) completed a combined rotation at Windward Pass (length OPEN-AREA; gale-kingdom-state.md §7.4; windward-pass.md §3); route east through the Twinpost toward the Lyraen crossings and the Aerie Plateau (twinpost.md §§1, 3)
-**Affiliation Bonds (Part 23):** Structural only — an unnamed Wing officer above him; unit-mates unnamed persons of the same contingent (the registry records the contingent's composition; no personal bond content survives) *(Gate 2 of 2026-10-23, Chapter 009, Ref: 1.1.1.009: the sentence is kept as it stood. For the duty of the picked detachment at the post below the Twinpost the Wing's two command posts are held by Corin Vale and Gunnar Stavik, by the author's ruling of 2026-10-22 (`northern-accord-expeditionary-wing.md`); he is not on the page of Chapter 009, the page names no one of the Ninth's Gale pair, and nothing in this file changes.)*
+**Affiliation Bonds (Part 23):** Structural only — an unnamed Wing officer above him; unit-mates unnamed persons of the same contingent (the registry records the contingent's composition; no personal bond content survives) *(Author ruling, 2026-10-22: for the duty of the picked detachment at the post below the Twinpost the Wing's two command posts are held by Corin Vale and Gunnar Stavik; `northern-accord-expeditionary-wing.md`.)*
 **Family:** Per the registered concept (§11, author-locked): a cliff-harbor fishing family of the Long Coast holding a boat-share that two lean seasons emptied — the reason he came uphill for Host pay, and the destination of most of his wage. Persons unnamed; naming is a Part 28 Area 20 author act. Shape recorded at §11.4a.
 **Allies / Key Relationship to Hero:** None yet — proximity only; allied-kingdom soldier (`_index.md` row)
 **Antagonists:** Not yet established

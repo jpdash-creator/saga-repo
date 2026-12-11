@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 30, 31
 **State Type:** Kingdom — Balanced (dual cultivation + technology)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---
@@ -72,10 +72,10 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 12, 13 and 14) are at Level 3, which
 **Military Organization:** Paired orders under one unified command, **Grand Marshal Ossian Kade** (cross-ref: ledger-character-side/ossian-kade.md): **the Skysworn** (cultivation-side combat force) and **the Azure Guard** (technology-side combat force). **The Twin Host** is the combined-arms reserve; the war fleet, home port Farrowharbor on the southern coast, is a standing fleet (`ledger-people-society-faction/azure-sky-military.md` §6.7b governs); frontier formations include the **Ember Reach Watch**; and Azure Sky soldiers hold the Windward frontier inside the **Northern Accord Expeditionary Wing**, one combined bilateral formation that is not an Azure Sky formation. See `ledger-people-society-faction/azure-sky-military.md` and `ledger-people-society-faction/northern-accord-expeditionary-wing.md` (they govern).
 **Cultivation Force Tier:** High — Ruler-realm king at apex; cultivation-trained military with kingdom-wide cultivation culture
 **Technology Force Tier:** Tier 3 active — technology-equipped military orders; Paired Forges produce blue-steel dual-inscription armaments
-**Active Conflicts:** No conflict is declared. One hostile act is on record: on 1246.12.8 / PD -19 a company of about twenty Warriors in plain coats took a Bluecleft mine file on the lower road and four of the mine's people died of it; the Court does not know whose company it was, and the post on that road is doubled.
-**Political Posture:** Non-expansionist by doctrine (Non-Aggression Default); defensive-plus-diplomatic; offensive action requires dual-signature ratification at the highest threshold. Shown in use at Chapter 003: on 1247.1.2 / PD 2, on the post doubled after the raid, Grand Marshal Ossian Kade says "No troops are called out for it, because any offensive act against any person or any place needs the king's ink and the queen's wax both", and that no soldier would cross the lower ford, because that would be an offensive act, "yours and the queen's to sign together". Shown in use again at Chapter 008: on 1247.2.21 / PD 49 the public line stays what the Court has heard, "The pressure is a little higher, and no more.... No war has come. Nothing has tried the alliance yet, and it has stood through both roads", and the king and queen say nothing of their private suspicion to the Court.
+**Active Conflicts:** No conflict is declared. One hostile act is on record: on 1246.12.8 / PD -19 a company of about twenty Warriors in plain coats took a Bluecleft mine file on the lower road; three of the mine's people were killed on the road, and the mine's clerk and its guard commander lie badly hurt. The Court does not know whose company it was, and the post on that road is doubled.
+**Political Posture:** Non-expansionist by doctrine (Non-Aggression Default); defensive-plus-diplomatic; offensive action requires dual-signature ratification at the highest threshold (any offensive act against any person or any place needs the king's ink and the queen's wax both).
 **Who Holds Real Power (versus titled power):** OPEN-AREA
-**Standing Tensions (two lines):** Not yet established in the restarted prose.
+**Standing Tensions (two lines):** Not yet established.
 
 *[L — Updated at every military event, political crisis, or alliance shift]*
 
@@ -90,7 +90,7 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 12, 13 and 14) are at Level 3, which
 
 **Hostile Relationships:** None established.
 **Neutral Relationships:** Border Kingdoms of the Southern March — cordial but cautious; Ember Reach boundary kingdoms — policed frontier
-**Key Diplomatic Events:** Not yet established in the restarted prose.
+**Key Diplomatic Events:** Not yet established.
 
 *[L — Updated at every treaty event, alliance shift, or diplomatic crisis]*
 

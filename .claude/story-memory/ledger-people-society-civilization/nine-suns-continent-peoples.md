@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 21, 25, 31, 8, 3, 13, 30, 28 (Area 17)
 **Civilization Type:** Human Cultural Group — the peoples of the Nine Suns Continent taken as one civilization under Part 21 Area 20: several kingdoms bound by a shared calendar, overlapping treaties and shared cultural patterns, with no one government over all of them (the structural control of the whole is read as the sum of what its members administer and defend, P21-7). The Dragon-Human royal lineage of the Gale Kingdom is recorded in the Gale ledgers, not here.
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** 10.0
 
 ---

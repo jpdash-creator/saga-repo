@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 8, 13, 22, 23, 25, 28, 31
 **Faction Type:** Guild — craft/trade concord (weapons, armor, dual-purpose combat implements)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** 10.0
 
 ---

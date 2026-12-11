@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — River (a tributary of the Lyraen River, within the Azure Sky Kingdom)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-chosen name, `consulted` 2026-10-18 (map consultation)
 **First Area Appearance:** Not yet established — not yet named on the page
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** Made at the author's ruling of 2026-10-18 (map consultation), before any Area names or shows the river. Sections 1 to 3 carry only what the author ruled, in the author's words where words were given; every other field reads OPEN-AREA or not yet established. **Nothing is inferred.** The river is not named on the page.
@@ -94,7 +94,3 @@
 ## Collective Behavior Code (Part 39 Layer L19) (B/L)
 
 **Code Status:** Not yet registered
-
----
-
-**Changelog:** Created 2026-10-18 at the author's ruling (map consultation): the name the Azor and its course, from the author's words only; every other field reads not established or OPEN-AREA.

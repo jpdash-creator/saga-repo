@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Waterway (contained within Nine Suns Continent and Saha)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.1
 
 ---
@@ -46,7 +46,7 @@
 - Border Kingdoms of the Southern March — signatories; Lyraen basin presence
 
 **Contested Status:** The Lyraen River Compact governs the corridor; specific contested sections not yet established; customs towns are shared jurisdiction zones
-**Known Characters Present:** None established at story start *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area block 02, on 1247.5.8 / PD 130: the royal party of Gale crosses the bridge, King Aeries and Queen Aalia in the first carriage and Marshal Magnus Dalsen in the second, with the Windward Host's company in wagons behind; at the bridge's near end two clerks, one in a brown coat and one in a blue, sit at one table and write the king's name and the company's count; a boy sweeps the bridge with a twig broom; on the rise above the crossing a keeper and a clerk keep the relay post of Gullrock (`ledger-worlds-travel/gullrock.md`). The clerks at the table and the boy are unnamed and have no row; the keeper and the clerk of the post are two Tier D rows with no names, `ledger-character-side/_index.md`.)*
+**Known Characters Present:** None established at story start
 
 *[L — Updated at every significant river event, trade disruption, or territorial change]*
 
@@ -71,22 +71,16 @@
 
 `[ASKED]` The Azor is a tributary of the Lyraen (Author ruling, 2026-10-18 (map consultation); `azor-river.md`): it rises in the Windward Reach, runs south through Millbrook and Azorion, then east or south-east to join the Lyraen. The exact confluence is OPEN-AREA.
 
-### 5.2 — The Crossing on the Road Between the Two Capitals (Chapter 1.1.2.001; Ref: 1.1.2.001, Area block 02; 1247.5.8 / PD 130)
+### 5.2 — The Crossing on the Road Between the Two Capitals
 
-*The royal party of Gale crosses the Lyraen by the bridge on the second day of the road to Azorion, from the Gale side to the Azure Sky bank. Each picture below is the page's own, and nothing is added. Every item is an instance and not a custom.*
+**The approach and the post.** The road comes down from the foothills straight between fields of short grass, and the air smells of willow and wet stone. On the last rise above the river stands the hut of Gullrock (`ledger-worlds-travel/gullrock.md`), the place the *Hourline* is being built toward; at story start the wire has not reached it, and once it has (planned for Year 1247, Sorvelle) the poles of the *Hourline* stand beside the road; then the road drops to the water.
 
-**The approach and the post.** The road comes down from the foothills "straight between fields of short grass", and the air through the carriage window smells "of willow and wet stone"; Queen Aalia "knew the river was near before she saw it". On the last rise above the river stands the relay post of Gullrock (`ledger-worlds-travel/gullrock.md`), with the poles of the *Hourline* beside the road; then "The road dropped to the water."
+**The river.** The Lyraen is broad and brown and slow, with willows leaning over both banks, and a bridge of grey stone on low piers carries the road across it; the air off the river is cool.
 
-**The river.** "The Lyraen was broad and brown and slow, with willows leaning over both banks, and a bridge of grey stone on low piers carried the road across it." The river goes by under the bridge, and the air off it is cool on the face.
+**The shared customs table, at the near end (the Gale side).** Under a canvas awning two clerks sit at one table with one book between them, as the Accord between the kingdoms requires, one in a brown coat and one in a blue. A traveller's name and a company's count are written by both, each in his own hand, and nobody is asked to get down.
 
-**The shared customs table, at the near end (the end the party reaches first).** "At the near end, under a canvas awning, two clerks sat at one table with one book between them, as the Accord between the kingdoms required. One wore a brown coat and the other a blue." The first carriage slows at the table, the clerk in blue asks the king's name through the window, the king gives it, and both clerks write it; behind them the Marshal's carriage stops, Magnus Dalsen gives the count of the company, and both clerks write that too, "each in his own hand". "Nobody asked the king to get down." The clerk in brown lifts a hand, and the carriages go on. At the halt that evening the Marshal says "The clerks of both banks wrote the company's count in their book at the bridge" (`barley-halt.md`).
+**The far end (the Azure Sky bank).** A toll house with its door open and a rail on either side; past the bridge a pole stands at the roadside with two banners hanging from it, side by side, and beyond it the road runs straight between fields of barley (`barley-halt.md`).
 
-**The far end.** "A toll house with its door open, a rail on either side, the road beyond running straight between fields." A boy sweeps the bridge with a twig broom and stands against the rail until the carriages have passed; on the stone "the sound of the wheels changed". Past the bridge a pole stands at the roadside with two banners hanging from it, "side by side". Beyond it, on the Azure Sky bank, "the road ran through barley all afternoon" (`barley-halt.md`).
-
-**What the page does not show.** The bridge's name, length and age; the clerks' names and offices; the toll house's keeper and what is paid; what the two banners are; any boat or barge on the water; and the river's width in any figure.
+**Not established:** the bridge's name, length and age; the clerks' names and offices; the toll house's keeper and what is paid; what the two banners are; any boat or barge on the water; and the river's width in any figure.
 
 [Lore subsections still to be populated as prose evidence accumulates — trade route character, water-affinity cultivation presence, Compact governance history]
-
----
-
-**Changelog:** Updated 2026-11-03 at the Gate 2 of the whole-built Chapter 1.1.2.001 (Ref: 1.1.2.001; version v1.0 to v1.1): the header date and version moved; Section 3 (Known Characters Present) gained a dated note, Section 4 a row and Section 5 the new §5.2 (the crossing on the road between the two capitals, from the page only). No Baseline field was changed and no open item was set or closed.

@@ -5,7 +5,7 @@
 **Scale Code (Part 22):** Not yet established — to be defined in prose; expected at or above kingdom-scale given Civilization/Empire classification
 **FPT (Faction Power Tier):** Not yet formally established — baseline member power is Demigod Level 1; exact FPT ceiling to be established in prose
 **First Area Appearance:** Not yet established — Phase 2+ only (see Phase 1 Status below)
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** 10.0
 **Phase 1 Status (Part 30 Law P30-L8 — Locked Canon):** FORBIDDEN ENTITY — Phase 2+ only. Dragon Mountain may not be named, mentioned, depicted, referenced, or alluded to in any Phase 1 Area in any form. See Part 30 Law P30-L8.
 

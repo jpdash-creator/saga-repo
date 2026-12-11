@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** World — Tier 7
 **Part 13 Classification:** W-5 Rich World (dual-track, mixed affinity profile) — Cultivation-Heavy and Technology-Heavy zones coexist across continents
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---

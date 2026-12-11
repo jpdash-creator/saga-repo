@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 2 — Town (a farming town, Azure Sky Kingdom)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-authored, `consulted`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** Only what the prose established; every unestablished axis recorded as unestablished. **Nothing is inferred.**

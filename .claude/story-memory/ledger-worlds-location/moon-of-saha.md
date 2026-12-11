@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** World — Tier 7 (habitable moon classified as a World-tier body)
 **Part 13 Classification:** W-6 Vortex World (multiple affinity presences driven by Three Moon Sects; matches the Class 5–6 ambient estimate; Sacred Ground is a separate open question, see Sacred Ground Status)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---

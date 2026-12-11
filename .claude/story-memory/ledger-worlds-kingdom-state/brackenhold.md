@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 28 (Area 20), 30, 31, 37
 **State Type:** Kingdom
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.3
 
 > **Depth standard.** A proportional entry under Part 37 Threshold L-2. The author chose and confirmed the MAJOR name Brackenhold on 2026-10-08 (Part 28 Area 20.4). It is a kingdom of the Nine Suns Continent, its king is Osgar Brack, and it is aggressive and expansionist. See `ledger-character-villain/osgar-brack.md`. Other fields remain open except where separately established by the author.
@@ -14,13 +14,13 @@
 
 **Full Name:** Brackenhold
 **Common Name / Aliases:** None established.
-**State Type:** Kingdom (the text: "Brackenhold's king"; the villain ledger: a kingdom of the Nine Suns Continent, named by the author on 2026-10-08)
-**Governing Philosophy:** Not established. The author's word for the kingdom is "aggressive and expansionist" (carried in `ledger-character-villain/osgar-brack.md`, Section 1); the page shows no more of it than the king's wish for a first road and a mine (Section 3).
+**State Type:** Kingdom (a kingdom of the Nine Suns Continent, named by the author on 2026-10-08)
+**Governing Philosophy:** Not established. The author's word for the kingdom is "aggressive and expansionist" (carried in `ledger-character-villain/osgar-brack.md`, Section 1); nothing more of it is established than the king's wish for a first road and a mine (Section 3).
 **Founding Event:** Not established
 **Founder:** Not established
 **Founding Oath / Charter:** Not established
-**Current Rulers:** King Osgar Brack, who "had worn his crown three years" (the text). He is named and never shown, and his own record is `ledger-character-villain/osgar-brack.md`.
-**Territorial Extent:** North-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities (`[ASKED]` Author ruling, 2026-10-18 (map consultation); cross-ref: `ledger-worlds-location/lower-road.md` §5.3 and `ledger-worlds-location/azure-sky-kingdom.md` §5.1). The kingdom's extent beyond this is not established. **The Gale frontier (added 2026-10-19; the author's answer of 2026-10-18 as recorded in the retained Part 1, Chapter 5 Spec, Settled, relayed by the orchestrating command and not a map ruling):** the raid of 1247.1.9 / PD 9 falls at the foot of the Windward Range, on Gale's northern frontier with Brackenhold. The written Chapter 005 names no frontier, and no Gale person names Brackenhold, so this frontier is the author's answer and a plan fact and not a page fact (the page shows the Seam Road, Stirrup Ford and the Mule Stair; `ledger-worlds-location/seam-road.md`, `stirrup-ford.md`). It is recorded here and has not yet been reconciled with the placement above (north-west of Azure Sky, across the lower ford) or with the ruling of 2026-10-18 on the Range (one range running west to east along the north of both kingdoms, with the Aerie Plateau tucked under its eastern stretch, `windward-range.md` §5.1): how a border of Brackenhold with Gale at the foot of the Range sits on one map with those two, its length, and which side of it the Range lies are not established, and no line is drawn. the retained Part 1, Chapter 5 Spec owes the author a map ruling for it (its Open note).
+**Current Rulers:** King Osgar Brack, who has worn his crown three years; his own record is `ledger-character-villain/osgar-brack.md`.
+**Territorial Extent:** North-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities (`[ASKED]` Author ruling, 2026-10-18 (map consultation); cross-ref: `ledger-worlds-location/lower-road.md` §5.3 and `ledger-worlds-location/azure-sky-kingdom.md` §5.1). The kingdom's extent beyond this is not established. **The Gale frontier** (the author's answer of 2026-10-18 as recorded in the retained Part 1, Chapter 5 Spec, Settled; not a map ruling): that Spec's planned raid falls at the foot of the Windward Range, on Gale's northern frontier with Brackenhold, a plan fact (the Seam Road, Stirrup Ford and the Mule Stair; `ledger-worlds-location/seam-road.md`, `stirrup-ford.md`). It is recorded here and has not yet been reconciled with the placement above (north-west of Azure Sky, across the lower ford) or with the ruling of 2026-10-18 on the Range (one range running west to east along the north of both kingdoms, with the Aerie Plateau tucked under its eastern stretch, `windward-range.md` §5.1): how a border of Brackenhold with Gale at the foot of the Range sits on one map with those two, its length, and which side of it the Range lies are not established, and no line is drawn. The retained Part 1, Chapter 5 Spec owes the author a map ruling for it (its Open note).
 **Capital / Seat of Power:** Not established
 
 ---
@@ -43,13 +43,13 @@
 
 ## Section 3 — Military and Political Power (B/L)
 
-**Military Organization:** Not established. One formation of the kingdom is shown, the Redhaft Vanguard (`ledger-people-society-faction/redhaft-vanguard.md`, which holds its code and what the page shows of it); its place among the kingdom's forces is OPEN-AUTHOR. At Chapter 005 the same company is shown a second time, in the raid leader's own viewpoint, as twenty-four men with Hadric Stoll as one of its two squad leaders. The kingdom's manual stock is held in the Manual Ledger (`ledger-manuals/kingdoms/brackenhold.csv`), which owns every value of it; nothing of it is copied here.
-**Cultivation Force Tier:** Not established. The one company shown is of Warriors, line fighters at Warrior Level 3 to 5 with squad leaders and a raid leader above them (the formation's file holds the levels).
+**Military Organization:** Not established. One formation of the kingdom is on record, the Redhaft Vanguard (`ledger-people-society-faction/redhaft-vanguard.md`, which holds its code and its record); its place among the kingdom's forces is OPEN-AUTHOR. The company is twenty-four men, with Hadric Stoll as one of its two squad leaders. The kingdom's manual stock is held in the Manual Ledger (`ledger-manuals/kingdoms/brackenhold.csv`), which owns every value of it; nothing of it is copied here.
+**Cultivation Force Tier:** Not established. The one company on record is of Warriors, line fighters at Warrior Level 3 to 5 with squad leaders and a raid leader above them (the formation's file holds the levels).
 **Technology Force Tier:** Not established
 **Active Conflicts:** None declared.
-**Political Posture:** What the page gives, in the narration of the company's scene: "a king three years crowned wants a first road"; King Osgar Brack "wanted this one, and the mine at the top of it"; the company "had been told so when it was called together, in the king's own few words, and told one thing more: it must shed no soldier's blood, because a dead soldier would turn a raid into a war, and a war would name the company". The company went to its work "with nothing on it that named anything" . *(Chapter 005, adds one line of the king's wish and no more: in the raid leader's narration "Brackenhold's king had asked for this road in few words, and Rask carried the words exactly" (Area block 02), the road being the Seam Road of the ford; no word of the king's, no reason and no order beyond that is given.)* *(Author's ruling 2026-10-18: the Vanguard may kill soldiers and its code provision on this order is removed; the words above are the Chapter 003 page as written. See Section 8.)*
-**Who Holds Real Power (versus titled power):** Not established. The king's "own few words" reached the company; the page shows nothing between the crown and the company.
-**Standing Tensions (two lines):** None established beyond the two raids above.
+**Political Posture:** A king three years crowned wants a first road: King Osgar Brack wants the lower road, and the mine at the top of it; the company was told so, in the king's own few words, when it was called together. He has also asked for the Seam Road, in few words. The company goes to its work with nothing on it that names anything. *(Author's ruling 2026-10-18: the Vanguard may kill soldiers, and its code provision that it shed no soldier's blood is removed.)*
+**Who Holds Real Power (versus titled power):** Not established. The king's own few words reach the company; nothing else is established between the crown and the company.
+**Standing Tensions (two lines):** None established beyond the raid of 1246.12.8 / PD -19 on the lower road.
 
 *[L — Updated at every military event, political crisis, or alliance shift; Who Holds Real Power and Standing Tensions are Living fields, rewritten when either changes]*
 
@@ -91,8 +91,8 @@
 
 ## Section 7 — Notable Characters (B/L)
 
-**Ruling Characters:** King Osgar Brack — king; crowned three years before the raid; off the page (cross-ref: `ledger-character-villain/osgar-brack.md`). *Chapter 006:* a man (the Tier B villain "the man", `ledger-character-villain/the-man.md`) says, to the reader alone, that he is working on "the king of Brackenhold" and influencing him; the title only, with no method, reason or result.
-**Key NPCs:** None of the kingdom's own officers is shown. The people shown acting in its cause are of the Redhaft Vanguard: Wulfric Rask, raid leader of the whole Vanguard, a Tier B villain (cross-ref: `ledger-character-villain/wulfric-rask.md`), and Hadric Stoll, squad leader (cross-ref: `ledger-character-villain/_index.md`); see `ledger-people-society-faction/redhaft-vanguard.md`. At Chapter 005 Rask is shown in his own viewpoint (Area block 02) and Stoll is named as one of the company's two squad leaders; the other squad leader stays unnamed.
+**Ruling Characters:** King Osgar Brack — king; crowned three years before the raid (cross-ref: `ledger-character-villain/osgar-brack.md`). The man (a Tier B villain, `ledger-character-villain/the-man.md`) is working on the king of Brackenhold and influencing him; no method, reason or result is established.
+**Key NPCs:** None of the kingdom's own officers is established. The people acting in its cause are of the Redhaft Vanguard: Wulfric Rask, raid leader of the whole Vanguard, a Tier B villain by the author's ruling of 2026-10-18 (cross-ref: `ledger-character-villain/wulfric-rask.md`), and Hadric Stoll, squad leader (cross-ref: `ledger-character-villain/_index.md`); see `ledger-people-society-faction/redhaft-vanguard.md`. Stoll is one of the company's two squad leaders; the other is unnamed.
 
 *[L — Updated when characters arrive, depart, die, or change role]*
 
@@ -108,26 +108,9 @@
 ## Section 9 — Lore (Part 28 Area 17)
 
 **Schema:** Part 28 Area 17.2 — Kingdom/State tier
-**Depth Standard:** Proportionality Exception (Part 28 Area 17.3): populated to what the page and the author's words establish; every other axis reads not established.
+**Depth Standard:** Proportionality Exception (Part 28 Area 17.3): populated to what is established; every other axis reads not established.
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 **Knowledge of the planned raids:** The retained plan keeps the raiders' origin private. Neither the Azure Sky Court nor the Gale Court has learned it at story start. Varys and Valia's future suspicion, if shown, remains distinct from knowledge.
 
-
 **Open (flag, do not invent):** the kingdom's borders beyond its placement (ruled 2026-10-18: north-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities) and how the Gale frontier at the foot of the Windward Range (Section 1, the author's answer of 2026-10-18) joins it; its capital; its tier and class; its forces beyond the Redhaft Vanguard and how the Vanguard sits among them; its relations with any other kingdom; the king's age, tier and arc (`osgar-brack.md`).
-
----
-
-**Changelog:** Created 2026-10-17 at the Gate 2 of the whole-built Chapter 003: Threshold L-2, from the written text and the author's own words only; every field the page does not set reads not established.
-
-**Changelog:** Updated 2026-10-18 at the author's ruling (map consultation): Section 1 Territorial Extent, Section 8 and the Open line of Section 9, from the author's words only; the capital, the extent beyond the placement and the classification stay not established.
-
-**Changelog:** Updated 2026-10-18 on the author's ruling (Vanguard code): a note added to Section 3 (Political Posture) and a ruling row to Section 8 for the removal of the Redhaft Vanguard's code provision NO SOLDIER'S BLOOD; the Chapter 003 page record is unchanged.
-
-**Changelog:** Updated 2026-10-18 on the author's ruling (Wulfric Rask filed as a Tier B villain): Section 7 (Notable Characters), the Key NPCs cross-reference to Rask now points at `ledger-character-villain/wulfric-rask.md` and names him leader of the whole Vanguard and a Tier B villain. Nothing else changed.
-
-**Changelog:** Updated 2026-10-19 at the Gate 2 of the whole-built Chapter 005: the depth-standard note; Section 1 (Territorial Extent: the Gale frontier at the foot of the Windward Range, recorded as the author's answer of 2026-10-18 and a plan fact, not a page fact or a map ruling, with the reconciliation with the earlier placements left open); Section 3 (Military Organization, Active Conflicts, Political Posture: the second raid and one line of the king's wish); Section 4 (Hostile Relationships); Section 7 (Key NPCs); Section 8 (two rows); the Section 9 knowledge and Open lines; the header version moved to v1.1. The capital, the classification and everything else the page and the author's words do not give stay not established.
-
-**Changelog:** Updated 2026-10-20 at the Gate 2 of the whole-built Chapter 006: Section 7 (one line: the man's mention of the king), Section 8 (one row: the man's one line, and the far-ford file seen by Bison, neither identified), and the Section 9 knowledge paragraph (unchanged answer, restated for this Chapter); the header version moved to v1.2. The page names no kingdom for the far-ford file and ties the village to no kingdom; nothing the page and the author's words do not give is added.
-
-**Changelog:** Updated 2026-10-22 at the Gate 2 of the whole-built Chapter 008: the depth-standard note; Section 4 (Hostile Relationships: the position-only suspicion held in private, with no relationship established); Section 8 (one row); a new Section 9 knowledge paragraph for this Chapter; the header version moved to v1.3. Nothing the page and the author's words do not give is added.

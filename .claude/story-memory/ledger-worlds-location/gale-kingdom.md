@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Cultivation-Dominant Kingdom type (high cultivation focus, technology secondary; cultivation-dominant dual-track; CA and TA values are owned by aeries.md and aalia.md)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---
@@ -64,15 +64,15 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 - **Aeries** — King of Gale Kingdom; resident (cross-ref: aeries.md)
 - **Aalia** — Queen of Gale Kingdom; resident (cross-ref: aalia.md)
 - **Aegon** — Prince/son of Aeries and Aalia; his home is here, and for the school term he lodges in Azorion as a guest of the house, coming home for visits and holidays (cross-ref: aegon.md)
-- **Gunnar Stavik** — Commander of the Twinpost detachment of the Wing, a man of Gale who was born in Highgale; **Magnus Dalsen** — the Windward Host Marshal (cross-ref: ledger-character-side/_index.md, Tier B). Both are on the page at the Aerie Palace on 1247.3.28 / PD 87 (Chapter 009, Ref: 1.1.1.009, Area block 08).
+- **Gunnar Stavik** — Commander of the Twinpost detachment of the Wing, a man of Gale who was born in Highgale; **Magnus Dalsen** — the Windward Host Marshal (cross-ref: ledger-character-side/_index.md, Tier B).
 
 **Notable Sub-Locations within Gale Kingdom (B — partial):**
 - **Aerie Palace** — royal seat on the Aerie Plateau (cross-ref: aerie-palace.md)
-- **Highgale** — the Gale capital city, distinct from the palace, on the Aerie Plateau floor about 12 km east-south-east of the Aerie Palace (DIST-011, SKETCH); named by the author's ruling of 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); first on the page at Chapter 005, read from the palace terrace by eight named districts; ridden through at Chapter 009, Area block 07, where the road in from the south-west meets no wall and no gate (cross-ref: highgale.md)
-- **Whistledeep** — the mine up the mountain whose ore goes down the Seam Road to the Aerie Artificers' College; first on the page at Chapter 005 (cross-ref: whistledeep-mine.md)
-- **The Seam Road**, **Stirrup Ford** and **the Mule Stair** — the mine's road down the mountain, the ford on it where the caravan of 1247.1.9 / PD 9 was taken, and the stair at whose foot the Windward Host's Ridgewatch outpost stands; first on the page at Chapter 005 (cross-ref: seam-road.md and stirrup-ford.md). The page names no frontier; the Chapter Spec's plan puts the road on Gale's northern frontier with Brackenhold at the foot of the Windward Range (a plan fact, `ledger-worlds-kingdom-state/brackenhold.md` Section 1)
-- **Shalegate Pass** — a pass named once, with snow going off the slopes below it (cross-ref: windward-range.md §5.5)
-- **Windward Pass** — the named high pass on the Windward Range; located inside the combined patrol corridor under the Northern Accord; monitored by both Azure Sky and Gale perimeter stations; further geographic and narrative detail not yet established in prose, except that the combined post below the Twinpost markers is the ground of Chapter 009, Area blocks 01 to 04 (cross-ref: windward-pass.md, twinpost.md)
+- **Highgale** — the Gale capital city, distinct from the palace, on the Aerie Plateau floor about 12 km east-south-east of the Aerie Palace (DIST-011, SKETCH); named by the author's ruling of 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); read from the palace terrace by eight named districts; the road in from the south-west meets no wall and no gate (cross-ref: highgale.md)
+- **Whistledeep** — the mine up the mountain whose ore goes down the Seam Road to the Aerie Artificers' College (cross-ref: whistledeep-mine.md)
+- **The Seam Road**, **Stirrup Ford** and **the Mule Stair** — the mine's road down the mountain, the ford on it, and the stair at whose foot the Windward Host's Ridgewatch outpost stands (cross-ref: seam-road.md and stirrup-ford.md). The Chapter Spec's plan puts the road on Gale's northern frontier with Brackenhold at the foot of the Windward Range (a plan fact, `ledger-worlds-kingdom-state/brackenhold.md` Section 1)
+- **Shalegate Pass** — a pass whose lower slopes hold snow into early spring (cross-ref: windward-range.md §5.5)
+- **Windward Pass** — the named high pass on the Windward Range; located inside the combined patrol corridor under the Northern Accord; monitored by both Azure Sky and Gale perimeter stations; further geographic and narrative detail not yet established; the combined post below the Twinpost markers stands in it (cross-ref: windward-pass.md, twinpost.md)
 
 ---
 
@@ -112,7 +112,7 @@ The reigning sovereigns are **King Aeries** (Dragon-Human; tracked in aeries.md)
 
 The royal seat is the **Aerie Palace**, a highland fortress-monastery on the Aerie Plateau, built into and around a natural wind-carved stone formation. The palace has no walls in the ordinary sense — its defenses are altitude, wind-cultivation wards, and the sworn dragon-lineage cultivators who garrison it. Petitioners arriving at the palace must undergo the **Wind Crossing** — a ritual passage along an exposed stone causeway where the ambient wind is said to "measure the petitioner's intent." Refusal of a petitioner by the palace-wind is canonically rare and treated as an omen.
 
-The Gale capital city is **Highgale**, on the Aerie Plateau floor beneath the royal seat, about 12 km east-south-east of the Aerie Palace (DIST-011, SKETCH); the name is the author's (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), and the city is first on the page at Chapter 005, read from the palace terrace by its eight districts (cross-ref: highgale.md §5.3).
+The Gale capital city is **Highgale**, on the Aerie Plateau floor beneath the royal seat, about 12 km east-south-east of the Aerie Palace (DIST-011, SKETCH); the name is the author's (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), and from the palace terrace the city is read by its eight districts (cross-ref: highgale.md §5.3).
 
 ### 5.4 — Dominant Culture (Part 25 Cross-Reference)
 
@@ -134,7 +134,7 @@ The kingdom's technology tier is recorded in `ledger-worlds-kingdom-state/gale-k
 
 Signature canonical technologies:
 - **Aerie Flightcraft** — wind-coupled single-person gliders used by Gale messengers, scouts, and royal couriers; the technology is inseparable from wind-cultivation skill, and the craft are inert without a cultivator pilot.
-- **Storm-Kite Relays** — inscribed kite-chain communication network across the Aerie Plateau; wind-dependent and weather-limited. *(At Chapter 005, Ref: 1.1.1.005, the page calls the chain of relay masts the Kite Line, a named item; its northern masts fall silent under weather on the Range, it stops at the plateau's north edge in bad weather and it does not reach the mine road: `aerie-plateau.md` §5.4.)*
+- **Storm-Kite Relays** — inscribed kite-chain communication network across the Aerie Plateau; wind-dependent and weather-limited. The chain of relay masts is the Kite Line, a named item; its northern masts fall silent under weather on the Range, it stops at the plateau's north edge in bad weather and it does not reach the mine road (`aerie-plateau.md` §5.4).
 - **Wind-Sail Cutters** — Long Coast maritime craft built for storm-windward navigation, crewed by Long Coast Shipwrights' Order mariners.
 
 ### 5.7 — Ambient Energy Class (Part 13 Area 2.3)

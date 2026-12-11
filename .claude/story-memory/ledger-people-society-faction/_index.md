@@ -3,7 +3,7 @@
 **Ledger Domain:** People, Society — Faction State
 **Governed By:** Part 37 (Ledger Schema Law), Part 22 (Faction Law), Part 23 (Affiliation Law)
 **Template:** Part 37 Area 2.6 — Schema Template: Faction Ledger
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Index Version:** 10.0
 **Total Entries:** 12 (11 before `aster-house.md`, the author-directed faction file made on 2026-10-17)
 
@@ -32,15 +32,15 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | First needed (Part 30 Section) (B) | Entity File (L) | Status (L) | Last Updated (L) | FPT | CS% | TS% | Ledger Ver. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Azure Sky Kingdom (Ruling State) | Sovereign Kingdom — Dual-Track | Not yet established | Section 1 | azure-sky-kingdom-state.md | Active; see azure-sky-kingdom-state.md. | 2026-11-03 | FPT-5 (approximate; Area 21.1 formula not yet run) | 70% | 70% | 10.0 |
+| Azure Sky Kingdom (Ruling State) | Sovereign Kingdom — Dual-Track | Not yet established | Section 1 | azure-sky-kingdom-state.md | Active; see azure-sky-kingdom-state.md. | 2026-12-11 | FPT-5 (approximate; Area 21.1 formula not yet run) | 70% | 70% | 10.0 |
 | Azure Crafters' Concord | Guild — craft/trade concord (weapons, armor, dual-purpose combat implements) | Not yet established | Section 1 | azure-crafters-concord.md | Active — chartered counterparty of the crown, not an organ of it; see azure-crafters-concord.md §6.2 | 2026-09-29 | Not yet established | Not yet established | Not yet established | 10.0 |
-| The Nine Halls | Subordinate crown institution — Azure Sky cultivation training halls (**not** an independent faction) | Not yet established | Section 1 | nine-halls.md | Active; crown institution overseeing three cultivation academies. | 2026-10-21 | Not yet established | Not yet established | Not yet established | 10.0 |
-| Aster House | The Azure Sky healing house of Azorion, the kingdom's hospital — Part 22 category **OPEN-AUTHOR**; **author-directed file** (Part 37 Area 1.4, made before drafting; the kingdom hospital becomes it) | Not yet established | Section 1 (the Chapter that plants it; the house sits in Azorion, the capital) | aster-house.md | Active; the healing house of Azorion, led by Queen Valia. | 2026-11-03 | Not yet established | Not yet established | Not yet established | v1.0 |
-| The Azure Sky Military (military taxonomy) | Subordinate crown institution — the kingdom's standing military, **both orders under one unified command** (**not** an independent faction) | Not yet established | Section 1 | azure-sky-military.md | Active; both military orders serve under unified command. | 2026-11-03 | Not yet established | Not yet established | Not yet established | 10.0 |
-| Gale Kingdom (Ruling State) | Sovereign Kingdom — Cultivation-Dominant | Not yet established | Section 1 | gale-kingdom-state.md | Active; see gale-kingdom-state.md for the state and relational address. | 2026-11-03 | FPT-4 or FPT-5 (approximate; formula not yet run) | 75% | 45% | 10.0 |
-| The Gale Kingdom Military (military taxonomy) | MSF — **Kingdom Army** (Part 22 Area 5.2); armed forces of the ruling state, **not** an independent faction | Not yet established | Section 1 | gale-kingdom-military.md | Active; THE RECITAL stands for the Whistledeep escort; the Ridgewatch patrol takes none by author ruling. | 2026-11-03 | Not separately rated — the parent state's FPT is not inherited | Not separately established | Not separately established | 10.0 |
-| Northern Accord Expeditionary Wing | Combined bilateral military formation under a treaty instrument (Northern Accord / Windward Protocol) — **not** an organ of either sovereign alone | Not yet established | Section 1 | northern-accord-expeditionary-wing.md | Active; author-locked company scale and paired command. Duty appointments are planned; the posts are otherwise empty. | 2026-11-03 | Not yet established | Not yet established | Not yet established | 10.0 |
-| The Redhaft Vanguard | MSF — a formation of Brackenhold (Part 22 Area 5); military type and parent organ `OPEN-AUTHOR`; **author-directed file** (Part 37 Area 1.4, made before drafting) | Not yet established | Section 1 (the Chapter that plants it; the formation sits in Brackenhold, not in the capitals) | redhaft-vanguard.md | Active; author-directed file. See redhaft-vanguard.md for standing conduct and open values. | 2026-10-23 | Not yet established | Not yet established | Not yet established | 10.0 |
+| The Nine Halls | Subordinate crown institution — Azure Sky cultivation training halls (**not** an independent faction) | Not yet established | Section 1 | nine-halls.md | Active; crown institution overseeing three cultivation academies. | 2026-12-11 | Not yet established | Not yet established | Not yet established | 10.0 |
+| Aster House | The Azure Sky healing house of Azorion, the kingdom's hospital — Part 22 category **OPEN-AUTHOR**; **author-directed file** (Part 37 Area 1.4, made before drafting; the kingdom hospital becomes it) | Not yet established | Section 1 (the Chapter that plants it; the house sits in Azorion, the capital) | aster-house.md | Active; the healing house of Azorion, led by Queen Valia. | 2026-12-11 | Not yet established | Not yet established | Not yet established | v1.0 |
+| The Azure Sky Military (military taxonomy) | Subordinate crown institution — the kingdom's standing military, **both orders under one unified command** (**not** an independent faction) | Not yet established | Section 1 | azure-sky-military.md | Active; both military orders serve under unified command. | 2026-12-11 | Not yet established | Not yet established | Not yet established | 10.0 |
+| Gale Kingdom (Ruling State) | Sovereign Kingdom — Cultivation-Dominant | Not yet established | Section 1 | gale-kingdom-state.md | Active; see gale-kingdom-state.md for the state and relational address. | 2026-12-11 | FPT-4 or FPT-5 (approximate; formula not yet run) | 75% | 45% | 10.0 |
+| The Gale Kingdom Military (military taxonomy) | MSF — **Kingdom Army** (Part 22 Area 5.2); armed forces of the ruling state, **not** an independent faction | Not yet established | Section 1 | gale-kingdom-military.md | Active; THE RECITAL stands for the Whistledeep escort; the Ridgewatch patrol takes none by author ruling. | 2026-12-11 | Not separately rated — the parent state's FPT is not inherited | Not separately established | Not separately established | 10.0 |
+| Northern Accord Expeditionary Wing | Combined bilateral military formation under a treaty instrument (Northern Accord / Windward Protocol) — **not** an organ of either sovereign alone | Not yet established | Section 1 | northern-accord-expeditionary-wing.md | Active; author-locked company scale and paired command. Duty appointments are planned; the posts are otherwise empty. | 2026-12-11 | Not yet established | Not yet established | Not yet established | 10.0 |
+| The Redhaft Vanguard | MSF — a formation of Brackenhold (Part 22 Area 5); military type and parent organ `OPEN-AUTHOR`; **author-directed file** (Part 37 Area 1.4, made before drafting) | Not yet established | Section 1 (the Chapter that plants it; the formation sits in Brackenhold, not in the capitals) | redhaft-vanguard.md | Active; author-directed file. See redhaft-vanguard.md for standing conduct and open values. | 2026-12-11 | Not yet established | Not yet established | Not yet established | 10.0 |
 | Fallen Moon Sect | Cultivation Sect — Apex (Space Affinity) | Not yet established | Phase 2+ (P30-L8) | fallen-moon-sect.md | FORBIDDEN ENTITY, Phase 2+ only (Part 30 Law P30-L8, Locked Canon): never named in Phase 1 prose; Dominant — co-governs Moon of Saha | 2026-09-29 | not yet computed (Part 22 Area 21.1) | 95% | 10% | 10.0 |
 | Full Moon Sect | Cultivation Sect — Apex (Time Affinity) | Not yet established | Phase 2+ (P30-L8) | full-moon-sect.md | FORBIDDEN ENTITY, Phase 2+ only (Part 30 Law P30-L8, Locked Canon): never named in Phase 1 prose; Dominant — co-governs Moon of Saha | 2026-09-29 | not yet computed (Part 22 Area 21.1) | 95% | 10% | 10.0 |
 | Dark Moon Sect | Cultivation Sect — Apex (Darkness Affinity) | Not yet established | Phase 2+ (P30-L8) | dark-moon-sect.md | FORBIDDEN ENTITY, Phase 2+ only (Part 30 Law P30-L8, Locked Canon): never named in Phase 1 prose; Dominant — co-governs Moon of Saha | 2026-09-29 | not yet computed (Part 22 Area 21.1) | 95% | 10% | 10.0 |
@@ -81,15 +81,15 @@
 
 | File | Faction | Lore Status | Last Lore Update |
 |---|---|---|---|
-| azure-sky-kingdom-state.md | Azure Sky Kingdom (Ruling State) | POPULATED at **full Breadth-and-Depth**; section 7. | 2026-11-03 |
+| azure-sky-kingdom-state.md | Azure Sky Kingdom (Ruling State) | POPULATED at **full Breadth-and-Depth**; section 7. | 2026-12-11 |
 | azure-crafters-concord.md | Azure Crafters' Concord | POPULATED at **Proportionality Exception** depth — §6 | 2026-09-29 |
-| nine-halls.md | The Nine Halls | POPULATED at **Proportionality Exception** depth; section 6. | 2026-10-21 |
-| aster-house.md | Aster House | POPULATED at **Proportionality Exception** depth; section 6; author-directed file. | 2026-11-03 |
-| azure-sky-military.md | The Azure Sky Military (military taxonomy) | POPULATED at **Proportionality Exception** depth; section 6. | 2026-11-03 |
-| gale-kingdom-military.md | The Gale Kingdom Military (military taxonomy) | POPULATED at **full Breadth-and-Depth**; section 6. | 2026-11-03 |
-| gale-kingdom-state.md | Gale Kingdom (Ruling State) | POPULATED at **full Breadth-and-Depth**; section 7. | 2026-11-03 |
-| northern-accord-expeditionary-wing.md | Northern Accord Expeditionary Wing | POPULATED at **Proportionality Exception** depth; section 6. | 2026-11-03 |
-| redhaft-vanguard.md | The Redhaft Vanguard | POPULATED at **Proportionality Exception** depth; section 6. | 2026-10-23 |
+| nine-halls.md | The Nine Halls | POPULATED at **Proportionality Exception** depth; section 6. | 2026-12-11 |
+| aster-house.md | Aster House | POPULATED at **Proportionality Exception** depth; section 6; author-directed file. | 2026-12-11 |
+| azure-sky-military.md | The Azure Sky Military (military taxonomy) | POPULATED at **Proportionality Exception** depth; section 6. | 2026-12-11 |
+| gale-kingdom-military.md | The Gale Kingdom Military (military taxonomy) | POPULATED at **full Breadth-and-Depth**; section 6. | 2026-12-11 |
+| gale-kingdom-state.md | Gale Kingdom (Ruling State) | POPULATED at **full Breadth-and-Depth**; section 7. | 2026-12-11 |
+| northern-accord-expeditionary-wing.md | Northern Accord Expeditionary Wing | POPULATED at **Proportionality Exception** depth; section 6. | 2026-12-11 |
+| redhaft-vanguard.md | The Redhaft Vanguard | POPULATED at **Proportionality Exception** depth; section 6. | 2026-12-11 |
 | fallen-moon-sect.md | Fallen Moon Sect | PENDING — Phase 2+ only (P30-L8) | — |
 | full-moon-sect.md | Full Moon Sect | PENDING — Phase 2+ only (P30-L8) | — |
 | dark-moon-sect.md | Dark Moon Sect | PENDING — Phase 2+ only (P30-L8) | — |

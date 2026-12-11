@@ -1,5 +1,5 @@
 move_id,manual_id,seq,name,move_type,function,form,cost_class,unlock_realm,description,status,first_area
-PER-VRS-01-01,PER-VRS-01,01,Open Guard Reading Cut,Intermediate,Attack:Strike,INSTANT,LOW,Senior L1 Low,Holds the straight sword in open guard and answers the foe's first movement with one measured cut through the opening.,Active,Not yet established
+PER-VRS-01-01,PER-VRS-01,01,Lustrous Foible,Intermediate,Attack:Strike,INSTANT,LOW,Senior L1 Low,Holds the straight sword in open guard and answers the foe's first movement with one measured cut through the opening.,Active,Not yet established
 PER-VRS-01-02,PER-VRS-01,02,Argent Crossbar,Intermediate,Defense:Deflect,INSTANT,LOW,Senior L1 Low,Turns the blade across an incoming edge so the force slides off the flat and leaves the wielder balanced.,Active,Not yet established
 PER-VRS-01-03,PER-VRS-01,03,Silvered Glissade,Intermediate,Mobility:Step,INSTANT,LOW,Senior L1 Low,Waits until the foe has committed and then closes one pace inside the line of the blade.,Active,Not yet established
 PER-VRS-01-04,PER-VRS-01,04,Burnished Envelop,Intermediate,Control:Bind,CHANNELED,LOW,Senior L1 Low,Catches the foe's blade on the quillon and holds it there with steady pressure while the point stays free.,Active,Not yet established

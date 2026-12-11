@@ -6,7 +6,7 @@
 **AFF Spectrum Position (Part 23):** AFF-3 Strategic Partnership — mutual obligation, combined patrol, mutual aid; not a discretionary partnership
 **Status:** Active — in force at story start; all provisions operational
 **First Area Establishment:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** 10.0
 
 **Cross-References:**
@@ -121,7 +121,7 @@ The Windward Protocol is a named sub-instrument of the Northern Accord governing
 ## Section 8 — Lore (Part 28 Area 17)
 
 **Schema:** Part 28 Area 17.2 — Affiliation Agreement
-**Depth Standard:** Part 28 Area 17.3 — proportional: the agreement is structural background at story start, and this section holds only what a written page shows of it, as the prose shows it. Added at the Gate 2 of 2026-11-03 under Part 37 Area 3.3 ("an agreement file takes Section 8 when next touched").
+**Depth Standard:** Part 28 Area 17.3 — proportional: the agreement is structural background at story start (Part 37 Area 3.3, "an agreement file takes Section 8 when next touched").
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 

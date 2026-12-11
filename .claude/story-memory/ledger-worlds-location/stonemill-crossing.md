@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — Road Junction (Sapphire Basin, Azure Sky Kingdom)
 **Part 13 Classification:** Minor named waypoint on the Sapphire Road (Part 28 Area 20.4 MINOR entity — AI-named, autonomous)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.2
 
 ---
@@ -34,7 +34,7 @@
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Azure Sky Kingdom sovereign territory; not garrisoned, a civilian trade waypoint
-**Known Characters Present:** None resident; no scene established here. Wenna Tarr (carter) is a recorded character — cross-ref: ledger-character-side/_index.md, Tier C *(Gate 2 of 2026-10-23, Chapter 009, Ref: 1.1.1.009, Area block 05: a scene is now established. At first light on 1247.3.27 / PD 86 Wenna Tarr is at the trough, down on one knee at her off hind wheel, and Corin Vale and four of the detachment of the Wing come down to the Crossing from the north; the clerks of "the Crossing house" are spoken of, not seen.)* *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area block 03, the evening of 1247.5.9 / PD 131: the Crossing is named once, by the Marshal of the Windward Host at the Hammer-and-Hilt Gate: "The company has halted at Stonemill Crossing, and this platoon comes in with us." The Crossing is not on the page, and nobody is shown at it.)*
+**Known Characters Present:** None resident; no scene established here. Wenna Tarr (carter) is a recorded character — cross-ref: ledger-character-side/_index.md, Tier C. A Crossing house with clerks stands there; it is not described.
 
 ---
 
@@ -73,17 +73,7 @@
 
 **Registered deviations by member:** none registered at this place. Wenna Tarr's registered lines (Tier C, `ledger-character-side/_index.md`) are cited there and not re-registered here.
 
-**Page evidence (added 2026-10-23 at the Gate 2 of Chapter 009, Ref: 1.1.1.009, Area block 05; it adds no provision).** *THREE DEEP AT THE TROUGH:* "the trough, and the wagons three deep at it". *NO ONE LOOKS UP:* "the two lines passing along the road without a driver on either side lifting his eyes. Nobody on the Sapphire Road looked at anyone coming the other way." The place's conduct shows before the one person on the page who speaks (Wenna Tarr, at her wheel, whose eyes go to Corin Vale's stick and the strip of sleeve above his knee and past him to the four faces, and who asks about none of them), and no departure from it is shown. A returning file passes through intact: Corin Vale puts his four against the wall at the Gate beyond, not at the Crossing, and the Crossing disperses nothing.
-
 *The group-scene test (Rule 39.23.1.3): where three or more people stand together at the Crossing, the place's conduct shows before any person's departure from it.*
 
 *[L — updated when membership, leadership or circumstance changes the code.]*
-
----
-
-**Changelog:** Updated 2026-10-22 on the author's acceptance (Chapter Spec 1.1.1.009 section 5.0c R6 (c), relayed by the orchestrating command; Part 39 Rule 39.23.1.5; a ledger step made before Chapter 1.1.1.009 is drafted; no Chapter written; version v1.0 to v1.1): the Collective Behavior Code block added and registered (THREE DEEP AT THE TROUGH; NO ONE LOOKS UP; Code Status Registered 2026-10-22); Section 4 gained a row; the header date and version moved. No Baseline field of Sections 1 to 3 or 5 changed.
-
-**Changelog:** Updated 2026-10-23 at the Gate 2 of the whole-built Chapter 009: First Area Appearance set; the header date moved; Section 3 (Known Characters Present) gained a dated note of the scene; Section 4 gained the Chapter 009 row; the Collective Behavior Code gained a page-evidence note. No provision, tag, distance or Baseline field was changed, and no open item was set or closed. "The Crossing house", whose clerks are spoken of by Wenna Tarr, is named once and is not described (no ledger name is coined).
-
-**Changelog:** Updated 2026-11-03 at the Gate 2 of the whole-built Chapter 1.1.2.001 (Ref: 1.1.2.001; version v1.1 to v1.2): the header date and version moved; Section 3 gained a dated note and Section 4 a row (the Crossing is named once by the Marshal of the Windward Host and is not on the page). No provision, tag, distance or Baseline field was changed, and no open item was set or closed.
 

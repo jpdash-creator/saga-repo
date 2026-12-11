@@ -113,7 +113,7 @@ happens, but may never skip Gate 1, skip the Inter-Gate Confirmation, or skip Ga
   after the author's explicit confirmation. It replaces the retired `/export-chapter` (author ruling 2026-10-07).
   `/compile-phase`, `/compile-phase-md`, `/compile-novel` and `/compile-novel-md` only join the Chapter files it writes.
 - Any command whose frontmatter carries `disable-model-invocation: true` — currently
-  `hard-reset`, `reset-ledgers`, `reset-story`, `reset-chapter`, `reset-phase`, `rewind-to`,
+  `hard-reset`, `reset-ledgers`, `reset-story`, `clean-slate`, `reset-chapter`, `reset-phase`, `rewind-to`,
   `redraft-area`, `redraft-chapter`, `restore-archive` and `next-phase` (`/redraft-chapter` on a Chapter built whole archives it and runs `/create-chapter` again; `/rewind-to` on such a Chapter rewinds to the Chapter) — may be triggered only by an explicit
   human `/command` invocation; no agent may decide on its own initiative that a reset,
   rewind, redraft, restore or Phase advance is warranted. The frontmatter flag is the authority; this
@@ -171,6 +171,7 @@ Command C-1.
 | Command C-41 | `/part-spec` | [PART SPEC] |
 | Command C-42 | `/create-chapter` | [CREATE CHAPTER] |
 | Command C-43 | `/revise-chapter` | [REVISE CHAPTER] |
+| Command C-44 | `/clean-slate` | [CLEAN SLATE] |
 
 Commands C-5, C-11 and C-12 are vacant: no command file carries them. `/new-character`,
 `/character-behavior`, `/find`, `/timeline`, `/threads`, `/compile-novel-md` and `/restore-archive` have no command code.

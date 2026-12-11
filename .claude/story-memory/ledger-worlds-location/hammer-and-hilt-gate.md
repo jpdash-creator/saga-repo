@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — City Gate (Azorion, Azure Sky Kingdom)
 **Part 13 Classification:** Named capital gate; minor-to-moderate significance (Part 28 Area 20.4 MINOR entity — AI-named, autonomous; strong thematic register fit)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.2
 
 ---
@@ -26,7 +26,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Azorion's northern gate, on the Sapphire Road approach from Stonemill Crossing *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area blocks 03 and 04: the ground just inside the arch is the carts' yard of packed earth, with the muster stone in it; a long grey slab lies across the inner mouth of the arch, "worn hollow by wheels", and "marked where the Gate ended and the city began"; the Accord Hall stands inside the Gate, off the street, "long and low and built of grey stone" (`azorion.md`); and the street climbs from the yard toward the palace (`bellway.md`). The Marshal of the Windward Host says there that the company "has halted at Stonemill Crossing".)*
+**Distance from Key Reference Points (Part 14 CMS):** Azorion's northern gate, on the Sapphire Road approach from Stonemill Crossing. Just inside the arch lies the carts' yard of packed earth, with the muster stone in it; a long grey slab, worn hollow by wheels, lies across the inner mouth of the arch and marks where the Gate ends and the city begins; the Accord Hall stands inside the Gate, off the street, long and low and built of grey stone (`azorion.md`); and the street climbs from the yard toward the palace (`bellway.md`).
 **Flora and Fauna:** OPEN-AREA
 
 ---
@@ -34,7 +34,7 @@
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Azure Sky Kingdom — municipal/military gate administration
-**Known Characters Present:** Halric Mear (senior warden), Brya Tull (junior warden) — cross-ref: ledger-character-side/_index.md, Tier C. *(Gate 2 of 2026-10-23, Chapter 009, Ref: 1.1.1.009, Area block 05: both are on the page at the muster stone on the morning of 1247.3.27 / PD 86 with Corin Vale and four of the detachment of the Wing; Halric Mear is "a warden of the Gate", a Senior of the middle Levels, and Brya Tull a Senior of the lower Levels, at the other end of the stone.)* *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area blocks 03 and 04, the evening of 1247.5.9 / PD 131, in the last light: Halric Mear and Brya Tull are at the muster stone again, he behind it with the roll open on its flat top and she at the other end, never still; Queen Valia waits in front of the stone with a few of the household behind her and a tray of cups; the platoon of the Windward Host comes in with the Marshal, Magnus Dalsen, and is written in the roll, with Corin Vale of the Wing at the Accord Hall's nearer door; King Aeries and Queen Aalia come in last, in the royal carriage; a gateman stands at each of the two doors by the winding gear; and carters with their carts, among them a carter with a grey mule, wait on the road outside the arch.)*
+**Known Characters Present:** Halric Mear (senior warden; a Senior of the middle Levels), Brya Tull (junior warden; a Senior of the lower Levels) — cross-ref: ledger-character-side/_index.md, Tier C. A gateman stands at each of the two doors by the winding gear.
 
 ---
 
@@ -52,7 +52,11 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 **Depth Test:** A muster-processing scene at the Hammer-and-Hilt Gate can be written from this section plus azorion.md without recourse to improvisation.
 
-**Shown at Chapter 1.1.2.001 (Ref: 1.1.2.001), Area blocks 03 and 04, the evening of 1247.5.9 / PD 131 (first-use facts, instances and not customs).** *The evening shutting.* The Gate shuts on the paired evening bells. Through the last light its two great doors, black timber banded with iron, stand folded back against the walls, with a gateman at each by the winding gear. When the bells ring (the brass bell once, then the second bell, higher and thinner) the gatemen lean on the gear, the doors come in off the walls and meet, and the bar goes down with a knock. The last carts have to be through before the bells, and the light has come down to the second course of stones on the arch. *The yard and the slab.* Just inside the arch lies the carts' yard of packed earth, which smells of horses and hot axle grease; the Gate "was for carts and soldiers", in Queen Valia's words. The muster stone has a flat top that holds the open roll, a ledge for a lamp that a warden lights, "a low step along its foot", and behind it a bench and a jug (Brya Tull offers both). Across the inner mouth of the arch lies a long grey slab "worn hollow by wheels", which "marked where the Gate ended and the city began"; Valia reads that "A guest at another queen's gate stopped at the slab". *The roll.* The roll takes the platoon "each man by name, rank and formation" (Halric Mear); the Marshal is written first, at the head of a clean page headed with the day's date; and the roll "does not list kings and queens, and it never has". The wardens stand at the stone through the evening and are not relieved on the page.
+**The evening shutting.** The Gate shuts on the paired evening bells. Through the last light its two great doors, black timber banded with iron, stand folded back against the walls, with a gateman at each by the winding gear. When the bells ring (the brass bell once, then the second bell, higher and thinner) the gatemen lean on the gear, the doors come in off the walls and meet, and the bar goes down with a knock. The last carts have to be through before the bells.
+
+**The yard and the slab.** Just inside the arch lies the carts' yard of packed earth, which smells of horses and hot axle grease; the Gate is for carts and soldiers. The muster stone has a flat top that holds the open roll, a ledge for a lamp that a warden lights, a low step along its foot, and behind it a bench and a jug. Across the inner mouth of the arch lies a long grey slab worn hollow by wheels, which marks where the Gate ends and the city begins; a guest at another queen's gate stops at the slab.
+
+**The roll.** The roll takes a returning unit each man by name, rank and formation; a commander is written first, at the head of a clean page headed with the day's date; and the roll does not list kings and queens.
 
 ---
 
@@ -73,16 +77,6 @@
 
 **Registered deviations by member:** none registered at this place. The wardens' registered lines (Tier C, `ledger-character-side/_index.md`) are cited there and not re-registered here.
 
-**Page evidence (added 2026-10-23 at the Gate 2 of Chapter 009, Ref: 1.1.1.009, Area block 05; it adds no provision).** *BY NAME AT THE STONE:* at the muster stone Halric Mear takes the returning party "one at a time, each name first, then rank and formation", and writes them down; he says Corin Vale's name, rank and formation first of all, before anything else. *THE SECOND STROKE:* the Gate "stood shut" through the morning's wait, and "on that second stroke the Gate swung inward". The place's conduct shows before any person's departure from it, and no departure is shown. **Added 2026-11-03 at the Gate 2 of Chapter 1.1.2.001, Ref: 1.1.2.001, Area blocks 03 and 04; it adds no provision.** *BY NAME AT THE STONE:* the platoon of the Windward Host is processed at the muster stone "each man by name, rank and formation": Halric Mear writes "Magnus Dalsen, Marshal of the Windward Host" at the head of the page, takes the lieutenant first and then each name with its rank and its place, says each name back and hears "Here". *THE SECOND STROKE:* the code is the Gate's opening on the morning bells and is not engaged; the evening shutting on the paired evening bells is a first-use fact of the Gate (Section 5) and sets no provision. No departure from the place's conduct is shown.
-
 *The group-scene test (Rule 39.23.1.3): where three or more people stand together at the Gate, the place's conduct shows before any person's departure from it.*
 
 *[L — updated when membership, leadership or circumstance changes the code.]*
-
----
-
-**Changelog:** Updated 2026-10-22 on the author's acceptance (Chapter Spec 1.1.1.009 section 5.0c R6 (b), relayed by the orchestrating command; Part 39 Rule 39.23.1.5; a ledger step made before Chapter 1.1.1.009 is drafted; no Chapter written; version v1.0 to v1.1): the Collective Behavior Code block, an empty stub (Not yet registered), is replaced by the registered location-form block (BY NAME AT THE STONE; THE SECOND STROKE; Code Status Registered 2026-10-22); Section 4 gained a row; the header date and version moved. No Baseline field of Sections 1 to 3 or 5 changed.
-
-**Changelog:** Updated 2026-10-23 at the Gate 2 of the whole-built Chapter 009: First Area Appearance set; the header date moved; Section 3 (Known Characters Present) gained a dated note of the scene; Section 4 gained the Chapter 009 row; the Collective Behavior Code gained a page-evidence note. No provision, tag or Baseline field was changed, and no open item was set or closed.
-
-**Changelog:** Updated 2026-11-03 at the Gate 2 of the whole-built Chapter 1.1.2.001 (Ref: 1.1.2.001; version v1.1 to v1.2): the header date and version moved; Section 2 gained a dated note (the yard, the slab and the Accord Hall as the page places them), Section 3 a dated note of the evening, Section 4 a row, Section 5 a paragraph (the evening shutting, the yard and the slab, the roll) and the Collective Behavior Code a page-evidence note. No provision, tag or Baseline field was changed, and no open item was set or closed.

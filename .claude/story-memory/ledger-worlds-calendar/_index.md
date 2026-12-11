@@ -3,7 +3,7 @@
 **Ledger Domain:** World Systems — The Calendar and the Story Clock (the date of every Phase, Section, Novel-Part, Chapter and Area, in the Nine Suns calendar)
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 41 (Calendar Law)
 **Template:** Part 37 Area 3.11 — Schema Template: Calendar Ledger
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Index Version:** 10.0
 **Total Entries:** 0 (Phase rows: 0; Section rows: 0; Novel-Part rows: 0; Chapter rows: 0; Area-table rows: 0; the baseline tables below are not counted)
 

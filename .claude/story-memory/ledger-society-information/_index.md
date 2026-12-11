@@ -3,7 +3,7 @@
 **Ledger Domain:** Information and Secrecy State, and every named document and agreement.
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 24 (Information and Secrecy Law)
 **Template:** Part 37 Area 3.4 — Schema Template: Information Ledger
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Index Version:** 10.0
 **Total Entries:** 0
 

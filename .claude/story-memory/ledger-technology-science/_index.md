@@ -3,7 +3,7 @@
 **Ledger Domain:** Technology — Named Scientific Frameworks, Paradigm-Shift Events, and Knowledge Assets
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 10 (Technology Science Law)
 **Template:** Part 37 Area 3.7 — Schema Template: Technology-Science Ledger
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Index Version:** 10.0
 **Total Entries:** 0
 

@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** To be established — Olympus is described as the seat of the Empire of Gods; likely World-tier or higher given that it is a divine civilization home
 **Part 13 Classification:** To be established in prose — likely Sacred World (W-8 or W-9) or higher given its nature as the home of gods
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---

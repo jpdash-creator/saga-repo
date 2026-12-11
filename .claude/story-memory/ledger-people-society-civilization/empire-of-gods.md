@@ -4,7 +4,7 @@
 **CCT Tier (Part 21):** Not yet formally established — expected to be among the highest possible given divine-realm inhabitant base; formal classification to be established in prose
 **Civilization Type (Part 21 Area 6):** CS (Cultivation-Sovereign) — a civilization defined entirely by cultivation at divine scale; technology likely exists as a secondary layer but cultivation is the absolute primary paradigm; exact type to be confirmed in prose
 **First Area Appearance:** Not yet established — Phase 2+ only (see Phase 1 Status below)
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** 10.0
 **Phase 1 Status (Part 30 Law P30-L8 — Locked Canon):** FORBIDDEN ENTITY — Phase 2+ only. The Empire of Gods may not be named, mentioned, depicted, referenced, or alluded to in any Phase 1 Area in any form. This prohibition applies to all on-page scenes, background narration, character dialogue, interior monologue, and world-description. **SCOPE EXCEPTION (ledger-only):** Character ledger entries for Hercules (hercules.md) and Bison (bison.md) that reference the Empire of Gods as their cultural origin and pre-banishment background are ledger reference facts only — they do not constitute Phase 1 prose permission. Hercules and Bison may appear in Phase 1 prose; their Empire of Gods background may not be surfaced in Phase 1 prose in any form, except as Part 30 Law P30-L8 allows: the word Olympus, the Seal, the reasons for the banishment and their promise to clear their name may be spoken or thought when the story needs them; the Empire of Gods and every other name for the origin stay out of prose. See Part 30 Law P30-L8.
 

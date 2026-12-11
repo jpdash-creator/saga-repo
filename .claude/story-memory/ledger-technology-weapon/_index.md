@@ -3,7 +3,7 @@
 **Ledger Domain:** Technology — Weapons
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 33 (Technology Weapon Law), Part 8 (Technology Scale Law)
 **Template:** Part 37 Area 2.9 — Schema Template: Technology-Weapon Ledger
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Index Version:** 10.0
 **Total Entries:** 0 — no prose-activated Named Weapons yet; pre-prose named entities noted below
 
@@ -34,7 +34,7 @@
 
 **Named Entities Not Yet Written (pending activation in an Area — no standalone files yet):**
 - **Zenith** (oath-blades, plural) — Azure Sky Kingdom royal regalia held by Varys; declared as named oath-bound weapons in azure-sky-kingdom-state.md §7.8; "full lore pending weapon-ledger entry" per faction ledger; not yet established in prose; WS class, commission history, and Named-Move affinity not yet established; will receive a standalone file when activated in prose. *(Naming disambiguation: this is Varys's personal regalia name, unrelated to the kingdom's cultivation-side military order, "the Skysworn." See azure-sky-kingdom-state.md §7.4/§7.8.)* Zenith is a weapon, so its home is this ledger, and the faction ledger lists it once, as a weapon.
-- **Varys's sword** — distinct from or possibly identical to the Zenith oath-blades; first seen in prose in Area 01 (Area) as one plain, unnamed sword carried at his hip in a scabbard at his dawn hour, drawn for the forms and sheathed after (its type, grade, make and any relation to the Zenith oath-blades are not established, and the author settled that it stays plain and unnamed, Chapter Spec, Round 3); will receive a file when named in prose
+- **Varys's sword** — distinct from or possibly identical to the Zenith oath-blades; one plain, unnamed sword carried at his hip in a scabbard at his dawn hour, drawn for the forms and sheathed after (its type, grade, make and any relation to the Zenith oath-blades are not established, and the author settled that it stays plain and unnamed, Chapter Spec, Round 3); will receive a file when named in prose
 
 ---
 

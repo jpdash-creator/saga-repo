@@ -4,7 +4,7 @@
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 13 (Location Law), Part 22 (Faction Law), Part 31 (Synergy Law)
 **Template:** Part 37 Area 2.5 — Schema Template: Kingdom-State Ledger
 **Folder:** `ledger-worlds-kingdom-state/`
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Index Version:** 10.0
 **Total Entries:** 6 (plus one placeholder row with no file: the unnamed third kingdom)
 
@@ -35,9 +35,9 @@
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) |
 |---|---|---|---|---|---|
 | Azure Sky Kingdom | Kingdom — Balanced | Not yet established -- to be defined in prose | ledger-worlds-kingdom-state/azure-sky-kingdom.md | Active | 2026-09-29 |
-| Gale Kingdom | Kingdom — Cultivation-Dominant | Not yet established | ledger-worlds-kingdom-state/gale-kingdom.md | Active — first set on its own ground at Chapter 005; a Gale mine caravan was taken on its ground on 1247.1.9 / PD 9 (Section 3 of the file) | 2026-10-19 |
+| Gale Kingdom | Kingdom — Cultivation-Dominant | Not yet established | ledger-worlds-kingdom-state/gale-kingdom.md | Active | 2026-12-11 |
 | Saltmere | Kingdom | Not yet established -- to be defined in prose | ledger-worlds-kingdom-state/saltmere.md | Active | 2026-10-18 |
-| Ironshore | Kingdom | Not yet established | ledger-worlds-kingdom-state/ironshore.md | Active — named on the page for the first time, once, in King Varys's private suspicion, by position only: far to the south on the coast, on the eastern bank of the Lyraen delta (Sections 8 and 9 of the file) | 2026-10-22 |
-| Cindervast | Kingdom | Not yet established | ledger-worlds-kingdom-state/cindervast.md | Active — named on the page for the first time, once, in King Varys's private suspicion, by position only: west, on the volcanic coast, beyond the low ridge where the Boundary Towers stand (Sections 8 and 9 of the file) | 2026-10-22 |
-| Brackenhold | Kingdom | Not yet established | ledger-worlds-kingdom-state/brackenhold.md | Active — placed north-west of Azure Sky across the lower ford, bordering Azure Sky and the Ember Reach polities (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); capital not established; at Chapter 005 named a second time and its company shown a second time, and the author's answer places the Gale frontier at the foot of the Windward Range (Section 1 of the file; a plan fact, its map ruling owed); at Chapter 008 named for the first time in a scene, by King Varys to Queen Valia, in a position-only suspicion held in private, with Cindervast and Ironshore; no court is told, and the Court still does not know whose raiders they were (Sections 4, 8 and 9 of the file) | 2026-10-22 |
+| Ironshore | Kingdom | Not yet established | ledger-worlds-kingdom-state/ironshore.md | Active — far to the south on the coast, on the eastern bank of the Lyraen delta (Section 9 of the file) | 2026-12-11 |
+| Cindervast | Kingdom | Not yet established | ledger-worlds-kingdom-state/cindervast.md | Active — west, on the volcanic coast, beyond the low ridge where the Boundary Towers stand (Section 9 of the file) | 2026-12-11 |
+| Brackenhold | Kingdom | Not yet established | ledger-worlds-kingdom-state/brackenhold.md | Active — placed north-west of Azure Sky across the lower ford, bordering Azure Sky and the Ember Reach polities (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); capital not established; the author's answer places the Gale frontier at the foot of the Windward Range (Section 1 of the file; a plan fact, its map ruling owed); neither Court knows the raiders' origin at story start (Section 9 of the file) | 2026-12-11 |
 | OPEN-AUTHOR (the unnamed third kingdom; MAJOR entity placeholder) | Kingdom (Part 13 Km class not established) | Not yet established | none (no file; the name is the author's, OPEN-AUTHOR) | Planned placeholder — not Azure Sky, Gale or Brackenhold; its castle is `ledger-worlds-location/third-kingdom-castle.md`; placement OPEN-AUTHOR, not north of the Windward Range (author, 2026-10-19) | 2026-10-20 |

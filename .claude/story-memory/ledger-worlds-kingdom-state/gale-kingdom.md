@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 30, 31
 **State Type:** Kingdom — Cultivation-Dominant
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-11
 **Ledger Version:** v1.0
 
 ---
@@ -18,7 +18,7 @@
 **Founder:** Aerion the First-Winged — first sovereign; Dragon-Human lineage; wind affinity of a depth recorded as beyond individual comparison in court annals
 **Founding Oath / Charter:** The Gale Oath-Binding — a single oath: one element, one kingdom, one line of succession through those who could carry the wind; oath text transmitted orally rather than written; wind itself is the Compact's medium of record
 **Current Rulers:** King Aeries (primary wind-bearer; Dragon-Human tri-form; Ruler Level 2 Mid — cross-ref: aeries.md); Queen Aalia (storm-keeper; Dragon-Human tri-form; Ruler Level 1 Mid — cross-ref: aalia.md)
-**Territorial Extent:** Eastern edge of the Central Highlands; descending from the Aerie Plateau in the west to the Long Coast in the east. *(Added 2026-10-19: the Chapter Spec of Chapter 005 places the raid of 1247.1.9 / PD 9 at the foot of the Windward Range, on Gale's northern frontier with Brackenhold (Settled, the author's answer of 2026-10-18); that is a plan fact and not a page fact, and it is recorded as the author's answer at `ledger-worlds-kingdom-state/brackenhold.md` Section 1, which holds the open questions on how it joins the other placements. The page of Chapter 005 shows the mine's road, the Seam Road, and names no frontier.)*
+**Territorial Extent:** Eastern edge of the Central Highlands; descending from the Aerie Plateau in the west to the Long Coast in the east. *(The Chapter Spec of Chapter 005 places a planned raid at the foot of the Windward Range, on Gale's northern frontier with Brackenhold (Settled, the author's answer of 2026-10-18); a plan fact, recorded at `ledger-worlds-kingdom-state/brackenhold.md` Section 1, which holds the open questions on how it joins the other placements.)*
 **Capital / Seat of Power:** The Aerie Palace (royal seat) above the capital city on the plateau floor, **Highgale** (named by the author's ruling of 2026-10-18, `[ASKED]` Author ruling, 2026-10-18 (map consultation); cross-ref: ledger-worlds-location/highgale.md and ledger-worlds-location/aerie-palace.md Section 5.1). The palace has no walls; wind-cultivation wards define its perimeter and shelter
 
 ---
@@ -76,7 +76,7 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 11, 13 and 14) are at Level 2, which
 **Active Conflicts:** None declared.
 **Political Posture:** Honored Restraint — defensive posture with formal respect for Windward Range neighbors; offensive war requires public wind-sworn declaration at the Wind Crossing
 **Who Holds Real Power (versus titled power):** OPEN-AREA
-**Standing Tensions (two lines):** Not yet established in the restarted prose.
+**Standing Tensions (two lines):** Not yet established.
 
 *[L — Updated at every military event, political crisis, or alliance shift]*
 
@@ -89,9 +89,9 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 11, 13 and 14) are at Level 2, which
 - Lyraen River Compact — multi-party — trade and customs framework (cross-ref: `ledger-people-society-affiliation/lyraen-river-compact.md`)
 - Gale Oath-Binding — internal foundational instrument
 
-**Hostile Relationships:** None established as such. The company that took the Whistledeep caravan on 1247.1.9 / PD 9 is known to the Gale Court only as unknown men in plain coats; no Gale person names its band or its kingdom.
+**Hostile Relationships:** None established.
 **Neutral Relationships:** Long Coast maritime kingdoms; Lyraen-bordering southern kingdoms
-**Key Diplomatic Events:** Not yet established in the restarted prose.
+**Key Diplomatic Events:** Not yet established.
 
 *[L — Updated at every treaty event, alliance shift, or diplomatic crisis]*
 
@@ -127,7 +127,7 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 11, 13 and 14) are at Level 2, which
 - Queen Aalia — Queen; Dragon-Human tri-form; Ruler Level 1 Mid; 33 years old (cross-ref: aalia.md)
 - Prince Aegon — heir; Dragon-Human tri-form; 8 years old; Mortal Unawakened (cross-ref: aegon.md)
 
-**Key NPCs:** Stormwing Grand Captain (unnamed); Windward Host Marshal (**Magnus Dalsen**, Tier B, Ruler Level 1 Low, the first holder of the post, named by the author on 2026-10-22 and first on the page at Chapter 009, Area block 08, at the king's right hand; `ledger-character-side/magnus-dalsen.md`; written at the Gate 2 of 2026-10-23); Long Coast Warden (unnamed); Oath-Voices (lineage — unnamed). Named on the page at Chapter 009: Gunnar Stavik, Commander of the Twinpost detachment of the Northern Accord Expeditionary Wing (Captain of the Windward Host by the author's rank answer of 2026-10-22, his commission spoken for the duty; `ledger-character-side/gunnar-stavik.md`); the Court's steward, Ranulf Skeld, and the Stone Vigil's sentries Gudrun Nyland and Leif Bakke again; the Gale soldiers of the Wing whom the page names are in `ledger-people-society-faction/gale-kingdom-military.md` §6.13 and the Wing's casualty record. Named on the page at Chapter 005: the Court's steward, Ranulf Skeld; Dagmar Sund, Lieutenant of the Windward Host's Ridgewatch detachment; Sigrun Korth, a captain of the Windward Host, who dies on 1247.1.9 / PD 9 with the five of her escort; and the Stone Vigil's sentries Gudrun Nyland and Leif Bakke (cross-ref: `ledger-people-society-faction/gale-kingdom-military.md` Section 3 and `ledger-character-side/_index.md`)
+**Key NPCs:** Stormwing Grand Captain (unnamed); Windward Host Marshal (**Magnus Dalsen**, Tier B, Ruler Level 1 Low, the first holder of the post, named by the author on 2026-10-22, at the king's right hand; `ledger-character-side/magnus-dalsen.md`); Long Coast Warden (unnamed); Oath-Voices (lineage — unnamed). Also: Gunnar Stavik, Commander of the Twinpost detachment of the Northern Accord Expeditionary Wing (Captain of the Windward Host by the author's rank answer of 2026-10-22, his commission spoken for the duty planned in Chapter Spec 1.1.1.009; `ledger-character-side/gunnar-stavik.md`); the Court's steward, Ranulf Skeld; the Stone Vigil's sentries Gudrun Nyland and Leif Bakke; Dagmar Sund, Lieutenant of the Windward Host's Ridgewatch detachment; Sigrun Korth, a captain of the Windward Host; the Gale soldiers of the Wing are in `ledger-people-society-faction/gale-kingdom-military.md` §6.13 (cross-ref: `ledger-people-society-faction/gale-kingdom-military.md` Section 3 and `ledger-character-side/_index.md`)
 
 *[L — Updated when characters arrive, depart, die, or change role]*
 
