@@ -1,6 +1,6 @@
 # Eligibility Rules for Tier C and Tier D Characters (Part 42 Areas 11.5 and 11.6)
 
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Governed By:** Part 42 Rules 42.11.5.1 to 42.11.5.3, 42.11.6.1 to 42.11.6.4, Part 6 Area 7 (learning), Part 19 (Depth Spectrum).
 **Status:** `[DERIVED]` plain-language restatement. Part 42 stands on any difference.
 

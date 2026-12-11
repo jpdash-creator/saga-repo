@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World Continental, within Saha (World Tier 7); contains multiple kingdom-tier polities
 **Part 13 Classification:** Mixed character — cultivation-heavy and technology-heavy zones coexist across the continent; no single dominant class at the continental scale
-**First Area Appearance:** Area 01 — The Hour on the West Platform (Ref: 1.1.1.001.01)
-**Last Updated:** 2026-10-23
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---
@@ -64,9 +64,9 @@ Multiple kingdoms control territories across the Nine Suns Continent. No single 
 - Varya — Azure Sky Kingdom (cross-ref: varya.md)
 - Aeries — Gale Kingdom (cross-ref: aeries.md)
 - Aalia — Gale Kingdom (cross-ref: aalia.md)
-- Aegon — Gale Kingdom; for the school term he lodges in Azorion, in Azure Sky Kingdom, as a guest of the house (cross-ref: aegon.md) (Area 1.1.1.001.02)
-- Hercules — lost; border village between multiple kingdoms on the continent: Greenhollow Cross, on Azure Sky ground at the border of the Azure Sky Kingdom (cross-ref: hercules.md, greenhollow-cross.md); he is shown living and working there in Chapter 002 (Ref: 1.1.1.002)
-- Bison — lost; border village between multiple kingdoms on the continent: Greenhollow Cross, on Azure Sky ground at the border of the Azure Sky Kingdom (cross-ref: bison.md, greenhollow-cross.md); he is shown living and working there in Chapter 002 (Ref: 1.1.1.002)
+- Aegon — Gale Kingdom; for the school term he lodges in Azorion, in Azure Sky Kingdom, as a guest of the house (cross-ref: aegon.md)
+- Hercules — lost; border village between multiple kingdoms on the continent: Greenhollow Cross, on Azure Sky ground at the border of the Azure Sky Kingdom (cross-ref: hercules.md, greenhollow-cross.md); he is shown living and working there in Chapter 002
+- Bison — lost; border village between multiple kingdoms on the continent: Greenhollow Cross, on Azure Sky ground at the border of the Azure Sky Kingdom (cross-ref: bison.md, greenhollow-cross.md); he is shown living and working there in Chapter 002
 
 ---
 
@@ -74,13 +74,6 @@ Multiple kingdoms control territories across the Nine Suns Continent. No single 
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.001.01 — The Hour on the West Platform | The continent is met for the first time, once, by its common name: the Windward Range's edge at first light is the one hard line on "that whole bright side of the continent". The old wire's key is heard in use for the first time (Section 5.6, Telegraph row). | Parts 8, 13, 28 | Header (First Area Appearance); Section 5.6 (Telegraph row) |
-| 1.1.1.001.02 — What the Wire Brought Down | The old wire is met in use at its Azorion end: the palace's night wire clerk copies the night's notices to slips in pencil, a notice broken on the line is sent again by the next relay and mended from the repeat, and a notice from Gale reaches the wire by courier-flight to the corridor post (Section 5.6, Telegraph row). Prince Aegon's lodging in Azorion for the school term is noted in Section 3. | Parts 8, 28, 38 | Section 3; Section 4; Section 5.6 (Telegraph row) |
-| 1.1.1.002 — The Well at First Light | Hercules and Bison are shown on the continent for the first time, living and working at Greenhollow Cross, a border village on Azure Sky ground at the edge of Skyvein Forest, from 1247.1.1 / PD 1 to 1247.1.3 / PD 3 (Section 3, Known Characters Present; the facts live in `greenhollow-cross.md` and `skyvein-forest.md` and are not copied here). The continent is not named in the narration of the Chapter, and no continental fact is set. | Parts 13, 28, 41 | Section 3 (Hercules and Bison lines); Section 4 |
-| 1.1.1.003 — The Lone Banner | The continent is not named in the narration of the Chapter. The old wire is met in use a third time and can be tapped: a clamp read its notices at a relay hut by the lower ford, and the Court's new wire, the *Hourline*, is first used (Section 5.6, Telegraph row). Brackenhold is named as a kingdom whose king wanted the lower road and the mine at the top of it (Section 5.3; `ledger-worlds-kingdom-state/brackenhold.md`). The road, the mine and the Court's places live in `lower-road.md`, `bluecleft-mine.md`, `signet-court.md` and `azure-sky-kingdom.md` and are not copied here. | Parts 8, 13, 24, 28 | Section 4; Section 5.3; Section 5.6 (Telegraph row) |
-| Author ruling, 2026-10-18 (map consultation) | Brackenhold's placement is ruled: north-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities (`[ASKED]`). | Parts 13, 28 | Header; Sections 4 and 5.3 |
-| 1.1.1.005 — The House With No Walls | The continent is not named in the narration of the Chapter. The old wire is met a fourth time, by its absence in Gale: it stops at the corridor, and the letters of the Chapter come the rest of the way by glider (Section 5.6, Telegraph row). The Windward Host, the Seam Road, Stirrup Ford, the mine Whistledeep, the Aerie Palace, the Aerie Plateau and Highgale are first on the page; their facts live in `gale-kingdom.md`, `seam-road.md`, `stirrup-ford.md`, `whistledeep-mine.md`, `aerie-palace.md`, `aerie-plateau.md` and `highgale.md` and are not copied here. | Parts 8, 13, 28, 41 | Header; Section 4; Section 5.6 (Telegraph row) |
-| 1.1.1.009 — The Pass Holds (1247.3.24 / PD 83 to 1247.3.28 / PD 87; written at the Gate 2 of 2026-10-23) | The continent is not named in the narration of the Chapter. The wire is met a fifth time, cut and dead (Section 5.6, Telegraph row). The post below the Twinpost markers in the Windward Pass, Stonemill Crossing, the Hammer-and-Hilt Gate, the Bellway, the Signet Court, the Aerie Plateau's south-west road, Highgale and the Aerie Palace's Wind Crossing and open edge are on the page; their facts live in `windward-pass.md`, `twinpost.md`, `stonemill-crossing.md`, `hammer-and-hilt-gate.md`, `bellway.md`, `signet-court.md`, `aerie-plateau.md`, `highgale.md` and `aerie-palace.md` and are not copied here. | Parts 8, 13, 28, 41 | Header; Section 4; Section 5.6 (Telegraph row) |
 
 ---
 
@@ -129,7 +122,7 @@ The continent contains the following canonical political tiers at story start:
 
 - **Cindervast** — The Ember Reach's dominant polity. Fire-affinity cultivation and industrial thermal technology have grown into each other over generations until the boundary between a fire cultivator's furnace and an engineered forge is not always clear from the outside. (Ember Reach — pre-established canon; scene-of-origin to be reconfirmed)
 
-- **Brackenhold** — a kingdom of the continent, named by the author on 2026-10-08 (a MAJOR name) and first written in Chapter 003 (Ref: 1.1.1.003): its king, Osgar Brack, "had worn his crown three years", and "wanted" the lower road "and the mine at the top of it". Its placement is ruled (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): north-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities. Its tier and its class are not established (cross-ref: `ledger-worlds-kingdom-state/brackenhold.md`).
+- **Brackenhold** — a kingdom of the continent, named by the author on 2026-10-08 (a MAJOR name) and first written in Chapter 003: its king, Osgar Brack, "had worn his crown three years", and "wanted" the lower road "and the mine at the top of it". Its placement is ruled (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): north-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities. Its tier and its class are not established (cross-ref: `ledger-worlds-kingdom-state/brackenhold.md`).
 
 The continent recognizes no empire-tier polity at story start (the Empire of Gods civilizational frame is cosmic-scale, not continental).
 

@@ -6,7 +6,7 @@
 **Phase 1 Status (Part 30 Law P30-L8 — Locked Canon):** FORBIDDEN ENTITY — Phase 2+ only. The Full Moon Sect may not be named, mentioned, depicted, referenced, or alluded to in any Phase 1 Area in any form. See Part 30 Law P30-L8.
 **FPT (Faction Power Tier):** not yet computed (Part 22 Area 21.1 formula); CS-F SCL-8; not an Apex Faction in the Part 22 Area 19 sense. Local standing: one of the three strongest sects in the Sol Star System; operates at or near the Moon's local cap (Core Formation Level 3 High)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Ledger Version:** 10.0
 
 ---

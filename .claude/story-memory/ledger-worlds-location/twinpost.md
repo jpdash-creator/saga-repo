@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 22, 23, 25
 **Location Tier (Part 13 Area 2.1):** Sub-World — Corridor-Split Waypoint (at the boundary of Windward Pass/Windward Range and the Windward Reach)
 **Part 13 Classification:** Bilateral patrol-corridor marker; minor named location (Part 28 Area 20.4 MINOR entity — AI-named, autonomous)
-**First Area Appearance:** Chapter 009 — The Pass Holds (Ref: 1.1.1.009), Area block 01 *(the Twinpost is named on a page there, "the two grey markers of the Twinpost" on the lip above the post; the post below its markers is the Chapter's ground in Area blocks 01 to 04; set at the Gate 2 of 2026-10-23)*
-**Last Updated:** 2026-10-23
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.1
 
 ---
@@ -46,8 +46,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.009 — The Pass Holds (ledger step before drafting, 2026-10-22; no Chapter written) | **The location code of the post below the Twinpost is registered at the author's direction** *(the author's acceptance of 2026-10-22, third round, relayed by the orchestrating command; Chapter Spec 1.1.1.009 section 5.0c R6 (a))*: LASHINGS BEFORE DARK and LOW VOICES AT THE CHANGE, built only from `windward-pass.md` §5.2 and §5.3. The file held no block. Nothing of the post is yet on a page; the Gate 2 of Chapter 1.1.1.009 writes what the page shows. | Parts 37, 39 | Header (Last Updated, version); Section 4; the Collective Behavior Code; the Changelog |
-| 1.1.1.009 — The Pass Holds (1247.3.24 / PD 83, Area blocks 01 to 04; Gate 2 of 2026-10-23) | **The post below the Twinpost markers is on the page for the first time, and it is struck.** At the last hour of dusk the picked detachment of the Wing, thirty-six, sits at supper at the long table under the lean-to; the markers stand on the lip above the shelf "against the final green of the sky". The post is laid out as the page gives it in §5.1: the wire house at the east end, the glider shed at the west end where the ledge runs out over nothing, the yard of bare stone between them with the cookfire to one side and the table under its roof. The lamp of the wire house goes out, the wire parts down the road, the glider shed comes down on both gliders, and about fifty in plain coats come up out of the dusk at the yard's south edge; the fight runs from the lashings to the ledge, with the bank behind the lean-to as the line. Eighteen of the thirty-six die; nine of the raiders lie dead in the yard. Afterwards the embers are built up, the dead are counted and named at the table, Marta Kell trims the wick of the wire house lamp and lights it from a coal, and the six hurt who stay hold the post with Marta Kell and Ewan Mabry. | Parts 13, 22, 28, 39, 41 | Header; Sections 2, 3, 4 and 5 (§5.1); the Collective Behavior Code (page evidence); the Changelog |
 
 ---
 
@@ -104,5 +102,5 @@
 
 **Changelog:** Updated 2026-10-22 on the author's acceptance (Chapter Spec 1.1.1.009 section 5.0c R6 (a), relayed by the orchestrating command; Part 39 Rule 39.23.1.5; a ledger step made before Chapter 1.1.1.009 is drafted; no Chapter written; version v1.0 to v1.1): the Collective Behavior Code block added and registered (LASHINGS BEFORE DARK; LOW VOICES AT THE CHANGE; Code Status Registered 2026-10-22); Section 4 gained a row; the header date and version moved. No Baseline field of Sections 1 to 3 or 5 changed.
 
-**Changelog:** Updated 2026-10-23 at the Gate 2 of the whole-built Chapter 009 (Ref: 1.1.1.009): First Area Appearance set; the header date moved; Section 2 (Travel Time) and Section 3 (Known Characters Present) gained dated notes of what the page shows; Section 4 gained the Chapter 009 row; Section 5 gained §5.1 (the post below the Twinpost markers as the page shows it); the Collective Behavior Code gained a page-evidence note. No provision, tag, distance or Baseline field was changed, and no open item was set or closed.
+**Changelog:** Updated 2026-10-23 at the Gate 2 of the whole-built Chapter 009: First Area Appearance set; the header date moved; Section 2 (Travel Time) and Section 3 (Known Characters Present) gained dated notes of what the page shows; Section 4 gained the Chapter 009 row; Section 5 gained §5.1 (the post below the Twinpost markers as the page shows it); the Collective Behavior Code gained a page-evidence note. No provision, tag, distance or Baseline field was changed, and no open item was set or closed.
 

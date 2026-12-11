@@ -2,7 +2,7 @@
 
 **Ledger Domain:** Cultivation and Weapon Style: Manuals, the Named Moves they carry, the weapon types they teach, and who holds them
 **Governed By:** Part 42 (Manual and Weapon Style Law, `skills/manual-and-weapon-style-law/SKILL.md`), Part 6 (Move Taxonomy Law, Areas 2 to 7 and 9), Part 33 (Weapon Law), Part 37 (Ledger Schema Law), `guardrails/ledger/guardrail-ledger-update-law.md`, `guardrails/tools/guardrail-authorized-scripts-only.md` (script 5 reads this ledger)
-**Last Updated:** 2026-10-08 (Move-Naming Law recorded, ruling 13)
+**Last Updated:** 2026-12-07
 **Index Version:** 1.0 (design record; generation in progress)
 
 > **Purpose.** One database-style ledger of every manual and every manual-borne Named Move, queried by ID and not by searching text. The author's directive of 2026-10-05: manuals graded Basic to Mythic; every weapon type in the weapon list; Azorion and Gale stocks; personal manuals in a personal file per person; every hero and every Tier A and Tier B side character linked by ID; "instead of using AI for grepping too much we will use IDs, like a database query."

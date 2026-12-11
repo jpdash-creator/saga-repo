@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** World — Tier 7
 **Part 13 Classification:** W-4 Affinity World (Ice/Cold dominant) — Elemental World (Part 13 Area 15.1)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---

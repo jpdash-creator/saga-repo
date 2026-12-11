@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 30, 31
 **State Type:** Kingdom
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-10-18
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---
@@ -100,7 +100,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | The delta is ruled about 200 km east of Farrowharbor along the coast, and the Tide March coast and Saltmere to share one southern shoreline on the Southern Sea (`[ASKED]`). Which stretch of coast Saltmere holds against Saltmarsh and Farrowharbor stays OPEN-AREA. | Parts 13, 14, 28 | Header; Section 1 (Territorial Extent); Section 8 |
 
 ---
 

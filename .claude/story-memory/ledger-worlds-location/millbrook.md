@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 2 — Town (a river town, Azure Sky Kingdom)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-authored, `consulted`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-10-18
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** Populated to the full extent of what the prose established and no further; **every unestablished axis is recorded as unestablished rather than filled** (precedent: `nine-halls.md`, `azure-crafters-concord.md`). **Nothing here is inferred.**
@@ -40,7 +40,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | Millbrook's open item 1 ("which river") is resolved: the Azor, a river rising in the Windward Reach and running south through Millbrook and Azorion, then east or south-east to join the Lyraen (`[ASKED]`). Millbrook stands on the Azor, upstream of Azorion. | Parts 13, 28 | Header; Sections 2, 4 and 5.2 |
 
 ---
 

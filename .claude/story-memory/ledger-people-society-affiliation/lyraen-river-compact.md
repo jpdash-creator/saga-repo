@@ -6,7 +6,7 @@
 **AFF Spectrum Position (Part 23):** AFF-5 Cooperation Compact — multi-party trade and customs framework (multi-party, not preferential); not a mutual aid alliance; cooperative on shared resource management
 **Status:** Active — in force at story start
 **First Area Establishment:** Pre-prose canon (named in azure-sky-kingdom.md §5.9, gale-kingdom.md §5.9, nine-suns-continent.md §5.9, azure-sky-kingdom-state.md §7.5, and gale-kingdom-state.md §7.5); not yet directly introduced in an Area
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Ledger Version:** 10.0
 
 **Cross-References:**

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Continental Region (contained within Nine Suns Continent)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-10-18
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---
@@ -60,7 +60,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | How the Azure Sky southern coast meets the Southern March is ruled: one continuous southern shoreline from the Tide March east to Saltmere and the delta (`[ASKED]`). Where the coast begins and ends stays not established. | Parts 13, 28 | Header; Sections 3 and 4 |
 
 ---
 

@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Mountain Pass (within Windward Range)
-**First Area Appearance:** Chapter 009 — The Pass Holds (Ref: 1.1.1.009), Area block 08 *(named once, by Gunnar Stavik in his report to the Court: "fifty raiders struck the post below the Twinpost markers, in the Windward Pass"; the post and the road to the Rotation Camp are on the page in Area blocks 01 to 04; set at the Gate 2 of 2026-10-23)*
-**Last Updated:** 2026-10-23
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.1
 
 ---
@@ -57,8 +57,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | The open item "specific pass position within the range" is ruled: the Pass cuts the Windward Range's southern flank north-north-east of Azorion (`[ASKED]`). The distance stays SKETCH (DIST-002, DIST-003). | Parts 13, 14, 28 | Header; Sections 2 and 4 |
-| 1.1.1.009 — The Pass Holds (1247.3.24 / PD 83, Area blocks 01 to 04; 1247.3.28 / PD 87, Area block 08; Gate 2 of 2026-10-23) | **The Pass is named on a page for the first time, and the post below the Twinpost is struck.** At the supper hour on 1247.3.24 / PD 83 about fifty in plain coats strike the Wing's post below the Twinpost markers; eighteen of the thirty-six of the Wing there are dead by the end and nine of the raiders lie dead in the yard (`northern-accord-expeditionary-wing.md` §5; `redhaft-vanguard.md` §5; the post's works are in `twinpost.md`). Two runners, one of each kingdom, go up the Pass that night to the Rotation Camp to tell the other seventy-six of the Wing, and the Rotation Camp is named on the page for the first time. The Pass is named by Gunnar Stavik in his report at the Court on 1247.3.28 / PD 87: "fifty raiders struck the post below the Twinpost markers, in the Windward Pass". The road down to Azorion from the post is a foot road of gravel and switchbacks, three days on foot: Corin Vale's party comes down "two days of gravel and switchbacks" and the third day begins in the dark a half hour's walk north of Stonemill Crossing (`stonemill-crossing.md`). The ground north of the saddle is not described. | Parts 13, 14, 28, 41 | Header; Sections 2, 3, 4 and 5 (§5.2 dated note) |
 
 ---
 

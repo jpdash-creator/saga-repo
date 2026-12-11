@@ -5,8 +5,8 @@
 **Parties:** Azure Sky Kingdom (co-signatory of record: King Varys) | Gale Kingdom (co-signatory of record: King Aeries) | the Three Moon Sects (Fallen, Full, Dark) as a bloc of observers (observer status — contested protocol; **[P30-L8: Phase 1 Forbidden Entity — ledger reference only; the Moon Sects may not be activated in Phase 1 prose]**)
 **AFF Spectrum Position (Part 23):** AFF-3 Strategic Partnership — mutual obligation, combined patrol, mutual aid; not a discretionary partnership
 **Status:** Active — in force at story start; all provisions operational
-**First Area Establishment:** Chapter 001 — Azorion & Highgale (Ref: 1.1.2.001), Area block 02 (named once on the page, as "the Accord between the kingdoms", at the clerks' table of the Lyraen bridge; the page does not say Northern)
-**Last Updated:** 2026-11-03
+**First Area Establishment:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** 10.0
 
 **Cross-References:**
@@ -48,11 +48,11 @@
 
 1. **Combined Patrol of Windward Range Passes** — Azure Sky and Gale share patrol jurisdiction of the Windward Range passes under a combined corridor, held by **a single combined bilateral formation, the Northern Accord Expeditionary Wing, containing both Azure Sky and Gale soldiers serving together**, under **paired command — one Azure Sky officer and one Gale officer, neither outranking the other**; patrol-jurisdiction questions are governed by session protocol (see Provisions 5 and 6 below)
 
-   *(Author ruling `[ASKED]`, verbatim: **"A single Northern Accord Expeditionary Wing containing both Azure Sky and Gale soldiers, serving together."** **One formation appearing under one instrument, not two contributions.** The formation's own ledger, which governs, is `ledger-people-society-faction/northern-accord-expeditionary-wing.md`. **Both command posts are recorded there as named-but-not-yet-established, and no officer is named, invented or implied here.**)* *(Gate 2 of 2026-10-23, Chapter 009, Ref: 1.1.1.009: the sentence above is kept as it stood and reads with the author's ruling of 2026-10-22, by which, for the duty of the picked detachment at the post below the Twinpost, the Azure Sky post is held by Corin Vale and the Gale post by Gunnar Stavik, both posts otherwise empty; the formation's ledger of record records the holders, the current strength of 94 since 1247.3.24 / PD 83 and the casualty record. The Accord itself is not named on the page of Chapter 009 and none of its provisions is shown or invoked; the Wing's muster hall in Azorion bears its name on the page as "the Accord Hall".)*
+   *(Author ruling `[ASKED]`, verbatim: **"A single Northern Accord Expeditionary Wing containing both Azure Sky and Gale soldiers, serving together."** **One formation appearing under one instrument, not two contributions.** The formation's own ledger, which governs, is `ledger-people-society-faction/northern-accord-expeditionary-wing.md`. **Both command posts are recorded there as named-but-not-yet-established, and no officer is named, invented or implied here.**)*
 
 2. **Mutual Right of Asylum** — each kingdom is obligated to extend asylum to recognized nationals of the other in defined emergency circumstances; terms not yet established in prose beyond named existence
 
-3. **Customs-Sharing on the Lyraen** — a customs and tariff coordination clause for the Lyraen River crossing shared between the kingdoms; cross-ref: Lyraen River Compact (separate multi-party instrument) *(Gate 2 of 2026-11-03, Chapter 1.1.2.001, Ref: 1.1.2.001, Area block 02, on 1247.5.8 / PD 130: the Accord is named on the page for the first time, once, as "the Accord between the kingdoms", at the Lyraen bridge. At the bridge's near end, under a canvas awning, two clerks, one in a brown coat and one in a blue, sit at one table with one book between them "as the Accord between the kingdoms required"; they write the king's name and the count of the Windward Host's company, each in his own hand, and nobody asks the king to get down; a toll house stands with its door open at the far end. The ledger reads this as the provision above in use; the page does not use the word customs and names no clause, no fee and no officer of the Accord.)*
+3. **Customs-Sharing on the Lyraen** — a customs and tariff coordination clause for the Lyraen River crossing shared between the kingdoms; cross-ref: Lyraen River Compact (separate multi-party instrument)
 
 4. **Mutual Military Aid Against External Aggressors** — each kingdom is obligated to render military assistance to the other against external attack; triggers and thresholds not yet established in prose beyond named existence
 
@@ -115,7 +115,6 @@ The Windward Protocol is a named sub-instrument of the Northern Accord governing
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.2.001 — Azorion & Highgale (1247.5.8 / PD 130, Area block 02; Gate 2 of 2026-11-03) | **The Accord is named on the page for the first time, in use at the Lyraen bridge.** Two clerks, one in a brown coat and one in a blue, sit at one table under a canvas awning at the bridge's near end with one book between them "as the Accord between the kingdoms required", and both write the king's name and the count of the Windward Host's company, each in his own hand; nobody asks the king to get down; a toll house stands with its door open at the far end. The ledger reads this as Provision 3 (Customs-Sharing on the Lyraen) in use; the page does not say Northern, does not use the word customs and shows no other provision. | Parts 22, 23, 28 | Header (First Area Establishment, Last Updated); Section 3 (Provision 3); Sections 7 and 8; the Changelog |
 
 ---
 
@@ -125,10 +124,8 @@ The Windward Protocol is a named sub-instrument of the Northern Accord governing
 **Depth Standard:** Part 28 Area 17.3 — proportional: the agreement is structural background at story start, and this section holds only what a written page shows of it, as the prose shows it. Added at the Gate 2 of 2026-11-03 under Part 37 Area 3.3 ("an agreement file takes Section 8 when next touched").
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
-**Shown at Chapter 1.1.2.001 (Ref: 1.1.2.001), Area block 02, on 1247.5.8 / PD 130: the shared clerks' table at the Lyraen bridge (an instance, not a custom).** The page names the agreement once, as "the Accord between the kingdoms", and shows what it required at the bridge on the road between the two capitals: "At the near end, under a canvas awning, two clerks sat at one table with one book between them, as the Accord between the kingdoms required. One wore a brown coat and the other a blue." The clerk in blue asks the king's name through the window of the first carriage, and both clerks write it; the Marshal of the Windward Host gives the count of the company, and "both clerks wrote that too, each in his own hand"; "Nobody asked the king to get down"; the clerk in brown lifts a hand and the carriages go on. At the far end stand "a toll house with its door open, a rail on either side". That evening the Marshal says "The clerks of both banks wrote the company's count in their book at the bridge." The ledger reads the clerks' table as Section 3 Provision 3 (Customs-Sharing on the Lyraen) in use; the page does not use the word customs, and names no clause, fee, officer or kingdom of either clerk (`ledger-worlds-location/lyraen-river.md` §5.2 holds the crossing as a place). **Not established by the page:** which clerk serves which kingdom (the Marshal says "The clerks of both banks"), and what the toll house collects.
 
 ---
 
-**Changelog:** Updated 2026-11-03 at the Gate 2 of the whole-built Chapter 1.1.2.001 (Ref: 1.1.2.001): the header First Area Establishment was set (the agreement is named on the page once, as "the Accord between the kingdoms") and the header date moved; Section 3 Provision 3 gained a dated page-evidence note; Section 7 gained its first row; and Section 8 was added under Part 37 Area 3.3 and holds the clerks' table at the Lyraen bridge from the page only. No Baseline term, party or provision was changed, and no open item was set or closed.
 
 ---

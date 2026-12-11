@@ -2,11 +2,11 @@
 
 **Governing Canon Parts:** Parts 11, 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Region, site (a mine). A mine is not one of the sixteen tiers and is not a landform listed in Part 13 Area 2.6; the rule for a landform not listed records it as a Sub-World Region and names its kind in the Classification cell (the same reading as `bluecleft-mine.md`).
-**First Area Appearance:** Chapter 005 — The House With No Walls (Ref: 1.1.1.005)
-**Last Updated:** 2026-10-19
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
-> **Depth standard.** A proportional entry made at the Gate 2 of the whole-built Chapter 005 (Ref: 1.1.1.005) from the written text and nothing else. The mine itself is not shown: no shaft, building, yard or worker at work is described, and the Chapter sees it only through the caravan that carries its ore down the Seam Road and through the lieutenant's count of what became of that caravan. Every axis the page does not set reads not established, and nothing is inferred.
+> **Depth standard.** A proportional entry made at the Gate 2 of the whole-built Chapter 005 from the written text and nothing else. The mine itself is not shown: no shaft, building, yard or worker at work is described, and the Chapter sees it only through the caravan that carries its ore down the Seam Road and through the lieutenant's count of what became of that caravan. Every axis the page does not set reads not established, and nothing is inferred.
 
 ---
 
@@ -57,8 +57,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.005 — The House With No Walls (1247.1.9 / PD 9) | The mine is named for the first time, in the first scene of the Chapter: four wagons of "Whistledeep ore", low-grade Power Crystal in sacks, stand nose to tail behind the escort's captain on a shale ledge above Stirrup Ford, bound down the mountain for the Aerie Artificers' College, with a strongbox on the second wagon that holds the cargo list and the route papers, "the only paper on the road". The caravan is taken at the ford; the ore goes up the draw on the company's pack-mules and the strongbox's book and papers go with the company's squad leader. | Parts 11, 13, 28, 41 | Header; Sections 1 to 5 |
-| 1.1.1.005 — The House With No Walls (1247.1.14 / PD 14) | The mine is named a second time, in the lieutenant's count to the Court: "a mine caravan from Whistledeep was taken at Stirrup Ford on the Seam Road: four wagons of ore for the Artificers' College, with Captain Sigrun Korth riding the escort." | Parts 13, 28, 41 | Sections 3 and 4 |
 
 ---
 
@@ -83,7 +81,7 @@ The caravan of 1247.1.9 / PD 9 was four wagons with mules in harness, four carte
 3. How often a caravan goes down the Seam Road, and whether the route papers are copied anywhere.
 4. What the ore is, against Part 11.
 
-**Narrative summary (as of Chapter 005).** Whistledeep is the mine up the mountain from the Seam Road that sends low-grade Power Crystal, in sacks, down to the Aerie Artificers' College on the Aerie Plateau. Its caravan of four wagons, four carters and a clerk travels under a captain of the Windward Host and five of the Host. On 1247.1.9 / PD 9 the caravan was taken at Stirrup Ford, its ore and its papers carried off and all eleven of its people killed; the Ridgewatch patrol found the wagons standing in the ford on 1247.1.11 / PD 11, and the Court heard of it on 1247.1.14 / PD 14 (Ref: 1.1.1.005).
+**Narrative summary (as of Chapter 005).** Whistledeep is the mine up the mountain from the Seam Road that sends low-grade Power Crystal, in sacks, down to the Aerie Artificers' College on the Aerie Plateau. Its caravan of four wagons, four carters and a clerk travels under a captain of the Windward Host and five of the Host. On 1247.1.9 / PD 9 the caravan was taken at Stirrup Ford, its ore and its papers carried off and all eleven of its people killed; the Ridgewatch patrol found the wagons standing in the ford on 1247.1.11 / PD 11, and the Court heard of it on 1247.1.14 / PD 14.
 
 ---
 
@@ -93,4 +91,4 @@ The caravan of 1247.1.9 / PD 9 was four wagons with mules in harness, four carte
 
 ---
 
-**Changelog:** Created 2026-10-19 at the Gate 2 of the whole-built Chapter 005 (Ref: 1.1.1.005): the mine, from the written text only; every axis the page does not set reads not established.
+**Changelog:** Created 2026-10-19 at the Gate 2 of the whole-built Chapter 005: the mine, from the written text only; every axis the page does not set reads not established.

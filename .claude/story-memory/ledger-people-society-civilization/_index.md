@@ -3,7 +3,7 @@
 **Ledger Domain:** People, Society — Civilization State
 **Governed By:** Part 37 (Ledger Schema Law), Part 21 (Civilization Law), Part 25 (Culture and Social Law), Part 9 (Technology Growth Law)
 **Template:** Part 37 Area 2.7 — Schema Template: Civilization Ledger
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Index Version:** 10.0
 **Total Entries:** 4 (Empire of Gods; Dragon Mountain — Phase 2+ Forbidden Entity per Part 30 Law P30-L8, ledger-tracked but not narratively active in Phase 1; Minotaur — species entry per Part 16 Area 18; Nine Suns Continent peoples — the civilization Phase 1 is set in)
 

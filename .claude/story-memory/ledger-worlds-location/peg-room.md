@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Palace Workroom (a small room on the household side of the Azure Sky Palace, within the royal seat)
-**First Area Appearance:** Area 03 — The Palace Wakes Around Him (Ref: 1.1.1.001.03)
-**Last Updated:** 2026-11-03
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---
@@ -30,7 +30,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** On the household side of the Azure Sky Palace, past the kitchens and the cross-passage where Queen Valia's queue waits, beyond the next turn of the planked corridor, and before the empty rooms and the last door of the walk, in the order of the one walk shown (Area 1.1.1.001.03). No figure is given and none is invented.
+**Distance from Key Reference Points (Part 14 CMS):** On the household side of the Azure Sky Palace, past the kitchens and the cross-passage where Queen Valia's queue waits, beyond the next turn of the planked corridor, and before the empty rooms and the last door of the walk, in the order of the one walk shown. No figure is given and none is invented.
 **Travel Time from Key Points (Part 15):** Not yet established; no figure
 **Ambient Energy Class (Part 13 Area 2.3):** Inherits the palace baseline, Class 3–4 (cross-ref: azure-sky-palace.md §2); nothing separate is shown
 **Dominant Affinity Presence (Part 4):** Not yet separately established
@@ -57,8 +57,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.001.03 — The Palace Wakes Around Him | First use of the room, at first light on the first morning (1247.1.1 / PD 1). Princess Varya sits at the table under the high window, on a stool raised on a box, her back half turned to the door, working a small mechanism of metal and pale wood that lies in pieces across the table. The king crosses the doorway and she does not turn; his sense for qi meets nothing of her. Cold reaches her all at once and takes her whole attention; she slides down off the box, drags the long cloak from its peg with both arms, wraps herself in it, climbs back to the stool and goes on working. | Parts 13, 28, 39, 41 | Header; Sections 1 to 5 (file created) |
-| 1.1.2.001 — Azorion & Highgale (1247.5.10 / PD 132, the night; Area block 06; Gate 2 of 2026-11-03) | **The room is on the page a second time, seen from its door at night.** Varya passes the Peg Room's door "standing open on the dark" on her way to her stair: her table is in there "with the gear train in three pieces on it, and the stool on its box, and the long cloak on its peg, and the room smelled of oil and brass". Her hands "knew every part on that table, and they wanted them"; she stands in the doorway "until the smell of oil had settled in her clothes" and does not go in. | Parts 13, 28, 41 | Header; Sections 3 and 4; §5.2; the Changelog |
 
 ---
 
@@ -70,7 +68,7 @@
 
 ### 5.1 — Function and Jurisdiction
 
-The Peg Room is a small workroom on the household side of the Azure Sky Palace, set out for someone small and plainly Princess Varya's own. It is where she is found at her work at first light on the first morning (Area 1.1.1.001.03). Who arranged it, how long it has been hers, whether she may be there and who else knows of it or of what she does there are not established (OPEN-AREA). The palace block records court and class decorum as not established, and this file writes none.
+The Peg Room is a small workroom on the household side of the Azure Sky Palace, set out for someone small and plainly Princess Varya's own. It is where she is found at her work at first light on the first morning. Who arranged it, how long it has been hers, whether she may be there and who else knows of it or of what she does there are not established (OPEN-AREA). The palace block records court and class decorum as not established, and this file writes none.
 
 ### 5.2 — Distinctive Sensory Signature (axis 12)
 
@@ -86,7 +84,7 @@ None shown. Tools hang on the pegs and small parts of metal and pale wood lie in
 
 **Not established:** where the name comes from; what the tools are; what the mechanism on the table is for (the author keeps it unnamed, and no purpose is shown or named); whether the room has another door or another occupant; whether the cloak is hers alone; what lies beyond the household corridor from this room.
 
-**Narrative summary (as of Area 03).** The Peg Room is a closet-sized workroom on the household side of the palace, set out for someone small: pegs at a child's height along the outer wall, a long cloak on the one nearest the door, tools on the rest, and under the high window a table with a stool raised on a box. At first light on the first morning Princess Varya sits there with her back half turned to the door, her small hands working a mechanism of metal and pale wood that lies in pieces across the table. The king crosses the doorway and she does not turn; his sense for qi meets nothing of her, for she is eight and her first awakening is still ahead of her. When the cold reaches her she slides down off the box, wraps herself in the cloak and climbs back to her work (Area 1.1.1.001.03).
+**Narrative summary (as of Area 03).** The Peg Room is a closet-sized workroom on the household side of the palace, set out for someone small: pegs at a child's height along the outer wall, a long cloak on the one nearest the door, tools on the rest, and under the high window a table with a stool raised on a box. At first light on the first morning Princess Varya sits there with her back half turned to the door, her small hands working a mechanism of metal and pale wood that lies in pieces across the table. The king crosses the doorway and she does not turn; his sense for qi meets nothing of her, for she is eight and her first awakening is still ahead of her. When the cold reaches her she slides down off the box, wraps herself in the cloak and climbs back to her work.
 
 ---
 

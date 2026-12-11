@@ -2,11 +2,11 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Waypoint (a ford on the Seam Road). A ford is not one of the sixteen tiers; it is a Sub-World location inside the road it crosses, and the registry labels it a Sub-World Waypoint (the same reading as `lower-road.md` for the Lower Ford).
-**First Area Appearance:** Chapter 005 — The House With No Walls (Ref: 1.1.1.005)
-**Last Updated:** 2026-10-19
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
-> **Depth standard.** A proportional entry made at the Gate 2 of the whole-built Chapter 005 (Ref: 1.1.1.005) from the written text and nothing else. The ford is the scene of the Chapter's first two Area blocks and is described in them, and it is told again in the lieutenant's count in Area block 05. Every fact below is a fact of the page, given in the page's own plain words. Every axis the page does not set reads not established. No distance, bearing or journey time is set, and nothing is inferred; where the Chapter Spec's plan reads the place differently from the page, the plan's reading is named as the plan's.
+> **Depth standard.** A proportional entry made at the Gate 2 of the whole-built Chapter 005 from the written text and nothing else. The ford is the scene of the Chapter's first two Area blocks and is described in them, and it is told again in the lieutenant's count in Area block 05. Every fact below is a fact of the page, given in the page's own plain words. Every axis the page does not set reads not established. No distance, bearing or journey time is set, and nothing is inferred; where the Chapter Spec's plan reads the place differently from the page, the plan's reading is named as the plan's.
 
 ---
 
@@ -57,8 +57,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.005 — The House With No Walls (1247.1.9 / PD 9) | The ford is named for the first time, in the first sentence of the Chapter: Captain Sigrun Korth halts her file on the shale ledge above it, as she halts every file there, in a ground mist that fills the cutting and stands in the willows on the far bank. Her five come to her, the four wagons stand nose to tail behind her with their mules in harness, and she speaks her standing orders; then the wagons go down the cutting and over the gravel bar in one file, the lead wagon first with the stream to the guard's shins. The company waiting in the trees on the near bank, with its rear rank across the stream, lets its qi go and takes the lead guard in the mist; the captain sounds her horn once and the mist keeps the note. She holds the bar against the two squad leaders and the line until Wulfric Rask walks down the cutting alone and ends her with a hook behind the knee and one stroke of the edge. His Cast stroke across the bar then takes down the three who still stand at the strongbox wagon and peels the mist off the water. The escort and the five hands die. The company's pack-mules come down the draw, the sacks go onto their backs, the strongbox's book and papers go inside Hadric Stoll's coat, the company gathers its sacking and its fallen and goes up the draw over the shale on Rask's raised hand. The four wagons are left standing in the ford with the strongbox open and the stream going on past the dead. | Parts 13, 15, 28, 41 | Header; Sections 1 to 5 |
-| 1.1.1.005 — The House With No Walls (1247.1.11 / PD 11, reported on 1247.1.14 / PD 14) | The Ridgewatch patrol under Lieutenant Dagmar Sund, on its first ride up the Mule Stair and the Seam Road since the Windward Trail opened to horses, finds the four wagons standing in the ford with the sacks gone and the strongbox open and empty of its papers, the captain and her five on the gravel and in the water, and the four carters and the clerk under and beside the wagons. The lieutenant gives the Court the ground's reading (§5.2); the finding itself is reported and not shown. | Parts 13, 15, 28, 41 | Sections 3, 4 and 5 |
 
 ---
 
@@ -70,7 +68,7 @@
 
 ### 5.1 — The Ford and Its Parts (axis 12)
 
-Seen at first light on 1247.1.9 / PD 9 (Ref: 1.1.1.005), in a ground mist that hides the ford from the eye and not from a Warrior's sense. On the near side the Seam Road comes down a cutting to the water, with a ditch that runs out of the cutting at the edge of the mist; above the cutting a **shale ledge** is where the escort's captain halts every file, and the **draw** above the ford, "the dry gully that climbed the slope", runs up from it. The stream is crossed by a **gravel bar**, "the ridge of gravel the stream had piled across the ford", which "has crept east with the thaw", so that the wagons go straight along it; the water is shin-deep, and cold enough to be felt through boots. On the far bank stand willows on soft ground. On the near bank trees stand along the bank, and the company's long hafts were planted butt-down in the soft ground at the trees' edge. The air smells of cold stone and wet wool. No bird called before the raid; one bird of the far bank called twice after it. Stones on the bar in front of where the captain stood were dark all across where the raiders fell (Area block 06).
+Seen at first light on 1247.1.9 / PD 9, in a ground mist that hides the ford from the eye and not from a Warrior's sense. On the near side the Seam Road comes down a cutting to the water, with a ditch that runs out of the cutting at the edge of the mist; above the cutting a **shale ledge** is where the escort's captain halts every file, and the **draw** above the ford, "the dry gully that climbed the slope", runs up from it. The stream is crossed by a **gravel bar**, "the ridge of gravel the stream had piled across the ford", which "has crept east with the thaw", so that the wagons go straight along it; the water is shin-deep, and cold enough to be felt through boots. On the far bank stand willows on soft ground. On the near bank trees stand along the bank, and the company's long hafts were planted butt-down in the soft ground at the trees' edge. The air smells of cold stone and wet wool. No bird called before the raid; one bird of the far bank called twice after it. Stones on the bar in front of where the captain stood were dark all across where the raiders fell (Area block 06).
 
 ### 5.2 — The Ground, as the Lieutenant Read It (Area block 05)
 
@@ -91,7 +89,7 @@ Reported to the Court on 1247.1.14 / PD 14; the lieutenant gives it as a count a
 3. Who holds the ford (Section 3), and whether a frontier lies at or near it. The Chapter Spec's plan reading (Gale's northern frontier) is not a page fact.
 4. Whether the ford takes a Collective Behavior Code (below).
 
-**Narrative summary (as of Chapter 005).** Stirrup Ford is where the Seam Road drops through a cutting to a shin-deep stream crossed along a gravel bar, with a shale ledge above it where a captain of the Windward Host halts every file and a dry draw climbing the slope beside it. On a misty first-light morning, 1247.1.9 / PD 9, a company waiting in the trees took the Whistledeep caravan there, killed its escort and its hands, took the ore on pack-mules and the book and papers in a coat, and left the four wagons standing in the water. The Ridgewatch patrol found them on 1247.1.11 / PD 11 and the lieutenant read the ground to the Court on 1247.1.14 / PD 14: plain coats, long hafts, about two dozen, a mule-track lost on the shale, and no name (Ref: 1.1.1.005).
+**Narrative summary (as of Chapter 005).** Stirrup Ford is where the Seam Road drops through a cutting to a shin-deep stream crossed along a gravel bar, with a shale ledge above it where a captain of the Windward Host halts every file and a dry draw climbing the slope beside it. On a misty first-light morning, 1247.1.9 / PD 9, a company waiting in the trees took the Whistledeep caravan there, killed its escort and its hands, took the ore on pack-mules and the book and papers in a coat, and left the four wagons standing in the water. The Ridgewatch patrol found them on 1247.1.11 / PD 11 and the lieutenant read the ground to the Court on 1247.1.14 / PD 14: plain coats, long hafts, about two dozen, a mule-track lost on the shale, and no name.
 
 ---
 
@@ -101,4 +99,4 @@ Reported to the Court on 1247.1.14 / PD 14; the lieutenant gives it as a count a
 
 ---
 
-**Changelog:** Created 2026-10-19 at the Gate 2 of the whole-built Chapter 005 (Ref: 1.1.1.005): the ford, from the written text only; every axis the page does not set reads not established.
+**Changelog:** Created 2026-10-19 at the Gate 2 of the whole-built Chapter 005: the ford, from the written text only; every axis the page does not set reads not established.

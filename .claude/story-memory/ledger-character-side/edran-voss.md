@@ -4,7 +4,7 @@
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---

@@ -1,11 +1,11 @@
 # Chapter Spec — Chapter 001: The Capital Waking (Ref: 1.1.1.001)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** COMPLETED
+**Spec Status:** CONFIRMED
 **Spec Version:** v1.1 | **Confirmed:** 2026-10-05 via [CONFIRM SPEC] (v1.0 confirmed 2026-10-05)
-**Last Updated:** 2026-10-17 | **Last Sync:** 2026-10-17 (the Gate 2 of the retrofit of Areas 01 to 04, Ref: 1.1.1.001, a correction of record)
+**Last Updated:** 2026-12-07 (reset-story rollback) | **Last Sync:** none for the current run (prior sync retained in rollback history)
 **Light Continuity Audit:** first run 2026-10-05 found blocking findings B1 and B2 and further findings I1 to I15; the fixable findings are fixed in the text, and B1 and I6 are deferred by the author to the Area writing; the revision was not re-run, on the author's instruction; revision for Part 42 (Manual Ledger) on 2026-10-05, a substantial amendment; no separate re-audit run on the author's instruction; Gate 1 Checks #17 and #18 verify it at Area 01
-**Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section), 2026-10-05. Ledger entries the Chapter leans on, by name only: the eight hero files (`varys`, `valia`, `varya`, `aeries`, `aalia`, `aegon`, `hercules`, `bison`); the side-character file `doran-fell` and the side-character index; the place files `azorion`, `azure-sky-palace` and `nine-suns-continent`; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves`; the Manual Ledger `ledger-manuals` (Part 42, skill `manual-and-weapon-style-law`; the kit rows of Varys, `PER-VRS-01`, `MAN-SIG-STS-004`, `MAN-SIG-JIA-004`, `MAN-SIG-SAB-004` and `MAN-SIG-FAL-004`, and the move row `PER-VRS-01-01`, read 2026-10-05); the distance ledger; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
+**Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section; calendar 1247.1.1 / PD 1), 2026-12-07. Ledger entries the Chapter leans on, by name only: the eight hero files (`varys`, `valia`, `varya`, `aeries`, `aalia`, `aegon`, `hercules`, `bison`); the side-character file `doran-fell` and the side-character index; the place files `azorion`, `azure-sky-palace` and `nine-suns-continent`; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves`; the Manual Ledger `ledger-manuals` (Part 42, skill `manual-and-weapon-style-law`; the kit rows of Varys, `PER-VRS-01`, `MAN-SIG-STS-004`, `MAN-SIG-JIA-004`, `MAN-SIG-SAB-004` and `MAN-SIG-FAL-004`, and the move row `PER-VRS-01-01`, read 2026-10-05); the distance ledger; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
 
 ---
 
@@ -117,7 +117,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants his hour kept whole, and under that want there is something he reaches for in the dark that the day never lets him have, which he does not name. The day pressing at the hour's edge, and the stillness he holds against the hunger, stand in the way. The stake is the one unclaimed time of his day and a cost he has never voiced. Planned turn: he leaves the platform before the light finds him. Planned outcome: win at a cost.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.001.01)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area opens the Chapter and the novel, is the first on-page appearance of a major character and is the first full rendering of the world (the Part 2 anchor-type defaults)
@@ -169,12 +169,12 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L02-DEFORM-99` (Signature), with `B39-L02-RANGE-01` (dimension) | anchor 1: the sweep, read as distance, timing, commitment and who can withdraw, at long focus | first Area of the story | 1.1.1.001.01 |
-| Varys | `B39-L01-STILL-99` (Signature), with `B39-L03-MASK-99` (dimension) | anchor 2: the man on the platform, still, a stillness worn like a sheathed blade; the one physical tell that carries the live question is drawn from appetite presenting as stillness, and no new habit is invented | first Area of the story | 1.1.1.001.01 |
-| Varys | `B39-L07-SELF-03` (dimension) | anchor 3: on the platform, in the hour, the interior goes wordless | first Area of the story | 1.1.1.001.01 |
-| Varys | `B39-L07-MODE-99` (Signature, immutable) | anchor 3: ***Open Guard Reading Cut*** shown once, the cut felt as already begun | first Area of the story | 1.1.1.001.01 |
-| Varys | `B39-L24-SESSION-99` (Signature, immutable) | anchor 4: the hour kept whole and ended before first light finds him on the platform | first Area of the story | 1.1.1.001.01 |
-| Varys | `B39-L01-GAIT-01` (dimension) | anchor 4: on the stair, his weight goes down onto each step as it had onto the last, steady and unbroken | first Area in which it fires | 1.1.1.001.01 |
+| Varys | `B39-L02-DEFORM-99` (Signature), with `B39-L02-RANGE-01` (dimension) | anchor 1: the sweep, read as distance, timing, commitment and who can withdraw, at long focus | first Area of the story | — |
+| Varys | `B39-L01-STILL-99` (Signature), with `B39-L03-MASK-99` (dimension) | anchor 2: the man on the platform, still, a stillness worn like a sheathed blade; the one physical tell that carries the live question is drawn from appetite presenting as stillness, and no new habit is invented | first Area of the story | — |
+| Varys | `B39-L07-SELF-03` (dimension) | anchor 3: on the platform, in the hour, the interior goes wordless | first Area of the story | — |
+| Varys | `B39-L07-MODE-99` (Signature, immutable) | anchor 3: ***Open Guard Reading Cut*** shown once, the cut felt as already begun | first Area of the story | — |
+| Varys | `B39-L24-SESSION-99` (Signature, immutable) | anchor 4: the hour kept whole and ended before first light finds him on the platform | first Area of the story | — |
+| Varys | `B39-L01-GAIT-01` (dimension) | anchor 4: on the stair, his weight goes down onto each step as it had onto the last, steady and unbroken | first Area in which it fires | — |
 
 **Waiting beats planned (L29):** none; Varys is the only person present and is acting throughout
 **Contradiction or cost rendered:** Varys — Contradiction Pair 2 (the stillness against the hunger) is planted at survivable scale as the one physical tell on the platform (anchor 2). Pair 1 (the hour against the crown) is not rendered and not resolved; its collision is deliberately unwritten.
@@ -191,7 +191,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants the night's business taken in cleanly and kept short, so that the day begins at the edge of the hour. The wire's garble, and the weight that a friend's few words carry, stand in the way. The stake is a clerk's night of work, the small trust that the wire is sound, and a trace of the alliance in what the notice says and does not say. Planned turn: Aeries's word lands and a guest of the house is named in it. Planned outcome: win.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.001.02)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is an information beat with dialogue and one technology step (the Part 2 anchor-type defaults)
@@ -243,14 +243,14 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 1: absolutely still and fully oriented while the clerk reports | first Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L01-GAZE-02` (dimension), with `B39-L24-TECH-04` (dimension) | anchor 2: he watches the clerk's hands as the snag is put right and reads the repeat as something he can explain | first Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L03-LATENCY-02` (dimension) | anchor 3: a held beat before any response, after reading Aeries's word | first Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L03-JOY-10` (dimension) | anchor 3: pleasure shows only as the absence of a habitual tension, the shoulders loosening a degree no one is meant to see | first Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L15-RECV-01` (dimension) | anchor 4: silent and motionless until the report is finished, then one question | first Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L02-DEFORM-99` (Signature) | anchor 1: the clerk read as distance and weight, at an easy reach and far enough off to be read whole | second Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L01-STILL-99` (Signature) | anchor 1: he stops on the last step and stands through the report, closing his hand on the sheaf only when it is held out | second Area in which it fires | 1.1.1.001.02 |
-| Varys | `B39-L01-GAIT-01` (dimension) | anchor 4: he crosses the courtyard at the stride of the stair, his weight level and unbroken | second Area in which it fires | 1.1.1.001.02 |
+| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 1: absolutely still and fully oriented while the clerk reports | first Area in which it fires | — |
+| Varys | `B39-L01-GAZE-02` (dimension), with `B39-L24-TECH-04` (dimension) | anchor 2: he watches the clerk's hands as the snag is put right and reads the repeat as something he can explain | first Area in which it fires | — |
+| Varys | `B39-L03-LATENCY-02` (dimension) | anchor 3: a held beat before any response, after reading Aeries's word | first Area in which it fires | — |
+| Varys | `B39-L03-JOY-10` (dimension) | anchor 3: pleasure shows only as the absence of a habitual tension, the shoulders loosening a degree no one is meant to see | first Area in which it fires | — |
+| Varys | `B39-L15-RECV-01` (dimension) | anchor 4: silent and motionless until the report is finished, then one question | first Area in which it fires | — |
+| Varys | `B39-L02-DEFORM-99` (Signature) | anchor 1: the clerk read as distance and weight, at an easy reach and far enough off to be read whole | second Area in which it fires | — |
+| Varys | `B39-L01-STILL-99` (Signature) | anchor 1: he stops on the last step and stands through the report, closing his hand on the sheaf only when it is held out | second Area in which it fires | — |
+| Varys | `B39-L01-GAIT-01` (dimension) | anchor 4: he crosses the courtyard at the stride of the stair, his weight level and unbroken | second Area in which it fires | — |
 
 **Waiting beats planned (L29):** Ivo Lathram — Tier D, none owed; Varys — none owed (he stands)
 **Contradiction or cost rendered:** none in this Area
@@ -267,7 +267,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants to cross into the kingdom's half of the day without carrying the hour into it. The household coming up around him, and the hunger's habit of showing in a reach, stand in the way. The stake is the hour's privacy and the household's unreadiness for what it would read. Planned turn: one reach begun at the swordsman's speed and checked to the king's. Planned outcome: win at a cost.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.001.03)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the palace's first full rendering and the first on-page glimpse of two major characters (the Part 2 anchor-type defaults for world establishment and first appearances)
@@ -319,17 +319,17 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L01-GAIT-01` (dimension) | anchor 1: one speed only, never seen to hurry | first Area in which it fires | 1.1.1.001.03 |
-| Varys | `B39-L21-KNOWN-01` (dimension) | anchor 1: a worker halts in a doorway with a tray as he passes, and he acknowledges it fully and stops with them, whatever he was doing | first Area in which it fires | 1.1.1.001.03 |
-| Valia | `B39-L13-MASK-99` (Signature, immutable) | anchor 2: the warm hearth, the kingdom's most open face, seen as she crosses; with `B39-L23-SLEEP-99` (dimension), first roused for the ward: up before the light, her queue already waiting at a door whose room is not shown | first Area of the story | 1.1.1.001.03 |
-| Varya | `B39-L24-PLACE-05` (dimension, the physical form of `B39-L19-SEAM-07`) | anchor 3: she is somewhere she is not supposed to be, in a working place of her own, the Peg Room, which carries it with no rule stated | first Area of the story | 1.1.1.001.03 |
-| Varya | `B39-L30-ANCHOR-03` (dimension; `B39-L30-ANCHOR-10` may serve instead) | anchor 3: cold arriving suddenly and completely (the cold form of the age-band child-anchor required in each Area where she is present, Check #20 element 20-11) | first Area of the story | 1.1.1.001.03 |
-| Varys | `B39-L36-TEXTURE-05` (dimension) | anchor 4: a reach begun at the swordsman's speed and checked to the king's, once | first Area of the story | 1.1.1.001.03 |
-| Varys | `B39-L01-GAZE-02` (dimension) | anchor 3: his eye goes to Varya's hands before her face | second Area in which it fires | 1.1.1.001.03 |
-| Valia | `B39-L01-TOUCH-99` (Signature) | anchor 2: the one touch on a man's shoulder as she passes the queue, welcome and reading in one gesture | first Area of the story | 1.1.1.001.03 |
-| Valia | `B39-L23-DRESS-99` (dimension) | anchor 2: her sleeves already pushed above the elbow | first Area of the story | 1.1.1.001.03 |
-| Varya | `B39-L24-TECH-05` (Signature) | anchor 3: the unfinished mechanism in pieces under her hands | first Area of the story | 1.1.1.001.03 |
-| Valia | `B39-L25-MOVE-01` (dimension) | anchor 2: the one sure sweep of the palm that closes a small hurt in a man's wrist, her first Named Move, ***Practised Hand***, shown once | first Area in which it fires | 1.1.1.001.03 |
+| Varys | `B39-L01-GAIT-01` (dimension) | anchor 1: one speed only, never seen to hurry | first Area in which it fires | — |
+| Varys | `B39-L21-KNOWN-01` (dimension) | anchor 1: a worker halts in a doorway with a tray as he passes, and he acknowledges it fully and stops with them, whatever he was doing | first Area in which it fires | — |
+| Valia | `B39-L13-MASK-99` (Signature, immutable) | anchor 2: the warm hearth, the kingdom's most open face, seen as she crosses; with `B39-L23-SLEEP-99` (dimension), first roused for the ward: up before the light, her queue already waiting at a door whose room is not shown | first Area of the story | — |
+| Varya | `B39-L24-PLACE-05` (dimension, the physical form of `B39-L19-SEAM-07`) | anchor 3: she is somewhere she is not supposed to be, in a working place of her own, the Peg Room, which carries it with no rule stated | first Area of the story | — |
+| Varya | `B39-L30-ANCHOR-03` (dimension; `B39-L30-ANCHOR-10` may serve instead) | anchor 3: cold arriving suddenly and completely (the cold form of the age-band child-anchor required in each Area where she is present, Check #20 element 20-11) | first Area of the story | — |
+| Varys | `B39-L36-TEXTURE-05` (dimension) | anchor 4: a reach begun at the swordsman's speed and checked to the king's, once | first Area of the story | — |
+| Varys | `B39-L01-GAZE-02` (dimension) | anchor 3: his eye goes to Varya's hands before her face | second Area in which it fires | — |
+| Valia | `B39-L01-TOUCH-99` (Signature) | anchor 2: the one touch on a man's shoulder as she passes the queue, welcome and reading in one gesture | first Area of the story | — |
+| Valia | `B39-L23-DRESS-99` (dimension) | anchor 2: her sleeves already pushed above the elbow | first Area of the story | — |
+| Varya | `B39-L24-TECH-05` (Signature) | anchor 3: the unfinished mechanism in pieces under her hands | first Area of the story | — |
+| Valia | `B39-L25-MOVE-01` (dimension) | anchor 2: the one sure sweep of the palm that closes a small hurt in a man's wrist, her first Named Move, ***Practised Hand***, shown once | first Area in which it fires | — |
 
 **Waiting beats planned (L29):** none; nobody in the glimpses is waiting, each is at work or moving through, and Varya's registered counting (`B39-L29-HANDS-06`, with `B39-L01-HANDS-06`) is the one thing Valia never sees; the short queue of unnamed people shares one collective waiting beat as texture
 **Contradiction or cost rendered:** Varys — Contradiction Pair 2 (the stillness against the hunger) at survivable scale, through the one checked reach (anchor 4)
@@ -346,7 +346,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants the first matter of the day heard whole, in the forms, as the crown owes it, however small the matter. The hall's length and the petitioner's nerves stand in the way. The stake is the crown's promise that the forms are kept for the smallest matter. Planned turn: the king's finding, given aloud once the petition is done, his one turn. Planned outcome: win.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.001.04)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a formal court exchange, with the long hall's depth carried by the setting (the Part 2 anchor-type defaults)
@@ -398,18 +398,18 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L01-ENTRY-09` (dimension) | anchor 2: he arrives last by design, so that the room is assembled and readable when he walks in | first Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L21-ASSEMBLY-99` (Signature) | anchor 3: he stands at the foot of the steps at petitioner level and speaking distance, the throne empty behind him | first Area of the story | 1.1.1.001.04 |
-| Varys | `B39-L02-PEOPLE-99` (dimension), with `B39-L02-RANGE-01` (dimension) | anchor 3: he reads the petitioner by his walk, by how he crosses the length of the hall | first Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 4: absolutely still and fully oriented while the petition is heard in full | second Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L02-DEFORM-99` (Signature) | anchor 4: the yard parsed as reach and direction while the miller describes it | third Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L01-STILL-99` (Signature) | anchors 3 and 4: he keeps his place and his face still while the miller finds his voice | third Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L15-ANNOUNCE-99` (Signature) | anchor 4: the finding given aloud, once, the reasoning first and the verdict near the end | first Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L10-TURN-10` (dimension) | anchor 4: he speaks once, after the room has finished | first Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L10-SILENCE-01` (dimension), with `B39-L10-FILLER-01` (dimension) | anchor 4: the held interval while the miller loses his thread, and no help given | first Area in which they fire | 1.1.1.001.04 |
-| Varys | `B39-L10-PRAISE-08` (dimension) | anchor 4: the closing words hand the miller a task ("Take this to him as the crown's word") | first Area in which it fires | 1.1.1.001.04 |
-| Varys | `B39-L11-MECH-01` (dimension), with `B39-L11-CONCEAL-05` (dimension) | anchor 4: the closing dry line ("And tell the young man to eat.") | first Area in which they fire | 1.1.1.001.04 |
-| Varys | `B39-L15-ROOM-01` (dimension) | anchors 2 and 3: his stillness at the foot of the steps, and the room that orders itself around it | first Area in which it fires | 1.1.1.001.04 |
+| Varys | `B39-L01-ENTRY-09` (dimension) | anchor 2: he arrives last by design, so that the room is assembled and readable when he walks in | first Area in which it fires | — |
+| Varys | `B39-L21-ASSEMBLY-99` (Signature) | anchor 3: he stands at the foot of the steps at petitioner level and speaking distance, the throne empty behind him | first Area of the story | — |
+| Varys | `B39-L02-PEOPLE-99` (dimension), with `B39-L02-RANGE-01` (dimension) | anchor 3: he reads the petitioner by his walk, by how he crosses the length of the hall | first Area in which it fires | — |
+| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 4: absolutely still and fully oriented while the petition is heard in full | second Area in which it fires | — |
+| Varys | `B39-L02-DEFORM-99` (Signature) | anchor 4: the yard parsed as reach and direction while the miller describes it | third Area in which it fires | — |
+| Varys | `B39-L01-STILL-99` (Signature) | anchors 3 and 4: he keeps his place and his face still while the miller finds his voice | third Area in which it fires | — |
+| Varys | `B39-L15-ANNOUNCE-99` (Signature) | anchor 4: the finding given aloud, once, the reasoning first and the verdict near the end | first Area in which it fires | — |
+| Varys | `B39-L10-TURN-10` (dimension) | anchor 4: he speaks once, after the room has finished | first Area in which it fires | — |
+| Varys | `B39-L10-SILENCE-01` (dimension), with `B39-L10-FILLER-01` (dimension) | anchor 4: the held interval while the miller loses his thread, and no help given | first Area in which they fire | — |
+| Varys | `B39-L10-PRAISE-08` (dimension) | anchor 4: the closing words hand the miller a task ("Take this to him as the crown's word") | first Area in which it fires | — |
+| Varys | `B39-L11-MECH-01` (dimension), with `B39-L11-CONCEAL-05` (dimension) | anchor 4: the closing dry line ("And tell the young man to eat.") | first Area in which they fire | — |
+| Varys | `B39-L15-ROOM-01` (dimension) | anchors 2 and 3: his stillness at the foot of the steps, and the room that orders itself around it | first Area in which it fires | — |
 
 **Waiting beats planned (L29):** Varys — he stands (`B39-L29-WAIT-01`) while the petition is heard; the waiting petitioners share one collective waiting beat as unnamed texture; Nessa Pryor, Garth Maddock, Ruan Fenner and Orla Maddock — Tier D, none owed
 **Contradiction or cost rendered:** none in this Area; the king's finding (his one turn, `B39-L10-TURN-10` with `B39-L15-ANNOUNCE-99`) is given in this Area, the marked cut register does not fire and his epigram budget stays zero
@@ -422,6 +422,8 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Off-register act planned:** none
 
 ## 6 — Completion Record
+
+*Historical completion record from the run cleared by /reset-story on 2026-12-07.*
 
 Written at completion (Rule 3.7.1) on 2026-10-07.
 
@@ -678,11 +680,11 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Area 01, Planted here** — Audit: Each setup the Area plants is stamped with the written Area's reference in the Area block's Planted here line: the hunger under the hour, One Sky, the hidden edge (row 13), Messages Between the Kingdoms (the old wire) and the Twin Courts Bridge. `varys` Section 9 records Part 30 row 13 as planted, and holds the live question as an open question that the author ruled is not resolved in this Chapter (2026-10-05).
 - **Area 01, Place, in-story time, weather and light** — Variance: none for the date. As built, the in-story time is Year 1247, Ilovany, Day 1 (Phase Day 1) to Year 1247, Ilovany, Day 1 (Phase Day 1); the date line as written reads *Year 1247, Ilovany, Orvil, Day 1*; Kind: present. This mirrors row 1.1.1.001.01 of `ledger-worlds-calendar` (1247.1.1 / PD 1), which owns the date. The weather the Area shows (frost on the nearer fields and on the seams of the platform's slabs, a white breath cloud, still air with one thread of wind) is recorded in `azorion` and `azure-sky-palace` (2026-10-05).
 - **Area 01, Place (the stair along the platform's flank), the season word and the continent** — Audit: The three plain plan facts of the earlier Audit note are entered at this Gate 2. The stair is entered in `azure-sky-palace` as a first-use fact. The season word is written once, in lower case ("the spring air"), and the in-world season names (Spring, Summer, Autumn and Winter) are entered in `azorion` for Azorion. The phrase "the continent" is written once (2026-10-05).
-- **Header, Name-Chain (the Novel-Part 1 and Chapter 001 labels)** — Name: "The Two Mornings" and "The Capital Waking": locked-at-Gate-1 (1.1.1.001.01); both were delivered in the Area Title Block of the first Area, which was confirmed and written (2026-10-05).
-- **Section 5, Area titles (Area 01)** — Name: "The Hour on the West Platform": locked-at-Gate-1 (1.1.1.001.01). The titles of Areas 02 to 04 stay proposed working labels (2026-10-05).
-- **Area 01, Place (the Twin Courts Bridge)** — Name: locked-at-Gate-2 (1.1.1.001.01). The name and the elevation are now immutable in `azure-sky-palace`, the first use being the Bridge seen overhead with a flame lit in its span (2026-10-05).
-- **Area 01, Place, in-story time, weather and light (the season names)** — Name: Spring, Summer, Autumn and Winter: locked-at-Gate-2 (1.1.1.001.01), entered in `azorion` for Azorion; the other regions take their season names at the Chapter that first shows each (2026-10-05).
-- **Area 01, Debuts (the Named Move)** — Name: ***Open Guard Reading Cut***: locked-at-Gate-2 (1.1.1.001.01). `first_area` is set on `PER-VRS-01-01` in `ledger-manuals/personal/vrs-moves.csv`, and the move has a full row in `ledger-named-moves` (kind Lineage or school technique, its Users cell pointing at the Manual Kit line of `varys` Section 3). `varys` Section 3 holds no move block, and no kit note is set because the Area shows no mastery of the move. The orchestrating command ran `validate` of `manual_ledger_query.py` after the write and it read 0 FAIL and 0 INFO (the tool does not implement check C-22 and the C-10 per-grade comparison) (2026-10-05).
+- **Header, Name-Chain (the Novel-Part 1 and Chapter 001 labels)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Section 5, Area titles (Area 01)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Area 01, Place (the Twin Courts Bridge)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Area 01, Place, in-story time, weather and light (the season names)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Area 01, Debuts (the Named Move)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
 - **Areas 01 to 04, Debuts (names the ledgers already establish)** — Audit: The First Area Appearance cells of Varys, Azorion, the Azure Sky Palace, the Twin Courts Bridge, the Windward Range, the Azure Sky Kingdom and the Nine Suns Continent (met once, as "the continent") are set at this Gate 2. Nothing else was named, and the Area wrote no Tier D person, named item, named document or agreement, or monster, so no row was made in those registers (2026-10-05).
 
 **As-built sync at the Gate 2 of Area 02 (Ref: 1.1.1.001.02), 2026-10-06**
@@ -698,8 +700,8 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Area 02, Present and Debuts (Ivo Lathram)** — Settled: As built, Ivo Lathram is the palace's night wire clerk at the stair's foot, a Tier D speaker; his row is written at this Gate 2 in `ledger-character-side/_index.md`. The answer of Round 1 (2026-10-05) stands as carried (2026-10-06).
 - **Area 02, Scene anchors (the old wire's snag)** — Settled: As built, the old wire's one honest snag is a garbled stretch of a toll-keeper's notice, put right from the next relay's repeat. The answer of Round 4 (2026-10-05) stands as carried (2026-10-06).
 - **Area 02, Scene anchors and Present (Aeries's notice)** — Settled: As built, the notice is a wired notice in Aeries's own words, which a Gale courier-flight carried to the corridor post and which was put on the old wire in the small hours; it binds nothing and carries no promise, price, delay, outside pressure or coined salutation. The answer of Round 4 (2026-10-05) stands as carried (2026-10-06).
-- **Area 02, Debuts, Ivo Lathram** — Name: locked-at-Gate-2 (1.1.1.001.02). The name is now immutable. His Tier D row, with the code validated at Gate 1, is written in `ledger-character-side/_index.md`; the Area wrote no named item, named document or agreement, Named Move or monster, so no row was made in those registers and no manual was touched (2026-10-06).
-- **Section 5, Area titles (Area 02)** — Name: "What the Wire Brought Down": locked-at-Gate-1 (1.1.1.001.02). The titles of Areas 03 and 04 stay proposed working labels (2026-10-06).
+- **Area 02, Debuts, Ivo Lathram** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Section 5, Area titles (Area 02)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
 - **Areas 01 to 04, Debuts (names the ledgers already establish)** — Audit: The First Area Appearance cells of Aeries and Aegon are set at this Gate 2 (Aeries by his wired notice, Aegon named in it). Both First On-Page Appearance cells stay "Not yet established", because neither is present on the page. The First Area Appearance cell of the Gale Kingdom location entry is also set: the kingdom is named once, as "Gale's courier-flight", and nothing of it is described (2026-10-06).
 - **Chapter 001, Aegon (ledger edits owed)** — Audit: The edits this note owed at the Gate 2 of the first Area that shows Aegon as a guest of the house are made (2026-10-06). The residence lines of `aerie-palace`, `aerie-plateau` and the Gale Kingdom location entry now read as his home with term-time lodging at Azorion; the residence citations of three Layer lines of `aegon` (`B39-L08-POWERLESS-03`, `B39-L20-HANDS-06` and `B39-L21-STREET-10`) are re-sourced the same way; `valia` Section 7 (7.D, 7.G and 7.J item 4) records the lodging with no guardianship relation and no ward slot; and the father-mode entry of the shared night flights in `aeries` (the Father System block, `B39-L16-PHYS-99`, the context row and the cell for Aegon in 11.4a) reads as visits and holidays. The words "for the school term, as a guest of the house" are carried from this spec's settled answer and not from the prose. The lodging is also recorded in `azure-sky-palace` Section 3, `nine-suns-continent` Section 3 and Section 7 of `aegon`, `aeries` and `varys`.
 - **Area 02, Check #21 (Varys)** — Audit: The enquiry deferred at Area 01 (deferral 1) fired again as the flag-triggered class, at the first Area in which Varys speaks. The author ruled on 2026-10-06: `[KEEP PROFILE]` on prosodic element 2, the question habit (its pending row is closed and the ruling is recorded in `varys` Section 1; no Section 12 drift entry is written, since the ruling was not made on a D-3 firing), and `[DEFER]` on every other flagged item the Area did not exercise (deferral 2, appended to the Deferred table of `varys` Section 12, now due at Area 04, the petition hearing). Element 7's drop-depth proposal was touched and not exercised. The enquiry stays open for the deferred items until the author rules (Part 39 Area 44.4).
@@ -722,8 +724,8 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Area 03, Scene anchor (1), the household side and the tray-stop** — Settled: As built, the Area opens at the inner doors, whoever drew the door-bar is shown no further than a forearm behind the nearer leaf, and the household comes up around the king in sound and steam with no word spoken. A worker with a tray halts in a doorway and the king stops with them for as long as it lasts, then both go on; no word, bow, title or custom is stated, the paired acknowledgement is not used, and nothing is said of how he went out in the last dark hour. The answer of this Area's Decision Consultation Gate (2026-10-06) stands as carried (2026-10-06).
 - **Area 03, Scene anchors (2) and (3), the queen and the princess** — Settled: As built, Valia is seen across a household cross-passage crossing to a door where a short unnamed queue of adults waits, with her sleeves up and one touch on a shoulder, with no speech, one quiet Named Move shown (***Practised Hand***, as built after the retrofit of 2026-10-17; the answer of 2026-10-06 read "no healing or technique shown") and the room behind the door neither shown, named nor described; she does not see the king. Varya is seen from a threshold in her own small workroom on the household side, which is not Valia's bench-room, absorbed past hearing at an unfinished mechanism in pieces whose purpose is not shown or named (the author keeps it unnamed), with no speech, no sight of the platform stair and her counting not shown; cold arrives on her suddenly and completely, she deals with it and goes back to work, and the king goes on. The new minor place is named at drafting. The answer of this Area's Decision Consultation Gate (2026-10-06) stands as carried (2026-10-06).
 - **Area 03, Scene anchor (4), the reach** — Settled: As built, at the last door of the walk the king's right hand leaves his side at a speed too quick for a door, is checked, and arrives at the king's pace and opens the door onto the day; the left hand still holds the sheaf; no one is near enough to remark, the narration does not remark, and no technique, qi, sword or weapon word is used; the Area closes at that threshold with the light full on the roofs, in one clause. The answer of this Area's Decision Consultation Gate (2026-10-06) stands as carried (2026-10-06).
-- **Area 03, Debuts (the Peg Room)** — Name: locked-at-Gate-2 (1.1.1.001.03). The name is now immutable. The Area Maker made it at drafting as a MINOR name under Part 28 Rule 20.3 (a plain household word pair, a feature word and a place word, with its reason shown in the Area by the low pegs along the wall); the author's veto, `[REVISE AREA]`, was not used. Naming checks 2026-10-06: the ledger scan found no collision in any register or ledger (the word "peg" occurs only in the names of manual moves, never as a place, person, faction, item or monster); the name is distinct from the palace's other place names; originality was not cleared against every published work and is flagged for author review (Part 28 Area 20.3 step 6). Its ledger obligation is discharged at this Gate 2: `ledger-worlds-location/peg-room.md` is created with its row in the registry (Part 37 Threshold L-1), and the room is entered in `azure-sky-palace` Section 5.5. The Area wrote no named item, named document or agreement, Named Move, monster or Tier D person, so no row was made in those registers (2026-10-06).
-- **Section 5, Area titles (Area 03)** — Name: "The Palace Wakes Around Him": locked-at-Gate-1 (1.1.1.001.03). The title of Area 04 stays a proposed working label (2026-10-06).
+- **Area 03, Debuts (the Peg Room)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Section 5, Area titles (Area 03)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
 - **Areas 01 to 04, Debuts (names the ledgers already establish)** — Audit: The First Area Appearance and First On-Page Appearance cells of Valia and Varya are set at this Gate 2, both being present on the page, and the Also On-Page cell of Varys gains Area 03 (2026-10-06).
 - **Area 03, Check #21 (Valia and Varya)** — Audit: The enquiries fired as the flag-triggered class at the first Area in which each acts (Part 39 Area 44.2; the note of the enquiries expected at Areas 01 and 03 above). D-1 to D-4 found nothing for either, and the enquiry for Varys was SILENT in this Area. The flagged items were not engaged: for Valia, the seven Part 29 reconciliations of Section 1; for Varya, the CAT-5 position of Section 7 and the open items of the Section 1 Voice Register block (vi). The open address items of Section 7 of both files were listed with them and stay open as routed items. One line of the text (Varya's hands "idle" between pieces) was flagged in the Gate 1 report as a reading near her registered dislike of idleness and her counting, and the Area was confirmed and written with the text unchanged. The author ruled `[DEFER]` for both on 2026-10-06, as the enquiries recommended: deferral 1 was appended to the Deferred table of `valia` Section 12 and of `varya` Section 12, and each enquiry is held until that character first speaks (Chapter 003 for Valia and Chapter 004 for Varya, where their full introductions are owed). The pending table of `ledger-character-hero/_index.md` carries the flagged items. Each enquiry stays open until the author rules (Part 39 Area 44.4).
 - **Protagonist Thread Map, the five arc cells of Valia and Varya** — Audit: Carried to `valia` Section 9 and `varya` Section 9 at this Gate 2, replacing the OPEN-AUTHOR tokens, as the Settled notes of Round 6 set them. The Owed Beats blocks (Section 11.3a) of both files were opened at this Gate 2, the first Post-Write Ledger Update to read them, with every beat OPEN: three lines for Valia and four for Varya, none entered as shown because the confirmed Chapter Spec plans none of those beats for Area 03 (2026-10-06).
@@ -750,9 +752,9 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Area 04, Nessa Pryor's place in the hall** — Settled: Beside the long table (the author, 2026-10-06, at the Decision Consultation Gate of Area 04). As built, she stands at the long table, at its end, with one sheet; no desk, seat, pen or writing by anyone is shown, and nothing is implied about the clerk of record (2026-10-06).
 - **Area 04, Scene anchor (2), the paired acknowledgement** — Settled: The form is fixed at first Area use as written: the right hand open toward the upper strip of carving over the door and then the lower strip, then the shoulders (the left rising and pausing at the top, the right rising to meet it, both dropping together), the crowd waiting for the pause and then moving, with no reply. The shoulder detail is the Area Maker's own pick; it is entered in `azure-sky-kingdom-state` as the court's form under THE FORMS ARE KEPT and not as a habit of Varys, and it adds nothing to his registered profile (2026-10-06).
 - **Area 04, Present (Garth Maddock's trade word)** — Name: "miller" is fixed as Garth Maddock's trade word at first use (A16.4a and A16.7 of `azure-sky-kingdom-state`); the floor clerk's reading gave it, and nobody addressed him by it in the Area (2026-10-06).
-- **Area 04, Debuts, Nessa Pryor and Garth Maddock** — Name: locked-at-Gate-2 (1.1.1.001.04). Both names are now immutable. Their Tier D rows, with the codes the Area Maker picked, are written in `ledger-character-side/_index.md`. The originality step of Part 28 Area 20.3 (step 6) was not cleared against every published work and stays flagged for author review (2026-10-06).
-- **Area 04, Debuts, Ruan Fenner and Orla** — Name: locked-at-Gate-2 (1.1.1.001.04). Both names were made by the Area Maker at drafting, in Garth Maddock's speech, as MINOR names under Part 28 Rule 20.3, with a repository scan that found no collision; the registry name for Orla is Orla Maddock, the surname being her husband's and not written in the text. Their Tier D rows are written as the orchestrating command directed, although neither person is on the page. The originality step stays flagged for author review (2026-10-06).
-- **Section 5, Area titles (Area 04)** — Name: "The Long Hall Takes the Morning": locked-at-Gate-1 (1.1.1.001.04); the title was printed in the Area Title Block of the written file. All four Area titles are now locked (2026-10-06).
+- **Area 04, Debuts, Nessa Pryor and Garth Maddock** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Area 04, Debuts, Ruan Fenner and Orla** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Section 5, Area titles (Area 04)** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
 - **Area 04, Present (the farmer who owns the open field)** — Open: The farmer is spoken of in the miller's request and in the king's finding and is unnamed. The author named only two people for this Area, and Check #17(a) was not run on the written text, so whether he meets the Part 28 significance test is open for the author. Whether he gives leave is not shown (2026-10-06).
 - **Area 04, the lane's drills, the strike and the Section Spec item on academies and halls** — Open: The Area shows the lane's young people drilling at first light with wooden swords and fists in a miller's yard, and one cut that flew off a sword and split two boards of a fence and knocked against a gate post (the text of 2026-10-06 had it break a fence and a gate post), and it names no academy, hall, school or teacher. After the retrofit of 2026-10-17 it also names the rank Senior, in the miller's speech (the text of 2026-10-06 named no rank or level); see the group of 2026-10-17. The Gate 1 reading of the first draft took the Section Spec's settled item, that Cultivation World Introduction runs through academies and halls only, as a bar on introducing a cultivation institution outside them and not as a bar on ordinary people practising, and found no breach. The author's direction made the drills explicit and the rewrite was not re-audited, so the reading is for the author, and nothing is written upward. The strike implies qi, which Part 3 does not give to Mortal Tier 1, so the Tier D code of Ruan Fenner carries the lowest realm the Area allows, Senior Level 1 Low (2026-10-06).
 - **Area 04, the finding and the dual signature** — Audit: By THE FORMS ARE KEPT the matter is not closed in law until the dual signature and the record are made. The Area shows neither, so the finding is recorded as given aloud and the hearing as ended, and not as closed; where, when and by whom they are made is not established (2026-10-06).
@@ -810,3 +812,64 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 **Closure at the Gate 2 of Chapter 003 (Ref: 1.1.1.003), 2026-10-17 (notes only; no plan content, Area block or status of this spec changes, and the spec stays COMPLETED)**
 - **Area 03 and Chapter 003, Practised Hand against Still Hand Mending; Valia's named technique** — Settled: Chapter Spec 1.1.1.003 Area 04, as written, shows ***Practised Hand*** (the Manual Ledger's healing move, CMV-ADV-HEA-006-02) at the yard door, in place of the placeholder ***Still Hand Mending***. Valia's named technique is therefore first shown in Chapter 001 (Area 03) and returns in Chapter 003 (Area 04), shown once in each and never explained; the line of this spec reads "first shown in Chapter 001, returns in Chapter 003". The Open note above is answered by the written Chapter 003 and by the author's confirmation of the write, as the orchestrating command reported it (2026-10-17).
 - **Whole spec, upper specs (the notes owed)** — Variance: The light variance notes owed to Section Spec 1.1 and Novel-Part Spec 1.1.1 on Valia's technique are written, top-down, at the Gate 2 of Chapter 003 (the Section Spec first, then the Novel-Part Spec). They keep the original lines as the plan baseline, and no plan content of either spec changed (Part 38 Rule 9.4.5) (2026-10-17).
+
+### **2026-12-07 /reset-story (Part 38 Rules 7.2.1 and 9.8.1)**
+
+- **Spec status and coverage** — Variance: `COMPLETED` to `CONFIRMED`. The registry coverage is refreshed against the empty manuscript. Confirmed plan content, author settlements and historical completion records remain part of the spec.
+- **Area statuses** — Variance: Area 01 `WRITTEN(1.1.1.001.01)`, Area 02 `WRITTEN(1.1.1.001.02)`, Area 03 `WRITTEN(1.1.1.001.03)`, Area 04 `WRITTEN(1.1.1.001.04)` reverted to `PLANNED` after removal of the written files.
+- **Active chapter annotations** — Variance: The named things, setups and payoffs in this chapter describe the plan for the next draft. Former first appearances and deliveries apply to the prior run.
+- **Prior header records** — Variance: historical basis and write stamps from before the reset.
+  - **Spec Status:** COMPLETED
+  - **Last Updated:** 2026-10-17 | **Last Sync:** 2026-10-17 (the Gate 2 of the retrofit of Areas 01 to 04, Ref: 1.1.1.001, a correction of record)
+  - **Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section), 2026-10-05. Ledger entries the Chapter leans on, by name only: the eight hero files (`varys`, `valia`, `varya`, `aeries`, `aalia`, `aegon`, `hercules`, `bison`); the side-character file `doran-fell` and the side-character index; the place files `azorion`, `azure-sky-palace` and `nine-suns-continent`; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves`; the Manual Ledger `ledger-manuals` (Part 42, skill `manual-and-weapon-style-law`; the kit rows of Varys, `PER-VRS-01`, `MAN-SIG-STS-004`, `MAN-SIG-JIA-004`, `MAN-SIG-SAB-004` and `MAN-SIG-FAL-004`, and the move row `PER-VRS-01-01`, read 2026-10-05); the distance ledger; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
+- **Prior reference stamps** — Variance: the following show the removed prose and are kept as history.
+  - Area 01 Behavioral Plan, Varys / `B39-L02-DEFORM-99` (Signature), with `B39-L02-RANGE-01` (dimension): 1.1.1.001.01
+  - Area 01 Behavioral Plan, Varys / `B39-L01-STILL-99` (Signature), with `B39-L03-MASK-99` (dimension): 1.1.1.001.01
+  - Area 01 Behavioral Plan, Varys / `B39-L07-SELF-03` (dimension): 1.1.1.001.01
+  - Area 01 Behavioral Plan, Varys / `B39-L07-MODE-99` (Signature, immutable): 1.1.1.001.01
+  - Area 01 Behavioral Plan, Varys / `B39-L24-SESSION-99` (Signature, immutable): 1.1.1.001.01
+  - Area 01 Behavioral Plan, Varys / `B39-L01-GAIT-01` (dimension): 1.1.1.001.01
+  - Area 02 Behavioral Plan, Varys / `B39-L10-LISTEN-01` (dimension): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L01-GAZE-02` (dimension), with `B39-L24-TECH-04` (dimension): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L03-LATENCY-02` (dimension): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L03-JOY-10` (dimension): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L15-RECV-01` (dimension): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L02-DEFORM-99` (Signature): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L01-STILL-99` (Signature): 1.1.1.001.02
+  - Area 02 Behavioral Plan, Varys / `B39-L01-GAIT-01` (dimension): 1.1.1.001.02
+  - Area 03 Behavioral Plan, Varys / `B39-L01-GAIT-01` (dimension): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Varys / `B39-L21-KNOWN-01` (dimension): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Valia / `B39-L13-MASK-99` (Signature, immutable): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Varya / `B39-L24-PLACE-05` (dimension, the physical form of `B39-L19-SEAM-07`): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Varya / `B39-L30-ANCHOR-03` (dimension; `B39-L30-ANCHOR-10` may serve instead): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Varys / `B39-L36-TEXTURE-05` (dimension): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Varys / `B39-L01-GAZE-02` (dimension): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Valia / `B39-L01-TOUCH-99` (Signature): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Valia / `B39-L23-DRESS-99` (dimension): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Varya / `B39-L24-TECH-05` (Signature): 1.1.1.001.03
+  - Area 03 Behavioral Plan, Valia / `B39-L25-MOVE-01` (dimension): 1.1.1.001.03
+  - Area 04 Behavioral Plan, Varys / `B39-L01-ENTRY-09` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L21-ASSEMBLY-99` (Signature): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L02-PEOPLE-99` (dimension), with `B39-L02-RANGE-01` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L10-LISTEN-01` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L02-DEFORM-99` (Signature): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L01-STILL-99` (Signature): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L15-ANNOUNCE-99` (Signature): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L10-TURN-10` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L10-SILENCE-01` (dimension), with `B39-L10-FILLER-01` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L10-PRAISE-08` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L11-MECH-01` (dimension), with `B39-L11-CONCEAL-05` (dimension): 1.1.1.001.04
+  - Area 04 Behavioral Plan, Varys / `B39-L15-ROOM-01` (dimension): 1.1.1.001.04
+- **Prior name establishment** — Variance: these locks came from the removed deliveries. Names, provenance and any author choices are retained below.
+  - **Header, Name-Chain (the Novel-Part 1 and Chapter 001 labels)** — "The Two Mornings" and "The Capital Waking": locked-at-Gate-1 (1.1.1.001.01); both were delivered in the Area Title Block of the first Area, which was confirmed and written (2026-10-05).
+  - **Section 5, Area titles (Area 01)** — "The Hour on the West Platform": locked-at-Gate-1 (1.1.1.001.01). The titles of Areas 02 to 04 stay proposed working labels (2026-10-05).
+  - **Area 01, Place (the Twin Courts Bridge)** — locked-at-Gate-2 (1.1.1.001.01). The name and the elevation are now immutable in `azure-sky-palace`, the first use being the Bridge seen overhead with a flame lit in its span (2026-10-05).
+  - **Area 01, Place, in-story time, weather and light (the season names)** — Spring, Summer, Autumn and Winter: locked-at-Gate-2 (1.1.1.001.01), entered in `azorion` for Azorion; the other regions take their season names at the Chapter that first shows each (2026-10-05).
+  - **Area 01, Debuts (the Named Move)** — ***Open Guard Reading Cut***: locked-at-Gate-2 (1.1.1.001.01). `first_area` is set on `PER-VRS-01-01` in `ledger-manuals/personal/vrs-moves.csv`, and the move has a full row in `ledger-named-moves` (kind Lineage or school technique, its Users cell pointing at the Manual Kit line of `varys` Section 3). `varys` Section 3 holds no move block, and no kit note is set because the Area shows no mastery of the move. The orchestrating command ran `validate` of `manual_ledger_query.py` after the write and it read 0 FAIL and 0 INFO (the tool does not implement check C-22 and the C-10 per-grade comparison) (2026-10-05).
+  - **Area 02, Debuts, Ivo Lathram** — locked-at-Gate-2 (1.1.1.001.02). The name is now immutable. His Tier D row, with the code validated at Gate 1, is written in `ledger-character-side/_index.md`; the Area wrote no named item, named document or agreement, Named Move or monster, so no row was made in those registers and no manual was touched (2026-10-06).
+  - **Section 5, Area titles (Area 02)** — "What the Wire Brought Down": locked-at-Gate-1 (1.1.1.001.02). The titles of Areas 03 and 04 stay proposed working labels (2026-10-06).
+  - **Area 03, Debuts (the Peg Room)** — locked-at-Gate-2 (1.1.1.001.03). The name is now immutable. The Area Maker made it at drafting as a MINOR name under Part 28 Rule 20.3 (a plain household word pair, a feature word and a place word, with its reason shown in the Area by the low pegs along the wall); the author's veto, `[REVISE AREA]`, was not used. Naming checks 2026-10-06: the ledger scan found no collision in any register or ledger (the word "peg" occurs only in the names of manual moves, never as a place, person, faction, item or monster); the name is distinct from the palace's other place names; originality was not cleared against every published work and is flagged for author review (Part 28 Area 20.3 step 6). Its ledger obligation is discharged at this Gate 2: `ledger-worlds-location/peg-room.md` is created with its row in the registry (Part 37 Threshold L-1), and the room is entered in `azure-sky-palace` Section 5.5. The Area wrote no named item, named document or agreement, Named Move, monster or Tier D person, so no row was made in those registers (2026-10-06).
+  - **Section 5, Area titles (Area 03)** — "The Palace Wakes Around Him": locked-at-Gate-1 (1.1.1.001.03). The title of Area 04 stays a proposed working label (2026-10-06).
+  - **Area 04, Debuts, Nessa Pryor and Garth Maddock** — locked-at-Gate-2 (1.1.1.001.04). Both names are now immutable. Their Tier D rows, with the codes the Area Maker picked, are written in `ledger-character-side/_index.md`. The originality step of Part 28 Area 20.3 (step 6) was not cleared against every published work and stays flagged for author review (2026-10-06).
+  - **Area 04, Debuts, Ruan Fenner and Orla** — locked-at-Gate-2 (1.1.1.001.04). Both names were made by the Area Maker at drafting, in Garth Maddock's speech, as MINOR names under Part 28 Rule 20.3, with a repository scan that found no collision; the registry name for Orla is Orla Maddock, the surname being her husband's and not written in the text. Their Tier D rows are written as the orchestrating command directed, although neither person is on the page. The originality step stays flagged for author review (2026-10-06).
+  - **Section 5, Area titles (Area 04)** — "The Long Hall Takes the Morning": locked-at-Gate-1 (1.1.1.001.04); the title was printed in the Area Title Block of the written file. All four Area titles are now locked (2026-10-06).

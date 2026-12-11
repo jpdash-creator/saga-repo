@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Region (contained within Nine Suns Continent)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-10-05
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---

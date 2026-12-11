@@ -3,7 +3,7 @@
 **Governing law:** Part 38 — Story Specification Law. Primary skill: `spec-story-specification-law`. Guardrail:
 `.claude/guardrails/ledger/guardrail-story-spec-law.md`.
 
-**Index Version:** **10.0** | **Last Updated:** 2026-10-22 | **Canon v10.0**
+**Index Version:** **10.0** | **Last Updated:** 2026-12-07 | **Canon v10.0**
 
 ## What this folder is
 
@@ -87,26 +87,26 @@ the date of the write, Coverage `0/6 Areas`.
 
 | Spec File | Ref | Status | Spec Ver | Last Updated | Coverage |
 |---|---|---|---|---|---|
-| phase-1/section-1/section-1-spec.md | 1.1 | CONFIRMED | v1.10 | 2026-10-31 | 1/4 Novel-Parts; 9/31 Chapters |
+| phase-1/section-1/section-1-spec.md | 1.1 | CONFIRMED | v1.10 | 2026-12-07 | 0/4 Novel-Parts; 0/31 Chapters |
 
 ### Novel-Part Specs
 
 | Spec File | Ref | Status | Spec Ver | Last Updated | Coverage |
 |---|---|---|---|---|---|
-| phase-1/section-1/part-1/part-1-spec.md | 1.1.1 | COMPLETED | v1.11 | 2026-10-31 | 9/9 Chapters |
-| phase-1/section-1/part-2/part-2-spec.md | 1.1.2 | CONFIRMED | v1.0 | 2026-10-31 | 0/6 Chapters |
+| phase-1/section-1/part-1/part-1-spec.md | 1.1.1 | CONFIRMED | v1.11 | 2026-12-07 | 0/9 Chapters |
+| phase-1/section-1/part-2/part-2-spec.md | 1.1.2 | CONFIRMED | v1.0 | 2026-12-07 | 0/6 Chapters |
 
 ### Chapter Specs
 
 | Spec File | Ref | Status | Spec Ver | Last Updated | Coverage |
 |---|---|---|---|---|---|
-| phase-1/section-1/part-1/chapter-001-spec.md | 1.1.1.001 | COMPLETED | v1.1 | 2026-10-17 | 4/4 Areas |
-| phase-1/section-1/part-1/chapter-002-spec.md | 1.1.1.002 | COMPLETED | v1.1 | 2026-10-17 | 5 of 5 Areas written |
-| phase-1/section-1/part-1/chapter-003-spec.md | 1.1.1.003 | COMPLETED | v1.2 | 2026-10-17 | 6/6 Areas |
-| phase-1/section-1/part-1/chapter-004-spec.md | 1.1.1.004 | COMPLETED | v1.0 | 2026-10-18 | 6/6 Areas |
-| phase-1/section-1/part-1/chapter-005-spec.md | 1.1.1.005 | COMPLETED | v1.0 | 2026-10-20 | 6/6 Areas |
-| phase-1/section-1/part-1/chapter-006-spec.md | 1.1.1.006 | COMPLETED | v1.0 | 2026-10-20 | 7 / 7 Areas |
-| phase-1/section-1/part-1/chapter-007-spec.md | 1.1.1.007 | COMPLETED | v1.1 | 2026-10-22 | 6/6 Areas |
-| phase-1/section-1/part-1/chapter-008-spec.md | 1.1.1.008 | COMPLETED | v1.0 | 2026-10-22 | 6/6 Areas |
-| phase-1/section-1/part-1/chapter-009-spec.md | 1.1.1.009 | COMPLETED | v1.0 | 2026-10-31 | 8/8 Areas |
-| phase-1/section-1/part-2/chapter-001-spec.md | 1.1.2.001 | COMPLETED | v1.0 | 2026-11-03 | 6/6 Areas |
+| phase-1/section-1/part-1/chapter-001-spec.md | 1.1.1.001 | CONFIRMED | v1.1 | 2026-12-07 | 0/4 Areas |
+| phase-1/section-1/part-1/chapter-002-spec.md | 1.1.1.002 | CONFIRMED | v1.1 | 2026-12-07 | 0/5 Areas |
+| phase-1/section-1/part-1/chapter-003-spec.md | 1.1.1.003 | CONFIRMED | v1.2 | 2026-12-07 | 0/6 Areas |
+| phase-1/section-1/part-1/chapter-004-spec.md | 1.1.1.004 | CONFIRMED | v1.0 | 2026-12-07 | 0/6 Areas |
+| phase-1/section-1/part-1/chapter-005-spec.md | 1.1.1.005 | CONFIRMED | v1.0 | 2026-12-07 | 0/6 Areas |
+| phase-1/section-1/part-1/chapter-006-spec.md | 1.1.1.006 | CONFIRMED | v1.0 | 2026-12-07 | 0/7 Areas |
+| phase-1/section-1/part-1/chapter-007-spec.md | 1.1.1.007 | CONFIRMED | v1.1 | 2026-12-07 | 0/6 Areas |
+| phase-1/section-1/part-1/chapter-008-spec.md | 1.1.1.008 | CONFIRMED | v1.0 | 2026-12-07 | 0/6 Areas |
+| phase-1/section-1/part-1/chapter-009-spec.md | 1.1.1.009 | CONFIRMED | v1.0 | 2026-12-07 | 0/8 Areas |
+| phase-1/section-1/part-2/chapter-001-spec.md | 1.1.2.001 | CONFIRMED | v1.0 | 2026-12-07 | 0/6 Areas |

@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World — roadside halt (Azure Sky Kingdom, on the Azure Sky bank of the Lyraen, at the edge of the last barley field)
 **Part 13 Classification:** Named minor halt; minor significance (Part 28 Area 20.4 MINOR entity — the planner's pick under Part 28 Rule 20.9, proposed in Chapter Spec 1.1.2.001 and locked at the Gate 2 of 2026-11-03)
-**First Area Appearance:** Chapter 001 — Azorion & Highgale (Ref: 1.1.2.001), Area block 02 *(the second halt of the royal party of Gale, in the evening of 1247.5.8 / PD 130; set at the Gate 2 of 2026-11-03)*
-**Last Updated:** 2026-11-03
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** A single-scene halt, made at the Gate 2 of the Chapter that first shows it (Part 37 Threshold L-1: a named place that receives a physical description). Every fact below is the written page's own, and nothing is inferred.
@@ -49,7 +49,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.2.001 — Azorion & Highgale (1247.5.8 / PD 130, evening and night; Area block 02; Gate 2 of 2026-11-03) | **The halt is on the page for the first time.** After the afternoon's barley country the carriages come to it at the edge of the last field; the soldiers carry a plank table from the wagon and set it on the flattest ground; the Marshal calls the roll and the company answers him "from the four sides of the square"; a pot of barley stew and a loaf are set on the table, and the Marshal does not sit until the king has. The Marshal gives the day's record (the clerks of both banks wrote the company's count in their book at the bridge, the third wagon's pin held, the teams were watered at noon and again here); the Captain reports the company fed and the watch set; the king and the queen speak a few lines of the morrow's weather and of Varya. A tent is pitched for them beside the well; a horse blows at its tether and a sentry's boots go by on the grass and come back. | Parts 13, 15, 28, 41 | Header; Sections 1 to 5 (file created) |
 
 ---
 

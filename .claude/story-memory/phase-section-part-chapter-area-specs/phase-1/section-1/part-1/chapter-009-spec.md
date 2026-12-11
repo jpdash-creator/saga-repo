@@ -1,11 +1,11 @@
 # Chapter Spec — Chapter 009: The Pass Holds (Ref: 1.1.1.009)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** COMPLETED (v1.0; confirmed on 2026-10-22 by the author in chat, who gave an explicit [CONFIRM SPEC] on this spec and on the amendments of Section Spec 1.1, Novel-Part Spec 1.1.1 and Part 30 that stand beside it, and who answered amend the plan on every departure (section 7, Variance); written as CONFIRMED, v1.0, on 2026-10-22, in the one write step of that confirm; assembled on 2026-10-22 by the outline-planner from the author's rulings of the same day in chat, as the orchestrating command relayed them, over Section Spec 1.1 (CONFIRMED, v1.8, amended to v1.9 in the write step of this confirm) and Novel-Part Spec 1.1.1 (CONFIRMED, v1.10, amended to v1.11 in the same step), both in force (Part 38 Rule 9.1.1); completed on 2026-10-23 at the one Gate 2 of /create-chapter, all eight Area blocks written whole as WRITTEN(1.1.1.009), with the as-built differences recorded in section 7; what the written Chapter shows is established by its delivery, and what only this spec plans is still a plan (Part 38 Rule 1.3.2); the author's completion answers were given on 2026-10-31 at /next-part and are written in section 6 and in the last group of section 7, in the one write step of the confirm of the next spec in the chain, bottom-up (Rule 9.4.4); the status stays COMPLETED)
-**Spec Version:** v1.0 | **Confirmed:** 2026-10-22 via [CONFIRM SPEC] given in chat (v1.0, written to this file on 2026-10-22) | **Completed:** 2026-10-23 at the one Gate 2 of /create-chapter (all eight Areas written whole) | **Completion answers:** 2026-10-31 at /next-part (written in section 6 and in the last group of section 7)
-**Last Updated:** 2026-10-31 (the completion answers of section 6 and the last group of section 7, written at /next-part; no plan content and no Area text changed) | **Last Sync:** 2026-10-23 (the one Gate 2 of /create-chapter, Ref: 1.1.1.009: the eight Area rows flipped to WRITTEN(1.1.1.009), the Signatures-fired cells read against the written text, the planted setups stamped, variances and settlements noted, the Completion Record written, Spec Status COMPLETED)
+**Spec Status:** CONFIRMED
+**Spec Version:** v1.0 | **Confirmed:** 2026-10-22 via [CONFIRM SPEC] given in chat (v1.0, written to this file on 2026-10-22)
+**Last Updated:** 2026-12-07 (reset-story rollback) | **Last Sync:** none for the current run (prior sync retained in rollback history)
 **Light Continuity Audit:** the date and verdict are not carried in the files staged for the write and are recorded here by the orchestrating command (Part 38 Rule 3.3.2); the staged reading was "not yet run; due before the confirm"
-**Built-against stamp:** Chapter 008 (Chapter Spec 1.1.1.008, COMPLETED, v1.0, six Area blocks written whole as WRITTEN(1.1.1.008) on 2026-10-22), 2026-10-22. The calendar ledger's Current Position read 1247.2.21 / PD 49, last written Area 1.1.1.008, Open Chapter 1.1.1.008 with the recorded window PD 49 to PD 49, when this draft was made. The rulings on which this draft rests are the author's, given in chat on 2026-10-22, and were in no ledger and in neither parent spec when this draft was made. Ledger entries the Chapter leans on, by name only: the side files `corin-vale`, `ossian-kade`, `bastion-crowe` and the Tier C rows of Hadric Stoll, Wenna Tarr, Halric Mear and Brya Tull; the villain file `wulfric-rask`; the hero files `aeries`, `varys` and `valia`, and off the page `aalia`, `varya`, `aegon`, `hercules` and `bison`; the place files `twinpost`, `windward-pass`, `windward-range`, `stonemill-crossing`, `hammer-and-hilt-gate`, `bellway`, `azorion`, `azure-sky-palace`, `signet-court`, `highgale`, `aerie-plateau`, `aerie-palace` and `gale-kingdom`; the faction files `northern-accord-expeditionary-wing`, `redhaft-vanguard`, `azure-sky-military`, `gale-kingdom-military`, `gale-kingdom-state` and `azure-sky-kingdom-state`; the distance ledger (DIST-002, DIST-003, DIST-011, DIST-014); the register `ledger-named-items` (the *Hourline*, the *Kite Line*); the Manual Ledger rows of `CRV`, `WLR` and the Tier C row of Hadric Stoll; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Rules read for the build: Part 30 (Laws P30-L5, P30-L8 and P30-L9, the Section 1 entry and the Setups table) and the Canon Amendment of 2026-10-22 (written to Part 30 in the write step of the confirm); Part 36 Areas 4, 11, 12, 17 and 18 to 27; Part 38; Part 39 Areas 4, 41 and 44 with Rule 39.23.1.5; Part 41 Areas 2 to 6; Part 3 Rules 1.7.2, 1.7.3 and 1.7.6; Part 5 Areas 5, 12, 14 and 16; Part 44 Areas 3 to 8; Part 45 Areas 11 and 12; Part 27 Area 1; Part 29 Rules 29.2.1.1c, 29.2.1.7a and 29.12.1.3; the Chapter Specs 1.1.1.005, 1.1.1.006 and 1.1.1.008 as the applied models. Where the spec and the ledger differ, the ledger stands. The ledger entries and the calendar row of this Chapter are written by the ledger lane at the Gate 2 of the Chapter, and the pre-draft ledger step of section 5.0c is written right after the confirm; neither is recorded in the body of this spec.
+**Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section; calendar 1247.1.1 / PD 1), 2026-12-07. Ledger entries the Chapter leans on, by name only: the side files `corin-vale`, `ossian-kade`, `bastion-crowe` and the Tier C rows of Hadric Stoll, Wenna Tarr, Halric Mear and Brya Tull; the villain file `wulfric-rask`; the hero files `aeries`, `varys` and `valia`, and off the page `aalia`, `varya`, `aegon`, `hercules` and `bison`; the place files `twinpost`, `windward-pass`, `windward-range`, `stonemill-crossing`, `hammer-and-hilt-gate`, `bellway`, `azorion`, `azure-sky-palace`, `signet-court`, `highgale`, `aerie-plateau`, `aerie-palace` and `gale-kingdom`; the faction files `northern-accord-expeditionary-wing`, `redhaft-vanguard`, `azure-sky-military`, `gale-kingdom-military`, `gale-kingdom-state` and `azure-sky-kingdom-state`; the distance ledger (DIST-002, DIST-003, DIST-011, DIST-014); the register `ledger-named-items` (the *Hourline*, the *Kite Line*); the Manual Ledger rows of `CRV`, `WLR` and the Tier C row of Hadric Stoll; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Rules read for the build: Part 30 (Laws P30-L5, P30-L8 and P30-L9, the Section 1 entry and the Setups table) and the Canon Amendment of 2026-10-22 (written to Part 30 in the write step of the confirm); Part 36 Areas 4, 11, 12, 17 and 18 to 27; Part 38; Part 39 Areas 4, 41 and 44 with Rule 39.23.1.5; Part 41 Areas 2 to 6; Part 3 Rules 1.7.2, 1.7.3 and 1.7.6; Part 5 Areas 5, 12, 14 and 16; Part 44 Areas 3 to 8; Part 45 Areas 11 and 12; Part 27 Area 1; Part 29 Rules 29.2.1.1c, 29.2.1.7a and 29.12.1.3; the Chapter Specs 1.1.1.005, 1.1.1.006 and 1.1.1.008 as the applied models. Where the spec and the ledger differ, the ledger stands. The ledger entries and the calendar row of this Chapter are written by the ledger lane at the Gate 2 of the Chapter, and the pre-draft ledger step of section 5.0c is written right after the confirm; neither is recorded in the body of this spec.
 
 ---
 
@@ -181,7 +181,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Corin wants the supper hour to go as it should: every man fed, every head counted, the night watch set so that nobody watches alone, and the two halves of the post to be one table. The pass kills through small neglects, the paired command has no tiebreak, and a commission for the duty sits uneasily on a man who never asked for one. The stake is thirty-six lives, the wire and the gliders that carry word to two kingdoms, and the Alliance's warmth, which is about to be tested for the first time. Planned turn: the count comes out two short. Planned outcome: a loss (the surprise lands and half the yard is down in a minute) with a first sight of the one thing that will matter later, a company that makes no sound.
 **Viewpoint:** Corin Vale (Tier B, registered; ***Champion Level 2 Mid***, given in the opening lines by one short identification)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because Scene S25 is a battle and the author set it Fast; the supper is cut to what the strike needs, and the warmth is shown in strokes
@@ -265,15 +265,15 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Corin | `B39-L05-FOOD-05` (THE SERVED TABLE) | anchor 1: the others served first, his own bowl last | first on the page | 1.1.1.009 |
-| Corin | `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature) | anchors 1 and 4: counts at the table and comes out two short | first on the page | 1.1.1.009 |
-| Corin | `B39-L29-BEFORE-06` (THE OTHERS FIRST, Signature) | anchors 1 and 2: the others' gear and state before his own | first on the page | 1.1.1.009 |
-| Corin | `B39-L16-CORRECT-05` (THE WAR ON SMALL NEGLECT) | anchor 2: the wet boot and the dry pair from the top of his own pack (the plan read a wet sock; the Variance group records the difference) | first on the page | 1.1.1.009 |
-| Corin | `B39-L23-OWN-99` (THE ROLL-BOOK, immutable) | anchors 1 and 3: the book open on the bench; the Gale order entered in it | first on the page | 1.1.1.009 |
-| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchors 2 and 5: he knows the men's circumstances and acts on them | first on the page | 1.1.1.009 |
-| Corin | `B39-L29-HANDS-05` (THE HALT ENTRY, Signature) | anchor 3: waiting hands go to writing | first on the page | 1.1.1.009 |
-| Corin | `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK) | anchor 5: the first order of the fight puts a name before a task | first on the page | 1.1.1.009 |
-| Corin | `B39-L19-FRICTION-05` (absorbs cross-faction friction personally) | anchor 3: the Gale custom of no paper met without comment | first on the page | 1.1.1.009 |
+| Corin | `B39-L05-FOOD-05` (THE SERVED TABLE) | anchor 1: the others served first, his own bowl last | first on the page | — |
+| Corin | `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature) | anchors 1 and 4: counts at the table and comes out two short | first on the page | — |
+| Corin | `B39-L29-BEFORE-06` (THE OTHERS FIRST, Signature) | anchors 1 and 2: the others' gear and state before his own | first on the page | — |
+| Corin | `B39-L16-CORRECT-05` (THE WAR ON SMALL NEGLECT) | anchor 2: the wet boot and the dry pair from the top of his own pack (the plan read a wet sock; the Variance group records the difference) | first on the page | — |
+| Corin | `B39-L23-OWN-99` (THE ROLL-BOOK, immutable) | anchors 1 and 3: the book open on the bench; the Gale order entered in it | first on the page | — |
+| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchors 2 and 5: he knows the men's circumstances and acts on them | first on the page | — |
+| Corin | `B39-L29-HANDS-05` (THE HALT ENTRY, Signature) | anchor 3: waiting hands go to writing | first on the page | — |
+| Corin | `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK) | anchor 5: the first order of the fight puts a name before a task | first on the page | — |
+| Corin | `B39-L19-FRICTION-05` (absorbs cross-faction friction personally) | anchor 3: the Gale custom of no paper met without comment | first on the page | — |
 Dimensions shown with the Signatures (information): `B39-L14-DELTA-07` (the warmth to the men of his own half, closed upward), `B39-L19-INGROUP-01` (marked relaxation inside the squad), `B39-L03-JOY-04` (pleasure shown as teasing, once, at the table), `B39-L19-OUTGROUP-03` (the Gale half met on a pre-set register), `B39-L25-OPEN-02` (he never strikes first and waits to be committed against).
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none is opened in the ledger (`corin-vale` 11.3a reads OPEN-AREA); the first payment of `B39-L36-COST-02` is planned in Area 04 and not here.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -292,7 +292,7 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-07` (the warm
 **Want, obstacle, stake:** Stavik wants a line with a wall at its back and every Gale soldier he can reach standing in it; he wants the Azure Sky half beside him and not across a yard from him. The racks are on the wrong side, the dark has come, the two halves are cut apart, and he has met these Azure Sky soldiers only as a table-mate for a season and has never fought beside them. The stake is the Gale half, the post staff in the wire house and the one thing the paired command has never been tested for, whether two men who outrank neither can hold one line. Planned turn: the halberd butt on the stone. Planned outcome: a partial win (a line is formed and holds) at a cost (five more dead) and a tall man walking.
 **Viewpoint:** Gunnar Stavik (Tier B, new; the registration is blocking, R1; ***Warrior Level 9 High***)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is the second phase of the battle (the Part 2 anchor-type default for action); the glider ledge and the hooks are cut to what the rally needs
@@ -351,7 +351,7 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-07` (the warm
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the tall man walking in the open (pays in Area 03); Stavik's cut forearm (carried to Areas 04, 07 and 08); the Declarations spoken aloud (pay in Area 04 as the count and the post staff's safety); the link of the halves (pays in Areas 04 and 08); each of these is planted in the written Chapter, 1.1.1.009
-- **Carried or paid off here:** the halberd butt struck once on the stone to draw the company back (planted in 1.1.1.003.03), shown; the squad leader's exact hook (planted in 1.1.1.003.02 and 1.1.1.005.02), shown
+- **Carried or paid off here:** the halberd butt struck once on the stone to draw the company back (planned planted at 1.1.1.003.03), shown; the squad leader's exact hook (planned planted at 1.1.1.003.02 and 1.1.1.005.02), shown
 - **Consequences landing here (optional):** five more deaths; the Gale half's losses mount (the author rules the grade at the Gate 2)
 
 **Emotional line**
@@ -377,14 +377,14 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-07` (the warm
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Stavik | `B39-L15-ORDER-03` (states the objective and leaves the method; the place and the task in whole sentences) | anchor 3: the call to the Gale half, to the bank and the task after it (filled from his registration, Tier B interview of 2026-10-22) | first on the page | 1.1.1.009 |
-| Stavik | `B39-L08-REFLEX-04` (secures the position first and helps second) | anchors 2 and 3: the men still standing before the squad leader, and the bank before the hurt (filled from his registration) | first on the page | 1.1.1.009 |
-| Stavik | `B39-L25-TARGET-05` (whoever threatens a third party he is protecting) | anchor 3: the fourth-Level raider at a hurt man's back (filled from his registration) | first on the page | 1.1.1.009 |
-| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 2: the name "Orm Haldane" said aloud, then "I am angry about it" (filled from his registration) | first on the page | 1.1.1.009 |
-| Stavik | `B39-L02-LEAD-09` (reads draught and air first) | anchor 1: the draught that tells him of the shed before his eyes do (filled from his registration) | fires again (first in Area 01, where he turns his head to the draught at the open side of the lean-to) | 1.1.1.009 |
-| Corin (heard, not viewpoint) | `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK) | anchor 3: his calls across the yard | fires again | 1.1.1.009 |
-| The squad leader | `B39-L03-CHANNEL-03` (feeling into precision) | anchors 2 and 5: each hook more exact than the one before | fires again (Chapters 003 and 005) | 1.1.1.009 |
-| The leader | `B39-L15-ORDER-99` (the sign, the count and the bare order) | anchor 6: the halberd butt struck once | fires again (Chapters 003 and 005) | 1.1.1.009 |
+| Stavik | `B39-L15-ORDER-03` (states the objective and leaves the method; the place and the task in whole sentences) | anchor 3: the call to the Gale half, to the bank and the task after it (filled from his registration, Tier B interview of 2026-10-22) | first on the page | — |
+| Stavik | `B39-L08-REFLEX-04` (secures the position first and helps second) | anchors 2 and 3: the men still standing before the squad leader, and the bank before the hurt (filled from his registration) | first on the page | — |
+| Stavik | `B39-L25-TARGET-05` (whoever threatens a third party he is protecting) | anchor 3: the fourth-Level raider at a hurt man's back (filled from his registration) | first on the page | — |
+| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 2: the name "Orm Haldane" said aloud, then "I am angry about it" (filled from his registration) | first on the page | — |
+| Stavik | `B39-L02-LEAD-09` (reads draught and air first) | anchor 1: the draught that tells him of the shed before his eyes do (filled from his registration) | fires again (first in Area 01, where he turns his head to the draught at the open side of the lean-to) | — |
+| Corin (heard, not viewpoint) | `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK) | anchor 3: his calls across the yard | fires again | — |
+| The squad leader | `B39-L03-CHANNEL-03` (feeling into precision) | anchors 2 and 5: each hook more exact than the one before | fires again (Chapters 003 and 005) | — |
+| The leader | `B39-L15-ORDER-99` (the sign, the count and the bare order) | anchor 6: the halberd butt struck once | fires again (Chapters 003 and 005) | — |
 Dimensions shown with the Signatures (information): `B39-L01-STILL-01` and `B39-L01-GAIT-01` of the leader, in the walk; `B39-L29-BEFORE-03` of the leader (the wait before the sign, silent), if the draft shows his stillness at the trees' edge.
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none planned for Stavik until his registration states them.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -403,7 +403,7 @@ Dimensions shown with the Signatures (information): `B39-L01-STILL-01` and `B39-
 **Want, obstacle, stake:** Corin wants the line to stand and every man in it to see morning, and he wants the man who walks to stop walking. The press that takes his men's knees, the numbers of the centre rank, his own opened leg and a rule of his that he does not strike first stand in the way. The stake is the pressed line, the young soldier and the fifteen paces; the choice is between the man and the men. Planned turn: the choice of the men over the kill. Planned outcome: a win (the line rises and the centre rank breaks) at a cost (four more dead, Corin's leg, and a leader who lives) and a raised hand.
 **Viewpoint:** Corin Vale (Tier B, registered; Level given in Area 01)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is the third phase of the battle and its centre (the Part 2 anchor-type default for action); the press, the walk and the one exchange are each cut to the step they need
@@ -460,7 +460,7 @@ Dimensions shown with the Signatures (information): `B39-L01-STILL-01` and `B39-
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** Corin's opened leg (carried to Areas 04, 05 and 06); the leader alive and deeply wounded (carried; the reader alone knows who he is); the raised hand that has not come down (pays in Area 04); each of these is planted in the written Chapter, 1.1.1.009
-- **Carried or paid off here:** the Cast stroke ***Axefall Decree*** with its visible cost and the raised hand that ends the raid (planted in 1.1.1.003.03 and 1.1.1.005.02), shown from the defenders' side; Corin's sabre, kept for years (planted in Area 01), drawn on the page
+- **Carried or paid off here:** the Cast stroke ***Axefall Decree*** with its visible cost and the raised hand that ends the raid (planned planted at 1.1.1.003.03 and 1.1.1.005.02), shown from the defenders' side; Corin's sabre, kept for years (planted in Area 01), drawn on the page
 - **Consequences landing here (optional):** four more deaths (Part 27: a significant consequence for the Wing) and Corin's choice of his men over the kill (a personal one for him)
 
 **Emotional line**
@@ -486,14 +486,14 @@ Dimensions shown with the Signatures (information): `B39-L01-STILL-01` and `B39-
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Corin | `B39-L29-BEFORE-06` (THE OTHERS FIRST) | anchor 5: the men before the kill | fires again | 1.1.1.009 |
-| Corin | `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK) | anchor 3: the young soldier called by name and given a task | fires again | 1.1.1.009 |
-| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchors 3 and 5: he knows whose son and whose debt the young soldier is | fires again | 1.1.1.009 |
-| The leader | `B39-L15-ORDER-99` (the sign, the count and the bare order) | anchors 1 and 7: the butt on the stone, the hand raised and kept up | fires again | 1.1.1.009 |
-| The leader | `B39-L01-STILL-01` and `B39-L01-GAIT-01` | anchor 1: the walk | fires again | 1.1.1.009 |
-| The leader | `B39-L26-WEAKER-09` (lets his weight go before him) | anchors 1 and 2: his qi reaches the line first | fires again | 1.1.1.009 |
-| The leader | `B39-L36-COST-10` (ends it himself, in the open) | anchors 1 to 4: he walks alone into the yard and pays | fires again | 1.1.1.009 |
-| The squad leader | `B39-L03-CHANNEL-03` (feeling into precision) | anchor 6: the last hook goes wide for the first time (written as Corin's sense catching his weight "jump and swing wide" as Stavik's blow comes down) | fires again | 1.1.1.009 |
+| Corin | `B39-L29-BEFORE-06` (THE OTHERS FIRST) | anchor 5: the men before the kill | fires again | — |
+| Corin | `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK) | anchor 3: the young soldier called by name and given a task | fires again | — |
+| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchors 3 and 5: he knows whose son and whose debt the young soldier is | fires again | — |
+| The leader | `B39-L15-ORDER-99` (the sign, the count and the bare order) | anchors 1 and 7: the butt on the stone, the hand raised and kept up | fires again | — |
+| The leader | `B39-L01-STILL-01` and `B39-L01-GAIT-01` | anchor 1: the walk | fires again | — |
+| The leader | `B39-L26-WEAKER-09` (lets his weight go before him) | anchors 1 and 2: his qi reaches the line first | fires again | — |
+| The leader | `B39-L36-COST-10` (ends it himself, in the open) | anchors 1 to 4: he walks alone into the yard and pays | fires again | — |
+| The squad leader | `B39-L03-CHANNEL-03` (feeling into precision) | anchor 6: the last hook goes wide for the first time (written as Corin's sense catching his weight "jump and swing wide" as Stavik's blow comes down) | fires again | — |
 Dimensions shown with the Signatures (information): `B39-L25-ESCAL-01` of Corin (strict proportionality: one cut for one cut), `B39-L25-TARGET-05` (targets whoever threatens a third party he is protecting), `B39-L25-OPEN-02` (he never strikes first and waits to be committed against), `B39-L25-HURT-07` (continues without appearing to register the hit), `B39-L03-CHANNEL-01` (feeling goes into the hands), `B39-L03-ONSET-05` (feeling arrives only when the responsibility ends), `B39-L27-FEAR-01` (fear makes him very still and very precise).
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none opened.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -513,7 +513,7 @@ Dimensions shown with the Signatures (information): `B39-L25-ESCAL-01` of Corin 
 **Want, obstacle, stake:** Corin wants every man accounted for by name, the dead in a row and the living bound, and the news carried to his king before it can be carried wrong. His own leg, the dark, the thoroughness that keeps him at the count when he should be at a bandage and a paired command with no tiebreak all stand in the way. The stake is the record of the dead, the post staff, the hurt men and two kings who have no other word. Planned turn: the strip of red and the entry for a man with no name. Planned outcome: a quiet win (the post is held and the dead are named) at a cost the count states plainly.
 **Viewpoint:** Corin Vale (Tier B, registered)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area carries the end of the fight and its first hour (the Part 2 anchor-type default for action and its aftermath); the count is cut to the names that matter and the decision to the exchanges it needs
@@ -595,19 +595,19 @@ Dimensions shown with the Signatures (information): `B39-L25-ESCAL-01` of Corin 
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Corin | `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature) | anchor 4: the count by the embers' light | fires again | 1.1.1.009 |
-| Corin | `B39-L06-MEM-02` (THE REMEMBERED NAMES) | anchor 4: the dead named aloud | first on the page | 1.1.1.009 |
-| Corin | `B39-L23-OWN-99` (THE ROLL-BOOK, immutable) | anchors 6 and 11: the book open, the new line, the strip folded in | fires again | 1.1.1.009 |
-| Corin | `B39-L29-HANDS-05` (THE HALT ENTRY, Signature) | anchor 11: waiting hands go to writing | fires again | 1.1.1.009 |
-| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchor 4: whose son, whose debt, whose mother each name carries | fires again | 1.1.1.009 |
-| Corin | `B39-L13-DEBT-99` (THE OWED LEDGER) | anchor 11: the dead men's pay and leave entered as debts the institution must clear | first on the page | 1.1.1.009 |
-| The leader | `B39-L25-RETREAT-04` (covers the retreat and leaves last) | anchor 1 | fires again | 1.1.1.009 |
-| The leader | `B39-L25-POST-02` (counts and checks their people first) | anchor 1: the fallen and the wounded carried first | fires again | 1.1.1.009 |
-| The leader | `B39-L15-ORDER-99` | anchor 1: the hand up and kept up | fires again | 1.1.1.009 |
-| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 4: the nine of Gale said aloud, once and flat, without a book (filled from his registration, Tier B interview of 2026-10-22) | fires again (first in Area 02) | 1.1.1.009 |
-| Stavik | `B39-L20-SEAL-08` (names witnesses where none is required; immutable) | anchors 9 and 10: the handover to Haldor Vinje and the message for Aeries, each with its witnesses named (filled from his registration) | fires again (first in Area 01) | 1.1.1.009 |
-| Stavik | `B39-L15-DEGRADE-05` (under loss he falls back on form) | anchor 9: the standing orders spoken over, in the open, before he rides (filled from his registration) | first on the page | 1.1.1.009 |
-| Stavik | `B39-L02-BLIND-04` (does not notice his own condition until it is named) | anchor 7: his forearm, open, until Corin names it ("Commander, your forearm is open") (filled from his registration) | first on the page | 1.1.1.009 |
+| Corin | `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature) | anchor 4: the count by the embers' light | fires again | — |
+| Corin | `B39-L06-MEM-02` (THE REMEMBERED NAMES) | anchor 4: the dead named aloud | first on the page | — |
+| Corin | `B39-L23-OWN-99` (THE ROLL-BOOK, immutable) | anchors 6 and 11: the book open, the new line, the strip folded in | fires again | — |
+| Corin | `B39-L29-HANDS-05` (THE HALT ENTRY, Signature) | anchor 11: waiting hands go to writing | fires again | — |
+| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchor 4: whose son, whose debt, whose mother each name carries | fires again | — |
+| Corin | `B39-L13-DEBT-99` (THE OWED LEDGER) | anchor 11: the dead men's pay and leave entered as debts the institution must clear | first on the page | — |
+| The leader | `B39-L25-RETREAT-04` (covers the retreat and leaves last) | anchor 1 | fires again | — |
+| The leader | `B39-L25-POST-02` (counts and checks their people first) | anchor 1: the fallen and the wounded carried first | fires again | — |
+| The leader | `B39-L15-ORDER-99` | anchor 1: the hand up and kept up | fires again | — |
+| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 4: the nine of Gale said aloud, once and flat, without a book (filled from his registration, Tier B interview of 2026-10-22) | fires again (first in Area 02) | — |
+| Stavik | `B39-L20-SEAL-08` (names witnesses where none is required; immutable) | anchors 9 and 10: the handover to Haldor Vinje and the message for Aeries, each with its witnesses named (filled from his registration) | fires again (first in Area 01) | — |
+| Stavik | `B39-L15-DEGRADE-05` (under loss he falls back on form) | anchor 9: the standing orders spoken over, in the open, before he rides (filled from his registration) | first on the page | — |
+| Stavik | `B39-L02-BLIND-04` (does not notice his own condition until it is named) | anchor 7: his forearm, open, until Corin names it ("Commander, your forearm is open") (filled from his registration) | first on the page | — |
 Dimensions shown with the Signatures (information): `B39-L15-DEGRADE-07` (under loss he insists on counting and naming the losses before continuing), `B39-L20-DEAD-06` (the record kept before the dead), `B39-L27-GRIEF-05` (grief converted into provision for other people: the hurt bound, the post staff seen to), `B39-L25-POST-02` of Corin (after combat counts and checks his people first), `B39-L25-HURT-07` (continues without appearing to register the hit) and `B39-L25-PAIN-06` (apologises for his pain, absurdly), `B39-L02-BLIND-04` (does not notice his own condition until named), `B39-L19-FRICTION-05` and `B39-L19-OUTGROUP-03` at the handover (he stands as the witness who is not of Gale and observes the host's form exactly), `B39-L09-DISCLOSE-04` (full disclosure downward).
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none opened in the ledger. The first payment of `B39-L36-COST-02` (due "in the Area where the slowness or the spent hours are made to cost him something visible") is planned here: the count keeps him an hour on his leg.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -628,7 +628,7 @@ Dimensions shown with the Signatures (information): `B39-L15-DEGRADE-07` (under 
 **Want, obstacle, stake:** Corin wants to reach the Grand Marshal with the count whole and the four soldiers seen to, and he wants the telling done before the capital's own reading of a dead wire hardens. His leg, the stick, the morning crowd at the Gate and the rule that a report goes upward first stand in the way. The stake is the report itself and the four soldiers, who have seen what he has. Planned turn: the carter's dead wire. Planned outcome: a quiet gain (the Gate is passed, the four are seen to, the runner is gone ahead) with the weight of the telling carried to the door.
 **Viewpoint:** Corin Vale (Tier B, registered)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the Azure Sky side's world-building approach with a soldiers' talk and a long walk (the Part 2 anchor-type defaults for establishing); the author set it Slow
@@ -656,7 +656,7 @@ Dimensions shown with the Signatures (information): `B39-L15-DEGRADE-07` (under 
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the runner sent ahead to the Grand Marshal's office (pays in Area 06, where Kade and Crowe are in the room); the thaw crew that will go up in company (carried, off the page); the four soldiers left at the Accord Hall (carried); the dead wire read as the thaw (pays in Area 06, where it is named as cut and not clamped); each of these is planted in the written Chapter, 1.1.1.009
-- **Carried or paid off here:** the credit for the makers (planted in Chapters 003 and 007 and in the Novel-Part Spec's register), paid by the third ordinary mouth; the paired morning bells and the Gate that opens on the second stroke (planted in 1.1.1.001.04 and the ledger), met in use; the muster stone and the wardens' roll (planted in the ledger), met in use; the Accord Hall (author-named in the ledgers), first on the page; the roll-book out at every halt (planted in Area 01), carried
+- **Carried or paid off here:** the credit for the makers (planted in Chapters 003 and 007 and in the Novel-Part Spec's register), paid by the third ordinary mouth; the paired morning bells and the Gate that opens on the second stroke (planned planted at 1.1.1.001.04 and the ledger), met in use; the muster stone and the wardens' roll (planted in the ledger), met in use; the Accord Hall (author-named in the ledgers), first on the page; the roll-book out at every halt (planted in Area 01), carried
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -682,13 +682,13 @@ Dimensions shown with the Signatures (information): `B39-L15-DEGRADE-07` (under 
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Corin | `B39-L29-HANDS-05` (THE HALT ENTRY, Signature) | anchor 1: the book out at the last halt | fires again | 1.1.1.009 |
-| Corin | `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature) | anchors 1 and 6: counts the four at the halt and at the stone | fires again | — (not written: the page reads the four's feet at the halt and gives their names to the clerk at the Accord Hall, and shows no count of heads) |
-| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchors 2 and 7: he knows what each of the four has at home | fires again | 1.1.1.009 |
-| Corin | `B39-L16-CORRECT-05` (THE WAR ON SMALL NEGLECT) | anchor 3: the thaw crew to go up in company with water and bandage | fires again | 1.1.1.009 |
-| Wenna Tarr | `B39-L29-HANDS-02` (maintenance in any wait, Signature) | anchor 3: the hub pin | first on the page | 1.1.1.009 |
-| Halric Mear | `B39-L10-NAME-06` (the name first in every address, Signature) | anchor 6: "Corin Vale, Captain of the Wing" before anything else | first on the page | 1.1.1.009 |
-| Brya Tull | `B39-L01-STILL-02` (some part always moving, Signature) | anchor 6: she stops moving when she sees the faces | first on the page | 1.1.1.009 |
+| Corin | `B39-L29-HANDS-05` (THE HALT ENTRY, Signature) | anchor 1: the book out at the last halt | fires again | — |
+| Corin | `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature) | anchors 1 and 6: counts the four at the halt and at the stone | fires again | — |
+| Corin | `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable) | anchors 2 and 7: he knows what each of the four has at home | fires again | — |
+| Corin | `B39-L16-CORRECT-05` (THE WAR ON SMALL NEGLECT) | anchor 3: the thaw crew to go up in company with water and bandage | fires again | — |
+| Wenna Tarr | `B39-L29-HANDS-02` (maintenance in any wait, Signature) | anchor 3: the hub pin | first on the page | — |
+| Halric Mear | `B39-L10-NAME-06` (the name first in every address, Signature) | anchor 6: "Corin Vale, Captain of the Wing" before anything else | first on the page | — |
+| Brya Tull | `B39-L01-STILL-02` (some part always moving, Signature) | anchor 6: she stops moving when she sees the faces | first on the page | — |
 Dimensions shown with the Signatures (information): `B39-L09-DISCLOSE-04` of Corin (full disclosure downward to the four, minimal upward to the wardens), `B39-L09-MECH-06` (an answer so brief it forecloses follow-up, to the carter), `B39-L25-HURT-07` and `B39-L02-BLIND-04` (the leg unnoticed until a warden names it), `B39-L19-RANKMOD-02` (verbal only upward).
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none opened.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; a child may be glimpsed and none is a speaker.
@@ -707,7 +707,7 @@ Dimensions shown with the Signatures (information): `B39-L09-DISCLOSE-04` of Cor
 **Want, obstacle, stake:** Corin wants the report made whole and in order, the dead named, his breaches said and the strip put in the Grand Marshal's hand, and then a chair. The Court's forms, the silence of the room, his leg and his habit of saying the hard thing briefly stand in the way. The stake is the count of the dead, the post and the four soldiers, the honest saying of a mistake, and the first knowledge at the Azure Sky court that the company has struck a third time and what it wears. Planned turn: the strip in the Grand Marshal's hand. Planned outcome: a quiet win (the report is heard in full and believed, because a hand has touched the proof) at a cost (nothing can be done today) and no word sent to Gale.
 **Viewpoint:** Corin Vale (Tier B, registered)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a report in a room (the Part 2 anchor-type default for dialogue); the author set it Medium
@@ -735,7 +735,7 @@ Dimensions shown with the Signatures (information): `B39-L09-DISCLOSE-04` of Cor
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** Kade's own going to the ground (carried to Novel-Part 2); the private narrowing by place (carried; the reader holds it); the strip in the Grand Marshal's keeping (carried); the wire cut and not clamped (carried to the technology thread in Novel-Part 2); the news not yet sent to Gale (pays in Area 08, where Gale hears it a day later); each of these is planted in the written Chapter, 1.1.1.009
-- **Carried or paid off here:** the runner's one fact (planted in Area 05), paid; the dead wire read as the thaw (planted in Area 05), paid; the strip and the count (planted in Area 04), paid; Corin's message to Gale (planted in Area 04), told as a breach; the three kingdoms by position (planted in 1.1.1.008.06), narrowed by place; the clamp on the wire (planted in 1.1.1.003), set beside a cut; the paired acknowledgement and the room that gives it back (planted in 1.1.1.003)
+- **Carried or paid off here:** the runner's one fact (planted in Area 05), paid; the dead wire read as the thaw (planted in Area 05), paid; the strip and the count (planted in Area 04), paid; Corin's message to Gale (planted in Area 04), told as a breach; the three kingdoms by position (planned planted at 1.1.1.008.06), narrowed by place; the clamp on the wire (planned planted at 1.1.1.003), set beside a cut; the paired acknowledgement and the room that gives it back (planned planted at 1.1.1.003)
 - **Consequences landing here (optional):** the Azure Sky court learns of eighteen dead of the Wing, nine of them its own (Part 27: a major consequence for the Wing and the court; the author rules the grade at the Gate 2)
 
 **Emotional line**
@@ -761,19 +761,19 @@ Dimensions shown with the Signatures (information): `B39-L09-DISCLOSE-04` of Cor
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Kade | `B39-L06-INFO-99` (HE TOUCHES THE THING, immutable) | anchor 7: the strip in his hand before he speaks | fires again (first in Chapter 003) | 1.1.1.009 |
-| Kade | `B39-L15-ORDER-99` (ORDERS FOR TIRED PEOPLE: objective, means, limits) | anchor 7: the three slots, here a statement of his own conduct | fires again | 1.1.1.009 |
-| Kade | `B39-L10-SILENCE-99` (SILENCE AS INSPECTION) | anchors 2 to 6: he says nothing through the report | fires again | 1.1.1.009 |
-| Crowe | `B39-L15-ANNOUNCE-99` (NAMING IT OUT LOUD) | anchor 8: the flat statement of what he knows and does not know | fires again | 1.1.1.009 |
-| Crowe | `B39-L06-HORIZON-99` (THE ABSURD CONTINGENCY) and the code's question | anchor 8: "and if it came tomorrow" | first on the page | 1.1.1.009 |
-| Crowe | `B39-L01-HANDS-99` (THE TOKEN IN THE HAND) | throughout: the brass disc turned palm to palm | fires again | 1.1.1.009 |
-| Varys | `B39-L15-ANNOUNCE-99` (IMMEDIATE AND ALOUD) set against the author's ruling that he is silent until the report ends | anchors 2 to 9: the silence, then one question | fires again, and is held back (Check #21 item) | — (held back, as the plan allowed: the code does not fire; the Audit group records it) |
-| Varys | `B39-L15-RECV-01` (his registered hearing form: silent until the report is finished, then one question; a row added at the Gate 2, since the plan row above names the code held back) | anchors 2 to 9: the silence through the report, then one question | fires again (seen in Chapter 003) | 1.1.1.009 |
-| Varys | `B39-L21-ASSEMBLY-99` (THE FLOOR, NOT THE THRONE) | the room: he stands or sits on the floor level, the dais unused | fires again | 1.1.1.009 |
-| Valia | `B39-L06-DILEM-04` (THE WORST FIRST, SAID ALOUD) | anchor 9: the one line, "then it was not the delta", is a worst-first reading by place and not a verdict | fires again | 1.1.1.009 |
-| Valia | `B39-L17-AFFECT-99` (THE HELD SILENCE) and `B39-L02-DEFORM-99` (THE WOUND-READER) | throughout: the held silence; the way she reads his leg from how he stands | fires again | 1.1.1.009 |
-| Corin | `B39-L07-COUNT-01`, `B39-L06-MEM-02`, `B39-L13-DOWN-05` | anchor 2: the count of eighteen by name | fires again | 1.1.1.009 |
-| Corin | `B39-L09-DISCLOSE-04` and `B39-L13-UP-03` (brief past the point of comfort, problems unsoftened) | anchors 2 to 6: the report; the breaches told before anyone asks | fires again | 1.1.1.009 |
+| Kade | `B39-L06-INFO-99` (HE TOUCHES THE THING, immutable) | anchor 7: the strip in his hand before he speaks | fires again (first in Chapter 003) | — |
+| Kade | `B39-L15-ORDER-99` (ORDERS FOR TIRED PEOPLE: objective, means, limits) | anchor 7: the three slots, here a statement of his own conduct | fires again | — |
+| Kade | `B39-L10-SILENCE-99` (SILENCE AS INSPECTION) | anchors 2 to 6: he says nothing through the report | fires again | — |
+| Crowe | `B39-L15-ANNOUNCE-99` (NAMING IT OUT LOUD) | anchor 8: the flat statement of what he knows and does not know | fires again | — |
+| Crowe | `B39-L06-HORIZON-99` (THE ABSURD CONTINGENCY) and the code's question | anchor 8: "and if it came tomorrow" | first on the page | — |
+| Crowe | `B39-L01-HANDS-99` (THE TOKEN IN THE HAND) | throughout: the brass disc turned palm to palm | fires again | — |
+| Varys | `B39-L15-ANNOUNCE-99` (IMMEDIATE AND ALOUD) set against the author's ruling that he is silent until the report ends | anchors 2 to 9: the silence, then one question | fires again, and is held back (Check #21 item) | — |
+| Varys | `B39-L15-RECV-01` (his registered hearing form: silent until the report is finished, then one question; a row added at the Gate 2, since the plan row above names the code held back) | anchors 2 to 9: the silence through the report, then one question | fires again (seen in Chapter 003) | — |
+| Varys | `B39-L21-ASSEMBLY-99` (THE FLOOR, NOT THE THRONE) | the room: he stands or sits on the floor level, the dais unused | fires again | — |
+| Valia | `B39-L06-DILEM-04` (THE WORST FIRST, SAID ALOUD) | anchor 9: the one line, "then it was not the delta", is a worst-first reading by place and not a verdict | fires again | — |
+| Valia | `B39-L17-AFFECT-99` (THE HELD SILENCE) and `B39-L02-DEFORM-99` (THE WOUND-READER) | throughout: the held silence; the way she reads his leg from how he stands | fires again | — |
+| Corin | `B39-L07-COUNT-01`, `B39-L06-MEM-02`, `B39-L13-DOWN-05` | anchor 2: the count of eighteen by name | fires again | — |
+| Corin | `B39-L09-DISCLOSE-04` and `B39-L13-UP-03` (brief past the point of comfort, problems unsoftened) | anchors 2 to 6: the report; the breaches told before anyone asks | fires again | — |
 Dimensions shown with the Signatures (information): `B39-L19-RANKMOD-02` (the register climbs and the body does not), `B39-L19-CONFORM-01` (the forms exact), `B39-L10-REFUSE-02` (a chair declined with the reason once), `B39-L15-DEGRADE-07` and `B39-L20-DEAD-06` (the losses counted and named before anything else), `B39-L25-PAIN-06` (an apology for the trouble of the leg).
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none opened.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -793,7 +793,7 @@ Dimensions shown with the Signatures (information): `B39-L19-RANKMOD-02` (the re
 **Want, obstacle, stake:** Stavik wants to reach the king with the count whole and the red in his coat, and to be home for the length of one ride through the streets he was born in. Four days of road, a bound arm, the nine names he carries in his head and a silence he has chosen to keep stand in the way. The stake is the count of the Gale dead, which must be said aloud before it is anything, and the first telling of the red. Planned turn: the soldiers' question that he does not answer. Planned outcome: a quiet gain (the city is read, the soldiers are heard, the road is done) with the weight of the telling carried to the Crossing.
 **Viewpoint:** Gunnar Stavik (Tier B, new; the registration is blocking, R1; Level given in Area 01)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the Gale side's world-building ride with a returning man's interior and a soldiers' talk (the Part 2 anchor-type defaults for establishing and aftermath); the author set the Scene's first Area Slow
@@ -821,7 +821,7 @@ Dimensions shown with the Signatures (information): `B39-L19-RANKMOD-02` (the re
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the Host at drill that does not yet know (pays in Area 08 when the Marshal is told); Stavik's silence about Stirrup Ford (pays in Area 08); the soldiers' questions (carried to Area 08, where the red is talked over); the airmen's absent seats at Courier Green (pays in Area 08 in the count); each of these is planted in the written Chapter, 1.1.1.009
-- **Carried or paid off here:** the eight districts of Highgale and the road to the palace (planted in 1.1.1.005.03 as read by the king's wind), met on foot and by horse; the *Kite Line* (planted in 1.1.1.005.03), seen as masts; Hallgerd Vorn's stair, now with a rope (planted in 1.1.1.005.03 and carried in 1.1.1.008.03); the Wind Crossing (planted in 1.1.1.005.03 and .06)
+- **Carried or paid off here:** the eight districts of Highgale and the road to the palace (planned planted at 1.1.1.005.03 as read by the king's wind), met on foot and by horse; the *Kite Line* (planned planted at 1.1.1.005.03), seen as masts; Hallgerd Vorn's stair, now with a rope (planned planted at 1.1.1.005.03 and planned carried at 1.1.1.008.03); the Wind Crossing (planned planted at 1.1.1.005.03 and .06)
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -847,12 +847,12 @@ Dimensions shown with the Signatures (information): `B39-L19-RANKMOD-02` (the re
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Stavik | `B39-L07-FORM-02` (a remembered sentence used as a check: "a thing told before its hearers are gathered is gossip"; immutable) | anchor 3: the silence kept about Stirrup Ford (filled from his registration, Tier B interview of 2026-10-22) | first on the page | 1.1.1.009 |
-| Stavik | `B39-L02-LEAD-09` (reads draught and air first) | anchor 1: the easterly read at the plateau's lip before the road (filled from his registration) | fires again | 1.1.1.009 |
-| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 4: at Courier Green the two names of the airmen kept behind his teeth, "because a name said aloud was a thing finished" (filled from his registration) | fires again | 1.1.1.009 |
-| Stavik | `B39-L02-BLIND-04` (does not notice his own condition until it is named) | anchor 3: the sleeve gone black to the elbow, named by Sten Marrick (filled from his registration) | fires again | 1.1.1.009 |
-| Stavik | `B39-L19-SEAM-03` (warmer to the outsider than the code allows) | anchor 3: he thinks of the Azure Sky commander's book and does not mind that a page somewhere says what he said (filled from his registration) | fires again (first in Area 01) | 1.1.1.009 |
-| Stavik | `B39-L22-ARRIVE-01` (reports first, rests second) | anchors 5 and 6: he does not water the horse or wash his face before the Crossing (filled from his registration) | first on the page | 1.1.1.009 |
+| Stavik | `B39-L07-FORM-02` (a remembered sentence used as a check: "a thing told before its hearers are gathered is gossip"; immutable) | anchor 3: the silence kept about Stirrup Ford (filled from his registration, Tier B interview of 2026-10-22) | first on the page | — |
+| Stavik | `B39-L02-LEAD-09` (reads draught and air first) | anchor 1: the easterly read at the plateau's lip before the road (filled from his registration) | fires again | — |
+| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 4: at Courier Green the two names of the airmen kept behind his teeth, "because a name said aloud was a thing finished" (filled from his registration) | fires again | — |
+| Stavik | `B39-L02-BLIND-04` (does not notice his own condition until it is named) | anchor 3: the sleeve gone black to the elbow, named by Sten Marrick (filled from his registration) | fires again | — |
+| Stavik | `B39-L19-SEAM-03` (warmer to the outsider than the code allows) | anchor 3: he thinks of the Azure Sky commander's book and does not mind that a page somewhere says what he said (filled from his registration) | fires again (first in Area 01) | — |
+| Stavik | `B39-L22-ARRIVE-01` (reports first, rests second) | anchors 5 and 6: he does not water the horse or wash his face before the Crossing (filled from his registration) | first on the page | — |
 Dimensions shown with the Signatures (information): the dimensions are those of Stavik's registration (Section 11 of his file); none was cited before it.
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none planned until Stavik's registration states them.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -871,7 +871,7 @@ Dimensions shown with the Signatures (information): the dimensions are those of 
 **Want, obstacle, stake:** Stavik wants the count said whole and in the right order, the names first and the strip after, and he wants the king and the Marshal to take the red in their hands. The Court in session, the Marshal's questions, the custom that nothing binding is written and the storm-keeper's absence stand in the way. The stake is the nine names, the first telling of the red to a court, and the alliance, whose other commander has asked for the Gale king to come fast. Planned turn: the strip held out at the open edge. Planned outcome: a quiet win (the count is said and heard, the red is seen) at a cost (nothing can be ordered) and a hand-off (the king's word, after the pause, that the matter is talked through with the queen at the visit).
 **Viewpoint:** Gunnar Stavik (Tier B, new; the registration is blocking, R1)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.009)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a report in two places on one terrace (the Part 2 anchor-type default for dialogue and aftermath); the author set it Medium
@@ -899,7 +899,7 @@ Dimensions shown with the Signatures (information): the dimensions are those of 
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the king's word that he and Aalia will talk it through during the visit to Azorion, no day named (carried to Novel-Part 2 as the hand-off; the discussion is owed at the visit); the Marshal's question about the Host (carried); Aalia to be told behind the door (carried, off the page); Gale's lack of any wire of its own beyond the corridor (carried to the technology thread in Novel-Part 2); each of these is planted in the written Chapter, 1.1.1.009
-- **Carried or paid off here:** Stavik's silence about Stirrup Ford (planted in Area 07), paid; the nine names (planted in Area 04), paid; the red strip (planted in Area 04), paid; the handover (planted in Area 04), touched; Korth's empty captain's place (planted in 1.1.1.005.05 and carried), touched and not paid; the Gale custom of saying the thing outdoors, standing, with witnesses named (planted in Area 01), paid; Aeries's intent to go to the gate (planted in 1.1.1.005 and 1.1.1.008), now urged, with its decision placed at the visit; Corin's word (planted in Area 04 and told as a breach in Area 06), delivered
+- **Carried or paid off here:** Stavik's silence about Stirrup Ford (planted in Area 07), paid; the nine names (planted in Area 04), paid; the red strip (planted in Area 04), paid; the handover (planted in Area 04), touched; Korth's empty captain's place (planned planted at 1.1.1.005.05 and carried), touched and not paid; the Gale custom of saying the thing outdoors, standing, with witnesses named (planted in Area 01), paid; Aeries's intent to go to the gate (planned planted at 1.1.1.005 and 1.1.1.008), now urged, with its decision placed at the visit; Corin's word (planted in Area 04 and told as a breach in Area 06), delivered
 - **Consequences landing here (optional):** the nine Gale dead enter the Host's roll and the families are told (Part 27: a systemic consequence for the Host; the author rules the grade at the Gate 2)
 
 **Emotional line**
@@ -925,26 +925,26 @@ Dimensions shown with the Signatures (information): the dimensions are those of 
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Aeries | `B39-L13-DOWN-99` (THE KING WHO COMES TO YOU) | anchor 1: he crosses the terrace to the man waiting at the boards | fires again | 1.1.1.009 |
-| Aeries | `B39-L10-LISTEN-99` (THE UNHURRIED HEARING) | anchors 2 and 4: he lets the count run to its last name | fires again | 1.1.1.009 |
-| Aeries | `B39-L18-WEIGHT-99` (THE PAUSE BEFORE THE PROMISE) | anchors 8 and 9: the pause between the hearing and the seal, and after it the one saying, spoken in the open: the matter is talked through with the queen at the visit | fires again | 1.1.1.009 |
-| Aeries | `B39-L06-MEM-99` (HE REMEMBERS EVERYTHING) | anchor 2: the nine names kept | fires again | 1.1.1.009 |
-| Aeries | `B39-L01-HANDS-07` (THE QUIETED HANDS) and `B39-L01-STILL-01` (THE UNNATURAL STILLNESS) | anchor 8: the hands pressed together until still | fires again | 1.1.1.009 |
-| Aeries | `B39-L02-LEAD-99` (HE READS THE AIR) | anchor 1: the king's wind reaches Stavik first | fires again | 1.1.1.009 |
-| Stavik | `B39-L20-SEAL-08` (names witnesses where none is required; immutable) | anchors 2 and 5: the count said "standing, in the open, before Ranulf Skeld, and Gudrun Nyland and Leif Bakke of the Stone Vigil", and his own orders recalled with their witnesses named (filled from his registration, Tier B interview of 2026-10-22) | fires again | 1.1.1.009 |
-| Stavik | `B39-L07-FORM-02` (a remembered sentence used as a check: "a thing told before its hearers are gathered is gossip"; immutable) | anchor 5: Stirrup Ford, which he did not speak of to his riders "because the hearers were not gathered. They are gathered now." (filled from his registration) | fires again | 1.1.1.009 |
-| Stavik | `B39-L29-WAIT-01` (stands, and will not sit) | anchor 1: he stops where the planks begin, because nobody crosses them unasked, and stands (filled from his registration) | fires again (first in Area 01) | 1.1.1.009 |
-| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 2: the nine said aloud, "I have carried these nine for four days, Your Majesty, and I set them down here" (filled from his registration) | fires again | 1.1.1.009 |
-| Stavik | `B39-L02-LEAD-09` (reads draught and air first) | anchor 1: the wind of the gap, and the terrace air read first (filled from his registration) | fires again | 1.1.1.009 |
-| Stavik | `B39-L22-ARRIVE-01` (reports first, rests second) | anchors 1 and 2: from the road's end to the boards without water or rest, and the report made at once (filled from his registration) | fires again | 1.1.1.009 |
-| Dalsen | `B39-L15-RECV-01` (silent and motionless through the report, then one question) | anchors 2 to 5: he stands through the nine names without a word, then asks whether the band was wrapped or sewn (filled from his registration, Tier B interview of 2026-10-22) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L12-OPEN-07` (opens with the record) | anchor 5: he opens the talk of the red with the record of Stirrup Ford (filled from his registration) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L15-ORDER-99` (says what he would ask for and gives no order) | anchor 7: "What I would ask for is a company of the Host sent down to the post" (filled from his registration) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L20-URGENT-01` (the form is kept and the urgency waits on the second voice) | anchor 7: "I know that it waits on the storm-keeper's voice" (filled from his registration) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L29-WAIT-04` (the held place at the king's right hand) | anchors 1 and 2: he walks at the king's right hand and stands at it through the count (filled from his registration) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L01-POSTURE-09` (squared to the speaker, chest and feet) | anchors 1 to 3: squared to Stavik through the count and at the edge (filled from his registration) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L10-SILENCE-10` (does not speak into the king's pause) | anchor 8: he stands turned to the king with his hands at his sides and does not speak into the pause (filled from his registration) | first on the page | 1.1.1.009 |
-| Dalsen | `B39-L33-FIRST-07` (the room, and the wind, adjust round him) | anchor 1: a small current of air follows his steps and Stavik stands squarer (filled from his registration) | first on the page | 1.1.1.009 |
+| Aeries | `B39-L13-DOWN-99` (THE KING WHO COMES TO YOU) | anchor 1: he crosses the terrace to the man waiting at the boards | fires again | — |
+| Aeries | `B39-L10-LISTEN-99` (THE UNHURRIED HEARING) | anchors 2 and 4: he lets the count run to its last name | fires again | — |
+| Aeries | `B39-L18-WEIGHT-99` (THE PAUSE BEFORE THE PROMISE) | anchors 8 and 9: the pause between the hearing and the seal, and after it the one saying, spoken in the open: the matter is talked through with the queen at the visit | fires again | — |
+| Aeries | `B39-L06-MEM-99` (HE REMEMBERS EVERYTHING) | anchor 2: the nine names kept | fires again | — |
+| Aeries | `B39-L01-HANDS-07` (THE QUIETED HANDS) and `B39-L01-STILL-01` (THE UNNATURAL STILLNESS) | anchor 8: the hands pressed together until still | fires again | — |
+| Aeries | `B39-L02-LEAD-99` (HE READS THE AIR) | anchor 1: the king's wind reaches Stavik first | fires again | — |
+| Stavik | `B39-L20-SEAL-08` (names witnesses where none is required; immutable) | anchors 2 and 5: the count said "standing, in the open, before Ranulf Skeld, and Gudrun Nyland and Leif Bakke of the Stone Vigil", and his own orders recalled with their witnesses named (filled from his registration, Tier B interview of 2026-10-22) | fires again | — |
+| Stavik | `B39-L07-FORM-02` (a remembered sentence used as a check: "a thing told before its hearers are gathered is gossip"; immutable) | anchor 5: Stirrup Ford, which he did not speak of to his riders "because the hearers were not gathered. They are gathered now." (filled from his registration) | fires again | — |
+| Stavik | `B39-L29-WAIT-01` (stands, and will not sit) | anchor 1: he stops where the planks begin, because nobody crosses them unasked, and stands (filled from his registration) | fires again (first in Area 01) | — |
+| Stavik | `B39-L03-DECAY-09` (feeling leaves once spoken aloud) | anchor 2: the nine said aloud, "I have carried these nine for four days, Your Majesty, and I set them down here" (filled from his registration) | fires again | — |
+| Stavik | `B39-L02-LEAD-09` (reads draught and air first) | anchor 1: the wind of the gap, and the terrace air read first (filled from his registration) | fires again | — |
+| Stavik | `B39-L22-ARRIVE-01` (reports first, rests second) | anchors 1 and 2: from the road's end to the boards without water or rest, and the report made at once (filled from his registration) | fires again | — |
+| Dalsen | `B39-L15-RECV-01` (silent and motionless through the report, then one question) | anchors 2 to 5: he stands through the nine names without a word, then asks whether the band was wrapped or sewn (filled from his registration, Tier B interview of 2026-10-22) | first on the page | — |
+| Dalsen | `B39-L12-OPEN-07` (opens with the record) | anchor 5: he opens the talk of the red with the record of Stirrup Ford (filled from his registration) | first on the page | — |
+| Dalsen | `B39-L15-ORDER-99` (says what he would ask for and gives no order) | anchor 7: "What I would ask for is a company of the Host sent down to the post" (filled from his registration) | first on the page | — |
+| Dalsen | `B39-L20-URGENT-01` (the form is kept and the urgency waits on the second voice) | anchor 7: "I know that it waits on the storm-keeper's voice" (filled from his registration) | first on the page | — |
+| Dalsen | `B39-L29-WAIT-04` (the held place at the king's right hand) | anchors 1 and 2: he walks at the king's right hand and stands at it through the count (filled from his registration) | first on the page | — |
+| Dalsen | `B39-L01-POSTURE-09` (squared to the speaker, chest and feet) | anchors 1 to 3: squared to Stavik through the count and at the edge (filled from his registration) | first on the page | — |
+| Dalsen | `B39-L10-SILENCE-10` (does not speak into the king's pause) | anchor 8: he stands turned to the king with his hands at his sides and does not speak into the pause (filled from his registration) | first on the page | — |
+| Dalsen | `B39-L33-FIRST-07` (the room, and the wind, adjust round him) | anchor 1: a small current of air follows his steps and Stavik stands squarer (filled from his registration) | first on the page | — |
 Dimensions shown with the Signatures (information): `B39-L19-CONFORM-01` of Aeries (the code's body: he does not rest), `B39-L01-BREATH-02` of Aeries (the one audible breath before anything that matters), `B39-L25-OPEN-10` of Aeries (the offered way out, if the page needs it), the Gale code's forms at the boards and at the edge.
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** none planned for Stavik or Dalsen until their registrations state them; for Aeries, none opened by this Chapter.
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1; element 20-11):** none; no child is on the page.
@@ -959,6 +959,8 @@ Dimensions shown with the Signatures (information): `B39-L19-CONFORM-01` of Aeri
 **Off-register act planned:** none in this Area
 
 ## 6 — Completion Record (Part 38 Rule 3.7.1)
+
+*Historical completion record from the run cleared by /reset-story on 2026-12-07.*
 
 Written at completion (Rule 3.7.1), at the one Gate 2 of `/create-chapter` on 2026-10-23 (Ref: 1.1.1.009), as the single sync of a whole-built Chapter directs. The completion questions were put at `/next-part`, together with the question whether Novel-Part 1 had finished, and the author's answers, given on 2026-10-31, are written below (Completion answers).
 
@@ -1242,7 +1244,7 @@ The notes the author answered in the third round are moved to the Settled group,
 - **Area 07, Scene anchor 3 (D11)** — Variance (information): additions inside the anchors that add no fact beyond the rulings: Finn Hallgren asks "Will the Court say our names, Commander?" and Stavik answers "All nine, Finn. The steward says them after me, and the clerks copy the count out for the families."; Sten Marrick puts a heel of bread in his fingers and names the black sleeve; Stavik thinks of the Azure Sky commander writing his watch order in a book and does not mind that a page somewhere says what he said (2026-10-23).
 - **Whole spec, Check #21 (Gate 1 of 2026-10-22; the author's rulings accepted in chat on 2026-10-23)** — Settled: as section 6 sets out: Varys, Kade and Corin Vale `[KEEP PROFILE]`; Valia `[DEFER]` (Deferred row 5); the Tier B, C and D persons decided by the Gate 1 checker, `[KEEP PROFILE]`; Aeries, Tamsin Holt and Bastion Crowe SILENT. This answers the Check #21 items that the Behavioral Plans of Areas 01 to 04, 06, 07 and 08 carried to Gate 1 (2026-10-23).
 - **Whole spec, the Open notes of the build, as they stand at the write** — Open (carried; the resolved ones are marked): Resolved before or at this Gate 2: O1 (the Wing's two command posts: written in the pre-draft ledger step of 2026-10-22, and held for the duty by Corin Vale and Gunnar Stavik; the Wing's Membership fell from 112 to 94 at this Gate 2); O4 and O8 (the Route 1 registrations of Gunnar Stavik and Magnus Dalsen, made in the pre-draft ledger step; the Signature tables of Areas 02, 04, 07 and 08 are filled from them); O17 (the Part 27 grades and each Tier D death: the author's casualty-roll treatment is recorded in D3 above, and the grades named in the Consequences lines of Areas 01 to 04, 06 and 08 remain the planner's readings, since no separate author ruling on a grade was relayed to this pass); O18 (resolved 2026-10-22, a correction of record). The "Ledger corrections owed" of section 5.0c are all done at this Gate 2: R7 (the Tier D rows of Marta Kell and Ewan Mabry), R8 (the realms of Wenna Tarr, Halric Mear and Brya Tull written to the side index), R9 (the Accord Hall established in prose; DIST-002 and DIST-014 and the Azorion travel line updated to the author's three days and four days; DIST-003 carries a Chapter 009 note and keeps its sketch value, since the page gives no distance for it) and the Membership figure (112 to 94) (2026-10-23).
-- **Header, Name-Chain and Area titles; Areas 01 to 08, Debuts, the people, places and items** — Name: "The Pass Holds" is the author's name for the Chapter (Settled, 2026-10-22), delivered in the title block of the written file ("Chapter 9 — The Pass Holds"). The Area titles (Supper at the Post, The Yard Gives Way, The Man Who Walks, The Count, Solder Before Sight, A Report Is a Rumour, The Road Up to Highgale, Told in the Open) stay proposed working labels; a whole-built Chapter prints no Area title. Lowfield, Wagonyard and the Accord Hall enter the location registry as pointer rows at this Gate 2 (the Names note of 2026-10-22 accepted the first two; the Accord Hall is the author's name, established in prose in Area 05). No item is coined: the *Hourline* and the *Kite Line* return, set in italic at every mention in narration and in roman inside spoken lines. The six Named Moves first written in the Chapter enter the Named Moves register and the users' registries at the same Gate 2. The Gate 1 name checks (Check #17) are the check of record; this pass did not repeat the plan's scan (2026-10-23).
+- **Header, Name-Chain and Area titles; Areas 01 to 08, Debuts, the people, places and items** — Name: `proposed` for this run. The prior delivery is historical and recorded in the /reset-story variance.
 - **Areas 01 to 08, Place, in-story time, weather and light** — Variance: none for the dates. As built, the in-story time is: Areas 01 to 04, Year 1247, Sorevany, Sanvil, Day 24 (Phase Day 83), from the last light of dusk into the dark at the post below the Twinpost; Areas 05 and 06, Year 1247, Sorevany, Nuvil, Day 27 (Phase Day 86), from the last dark hour on the descent road to the morning at the Signet Court; Areas 07 and 08, Year 1247, Sorevany, Yevil, Day 28 (Phase Day 87), from the end of the morning at the plateau's lip to the last of the sun on the Aerie terrace; the Kind is present throughout. The date lines as written are *Year 1247, Sorevany, Sanvil, Day 24*, *Year 1247, Sorevany, Nuvil, Day 27* and *Year 1247, Sorevany, Yevil, Day 28*, once each at the top of Areas 01, 05 and 07 (the last two after the break that opens the scene), and no other date line stands; they mirror the calendar ledger, which holds the Area rows by date segment (where the spec and the ledger differ, the ledger stands). The weekdays follow the formula of Part 41 Area 3 and the Phase Days are 59 plus 24, 59 plus 27 and 59 plus 28; no date steps back. The weather and light as written: Area 01, the final green of the sky above the two markers, the pass wind full on the face down the channel, breath hanging over the bowls, the cookfire and the wire house lamp; Areas 02 and 03, dark, the cookfire kicked to embers, the dust of the stroke lifting off the stone in one grey skin; Area 04, the embers built up, the wire house lamp relit at the close; Area 05, the last dark hour with the stars going out on the east side, the thin cold of the Reach with the first damp of the plain, then a thin yellow light over the fields, the haze on the plain and the roofs taking the new light blue, the morning crowd at the Gate; Area 06, the hall emptied, the stove ticking on the north wall and the high windows; Area 07, the easterly dry, thin and steady, the clear light, a line of cloud white and flat on its under side over the Range to the north, the noon sun in Rack Market; Area 08, the easterly across the flagstones with the last of the sun in it, gusts up the cliff at the open edge, the sky going gold and flat over the valleys, and the stations of the ward-line lit. For the author, as information and not a block: Area 07 gives the end of the morning at the plateau's lip, the noon sun at Rack Market and then an hour at a rider's pace to the palace, and Area 08 gives the last of the sun on the terrace; the page does not account for the hours between, and no ledger records a clock time (2026-10-23).
 - **Header, Spec Version** — Audit: The version stays v1.0. Part 38 has no rule that moves a Chapter Spec's version at the as-built sync; a version moves at a confirm or at an amendment of plan content, and the differences recorded here are traced variances (Rule 3.6.1 items 2 and 5), not amendments (2026-10-23).
 - **Header, Chapter size target (words) and the word band** — Audit: Build mode whole stands. The word band of Rule 2.3.10 was read in place of the size range (Rule 3.6.1 item 7). Counting method of this pass: a Grep count in multiline mode of the whitespace-separated tokens from each hidden Area marker to the next (the probes at N and N plus 1 for each Area, with the next marker as the stop), less the date line (six tokens) and each break mark (one token); the script `measure` is the figure of record, and this pass ran no `measure`. Figures: Area 01 2,074 of 3,000 (69.1 percent; 2,080 tokens less the six of the date line), Area 02 1,676 (55.9; 1,677 less one break mark), Area 03 1,693 (56.4; 1,694 less one), Area 04 1,745 (58.2; no break), Area 05 1,767 (58.9; 1,774 less one break mark and the six of the date line), Area 06 1,690 (56.3; no break), Area 07 1,676 (55.9; 1,683 less one break mark and the six of the date line), Area 08 2,103 (70.1; no break); Chapter 14,424 of T = 24,000 (60.1 percent, inside 13,200 to 17,280). Every Area is inside the 55 to 72 percent band its Budget stretch names (none below 1,650 words and none above 2,160 words), and the Chapter lands 2,856 words under the ceiling; no band exception was needed. Read against the Area band of canon v10.0 (1,280 to 2,400 words per Area), which a whole-built Chapter does not apply, and as information only: all eight Areas fall inside it. Nothing is asked of the author and no block follows (2026-10-23).
@@ -1266,3 +1268,107 @@ The notes the author answered in the third round are moved to the Settled group,
 - **Section 6, Completion answers; every Open and Deferred note; every unpaid setup** — Settled: the author's answers at completion, given on 2026-10-31 and relayed by the orchestrating command: the Chapter is complete (yes). Carried on: Q1, Q2, Q4, Q8, Q9 and Q10. Resolved: Q5, Q11 and Q12. Lapsed on the author's answer: Q3, Q6 (except the guess "Champion at most", which is not lapsed and moves to Novel-Part 3), Q7 and Q14. Kept as the plan baseline, with the variance recorded: Q13. The answers bear on the Open items of the as-built sync as follows: (a) whose raiders they were is Q1, and (b) the leak thread, which the Deferred note on that item names beside it (how the raiders found the roads), is carried on with it; (d) Wulfric Rask's wound and drift, (e) the Stirrup Ford company and (i) the stage of Hadric Stoll are Q8 ((i), an OPEN-AUTHOR field, is also Q9); (f) the talk of Aeries and Aalia is Q5; (j) the Part 27 grades and (l) the time of day between Area 07 and Area 08 are Q12; (k) the Check #21 deferrals are Q10. The Open items (c), (g) and (h), and every other Open and Deferred note of this spec that the answers do not name, are carried forward as written, and none is resolved or lapsed. The Planted here lines, the Open items and the Deferred notes above stand as history, and this note stands beneath them (2026-10-31).
 - **Section 6, Final Variance Summary (the second paragraph); section 7, the Variance note on the Calendar Window and the Opening type of Area 01, and the Audit note "Whole spec, upper-spec variance at this Gate 2" (the cut-plan cell of Novel-Part Spec 1.1.1)** — Variance (words only): these three places say that the cut-plan cell of Novel-Part Spec 1.1.1 for this Chapter reads "three days on", and that the Gate 2 pass did not write it. That is no longer so. The cell was corrected, as a correction of record, on 2026-10-23, and it now reads "At supper in the last hour of dusk at the post below the Twinpost, thirty-four days on", the gap being thirty-four days as the calendar ledger holds it (Novel-Part Spec 1.1.1, the note on the Chapter 009 entry and row 008 of the cut plan). The three sentences stand as history, and the Chapter stays COMPLETED (a COMPLETED Chapter Spec that is kept as it is gets words-only Variance notes; Rule 9.4.5) (2026-10-31).
 - **The same three places (the Variance note of Chapter Spec 1.1.1.008)** — Variance (words only): the same sentences say that a Variance note of Chapter Spec 1.1.1.008 reads "three days after this Chapter's evening". That note was corrected too: it now reads thirty-four days after the evening of Chapter 008 (Melorany, Day 21, Phase Day 49, to Sorevany, Day 24, Phase Day 83), and it says in its own words that it was corrected on 2026-10-23 from "three days" (Chapter Spec 1.1.1.008, section 7, the completion write). The sentences here stand as history, and the Chapter stays COMPLETED (2026-10-31).
+
+### **2026-12-07 /reset-story (Part 38 Rules 7.2.1 and 9.8.1)**
+
+- **Spec status and coverage** — Variance: `COMPLETED` to `CONFIRMED`. The registry coverage is refreshed against the empty manuscript. Confirmed plan content, author settlements and historical completion records remain part of the spec.
+- **Area statuses** — Variance: Area 01 `WRITTEN(1.1.1.009)`, Area 02 `WRITTEN(1.1.1.009)`, Area 03 `WRITTEN(1.1.1.009)`, Area 04 `WRITTEN(1.1.1.009)`, Area 05 `WRITTEN(1.1.1.009)`, Area 06 `WRITTEN(1.1.1.009)`, Area 07 `WRITTEN(1.1.1.009)`, Area 08 `WRITTEN(1.1.1.009)` reverted to `PLANNED` after removal of the written files.
+- **Active chapter annotations** — Variance: The named things, setups and payoffs in this chapter describe the plan for the next draft. Former first appearances and deliveries apply to the prior run.
+- **Prior header records** — Variance: historical basis and write stamps from before the reset.
+  - **Spec Status:** COMPLETED (v1.0; confirmed on 2026-10-22 by the author in chat, who gave an explicit [CONFIRM SPEC] on this spec and on the amendments of Section Spec 1.1, Novel-Part Spec 1.1.1 and Part 30 that stand beside it, and who answered amend the plan on every departure (section 7, Variance); written as CONFIRMED, v1.0, on 2026-10-22, in the one write step of that confirm; assembled on 2026-10-22 by the outline-planner from the author's rulings of the same day in chat, as the orchestrating command relayed them, over Section Spec 1.1 (CONFIRMED, v1.8, amended to v1.9 in the write step of this confirm) and Novel-Part Spec 1.1.1 (CONFIRMED, v1.10, amended to v1.11 in the same step), both in force (Part 38 Rule 9.1.1); completed on 2026-10-23 at the one Gate 2 of /create-chapter, all eight Area blocks written whole as WRITTEN(1.1.1.009), with the as-built differences recorded in section 7; what the written Chapter shows is established by its delivery, and what only this spec plans is still a plan (Part 38 Rule 1.3.2); the author's completion answers were given on 2026-10-31 at /next-part and are written in section 6 and in the last group of section 7, in the one write step of the confirm of the next spec in the chain, bottom-up (Rule 9.4.4); the status stays COMPLETED)
+  - **Completed:** 2026-10-23 at the one Gate 2 of /create-chapter (all eight Areas written whole) | **Completion answers:** 2026-10-31 at /next-part (written in section 6 and in the last group of section 7)
+  - **Last Updated:** 2026-10-31 (the completion answers of section 6 and the last group of section 7, written at /next-part; no plan content and no Area text changed) | **Last Sync:** 2026-10-23 (the one Gate 2 of /create-chapter, Ref: 1.1.1.009: the eight Area rows flipped to WRITTEN(1.1.1.009), the Signatures-fired cells read against the written text, the planted setups stamped, variances and settlements noted, the Completion Record written, Spec Status COMPLETED)
+  - **Built-against stamp:** Chapter 008 (Chapter Spec 1.1.1.008, COMPLETED, v1.0, six Area blocks written whole as WRITTEN(1.1.1.008) on 2026-10-22), 2026-10-22. The calendar ledger's Current Position read 1247.2.21 / PD 49, last written Area 1.1.1.008, Open Chapter 1.1.1.008 with the recorded window PD 49 to PD 49, when this draft was made. The rulings on which this draft rests are the author's, given in chat on 2026-10-22, and were in no ledger and in neither parent spec when this draft was made. Ledger entries the Chapter leans on, by name only: the side files `corin-vale`, `ossian-kade`, `bastion-crowe` and the Tier C rows of Hadric Stoll, Wenna Tarr, Halric Mear and Brya Tull; the villain file `wulfric-rask`; the hero files `aeries`, `varys` and `valia`, and off the page `aalia`, `varya`, `aegon`, `hercules` and `bison`; the place files `twinpost`, `windward-pass`, `windward-range`, `stonemill-crossing`, `hammer-and-hilt-gate`, `bellway`, `azorion`, `azure-sky-palace`, `signet-court`, `highgale`, `aerie-plateau`, `aerie-palace` and `gale-kingdom`; the faction files `northern-accord-expeditionary-wing`, `redhaft-vanguard`, `azure-sky-military`, `gale-kingdom-military`, `gale-kingdom-state` and `azure-sky-kingdom-state`; the distance ledger (DIST-002, DIST-003, DIST-011, DIST-014); the register `ledger-named-items` (the *Hourline*, the *Kite Line*); the Manual Ledger rows of `CRV`, `WLR` and the Tier C row of Hadric Stoll; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Rules read for the build: Part 30 (Laws P30-L5, P30-L8 and P30-L9, the Section 1 entry and the Setups table) and the Canon Amendment of 2026-10-22 (written to Part 30 in the write step of the confirm); Part 36 Areas 4, 11, 12, 17 and 18 to 27; Part 38; Part 39 Areas 4, 41 and 44 with Rule 39.23.1.5; Part 41 Areas 2 to 6; Part 3 Rules 1.7.2, 1.7.3 and 1.7.6; Part 5 Areas 5, 12, 14 and 16; Part 44 Areas 3 to 8; Part 45 Areas 11 and 12; Part 27 Area 1; Part 29 Rules 29.2.1.1c, 29.2.1.7a and 29.12.1.3; the Chapter Specs 1.1.1.005, 1.1.1.006 and 1.1.1.008 as the applied models. Where the spec and the ledger differ, the ledger stands. The ledger entries and the calendar row of this Chapter are written by the ledger lane at the Gate 2 of the Chapter, and the pre-draft ledger step of section 5.0c is written right after the confirm; neither is recorded in the body of this spec.
+- **Prior reference stamps** — Variance: the following show the removed prose and are kept as history.
+  - Area 01 Behavioral Plan, Corin / `B39-L05-FOOD-05` (THE SERVED TABLE): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L29-BEFORE-06` (THE OTHERS FIRST, Signature): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L16-CORRECT-05` (THE WAR ON SMALL NEGLECT): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L23-OWN-99` (THE ROLL-BOOK, immutable): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L29-HANDS-05` (THE HALT ENTRY, Signature): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK): 1.1.1.009
+  - Area 01 Behavioral Plan, Corin / `B39-L19-FRICTION-05` (absorbs cross-faction friction personally): 1.1.1.009
+  - Area 02 payoff line: - **Carried or paid off here:** the halberd butt struck once on the stone to draw the company back (planted in 1.1.1.003.03), shown; the squad leader's exact hook (planted in 1.1.1.003.02 and 1.1.1.005.02), shown
+  - Area 02 Behavioral Plan, Stavik / `B39-L15-ORDER-03` (states the objective and leaves the method; the place and the task in whole sentences): 1.1.1.009
+  - Area 02 Behavioral Plan, Stavik / `B39-L08-REFLEX-04` (secures the position first and helps second): 1.1.1.009
+  - Area 02 Behavioral Plan, Stavik / `B39-L25-TARGET-05` (whoever threatens a third party he is protecting): 1.1.1.009
+  - Area 02 Behavioral Plan, Stavik / `B39-L03-DECAY-09` (feeling leaves once spoken aloud): 1.1.1.009
+  - Area 02 Behavioral Plan, Stavik / `B39-L02-LEAD-09` (reads draught and air first): 1.1.1.009
+  - Area 02 Behavioral Plan, Corin (heard, not viewpoint) / `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK): 1.1.1.009
+  - Area 02 Behavioral Plan, The squad leader / `B39-L03-CHANNEL-03` (feeling into precision): 1.1.1.009
+  - Area 02 Behavioral Plan, The leader / `B39-L15-ORDER-99` (the sign, the count and the bare order): 1.1.1.009
+  - Area 03 payoff line: - **Carried or paid off here:** the Cast stroke ***Axefall Decree*** with its visible cost and the raised hand that ends the raid (planted in 1.1.1.003.03 and 1.1.1.005.02), shown from the defenders' side; Corin's sabre, kept for years (planted in Area 01), drawn on the page
+  - Area 03 Behavioral Plan, Corin / `B39-L29-BEFORE-06` (THE OTHERS FIRST): 1.1.1.009
+  - Area 03 Behavioral Plan, Corin / `B39-L15-ORDER-05` (THE NAME BEFORE THE TASK): 1.1.1.009
+  - Area 03 Behavioral Plan, Corin / `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable): 1.1.1.009
+  - Area 03 Behavioral Plan, The leader / `B39-L15-ORDER-99` (the sign, the count and the bare order): 1.1.1.009
+  - Area 03 Behavioral Plan, The leader / `B39-L01-STILL-01` and `B39-L01-GAIT-01`: 1.1.1.009
+  - Area 03 Behavioral Plan, The leader / `B39-L26-WEAKER-09` (lets his weight go before him): 1.1.1.009
+  - Area 03 Behavioral Plan, The leader / `B39-L36-COST-10` (ends it himself, in the open): 1.1.1.009
+  - Area 03 Behavioral Plan, The squad leader / `B39-L03-CHANNEL-03` (feeling into precision): 1.1.1.009
+  - Area 04 Behavioral Plan, Corin / `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature): 1.1.1.009
+  - Area 04 Behavioral Plan, Corin / `B39-L06-MEM-02` (THE REMEMBERED NAMES): 1.1.1.009
+  - Area 04 Behavioral Plan, Corin / `B39-L23-OWN-99` (THE ROLL-BOOK, immutable): 1.1.1.009
+  - Area 04 Behavioral Plan, Corin / `B39-L29-HANDS-05` (THE HALT ENTRY, Signature): 1.1.1.009
+  - Area 04 Behavioral Plan, Corin / `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable): 1.1.1.009
+  - Area 04 Behavioral Plan, Corin / `B39-L13-DEBT-99` (THE OWED LEDGER): 1.1.1.009
+  - Area 04 Behavioral Plan, The leader / `B39-L25-RETREAT-04` (covers the retreat and leaves last): 1.1.1.009
+  - Area 04 Behavioral Plan, The leader / `B39-L25-POST-02` (counts and checks their people first): 1.1.1.009
+  - Area 04 Behavioral Plan, The leader / `B39-L15-ORDER-99`: 1.1.1.009
+  - Area 04 Behavioral Plan, Stavik / `B39-L03-DECAY-09` (feeling leaves once spoken aloud): 1.1.1.009
+  - Area 04 Behavioral Plan, Stavik / `B39-L20-SEAL-08` (names witnesses where none is required; immutable): 1.1.1.009
+  - Area 04 Behavioral Plan, Stavik / `B39-L15-DEGRADE-05` (under loss he falls back on form): 1.1.1.009
+  - Area 04 Behavioral Plan, Stavik / `B39-L02-BLIND-04` (does not notice his own condition until it is named): 1.1.1.009
+  - Area 05 payoff line: - **Carried or paid off here:** the credit for the makers (planted in Chapters 003 and 007 and in the Novel-Part Spec's register), paid by the third ordinary mouth; the paired morning bells and the Gate that opens on the second stroke (planted in 1.1.1.001.04 and the ledger), met in use; the muster stone and the wardens' roll (planted in the ledger), met in use; the Accord Hall (author-named in the ledgers), first on the page; the roll-book out at every halt (planted in Area 01), carried
+  - Area 05 Behavioral Plan, Corin / `B39-L29-HANDS-05` (THE HALT ENTRY, Signature): 1.1.1.009
+  - Area 05 Behavioral Plan, Corin / `B39-L07-COUNT-01` (THE HEAD-COUNT, Signature): — (not written: the page reads the four's feet at the halt and gives their names to the clerk at the Accord Hall, and shows no count of heads)
+  - Area 05 Behavioral Plan, Corin / `B39-L13-DOWN-05` (THE KNOWN CIRCUMSTANCES, immutable): 1.1.1.009
+  - Area 05 Behavioral Plan, Corin / `B39-L16-CORRECT-05` (THE WAR ON SMALL NEGLECT): 1.1.1.009
+  - Area 05 Behavioral Plan, Wenna Tarr / `B39-L29-HANDS-02` (maintenance in any wait, Signature): 1.1.1.009
+  - Area 05 Behavioral Plan, Halric Mear / `B39-L10-NAME-06` (the name first in every address, Signature): 1.1.1.009
+  - Area 05 Behavioral Plan, Brya Tull / `B39-L01-STILL-02` (some part always moving, Signature): 1.1.1.009
+  - Area 06 payoff line: - **Carried or paid off here:** the runner's one fact (planted in Area 05), paid; the dead wire read as the thaw (planted in Area 05), paid; the strip and the count (planted in Area 04), paid; Corin's message to Gale (planted in Area 04), told as a breach; the three kingdoms by position (planted in 1.1.1.008.06), narrowed by place; the clamp on the wire (planted in 1.1.1.003), set beside a cut; the paired acknowledgement and the room that gives it back (planted in 1.1.1.003)
+  - Area 06 Behavioral Plan, Kade / `B39-L06-INFO-99` (HE TOUCHES THE THING, immutable): 1.1.1.009
+  - Area 06 Behavioral Plan, Kade / `B39-L15-ORDER-99` (ORDERS FOR TIRED PEOPLE: objective, means, limits): 1.1.1.009
+  - Area 06 Behavioral Plan, Kade / `B39-L10-SILENCE-99` (SILENCE AS INSPECTION): 1.1.1.009
+  - Area 06 Behavioral Plan, Crowe / `B39-L15-ANNOUNCE-99` (NAMING IT OUT LOUD): 1.1.1.009
+  - Area 06 Behavioral Plan, Crowe / `B39-L06-HORIZON-99` (THE ABSURD CONTINGENCY) and the code's question: 1.1.1.009
+  - Area 06 Behavioral Plan, Crowe / `B39-L01-HANDS-99` (THE TOKEN IN THE HAND): 1.1.1.009
+  - Area 06 Behavioral Plan, Varys / `B39-L15-ANNOUNCE-99` (IMMEDIATE AND ALOUD) set against the author's ruling that he is silent until the report ends: — (held back, as the plan allowed: the code does not fire; the Audit group records it)
+  - Area 06 Behavioral Plan, Varys / `B39-L15-RECV-01` (his registered hearing form: silent until the report is finished, then one question; a row added at the Gate 2, since the plan row above names the code held back): 1.1.1.009
+  - Area 06 Behavioral Plan, Varys / `B39-L21-ASSEMBLY-99` (THE FLOOR, NOT THE THRONE): 1.1.1.009
+  - Area 06 Behavioral Plan, Valia / `B39-L06-DILEM-04` (THE WORST FIRST, SAID ALOUD): 1.1.1.009
+  - Area 06 Behavioral Plan, Valia / `B39-L17-AFFECT-99` (THE HELD SILENCE) and `B39-L02-DEFORM-99` (THE WOUND-READER): 1.1.1.009
+  - Area 06 Behavioral Plan, Corin / `B39-L07-COUNT-01`, `B39-L06-MEM-02`, `B39-L13-DOWN-05`: 1.1.1.009
+  - Area 06 Behavioral Plan, Corin / `B39-L09-DISCLOSE-04` and `B39-L13-UP-03` (brief past the point of comfort, problems unsoftened): 1.1.1.009
+  - Area 07 payoff line: - **Carried or paid off here:** the eight districts of Highgale and the road to the palace (planted in 1.1.1.005.03 as read by the king's wind), met on foot and by horse; the *Kite Line* (planted in 1.1.1.005.03), seen as masts; Hallgerd Vorn's stair, now with a rope (planted in 1.1.1.005.03 and carried in 1.1.1.008.03); the Wind Crossing (planted in 1.1.1.005.03 and .06)
+  - Area 07 Behavioral Plan, Stavik / `B39-L07-FORM-02` (a remembered sentence used as a check: "a thing told before its hearers are gathered is gossip"; immutable): 1.1.1.009
+  - Area 07 Behavioral Plan, Stavik / `B39-L02-LEAD-09` (reads draught and air first): 1.1.1.009
+  - Area 07 Behavioral Plan, Stavik / `B39-L03-DECAY-09` (feeling leaves once spoken aloud): 1.1.1.009
+  - Area 07 Behavioral Plan, Stavik / `B39-L02-BLIND-04` (does not notice his own condition until it is named): 1.1.1.009
+  - Area 07 Behavioral Plan, Stavik / `B39-L19-SEAM-03` (warmer to the outsider than the code allows): 1.1.1.009
+  - Area 07 Behavioral Plan, Stavik / `B39-L22-ARRIVE-01` (reports first, rests second): 1.1.1.009
+  - Area 08 payoff line: - **Carried or paid off here:** Stavik's silence about Stirrup Ford (planted in Area 07), paid; the nine names (planted in Area 04), paid; the red strip (planted in Area 04), paid; the handover (planted in Area 04), touched; Korth's empty captain's place (planted in 1.1.1.005.05 and carried), touched and not paid; the Gale custom of saying the thing outdoors, standing, with witnesses named (planted in Area 01), paid; Aeries's intent to go to the gate (planted in 1.1.1.005 and 1.1.1.008), now urged, with its decision placed at the visit; Corin's word (planted in Area 04 and told as a breach in Area 06), delivered
+  - Area 08 Behavioral Plan, Aeries / `B39-L13-DOWN-99` (THE KING WHO COMES TO YOU): 1.1.1.009
+  - Area 08 Behavioral Plan, Aeries / `B39-L10-LISTEN-99` (THE UNHURRIED HEARING): 1.1.1.009
+  - Area 08 Behavioral Plan, Aeries / `B39-L18-WEIGHT-99` (THE PAUSE BEFORE THE PROMISE): 1.1.1.009
+  - Area 08 Behavioral Plan, Aeries / `B39-L06-MEM-99` (HE REMEMBERS EVERYTHING): 1.1.1.009
+  - Area 08 Behavioral Plan, Aeries / `B39-L01-HANDS-07` (THE QUIETED HANDS) and `B39-L01-STILL-01` (THE UNNATURAL STILLNESS): 1.1.1.009
+  - Area 08 Behavioral Plan, Aeries / `B39-L02-LEAD-99` (HE READS THE AIR): 1.1.1.009
+  - Area 08 Behavioral Plan, Stavik / `B39-L20-SEAL-08` (names witnesses where none is required; immutable): 1.1.1.009
+  - Area 08 Behavioral Plan, Stavik / `B39-L07-FORM-02` (a remembered sentence used as a check: "a thing told before its hearers are gathered is gossip"; immutable): 1.1.1.009
+  - Area 08 Behavioral Plan, Stavik / `B39-L29-WAIT-01` (stands, and will not sit): 1.1.1.009
+  - Area 08 Behavioral Plan, Stavik / `B39-L03-DECAY-09` (feeling leaves once spoken aloud): 1.1.1.009
+  - Area 08 Behavioral Plan, Stavik / `B39-L02-LEAD-09` (reads draught and air first): 1.1.1.009
+  - Area 08 Behavioral Plan, Stavik / `B39-L22-ARRIVE-01` (reports first, rests second): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L15-RECV-01` (silent and motionless through the report, then one question): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L12-OPEN-07` (opens with the record): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L15-ORDER-99` (says what he would ask for and gives no order): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L20-URGENT-01` (the form is kept and the urgency waits on the second voice): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L29-WAIT-04` (the held place at the king's right hand): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L01-POSTURE-09` (squared to the speaker, chest and feet): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L10-SILENCE-10` (does not speak into the king's pause): 1.1.1.009
+  - Area 08 Behavioral Plan, Dalsen / `B39-L33-FIRST-07` (the room, and the wind, adjust round him): 1.1.1.009
+- **Prior name establishment** — Variance: these locks came from the removed deliveries. Names, provenance and any author choices are retained below.
+  - **Header, Name-Chain and Area titles; Areas 01 to 08, Debuts, the people, places and items** — "The Pass Holds" is the author's name for the Chapter (Settled, 2026-10-22), delivered in the title block of the written file ("Chapter 9 — The Pass Holds"). The Area titles (Supper at the Post, The Yard Gives Way, The Man Who Walks, The Count, Solder Before Sight, A Report Is a Rumour, The Road Up to Highgale, Told in the Open) stay proposed working labels; a whole-built Chapter prints no Area title. Lowfield, Wagonyard and the Accord Hall enter the location registry as pointer rows at this Gate 2 (the Names note of 2026-10-22 accepted the first two; the Accord Hall is the author's name, established in prose in Area 05). No item is coined: the *Hourline* and the *Kite Line* return, set in italic at every mention in narration and in roman inside spoken lines. The six Named Moves first written in the Chapter enter the Named Moves register and the users' registries at the same Gate 2. The Gate 1 name checks (Check #17) are the check of record; this pass did not repeat the plan's scan (2026-10-23).

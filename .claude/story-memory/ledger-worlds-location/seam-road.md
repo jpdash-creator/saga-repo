@@ -2,11 +2,11 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World road (Part 13 Area 2.6, "Road or Waypoint"). A road is not one of the sixteen tiers; it is a Sub-World location inside the place it runs through, and the registry labels it a Sub-World Road.
-**First Area Appearance:** Chapter 005 — The House With No Walls (Ref: 1.1.1.005)
-**Last Updated:** 2026-10-19
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
-> **Depth standard.** A proportional entry made at the Gate 2 of the whole-built Chapter 005 (Ref: 1.1.1.005) from the written text and nothing else. Every fact below is a fact of the page, given in the page's own plain words. Every axis the page does not set reads not established. No distance, bearing or journey time is set, and nothing is inferred; where the Chapter Spec's plan reads the road differently from the page, the plan's reading is named as the plan's. Stirrup Ford, where the Chapter's raid falls, holds its own file (`stirrup-ford.md`). The Mule Stair is held here (§5.2), and its registry row points at this file.
+> **Depth standard.** A proportional entry made at the Gate 2 of the whole-built Chapter 005 from the written text and nothing else. Every fact below is a fact of the page, given in the page's own plain words. Every axis the page does not set reads not established. No distance, bearing or journey time is set, and nothing is inferred; where the Chapter Spec's plan reads the road differently from the page, the plan's reading is named as the plan's. Stirrup Ford, where the Chapter's raid falls, holds its own file (`stirrup-ford.md`). The Mule Stair is held here (§5.2), and its registry row points at this file.
 
 ---
 
@@ -57,8 +57,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.005 — The House With No Walls (1247.1.9 / PD 9) | The road is named for the first time in the first scene: it "dropped to the water" through a cutting at Stirrup Ford, where the mist lay thick at first light on the stream and on the low road. The road is empty that morning: the Windward Trail had opened to horses only days before, and "the traders who would crowd the Seam Road by summer had not yet come down it, so the road was hers and the ore's, with the snow only now going off the slopes below Shalegate Pass." The Whistledeep caravan is taken at the ford. | Parts 13, 14, 15, 28, 41 | Header; Sections 1 to 5 |
-| 1.1.1.005 — The House With No Walls (1247.1.14 / PD 14) | In the lieutenant's count to the Court: the caravan "was taken at Stirrup Ford on the Seam Road"; the patrol found it on the eleventh "on our first ride up the Mule Stair and the Seam Road since the Windward Trail opened to horses, because the Kite Line does not reach the mine road and nobody had been that way to find it sooner." | Parts 13, 15, 28, 41 | Sections 3, 4 and 5 |
 
 ---
 
@@ -70,7 +68,7 @@
 
 ### 5.1 — The Road (axis 12)
 
-Seen at first light on 1247.1.9 / PD 9 (Ref: 1.1.1.005), from the captain's halt on a shale ledge above the ford. The air smells of cold stone and wet wool. The road comes down through a cutting where a ditch runs out of the cutting at the edge of the mist, and drops to the water. Four wagons stand nose to tail on the ledge with their mules in harness and their breath hanging over them. The wheels hiss on the gravel and then in the water. Beyond the ford the road's far side is a guess in the mist. The road is the Whistledeep caravan's alone that morning, but for one man in a good brown coat walking away along the ditch (Section 3).
+Seen at first light on 1247.1.9 / PD 9, from the captain's halt on a shale ledge above the ford. The air smells of cold stone and wet wool. The road comes down through a cutting where a ditch runs out of the cutting at the edge of the mist, and drops to the water. Four wagons stand nose to tail on the ledge with their mules in harness and their breath hanging over them. The wheels hiss on the gravel and then in the water. Beyond the ford the road's far side is a guess in the mist. The road is the Whistledeep caravan's alone that morning, but for one man in a good brown coat walking away along the ditch (Section 3).
 
 ### 5.2 — The Mule Stair
 
@@ -97,7 +95,7 @@ The text ties the road to the Trail: the Trail "had opened to horses only days b
 5. How the Windward Trail meets the road.
 6. Whether the road takes a Collective Behavior Code (below).
 
-**Narrative summary (as of Chapter 005).** The Seam Road is the mountain road down which the Whistledeep mine sends its ore in wagons and mules to the Aerie Plateau. At first light on 1247.1.9 / PD 9 it dropped through a cutting to the water at Stirrup Ford under ground mist, empty of other traffic, with snow only now going off the slopes below Shalegate Pass; the Windward Trail had just opened to horses and the traders had not yet come down. The Ridgewatch outpost stands at the foot of the Mule Stair, too far for a horn to carry. The caravan was taken at the ford; the Ridgewatch patrol rode up the Mule Stair and the road two days later and found it (Ref: 1.1.1.005).
+**Narrative summary (as of Chapter 005).** The Seam Road is the mountain road down which the Whistledeep mine sends its ore in wagons and mules to the Aerie Plateau. At first light on 1247.1.9 / PD 9 it dropped through a cutting to the water at Stirrup Ford under ground mist, empty of other traffic, with snow only now going off the slopes below Shalegate Pass; the Windward Trail had just opened to horses and the traders had not yet come down. The Ridgewatch outpost stands at the foot of the Mule Stair, too far for a horn to carry. The caravan was taken at the ford; the Ridgewatch patrol rode up the Mule Stair and the road two days later and found it.
 
 ---
 
@@ -107,4 +105,4 @@ The text ties the road to the Trail: the Trail "had opened to horses only days b
 
 ---
 
-**Changelog:** Created 2026-10-19 at the Gate 2 of the whole-built Chapter 005 (Ref: 1.1.1.005): the road and the Mule Stair, from the written text only; every axis the page does not set reads not established.
+**Changelog:** Created 2026-10-19 at the Gate 2 of the whole-built Chapter 005: the road and the Mule Stair, from the written text only; every axis the page does not set reads not established.

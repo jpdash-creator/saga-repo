@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 2 — Town (a coastal fishing and salt town, Azure Sky Kingdom, southern coast)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-authored, `consulted`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-10-18
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** Only what the prose established. **Nothing is inferred.**
@@ -43,7 +43,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | The sea Saltmarsh faces is ruled the Southern Sea, on one continuous southern shoreline from Saltmarsh east to Saltmere and Ironshore (`[ASKED]`). Its relation to Farrowharbor and its distance from Azorion stay not established. | Parts 13, 28 | Header; Sections 2, 4 and 5.2 |
 
 ---
 

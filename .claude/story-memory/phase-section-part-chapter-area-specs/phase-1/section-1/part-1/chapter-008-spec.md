@@ -1,11 +1,11 @@
 # Chapter Spec — Chapter 008: The Hour Nobody Watches (Ref: 1.1.1.008)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** COMPLETED (v1.0; CONFIRMED on 2026-10-21 by the author in chat, who gave an explicit [CONFIRM SPEC] on this spec and on the amendments of both parents after the Continuity Checker's light audit (verdict FAIL, narrow, two blocking findings, applied) and the fixes-only re-audit (PASS, no blocking finding), the confirm carrying one stated condition, the pre-draft ledger step, as for the nine halls (section 7, Settled), and who answered amend the plan on every departure (section 7, Variance); written as CONFIRMED, v1.0, on 2026-10-22, in the one write step of that confirm; assembled on 2026-10-21 by the outline-planner from the author's rulings of the same day in chat, as the orchestrating command relayed them, over Section Spec 1.1 (CONFIRMED, v1.7, amended to v1.8 in the write step of this confirm) and Novel-Part Spec 1.1.1 (CONFIRMED, v1.9, amended to v1.10 in the same step), both in force (Part 38 Rule 9.1.1); completed on 2026-10-22 at the one Gate 2 of /create-chapter, all six Area blocks written whole as WRITTEN(1.1.1.008), with the as-built differences recorded in section 7; what the written Chapter shows is established by its delivery, and what only this spec plans is still a plan (Part 38 Rule 1.3.2))
-**Spec Version:** v1.0 | **Confirmed:** 2026-10-21 via [CONFIRM SPEC] given in chat (v1.0, written to this file on 2026-10-22) | **Completed:** 2026-10-22 at the one Gate 2 of /create-chapter (all six Areas written whole)
-**Last Updated:** 2026-10-22 | **Last Sync:** 2026-10-22 (the one Gate 2 of /create-chapter, Ref: 1.1.1.008: the six Area rows flipped to WRITTEN(1.1.1.008), the Signatures-fired cells read against the written text, the planted setups stamped, variances and settlements noted, the Completion Record written, Spec Status COMPLETED)
+**Spec Status:** CONFIRMED
+**Spec Version:** v1.0 | **Confirmed:** 2026-10-21 via [CONFIRM SPEC] given in chat (v1.0, written to this file on 2026-10-22)
+**Last Updated:** 2026-12-07 (reset-story rollback) | **Last Sync:** none for the current run (prior sync retained in rollback history)
 **Light Continuity Audit:** ran 2026-10-21: FAIL (narrow; two blocking findings, applied); fixes-only re-audit on 2026-10-21: PASS (no blocking finding); both done before the confirm; Part 38 Rule 3.3.2
-**Built-against stamp:** Chapter 007 (Chapter Spec 1.1.1.007, COMPLETED, v1.1, six Area blocks written whole; its Completion Record gives the figures), 2026-10-21. The calendar ledger's Current Position read 1247.2.21 / PD 49, last written Area 1.1.1.007 (date segment 1), Open Chapter 1.1.1.007 with the recorded window PD 49 to PD 49, when this draft was made. The rulings on which this draft rests are the author's, given in chat on 2026-10-21, and were in no ledger and in neither parent spec when this draft was made. Ledger entries the Chapter leans on, by name only: the hero files `hercules`, `bison`, `aeries`, `aalia`, `varys` and `valia`, and off the page `varya` and `aegon`; the place files `greenhollow-cross`, `skyvein-forest`, `windward-range`, `aerie-palace`, `aerie-plateau`, `azure-sky-palace`, `azorion`, `azure-sky-kingdom` and `gale-kingdom`; the kingdom-state files `brackenhold`, `cindervast` and `ironshore` (their place lines only), `azure-sky-kingdom-state` and `gale-kingdom-state`; the monster index `ledger-character-monster` and the six Kind files of Chapter 006, which are named in speech at most; the register `ledger-named-items` (which held no row for the *Seal* when this draft was made; the row was entered in the pre-draft ledger step of 2026-10-22 and the register now holds it); the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Rules read for the build: Part 30 (Laws P30-L8 and P30-L9, the Section 1 entry and the Setups table rows 2, 3, 11, 12 and 13); Part 36 Areas 15.5, 21 and 26; Part 38; Part 39 Areas 4, 41 and 44 with Rule 39.23.1.5; Part 41 Areas 2 to 6; Part 3 Rules 1.7.2 and 1.7.3; Part 29 Rule 29.12.1.3 and Part 3 Rule 1.7.6 as the hero ledgers and the Chapter 007 spec apply them; the Chapter Specs 1.1.1.006 and 1.1.1.007 as the applied models. No file had to exist before drafting except what the pre-draft ledger step wrote right after the confirm, as was done for the nine halls (the exception blocks in `hercules` and `bison`, the amendment of the text "convicted unheard", the new entry for the uncle and the row of the *Seal*; section 7, Settled); the step was made on 2026-10-22, before the Chapter was drafted. Where the spec and the ledger differ, the ledger stands. At the Gate 2 of 2026-10-22 the ledger entries and the calendar row of the Chapter are written by the ledger lane in the same pass as this sync, and are recorded in the ledgers and not in the body of this spec; the spec sync of the same pass is recorded in section 7 (the last group).
+**Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section; calendar 1247.1.1 / PD 1), 2026-12-07. Ledger entries the Chapter leans on, by name only: the hero files `hercules`, `bison`, `aeries`, `aalia`, `varys` and `valia`, and off the page `varya` and `aegon`; the place files `greenhollow-cross`, `skyvein-forest`, `windward-range`, `aerie-palace`, `aerie-plateau`, `azure-sky-palace`, `azorion`, `azure-sky-kingdom` and `gale-kingdom`; the kingdom-state files `brackenhold`, `cindervast` and `ironshore` (their place lines only), `azure-sky-kingdom-state` and `gale-kingdom-state`; the monster index `ledger-character-monster` and the six Kind files of Chapter 006, which are named in speech at most; the register `ledger-named-items` (which held no row for the *Seal* when this draft was made; the row was entered in the pre-draft ledger step of 2026-10-22 and the register now holds it); the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Rules read for the build: Part 30 (Laws P30-L8 and P30-L9, the Section 1 entry and the Setups table rows 2, 3, 11, 12 and 13); Part 36 Areas 15.5, 21 and 26; Part 38; Part 39 Areas 4, 41 and 44 with Rule 39.23.1.5; Part 41 Areas 2 to 6; Part 3 Rules 1.7.2 and 1.7.3; Part 29 Rule 29.12.1.3 and Part 3 Rule 1.7.6 as the hero ledgers and the Chapter 007 spec apply them; the Chapter Specs 1.1.1.006 and 1.1.1.007 as the applied models. No file had to exist before drafting except what the pre-draft ledger step wrote right after the confirm, as was done for the nine halls (the exception blocks in `hercules` and `bison`, the amendment of the text "convicted unheard", the new entry for the uncle and the row of the *Seal*; section 7, Settled); the step was made on 2026-10-22, before the Chapter was drafted. Where the spec and the ledger differ, the ledger stands. At the Gate 2 of 2026-10-22 the ledger entries and the calendar row of the Chapter are written by the ledger lane in the same pass as this sync, and are recorded in the ledgers and not in the body of this spec; the spec sync of the same pass is recorded in section 7 (the last group).
 
 ---
 
@@ -154,7 +154,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Hercules wants the hour as it always is, the day's weight set down beside the one man who has seen all of him; tonight he also wants to put the silhouette and the host's conduct in front of the only person he can tell. The six days of silence each kept from the other, the old habit of not asking and not telling, and the guard of the hour that has never been agreed all stand in the way. The stake is the quiet they chose and the village that has made room for them, and the trust between the two men, which six days of withheld sights have strained by a hair. Planned turn: "someone sent them." Planned outcome: a partial win (the facts are set side by side and understood) with a cost (what is sent once can be sent again) and a question that stands.
 **Viewpoint:** Hercules (hero, registered; shown rank ***Champion Level 8 High***, given on the page in Chapter 006 and again in the opening lines by one short identification)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.008)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is talk between two men on one hilltop with a long view (the Part 2 anchor-type defaults for dialogue and aftermath); the village and the climb are cut to what the telling needs
@@ -182,7 +182,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the bell hung on its post and the watch rota with the two men as a pair (carried; shown standing, not rung); "someone sent them" (carried: the reader alone knows the hand, and no Chapter of this part gives the exiles more); the question whether they hold to what they chose (pays in Area 02); each of these is planted in the written Chapter, 1.1.1.008
-- **Carried or paid off here:** the far-ford file and the dead lying head to the roofs (planted in 1.1.1.006.05), paid by being told; Hercules's silhouette and the three departures of the host (planted in 1.1.1.006.04 and .06), paid by being told; the watch and the bell on a post (planted in 1.1.1.006.06), shown in place; the unwatched hour (planted in 1.1.1.002), shown for the first time; the Chief's ruling and the village's second glance (planted in 1.1.1.006.05 and .06), carried
+- **Carried or paid off here:** the far-ford file and the dead lying head to the roofs (planned planted at 1.1.1.006.05), paid by being told; Hercules's silhouette and the three departures of the host (planned planted at 1.1.1.006.04 and .06), paid by being told; the watch and the bell on a post (planned planted at 1.1.1.006.06), shown in place; the unwatched hour (planned planted at 1.1.1.002), shown for the first time; the Chief's ruling and the village's second glance (planned planted at 1.1.1.006.05 and .06), carried
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -208,13 +208,13 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L23-ROUTINE-99` (THE UNWATCHED HOUR) | anchors 1 to 6: the whole Area; the performing stops | first on the page | 1.1.1.008 |
-| Hercules | `B39-L04-CHRONIC-99` (HEAT AND STILLNESS) | anchors 1 and 6: the weight lies as it lies; he goes still at the question | fires again (first in Chapter 006) | 1.1.1.008 |
-| Hercules | `B39-L06-INFO-99` (THE WATCHING, immutable) | anchor 2: he watches the village go to its lamps and the mended places | fires again | 1.1.1.008 |
-| Bison | `B39-L13-LOYAL-01` (THE PRESENCE, immutable) | the whole Area: he sits at the margin of Hercules's situation, unannounced | fires again | 1.1.1.008 |
-| Bison | `B39-L19-PLACE-99` (THE OPEN AIR, immutable) | anchor 1: the high ground, the open air | fires again | 1.1.1.008 |
-| Bison | `B39-L02-LEAD-09` (AIR FIRST) | anchor 1: the turn of the wind before the dark | fires again | 1.1.1.008 |
-| Bison | `B39-L23-OFFDUTY-99` (THE FIXING) | as written: the stable hinge set right twice, and the frayed end of the bell rope whipped with waxed thread through the whole talk | fires again | 1.1.1.008 |
+| Hercules | `B39-L23-ROUTINE-99` (THE UNWATCHED HOUR) | anchors 1 to 6: the whole Area; the performing stops | first on the page | — |
+| Hercules | `B39-L04-CHRONIC-99` (HEAT AND STILLNESS) | anchors 1 and 6: the weight lies as it lies; he goes still at the question | fires again (first in Chapter 006) | — |
+| Hercules | `B39-L06-INFO-99` (THE WATCHING, immutable) | anchor 2: he watches the village go to its lamps and the mended places | fires again | — |
+| Bison | `B39-L13-LOYAL-01` (THE PRESENCE, immutable) | the whole Area: he sits at the margin of Hercules's situation, unannounced | fires again | — |
+| Bison | `B39-L19-PLACE-99` (THE OPEN AIR, immutable) | anchor 1: the high ground, the open air | fires again | — |
+| Bison | `B39-L02-LEAD-09` (AIR FIRST) | anchor 1: the turn of the wind before the dark | fires again | — |
+| Bison | `B39-L23-OFFDUTY-99` (THE FIXING) | as written: the stable hinge set right twice, and the frayed end of the bell rope whipped with waxed thread through the whole talk | fires again | — |
 
 Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` of the Hercules and Bison rows (the unwatched hour: the performing stops, vocabulary and memory legal), `B39-L21-AFTER-99` (the day's smallness set down in the hour), `B39-L11-WITH-99` and `B39-L11-TEASE-99` (one dry line to Bison, the unguarded audience, as Evolution Entry 1 of `hercules` allows), `B39-L14-WITNESS-99` (company: not engaged, since no one is present).
 **Owed Beats the Chapter plans to show (Part 39 Area 41; entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** Hercules `B39-L08-UNSEEN-99` (unobserved conduct) and `B39-L18-WEIGHT-99` (the oath rendered at its cost: the promise held, with its cost named in Area 02); Bison `B39-L08-UNSEEN-06` and `B39-L18-WEIGHT-05`.
@@ -235,7 +235,7 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` of the He
 **Want, obstacle, stake:** Hercules wants to answer Bison truly and to say, once, what the hour has never held. The wall the two have kept without ever agreeing it, the forbidden replay that has never run to its end, the habit of lying by omission and the fear of what saying it costs stand in the way. The stake is the promise and the friendship, and the one word, which once spoken cannot be taken back and may afterwards be spoken only in a private hour. Planned turn: the wall opens a little and the word follows. Planned outcome: a quiet win with a cost (the word is spent, and the two know the weight of what they have said and not said).
 **Viewpoint:** Hercules (hero, registered; true level ***Demigod Level 1 Mid*** pressed under the shown ***Champion Level 8 High***, stated once in his thought)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.008)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is dialogue between two men with a long silence at the end (the Part 2 anchor-type defaults for dialogue and aftermath); the telling is kept brief, as the hour keeps it
@@ -263,7 +263,7 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` of the He
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the cause of proof (row 3; pays in later Sections); the *Seal* named and its few years (row 2; pays in later Sections); the uncle as a suspicion (carried; no payoff planned in this part); the fathers' hidden agenda as a suspicion (carried; no payoff planned in this part); the word Olympus spoken once (afterwards only in a private hour, by the ledger); each true level set once; each of these is planted in the written Chapter, 1.1.1.008
-- **Carried or paid off here:** the question of Area 01 (paid: they hold); the unwatched hour (planted in 1.1.1.002), now a scene; the flat question and the bare judgement (planted in 1.1.1.002), paid by the one plain line; The Promise (planted in 1.1.1.002), held by conduct; the reserve (planted in 1.1.1.006), set down in the hour; the *Seal* (felt in 1.1.1.002 and 1.1.1.006), now named
+- **Carried or paid off here:** the question of Area 01 (paid: they hold); the unwatched hour (planned planted at 1.1.1.002), now a scene; the flat question and the bare judgement (planned planted at 1.1.1.002), paid by the one plain line; The Promise (planned planted at 1.1.1.002), held by conduct; the reserve (planned planted at 1.1.1.006), set down in the hour; the *Seal* (planned felt at 1.1.1.002 and 1.1.1.006), now named
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -289,14 +289,14 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` of the He
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L23-ROUTINE-99` (THE UNWATCHED HOUR) | the whole Area: the old vocabulary in thought, what he is said, the performing stopped | fires again (first in Area 01) | 1.1.1.008 |
-| Hercules | `B39-L04-CHRONIC-99` (HEAT AND STILLNESS) | anchors 5 and 6: the weight, the stillness after the word | fires again | 1.1.1.008 |
-| Hercules | `B39-L03-CHANNEL-99` (INTO WORK) | anchor 6: at the end he does not reach for a task; the feeling is not converted | first shown as an absence | 1.1.1.008 |
-| Hercules | `B39-L13-UP-99` (THE UNNAMED STANDARD) | anchor 3: the fathers are spoken of and are not made the measure in words; the standard stays unnamed | touched by the opening of the wall | 1.1.1.008 |
-| Bison | `B39-L13-LOYAL-01` (THE PRESENCE, immutable) | the whole Area: he stays at the margin through the word | fires again | 1.1.1.008 |
-| Bison | `B39-L23-OFFDUTY-99` (THE FIXING) with `B39-L27-POWERLESS-01` | anchors 3 and 6: his hands work at a small thing and stop at "my father" and at the word | fires again | 1.1.1.008 |
-| Bison | `B39-L19-PLACE-99` (THE OPEN AIR, immutable) | anchor 5: the dark open ground | fires again | 1.1.1.008 |
-| Hercules | `B39-L29-WATCH-99` (HE WATCHES THE CRAFT) | as written: he watches the whipping of the rope's end to its last turn and asks why the end goes back under itself | fires | 1.1.1.008 |
+| Hercules | `B39-L23-ROUTINE-99` (THE UNWATCHED HOUR) | the whole Area: the old vocabulary in thought, what he is said, the performing stopped | fires again (first in Area 01) | — |
+| Hercules | `B39-L04-CHRONIC-99` (HEAT AND STILLNESS) | anchors 5 and 6: the weight, the stillness after the word | fires again | — |
+| Hercules | `B39-L03-CHANNEL-99` (INTO WORK) | anchor 6: at the end he does not reach for a task; the feeling is not converted | first shown as an absence | — |
+| Hercules | `B39-L13-UP-99` (THE UNNAMED STANDARD) | anchor 3: the fathers are spoken of and are not made the measure in words; the standard stays unnamed | touched by the opening of the wall | — |
+| Bison | `B39-L13-LOYAL-01` (THE PRESENCE, immutable) | the whole Area: he stays at the margin through the word | fires again | — |
+| Bison | `B39-L23-OFFDUTY-99` (THE FIXING) with `B39-L27-POWERLESS-01` | anchors 3 and 6: his hands work at a small thing and stop at "my father" and at the word | fires again | — |
+| Bison | `B39-L19-PLACE-99` (THE OPEN AIR, immutable) | anchor 5: the dark open ground | fires again | — |
+| Hercules | `B39-L29-WATCH-99` (HE WATCHES THE CRAFT) | as written: he watches the whipping of the rope's end to its last turn and asks why the end goes back under itself | fires | — |
 
 Dimensions shown with the Signatures (information): `B39-L14-FORBIDDEN-99` of both men (the unbearable subject: the word once, and the walls of section 5.0b as the rulings leave them), `B39-L14-DELTA-99`, `B39-L21-AFTER-99`, `B39-L31-REVERT-99` (not fired), `B39-L36-OFFREG-99` (see below). `B39-L10-OATH-99`, the startled oath in the old tongue, and `B39-L03-LEAK-99`, the tail, are not rendered: no old-tongue word is spoken and Bison's form is sheathed.
 **Owed Beats the Chapter plans to show (entered as shown at the Gate 2 only if the page shows them):** Hercules `B39-L08-UNSEEN-99` and `B39-L18-WEIGHT-99` (the promise held at its cost: a few years, the quiet kept, the wait); Bison `B39-L08-UNSEEN-06` and `B39-L18-WEIGHT-05`.
@@ -317,7 +317,7 @@ Dimensions shown with the Signatures (information): `B39-L14-FORBIDDEN-99` of bo
 **Want, obstacle, stake:** Aeries wants the room where he sets it down, and to say the true thing to the one person who tells him no. His habit of rehearsing bad news in advance, the Pause that stands before any real commitment and the unspoken things between the two of them (the morning loss, the nights, what he is) stand in the way. The stake is Aalia's judgement of the fear and the warmth of the house, and, behind them, the peace the two houses keep. Planned turn: the sentence "in time". Planned outcome: a partial win (the true thing is said in the one safe room) with a question left standing.
 **Viewpoint:** Aeries (hero, registered; king of Gale, ***Ruler Level 2 Mid***, given on the page in Chapter 005 and again in the opening lines by one short identification)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.008)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a quiet exchange between two people in one room (the Part 2 anchor-type defaults for dialogue and aftermath); the room and the weather are cut to what the exchange needs
@@ -345,7 +345,7 @@ Dimensions shown with the Signatures (information): `B39-L14-FORBIDDEN-99` of bo
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the bedroom of the family wing (a new small place fact); the king's register behind the door, on the page for the first time; the sentence "in time" (pays in Area 04 as Aalia's answer, and is carried as the private fear of row 11); each of these is planted in the written Chapter, 1.1.1.008
-- **Carried or paid off here:** Aegon's letter (planted in 1.1.1.005), said word for word; the two raids and the one clue (planted in 1.1.1.003 and 1.1.1.005), held at Gale's table; the Host's open orders (planted in 1.1.1.005), named and left; the front over the Range (planted in 1.1.1.007.06), read at the Aerie; the plain humor and the warmth of the house (planted in the ledger), shown
+- **Carried or paid off here:** Aegon's letter (planned planted at 1.1.1.005), said word for word; the two raids and the one clue (planned planted at 1.1.1.003 and 1.1.1.005), held at Gale's table; the Host's open orders (planned planted at 1.1.1.005), named and left; the front over the Range (planned planted at 1.1.1.007.06), read at the Aerie; the plain humor and the warmth of the house (planted in the ledger), shown
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -371,13 +371,13 @@ Dimensions shown with the Signatures (information): `B39-L14-FORBIDDEN-99` of bo
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Aeries | `B39-L17-AFFECT-99` (THE ROOM WHERE HE SETS IT DOWN) | anchors 2 to 6: behind the door the hands move and the stillness breaks, with no heat and nothing of the sky | first on the page | 1.1.1.008 |
-| Aeries | `B39-L01-HANDS-07` (THE QUIETED HANDS) | anchors 2 and 6: the small settling motion each time the hands are put back, and the stop at the sentence | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aeries | `B39-L06-MEM-99` (HE REMEMBERS EVERYTHING) | anchor 3: Aegon's letter word for word | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aeries | `B39-L11-CONCEAL-01` (THE PLAIN HUMOR) | anchor 4: one dry line | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aeries | `B39-L02-LEAD-99` (HE READS THE AIR) | anchors 1 and 5: the wind and the front, read as weather | fires again (first in Chapter 005) | 1.1.1.008 |
-| Aeries | `B39-L13-DOWN-99` (THE KING WHO COMES TO YOU) | anchor 2: he crosses the room to her | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aalia | `B39-L01-OBJ-99` (SHE SETS THINGS RIGHT) | anchors 2 and 4: a crooked cup or lamp chimney set right mid-sentence | read from the ledger at Gate 1 | 1.1.1.008 |
+| Aeries | `B39-L17-AFFECT-99` (THE ROOM WHERE HE SETS IT DOWN) | anchors 2 to 6: behind the door the hands move and the stillness breaks, with no heat and nothing of the sky | first on the page | — |
+| Aeries | `B39-L01-HANDS-07` (THE QUIETED HANDS) | anchors 2 and 6: the small settling motion each time the hands are put back, and the stop at the sentence | read from the ledger at Gate 1 | — |
+| Aeries | `B39-L06-MEM-99` (HE REMEMBERS EVERYTHING) | anchor 3: Aegon's letter word for word | read from the ledger at Gate 1 | — |
+| Aeries | `B39-L11-CONCEAL-01` (THE PLAIN HUMOR) | anchor 4: one dry line | read from the ledger at Gate 1 | — |
+| Aeries | `B39-L02-LEAD-99` (HE READS THE AIR) | anchors 1 and 5: the wind and the front, read as weather | fires again (first in Chapter 005) | — |
+| Aeries | `B39-L13-DOWN-99` (THE KING WHO COMES TO YOU) | anchor 2: he crosses the room to her | read from the ledger at Gate 1 | — |
+| Aalia | `B39-L01-OBJ-99` (SHE SETS THINGS RIGHT) | anchors 2 and 4: a crooked cup or lamp chimney set right mid-sentence | read from the ledger at Gate 1 | — |
 
 Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` and `B39-L14-WITNESS-02` of the Aeries to Aalia row (the delta returns behind their door); the address standard (first names, private). Not rendered, because they lie inside the shut heritage: `B39-L23-OFFDUTY-99`, the night flights; `B39-L23-ANIMAL-99`; `B39-L04-ILLNESS-99`; `B39-L25-ESCAL-99`.
 **Owed Beats the Chapter may show (entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** Aeries `B39-L08-UNSEEN-06` (unobserved conduct: the room behind a door is a candidate) and `B39-L18-WEIGHT-99` (not shown: the Pause did not fire in Area 04).
@@ -397,7 +397,7 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` and `B39-
 **Want, obstacle, stake:** Aalia wants him eased and a plan placed where the fear can rest. Her law that the marriage is the one fixed point and never repositioned, his Pause before any commitment and the things the two never say stand in the way. The stake is the marriage and, behind it, the alliance and the houses' peace. Planned turn: her plain no. Planned outcome: a quiet win (the fear is answered without being steered, and a plan is placed with no promise made).
 **Viewpoint:** Aalia (hero, registered; queen of Gale, ***Ruler Level 1 Mid***, given on the page in Chapter 005 and again in the opening lines by one short identification)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.008)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a quiet exchange in one room that ends in a plan and a landing (the Part 2 anchor-type defaults for dialogue and aftermath); the room is given as placement and cut to what the exchange needs
@@ -424,8 +424,8 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` and `B39-
 - **Change:** The reader has seen the queen of Gale answer the king's fear without steering him, has seen a plan placed with no promise in it, and has the same sky over the plateau by morning.
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
-- **Planted here:** Aalia's plain no (carried as the register of the marriage), planted in the written Chapter, 1.1.1.008; the intent to go to the gate returns from 1.1.1.005 (carried here; no payoff planned in this part)
-- **Carried or paid off here:** the sentence "in time" (planted in 1.1.1.008.03), answered; "Aalia will have the same sky by morning" (planted in 1.1.1.007.06), paid as the same sky over the plateau; the two answers sealed apart (planted in 1.1.1.005.06), carried as the warmth of the houses; the Pause before a promise (planted in the ledger), not shown: the yes comes at once, since no promise is made
+- **Planted here:** Aalia's plain no (carried as the register of the marriage); the intent to go to the gate returns from 1.1.1.005 (carried here; no payoff planned in this part)
+- **Carried or paid off here:** the sentence "in time" (planned planted at 1.1.1.008.03), answered; "Aalia will have the same sky by morning" (planned planted at 1.1.1.007.06), paid as the same sky over the plateau; the two answers sealed apart (planned planted at 1.1.1.005.06), carried as the warmth of the houses; the Pause before a promise (planted in the ledger), not shown: the yes comes at once, since no promise is made
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -451,12 +451,12 @@ Dimensions shown with the Signatures (information): `B39-L14-DELTA-99` and `B39-
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Aalia | `B39-L02-FIRST-99` (SHE READS THE ROOM BEFORE THE PEOPLE) | anchor 1: exits and volumes before occupants | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aalia | `B39-L01-PROX-99` (SHE COMPOSES HER DISTANCES EXACTLY) | anchor 2: she brings her chair forward to the table's corner as a sentence | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aalia | `B39-L01-OBJ-99` (SHE SETS THINGS RIGHT) | anchors 2 and 4: her hand sets a cup or chimney right mid-sentence | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aalia | `B39-L17-BOND-99` (THE ONE POSITION SHE DOES NOT MANAGE) | anchor 2: she answers him and does not steer him | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aalia | `B39-L24-SENSE-99` (SHE KNOWS WHERE EVERYONE IS) | anchors 1 and 3: conduct only: she places her son by the school's hours and the wing by the evening's habits | read from the ledger at Gate 1 | 1.1.1.008 |
-| Aalia | `B39-L06-DILEM-99` (SHE MOVES THE PIECES UNTIL ONE SHAPE IS LEFT) | anchor 3: the plan arrives as a shape | read from the ledger at Gate 1 | 1.1.1.008 |
+| Aalia | `B39-L02-FIRST-99` (SHE READS THE ROOM BEFORE THE PEOPLE) | anchor 1: exits and volumes before occupants | read from the ledger at Gate 1 | — |
+| Aalia | `B39-L01-PROX-99` (SHE COMPOSES HER DISTANCES EXACTLY) | anchor 2: she brings her chair forward to the table's corner as a sentence | read from the ledger at Gate 1 | — |
+| Aalia | `B39-L01-OBJ-99` (SHE SETS THINGS RIGHT) | anchors 2 and 4: her hand sets a cup or chimney right mid-sentence | read from the ledger at Gate 1 | — |
+| Aalia | `B39-L17-BOND-99` (THE ONE POSITION SHE DOES NOT MANAGE) | anchor 2: she answers him and does not steer him | read from the ledger at Gate 1 | — |
+| Aalia | `B39-L24-SENSE-99` (SHE KNOWS WHERE EVERYONE IS) | anchors 1 and 3: conduct only: she places her son by the school's hours and the wing by the evening's habits | read from the ledger at Gate 1 | — |
+| Aalia | `B39-L06-DILEM-99` (SHE MOVES THE PIECES UNTIL ONE SHAPE IS LEFT) | anchor 3: the plan arrives as a shape | read from the ledger at Gate 1 | — |
 | Aeries | `B39-L18-WEIGHT-99` (THE PAUSE BEFORE THE PROMISE, immutable) | anchor 3: no pause is written; the yes comes at once and no promise is made | read from the ledger at Gate 1 | — |
 
 Dimensions shown with the Signatures (information): the Aeries to Aalia cell of 11.4a (she is the one who tells him no, privately) and `B39-L14-WITNESS-02` (the delta behind their door); first names, private. Not rendered, because they lie inside what is never said: `B39-L17-AFFECT-99` of Aalia (she is his landing) and the morning loss of Aeries's row.
@@ -477,7 +477,7 @@ Dimensions shown with the Signatures (information): the Aeries to Aalia cell of 
 **Want, obstacle, stake:** Valia wants the children safe under the roof and the two wounds read before a third is made. Her blind spot for Varya, the thought about the children that is never allowed to end, and the rule that nothing of the sealed work or the ledger of faces is spoken stand in the way. The stake is the household and the peace of the two houses, and the held silence between the two of them, which stays held. Planned turn: the worst first, said aloud, and his first name. Planned outcome: a partial win (the worst is said and shared) with a name on the table.
 **Viewpoint:** Valia (hero, registered; queen of Azure Sky, ***Ruler Level 1 Mid***, given on the page in Chapter 007 and again in the opening lines by one short identification)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.008)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a quiet exchange held in one room (the Part 2 anchor-type defaults for dialogue and aftermath); the room is cut to what the exchange needs
@@ -505,7 +505,7 @@ Dimensions shown with the Signatures (information): the Aeries to Aalia cell of 
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the room behind the door that is theirs (a new small place fact); the worst first about the two raids, that they may be one arrangement (carried: no court learns whose raiders they were); the first of three names, the bare name Brackenhold (pays in Area 06, which lays its place, gives the other two and resolves the live tension of her reaction); each of these is planted in the written Chapter, 1.1.1.008
-- **Carried or paid off here:** the span and the door that is theirs (planted in 1.1.1.007.06), the register behind the door shown; Varya's look up (planted in 1.1.1.007.06), spoken of; Aegon's tiredness (planted in 1.1.1.007.06), spoken of; the two raids and the Court's three guesses (planted in 1.1.1.003 and 1.1.1.005), read again; the held silence, kept
+- **Carried or paid off here:** the span and the door that is theirs (planned planted at 1.1.1.007.06), the register behind the door shown; Varya's look up (planned planted at 1.1.1.007.06), spoken of; Aegon's tiredness (planned planted at 1.1.1.007.06), spoken of; the two raids and the Court's three guesses (planned planted at 1.1.1.003 and 1.1.1.005), read again; the held silence, kept
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -531,14 +531,14 @@ Dimensions shown with the Signatures (information): the Aeries to Aalia cell of 
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Valia | `B39-L14-DELTA-99` (THE HELD SILENCE'S ROOM: warmth without hospitality; the pourer sits and is poured for) | anchor 2: she sits and he pours | first behind their door on the page | 1.1.1.008 |
-| Valia | `B39-L02-DEFORM-99` (THE WOUND-READER) | anchor 4: the two raids as two wounds, one in time | fires again (Chapter 007) | 1.1.1.008 |
-| Valia | `B39-L06-DILEM-04` (THE WORST FIRST, said aloud) | anchor 4: the worst first about the two raids | fires again (Chapter 007) | 1.1.1.008 |
-| Valia | `B39-L13-UP-05` (disagreement only in private) | anchor 4: she disagrees with him once | read from the ledger at Gate 1 | 1.1.1.008 |
-| Valia | `B39-L01-TOUCH-99` (THE HAND THAT READS) | anchor 5: once, not at the wrist | fires again (Chapter 007) | 1.1.1.008 |
-| Valia | `B39-L06-HORIZON-05` (she rarely gives the true date) | anchor 4: she gives no date | fires again (Chapter 007) | 1.1.1.008 |
-| Valia | `B39-L13-MASK-99` (immutable) with `B39-L03-ONSET-05` | anchor 2: the mask is off behind the door and the heart that waits for the end of the day's responsibility arrives | fires again (Chapter 007) | 1.1.1.008 |
-| Varys | `B39-L17-AFFECT-99` (THE UNGUARDED ROOM) | anchors 2 to 5: quick, low, crooked in whole sentences | fires again (Chapter 007) | 1.1.1.008 |
+| Valia | `B39-L14-DELTA-99` (THE HELD SILENCE'S ROOM: warmth without hospitality; the pourer sits and is poured for) | anchor 2: she sits and he pours | first behind their door on the page | — |
+| Valia | `B39-L02-DEFORM-99` (THE WOUND-READER) | anchor 4: the two raids as two wounds, one in time | fires again (Chapter 007) | — |
+| Valia | `B39-L06-DILEM-04` (THE WORST FIRST, said aloud) | anchor 4: the worst first about the two raids | fires again (Chapter 007) | — |
+| Valia | `B39-L13-UP-05` (disagreement only in private) | anchor 4: she disagrees with him once | read from the ledger at Gate 1 | — |
+| Valia | `B39-L01-TOUCH-99` (THE HAND THAT READS) | anchor 5: once, not at the wrist | fires again (Chapter 007) | — |
+| Valia | `B39-L06-HORIZON-05` (she rarely gives the true date) | anchor 4: she gives no date | fires again (Chapter 007) | — |
+| Valia | `B39-L13-MASK-99` (immutable) with `B39-L03-ONSET-05` | anchor 2: the mask is off behind the door and the heart that waits for the end of the day's responsibility arrives | fires again (Chapter 007) | — |
+| Varys | `B39-L17-AFFECT-99` (THE UNGUARDED ROOM) | anchors 2 to 5: quick, low, crooked in whole sentences | fires again (Chapter 007) | — |
 
 Dimensions shown with the Signatures (information): the address standard (first names, private); `B39-L25-PROTECT-99` (the one trigger, a threat to Varya) is not engaged, since the children are spoken of only as under the roof. Not rendered: `B39-L07-RUMIN-99`'s ledger of faces, `B39-L27-PIS5-99`, `B39-L26-DIRECTION-99`, and the counting tell of `varya` Section 11.4a, which Valia does not have.
 **Owed Beats the Chapter may show (entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** Valia `B39-L08-UNSEEN-99` and Varys `B39-L08-UNSEEN-06` (unobserved conduct: the room behind their door is a candidate for each).
@@ -559,7 +559,7 @@ Dimensions shown with the Signatures (information): the address standard (first 
 **Want, obstacle, stake:** Varys wants the map read as far as a map can be read and no farther, and the children and the household under the roof when the storm comes. His habit of reading everything as geometry, his rule that a suspicion is not a fact, the reservations of the hour and the hunger and the nine years (not spoken here) and the knowledge that Gale must not be handed a guess stand in the way. The stake is the alliance and the peace it keeps, and a name that cannot be unsaid. Planned turn: the three names, and the decision to send nothing. Planned outcome: a partial win (the map is read, the limit of it is held, the storm is met).
 **Viewpoint:** Varys (hero, registered; king of Azure Sky, ***Ruler Level 3 Mid***, given on the page in Chapter 007 and again in the opening lines by one short identification)
 **Dual-POV Area:** no
-**Area status:** WRITTEN(1.1.1.008)
+**Area status:** PLANNED
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a quiet exchange held in one room that ends on weather (the Part 2 anchor-type defaults for dialogue and aftermath); the list and the storm are cut to what the exchange needs
@@ -587,7 +587,7 @@ Dimensions shown with the Signatures (information): the address standard (first 
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
 - **Planted here:** the private suspicion of three kingdoms by position (carried; no court learns it, and no payoff is planned in this part); the decision to send nothing to Gale (carried); the storm arrived on the roof, with nothing broken (the front's payoff); each of these is planted in the written Chapter, 1.1.1.008
-- **Carried or paid off here:** the first name (planted in 1.1.1.008.05), the other two given; the front over the Range (planted in 1.1.1.007.06), paid by its arrival at the roof, with nothing broken; the pressure "a little higher and no more" (planted in 1.1.1.007.06), carried; "the tiles on the north side will go first" (planted in 1.1.1.007.06), paid as a thing listened for and not fulfilled, the north tiles holding; "Aalia will have the same sky by morning" (planted in 1.1.1.007.06), already paid in Area 04; the Court's three guesses of Chapter 003, a leak, a spy and the wire, carried unchanged
+- **Carried or paid off here:** the first name (planned planted at 1.1.1.008.05), the other two given; the front over the Range (planned planted at 1.1.1.007.06), paid by its arrival at the roof, with nothing broken; the pressure "a little higher and no more" (planned planted at 1.1.1.007.06), carried; "the tiles on the north side will go first" (planned planted at 1.1.1.007.06), paid as a thing listened for and not fulfilled, the north tiles holding; "Aalia will have the same sky by morning" (planned planted at 1.1.1.007.06), already paid in Area 04; the Court's three guesses of Chapter 003, a leak, a spy and the wire, carried unchanged
 - **Consequences landing here (optional):** the private suspicion is the first time any person of the Azure Sky court names a possible source; it is held between two people and is not the court learning
 
 **Emotional line**
@@ -613,13 +613,13 @@ Dimensions shown with the Signatures (information): the address standard (first 
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L02-DEFORM-99` (THE BOUT-READER) | anchor 1: the three names by distance and approach, with no commitment or capability read | fires again (Chapter 007) | 1.1.1.008 |
-| Varys | `B39-L17-AFFECT-99` (THE UNGUARDED ROOM) | anchors 1 to 5: quick, low, crooked in whole sentences | fires again (Chapter 007) | 1.1.1.008 |
-| Varys | `B39-L01-STILL-99` (THE RATIONED BODY) | the whole Area: stood down behind the door, as the ledger now registers it | read from the ledger at Gate 1 | 1.1.1.008 |
+| Varys | `B39-L02-DEFORM-99` (THE BOUT-READER) | anchor 1: the three names by distance and approach, with no commitment or capability read | fires again (Chapter 007) | — |
+| Varys | `B39-L17-AFFECT-99` (THE UNGUARDED ROOM) | anchors 1 to 5: quick, low, crooked in whole sentences | fires again (Chapter 007) | — |
+| Varys | `B39-L01-STILL-99` (THE RATIONED BODY) | the whole Area: stood down behind the door, as the ledger now registers it | read from the ledger at Gate 1 | — |
 | Varys | `B39-L07-JUDGE-08` and `B39-L07-FORM-03` (judging by what a person does when pressed; an oath re-recited to hold a decision) | anchor 3: the decision to send nothing is held by a short sentence he says to himself | read from the ledger at Gate 1 | — |
-| Valia | `B39-L13-UP-05` (disagreement only in private) | anchor 2: she presses him | read from the ledger at Gate 1 | 1.1.1.008 |
-| Valia | `B39-L06-DILEM-04` (THE WORST FIRST, said aloud) | anchor 4: the fear, said once | fires again | 1.1.1.008 |
-| Valia | `B39-L14-DELTA-99` (THE HELD SILENCE'S ROOM) | the whole Area: she sits and is poured for | fires again (Area 05) | 1.1.1.008 |
+| Valia | `B39-L13-UP-05` (disagreement only in private) | anchor 2: she presses him | read from the ledger at Gate 1 | — |
+| Valia | `B39-L06-DILEM-04` (THE WORST FIRST, said aloud) | anchor 4: the fear, said once | fires again | — |
+| Valia | `B39-L14-DELTA-99` (THE HELD SILENCE'S ROOM) | the whole Area: she sits and is poured for | fires again (Area 05) | — |
 
 Dimensions shown with the Signatures (information): `B39-L14-WITNESS-02`; first names, private; `B39-L06-HORIZON-05` (she gives no date). Not rendered: `B39-L27-PIS5-99`, `B39-L26-DIRECTION-99`, `B39-L25-PROTECT-99`.
 **Owed Beats the Chapter may show (entered as shown at the Gate 2 only if the page shows them; no beat is added to a scene to clear a line):** Varys `B39-L08-UNSEEN-06`, `B39-L13-MASK-05`, `B39-L18-WEIGHT-01` and `B39-L19-CONFORM-01` (the room behind the door is a candidate for the first and the last two only if the page shows them); Valia `B39-L08-UNSEEN-99`.
@@ -636,6 +636,8 @@ Dimensions shown with the Signatures (information): `B39-L14-WITNESS-02`; first 
 **Off-register act planned:** none
 
 ## 6 — Completion Record
+
+*Historical completion record from the run cleared by /reset-story on 2026-12-07.*
 
 Written at completion (Rule 3.7.1), at the one Gate 2 of `/create-chapter` on 2026-10-22 (Ref: 1.1.1.008), as the single sync of a whole-built Chapter directs. The completion answer was given by the author in chat on 2026-10-22 and is written on the same day, in the write step of the confirm of Chapter Spec 1.1.1.009 (see Completion answers below and the last group of section 7).
 
@@ -900,8 +902,8 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Area 02 (Scene anchor 2); Section 3; Section 5.0b** — Settled: the author's ruling that the two spoke and were not believed (2026-10-21), restated in the rulings relayed at the Gate 1 of 2026-10-22, stands as the page renders it: Hercules says that they were accused of a thing they did not do, "and we said so, both of us, and we were not believed", and that the proof against them had been made for the purpose and outweighed their word; no hearing is described, no one who judged it is named and no place is given (2026-10-22).
 - **Area 06 (Scene anchors 2 and 4)** — Settled: the author ruled the wording that Ansel Roke "came to the hospital" (D12); Roke, an existing Tier C person, is spoken of and does not appear (2026-10-22).
 - **Whole spec, Check #21 (Gate 1 of 2026-10-22)** — Settled: the author's rulings, given in chat and relayed by the orchestrating command: `[EVOLVE]` (ADD), scoped to the hour on the high ground, for Hercules and Bison; `[KEEP PROFILE]` on Bison's single "Hercules"; `[EVOLVE]` (ADD) for Varys on the lean (a contact he receives, scoped to Valia alone behind their door) and on the plain register inside that room; `[KEEP PROFILE]` for Valia on the cup hand stopped halfway, with `[DEFER]` on menu item 5; and `[DEFER]` on the carried flags that no Area exercised (the Deferred note above). The ledgers hold the entries (`hercules`, Evolution Entries 9 to 12; `bison`, Entries 11 and 12; `varys`, Entries 5 and 6); all are additive and none is a drift. This answers the Open notes of 2026-10-21 on Check #21 (Areas 01 and 02; Areas 03 to 06) (2026-10-22).
-- **Header, Name-Chain (the Chapter label) and Area titles** — Name: "The Hour Nobody Watches" is locked-at-Gate-1 (Chapter 008 - The Hour Nobody Watches, Ref: 1.1.1.008), delivered in the Chapter title block of the written file ("Chapter 8 — The Hour Nobody Watches"). The Area titles (The Work Set Down, The One Word, The Room at the End of the Wing, The Same Sky by Morning, Behind Their Door, The Three Names) stay proposed working labels; a whole-built Chapter prints no Area title (2026-10-22).
-- **Areas 01 to 06, Debuts, the people, places and items** — Name: locked-at-Gate-2 (Chapter 008 - The Hour Nobody Watches, Ref: 1.1.1.008). No name is coined. The *Seal* (the *Olympus Suppression Seal*), a named item by the author's ruling of 2026-10-21, is written in its short form only: set in italic in narration once, and in roman inside two spoken lines, as the series sets dialogue in italics and a named item spoken inside dialogue is roman (as in Chapters 003, 004 and 007); the full name is never written, since it holds the word Olympus, spoken once as the last act of Area 02. The *First Grip* returns in Aegon's letter, roman inside the spoken recitation. No new person is named; the returning names are listed in the header line. "Boundary Towers" and "Lyraen delta" are existing ledger names first written on a page in Area 06, with Cindervast and Ironshore; none is coined (D15). The Gate 1 name checks (Check #17) are the check of record; this pass did not repeat the plan's scan (2026-10-22).
+- **Header, Name-Chain (the Chapter label) and Area titles** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
+- **Areas 01 to 06, Debuts, the people, places and items** — Name: `proposed` for this run. Prior delivery and its lock are historical and recorded in the /reset-story variance.
 - **Whole spec, the Open notes of the build, as they stand at the write** — Open (carried; the resolved ones are marked): Resolved at this Gate 2 or before it: items (a), (c) and (m) of the first Open note (the exception blocks, the amendment of "convicted unheard" and the uncle entry in `hercules` and `bison`, and the row of the *Seal* in `ledger-named-items`), written in the pre-draft ledger step of 2026-10-22; Check #21 for Areas 01 and 02 and for Areas 03 to 06 (the Settled note above); the positions of the three kingdoms (the page gives each by place only and no reason, S-1); the collective and location codes (resolved by reading, and the page agrees: nothing binding is said at the Aerie, no promise is made and no sentence of state is given); the Tier D registration (no Tier D person appears or speaks; the returning names are spoken of, so no registry row is owed); the spec chain (both parents read CONFIRMED). Narrowed: the reversion trigger beyond the spoken word is answered for this Chapter's hour by the Check #21 ruling (`hercules`, Evolution Entries 9 to 12, the trigger not firing in the hour); a later private hour outside this hour stays open. Carried as the record of the reading: Law P30-L8 and the words "my father" and "my uncle" inside its exception sentence (the author's `[CONFIRM WRITE]` followed Gate 1, and no Canon Amendment was made), and the sealed true level against Check #11 element 11-1(a). Carried, ledger side and the ledger lane's: items (b) and (d) to (l) of the first Open note, the Living note of the six Kind files and `skyvein-forest`, and the room behind the door that is theirs (2026-10-22).
 - **Area 01, Scene anchors 3 and 4 (the telling of the two held sights; D1)** — Variance: Planned: "(3) Bison tells the far ford, flat and in full sentences: before the grey on the night of Day 15, from the high ground, a file of about two dozen men in plain coats crossed a shallow ford beyond the forest by shaded lanterns ... and the dead lay together by Kind and Kind, none marked by another, nothing in the village fed on, every body with its head toward the roofs; (4) Hercules tells his". Written: Hercules asks "Where did you go that night, Bison?"; Bison tells the dead first ("I walked the ground first, the bakery yard and the mill square and the lane": the dead lying together in the spilled flour, wolves and bears and black birds, in the mill square in one scatter, no wolf with a bear's mark nor any fox a raven's, no hen touched, no sack opened, nothing fed on, every one with its head to the roofs) and then the ford ("Then I came up the track and stood about where the post is": shaded lanterns far off, past the forest, where the river runs shallow, about two dozen men in single file in plain coats, each with a long pole wrapped in sacking on one shoulder, no sound, coming or going he could not tell, the lanterns out one by one, "I did not wake you"); Hercules's telling follows ("I kept mine as long as you kept yours"). The order and the condensing were ruled by the author on 2026-10-22; this is a core divergence (the order of the scene anchors), traced to that answer, and the Settled note of this group records it (2026-10-22).
 - **Area 01, Behavioral Plan, dimension `B39-L11-TEASE-99` (D2)** — Variance (information): Planned: "one dry line to Bison, the unguarded audience, as Evolution Entry 1 of `hercules` allows". Written: two dry lines about a pie and a glove, "It was not left over." and "There is gravy on your glove."; Bison answers the first with "No, it was hot when she gave it to me" and the second with the rust off the stable hinge (2026-10-22).
@@ -943,3 +945,67 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Section 5.0 (the Scene Map, S24, "out"); section 6, Reader now knows, seed (1); the Audit note "Whole spec, carry-in for Chapter 009"** — Variance (words only): these three places read that Chapter 009 "follows after a long gap (the Twinpost in the last dark hour), a cut to another thread", with the village line returned to in the next part. Chapter Spec 1.1.1.009, as confirmed, opens at supper in the last hour of dusk at the post below the Twinpost on Year 1247, Sorevany, Day 24 (Phase Day 83), thirty-four days after this Chapter's evening (Melorany, Day 21, Phase Day 49, to Sorevany, Day 24, Phase Day 83; corrected 2026-10-23 from "three days", the gap being thirty-four days as the calendar ledger holds it), and the village line is returned to in the next part as before. The words stand as history and the Chapter stays COMPLETED (a COMPLETED Chapter Spec that is kept as it is gets one words-only Variance note; Rule 9.4.5) (2026-10-22).
 - **Section 6, Completion Record refresh** — Audit: the section 6 opening sentence and the completion answers paragraph were replaced with the answer of 2026-10-22; the Area 04 and Area 05 digest lines and the header names line were corrected as above; the rest was not rewritten. The Audit note "Whole spec, Completion Record and COMPLETED (Rules 3.6.1, 3.7.1 and 9.7.2)" is marked corrected in place, and the introduction of this section names this group. Spec Status stays COMPLETED and the version stays v1.0, since a version moves at a confirm or an amendment of plan content and not at a completion write; the header Last Updated and Last Sync keep their date, 2026-10-22 (2026-10-22).
 - **Whole spec, the Coverage cells and the successor** — Audit: Chapter Spec 1.1.1.009 was confirmed in the same write step and is written with it. The Coverage cell of the Novel-Part row was refreshed to 8 of 9 Chapters and that of the Section row to 0 of 4 Novel-Parts and 8 of 31 Chapters, because a child's completion is a completion write step (Rule 1.2.2). No variance note on a parent is written by this step for this Chapter's as-built differences: D1 to D15 are listed in section 6, and if the closure check of a boundary command finds that one reaches a line of a parent, the note is written then (Rules 9.3.3 and 9.4.5) (2026-10-22).
+
+### **2026-12-07 /reset-story (Part 38 Rules 7.2.1 and 9.8.1)**
+
+- **Spec status and coverage** — Variance: `COMPLETED` to `CONFIRMED`. The registry coverage is refreshed against the empty manuscript. Confirmed plan content, author settlements and historical completion records remain part of the spec.
+- **Area statuses** — Variance: Area 01 `WRITTEN(1.1.1.008)`, Area 02 `WRITTEN(1.1.1.008)`, Area 03 `WRITTEN(1.1.1.008)`, Area 04 `WRITTEN(1.1.1.008)`, Area 05 `WRITTEN(1.1.1.008)`, Area 06 `WRITTEN(1.1.1.008)` reverted to `PLANNED` after removal of the written files.
+- **Active chapter annotations** — Variance: The named things, setups and payoffs in this chapter describe the plan for the next draft. Former first appearances and deliveries apply to the prior run.
+- **Prior header records** — Variance: historical basis and write stamps from before the reset.
+  - **Spec Status:** COMPLETED (v1.0; CONFIRMED on 2026-10-21 by the author in chat, who gave an explicit [CONFIRM SPEC] on this spec and on the amendments of both parents after the Continuity Checker's light audit (verdict FAIL, narrow, two blocking findings, applied) and the fixes-only re-audit (PASS, no blocking finding), the confirm carrying one stated condition, the pre-draft ledger step, as for the nine halls (section 7, Settled), and who answered amend the plan on every departure (section 7, Variance); written as CONFIRMED, v1.0, on 2026-10-22, in the one write step of that confirm; assembled on 2026-10-21 by the outline-planner from the author's rulings of the same day in chat, as the orchestrating command relayed them, over Section Spec 1.1 (CONFIRMED, v1.7, amended to v1.8 in the write step of this confirm) and Novel-Part Spec 1.1.1 (CONFIRMED, v1.9, amended to v1.10 in the same step), both in force (Part 38 Rule 9.1.1); completed on 2026-10-22 at the one Gate 2 of /create-chapter, all six Area blocks written whole as WRITTEN(1.1.1.008), with the as-built differences recorded in section 7; what the written Chapter shows is established by its delivery, and what only this spec plans is still a plan (Part 38 Rule 1.3.2))
+  - **Completed:** 2026-10-22 at the one Gate 2 of /create-chapter (all six Areas written whole)
+  - **Last Updated:** 2026-10-22 | **Last Sync:** 2026-10-22 (the one Gate 2 of /create-chapter, Ref: 1.1.1.008: the six Area rows flipped to WRITTEN(1.1.1.008), the Signatures-fired cells read against the written text, the planted setups stamped, variances and settlements noted, the Completion Record written, Spec Status COMPLETED)
+  - **Built-against stamp:** Chapter 007 (Chapter Spec 1.1.1.007, COMPLETED, v1.1, six Area blocks written whole; its Completion Record gives the figures), 2026-10-21. The calendar ledger's Current Position read 1247.2.21 / PD 49, last written Area 1.1.1.007 (date segment 1), Open Chapter 1.1.1.007 with the recorded window PD 49 to PD 49, when this draft was made. The rulings on which this draft rests are the author's, given in chat on 2026-10-21, and were in no ledger and in neither parent spec when this draft was made. Ledger entries the Chapter leans on, by name only: the hero files `hercules`, `bison`, `aeries`, `aalia`, `varys` and `valia`, and off the page `varya` and `aegon`; the place files `greenhollow-cross`, `skyvein-forest`, `windward-range`, `aerie-palace`, `aerie-plateau`, `azure-sky-palace`, `azorion`, `azure-sky-kingdom` and `gale-kingdom`; the kingdom-state files `brackenhold`, `cindervast` and `ironshore` (their place lines only), `azure-sky-kingdom-state` and `gale-kingdom-state`; the monster index `ledger-character-monster` and the six Kind files of Chapter 006, which are named in speech at most; the register `ledger-named-items` (which held no row for the *Seal* when this draft was made; the row was entered in the pre-draft ledger step of 2026-10-22 and the register now holds it); the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Rules read for the build: Part 30 (Laws P30-L8 and P30-L9, the Section 1 entry and the Setups table rows 2, 3, 11, 12 and 13); Part 36 Areas 15.5, 21 and 26; Part 38; Part 39 Areas 4, 41 and 44 with Rule 39.23.1.5; Part 41 Areas 2 to 6; Part 3 Rules 1.7.2 and 1.7.3; Part 29 Rule 29.12.1.3 and Part 3 Rule 1.7.6 as the hero ledgers and the Chapter 007 spec apply them; the Chapter Specs 1.1.1.006 and 1.1.1.007 as the applied models. No file had to exist before drafting except what the pre-draft ledger step wrote right after the confirm, as was done for the nine halls (the exception blocks in `hercules` and `bison`, the amendment of the text "convicted unheard", the new entry for the uncle and the row of the *Seal*; section 7, Settled); the step was made on 2026-10-22, before the Chapter was drafted. Where the spec and the ledger differ, the ledger stands. At the Gate 2 of 2026-10-22 the ledger entries and the calendar row of the Chapter are written by the ledger lane in the same pass as this sync, and are recorded in the ledgers and not in the body of this spec; the spec sync of the same pass is recorded in section 7 (the last group).
+- **Prior reference stamps** — Variance: the following show the removed prose and are kept as history.
+  - Area 01 payoff line: - **Carried or paid off here:** the far-ford file and the dead lying head to the roofs (planted in 1.1.1.006.05), paid by being told; Hercules's silhouette and the three departures of the host (planted in 1.1.1.006.04 and .06), paid by being told; the watch and the bell on a post (planted in 1.1.1.006.06), shown in place; the unwatched hour (planted in 1.1.1.002), shown for the first time; the Chief's ruling and the village's second glance (planted in 1.1.1.006.05 and .06), carried
+  - Area 01 Behavioral Plan, Hercules / `B39-L23-ROUTINE-99` (THE UNWATCHED HOUR): 1.1.1.008
+  - Area 01 Behavioral Plan, Hercules / `B39-L04-CHRONIC-99` (HEAT AND STILLNESS): 1.1.1.008
+  - Area 01 Behavioral Plan, Hercules / `B39-L06-INFO-99` (THE WATCHING, immutable): 1.1.1.008
+  - Area 01 Behavioral Plan, Bison / `B39-L13-LOYAL-01` (THE PRESENCE, immutable): 1.1.1.008
+  - Area 01 Behavioral Plan, Bison / `B39-L19-PLACE-99` (THE OPEN AIR, immutable): 1.1.1.008
+  - Area 01 Behavioral Plan, Bison / `B39-L02-LEAD-09` (AIR FIRST): 1.1.1.008
+  - Area 01 Behavioral Plan, Bison / `B39-L23-OFFDUTY-99` (THE FIXING): 1.1.1.008
+  - Area 02 payoff line: - **Carried or paid off here:** the question of Area 01 (paid: they hold); the unwatched hour (planted in 1.1.1.002), now a scene; the flat question and the bare judgement (planted in 1.1.1.002), paid by the one plain line; The Promise (planted in 1.1.1.002), held by conduct; the reserve (planted in 1.1.1.006), set down in the hour; the *Seal* (felt in 1.1.1.002 and 1.1.1.006), now named
+  - Area 02 Behavioral Plan, Hercules / `B39-L23-ROUTINE-99` (THE UNWATCHED HOUR): 1.1.1.008
+  - Area 02 Behavioral Plan, Hercules / `B39-L04-CHRONIC-99` (HEAT AND STILLNESS): 1.1.1.008
+  - Area 02 Behavioral Plan, Hercules / `B39-L03-CHANNEL-99` (INTO WORK): 1.1.1.008
+  - Area 02 Behavioral Plan, Hercules / `B39-L13-UP-99` (THE UNNAMED STANDARD): 1.1.1.008
+  - Area 02 Behavioral Plan, Bison / `B39-L13-LOYAL-01` (THE PRESENCE, immutable): 1.1.1.008
+  - Area 02 Behavioral Plan, Bison / `B39-L23-OFFDUTY-99` (THE FIXING) with `B39-L27-POWERLESS-01`: 1.1.1.008
+  - Area 02 Behavioral Plan, Bison / `B39-L19-PLACE-99` (THE OPEN AIR, immutable): 1.1.1.008
+  - Area 02 Behavioral Plan, Hercules / `B39-L29-WATCH-99` (HE WATCHES THE CRAFT): 1.1.1.008
+  - Area 03 payoff line: - **Carried or paid off here:** Aegon's letter (planted in 1.1.1.005), said word for word; the two raids and the one clue (planted in 1.1.1.003 and 1.1.1.005), held at Gale's table; the Host's open orders (planted in 1.1.1.005), named and left; the front over the Range (planted in 1.1.1.007.06), read at the Aerie; the plain humor and the warmth of the house (planted in the ledger), shown
+  - Area 03 Behavioral Plan, Aeries / `B39-L17-AFFECT-99` (THE ROOM WHERE HE SETS IT DOWN): 1.1.1.008
+  - Area 03 Behavioral Plan, Aeries / `B39-L01-HANDS-07` (THE QUIETED HANDS): 1.1.1.008
+  - Area 03 Behavioral Plan, Aeries / `B39-L06-MEM-99` (HE REMEMBERS EVERYTHING): 1.1.1.008
+  - Area 03 Behavioral Plan, Aeries / `B39-L11-CONCEAL-01` (THE PLAIN HUMOR): 1.1.1.008
+  - Area 03 Behavioral Plan, Aeries / `B39-L02-LEAD-99` (HE READS THE AIR): 1.1.1.008
+  - Area 03 Behavioral Plan, Aeries / `B39-L13-DOWN-99` (THE KING WHO COMES TO YOU): 1.1.1.008
+  - Area 03 Behavioral Plan, Aalia / `B39-L01-OBJ-99` (SHE SETS THINGS RIGHT): 1.1.1.008
+  - Area 04 setup line: - **Planted here:** Aalia's plain no (carried as the register of the marriage), planted in the written Chapter, 1.1.1.008; the intent to go to the gate returns from 1.1.1.005 (carried here; no payoff planned in this part)
+  - Area 04 payoff line: - **Carried or paid off here:** the sentence "in time" (planted in 1.1.1.008.03), answered; "Aalia will have the same sky by morning" (planted in 1.1.1.007.06), paid as the same sky over the plateau; the two answers sealed apart (planted in 1.1.1.005.06), carried as the warmth of the houses; the Pause before a promise (planted in the ledger), not shown: the yes comes at once, since no promise is made
+  - Area 04 Behavioral Plan, Aalia / `B39-L02-FIRST-99` (SHE READS THE ROOM BEFORE THE PEOPLE): 1.1.1.008
+  - Area 04 Behavioral Plan, Aalia / `B39-L01-PROX-99` (SHE COMPOSES HER DISTANCES EXACTLY): 1.1.1.008
+  - Area 04 Behavioral Plan, Aalia / `B39-L01-OBJ-99` (SHE SETS THINGS RIGHT): 1.1.1.008
+  - Area 04 Behavioral Plan, Aalia / `B39-L17-BOND-99` (THE ONE POSITION SHE DOES NOT MANAGE): 1.1.1.008
+  - Area 04 Behavioral Plan, Aalia / `B39-L24-SENSE-99` (SHE KNOWS WHERE EVERYONE IS): 1.1.1.008
+  - Area 04 Behavioral Plan, Aalia / `B39-L06-DILEM-99` (SHE MOVES THE PIECES UNTIL ONE SHAPE IS LEFT): 1.1.1.008
+  - Area 05 payoff line: - **Carried or paid off here:** the span and the door that is theirs (planted in 1.1.1.007.06), the register behind the door shown; Varya's look up (planted in 1.1.1.007.06), spoken of; Aegon's tiredness (planted in 1.1.1.007.06), spoken of; the two raids and the Court's three guesses (planted in 1.1.1.003 and 1.1.1.005), read again; the held silence, kept
+  - Area 05 Behavioral Plan, Valia / `B39-L14-DELTA-99` (THE HELD SILENCE'S ROOM: warmth without hospitality; the pourer sits and is poured for): 1.1.1.008
+  - Area 05 Behavioral Plan, Valia / `B39-L02-DEFORM-99` (THE WOUND-READER): 1.1.1.008
+  - Area 05 Behavioral Plan, Valia / `B39-L06-DILEM-04` (THE WORST FIRST, said aloud): 1.1.1.008
+  - Area 05 Behavioral Plan, Valia / `B39-L13-UP-05` (disagreement only in private): 1.1.1.008
+  - Area 05 Behavioral Plan, Valia / `B39-L01-TOUCH-99` (THE HAND THAT READS): 1.1.1.008
+  - Area 05 Behavioral Plan, Valia / `B39-L06-HORIZON-05` (she rarely gives the true date): 1.1.1.008
+  - Area 05 Behavioral Plan, Valia / `B39-L13-MASK-99` (immutable) with `B39-L03-ONSET-05`: 1.1.1.008
+  - Area 05 Behavioral Plan, Varys / `B39-L17-AFFECT-99` (THE UNGUARDED ROOM): 1.1.1.008
+  - Area 06 payoff line: - **Carried or paid off here:** the first name (planted in 1.1.1.008.05), the other two given; the front over the Range (planted in 1.1.1.007.06), paid by its arrival at the roof, with nothing broken; the pressure "a little higher and no more" (planted in 1.1.1.007.06), carried; "the tiles on the north side will go first" (planted in 1.1.1.007.06), paid as a thing listened for and not fulfilled, the north tiles holding; "Aalia will have the same sky by morning" (planted in 1.1.1.007.06), already paid in Area 04; the Court's three guesses of Chapter 003, a leak, a spy and the wire, carried unchanged
+  - Area 06 Behavioral Plan, Varys / `B39-L02-DEFORM-99` (THE BOUT-READER): 1.1.1.008
+  - Area 06 Behavioral Plan, Varys / `B39-L17-AFFECT-99` (THE UNGUARDED ROOM): 1.1.1.008
+  - Area 06 Behavioral Plan, Varys / `B39-L01-STILL-99` (THE RATIONED BODY): 1.1.1.008
+  - Area 06 Behavioral Plan, Valia / `B39-L13-UP-05` (disagreement only in private): 1.1.1.008
+  - Area 06 Behavioral Plan, Valia / `B39-L06-DILEM-04` (THE WORST FIRST, said aloud): 1.1.1.008
+  - Area 06 Behavioral Plan, Valia / `B39-L14-DELTA-99` (THE HELD SILENCE'S ROOM): 1.1.1.008
+- **Prior name establishment** — Variance: these locks came from the removed deliveries. Names, provenance and any author choices are retained below.
+  - **Header, Name-Chain (the Chapter label) and Area titles** — "The Hour Nobody Watches" is locked-at-Gate-1 (Chapter 008 - The Hour Nobody Watches, Ref: 1.1.1.008), delivered in the Chapter title block of the written file ("Chapter 8 — The Hour Nobody Watches"). The Area titles (The Work Set Down, The One Word, The Room at the End of the Wing, The Same Sky by Morning, Behind Their Door, The Three Names) stay proposed working labels; a whole-built Chapter prints no Area title (2026-10-22).
+  - **Areas 01 to 06, Debuts, the people, places and items** — locked-at-Gate-2 (Chapter 008 - The Hour Nobody Watches, Ref: 1.1.1.008). No name is coined. The *Seal* (the *Olympus Suppression Seal*), a named item by the author's ruling of 2026-10-21, is written in its short form only: set in italic in narration once, and in roman inside two spoken lines, as the series sets dialogue in italics and a named item spoken inside dialogue is roman (as in Chapters 003, 004 and 007); the full name is never written, since it holds the word Olympus, spoken once as the last act of Area 02. The *First Grip* returns in Aegon's letter, roman inside the spoken recitation. No new person is named; the returning names are listed in the header line. "Boundary Towers" and "Lyraen delta" are existing ledger names first written on a page in Area 06, with Cindervast and Ironshore; none is coined (D15). The Gate 1 name checks (Check #17) are the check of record; this pass did not repeat the plan's scan (2026-10-22).

@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Waterway (contained within Nine Suns Continent and Saha)
-**First Area Appearance:** Chapter 008 — The Hour Nobody Watches (Ref: 1.1.1.008), Area block 06 *(named on the page there as "the Lyraen delta", in King Varys's private speech to Queen Valia, as the place on whose eastern bank Ironshore lies; the river itself is not described)*
-**Last Updated:** 2026-11-03
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.1
 
 ---
@@ -56,10 +56,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | The river's course is ruled: from headwaters in the Range it runs south as the Azure Sky to Gale border past the crossings and Greyspan, then south-east through the lowland basin to a delta about 200 km east of Farrowharbor; the Tide March coast and Saltmere share one southern shoreline on the Southern Sea (`[ASKED]`). §5.1 populated; DIST-015 added to the Distance Ledger. | Parts 13, 14, 28 | Header; Sections 4 and 5.1 |
-| Author ruling, 2026-10-18 (map consultation) | The Azor is recorded as a tributary of the Lyraen (`[ASKED]`); the exact confluence is OPEN-AREA. | Parts 13, 28 | Sections 4 and 5.1 |
-| 1.1.1.008 — The Hour Nobody Watches (1247.2.21 / PD 49; Area block 06, written at the Gate 2 of 2026-10-22) | The delta is named on the page for the first time, in King Varys's private speech to Queen Valia, as a position given with a kingdom and nothing more: "Ironshore lies far to the south on the coast, on the eastern bank of the Lyraen delta." The word Lyraen is spoken only there, as "the Lyraen delta". The page says nothing of the river's course, trade, compact or water. The ruled course, the eastern bank and every other field read as before. | Parts 13, 28 | Header (First Area Appearance); Section 4 |
-| 1.1.2.001 — Azorion & Highgale (1247.5.8 / PD 130, Area block 02; Gate 2 of 2026-11-03) | **The river is on the page for the first time, at the crossing on the road between the two capitals.** The road drops from the relay post of Gullrock on the last rise to the water: "The Lyraen was broad and brown and slow, with willows leaning over both banks, and a bridge of grey stone on low piers carried the road across it." At the bridge's near end, under a canvas awning, two clerks sit at one table with one book between them, "as the Accord between the kingdoms required", one in a brown coat and the other in a blue; the clerk in blue asks the king's name through the window of the first carriage, both clerks write it, the Marshal gives the company's count and both clerks write that too, each in his own hand, nobody asks the king to get down, and the clerk in brown lifts a hand and the carriages go on. At the far end stand a toll house with its door open and a rail on either side, with the road running on straight between fields; a boy sweeps the bridge with a twig broom and stands against the rail until the carriages have passed; the sound of the wheels changes on the stone, the river goes by under them and the air off it is cool; past the bridge a pole stands at the roadside with two banners hanging from it, side by side. The page names the river "the Lyraen" and calls the bank beyond the bridge "the Azure Sky bank"; it names no bridge and no customs house, and the Accord it names is "the Accord between the kingdoms" (the ledger's customs-sharing under the Northern Accord, Section 3). | Parts 13, 15, 28, 41 | Header; Sections 3 to 5 (§5.2); the Changelog |
 
 ---
 

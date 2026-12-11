@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — River (a tributary of the Lyraen River, within the Azure Sky Kingdom)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-chosen name, `consulted` 2026-10-18 (map consultation)
 **First Area Appearance:** Not yet established — not yet named on the page
-**Last Updated:** 2026-10-18
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** Made at the author's ruling of 2026-10-18 (map consultation), before any Area names or shows the river. Sections 1 to 3 carry only what the author ruled, in the author's words where words were given; every other field reads OPEN-AREA or not yet established. **Nothing is inferred.** The river is not named on the page.
@@ -63,7 +63,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | The river is named and its course set by the author: **the Azor**, "a river rising in the Windward Reach, running south through Millbrook and Azorion, then east or south-east to join the Lyraen" (`[ASKED]`). Millbrook's open item 1 ("which river") is resolved: the Azor. The exact confluence is OPEN-AREA. File made at the ruling, before any Area names the river. | Parts 13, 25, 28, 37 | Header; Sections 1 to 5 |
 
 ---
 

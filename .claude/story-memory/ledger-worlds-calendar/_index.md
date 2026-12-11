@@ -3,9 +3,9 @@
 **Ledger Domain:** World Systems — The Calendar and the Story Clock (the date of every Phase, Section, Novel-Part, Chapter and Area, in the Nine Suns calendar)
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 41 (Calendar Law)
 **Template:** Part 37 Area 3.11 — Schema Template: Calendar Ledger
-**Last Updated:** 2026-11-03
+**Last Updated:** 2026-12-07
 **Index Version:** 10.0
-**Total Entries:** 40 (Phase rows: 1; Section rows: 1; Novel-Part rows: 2; Chapter rows: 10; Area-table rows: 26, of which 3 are the date-segment rows of the whole-built Chapter 1.1.1.002, 2 are the date-segment rows of the whole-built Chapter 1.1.1.003, 2 are the date-segment rows of the whole-built Chapter 1.1.1.004, 3 are the date-segment rows of the whole-built Chapter 1.1.1.005, 3 are the date-segment rows of the whole-built Chapter 1.1.1.006, 1 is the date-segment row of the whole-built Chapter 1.1.1.007, 1 is the date-segment row of the whole-built Chapter 1.1.1.008, 3 are the date-segment rows of the whole-built Chapter 1.1.1.009 and 4 are the date-segment rows of the whole-built Chapter 1.1.2.001; the baseline tables below are not counted)
+**Total Entries:** 0 (Phase rows: 0; Section rows: 0; Novel-Part rows: 0; Chapter rows: 0; Area-table rows: 0; the baseline tables below are not counted)
 
 > **Purpose:** This folder is the one place that records when every Phase, Section, Novel-Part, Chapter and Area of the Starward Saga happens, as dates in the Nine Suns calendar. The author asked for a calendar ledger that records the time of every tier, kept as `_index.md` and kept simple; all five tiers are covered. The ledger holds three things: the calendar's baseline (the epoch, the months, the weekdays, the fixed days, the eight heroes' birth years and the planned Phase and Section windows), the recorded dates (one row per Area, rolled up to its Chapter, Novel-Part, Section and Phase), and the Current Position (the story clock). It is a register of dates and has no lore of its own.
 
@@ -30,7 +30,7 @@
 > | Chapter (L) | one Chapter | Ref; First; Latest |
 > | Area (L) | one Area | Ref; First; Latest; Kind (`present` or `flashback`) |
 >
-> Refs: Phase `1`, Section `1.1`, Novel-Part `1.1.1`, Chapter `1.1.1.001`, Area `1.1.1.001.01`. First and Latest are the first and last day recorded in the unit. First and Latest of a Chapter, Novel-Part, Section and Phase roll up the `present` Area rows under it; a `flashback` Area row stays in the Area table and is left out of the rollups, because the story clock does not move at a flashback. A dream or vision carries the night it is dreamed and reads `present`. Section Status is `OPEN` from the Section's first written Area and `CLOSED` when Gate 2 confirms its closing Area. An Area's row carries its First and Latest day: the same day when the Area sits inside one day, and the first and last day when it runs across days (the date line in its file says the same, written first day, `to`, last day). A scene that opens in the last dark hour and runs on into a dawn takes the dawn's day, and its date line states that day only (Part 41 Rule 41.2.1.3a; the author: "Open in the last dark hour; one scoped Part 41 rule").
+> Refs: Phase, Section, Novel-Part, Chapter and Area references contain one through five dot-separated numeric components, respectively. First and Latest are the first and last day recorded in the unit. First and Latest of a Chapter, Novel-Part, Section and Phase roll up the `present` Area rows under it; a `flashback` Area row stays in the Area table and is left out of the rollups, because the story clock does not move at a flashback. A dream or vision carries the night it is dreamed and reads `present`. Section Status is `OPEN` from the Section's first written Area and `CLOSED` when Gate 2 confirms its closing Area. An Area's row carries its First and Latest day: the same day when the Area sits inside one day, and the first and last day when it runs across days (the date line in its file says the same, written first day, `to`, last day). A scene that opens in the last dark hour and runs on into a dawn takes the dawn's day, and its date line states that day only (Part 41 Rule 41.2.1.3a; the author: "Open in the last dark hour; one scoped Part 41 rule").
 
 > **Update Protocol:** Per `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 Threshold D-1 and Part 41 Area 9 (The calendar ledger):
 > - **New Row Trigger:** every Area confirmed and written is recorded at Gate 2, by the Post-Write Ledger Update after `[CONFIRM WRITE]`. The Area row is created; the Chapter, Novel-Part, Section and Phase rows are created or rolled up; the Current Position row is replaced; and a Section's Status in the Section table is set (`OPEN` at its first written Area, `CLOSED` at its closing Area). `[SKIP WRITE]` writes nothing. A date that exists only in a spec, or in a draft discarded by `[SKIP WRITE]`, is not entered (Part 38 Rule 1.3.2).
@@ -63,7 +63,6 @@ Read this first. The one row holds six fields: the story clock (the latest prese
 
 | Story clock | Last written Area | Its date and Phase Day | Open Chapter | Open Chapter's recorded window (First to Latest) | Weekday of Ilovany, Day 1 this Year |
 |---|---|---|---|---|---|
-| 1247.5.10 / PD 132 | 1.1.2.001 | 1247.5.10 / PD 132 | 1.1.2.001 | 1247.5.7 / PD 129 to 1247.5.10 / PD 132 | Orvil |
 
 ---
 
@@ -191,7 +190,6 @@ One row per Phase, written at Gate 2. First and Latest are dates, `Y.M.D / PD N`
 
 | Ref | First | Latest |
 |---|---|---|
-| 1 | 1247.1.1 / PD 1 | 1247.5.10 / PD 132 |
 
 ---
 
@@ -201,7 +199,6 @@ One row per Section, written at Gate 2. First and Latest are dates, `Y.M.D / PD 
 
 | Ref | First | Latest | Status |
 |---|---|---|---|
-| 1.1 | 1247.1.1 / PD 1 | 1247.5.10 / PD 132 | OPEN |
 
 ---
 
@@ -211,8 +208,6 @@ One row per Novel-Part, written at Gate 2. First and Latest are dates, `Y.M.D / 
 
 | Ref | First | Latest |
 |---|---|---|
-| 1.1.1 | 1247.1.1 / PD 1 | 1247.3.28 / PD 87 |
-| 1.1.2 | 1247.5.7 / PD 129 | 1247.5.10 / PD 132 |
 
 ---
 
@@ -222,16 +217,6 @@ One row per Chapter, written at Gate 2. First and Latest are dates, `Y.M.D / PD 
 
 | Ref | First | Latest |
 |---|---|---|
-| 1.1.1.001 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 |
-| 1.1.1.002 | 1247.1.1 / PD 1 | 1247.1.3 / PD 3 |
-| 1.1.1.003 | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 |
-| 1.1.1.004 | 1247.1.2 / PD 2 | 1247.1.8 / PD 8 |
-| 1.1.1.005 | 1247.1.9 / PD 9 | 1247.1.14 / PD 14 |
-| 1.1.1.006 | 1247.2.15 / PD 43 | 1247.2.20 / PD 48 |
-| 1.1.1.007 | 1247.2.21 / PD 49 | 1247.2.21 / PD 49 |
-| 1.1.1.008 | 1247.2.21 / PD 49 | 1247.2.21 / PD 49 |
-| 1.1.1.009 | 1247.3.24 / PD 83 | 1247.3.28 / PD 87 |
-| 1.1.2.001 | 1247.5.7 / PD 129 | 1247.5.10 / PD 132 |
 
 ---
 
@@ -241,38 +226,7 @@ One row per Area, written at Gate 2. First and Latest are dates, `Y.M.D / PD N`.
 
 | Ref | First | Latest | Kind |
 |---|---|---|---|
-| 1.1.1.001.01 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | present |
-| 1.1.1.001.02 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | present |
-| 1.1.1.001.03 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | present |
-| 1.1.1.001.04 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | present |
-| 1.1.1.002 (date segment 1) | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | present |
-| 1.1.1.002 (date segment 2) | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 | present |
-| 1.1.1.002 (date segment 3) | 1247.1.3 / PD 3 | 1247.1.3 / PD 3 | present |
-| 1.1.1.003 (date segment 1) | 1246.12.8 / PD -19 | 1246.12.8 / PD -19 | flashback |
-| 1.1.1.003 (date segment 2) | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 | present |
-| 1.1.1.004 (date segment 1) | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 | present |
-| 1.1.1.004 (date segment 2) | 1247.1.8 / PD 8 | 1247.1.8 / PD 8 | present |
-| 1.1.1.005 (date segment 1) | 1247.1.9 / PD 9 | 1247.1.9 / PD 9 | present |
-| 1.1.1.005 (date segment 2) | 1247.1.12 / PD 12 | 1247.1.12 / PD 12 | present |
-| 1.1.1.005 (date segment 3) | 1247.1.14 / PD 14 | 1247.1.14 / PD 14 | present |
-| 1.1.1.006 (date segment 1) | 1247.2.15 / PD 43 | 1247.2.15 / PD 43 | present |
-| 1.1.1.006 (date segment 2) | 1247.2.17 / PD 45 | 1247.2.17 / PD 45 | present |
-| 1.1.1.006 (date segment 3) | 1247.2.20 / PD 48 | 1247.2.20 / PD 48 | present |
-| 1.1.1.007 (date segment 1) | 1247.2.21 / PD 49 | 1247.2.21 / PD 49 | present |
-| 1.1.1.008 (date segment 1) | 1247.2.21 / PD 49 | 1247.2.21 / PD 49 | present |
-| 1.1.1.009 (date segment 1) | 1247.3.24 / PD 83 | 1247.3.24 / PD 83 | present |
-| 1.1.1.009 (date segment 2) | 1247.3.27 / PD 86 | 1247.3.27 / PD 86 | present |
-| 1.1.1.009 (date segment 3) | 1247.3.28 / PD 87 | 1247.3.28 / PD 87 | present |
-| 1.1.2.001 (date segment 1) | 1247.5.7 / PD 129 | 1247.5.7 / PD 129 | present |
-| 1.1.2.001 (date segment 2) | 1247.5.8 / PD 130 | 1247.5.8 / PD 130 | present |
-| 1.1.2.001 (date segment 3) | 1247.5.9 / PD 131 | 1247.5.9 / PD 131 | present |
-| 1.1.2.001 (date segment 4) | 1247.5.10 / PD 132 | 1247.5.10 / PD 132 | present |
 
-*Notes on recorded rows (information only; the calendar records days and fixes no hour, Part 41 Rule 41.2.4.2).* **1.1.1.008 (date segment 1):** the Chapter's one date line stands at the top of the whole-built Chapter, and its six Area blocks (the village's high ground, the Aerie Palace bedroom and the room behind the door that is theirs in the Azure Sky Palace) all fall on this day; no second date line is printed. The page states no clock hour that orders the three places against one another. The room scene of the last two Area blocks (the room behind the door that is theirs) begins "an hour and more" after the dusk on the covered span with which Chapter 1.1.1.007 closes (Area block 05). No date steps back (Part 41 Rule 41.6.1.2), and the story clock stays on 1247.2.21 / PD 49.
-
-*Notes on the rows of Chapter 1.1.1.009 (Gate 2 of 2026-10-23; information only; the dates are read from the three date lines of the written `.md`, not from the draft).* **1.1.1.009 (date segment 1):** the Chapter's first date line, Year 1247, Sorevany, Sanvil, Day 24, stands at the top of the whole-built Chapter, and its Area blocks 01 to 04 fall on this day: the supper hour at the last light of dusk at the post below the Twinpost markers, the fight, and the dark after it (the embers built up, the wire house lamp relit). The page states no clock hour. Area block 04 tells that the two commanders "would leave together at first light", so Day 25 is told and not shown. The segment opens 34 days after the last day recorded for Chapter 1.1.1.008 (1247.2.21 / PD 49), so no date steps back and the story clock moves forward at this Gate 2 (the gap is the author's, ruled at the Step 0 of the Chapter; Phase Day 83 less Phase Day 49 is 34). The weekday is Sanvil by the formula ((1247 - 1247) + 5 + (24 - 1)) mod 7 + 1 = 1, and by the Phase Day form ((83 + 1) mod 7) + 1 = 1. **1.1.1.009 (date segment 2):** the second date line, Sorevany, Nuvil, Day 27 (Phase Day 86), opens Area blocks 05 and 06. Area block 05 opens "in the last dark hour" on the descent road and runs on into the dawn, the Gate and the morning, so it takes the dawn's day with no range (Part 41 Rule 41.2.1.3a); Area block 06 sits in the same morning in the Signet Court. Days 25 and 26 are two marching days that no page shows (Area block 05 recalls "two days of gravel and switchbacks" and says "the third day had begun in the dark"). Weekday Nuvil: ((86 + 1) mod 7) + 1 = 4. **1.1.1.009 (date segment 3):** the third date line, Sorevany, Yevil, Day 28 (Phase Day 87), opens Area blocks 07 and 08: the last stage of the Gale road from the end of the morning, Highgale, and the Court on the Aerie terrace until the lamps of the ward-line are lit. Weekday Yevil: ((87 + 1) mod 7) + 1 = 5. Area blocks 07 and 08 count four days on the road ("for the first time in four days the air stood still between walls"; "I have carried these nine for four days"), which agrees with the evening of Day 24 to Day 28. The Chapter's rows are all Kind `present`; no flashback, memory or dream is dated, and the story clock stands on 1247.3.28 / PD 87.
-
-*Notes on the rows of Chapter 1.1.2.001 (Gate 2 of 2026-11-03; information only; the dates are read from the four date lines of the written `.md`, not from the draft).* **1.1.2.001 (date segment 1):** the Chapter's first date line, Year 1247, Sorvelle, Yevil, Day 7, stands at the top of the whole-built Chapter, and its Area block 01 falls on this day: the roll called at first light at the far end of the Wind Crossing, the leaving, the road down through Highgale and off the plateau, and the first halt, Lee Halt, at dusk. The segment opens 42 days after the last day recorded for Chapter 1.1.1.009 (1247.3.28 / PD 87): Phase Days 88 to 128, forty-one days, stand off the page, so no date steps back and the story clock moves forward at this Gate 2. The weekday is Yevil by the formula ((1247 - 1247) + 5 + (7 - 1)) mod 7 + 1 = 5, and by the Phase Day form ((129 + 1) mod 7) + 1 = 5. **1.1.2.001 (date segment 2):** the second date line, Sorvelle, Mirovil, Day 8 (Phase Day 130), stands after the break that opens Area block 02: the second day of the road, from Lee Halt before the sun is up, down the foothills past the poles that carry wire "a little before noon" to Gullrock and the bridge over the Lyraen, then through barley on the Azure Sky bank to the second halt, Barley Halt, and the night in the tent beside its well. Weekday Mirovil: ((130 + 1) mod 7) + 1 = 6. **1.1.2.001 (date segment 3):** the third date line, Sorvelle, Alovil, Day 9 (Phase Day 131), opens Area blocks 03 and 04, one scene in two viewpoints: the Hammer-and-Hilt Gate in the low light of the day's last carts, the platoon's roll at the muster stone, the paired evening bells and the shutting of the Gate, the drive up the Bellway and the palace's north door under the first stars; the day ends as that door closes. The page states no clock hour. Weekday Alovil: ((131 + 1) mod 7) + 1 = 7. **1.1.2.001 (date segment 4):** the fourth date line, Sorvelle, Sanvil, Day 10 (Phase Day 132), opens Area blocks 05 and 06, one scene in one viewpoint: the birthday dinner in the Table Room and the night after it in Varya's room, ending with the lamp turned down to a small bead. The night is told and no dawn is reached, so the segment takes no range. Weekday Sanvil: ((132 + 1) mod 7) + 1 = 1. Aegon's birthday is the Baseline value of this ledger (Sorvelle, Day 10, `1247.5.10 / PD 132`, `[ASKED]`); the page agrees with it on both days ("He would be nine tomorrow" on Day 9 and "He was nine today" on Day 10), and no Baseline cell changes. None of the four days is a fixed day (the Festival of the Twin Oath is Sorvelle, Day 16, Phase Day 138). The Chapter's rows are all Kind `present`; no flashback, memory or dream is dated, and the story clock stands on 1247.5.10 / PD 132. Each of the four days has one date line, and no Area block carries a second.
 
 ---
 

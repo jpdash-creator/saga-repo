@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Entry Type:** Named Infrastructure
-**First Area Appearance:** Chapter 001 — Azorion & Highgale (Ref: 1.1.2.001), Area block 02
-**Last Updated:** 2026-11-03
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry for a roadside relay post, written from the whole-built Chapter 001 — Azorion & Highgale (Ref: 1.1.2.001) at its Gate 2 on 2026-11-03 and from nothing else. The name was proposed by the planner of Chapter Spec 1.1.2.001 (section 5.0b R6; a minor name chosen by the planner and not by the author) and is locked here, at the Gate 2 of the Chapter that first writes it. Every fact below is the written page's own; nothing is inferred. What the crossing looks like as a place is held at `ledger-worlds-location/lyraen-river.md` §5.2 and is cited here, not copied; this file holds what the post does and what the line is doing at it.
@@ -22,7 +22,7 @@
 
 **Paradigm Band (route):** Not applicable to a hub. The post stands on a kept road, a surface road (ST-Band, Part 15).
 **Hub Type (hub):** Relay post of the *Hourline*, a waypoint on the wire: a low stone hut with a flat roof, a grey wooden box on an iron stake at its door, and the poles of the wire coming down to it.
-**Current Status:** Operational, with the line not yet through. On 1247.5.8 / PD 130 (Ref: 1.1.2.001) the post is kept and staffed, and the *Hourline* stands on the poles "from here to the foot of the hills"; the stretch above that is not yet strung and "a rider carries what comes in".
+**Current Status:** Operational, with the line not yet through. On 1247.5.8 / PD 130 the post is kept and staffed, and the *Hourline* stands on the poles "from here to the foot of the hills"; the stretch above that is not yet strung and "a rider carries what comes in".
 
 *[L — Updated at every change of status]*
 
@@ -42,7 +42,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.2.001 — Azorion & Highgale (1247.5.8 / PD 130, Area block 02; Gate 2 of 2026-11-03) | **The post is on the page for the first time.** The royal party of Gale stops at it on the second day of the road, a little after the poles first carry wire, before the bridge over the Lyraen. The king gets down and stands before the box; the keeper, a heavy grey man (Tier D, unnamed), tells him how far the *Hourline* has come and how the slips go up by rider; the clerk, a young man (Tier D, unnamed), finishes a slip and offers it to the queen's hand, and the keeper hangs it in its case on the nail. The king thanks them for the work. The queen reads the box with its shut lid and the dust in its hinge. Nothing is sent from the post, and the slip is not read. | Parts 13, 15, 28, 41 | Header; Sections 1 to 5 (file created) |
 
 ---
 

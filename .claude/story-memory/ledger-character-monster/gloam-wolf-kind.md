@@ -3,9 +3,9 @@
 **Governing Canon Parts:** Part 40 (Rules 40.2 to 40.8, 40.13), Part 3, Part 4, Part 6 (Area 12, Rule 6.5), Part 11, Part 12, Part 13, Part 28 (Areas 17, 20), Part 37 Area 3.10, Part 39 (codes reused by the twelve traits)
 **Ledger Type:** Monster — Kind — Tier C (Part 40); a Kind file because the Kind returns at Section scale (Part 40 Rule 40.6.1.4; Threshold M-1)
 **Entry Type:** Kind
-**Status:** Established at the Gate 2 of the whole-built Chapter 006 (Ref: 1.1.1.006) on 2026-10-20: the page first describes this Kind in Area block 01. The Kind Registry row is confirmed, the location mirror is made, no Named Move is written (none) and no Individual exists. Lines marked `[DRAFT-SOURCED]` below are the Chapter Spec's plan values that the author accepted with the Kind's name; the "Shown on the page" block in Section 4 gives what the written text shows, and the page stands over the plan on any difference.
-**First Area Appearance:** Chapter 006 — The Edge of the Forest (Ref: 1.1.1.006)
-**Last Updated:** 2026-10-22
+**Status:** Established at the Gate 2 of the whole-built Chapter 006 on 2026-10-20: the page first describes this Kind in Area block 01. The Kind Registry row is confirmed, the location mirror is made, no Named Move is written (none) and no Individual exists. Lines marked `[DRAFT-SOURCED]` below are the Chapter Spec's plan values that the author accepted with the Kind's name; the "Shown on the page" block in Section 4 gives what the written text shows, and the page stands over the plan on any difference.
+**First Area Appearance:** Not yet established — to be defined in prose
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 **Source:** the author's rulings of 2026-10-19 (the six Kinds, their names, Tier C, Warrior level, return at Section scale, Skyvein Forest, non-sentient) `[ASKED]`; class, band, count, body and six-trait lines from the Chapter 006 spec DRAFT section 5.0b (a proposal, not canon) `[DRAFT-SOURCED]`; other lines `[DERIVED]` with the evidence named, or OPEN-AREA.
 
@@ -103,14 +103,14 @@ Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = the spec DRAFT section 5.0b
 **Territory Neighbours:** none established
 **Handler:** none
 **Hunters and Corps (Part 22):** none established
-**Encounters With Named Persons:** Chapter 006 (Ref: 1.1.1.006): Yestin Hocking (bitten down by a pair at the lane's mouth, one wolf into his thigh and one into his forearm), Tomas Truscott (a wolf "had the smith's knee" under the forge beam), Jenifer Pender (a wolf comes at her at the stable door and is pinned by the fallen door), Gwenna Tangye (bitten in the shoulder, shielding her daughter Ebrel Tangye; Hercules holds that wolf out at arm's length while Pasco Cobb carries Ebrel to the hall) and Lowen Wray (bitten in the forearm); Hercules and Bison kill all eight. No wolf kills a named person.
+**Encounters With Named Persons:** Chapter 006: Yestin Hocking (bitten down by a pair at the lane's mouth, one wolf into his thigh and one into his forearm), Tomas Truscott (a wolf "had the smith's knee" under the forge beam), Jenifer Pender (a wolf comes at her at the stable door and is pinned by the fallen door), Gwenna Tangye (bitten in the shoulder, shielding her daughter Ebrel Tangye; Hercules holds that wolf out at arm's length while Pasco Cobb carries Ebrel to the hall) and Lowen Wray (bitten in the forearm); Hercules and Bison kill all eight. No wolf kills a named person.
 **Faction Affiliation, Allies, Antagonists:** N/A — non-sentient
 
 ---
 
 ## Section 8 — Habitat, Range, Hoard and Harvest (B/L)
 
-**Habitat Locations (Kind):** Skyvein Forest, its edge and its deep wood (`ledger-worlds-location/skyvein-forest.md`) `[ASKED]`. Established at the Gate 2 of Chapter 006 (Ref: 1.1.1.006): the location file's `Monster Kinds Present` line now mirrors this Kind (it lists all six), and the page shows the Kind coming out of the trees at the forest's edge at dusk (`skyvein-forest.md` §5.15). Lair, range and deep-wood habitat stay OPEN-AREA. The Kind owns the habitat (Rule 40.8.1.2).
+**Habitat Locations (Kind):** Skyvein Forest, its edge and its deep wood (`ledger-worlds-location/skyvein-forest.md`) `[ASKED]`. Established at the Gate 2 of Chapter 006: the location file's `Monster Kinds Present` line now mirrors this Kind (it lists all six), and the page shows the Kind coming out of the trees at the forest's edge at dusk (`skyvein-forest.md` §5.15). Lair, range and deep-wood habitat stay OPEN-AREA. The Kind owns the habitat (Rule 40.8.1.2).
 **Lair and Range (Part 3 Area 20):** OPEN-AREA
 **Season and Migration:** none established
 **Hoard or Pull (Part 11 Area 8.3):** none established
@@ -124,7 +124,7 @@ Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = the spec DRAFT section 5.0b
 
 **Monster Depth Tier (Part 40 Area 6):** Tier C by the author's word `[ASKED]`; a Kind file because the Kind returns at Section scale (the form changes, not the tier)
 **Threat Role (Rule 40.7.3.1):** Pursuer `[DERIVED: from the attack-pattern, drive and social lines of the draft; wild pressure, not an opposing force, Rule 40.10.2.1]`
-**Narrative Function:** the host of Chapter 006 (Ref: 1.1.1.006): the village's first night of beasts, ended by the two exiles in the village's sight (wild pressure, not an opposing force and not a villain); returns at Section scale
+**Narrative Function:** the host of Chapter 006: the village's first night of beasts, ended by the two exiles in the village's sight (wild pressure, not an opposing force and not a villain); returns at Section scale
 **Survival Status:** Active (Kind level). On the page the eight beasts of this Kind seen in Chapter 006 are dead by the end of Area block 04 (four in Area block 03 and four in Area block 04, read from the scenes), and no beast of this Kind is a named Individual.
 **How It Ended:** not ended
 **Migrated To:** not migrated
@@ -135,8 +135,6 @@ Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = the spec DRAFT section 5.0b
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| 1.1.1.006 — The Edge of the Forest | **First described, Area block 01; a whole-built Chapter, written as one reference.** At dusk on 1247.2.15 / PD 43 the wolves come first across the strips in pairs ahead of the rest of the host (Area block 01), bite Yestin Hocking, Gwenna Tangye and Lowen Wray and pull at Tomas Truscott's knee and at Jenifer Pender (Area blocks 02 and 03), check at the heroes' stride before a blow lands (Area block 03), and all eight die in Area blocks 03 and 04. Part 40 Rule 40.6.2.2: no trigger crossed. No Named Move, no Individual; no drift. | Parts 28, 38, 40 | Header; Sections 4, 7, 8, 9, 10, 11, 12 and 13 |
-| 1.1.1.008 — The Hour Nobody Watches | **Recalled, not shown; a whole-built Chapter, written as one reference.** On 1247.2.21 / PD 49 (Area block 01) Hercules and Bison speak, on the high ground above the village, of the host of 1247.2.15 / PD 43, and the Kind is recalled by its plain word ("wolves"; "no wolf had a bear's mark on it"). They read the host's three departures from the Baseline (the Kinds ran as one, none fed, none turned back), set beside a man at the forest's edge and a file of men at a far ford, as "Someone sent them", name no one and give no beast a will. Part 40 Rule 40.6.2.2: no trigger crossed. No Named Move, no Individual; no drift. | Parts 28, 40 | Header; Sections 10 and 12 |
 
 ---
 
@@ -151,16 +149,16 @@ Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = the spec DRAFT section 5.0b
 | # | Area Ref | Trigger Event | Trait | From | To | Permanence | Authority | Date |
 |---|---|---|---|---|---|---|---|---|
 
-*No entries. Chapter 006 (Ref: 1.1.1.006) executed no drift: no trait of this Kind's Baseline is changed, no row is added to the table above and no Evolution Entry is made. **Living note, not a drift:** the host's night departs from this Kind's Baseline in three ways that the page shows and never explains to any character. The Kinds run together (Hercules had "never once heard of them running with anything but their own kind", Area block 01; "Wolves and bears and foxes, which keep to their own, had run as one", Area block 06); none feeds on what it takes ("nothing in the village had been fed on", Area block 05; "They had not fed", Area block 06); and none breaks off or turns back ("They had not turned back", Area block 06). For this Kind the page shows the last of the three in a plain case: wolves that pulled Yestin Hocking down "did not stay" with him and "went on across the crossing with their heads up" (Area block 02). No cause is named on any page and this ledger states no link; Part 30's allowance of one mention (the man's single line in Area block 07) is the only line a reader might link to it.*
+*No entries. Chapter 006 executed no drift: no trait of this Kind's Baseline is changed, no row is added to the table above and no Evolution Entry is made. **Living note, not a drift:** the host's night departs from this Kind's Baseline in three ways that the page shows and never explains to any character. The Kinds run together (Hercules had "never once heard of them running with anything but their own kind", Area block 01; "Wolves and bears and foxes, which keep to their own, had run as one", Area block 06); none feeds on what it takes ("nothing in the village had been fed on", Area block 05; "They had not fed", Area block 06); and none breaks off or turns back ("They had not turned back", Area block 06). For this Kind the page shows the last of the three in a plain case: wolves that pulled Yestin Hocking down "did not stay" with him and "went on across the crossing with their heads up" (Area block 02). No cause is named on any page and this ledger states no link; Part 30's allowance of one mention (the man's single line in Area block 07) is the only line a reader might link to it.*
 
-*Chapter 008 (Ref: 1.1.1.008), 1247.2.21 / PD 49, written at the Gate 2 of 2026-10-22, executed no drift: no trait of this Kind's Baseline is changed, no row is added to the table above and no Evolution Entry is made. **Living note, not a drift:** in the exiles' talk on the high ground above the village (Area block 01), two persons, Hercules and Bison, set the host's three departures from the Baseline (the Kinds ran as one, none fed, none turned back) beside a man at the forest's edge and a file of men at a far ford, and read them as one thing: "Someone sent them." They name no one ("I have no name for them, and no reason, and I will not make either one") and they give no beast a will ("Men sent this, because I saw the men, and the beasts were not willing"; "Nothing in them wanted the village, and they were driven to the roofs the way a flock is driven to a gate"). That is two persons' belief, told to nobody else; no cause is stated on any page and this ledger states no link. This Kind is recalled by its plain word and not shown: Bison found the dead in the bakery yard, "wolves and bears and black birds", lying together "as a herd beds down", and in the mill square "in one scatter", and "no wolf had a bear's mark on it"; Hercules says "Wolves and bears and foxes keep to their own, and these ran as one" (Area block 01).*
+*Chapter 008, 1247.2.21 / PD 49, written at the Gate 2 of 2026-10-22, executed no drift: no trait of this Kind's Baseline is changed, no row is added to the table above and no Evolution Entry is made. **Living note, not a drift:** in the exiles' talk on the high ground above the village (Area block 01), two persons, Hercules and Bison, set the host's three departures from the Baseline (the Kinds ran as one, none fed, none turned back) beside a man at the forest's edge and a file of men at a far ford, and read them as one thing: "Someone sent them." They name no one ("I have no name for them, and no reason, and I will not make either one") and they give no beast a will ("Men sent this, because I saw the men, and the beasts were not willing"; "Nothing in them wanted the village, and they were driven to the roofs the way a flock is driven to a gate"). That is two persons' belief, told to nobody else; no cause is stated on any page and this ledger states no link. This Kind is recalled by its plain word and not shown: Bison found the dead in the bakery yard, "wolves and bears and black birds", lying together "as a herd beds down", and in the mill square "in one scatter", and "no wolf had a bear's mark on it"; Hercules says "Wolves and bears and foxes keep to their own, and these ran as one" (Area block 01).*
 
 ---
 
 ## Section 13 — Current Condition (L)
 
 **Kind level:** Active. The eight beasts of this Kind seen in Chapter 006 are dead, and their carcasses were dragged to the village's burn pit on the first morning and burned with no harvest (Area block 06); no Individual remains. No wound or mark is recorded for the Kind. Psychological and soul lines: N/A — non-sentient.
-**Last changed:** Chapter 006 — The Edge of the Forest (Ref: 1.1.1.006), the night of 1247.2.15 / PD 43 (the change is also the Section 10 row, which names this Section).
+**Last changed:** Chapter 006 — The Edge of the Forest, the night of 1247.2.15 / PD 43 (the change is also the Section 10 row, which names this Section).
 
 ---
 

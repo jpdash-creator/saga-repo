@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Ocean (contained within Saha; bounds Nine Suns Continent southern face)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-10-18
+**Last Updated:** 2026-12-07
 **Ledger Version:** v1.0
 
 ---
@@ -55,7 +55,6 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
-| Author ruling, 2026-10-18 (map consultation) | The Southern Sea is ruled "the same water the Lyraen delta empties into, one continuous southern shoreline from Saltmarsh east to Saltmere and Ironshore", and the Azure Sky southern coast is on it, no longer a pointer only; the delta lies about 200 km east of Farrowharbor along the coast (`[ASKED]`). Where the Azure Sky coast begins and ends stays not established. | Parts 13, 14, 28 | Header; Sections 1, 3 and 4 |
 
 ---
 
