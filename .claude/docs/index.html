@@ -264,9 +264,9 @@ footer{
     <p class="eyebrow">Reference &amp; Process Map</p>
     <h1>How the Starward Saga agents and commands fit together</h1>
     <p class="lede">
-      Two layers work together on this project. <b>4 agents</b> under
+      Two layers work together on this project. <b>5 agents</b> under
       <code>.claude/agents/</code> do the actual thinking — planning, drafting, auditing,
-      scoring. <b>45 slash commands</b> under <code>.claude/commands/</code> are the
+      scoring. <b>48 slash commands</b> under <code>.claude/commands/</code> are the
       orchestration layer: each one is a fixed sequence that invokes agents (and, in a few
       cases, authorized Python scripts) in a specific order, so the same operation always
       happens the same way. This page maps every one of them and how they chain together.
@@ -274,10 +274,10 @@ footer{
     <div class="hero-grid">
       <div>
         <div class="stat-row">
-          <div class="stat"><b>4</b><span>Agents</span></div>
-          <div class="stat"><b>47</b><span>Commands</span></div>
+          <div class="stat"><b>5</b><span>Agents</span></div>
+          <div class="stat"><b>48</b><span>Commands</span></div>
           <div class="stat"><b>2</b><span>Audit Gates / Area</span></div>
-          <div class="stat"><b>9</b><span>Human-only destructive commands</span></div>
+          <div class="stat"><b>11</b><span>Human-only destructive commands</span></div>
         </div>
         <div class="flow-note" style="margin-top:20px;">
           <div class="icon">🧭</div>
@@ -299,7 +299,7 @@ footer{
       </div>
       <div class="legend">
         <h4>How to read a card</h4>
-        <div class="legend-row"><div class="legend-swatch" style="background:var(--agent);"></div><span><b>Agent</b> — one of the 4 specialists in <code>.claude/agents/</code>.</span></div>
+        <div class="legend-row"><div class="legend-swatch" style="background:var(--agent);"></div><span><b>Agent</b> — one of the 5 specialists in <code>.claude/agents/</code>.</span></div>
         <div class="legend-row"><div class="legend-swatch" style="background:var(--pipeline);"></div><span><b>Core Pipeline</b> — the Two-Gate draft→audit→write→score sequence.</span></div>
         <div class="legend-row"><div class="legend-swatch" style="background:var(--advance);"></div><span><b>Structural Advance</b> — moves the story to the next Area/Chapter/Part/Section/Phase.</span></div>
         <div class="legend-row"><div class="legend-swatch" style="background:var(--revise);"></div><span><b>Revision &amp; Redraft</b> — re-enters the pipeline on existing Areas.</span></div>
@@ -318,7 +318,7 @@ footer{
       <p class="eyebrow">Start Here</p>
       <h2>First session</h2>
       <p class="section-desc">
-        The shortest path from a clean checkout to a written Area: the exact commands, the
+        The shortest path from a clean checkout to a written Chapter: the exact commands, the
         tokens you answer with, and about how many questions each step puts to you. The
         question counts are a guide, not a rule; a longer Chapter or a busier scene asks more.
       </p>
@@ -326,7 +326,7 @@ footer{
 
     <div class="card" data-cat="pipeline">
       <div class="card-head">
-        <h3 class="card-title">Seven steps to your first written Area</h3>
+        <h3 class="card-title">Seven steps to your first written Chapter</h3>
         <span class="badge cat-pipeline">FIRST RUN</span>
       </div>
       <ol class="seq">
@@ -345,12 +345,12 @@ footer{
           to steer, then makes a last check and asks you for a plain "nothing further" before the token.
           <i>Questions: no fixed count; rounds of up to four at each of the three levels (direction and themes at Section and Novel-Part,
           then at Chapter level the opening beat and about three per Area: size and pacing, opening, closing).</i></li>
-        <li><b>Answer for Area 1.</b> Pacing and size are not asked: the Chapter Spec carries them for every Area. <code>/start-story</code> drafts Area 1, audits it and prints the full text.
-          Answer with a Gate 1 token: <code>[CONFIRM WRITE]</code>, <code>[REVISE AREA]</code> or <code>[SKIP WRITE]</code>.
+        <li><b>Answer for the first write.</b> Pacing and size are not asked: the Chapter Spec carries them for every Area. <code>/start-story</code> hands Chapter 1 to <code>/create-chapter</code> by default, which drafts the whole Chapter, audits it and prints the full text; for a Chapter built by Area it drafts Area 1 instead.
+          Answer with a Gate 1 token: <code>[CONFIRM WRITE]</code>, <code>[REVISE AREA]</code> (<code>[REVISE CHAPTER]</code> for a whole Chapter) or <code>[SKIP WRITE]</code>.
           If a character's conduct moves off the profile you also get a Check #21 question, answered with
           <code>[KEEP PROFILE]</code>, <code>[EVOLVE]</code>, <code>[REVISE AREA]</code>, <code>[PROVISIONAL]</code> or <code>[DEFER]</code>.
           <i>Questions: 0 to 2 before the draft, then the one Gate 1 reply (0 to 2 Check #21 questions).</i></li>
-        <li><b>Write the rest of the Chapter.</b> By default, <code>/create-chapter</code> writes the whole Chapter in one cycle after the build plan you confirm (Amended 2026-10-07); you answer with <code>[CONFIRM WRITE]</code>, <code>[REVISE CHAPTER]</code> or <code>[SKIP WRITE]</code> on the staged text. To build a Chapter by Area instead, name <code>by-area</code> at the spec or ask for it, then use <code>/next-area</code>.</li>
+        <li><b>Write the next Chapter.</b> <code>/next-chapter</code> builds the next Chapter Spec; by default <code>/create-chapter</code> then writes the whole Chapter in one cycle after the build plan you confirm (Amended 2026-10-07); you answer with <code>[CONFIRM WRITE]</code>, <code>[REVISE CHAPTER]</code> or <code>[SKIP WRITE]</code> on the staged text. To build a Chapter by Area instead, name <code>by-area</code> at the spec or ask for it, then use <code>/next-area</code>.</li>
         <li><b>Write each next Area (by-area Chapters).</b> <code>/next-area</code>, once per Area. It asks branch questions only for what the spec leaves open or what is new, then the Gate 1 reply. Add <code>[NO CONSULT]</code>
           to the call (<code>/next-area [NO CONSULT]</code>) to skip the branch questions for that one Area.
           <i>Questions: 0 to 4 before the draft, then the Gate 1 reply.</i></li>
@@ -375,7 +375,7 @@ footer{
       <p class="eyebrow">Layer 1 — The Specialists</p>
       <h2>Agents</h2>
       <p class="section-desc">
-        Every command ultimately delegates real judgment to one of these four. None of them
+        Every command ultimately delegates real judgment to one of these five. None of them
         invoke each other directly — the invoking <em>command</em> always orchestrates the
         hand-offs, in the fixed order described in each command's card further down.
         While working, each agent reports milestone progress to <code>"main"</code> via
@@ -394,7 +394,7 @@ footer{
         <div class="agent-meta">
           <span>model: <code>claude-sonnet-5-5</code></span>
           <span>effort: <code>max</code></span>
-          <span>tools: <code>Read · Write · Grep · Glob · SendMessage</code></span>
+          <span>tools: <code>Read · Write · Edit · Grep · Glob · SendMessage</code></span>
           <span>memory: <code>project</code></span>
         </div>
         <p class="card-desc">
@@ -474,6 +474,53 @@ footer{
 
       <div class="card" data-cat="agent">
         <div class="card-head">
+          <h3 class="card-title">chapter-editor</h3>
+          <span class="badge cat-agent">AGENT</span>
+        </div>
+        <div class="agent-meta">
+          <span>model: <code>claude-sonnet-5-5</code></span>
+          <span>effort: <code>max</code></span>
+          <span>tools: <code>Read · Write · Edit · Grep · Glob · SendMessage</code></span>
+          <span>memory: <code>project</code></span>
+        </div>
+        <p class="card-desc">
+          Edits a whole drafted Chapter in one pass, so the Chapter reads as one piece. It runs after
+          <b>area-maker</b> has drafted the Chapter for <code>/create-chapter</code>, in the Gate 1 FAIL loop of
+          <code>/create-chapter</code>, and on the staged copy of a written Chapter's text for <code>/revise-chapter</code>.
+          It edits only the staged file and adds no canon.
+        </p>
+        <div class="agent-block">
+          <h4>Reads before editing</h4>
+          <ul>
+            <li>Guardrails index, the plain-language guardrail in full, Tier-0 narrative quality and the prohibited creative acts</li>
+            <li>The voice-first reads the area-maker carries, in full, so it edits toward the voice the law asks for and never toward its own</li>
+            <li>The staged draft in full and the area-maker's hand-off blocks, which the command passes along</li>
+            <li>The Chapter Spec in full, plus the header and closing-state blocks of its Novel-Part Spec and nothing more of the spec chain</li>
+          </ul>
+        </div>
+        <div class="agent-block">
+          <h4>What it edits (one pass)</h4>
+          <ul>
+            <li>Level-once (a level already shown and unchanged is not restated), the seams between Area blocks, point-of-view shifts, and voice and repetition across the Chapter</li>
+            <li>Plain language, directness and flowing dialogue; date lines (it corrects a form fault and never moves a date)</li>
+            <li>The word band, per Area block and for the Chapter, counted by its own stated method (the script <code>measure</code> is the figure of record)</li>
+            <li>Marker coverage and order, the break rule, and the forms the Gate will test</li>
+          </ul>
+        </div>
+        <div class="agent-block">
+          <h4>Hard boundaries</h4>
+          <ul>
+            <li>Edits only the staged file in <code>.claude/temp/</code>; never touches <code>projects/</code>, the ledgers or the spec files, and has no Bash</li>
+            <li>Adds no event, name, fact, relation, ability, place or date; a line that seems to need one is reported, not written</li>
+            <li>Never renames a Named Move and never changes a fight's levels, pairings, offsets, prices or result (Part 44, Part 45); it edits a fight's wording only</li>
+            <li>Never decides a spec departure, a settled item or a deferral; it reports them. It does not run Gate 1 and does not score</li>
+          </ul>
+        </div>
+        <div class="handoff">Reports the changes, the figures against the band, any hand-off effects and anything reported but not changed. Hands the edited Chapter to <b>continuity-checker</b> for Gate 1.</div>
+      </div>
+
+      <div class="card" data-cat="agent">
+        <div class="card-head">
           <h3 class="card-title">continuity-checker</h3>
           <span class="badge cat-agent">AGENT</span>
         </div>
@@ -504,9 +551,9 @@ footer{
             <li><b>Gate 2</b> — Post-Write re-verify + Completeness Indicator + Tier Scope Brackets</li>
             <li><b>CCIA</b> — governance/structure integrity · <b>FCIA</b> — 16-dimension narrative audit · <b>ALCA</b> — ledger/rule correctness</li>
             <li><b>Ledger updates</b> — Pre-Write Check + Post-Write Update against <code>story-memory/ledger-*/</code>, including a row for every named item in <code>ledger-named-items</code> and for every Named Move in <code>ledger-named-moves</code> and in each user's character-ledger entry, a row for every named document and every named agreement, treaty or accord in <code>ledger-society-information</code>, the monster Kinds and Tier C and D monsters in <code>ledger-character-monster</code>, and the dating of each Area in <code>ledger-worlds-calendar</code> (Area row, the rollups and the Current Position block)</li>
-            <li><b>Monsters</b> (Part 40) — Gate 1 Check #11 element 11-3 also reads Law P30-L9 (no sentient monster in Phase 1, save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9)) and Check #20 reads monster traits in light form; the count stays 22; <code>ledger-character-villain</code> is arranged by Tier A to D (Part 18 Area 6.3)</li>
-            <li><b>Named-item form</b> (Part 28 Rule 20.8) — Check #12 also fails a named item that is not italic (or is italic inside an italic span, or bold, or carries its article inside the name); relics and artifacts are items and are italic; a named document is italic and an agreement is roman; Check #5 reads an item's roman name inside speech as lawful; the count stays 22</li>
-            <li><b>Date line</b> (Part 41) — Check #11 element 11-2 also reads the Area's date line under the six dating readings (a date never runs backward without a lawful cause, an Area starts on the day the one before it ended, the windows nest, the month is in the table, the weekday is the one the formula gives, ages and festival days agree); Check #12 also reads the line's italic form and the roman form of month and weekday names elsewhere; a failure of either FAILs, and a planned step back at a "cut to another thread" Area is information only; the Position Header carries a Calendar line; the count stays 22 and the six elements of Check #11 stay six. The line is not narration for Checks #10, #16, #19 and #22</li>
+            <li><b>Monsters</b> (Part 40) — Gate 1 Check #11 element 11-3 also reads Law P30-L9 (no sentient monster in Phase 1, save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9)) and Check #20 reads monster traits in light form; the count stays 24; <code>ledger-character-villain</code> is arranged by Tier A to D (Part 18 Area 6.3)</li>
+            <li><b>Named-item form</b> (Part 28 Rule 20.8) — Check #12 also fails a named item that is not italic (or is italic inside an italic span, or bold, or carries its article inside the name); relics and artifacts are items and are italic; a named document is italic and an agreement is roman; Check #5 reads an item's roman name inside speech as lawful; the count stays 24</li>
+            <li><b>Date line</b> (Part 41) — Check #11 element 11-2 also reads the Area's date line under the six dating readings (a date never runs backward without a lawful cause, an Area starts on the day the one before it ended, the windows nest, the month is in the table, the weekday is the one the formula gives, ages and festival days agree); Check #12 also reads the line's italic form and the roman form of month and weekday names elsewhere; a failure of either FAILs, and a planned step back at a "cut to another thread" Area is information only; the Position Header carries a Calendar line; the count stays 24 and the six elements of Check #11 stay six. The line is not narration for Checks #10, #16, #19 and #22</li>
           </ul>
         </div>
         <div class="handoff">Never resolves a conflict itself — surfaces it via <code>AskUserQuestion</code>. Logs every outcome to <code>session-log/</code> (but never reads that log back as a decision input).</div>
@@ -774,6 +821,18 @@ footer{
         </ol>
         <div class="invokes"><span class="pill">area-maker</span><span>→</span><span class="pill">chapter-editor</span><span>→</span><span class="pill">continuity-checker</span><span>→</span><span class="pill">area-scorer</span></div>
       </div>
+
+      <div class="card" data-cat="pipeline">
+        <div class="card-head"><h3 class="card-title">/next-area</h3><span class="badge cat-pipeline">C-4</span></div>
+        <p class="card-desc">Writes the next Area (the written unit) of a Chapter built by Area, through the full Two-Gate pipeline in the diagram above. It writes exactly one Area per invocation and never batches Areas. The Chapter Spec's Build mode decides when it runs: a Chapter whose Build mode is <code>whole</code> is written by <code>/create-chapter</code>, and <code>/next-area</code> runs on it only when you ask and the spec is first revised to <code>by-area</code>.</p>
+        <ol class="seq">
+          <li>Check that the spec chain is in force (Chapter Spec <code>CONFIRMED</code>, Novel-Part Spec and Section Spec each <code>CONFIRMED</code> or <code>COMPLETED</code>) and pick the next Area from the Chapter Spec, the first row that is <code>PLANNED</code> or <code>DRAFTED</code>. A Chapter already built whole is refused, with a pointer to <code>/revise-chapter</code> or <code>/redraft-chapter</code>.</li>
+          <li>Step 0: the Decision Consultation Gate, then <b>outline-planner</b> confirms what this Area covers (pacing and size come from the spec) and <b>area-maker</b> drafts it.</li>
+          <li>Gate 1 by <b>continuity-checker</b>: the 24 checks and the Area flow review. The full text is printed; answer <code>[CONFIRM WRITE]</code>, <code>[REVISE AREA]</code> or <code>[SKIP WRITE]</code>.</li>
+          <li>Gate 2: the scripts write the Area <code>.docx</code> and <code>.md</code>; then the post-write audit, the ledger update with the Chapter Spec sync, and the CDL-2 score run together. The outcome is logged to <code>session-log/</code>.</li>
+        </ol>
+        <div class="invokes"><span class="pill">outline-planner</span><span>→</span><span class="pill">area-maker</span><span>→</span><span class="pill">continuity-checker</span><span>→</span><span class="pill">area-scorer</span></div>
+      </div>
     </div>
   </section>
 
@@ -784,10 +843,11 @@ footer{
       <h2>Structural Advance Commands</h2>
       <p class="section-desc">
         Each of these confirms the current structural unit is complete via
-        <b>outline-planner</b>, establishes what the next one covers, then calls
-        <code>/next-area</code> for its opening Area with the right
-        <code>is_first_area_of_*</code> flags set. They nest: a new Phase's opening Area is
-        simultaneously its first Section's, Novel-Part's and Chapter's opening Area.
+        <b>outline-planner</b>, establishes what the next one covers, then writes its opening
+        Chapter whole with <code>/create-chapter</code> (or its opening Area with <code>/next-area</code>
+        when the Chapter Spec's Build mode is <code>by-area</code>), with the right
+        first-of flags set. They nest: a new Phase's opening Chapter is
+        simultaneously its first Section's and Novel-Part's opening Chapter.
         Where a command carries a Part 38 spec-chain obligation (the Section Spec, the Novel-Part
         Spec or the Chapter Spec), its card summarises it; the
         authoritative sequence always lives in <code>.claude/commands/&lt;name&gt;.md</code>.
@@ -799,7 +859,7 @@ footer{
       <div class="node" style="background:var(--audit-bg);border-color:var(--audit-border);color:var(--audit);">/section-spec</div><span class="arrow">→</span>
       <div class="node" style="background:var(--audit-bg);border-color:var(--audit-border);color:var(--audit);">/part-spec</div><span class="arrow">→</span>
       <div class="node" style="background:var(--audit-bg);border-color:var(--audit-border);color:var(--audit);">/chapter-spec</div><span class="arrow">→</span>
-      <div class="node" style="background:var(--pipeline-bg);border-color:var(--pipeline-border);color:var(--pipeline);">/next-area</div>
+      <div class="node" style="background:var(--pipeline-bg);border-color:var(--pipeline-border);color:var(--pipeline);">/create-chapter or /next-area</div>
     </div>
     <div class="flow-note">
       <div class="icon">🔗</div>
@@ -822,21 +882,21 @@ footer{
       <div class="node dim">/next-section</div><span class="arrow">·</span>
       <div class="node dim">/next-phase</div>
       <span class="arrow">→</span>
-      <div class="node" style="background:var(--pipeline-bg);border-color:var(--pipeline-border);color:var(--pipeline);">outline-planner → /next-area</div>
+      <div class="node" style="background:var(--pipeline-bg);border-color:var(--pipeline-border);color:var(--pipeline);">outline-planner → /create-chapter or /next-area</div>
     </div>
 
     <div class="grid cols-2">
 
       <div class="card" data-cat="advance">
         <div class="card-head"><h3 class="card-title">/next-chapter</h3><span class="badge cat-advance">C-6</span></div>
-        <p class="card-desc">Advance to the next Chapter (resets Area numbering within it), then write its opening Area.</p>
+        <p class="card-desc">Advance to the next Chapter (resets Area numbering within it), then write the new Chapter whole with <code>/create-chapter</code> (or its opening Area with <code>/next-area</code> when asked or when the Build mode is <code>by-area</code>).</p>
         <ol class="seq">
           <li>Invoke <b>outline-planner</b> to confirm every Area of the current Chapter is written and to prepare the completion of the current Chapter's spec with its final variance summary (<code>/chapter-spec</code> <b>complete</b>; nothing is written until the new spec is confirmed), and <b>area-scorer</b> for the closing Chapter's Chapter-Level density block (information only). The new Chapter must have an entry in its Novel-Part Spec; if the Novel-Part Spec has no further entry, the command stops before anything is written and asks which way to go: add one as a short amendment (purpose, calendar window, threads, who is on the page, key events, hook, closing beat), which gets its own <code>[CONFIRM SPEC]</code> and is written at once, before the Chapter Spec is built; or run <code>/next-part</code>, because the Novel-Part has finished; or run <code>/part-spec</code> <b>revise</b>. The Section Spec and the Novel-Part Spec above must already be in force; this command builds the Chapter Spec only.</li>
           <li>Build the next Chapter's spec via <code>/chapter-spec</code> <b>build</b>, pre-filled from that Novel-Part Spec entry — full consultation through <code>[CONFIRM SPEC]</code>, establishing title, purpose, the Area breakdown and each Area's block (size target, pacing, scene anchors, opening and closing type, carry-over, thread) — BEFORE any Area is planned or drafted. The outgoing Chapter's completion is written on <code>[CONFIRM SPEC]</code>, in the same step as the new spec. A departure from the Novel-Part entry is shown at that confirm (you choose to amend the plan or keep the entry as the baseline) and noted as variance on the Section Spec and the Novel-Part Spec in the same step. The Chapter window and each Area's in-story time are written as dates plus Phase Day, and the carry-in names the last dated moment of the closing Chapter (Part 41).</li>
-          <li>Run <code>/next-area</code> with <code>is_first_area_of_chapter=true</code>.</li>
+          <li>Run the writer the Chapter Spec's Build mode names: by default (<code>whole</code>) <code>/create-chapter</code> for the new Chapter; <code>/next-area</code> with <code>is_first_area_of_chapter=true</code> only when you ask or the Build mode is <code>by-area</code>.</li>
         </ol>
-        <div class="fail"><b>Abort:</b> do not advance a Chapter with unwritten or unresolved Area content. Never advance with the prior Chapter's spec not yet <code>COMPLETED</code> or the new Chapter's spec unconfirmed (Part 38) — <code>[SKIP SPEC]</code> at the build gate saves the drafted spec as <code>DRAFT</code> and stops the advance there; the new Chapter stays blocked for <code>/next-area</code> until <code>[CONFIRM SPEC]</code>, and the outgoing spec is completed only on that confirmation.</div>
-        <div class="invokes"><span class="pill">outline-planner</span><span class="pill">area-scorer</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/next-area</span></div>
+        <div class="fail"><b>Abort:</b> do not advance a Chapter with unwritten or unresolved Area content. Never advance with the prior Chapter's spec not yet <code>COMPLETED</code> or the new Chapter's spec unconfirmed (Part 38) — <code>[SKIP SPEC]</code> at the build gate saves the drafted spec as <code>DRAFT</code> and stops the advance there; the new Chapter stays blocked for <code>/create-chapter</code> and <code>/next-area</code> until <code>[CONFIRM SPEC]</code>, and the outgoing spec is completed only on that confirmation.</div>
+        <div class="invokes"><span class="pill">outline-planner</span><span class="pill">area-scorer</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/create-chapter</span><span class="argh">/next-area</span></div>
       </div>
 
       <div class="card" data-cat="advance">
@@ -845,10 +905,10 @@ footer{
         <ol class="seq">
           <li>Invoke <b>outline-planner</b> to confirm the current Novel-Part's Chapters are complete, and ask you "Has this Novel-Part finished?" (a yes lets the command complete the outgoing specs; a no stops it). Then build the next Novel-Part's spec via <code>/part-spec</code> <b>build</b> — its Section Spec must be <code>CONFIRMED</code> or <code>COMPLETED</code>; the Section Spec's entry for this Novel-Part pre-fills the draft and every Chapter of the Novel-Part is listed in depth — through <code>[CONFIRM SPEC]</code> (Part 38 Area 11).</li>
           <li>The new Novel-Part's first Chapter gets its spec built via <code>/chapter-spec</code> <b>build</b> (full consultation through its own <code>[CONFIRM SPEC]</code>, pre-filled from its Novel-Part Spec entry) before its opening Area — a new Novel-Part's opening Area is also a new Chapter's. The outgoing Chapter Spec and Novel-Part Spec are completed bottom-up, in one write step, on that last <code>[CONFIRM SPEC]</code>. Every window is written as dates plus Phase Day and the carry-in names the last dated moment (Part 41).</li>
-          <li>Run <code>/next-area</code> with <code>is_first_area_of_chapter=true</code> and the new <code>novel_part_name</code>.</li>
+          <li>Run the writer the Chapter Spec's Build mode names: by default (<code>whole</code>) <code>/create-chapter</code> for the new Novel-Part's opening Chapter; <code>/next-area</code> with <code>is_first_area_of_chapter=true</code> and the new <code>novel_part_name</code> only when the Build mode is <code>by-area</code>.</li>
         </ol>
         <div class="fail"><b>Abort:</b> do not advance if current Novel-Part's arc threads are left unresolved without cause, or if you say the Novel-Part has not finished. If the Section Spec has no entry for the new Novel-Part, the command stops and asks whether the Section has finished (run <code>/next-section</code>) or needs one more Novel-Part: adding a Novel-Part is a substantial change to the Section Spec, so it is made through <code>/section-spec</code> <b>revise</b> with a fresh <code>[CONFIRM SPEC]</code>, never as a light add. <code>[SKIP SPEC]</code> at either build saves that spec as <code>DRAFT</code>, leaves the outgoing specs un-completed and stops the advance; run the command again to resume.</div>
-        <div class="invokes"><span class="pill">outline-planner</span><span>→</span><span class="argh">/part-spec</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/next-area</span></div>
+        <div class="invokes"><span class="pill">outline-planner</span><span>→</span><span class="argh">/part-spec</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/create-chapter</span><span class="argh">/next-area</span></div>
       </div>
 
       <div class="card" data-cat="advance">
@@ -860,10 +920,10 @@ footer{
           <li>Launched together with steps 1 and 2, invoke <b>continuity-checker</b> for the Section-close review: Check #21's Section-close behavior review of the characters whose profiles the Areas show moving (an open question blocks the next step; rulings are written at once by a ledger instance), the Section-close POV report (written Areas by viewpoint, per protagonist; informational, never stored), the report-only Owed Beats line and the spec chain's Section-level report (reveals owed and not shown, and the Part 30 Major Narrative Functions the Section carried, read against the Section Spec; information only). The Check #21 ledger writes land before the new Section Spec's audit, and its questions are asked apart from the Section Spec consultation, never mixed into one question call.</li>
           <li>Once steps 1 to 3 are done, invoke <b>continuity-checker</b> for the session-end audit chain on the closing Section: FCIA end-of-session and ALCA Mode B together, then a Unified Audit Summary, over the Areas of the closing Section. It reports and changes nothing; a FAIL the author has not ruled on blocks the next step.</li>
           <li>Independent reader pass, launched with the first three steps and waiting for none of them: ask which model it runs on and which three Areas of the closing Section it reads, then invoke <b>area-scorer</b> on that model (the model applies to this one pass only). Report-only; it changes and blocks nothing.</li>
-          <li>Run <code>/next-area</code> with <code>is_first_area_of_section</code> and <code>is_first_area_of_chapter</code> set true.</li>
+          <li>Run the writer the Chapter Spec's Build mode names: by default (<code>whole</code>) <code>/create-chapter</code> for the new Section's opening Chapter, with the new Section's own epigraph line; <code>/next-area</code> with <code>is_first_area_of_section</code> and <code>is_first_area_of_chapter</code> set true only when the Build mode is <code>by-area</code>.</li>
         </ol>
         <div class="fail"><b>Abort:</b> if the 8-Section lock would be exceeded, you say the Section has not finished, any other Chapter Spec or Novel-Part Spec of the closing Section is not <code>COMPLETED</code> or is missing its variance annotations, a Check #21 question from the Section-close review is still open, or the session-end audit chain reports a FAIL the author has not ruled on. <code>[SKIP SPEC]</code> at any of the three builds saves that spec as <code>DRAFT</code>, leaves the outgoing specs un-completed and stops the advance; run the command again to resume. An Anchor Floor reading below its line is shown as information and never stops the advance.</div>
-        <div class="invokes"><span class="pill">outline-planner</span><span class="pill">area-scorer</span><span class="pill">continuity-checker</span><span>→</span><span class="argh">/section-spec</span><span>→</span><span class="argh">/part-spec</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/next-area</span></div>
+        <div class="invokes"><span class="pill">outline-planner</span><span class="pill">area-scorer</span><span class="pill">continuity-checker</span><span>→</span><span class="argh">/section-spec</span><span>→</span><span class="argh">/part-spec</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/create-chapter</span><span class="argh">/next-area</span></div>
       </div>
 
       <div class="card" data-cat="advance">
@@ -873,30 +933,30 @@ footer{
         </div>
         <p class="card-desc">Advance to the next Phase of the series. Rare — Phase 1 alone is 8 Sections; only invoke once Phase 1 is genuinely complete. Total phase count is explicitly "TBD" per canon.</p>
         <ol class="seq">
-          <li>Confirm all 8 Sections of the current Phase are complete and audited clean (session-end FCIA + ALCA Mode B for the Phase's final Section are run now if they have not run since its last Area).</li>
+          <li>Confirm all 8 Sections of the current Phase are complete and audited clean (session-end FCIA + ALCA Mode B for the Phase's final Section are run now if they have not run since its last Area). The chain must be in force, and the Section-close reviews of the final Section run as in <code>/next-section</code> (the Check #21 behavior review, the POV report and the independent reader pass); an open Check #21 question or an audit FAIL you have not ruled on blocks step 4.</li>
           <li>Invoke <b>outline-planner</b> to establish the new Phase's premise and arc framework.</li>
           <li>Check the two images the new Phase's Title Page needs, the Phase icon and its first Section's icon; run <code>/create-image-phase</code> and <code>/create-image-section</code> for whichever is missing, and go on only when both exist.</li>
-          <li>Prepare the outgoing Chapter's completion (final variance summary), then build the incoming Chapter's spec through <code>[CONFIRM SPEC]</code> and write the completion in that same step — a Phase advance opens a new Chapter as surely as <code>/next-chapter</code> does (Part 38).</li>
-          <li>Run <code>/next-area</code> with <code>is_first_area_of_phase</code>, <code>is_first_area_of_section</code> and <code>is_first_area_of_chapter</code> set true. Its title page carries two epigraph lines: the new Phase's epigraph, the Phase epigraph line of that Phase in Part 30, and below it the epigraph line of the Phase's Section 1 from its Section Spec (<code>unset</code> means none for that line).</li>
+          <li>Prepare the completion of the outgoing specs bottom-up, each asked once (the Chapter, then the Novel-Part, then "Has this Section finished?"), then build the incoming Chapter's spec through <code>[CONFIRM SPEC]</code> and write the three completions in that same step — a Phase advance opens a new Chapter as surely as <code>/next-chapter</code> does (Part 38).</li>
+          <li>Run the writer the incoming Chapter Spec's Build mode names: by default (<code>whole</code>) <code>/create-chapter</code> for the new Phase's opening Chapter, with the first-of-phase and first-of-section flags; <code>/next-area</code> with <code>is_first_area_of_phase</code>, <code>is_first_area_of_section</code> and <code>is_first_area_of_chapter</code> set true only when you ask or the Build mode is <code>by-area</code>. On either route its title page carries two epigraph lines: the new Phase's epigraph, the Phase epigraph line of that Phase in Part 30, and below it the epigraph line of the Phase's Section 1 from its Section Spec (<code>unset</code> means none for that line).</li>
         </ol>
         <div class="fail"><b>Abort:</b> never advance a Phase with an incomplete or unaudited prior Section.</div>
-        <div class="fail"><b>Note:</b> there is no Phase Spec; Part 30 is the Phase-level plan. The new Phase's Section Spec, Novel-Part Spec and Chapter Spec wait until Part 30 is expanded for that Phase, and until they exist the Chapter Spec build in step 4 is refused by the spec-chain rule. This command completes only the outgoing Chapter: at the end of Phase 1 you complete Section 8's last Novel-Part Spec and its Section Spec yourself, by running two commands: <code>/part-spec</code> <b>complete</b> and then <code>/section-spec</code> <b>complete</b> for Section 8. <code>/part-spec</code> <b>complete</b> takes the last Chapter's completion questions in the same step and writes that Chapter's pieces with it, so there is no third command.</div>
-        <div class="invokes"><span class="pill">outline-planner</span><span>→</span><span class="argh">/create-image-phase</span><span class="argh">/create-image-section</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/next-area</span></div>
+        <div class="fail"><b>Note:</b> there is no Phase Spec; Part 30 is the Phase-level plan. The new Phase's Section Spec, Novel-Part Spec and Chapter Spec wait until Part 30 is expanded for that Phase, and until they exist the Chapter Spec build in step 4 is refused by the spec-chain rule. This command closes Section 8 itself: it runs the Section-close reviews and asks the three completion confirmations once each, in the order Chapter, then Novel-Part, then Section. A completion you already made with <code>/part-spec</code> <b>complete</b> or <code>/section-spec</code> <b>complete</b> is not asked again.</div>
+        <div class="invokes"><span class="pill">outline-planner</span><span>→</span><span class="argh">/create-image-phase</span><span class="argh">/create-image-section</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="argh">/create-chapter</span><span class="argh">/next-area</span></div>
       </div>
 
       <div class="card" data-cat="advance">
         <div class="card-head"><h3 class="card-title">/start-story</h3><span class="badge cat-advance">C-3</span></div>
-        <p class="card-desc">Cold start rather than an advance: opens the novel at Phase 1 / Section 1 / Novel-Part 1 / Chapter 1 / Area 1. Valid only when no Area exists yet, or immediately after <code>/hard-reset</code> (which stops on its own and never chains here).</p>
+        <p class="card-desc">Cold start rather than an advance: opens the novel at Phase 1 / Section 1 / Novel-Part 1 / Chapter 1 / Area 1. Valid only when no Area or Chapter file exists yet, or immediately after <code>/hard-reset</code> (which stops on its own and never chains here).</p>
         <ol class="seq">
-          <li><b>Preflights:</b> <code>python -c "import docx"</code> must succeed (otherwise install with <code>pip install -r .claude/tools/requirements.txt</code>), and <code>phase-1/phase-icon.png</code> and <code>phase-1/section-1/section-icon.png</code> must exist (otherwise run <code>/create-image-phase 1</code> and <code>/create-image-section 1 1</code> first); the consultation does not begin until both pass.</li>
-          <li>Confirm no <code>area-NN</code> files exist yet — if any do, stop and ask whether <code>/next-area</code> was meant.</li>
+          <li><b>Preflights:</b> <code>python .claude/tools/chapter_builder.py check --deps</code> must succeed (otherwise install with <code>pip install -r .claude/tools/requirements.txt</code>), and <code>phase-1/phase-icon.png</code> and <code>phase-1/section-1/section-icon.png</code> must exist (otherwise run <code>/create-image-phase 1</code> and <code>/create-image-section 1 1</code> first); the consultation does not begin until both pass.</li>
+          <li>Confirm no <code>area-NN</code> file and no Chapter file exist yet — if any do, stop and ask whether <code>/next-area</code> or <code>/next-chapter</code> was meant.</li>
           <li>Read the guardrails index plus <code>narration-novel-book-structure-law</code> / <code>narration-novel-macro-story-law</code> / <code>narration-novel-creative-flexibility-law</code>.</li>
           <li>Build the spec chain top-down (Part 38): the Section Spec for Section 1 via <code>/section-spec</code> <b>build</b> (it reads all of Part 30; Section 1's Section Spec carries its own epigraph line, and the <code>/section-spec</code> build also asks you once whether to give the Phase epigraph now; this command asks nothing of its own), then the Novel-Part Spec for Novel-Part 1 via <code>/part-spec</code> <b>build</b>, then the Chapter 1 Spec via <code>/chapter-spec</code> <b>build</b>. Each goes through its own <code>[CONFIRM SPEC]</code>, one at a time. There is no separate up-front direction round: the direction and theme questions are asked inside the builds (themes at Section and Novel-Part level, the opening beat at Chapter level), and the opening of the novel carries real, high-consequence branches, so none is under-asked because it is the session's first invocation. If any link of the chain already exists (for example after a reset that kept specs), it is revised and re-confirmed top-down, never rebuilt blind; after <code>/hard-reset</code> every spec is gone, so it is a fresh build. <code>[SKIP SPEC]</code> at any level saves that spec as a draft and stops there.</li>
           <li>Nothing is planned for writing until all three are confirmed. The Chapter 1 build's Area-block consultation settles the size target, pacing, opening and closing of every Area of Chapter 1; no pacing question is asked later.</li>
-          <li>Invoke <b>outline-planner</b> for Area 1 (its row and its block; one Area only), then proceed exactly as <code>/next-area</code> from its draft step onward. Area 1 is the first Area of Phase 1, so its title page prints two epigraph lines: the Phase epigraph, the line kept in Part 30, and below it Section 1's own epigraph from its Section Spec. Each reads <code>unset</code>, and prints none, until you give the text: you can give it when the Section Spec build asks, or by editing Part 30 yourself. If you give it there, the build repeats the text back to you and records it on that one Part 30 line as an author-directed edit of your own words; an agent never writes epigraph text. Area 1 carries Day One's date: its text begins <code>*Year 1247, Ilovany, Orvil, Day 1*</code>, Phase Day 1, the third weekday (Part 41), and the three spec builds write their windows as dates plus Phase Day.</li>
+          <li>Choose the writer by the Chapter Spec's Build mode. By default (<code>whole</code>) run <code>/create-chapter</code> for Chapter 1: it writes the whole Chapter in one cycle and its Chapter file carries the same two epigraph lines described below. Only when you ask or the Build mode is <code>by-area</code>: invoke <b>outline-planner</b> for Area 1 (its row and its block; one Area only), then proceed exactly as <code>/next-area</code> from its draft step onward. Area 1 is the first Area of Phase 1, so its title page prints two epigraph lines: the Phase epigraph, the line kept in Part 30, and below it Section 1's own epigraph from its Section Spec. Each reads <code>unset</code>, and prints none, until you give the text: you can give it when the Section Spec build asks, or by editing Part 30 yourself. If you give it there, the build repeats the text back to you and records it on that one Part 30 line as an author-directed edit of your own words; an agent never writes epigraph text. Area 1 carries Day One's date: its text begins <code>*Year 1247, Ilovany, Orvil, Day 1*</code>, Phase Day 1, the third weekday (Part 41), and the three spec builds write their windows as dates plus Phase Day.</li>
         </ol>
-        <div class="fail"><b>Abort:</b> if Areas already exist, never overwrite silently — escalate via <code>AskUserQuestion</code>.</div>
-        <div class="invokes"><span class="argh">/section-spec</span><span>→</span><span class="argh">/part-spec</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="pill">outline-planner</span><span>→</span><span class="argh">/next-area</span></div>
+        <div class="fail"><b>Abort:</b> if Areas or Chapter files already exist, never overwrite silently — escalate via <code>AskUserQuestion</code>.</div>
+        <div class="invokes"><span class="argh">/section-spec</span><span>→</span><span class="argh">/part-spec</span><span>→</span><span class="argh">/chapter-spec</span><span>→</span><span class="pill">outline-planner</span><span>→</span><span class="argh">/create-chapter</span><span class="argh">/next-area</span></div>
       </div>
 
     </div>
@@ -941,7 +1001,7 @@ footer{
           <li>Run <code>/next-area</code> once for the Area (its size target and pacing come from the revised spec); it writes a fresh file pair at Gate 2.</li>
           <li>Run <code>/force-ledger-audit</code> once the Area is redrafted (a plain reconciliation).</li>
         </ol>
-        <div class="fail"><b>Abort:</b> confirm the redraft scope before archiving anything.</div>
+        <div class="fail"><b>Abort:</b> confirm the redraft scope before archiving anything. An Area of a Chapter built whole is refused before anything moves, with a pointer to <code>/redraft-chapter</code> or <code>/revise-chapter</code>.</div>
         <div class="invokes"><span class="argh">/chapter-spec</span><span>→</span><span class="pill">outline-planner</span><span>→</span><span class="pill">continuity-checker</span><span class="pill">area-scorer</span><span>→</span><span class="argh">/next-area</span><span>→</span><span class="argh">/force-ledger-audit</span></div>
       </div>
 
@@ -995,22 +1055,22 @@ footer{
         <p class="card-desc">Full canon audit — CCIA + FCIA + ALCA + harness — across everything under <code>.claude/</code> and the written Areas of the Chapter or Section you name, ending in a weighted scorecard. The escalation target for any unresolved conflict.</p>
         <ol class="seq">
           <li>Inventory every file under <code>.claude/</code> and run the read-only Manual Ledger validation.</li>
-          <li>Invoke <b>continuity-checker</b>: CCIA — governance/structure integrity.</li>
+          <li>Invoke <b>continuity-checker</b> instances, each lane split across disjoint file groups and all launched together: CCIA — governance/structure integrity, including the check of this docs page against <code>commands/</code> and <code>agents/</code>.</li>
           <li>Invoke <b>continuity-checker</b>: FCIA — the written Areas of the Chapter or Section you name (the current Section when none is named).</li>
           <li>Invoke <b>continuity-checker</b>: ALCA Mode B — across all ledger folders.</li>
           <li>Invoke <b>continuity-checker</b> ×2: the harness lanes (commands; agents, agent memory, tools, settings and loose files).</li>
-          <li>Calibration check, only when the audit follows a change to an agent file or to Part 28, 29, 36 or 39 (or when that is not known): a sixth <b>continuity-checker</b> runs the passages in <code>story-memory/calibration/</code> and reports each as CAUGHT or MISSED; a MISSED passage goes to the author and nothing is edited to make it pass.</li>
+          <li>Calibration check, only when the audit follows a change to an agent file or to Part 28, 29, 36 or 39 (or when that is not known): one more <b>continuity-checker</b>, launched in the same message, runs the passages in <code>story-memory/calibration/</code> and reports each as CAUGHT or MISSED; a MISSED passage goes to the author and nothing is edited to make it pass.</li>
           <li>Produce a Unified Audit Summary with the scorecard (severity deductions, category scores, weighted overall; the score blocks nothing); log to <code>session-log/</code>.</li>
         </ol>
         <div class="fail"><b>Note:</b> any finding implying a structural change is reported for explicit decision, never auto-applied.</div>
-        <div class="invokes"><span class="pill">continuity-checker</span> ×5 (a sixth for the calibration check when it applies)</div>
+        <div class="invokes"><span class="pill">continuity-checker</span> one instance per file group of each lane, all launched together (58 in the run of 2026-12-12; the calibration check adds its own when it applies)</div>
       </div>
 
       <div class="card" data-cat="audit">
         <div class="card-head"><h3 class="card-title">/force-ledger-audit</h3><span class="badge cat-audit">C-38</span></div>
         <p class="card-desc">Force a full ledger audit and update across all story-memory folders — reconciles every ledger against all accepted Areas. It has two modes: <b>Gate 2 mode</b>, the scoped Post-Write Ledger Update mandatory at every Gate 2, and <b>standalone mode</b>, the full pass below.</p>
         <ol class="seq">
-          <li>Standalone: invoke one <b>continuity-checker</b> per ledger folder, in parallel, to read it and every written Area file (never the <code>_archive</code> folder).</li>
+          <li>Standalone: invoke one <b>continuity-checker</b> per ledger folder, in parallel, to read it and every written Area file or whole-built Chapter file (never the <code>_archive</code> folder).</li>
           <li>Verify Baseline (B) fields unmodified, Living (L) fields reflect latest accepted Areas.</li>
           <li>Regenerate each folder's <code>_index.md</code>. The calendar ledger has no entity files: its Area rows, rollups and Current Position block are rebuilt from the first line of each written <code>.md</code>, each line checked by the dating check of Part 41 Area 6, and a missing line, a wrong weekday or a date that runs backward is shown in the preview as a finding and never as an edit to an Area file.</li>
           <li>If a new entity type has no ledger folder: flag <code>NEW ENTITY TYPE</code> and stop for direction.</li>
@@ -1202,10 +1262,10 @@ footer{
         <div class="card-head"><h3 class="card-title">/chapter-builder</h3><span class="badge cat-export">C-24</span></div>
         <p class="card-desc">Condense a finished Chapter's Areas into one Chapter text (50% to 60% of the Areas' characters), review it with the author, then write <code>Chapter NNN - Name.md</code> and <code>.docx</code> into the Novel-Part folder, via the authorized script exclusively. Replaces the retired <code>/export-chapter</code>.</p>
         <ol class="seq">
-          <li>Confirm every Area row of the Chapter Spec is terminal and its Area file is present, and ask before replacing an existing Chapter file.</li>
+          <li>Refuse a Chapter built whole (it has no Areas to condense; use <code>/revise-chapter</code> or <code>/redraft-chapter</code>). Confirm every Area row of the Chapter Spec is terminal and its Area file is present, and ask before replacing an existing Chapter file.</li>
           <li>The Area Maker condenses the Areas into one text staged in <code>.claude/temp/</code>, keeping every beat, name, planted setup and the closing beat, with <code>---</code> between scenes and the date line shown once and again only when the date changes. The script measures it against the length band.</li>
           <li>The continuity-checker audits the staged text against the Chapter Spec and the Areas; the author reviews and confirms in words.</li>
-          <li>On confirmation, <code>chapter_builder.py</code> writes the <code>.md</code> and <code>.docx</code> together into the Novel-Part folder, then the staged file is removed and the paths are reported.</li>
+          <li>On confirmation, <code>chapter_builder.py</code> writes the <code>.md</code> and <code>.docx</code> together into the Novel-Part folder, the pair is read back with the script's read-only <code>check</code>, then the staged file is removed and the paths are reported.</li>
         </ol>
         <div class="fail"><b>Abort:</b> do not build a Chapter with unfinished Areas, with a text outside the length band, or without the author's confirmation.</div>
       </div>
@@ -1214,7 +1274,7 @@ footer{
         <div class="card-head"><h3 class="card-title">/compile-phase</h3><span class="badge cat-export">C-25</span></div>
         <p class="card-desc">Assemble an entire Phase's Chapters into a single compiled <code>.docx</code> by joining the Chapter files.</p>
         <ol class="seq">
-          <li>Confirm every Chapter in the Phase has a Chapter file written by <code>/chapter-builder</code> (build any that are missing).</li>
+          <li>Confirm every Chapter in the Phase has an up-to-date Chapter file (made by <code>/chapter-builder</code> for a Chapter built by Area, by <code>/create-chapter</code> for one built whole). If any is missing or stale, stop, list those Chapters and name the command for each by its Build mode; nothing is built here.</li>
           <li>Join the Chapter <code>.docx</code> files in order, prefixed with the Phase title page and icon and a contents page built from the Chapter names.</li>
           <li>Report the output path.</li>
         </ol>
@@ -1224,7 +1284,7 @@ footer{
         <div class="card-head"><h3 class="card-title">/compile-phase-md</h3><span class="badge cat-export">C-26</span></div>
         <p class="card-desc">Markdown counterpart to <code>/compile-phase</code> — assembles an entire Phase's Chapters into a single compiled Markdown file.</p>
         <ol class="seq">
-          <li>Confirm every Chapter has an up-to-date <code>Chapter NNN - Name.md</code> (run <code>/chapter-builder</code> for any missing or stale).</li>
+          <li>Confirm every Chapter has an up-to-date <code>Chapter NNN - Name.md</code>. If any is missing or stale, stop, list those Chapters and name the command for each by its Build mode (<code>/chapter-builder</code> for a Chapter built by Area, <code>/create-chapter</code> for one built whole).</li>
           <li>Join the Chapter <code>.md</code> files in Section, Novel-Part and Chapter order (numbers sorted as integers).</li>
           <li>Report the output path.</li>
         </ol>
@@ -1387,7 +1447,7 @@ footer{
         <p class="card-desc">Deletes all written Areas in a given Phase only, then re-opens it for a fresh draft.</p>
         <ol class="seq">
           <li>Confirm which Phase number, and that all its Areas will be deleted.</li>
-          <li>Delete that Phase's Area files and exported files (icons kept or regenerated per preference).</li>
+          <li>Delete that Phase's Area files and exported files (icons kept or regenerated per preference); the file pair of a Chapter built whole counts as an exported file and goes too.</li>
           <li>Delete this Phase's archived file pairs under <code>_archive</code>.</li>
           <li>Invoke <b>continuity-checker</b> to run <code>/force-ledger-audit</code> against the now-shorter record; the calendar ledger rolls back with it, the Phase's recorded rows removed and the Current Position block rewritten from the last surviving Area.</li>
           <li>Roll back the spec statuses (the specs survive; a <code>COMPLETED</code> spec whose Areas are deleted returns to <code>CONFIRMED</code>).</li>
@@ -1400,7 +1460,7 @@ footer{
         <p class="card-desc">Deletes all written Areas in the current Chapter only, then re-opens it for a fresh draft. Scoped deletion.</p>
         <ol class="seq">
           <li>Confirm which Chapter is being reset.</li>
-          <li>Delete the Chapter's Area files and exported files.</li>
+          <li>Delete the Chapter's Area files and exported files; a Chapter built whole has no Area files, so its Chapter file pair is deleted instead.</li>
           <li>Delete this Chapter's archived file pairs under <code>_archive</code>.</li>
           <li>Invoke <b>continuity-checker</b> to run <code>/force-ledger-audit</code> so ledgers don't reference now-deleted content; the Chapter's calendar rows are removed, the rollups recomputed and the Current Position block rewritten.</li>
           <li>Roll back the spec statuses (the specs survive; a <code>COMPLETED</code> spec whose Areas are deleted returns to <code>CONFIRMED</code>).</li>
@@ -1413,7 +1473,7 @@ footer{
         <p class="card-desc">Clears every ledger's Area record while keeping its descriptive content, leaving written Areas untouched. Uses the authorized script's <code>--ledgers-only</code> scope rather than re-implementing its logic by hand.</p>
         <ol class="seq">
           <li>Confirm explicitly — written Areas are not affected, only ledger entity files.</li>
-          <li>Run <code>reset_story.py --ledgers-only --keep-specs --keep-agent-memory</code> (it empties the calendar ledger's recorded tables and Current Position row and keeps its Baseline tables.</li>
+          <li>Run <code>reset_story.py --ledgers-only --keep-specs --keep-agent-memory</code> (it empties the calendar ledger's recorded tables and Current Position row and keeps its Baseline tables).</li>
           <li>Recommend <code>/force-ledger-audit</code> afterward if written Areas already exist, to rebuild from what's actually on the page.</li>
         </ol>
       </div>
@@ -1424,7 +1484,7 @@ footer{
         <p class="card-desc">Rolls the story back to a specific prior Area reference, or to the end of a whole Chapter or Section. Everything after it is moved to the archive folder as non-canonical, never deleted; new Areas written forward create fresh files.</p>
         <ol class="seq">
           <li>Confirm the final target reference (an Area, or a whole Chapter or Section; a Chapter or Section means its last Area) and state which files will be archived.</li>
-          <li>Move the Areas after that reference to the archive folder as non-canonical pending revision.</li>
+          <li>Move the Areas after that reference to the archive folder as non-canonical pending revision (for a Chapter built whole the unit is its Chapter file pair; rewinding to the middle of one is refused, so rewind to the Chapter or to the one before it).</li>
           <li>Invoke <b>continuity-checker</b> to run <code>/force-ledger-audit</code>, rolling Living (L) fields back to the target reference's state too (and the spec statuses: a <code>COMPLETED</code> Chapter, Novel-Part or Section Spec that loses an Area returns to <code>CONFIRMED</code>), and <b>area-scorer</b> to take the archived Areas out of the score tracker. The calendar ledger rolls back with it: the archived Areas' rows are removed, the rollups recomputed and the Current Position block rewritten (Part 41).</li>
         </ol>
         <div class="invokes"><span class="pill">continuity-checker</span><span class="pill">area-scorer</span></div>
@@ -1444,14 +1504,26 @@ footer{
       <div class="card" data-cat="danger">
         <div class="card-head"><h3 class="card-title">/restore-archive</h3><span class="badges"><span class="badge cat-danger" role="img" aria-label="Human-only command">🔒 human-only</span></span></div>
         <div class="kv"><span class="argh">arg: archive folder date-time</span></div>
-        <p class="card-desc">The way back from <code>/rewind-to</code>, <code>/redraft-area</code> and <code>/redraft-chapter</code>. Moves the Areas of one archive folder back to the paths they came from, never overwriting a file, and brings the ledgers, plan statuses and score tracker back in line with them.</p>
+        <p class="card-desc">The way back from <code>/rewind-to</code>, <code>/redraft-area</code>, <code>/redraft-chapter</code> and <code>/revise-chapter</code>. Moves the Areas of one archive folder (or the Chapter file pair of a whole-built Chapter) back to the paths they came from, never overwriting a file, and brings the ledgers, plan statuses and score tracker back in line with them.</p>
         <ol class="seq">
           <li>Name the archive folder (<code>YYYY-MM-DD_HHMM</code>) and confirm the scope in words.</li>
-          <li>Move the file pairs back to the paths they were archived from.</li>
+          <li>Move the file pairs back to the paths they were archived from (an Area pair, or the <code>Chapter NNN - Name</code> <code>.md</code> and <code>.docx</code> pair of a whole-built Chapter).</li>
           <li>Invoke <b>continuity-checker</b> to run <code>/force-ledger-audit</code> as a reconciliation, which also sets the restored Areas' plan rows back to <code>WRITTEN</code> with a variance note and rebuilds their calendar rows from the first line of each restored <code>.md</code>, and <b>area-scorer</b> to score the restored Areas again.</li>
         </ol>
         <div class="fail"><b>Abort:</b> a destination that already holds a file stops the command before anything moves.</div>
         <div class="invokes"><span class="pill">continuity-checker</span><span class="pill">area-scorer</span></div>
+      </div>
+
+      <div class="card" data-cat="danger">
+        <div class="card-head"><h3 class="card-title">/clean-slate</h3><span class="badges"><span class="badge cat-danger">C-44</span><span class="badge cat-danger" role="img" aria-label="Human-only command">🔒</span></span></div>
+        <p class="card-desc">Clean slate for a rewrite. It is <code>/reset-story</code> followed by a history scrub: it clears all written Chapters, the session log and the density scores, scrubs the written history out of every ledger and spec, and leaves every spec <code>CONFIRMED</code> with all Areas <code>PLANNED</code>. It keeps every spec, every ledger entity file, every settled ruling and all agent memory. It creates no script.</p>
+        <ol class="seq">
+          <li>Ask, with a Cancel option, that you commit or copy <code>projects/</code> and <code>story-memory/</code>; then run <code>reset_story.py --dry-run --keep-specs --keep-agent-memory</code> (it writes nothing), show the counts, and confirm explicitly with a Cancel option, the confirming answer naming the scope in words. Both questions are always asked; an inferred or implied yes is never taken.</li>
+          <li>Run <code>reset_story.py --keep-specs --keep-agent-memory</code> and invoke <b>area-scorer</b> to return the CDL-2 density tracker to its empty template (only if it holds a score row).</li>
+          <li>Scrub with <b>continuity-checker</b> calls launched in parallel over disjoint file groups (specs, character ledgers, location ledgers and the other ledgers are separate groups): notes about what a written page showed, Gate 1 and Gate 2 records and citations of written text are removed; every descriptive fact, every author ruling with its date and every reference to a spec as a plan stay.</li>
+          <li>Roll back the spec statuses (every Area <code>PLANNED</code>, every <code>COMPLETED</code> spec back to <code>CONFIRMED</code>), verify, and report. It stops there and does not chain into <code>/start-story</code> or <code>/create-chapter</code>.</li>
+        </ol>
+        <div class="invokes"><span class="argh">reset_story.py</span><span>→</span><span class="pill">continuity-checker</span><span class="pill">area-scorer</span></div>
       </div>
 
     </div>
@@ -1469,6 +1541,7 @@ footer{
         <p class="card-desc">The sole mid-execution interrupt. Stops the current sequence at the next safe boundary — never mid-file-write.</p>
         <ol class="seq">
           <li>If a Gate 1 audit was already shown but not yet confirmed, leave it pending. A pending draft survives only inside the same conversation; a new session starts again at <code>/next-area</code> Step 0 (answered questions are read from the spec's Audit and Settlement Notes), and running <code>/next-area</code> again abandons the pending draft.</li>
+          <li>A Chapter being built whole by <code>/create-chapter</code> is paused the same way: its pending text is staged in <code>.claude/temp/</code> (an input, not a Chapter file), nothing is written or updated for it until <code>[CONFIRM WRITE]</code>, and a new session starts again at <code>/create-chapter</code>.</li>
           <li>Never performs a ledger update for anything not yet confirmed at Gate 2.</li>
         </ol>
       </div>
@@ -1478,7 +1551,7 @@ footer{
 </main>
 
 <footer>
-  Maintained by hand for <code>.claude/agents/</code> and <code>.claude/commands/</code> — Starward Saga project. Canon v10.0, last updated 2026-10-05. Edit this page in the same change as any edit to an agent or a command; the CCIA audit checks that its counts and cards match those folders.
+  Maintained by hand for <code>.claude/agents/</code> and <code>.claude/commands/</code> — Starward Saga project. Canon v10.0, last updated 2026-12-12. Edit this page in the same change as any edit to an agent or a command; the CCIA audit checks that its counts and cards match those folders.
 </footer>
 
 <script>

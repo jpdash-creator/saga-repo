@@ -610,9 +610,11 @@ confirmed", and the write is made at that last `[CONFIRM SPEC]` of the chain, bo
 outgoing Chapter and Novel-Part Specs, in one write step (Part 38 Rule 9.4.4). A `[SKIP SPEC]` anywhere in
 the chain writes no completion. `/next-section` does not advance on a "Not yet" (Rule 9.7.3).
 
-**At the end of Phase 1** `/next-section` is not run for Section 8, and `/next-phase` does not
-complete it (Rule 9.1.4). The author runs `/part-spec complete` for Section 8's last Novel-Part and
-then `/section-spec complete` for Section 8; each writes at once, and the `/next-phase` note says so.
+**At the end of Phase 1** `/next-section` is not run for Section 8: `/next-phase` closes it. It runs the
+Section-close reviews and asks the completion of the last Chapter, the last Novel-Part and Section 8
+once each, in that order (Part 38 Rules 9.1.4 and 9.7.3). The author may instead run `/part-spec complete`
+for Section 8's last Novel-Part and then `/section-spec complete` for Section 8; each writes at once, and
+`/next-phase` does not ask again for a completion already made.
 
 ## Failure/abort
 

@@ -24,8 +24,9 @@ It creates no script; it uses `.claude/tools/reset_story.py` with the `/reset-st
 1. Confirm as `guardrails/commands/guardrail-command-law.md` requires. Ask the author, through
    `AskUserQuestion` with a Cancel option, to commit or copy `projects/` and `story-memory/`.
    Then run `.claude/tools/reset_story.py --dry-run --keep-specs --keep-agent-memory`, show the
-   counts, and ask for a confirming answer that names the scope. An author answer already given
-   in the current request that names the scope and the backup satisfies this step.
+   counts, and ask through `AskUserQuestion` with a Cancel option; the confirming answer names the
+   scope in words. Both questions are always asked, as in `/hard-reset`; do not proceed on an
+   inferred or implied yes.
 2. Run `.claude/tools/reset_story.py --keep-specs --keep-agent-memory`. Return the density
    tracker to its empty template (**area-scorer**, only if it holds a score row).
 3. Scrub, with **continuity-checker** calls launched in parallel over disjoint file groups

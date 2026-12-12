@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # `/reset-chapter`
 
-Corresponds to canon command `[RESET CHAPTER]` (C-22). Scoped deletion — only the named
+Corresponds to canon command `[RESET CHAPTER: ref]` (C-22). Scoped deletion — only the named
 Chapter's Area files (`chapter-NNN/area-NN.docx` and `area-NN.md`; the current Chapter when
 none is named) under `projects/novel-starward-saga/`. The Chapter's spec file **survives** the
 reset (Part 38 reset rule), and so do the Novel-Part Spec and the Section Spec above it — they

@@ -1,5 +1,5 @@
 ---
-description: Advance to the next Novel-Part (Chapter numbering resets within it) -- complete the closing Novel-Part's specs, build the new Novel-Part Spec and its first Chapter Spec, then write its opening Area.
+description: Advance to the next Novel-Part (Chapter numbering resets within it) -- complete the closing Novel-Part's specs, build the new Novel-Part Spec and its first Chapter Spec, then write its opening Chapter whole with /create-chapter (or its opening Area with /next-area when the Build mode is by-area).
 user-invocable: true
 ---
 
@@ -20,7 +20,7 @@ also completes the closing Novel-Part's specs (its last Chapter and the Novel-Pa
 
 - Read `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` — it governs this
   command's Plan Mode → Auto Mode shape, default agent model/effort, mandatory parallelism,
-  and milestone progress reporting, exactly as it governs the `/next-area` call this
+  and milestone progress reporting, exactly as it governs the `/create-chapter` or `/next-area` call this
   command delegates to.
 - Read `.claude/guardrails/ledger/guardrail-story-spec-law.md` and `spec-story-specification-law`
   (Part 38 Areas 9 and 11): the chain rule (Rule 9.1.1), the clarity mandate that governs both
@@ -38,7 +38,8 @@ asks whether the Novel-Part has finished, then builds the incoming Novel-Part's 
 through an explicit `[CONFIRM SPEC]` — before any Area is planned or drafted. Only ONE confirm
 prompt is open at a time; each names the artifact and its reference ("Novel-Part Spec 1.2.3",
 "Chapter Spec 1.2.3.001"). Once the new Chapter's spec is confirmed, **Auto Mode** begins: step 4
-proceeds straight into `/next-area`, which runs its own full Plan Mode → Auto Mode cycle (Decision
+proceeds straight into the writer the Chapter Spec's Build mode names (`/create-chapter` for `whole`,
+`/next-area` for `by-area`), which runs its own full Plan Mode → Auto Mode cycle (Decision
 Consultation Gate through Gate 2 confirmation) independently and in full — this command neither
 shortens nor restates it. Auto Mode never waives a `[CONFIRM SPEC]`.
 
@@ -62,8 +63,8 @@ Per `guardrails/commands/guardrail-plan-then-auto-execution.md` (absolute bindin
   questions with the finish confirmation (asked first, before any consultation; a "Not yet"
   writes nothing), and then each spec's consultation.
 - Step 4 depends on step 3's confirmation, so those steps are sequential; the
-  mandatory-parallelism binding applies inside the delegated `/next-area` call, as documented
-  there.
+  mandatory-parallelism binding applies inside the delegated `/create-chapter` or `/next-area` call,
+  as documented there.
 
 ## Sequence
 
@@ -148,14 +149,22 @@ Per `guardrails/commands/guardrail-plan-then-auto-execution.md` (absolute bindin
    pieces) — with their registry rows (Status and Last Updated; the Coverage cells of the
    Novel-Part and Section rows, refreshed because this is a completion write step, Rule 1.2.2;
    never at Gate 2). **On `[SKIP SPEC]`** at
-   step 2 or step 3 the spec of that level is saved as `DRAFT`, the chain stops there, and
+   step 2 or step 3 the spec of that level is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` where the
+   skipped spec is a `revise` of an existing one, as its own command saves it, Part 38 Rule 3.5.2), the
+   chain stops there, and
    neither outgoing spec is completed; `/next-part` is run again (Part 38 Rule 9.1.1).
-4. Run `/next-area` for the new Novel-Part's opening Area, with
-   `--first-of-chapter` (the writer's `is_first_area_of_chapter`) and the new novel_part_name passed through (the working label
+4. **Proceed to the writer the Chapter Spec's Build mode names**, as `/next-chapter` step 4 does. By
+   default (Build mode `whole`, the default for a new spec) run `/create-chapter` for the new Novel-Part's
+   opening Chapter: one whole Chapter in one cycle, with its own Plan Mode, Gate 1 and Gate 2, as
+   documented there; this command neither shortens nor restates it. When the spec's Build mode is
+   `by-area`, run `/next-area` instead, for the new Novel-Part's opening Area, with
+   `--first-of-chapter` (the writer's `is_first_area_of_chapter`). The new novel_part_name is passed
+   through to the writer (the working label
    from the Novel-Part Spec header; it stays `proposed` in the Chapter Spec header until Gate 1
    delivers it, Part 38 Rule 3.6.1 item 1). Once the Chapter Spec is confirmed, the only
-   questions left to Plan Mode are those of `/next-area` Step 0; the Area's size target and
-   pacing are carried from the Chapter Spec and are not asked again.
+   questions left to Plan Mode are those of the writer's own Step 0 (`/create-chapter` Step 0, or
+   `/next-area` Step 0); pacing, size targets and stretch are carried from the Chapter Spec and are not
+   asked again.
 
 ## Failure/abort
 
@@ -170,8 +179,9 @@ question is asked again).
 Do not pass the closing Novel-Part's arc threads over silently: every thread left unresolved
 is put to the author as above (carried on, resolved, or marked lapsed on the author's
 answer), and the report of them is information that never blocks by itself (Part 38 Rule 9.7.4). Under
-`[SKIP SPEC]` the drafted spec is saved as `DRAFT`, the chain stops, the new Novel-Part stays
-blocked for `/next-area` (Rule 9.1.1), and the outgoing specs are left as they were; run
+`[SKIP SPEC]` the drafted spec is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped
+`revise`, Part 38 Rule 3.5.2), the chain stops, the new Novel-Part stays
+blocked for `/create-chapter` and `/next-area` (Rule 9.1.1), and the outgoing specs are left as they were; run
 `/next-part` again and it revises what was confirmed or saved rather than building it blind.
 If the Chapter build shows that the Novel-Part Spec confirmed in this run needs a substantial
 change, ask it as a question, never settle it silently; the author's answer is noted as a

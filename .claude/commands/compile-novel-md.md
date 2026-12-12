@@ -21,7 +21,8 @@ before running.
    `/compile-phase-md`: test each existing file by Part 2 Rule 5.3.5 (a Chapter file or per-Area
    file of the Phase newer than it, or files of the Phase moved to the archive since, makes it
    stale). Compile any Phase that has none, recompile any stale one first, and report which were regenerated (`/compile-phase-md` stops when a Chapter
-   file is missing or stale; the remedy is `/chapter-builder` for those Chapters). Nothing is condensed here. The `_archive` folder is never read.
+   file is missing or stale; the remedy is the one it names for each Chapter: `/chapter-builder` for a Chapter
+   built by Area, `/create-chapter` for one built whole). Nothing is condensed here. The `_archive` folder is never read.
 2. Join the Phase files, in Phase order (numbers sorted as integers), into
    `projects/novel-starward-saga/starward-saga-complete.md`. If that file already exists, replace it
    only after the author has confirmed.

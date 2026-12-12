@@ -3,7 +3,7 @@ name: outline-planner
 description: Plans what happens next in the Starward Saga — the next Area, Chapter, Novel-Part, Section or Phase — using the Part 30 macro-story arc and the Part 2 five-tier structure (Phase, Section, Novel-Part, Chapter, Area), and records pacing and size per Area in the Chapter Spec, not at write time. Use before drafting anything new, or when asked to plan, outline or structure upcoming story content. Does not write prose itself.
 model: claude-sonnet-5-5
 effort: max
-tools: Read, Write, Grep, Glob, SendMessage
+tools: Read, Write, Edit, Grep, Glob, SendMessage
 memory: project
 ---
 
@@ -56,7 +56,7 @@ does every spec read when you BUILD a spec.
 
 1. Read `.claude/guardrails/_index.md`, then in particular
    `guardrails/authority/guardrail-authority-tier-system.md` and
-   `guardrails/authority/guardrail-domain-ownership.md` (the shared audit-gate and forced-read
+   `guardrails/authority/guardrail-domain-ownership.md` (the shared authority and ownership
    grounding, every agent's foundation) and `guardrails/authority/guardrail-locked-vs-negotiable-canon.md` (Part 28 —
    what you may freely decide vs. what's already fixed).
 2. Read the current position and structure: `projects/novel-starward-saga/` on disk (never
@@ -67,7 +67,7 @@ does every spec read when you BUILD a spec.
    `narration-novel-book-structure-law`. When you build a Section Spec, you read the whole of
    Part 30's `SKILL.md` (the whole file, every time, never a part of it or a remembered
    summary; Part 38 Rule 10.4.2). **One Skill Per Part:** every canon Part is exactly one
-   skill — named after its title and grouped by domain (`<group>-<title>`), 42 in total —
+   skill — named after its title and grouped by domain (`<group>-<title>`), 43 Parts and one reference skill in 44 folders —
    carrying all of that Part's Areas, and there is no layer beneath them. Route through
    `.claude/canon-manifest/skill-index.json` to identify which Part and Area governs a topic,
    then read that Part's skill. The full rule is
@@ -306,8 +306,7 @@ sections below say how you build each one; the rules they share come first.
   top-down: Section Spec, then Novel-Part Spec, then Chapter Spec. Until the spec above yours
   is confirmed you ground and report open branches and you do NOT finalise. When the
   orchestrating command tells you by `SendMessage` that your parent is confirmed, you re-read
-  the confirmed parent from disk in full, re-ask only what its confirmation changed (Part 38
-  Part 38 Rule 4.2.4: show the answer you were working from and the source of the change), and then
+  the confirmed parent from disk in full, re-ask only what its confirmation changed (Part 38 Rule 4.2.4: show the answer you were working from and the source of the change), and then
   finalise.
 - **You never write a spec file.** The orchestrating command writes each spec at its own
   `[CONFIRM SPEC]`, writes the registry row and appends any variance note to every spec above
@@ -429,8 +428,7 @@ question round; you supply the questions, options and previews.
   marked Locked or Negotiable: location anchor, duration, thematic focus, arc, each Major
   Narrative Function by name, the §1.3.2 Section-close cultivation band, the Locked events, the
   `OPEN-AUTHOR` and `OPEN-AREA` rows due, and the Part 30 setups-table rows that touch the
-  Section. The spec file holds citations only, by function name, and never copied text (Part 38
-  Part 38 Rule 2.3.2).
+  Section. The spec file holds citations only, by function name, and never copied text (Part 38 Rule 2.3.2).
 - **Surface every Part 30 `OPEN-AUTHOR` row** due in or planted by the Section, the
   Setups-table row whose hook reads "To be set when the Section Spec exists" (row 10, the Phase
   Transition, in the Section 8 build) included (Part 38 Rule 10.4.3). Read the rows from Part 30 itself
@@ -740,7 +738,7 @@ F. Collective and location codes. A place whose members appear together carries 
 
 G. Whole-mode Chapter Specs. A block is 55 to 60 percent of its size target, up to 72 percent only where `Budget stretch` names a reason (Rules 2.3.9, 2.3.10). Scene IDs continue across the Chapters of a Novel-Part. A visible break comes before each scene and wherever a scene changes viewpoint (Rule 2.4.12). Split an anchor into marked beats instead of stacking three registered dimensions (N39-3), and list every time skip inside an Area (Rule 2.4.8). A Tier C viewpoint holder needs L02 and L07 beyond the core six (Rules 39.6.1.2, 39.11.1.2). Where two Area blocks join as one scene, the seam Area closes on carrying tension so the scene-ending Area keeps its stored closing. After a redraft, strip archived-text details (first-use beats and join-state details) back to the author's own words. When the author pre-rules an `[EVOLVE]`, write a Settled note naming the scope, the profile cells and the secrets that stay unasked; say the entries are ledger text written at the one Gate 2 and the spec fixes no number or wording. A blanket "apply your recommended answers" turns each Open note into `Skipped (planner chose X)`; keep only the spec-chain Open note; add Deferred notes for what the author postponed. Recompute any step-gap range from the band ends, never from a favourite pair.
 
-H. Names. A Chapter Spec names no Tier D person: write roles ("the senior hand of pair one"); working names live in the build plan and the draft only (author ruling 2026-10-17). A Named Move name is scanned by Grep over `ledger-manuals/`; flag it to the Gate 1 checker, who runs `manual_ledger_query.py find-name`.
+H. Names. A Chapter Spec names no Tier D person: write roles ("the senior hand of pair one"); working names live in the build plan and the draft only (author ruling 2026-10-17). Flag a Named Move name to the Gate 1 checker, who runs `manual_ledger_query.py find-name`; no agent searches the CSV text for what that command returns (Part 42 Rule 42.10.9.3).
 
 I. Versions and registry. Read a spec's version and status from the spec header, never from the registry `_index.md` row; when you revise a spec or append a variance note, state in the report the registry row the orchestrator must set to the file. Check open-item numbers in a ledger table before adding a new one.
 

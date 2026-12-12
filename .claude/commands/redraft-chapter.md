@@ -24,7 +24,7 @@ but scoped to the whole named Chapter (the current Chapter when none is named).
 
 If the Chapter's Build mode after Step 1 is `whole`, the redraft goes through `/create-chapter`, not `/next-area`.
 This holds whether the Chapter was built whole (Area rows `WRITTEN(P.S.N.CCC)`, no Area files) or was first written Area by
-Area and the author has changed it to `whole` (Amended 2026-10-07, for example Chapter 002): then Step 2 archives the
+Area and the author has changed it to `whole` (Amended 2026-10-07): then Step 2 archives the
 Chapter's per-Area files, not a file pair, as the Area-built steps below say, and Step 3 is one `/create-chapter` run. The steps below change as follows. Step 1 is
 unchanged (the `/chapter-spec` revise flow, which may re-cut the Area blocks and the Scene Map). Step 2
 archives the Chapter file pair (`Chapter NNN - <Name>.md` and `.docx` in the Novel-Part folder, a plain move

@@ -6,7 +6,7 @@ user-invocable: true
 # `/start-story`
 
 Corresponds to canon command `[START STORY]` (C-3). Use only when `projects/novel-starward-saga/`
-has no written Area (a true fresh start) or immediately after `/hard-reset`.
+has no written Area or Chapter (a true fresh start) or immediately after `/hard-reset`.
 
 Before any Area is written it builds the whole spec chain for the opening of the story, top-down: the
 Section Spec of Section 1, the Novel-Part Spec (`/part-spec`) of Novel-Part 1 and the Chapter Spec of
@@ -24,16 +24,18 @@ it governs `/next-area`.
 
 ## Sequence
 
-0. **Dependency preflight.** Run `python -c "import docx"`. If it fails, stop and print the install line
-   `pip install -r .claude/tools/requirements.txt`; the consultation does not begin until the import succeeds.
+0. **Dependency preflight.** Run `python .claude/tools/chapter_builder.py check --deps` (it prints
+   `python-docx: OK` and exits 0). If it fails, stop and print the install line
+   `pip install -r .claude/tools/requirements.txt`; the consultation does not begin until the check succeeds.
 0a. **Icon preflight.** Area 1 is the first Area of Phase 1 and of Section 1, so its Word file opens
    with the Title Page, which holds both images (Part 2 Rule 6.3.1b). Check, under the repo root
    (the folder that holds `.claude/`), that `projects/novel-starward-saga/phase-1/phase-icon.png` and
    `projects/novel-starward-saga/phase-1/section-1/section-icon.png` exist. If one is missing, stop
    and run `/create-image-phase 1` or `/create-image-section 1 1` first; the consultation does not
    begin until both exist.
-1. Confirm `projects/novel-starward-saga/phase-1/` has no `area-NN.docx` or `area-NN.md` file anywhere under it; if it does,
-   stop and ask whether the intent was `/next-area` instead.
+1. Confirm `projects/novel-starward-saga/phase-1/` has no `area-NN.docx` or `area-NN.md` file and no
+   Chapter file (`Chapter NNN - <Chapter Name>.docx` or `.md`) anywhere under it; if it does,
+   stop and ask whether the intent was `/next-area` or `/next-chapter` instead.
 2. Read `.claude/guardrails/_index.md` in full, plus the consolidated primary reads that
    establish how a story opens: `narration-novel-book-structure-law` (five-tier structure),
    `narration-novel-macro-story-law` (macro arc / Phase 1 framework; read whole, because the
@@ -114,9 +116,11 @@ it governs `/next-area`.
    is a fresh build.
 
    **A `[SKIP SPEC]` at any level stops the chain at that level** (Rule 9.1.1): the drafted spec
-   is saved as `DRAFT` by its own command, nothing below it is built, no Area is planned or
-   drafted, and `/start-story` can be run again; it then takes the saved `DRAFT` through the
-   revise path above. No Area is planned or drafted until all three specs are confirmed.
+   is saved as `DRAFT` by its own command (`AMENDED-PENDING-RECONFIRM` where the skipped spec is a
+   `revise` of an existing one, Part 38 Rule 3.5.2), nothing below it is built, no Area is planned or
+   drafted, and `/start-story` can be run again; it then takes the saved spec (`DRAFT` or
+   `AMENDED-PENDING-RECONFIRM`) through the revise path above. No Area is planned or drafted until all
+   three specs are confirmed.
 5. **Auto Mode begins; choose the writer by Build mode.** After `[CONFIRM SPEC]` of Chapter 1's spec,
    proceed by default to `/create-chapter` for Chapter 1 (Build mode `whole`, the default for a new spec):
    it writes the whole Chapter in one cycle, with its own Plan Mode, Gate 1 and Gate 2, and its Chapter file
@@ -126,8 +130,10 @@ it governs `/next-area`.
    own sequence replaces them. Proceed to the Area path below (`/next-area`) only when the author asks for it
    or the Chapter Spec's Build mode is `by-area`. The Area path follows.
 
-   **Area path.** Invoke **outline-planner** to plan Area 1 (the opening Area of Chapter 1),
-   using the confirmed Chapter Spec, which carries everything the chain settled, with its Area 1
+   **Area path.** Area 1 (the opening Area of Chapter 1) is planned by **outline-planner** inside
+   `/next-area` (its Step 1, after its Step 0 consultation), so this step starts no plan of its own and
+   the Area is never planned twice. The plan uses the confirmed Chapter Spec, which carries everything
+   the chain settled, with its Area 1
    row and block from step 4 (scene anchors, pacing, size target, opening type). This is a per-Area
    plan, so the planner reads the Chapter Spec in full and, of the Novel-Part Spec, its header block
    and its closing-state block only; the Section Spec is not in that read set (Part 38 Rule 9.9.2).
@@ -190,10 +196,11 @@ binding rather than a convenience; see
 
 ## Failure/abort
 
-If written Areas already exist, do not overwrite silently; escalate via `AskUserQuestion`.
+If written Areas or Chapters already exist, do not overwrite silently; escalate via `AskUserQuestion`.
 
 `[SKIP SPEC]` at any of the three levels stops the chain there as step 4 says: the spec is saved
-`DRAFT`, nothing below it is built, and nothing is planned or drafted until the chain is confirmed.
+`DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped `revise`), nothing below it is built, and nothing is
+planned or drafted until the chain is confirmed.
 If Part 30 has no Section entry for Section 1, `/section-spec` refuses and says Part 30 must be
 expanded first; a conflict between author intent and Locked Canon, or between a spec and an
 established ledger fact, is escalated via `AskUserQuestion`, never force-written.

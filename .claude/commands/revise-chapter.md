@@ -73,6 +73,9 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
    (Part 41 Area 6). Measure after the edit:
    `python .claude/tools/chapter_builder.py measure --mode whole --spec-file "<chapter spec path>" --text-file ".claude/temp/Chapter NNN - <Chapter Name>.md" --phase P --section S --part N --chapter C`.
    An out-of-band count or a marker fault is a blocking finding: back to the chapter-editor, measure again.
+   If the count cannot be brought into band without changing what happens on the page (which is asked,
+   not absorbed), or the author has said to leave it, the out-of-band count stands as a blocking finding
+   that waits for the author at Step 3, and the printed figures go to Gate 1 as they are.
 2. **Gate 1 on the whole revised Chapter** (not a diff-only check). **continuity-checker** runs as two
    read-only instances in parallel: the full **24 checks** adapted to the whole Chapter as `/create-chapter`
    Step 5 sets out (word-band check in place of Check #10; Check #18 per Area block and against the Scene
@@ -101,19 +104,30 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
    the neighbour-check result, one line on the FAIL loop where it ran (the first audit's FAIL checks, the mode
    of the re-audit and its result; Author ruling, 2026-10-18) and the plan-versus-written list; then wait for `[CONFIRM WRITE]` /
    `[REVISE CHAPTER]` / `[SKIP WRITE]`. The prompt says that `[CONFIRM WRITE]` replaces the written Chapter
-   and that the previous pair will be kept in the archive. A question to the author about the revision is
+   and that the previous pair will be kept in the archive. An out-of-band count that stands is listed by
+   name (the Area block or the Chapter total, its words and its band), and the prompt says that
+   `[CONFIRM WRITE]` writes the Chapter outside its band: the token given to that prompt is the author's
+   explicit confirmation. A question to the author about the revision is
    asked after the Position Header and the full text are printed. `[REVISE CHAPTER]` returns to Step 1 with
    the author's notes and re-runs Step 2 in full (a first full audit of the newly revised text; Author ruling, 2026-10-18); `[SKIP WRITE]` discards the revision and leaves the written
    Chapter, the ledger and the spec as they were.
 4. **Archive and write.** On `[CONFIRM WRITE]`: first move the old `Chapter NNN - <Name>.md` and `.docx`
    pair, never deleting it, to `projects/novel-starward-saga/_archive/<YYYY-MM-DD_HHMM>/` keeping its path
    (a plain file move, as in a rewind; Part 2 Rule 5.3.2a), then write the revised pair at the same path with
-   the script, with `--overwrite` (this command and `/redraft-chapter` are the only ones that pass it):
-   `python .claude/tools/chapter_builder.py write --mode whole --spec-file "<chapter spec path>" --text-file ".claude/temp/Chapter NNN - <Chapter Name>.md" --output-root "<repo root>/projects/novel-starward-saga" --phase P --section S --part N --chapter C --chapter-name "<name>" --phase-name "<name>" --section-name "<name>" --novel-part-name "<name>" [--first-of-phase] [--first-of-section] [--phase-epigraph-file "<file>"] [--section-epigraph-file "<file>"] --overwrite`
+   the script, with `--overwrite` (`/redraft-chapter` archives first and needs none; `/chapter-builder`
+   passes it only after a confirmed replace):
+   `python .claude/tools/chapter_builder.py write --mode whole --spec-file "<chapter spec path>" --text-file ".claude/temp/Chapter NNN - <Chapter Name>.md" --output-root "<repo root>/projects/novel-starward-saga" --phase P --section S --part N --chapter C --chapter-name "<name>" --phase-name "<name>" --section-name "<name>" --novel-part-name "<name>" [--first-of-phase] [--first-of-section] [--phase-epigraph-file "<file>"] [--section-epigraph-file "<file>"] [--accept-out-of-band] --overwrite`
    with the same `--first-of-*` flags and epigraph lines as the file being replaced, read by this command
-   from Part 30 and the Section Spec as `/create-chapter` Step 7 sets out. Read the written pair back (the
-   header block, the opening date line, the visible breaks, one marker per Area block in the `.md` and none
-   in the `.docx`). If the script fails, stop as Failure/abort says.
+   from Part 30 and the Section Spec as `/create-chapter` Step 7 sets out. `--accept-out-of-band` is given
+   only when Step 3 listed an out-of-band count and the author gave `[CONFIRM WRITE]` to that prompt, and
+   on no other ground; every other refusal of the script stands. If the script fails, stop as
+   Failure/abort says. Read the written pair back with the read-only `check` subcommand of the same
+   script, which writes nothing:
+   `python .claude/tools/chapter_builder.py check --mode whole --spec-file "<chapter spec path>" --output-root "<repo root>/projects/novel-starward-saga" --phase P --section S --part N --chapter C --chapter-name "<name>"`.
+   It prints one PASS or FAIL line each for the Chapter Header Block, the opening date line after it, the
+   scene breaks (the `.md` and the `.docx` agree), the markers (the `.md` one per Area block of the spec, in
+   order; the `.docx` none) and no `Area N` title, then `result: PASS` or `result: FAIL` (exit code 0 or 1;
+   2 with `refused:` when the pair is not found). Hand the printed result to the Step 5 audit lane.
 5. **Affected Gate 2 lanes, in parallel (one message).** Launch only the lanes the revision touches, and
    always the audit:
    - **continuity-checker, Post-Write Audit only** (Completeness Indicator and Tier Scope Brackets; gets the
@@ -125,7 +139,9 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
      the rollups and the Current Position block recomputed accordingly). It also carries the mandatory Part 38
      as-built sync on the Chapter Spec: Area rows stay `WRITTEN(P.S.N.CCC)`, the spec's status stays as it is
      (a `COMPLETED` Chapter Spec stays `COMPLETED`), the Signatures-fired rows are re-flipped per Area block
-     from the markers, the variance and settlement notes record every accepted difference, and the
+     from the markers, the variance and settlement notes record every accepted difference (an
+     out-of-band size the author confirmed is one: the Area blocks or the Chapter total written outside
+     their band, with their words and bands), and the
      Completion Record (Final Variance Summary, Reader now knows, Chapter digest) is refreshed from the
      revised text. Skip this lane only when the audit shows the revision changed nothing a ledger or the spec
      records; say so in the report.

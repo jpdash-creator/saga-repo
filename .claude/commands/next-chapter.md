@@ -16,7 +16,7 @@ its own confirm).
 
 - Read `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` — it governs this
   command's Plan Mode → Auto Mode shape, default agent model/effort, mandatory parallelism,
-  and milestone progress reporting, exactly as it governs the `/next-area` call this
+  and milestone progress reporting, exactly as it governs the `/create-chapter` or `/next-area` call this
   command delegates to.
 - Read `.claude/guardrails/ledger/guardrail-story-spec-law.md` and `spec-story-specification-law`
   (Part 38 Areas 9 and 11): the chain rule (Rule 9.1.1), the entry rule (Rule 9.1.2) and
@@ -44,7 +44,7 @@ independently and in full — this command neither shortens nor restates it (its
 spec-scoped: items the author settled in the Chapter Spec, and the settled items of the Section
 Spec and Novel-Part Spec carried into it, are not re-asked, per DCG Rule 19.4 via Part 38; Rules
 9.5.1 and 9.5.2). Step 4 depends on step 3's confirmation, so those steps are sequential — the
-mandatory-parallelism binding applies inside the delegated `/next-area` call, as documented there.
+mandatory-parallelism binding applies inside the delegated `/create-chapter` or `/next-area` call, as documented there.
 
 ## Parallel orchestration
 
@@ -116,9 +116,10 @@ never share one `AskUserQuestion` call.
    entry is made by `/part-spec revise`, not by this write step. A Chapter added at step 0(a) was
    written, and noted as variance on the Section Spec (Rule 11.4.3), at its own confirm. The
    outgoing spec's completion pieces are therefore never written without a confirmed successor.
-   **On `[SKIP SPEC]`** the new spec is saved as `DRAFT`, nothing is written to the Section Spec,
-   the Novel-Part Spec or the outgoing Chapter Spec (its completion pieces are not written; an
-   entry written at step 0(a) stays), the chain stops there, and `/next-chapter` is run again.
+   **On `[SKIP SPEC]`** the new spec is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` where it is a
+   `revise` of an existing spec, as `/chapter-spec` saves it, Part 38 Rule 3.5.2), nothing is written to
+   the Section Spec, the Novel-Part Spec or the outgoing Chapter Spec (its completion pieces are not
+   written; an entry written at step 0(a) stays), the chain stops there, and `/next-chapter` is run again.
 4. **Proceed to the writer the Chapter Spec's Build mode names.** By default (Build mode `whole`, the
    default for a new spec) run `/create-chapter` for the new Chapter: one whole Chapter in one cycle, with
    its own Plan Mode (Decision Consultation Gate and build-plan confirmation), Gate 1 and Gate 2, as
@@ -138,8 +139,9 @@ Do not advance a Chapter with an Area that is not terminal, or with open/unresol
 content — surface it instead. Never advance with the prior Chapter's spec not `COMPLETED`
 (or not completable: an Area row that is neither `WRITTEN` nor `DROPPED` with a variance note)
 or the new Chapter's spec unconfirmed (Part 38): `[SKIP SPEC]` at the build gate saves the
-drafted spec as `DRAFT` and stops the advance there; the new Chapter stays blocked for
-`/next-area` until `[CONFIRM SPEC]`. The outgoing spec's completion pieces are written only on
+drafted spec as `DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped `revise`, Part 38 Rule 3.5.2) and
+stops the advance there; the new Chapter stays blocked for `/create-chapter` and `/next-area` until
+`[CONFIRM SPEC]`. The outgoing spec's completion pieces are written only on
 that confirmation, so after a skip it is left as it was and `/next-chapter` is run again. A
 parent link that is missing, `DRAFT`, `AMENDED-PENDING-RECONFIRM` or `RETIRED` stops the command
 at step 0 and names `/section-spec` or `/part-spec`; a Novel-Part Spec with no further Chapter

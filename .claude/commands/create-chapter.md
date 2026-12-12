@@ -37,7 +37,8 @@ Read these first, in parallel:
 
 **Resolve the Chapter.** Defaults come from `/status`: with no argument, the Chapter that `/next-chapter` or
 `/start-story` just confirmed, else the first Chapter in story order whose Chapter Spec is `CONFIRMED` and
-unbuilt. A named Chapter is taken as named.
+unbuilt. A named Chapter is taken as named, and stop condition 5 then tests that the Chapter before it is
+written.
 
 **Stop conditions.** Check in this order, name the first failure with its status and the command that fixes
 it, write nothing, and stop:
@@ -64,11 +65,18 @@ it, write nothing, and stop:
    `WRITTEN(P.S.N.CCC)`: the Chapter is already built whole; point to `/revise-chapter` or
    `/redraft-chapter`. A Chapter file that exists with no Area files and an unbuilt spec is a stale or
    foreign file: show it and ask the author before going on; nothing is replaced without `--overwrite`.
-4. **Dependency preflight.** `python -c "import docx"` succeeds; if not, print
+4. **Dependency preflight.** `python .claude/tools/chapter_builder.py check --deps` succeeds (it prints
+   `python-docx: OK` and exits 0); if not, print
    `pip install -r .claude/tools/requirements.txt` and stop. When the Chapter opens a Phase or a Section, the
    Title Page images exist (`projects/novel-starward-saga/phase-P/phase-icon.png`,
    `.../section-S/section-icon.png`); if one is missing, name `/create-image-phase` or
    `/create-image-section`.
+5. **The previous text is on disk.** Unless this is the first Chapter of the story, the Chapter before it in
+   story order (across a Novel-Part or Section boundary too) must be written: its Chapter file in its
+   Novel-Part folder or, when it was built by Area, the last Area file of that Chapter. If it is not, the
+   draft would have nothing to follow from (Pre-Area Read Mandate,
+   `guardrails/commands/guardrail-command-law.md`): name that Chapter and the command that writes it,
+   `/create-chapter` or `/next-area` by its Build mode, and stop.
 
 **Read set.** The Chapter Spec in full; of the Novel-Part Spec, its header block and its closing-state block
 only; the Section Spec is not read (the Chapter Spec carries every inherited item, tagged with its source;
@@ -214,13 +222,17 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    Area block of the spec present once, in order) and the structure check. An out-of-band count, a missing
    or duplicated marker or a structure fault is a **blocking finding**: send the figures to the
    chapter-editor (or, when whole Area blocks are missing or far off, to the area-maker) to extend or trim,
-   and measure again. Hand the printed result to the Gate 1 instances.
+   and measure again. If the count cannot be brought into band without changing what happens on the page
+   (which is asked, not absorbed), or the author has said to leave it, the out-of-band count stands as a
+   blocking finding that waits for the author at Step 6, and the printed figures go to Gate 1 as they are.
+   Hand the printed result to the Gate 1 instances.
 5. **Gate 1: Post-Draft Audit** (`guardrails/audit/guardrail-audit-gate-law.md`, whole-Chapter section).
    Send the measured text to the two **continuity-checker** instances already grounded: the **24 checks** on
    the whole Chapter, and the **flow review** (Check #16 dimension 16-J) across the whole Chapter, every Area
    seam and the join with the previous text. Adaptations for the whole Chapter:
    - **Check #10 (size)** is replaced by the word-band check of Step 4 (per Area block and Chapter total);
-     the 1,280 to 2,400 range is not applied.
+     the 1,280 to 2,400 range is not applied. An out-of-band count that stands is reported with its words and
+     the counting method and waits for the author (Step 6).
    - **Check #18 (Spec Conformance, Part 38)** is run per Area block and against the Scene Map: every core
      item (beat, scene anchors in order, Continuation, viewpoint with the Dual-POV mark, every planned time
      skip, the Behavioral Plan, Opening type, Closing type, thread, every settled item) is shown as a
@@ -288,7 +300,10 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    and its quoted lines, one line on the FAIL loop where it ran (the first audit's FAIL checks, the mode of the
    re-audit and its result; Author ruling, 2026-10-18), and the plan-versus-written list per Area block (a list with a BLOCKS line gets no
    confirmation prompt); then the confirmation prompt, which says that `[CONFIRM WRITE]` accepts the listed
-   differences. The full text is printed at every Gate 1 and again after every `[REVISE CHAPTER]`; any
+   differences. An out-of-band count that stands is listed by name (the Area block or the Chapter total, its
+   words and its band), and the prompt says that `[CONFIRM WRITE]` writes the Chapter outside its band: the
+   token given to that prompt is the author's explicit confirmation, and `[REVISE CHAPTER]` sends the
+   Chapter back. The full text is printed at every Gate 1 and again after every `[REVISE CHAPTER]`; any
    question about the draft is asked after the Position Header and the full text are printed. No other
    assistant commentary is wrapped around these blocks. `[REVISE CHAPTER]` rejects the listed differences,
    returns to Step 3 (the chapter-editor with the author's notes; the area-maker only when whole Area blocks
@@ -298,7 +313,7 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    (`guardrails/tools/guardrail-authorized-scripts-only.md`):
 
    ```
-   python .claude/tools/chapter_builder.py write --mode whole --spec-file "<chapter spec path>" --text-file ".claude/temp/Chapter NNN - <Chapter Name>.md" --output-root "<repo root>/projects/novel-starward-saga" --phase P --section S --part N --chapter C --chapter-name "<name>" --phase-name "<name>" --section-name "<name>" --novel-part-name "<name>" [--first-of-phase] [--first-of-section] [--phase-epigraph-file "<file>"] [--section-epigraph-file "<file>"] [--overwrite]
+   python .claude/tools/chapter_builder.py write --mode whole --spec-file "<chapter spec path>" --text-file ".claude/temp/Chapter NNN - <Chapter Name>.md" --output-root "<repo root>/projects/novel-starward-saga" --phase P --section S --part N --chapter C --chapter-name "<name>" --phase-name "<name>" --section-name "<name>" --novel-part-name "<name>" [--first-of-phase] [--first-of-section] [--phase-epigraph-file "<file>"] [--section-epigraph-file "<file>"] [--accept-out-of-band] [--overwrite]
    ```
 
    `--output-root` is the absolute path of `projects/novel-starward-saga/` under the repo root. Give
@@ -309,14 +324,22 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    pass ONE, that Section's Epigraph line, as `--section-epigraph-file`. `unset` means none for that line and
    the flag is left out. This command reads those lines itself from the files and passes the text only; no
    agent writes epigraph text. Write the epigraph text to temporary UTF-8 files outside `projects/` and
-   `.claude/`. `--overwrite` is given only by `/revise-chapter` and `/redraft-chapter`; here a file already on
-   disk is a refusal. The script refuses an out-of-band text, a missing or duplicated marker, a structure
+   `.claude/`. `--overwrite` is given only by `/revise-chapter` (a redraft archives the pair first, so its
+   write needs none); here a file already on disk is a refusal. `--accept-out-of-band` is given only when
+   Step 6 listed an out-of-band count and the author gave `[CONFIRM WRITE]` to that prompt, and on no other
+   ground; with it the script prints each missed row as `OUT OF BAND (accepted)` and a line that the author's
+   confirmation was given, and every other refusal stands. The script refuses an out-of-band text (unless
+   `--accept-out-of-band` is given), a missing or duplicated marker, a structure
    fault, a Chapter with Area files, and an existing file without `--overwrite`; it writes the `.md` WITH the
    hidden markers and the `.docx` WITHOUT them, the breaks and date lines as the Chapter 001 conventions set.
-   If the script fails, stop as Failure/abort says. Read the written `.md` and `.docx` back (python-docx, the
-   paragraph list): the Chapter Header Block, the opening date line, the right number of visible breaks, the
-   right number of markers in the `.md` (one per Area block) and none in the `.docx`, and no `Area N -`
-   title. Hand the read-back result to the Step 8 audit lane, which holds no shell.
+   If the script fails, stop as Failure/abort says. Read the written pair back with the read-only `check`
+   subcommand of the same script, which writes nothing:
+   `python .claude/tools/chapter_builder.py check --mode whole --spec-file "<chapter spec path>" --output-root "<repo root>/projects/novel-starward-saga" --phase P --section S --part N --chapter C --chapter-name "<name>"`.
+   It prints one PASS or FAIL line each for the Chapter Header Block, the opening date line after it, the
+   scene breaks (the `.md` and the `.docx` agree), the markers (the `.md` one per Area block of the spec, in
+   order; the `.docx` none) and no `Area N` title, then `result: PASS` or `result: FAIL` (exit code 0 or 1; 2
+   with `refused:` when the pair is not found). Hand the printed result to the Step 8 audit lane, which holds
+   no shell.
 8. **Gate 2 (three parallel lanes, one message).**
    - **Post-Write Audit** (continuity-checker, independent fresh forced-read, checkpoint 3 of 3): Completeness
      Indicator (Block A) and Tier Scope Brackets (Block B); checks the printed path against the Chapter's
@@ -337,7 +360,9 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
      the Chapter reference. It also performs the **Chapter Spec as-built sync and completion in one pass**
      (Part 38 Rule 3.6.1 and Rule 9.7.2): every Area row set to `WRITTEN(P.S.N.CCC)`; the Signatures-fired
      rows flipped per Area block using the markers in the written `.md`; every difference `[CONFIRM WRITE]`
-     accepted recorded as a variance note in the Audit and Settlement Notes, and every item settled here
+     accepted recorded as a variance note in the Audit and Settlement Notes (an out-of-band size the author
+     confirmed is one: the Area blocks or the Chapter total written outside their band, with their words
+     and bands), and every item settled here
      moved there (Rule 38.14); the in-story time as built mirroring the date lines; the **Completion
      Record** written (Final Variance Summary, Reader now knows, Chapter digest, New-named-things line); the
      Chapter Spec set to `COMPLETED`; its registry row updated, including the Coverage cell and Last Updated.

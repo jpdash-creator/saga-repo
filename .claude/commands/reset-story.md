@@ -61,7 +61,8 @@ is owed by this command rather than done for it. Only `[HARD RESET]` deletes spe
 3. Resolve the script's REVIEW REQUIRED report: it prints every ledger line where it could
    not separate a descriptive fact from its Area citation, and leaves those lines untouched.
    Invoke **continuity-checker** in parallel, one call per affected file, to resolve them by
-   hand — keep the fact, drop the provenance. The same pass clears Section 12 of every
+   hand — keep the fact, drop the provenance (a reference to a spec as a plan, such as "Chapter
+   Spec 1.1.1.005", stays). The same pass clears Section 12 of every
    character ledger (Part 39 Rule 39.41.6.2): each Permanent drift's prior value first returns
    to Section 11 from the superseded-behaviors table, and only then are the log, the Deferred
    table and the superseded-behaviors table emptied to their headers. The same pass returns the

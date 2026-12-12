@@ -74,9 +74,13 @@ The file pair is written **only** by `.claude/tools/chapter_builder.py` (authori
    the Title Page), `--phase-epigraph-file` only with `--first-of-phase`, and `--overwrite` only after the author said yes at step 2.
    The script measures again, then writes the `.docx` and the `.md` together; it writes nothing if the text is out of band,
    breaks the structure (no opening date line, a stray date line, a scene break at an edge) or the files exist without `--overwrite`.
-7. **Verify and clean.** Read the written `.md` and `.docx` back (`pandoc`-free: open the `.docx` with python-docx, or
-   read the paragraph list): the Chapter Header Block, the opening date line, the right number of scene breaks and no
-   `Area N —` title. Then delete the staged file in `.claude/temp/` (it is an input, not a Chapter file).
+7. **Verify and clean.** Read the written pair back with the script's read-only `check` (condensed mode is its
+   default; it writes nothing):
+   `python .claude/tools/chapter_builder.py check --phase P --section S --part N --chapter C --chapter-name "<name>"`
+   It prints one PASS or FAIL line each for the Chapter Header Block, the opening date line, the scene breaks (the
+   `.md` and the `.docx` agree), no Area marker in either file and no `Area N` title line, then `result:`; exit 0
+   means every line passed, 1 that a line failed, 2 that the pair was not found. A FAIL is reported as it is.
+   Then delete the staged file in `.claude/temp/` (it is an input, not a Chapter file).
 8. **Report** the two output paths, the character figures (condensed, Areas, ratio) and the list of dates shown.
 
 ## Rules

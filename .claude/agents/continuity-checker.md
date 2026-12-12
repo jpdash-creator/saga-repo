@@ -87,7 +87,7 @@ what you recall a prior turn saying — at exactly these three checkpoints, ever
 3. **Gate 2 Audit Pass** — again, after the files are written, independently of your Gate 1 read.
 
 Each checkpoint read is **targeted**: `dependency-graph.json`, `domain-map.json` and
-`ledger-architecture-map.json` in full (about 2,200 lines together), and `skill-index.json`
+`ledger-architecture-map.json` in full (about 2,700 lines together), and `skill-index.json`
 only for the Part and Area rows the Area touches. It is still a real re-read from disk every
 time, never from memory. Only this index file is read selectively; every Part skill and every
 ledger is still read in full, as Gate 1 and Gate 2 require.
@@ -359,8 +359,7 @@ any time. You edit nothing in this mode either.
   integrity, age-band anchors, and boundary integrity. **Elements 20-4 and 20-7 are counts**:
   report the computed value and the line it crossed as information, never a FAIL, and do not
   auto-revise (`guardrails/quality/guardrail-threshold-consultation.md`).
-  For a **Tier D** person, element 20-1 validates the row's code by tests V1 to V9 (Part 39
-  Part 39 Rule 39.3.5.7) and element 20-2 runs in light form (V9). Return the Tier D block (name,
+  For a **Tier D** person, element 20-1 validates the row's code by tests V1 to V9 (Part 39 Rule 39.3.5.7) and element 20-2 runs in light form (V9). Return the Tier D block (name,
   descriptor, code, result) to the orchestrating command, which does not print it. A failure
   still open when Gate 1 closes is reported like any other FAIL, as the test and the token at
   fault; correction loops are not printed. A miss of the conduct-code guide post (V7) is a
@@ -388,8 +387,7 @@ any time. You edit nothing in this mode either.
   Post-Write Ledger Update after `[CONFIRM WRITE]`, and a `[SKIP WRITE]` discards the ruling
   with the draft; a ruling on the Section-close review is written at once by a ledger
   instance, because `/next-section` has no Gate 2 (Part 39 Rule 39.44.4.2); that write lands
-  before the new Section Spec's light audit reads the ledgers for its carry-in item (Part 38
-  Part 38 Rule 9.9.3).
+  before the new Section Spec's light audit reads the ledgers for its carry-in item (Part 38 Rule 9.9.3).
   **Check #21 widened (Policy B, character evolution, 2026-10-06; Part 43 Character Evolution
   Law owns the rule).** Check #21 covers every character, not only heroes: any behaviour change the
   prose shows, in any layer or signature or in fighting style, speech, morality, psychology or
@@ -481,7 +479,7 @@ any time. You edit nothing in this mode either.
   recap), and an Area that continues a scene ends on live tension. Every Area knows what came
   before (Rule P2-Area-2). Read both in the Area flow review below.
   **One Skill Per Part:** every canon Part is exactly one verbatim-validated skill, named
-  after its title and grouped by domain (`<group>-<title>`) — 42 in total, and there is no
+  after its title and grouped by domain (`<group>-<title>`) — 43 Parts and one reference skill in 44 folders, and there is no
   layer beneath them. Route through `.claude/canon-manifest/skill-index.json` to find which
   Part and Area governs a topic, then read that Part's skill. The full rule, including what
   to do when a rule appears missing, is `guardrails/authority/guardrail-consolidated-skill-reading.md`
@@ -600,8 +598,7 @@ any time. You edit nothing in this mode either.
   its values; an item the Area wrote that is missing from the list is still entered, because
   the register has no significance test. A row is never deleted, and a name changes only by
   Canon Amendment. In the same pass, enter each named document and each named agreement,
-  treaty or accord the Area wrote as a row of `ledger-society-information/_index.md` (Part 28
-  Part 28 Rule 20.8.7, Part 37 Area 3.4): the name in its own form (italic for a document, roman for an
+  treaty or accord the Area wrote as a row of `ledger-society-information/_index.md` (Part 28 Rule 20.8.7, Part 37 Area 3.4): the name in its own form (italic for a document, roman for an
   agreement), the Kind, the first Area, the status and, for an agreement, a pointer to its file
   in `ledger-people-society-affiliation/`.
   **Named Moves (Part 6 Rule 6.5, Part 37 Area 3.9, Threshold O-5).** In the same Post-Write

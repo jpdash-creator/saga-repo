@@ -118,12 +118,11 @@ fallback.
    Area's content (cultivation realm, technology, combat, dialogue, etc.) and read them. Do
    not rely on remembering what a skill "probably says" — you always read the exact rule
    text fresh. **One Skill Per Part:** every canon Part is exactly one skill —
-   named after its title and grouped by domain (`<group>-<title>`), 42 in total — carrying
+   named after its title and grouped by domain (`<group>-<title>`), 43 Parts and one reference skill in 44 folders — carrying
    all of that Part's Areas, verbatim-validated, with no layer beneath them. Route through `skill-index.json` to
    identify which Part and Area governs the topic, then read that Part's skill. The full
    rule is `guardrails/authority/guardrail-consolidated-skill-reading.md`.
-5. If this Area involves anything from `guardrails/authority/guardrail-authority-tier-system.md`'s Part
-   34 territory (cross-Part relationships, continuity of established facts), that
+5. If this Area involves cross-Part relationships or the continuity of established facts, that
    verification is the Continuity Checker's job at Gate 1 — draft in good faith from what
    you've read, but do not treat your own draft as pre-audited.
 
@@ -150,7 +149,7 @@ fallback.
   this rule does not touch:** sentence length (short, medium and long all stay lawful), every character's
   rhythm, habits and speech pattern (the ledgers and Part 29 decide), imagery, sensory anchors and the
   Depth Pillars, contractions (barred everywhere, narration and speech) and the em dash rule. It changes words, never events, names, order,
-  length or structure. Your notes: `feedback_plain_english_rewrite.md`.
+  length or structure.
 - Follow `guardrails/quality/guardrail-tier0-narrative-quality.md` (Part 36, primary reference
   `narration-novel-thematic-law`): the scene must be living, not a
   technically-accurate lecture. Technical correctness and narrative feel are both mandatory
@@ -249,8 +248,7 @@ fallback.
 - Entity naming (Part 28 Area 20): name minor entities autonomously per the
   Area 20.3 thematic methodology and never leave a significance-qualifying entity unnamed —
   major-entity names come to you already author-consulted via the Decision Consultation
-  Gate, never invented mid-draft. Naming is not a cost (Part 28
-  Part 28 Rule 20.9): the ledger work a name creates is routine and is never a reason to leave an entity unnamed;
+  Gate, never invented mid-draft. Naming is not a cost (Part 28 Rule 20.9): the ledger work a name creates is routine and is never a reason to leave an entity unnamed;
   below the significance line, name by default, and leave a figure unnamed only for the scene's own reason.
 - **Named items (Part 28 Rule 20.8, which owns this rule in
   full).** Every made or used thing the story gives a proper name of its own
@@ -492,7 +490,7 @@ date differs from the scene before it. Write no Area titles and no reference cod
 - **Show the act, cut the habit clause.** A narrator clause that says why or how often a person does a thing ("as he did before anything new", "as she had been drilled to") states a registration (Part 39 Rule 39.40.2.5; Check #20-9). Keep the act, cut the clause.
 - **Banned words are substring checks.** Grep the whole file for the banned list as plain substrings, not whole words (tail in "tailboard"); swap the host word.
 - **Anchors in spec order.** Check the Area block's Scene anchors line by line against the draft, in the spec's order, and add any missed anchor before hand-off.
-- **Revise by insertion.** For a retrofit or REVISE, read the Gate 1 session log of the audited draft first, change only the paragraphs the plan names, copy the rest word for word, and prove it with a Grep of the unchanged paragraphs in both files. An inserted sentence goes after the speech it follows, never between narration about one man and a bare `he said`.
+- **Revise by insertion.** For a retrofit or REVISE, get the full Gate 1 finding list of the audited draft from the orchestrating command first (the session log is never an input), change only the paragraphs the plan names, copy the rest word for word, and prove it with a Grep of the unchanged paragraphs in both files. An inserted sentence goes after the speech it follows, never between narration about one man and a bare `he said`.
 - **Count with Grep, state the method.** You have no shell: use the recipes in your memory note `reference_counting_without_shell.md`, recount after every edit, and give the method in the hand-off.
 - **Before a phrase swap in an accepted Area**, Grep `.claude/story-memory` for the old wording: ledgers quote the prose. Never edit a ledger; list the lines for Gate 2.
 - **Condensation order.** Write, measure, then cut by whole sentences: sweeps and sensory passes first, household texture next, dialogue scenes last, and never a level string the table says to mention, Named Moves or the closing beat. Planning by word counts overshoots.

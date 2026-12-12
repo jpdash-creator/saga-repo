@@ -1,6 +1,6 @@
 ---
 description: Run a full canon audit (CCIA + FCIA + ALCA + harness) across everything under .claude and the written Areas of the Chapter or Section you name, ending in a scorecard. The escalation target whenever an agent or command detects an unresolved conflict.
-argument-hint: [chapter or section for the FCIA pass]
+argument-hint: "[chapter or section for the FCIA pass]"
 user-invocable: true
 ---
 
@@ -31,9 +31,11 @@ structural change is still reported for explicit decision, never auto-applied
    file under `.claude/`, assigns each to a category, and runs the read-only Manual Ledger check
    (`python -X utf8 -B .claude/tools/manual_ledger_query.py validate`). Each lane is handed its file list, and
    the ALCA lane also gets the check output.
-1. Launch **five continuity-checker agents in parallel** (single message, five Agent
-   calls) — the lanes are independent and read-only. Each reports its findings with a severity, a file and line,
-   and the files it did not read:
+1. Launch the **continuity-checker instances of every lane in parallel** (single message, one Agent
+   call per instance); the lanes are independent and read-only. Each lane's file list (Step 0) is split
+   across as many instances as its files need, by disjoint file groups (no file belongs to two
+   instances); the run of 2026-12-12 over the whole folder used 58 instances. Every instance reports its
+   findings with a severity, a file and line, and the files it did not read:
    - **CCIA** (`.claude/guardrails/audit/guardrail-ccia.md`) — governance/structure
      integrity across skills, guardrails, and the canon manifest. The Continuity Checker runs
      the CCIA docs-page check (`.claude/docs/index.html` against `commands/` and `agents/`) in
@@ -60,7 +62,7 @@ structural change is still reported for explicit decision, never auto-applied
      and nothing is edited to make it pass. The passages are test material: the FCIA lane never
      reads them, no ledger is updated from them, and a folder with no passages ends this lane
      at once.
-   Each agent logs its own timestamped file to `.claude/story-memory/session-log/`
+   Each instance logs its own timestamped file to `.claude/story-memory/session-log/`
    (distinct files — no write conflict). This parallel launch is a binding
    requirement under `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` —
    the audits are never issued one at a time "for simplicity," and the calibration

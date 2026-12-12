@@ -57,14 +57,19 @@ routine navigation step, hence explicit-invocation-only.
    written at that `[CONFIRM SPEC]`, in the same write step. A Phase advance opens a new Chapter as surely as
    `/next-chapter` does, so the same obligation binds here (Part 38 Story Specification
    Law; `.claude/guardrails/ledger/guardrail-story-spec-law.md`).
-5. Run `/next-area` for the new Phase's opening Area, with `--first-of-phase`,
-   `--first-of-section` and `--first-of-chapter` (the writers' `is_first_area_of_*` parameters). Its Title Page carries two
+5. Run the writer that the incoming Chapter Spec's Build mode names. By default (Build mode `whole`,
+   the default for a new spec) run `/create-chapter` for the new Phase's opening Chapter, with
+   `--first-of-phase` and `--first-of-section` for `chapter_builder.py`. Run `/next-area` for the opening
+   Area, with `--first-of-phase`, `--first-of-section` and `--first-of-chapter` (the writers'
+   `is_first_area_of_*` parameters), only when the author asks for it or the Build mode is `by-area`
+   (`/next-area` refuses a Chapter built whole). On either route the Title Page carries two
    epigraph lines: the new Phase's epigraph, the `Epigraph:` line of that Phase in Part 30, and
    below it Section 1's own Epigraph, the Epigraph line in the header block of the new Phase's
    Section 1 Section Spec; this command reads each from its file and passes the text only (`unset`
-   meaning none for that line), as `/next-area` Step 5 sets (Part 38 Rule 10.3.1). The Area's size
-   target and pacing are carried from the Chapter Spec and are not asked again. The new Section 1's CDL-2
-   tracker does not exist yet: area-scorer creates it from its template at the first scored Area.
+   meaning none for that line), as `/create-chapter` Step 7 or `/next-area` Step 5 sets (Part 38 Rule
+   10.3.1). The size targets and pacing are carried from the Chapter Spec and are not asked again. The
+   new Section 1's CDL-2 tracker does not exist yet: area-scorer creates it from its template at the
+   first scored Chapter or Area.
 
 ## Failure/abort
 

@@ -1,5 +1,5 @@
 ---
-description: Advance to the next Section (one of Phase 1's 8 locked Sections) -- complete the closing Section's specs, build the new Section's spec chain (Section Spec, first Novel-Part Spec, first Chapter Spec), then write its opening Area including title-page handling.
+description: Advance to the next Section (one of Phase 1's 8 locked Sections) -- complete the closing Section's specs, build the new Section's spec chain (Section Spec, first Novel-Part Spec, first Chapter Spec), then write its opening Chapter whole with /create-chapter (or its opening Area with /next-area when the Build mode is by-area), including title-page handling.
 user-invocable: true
 ---
 
@@ -21,7 +21,7 @@ Area is planned until all three are confirmed. It also completes the specs of th
 
 - Read `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` — it governs this
   command's Plan Mode → Auto Mode shape, default agent model/effort, mandatory parallelism,
-  and milestone progress reporting, exactly as it governs the `/next-area` call this
+  and milestone progress reporting, exactly as it governs the `/create-chapter` or `/next-area` call this
   command delegates to.
 - Read `.claude/guardrails/ledger/guardrail-story-spec-law.md` and `spec-story-specification-law`
   (Part 38 Areas 9 to 11): the chain rule (Rule 9.1.1), the clarity mandate that governs all
@@ -44,7 +44,8 @@ not issued one after the other (see below).
 
 Once the finish confirmation is a yes, every Check #21 question and audit-chain FAIL is ruled
 and the Chapter Spec of step 5 is confirmed, **Auto Mode** begins: step 6 proceeds straight
-into `/next-area`, which runs its own full Plan Mode → Auto Mode cycle (Decision Consultation
+into the writer the Chapter Spec's Build mode names (`/create-chapter` for `whole`, `/next-area` for
+`by-area`), which runs its own full Plan Mode → Auto Mode cycle (Decision Consultation
 Gate through Gate 2 confirmation) independently and in full — this command neither shortens
 nor restates it. Auto Mode never waives a `[CONFIRM SPEC]`: each of the three is a hard pause,
 and only ONE confirm prompt is open at a time. Each prompt names the artifact and its
@@ -163,8 +164,9 @@ Per `guardrails/commands/guardrail-plan-then-auto-execution.md` (absolute bindin
    model the pass runs on (the author names it) and which three Areas of the closing Section
    it reads (its own call, apart from every other question stream). When the answers arrive,
    invoke **area-scorer** on that model through the model override of
-   `guardrails/commands/guardrail-plan-then-auto-execution.md`; this model applies to this one
-   pass only and does not carry to later calls; the pass does not wait for
+   `guardrails/commands/guardrail-plan-then-auto-execution.md`; the model the author names persists, as
+   that guardrail's Author override persistence sets out: every later area-scorer call in the session
+   carries it until the author changes or rescinds it; the pass does not wait for
    steps 1, 2, 2a or 2b. Report-only: its report is shown to the author, and it changes
    nothing and blocks nothing.
 3. **Section Spec** — run the `/section-spec` **build** flow for the new Section (Part 38
@@ -219,17 +221,27 @@ Per `guardrails/commands/guardrail-plan-then-auto-execution.md` (absolute bindin
    ledger), and `/section-spec` **complete** never sets it. The variance notes the builds append to a higher
    spec (Rule 9.4.5) are written in their own build's write step, top-down: the Section Spec
    first, then the Novel-Part Spec, then the lower spec itself. **On `[SKIP SPEC]` at any of
-   steps 3 to 5** the spec of that level is saved as `DRAFT`, the chain stops there, and none of
+   steps 3 to 5** the spec of that level is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` where the
+   skipped spec is a `revise` of an existing one, as its own command saves it, Part 38 Rule 3.5.2), the
+   chain stops there, and none of
    the outgoing specs is completed; `/next-section` is run again (Rule 9.1.1).
-6. Run `/next-area` for the new Section's opening Area, with
+6. **Proceed to the writer the Chapter Spec's Build mode names**, as `/next-chapter` step 4 does. By
+   default (Build mode `whole`, the default for a new spec) run `/create-chapter` for the new Section's
+   opening Chapter: one whole Chapter in one cycle, with its own Plan Mode, Gate 1 and Gate 2, as
+   documented there; this command neither shortens nor restates it. That Chapter file opens the Section,
+   so `/create-chapter` writes it with `--first-of-section` and, as `--section-epigraph-file`, the
+   Epigraph line of the new Section's own Section Spec (its Step 7 sets this out; Part 2 Rules 6.3.1b and
+   7.2.1a; Part 38 Rule 10.3.1; `unset` means none). When the spec's Build mode is `by-area`, run `/next-area`
+   instead, for the new Section's opening Area, with
    `--first-of-section` (the writer's `is_first_area_of_section`; Section title page and epigraph per Part 2 Rules 6.3.1b
    and 7.2.1a; the writers' `--section-epigraph-file` argument is the Epigraph line of the new
    Section's own Section Spec, Part 38 Rule 10.3.1, and `unset` means none; only a Phase's first
    Area also prints the Part 30 Phase epigraph, above Section 1's own line, which is not this
    command's case) and `--first-of-chapter` — a new Section's opening Area is
    simultaneously its first Chapter's opening Area. Once the Chapter Spec is confirmed, the only
-   questions left to Plan Mode are those of `/next-area` Step 0; the Area's size target and
-   pacing are carried from the Chapter Spec and are not asked again.
+   questions left to Plan Mode are those of the writer's own Step 0 (`/create-chapter` Step 0, or
+   `/next-area` Step 0); pacing, size targets and stretch are carried from the Chapter Spec and are not
+   asked again.
 
 ## Failure/abort
 
@@ -242,8 +254,9 @@ missing its variance annotations; the author answers "Not yet" to "Has this Sect
 finished?" (nothing written; run again later, and the question is asked again); a Check #21
 question from the Section-close review is still open; or the audit chain of step 2b reports a
 FAIL the author has not ruled on. Under `[SKIP SPEC]` at any of the three confirm gates the
-drafted spec is saved as `DRAFT`, the chain stops there, the new Section stays blocked for
-`/next-area` (Part 38 Rule 9.1.1), and the outgoing specs are left as they were; run `/next-section`
+drafted spec is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped `revise`, Part 38 Rule
+3.5.2), the chain stops there, the new Section stays blocked for
+`/create-chapter` and `/next-area` (Part 38 Rule 9.1.1), and the outgoing specs are left as they were; run `/next-section`
 again and it revises what was confirmed or saved rather than building it blind. If a lower
 build shows that a spec confirmed earlier in this run needs a substantial change (a conflict
 with the Section Spec found while building a Novel-Part Spec, for example), ask it as a

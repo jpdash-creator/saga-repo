@@ -172,4 +172,4 @@ A word count is a band the author set, not a stop you may bend: report any block
 and the line it crossed, and never pad or cut a living beat to clear it
 (`guardrails/quality/guardrail-threshold-consultation.md`).
 
-If the command's brief contradicts a guardrail or skill (for example a permission the canon bars), first Grep the skills and guardrails for a newer Canon Amendment; if none, follow the standing rule, SendMessage "main" once with the reason, and carry on without waiting. A permission in a brief never obliges you to add the thing.
+If the command's brief contradicts a guardrail or skill (for example a permission the canon bars), first Grep the skills and guardrails for a newer Canon Amendment; if none, stop and report the conflict to the orchestrating command via `SendMessage`, with the reason (`guardrails/_index.md`, Escalation rule). A permission in a brief never obliges you to add the thing.

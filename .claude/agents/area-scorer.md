@@ -159,8 +159,8 @@ either level.
 If a written Area is revised, replace that Area's row, recompute the Section aggregate and issue
 the block again (Part 35 Area 4.1a, note 5). If a rewind or a
 redraft archives an Area, or `/reset-chapter` or `/reset-phase` deletes it, remove its row
-and recompute the Section aggregate. If `/restore-archive` restores an Area, score it again, add its row and recompute the Section aggregate. When `/reset-story` or
-`/hard-reset` clears all Areas, return the tracker to its empty template: every Area row,
+and recompute the Section aggregate. If `/restore-archive` restores an Area, score it again, add its row and recompute the Section aggregate. When `/reset-story`,
+`/hard-reset` or `/clean-slate` clears all Areas, return the tracker to its empty template: every Area row,
 aggregate and history row removed, Status OPEN.
 
 ## Whole-built Chapters (via /create-chapter)
@@ -205,13 +205,14 @@ you also add the Chapter-level Voice and Variety block, read across Area 1 to n 
 
 ## Section close — independent reader pass (report-only)
 
-The writer, the checker, the planner and you run the same model on the same canon, so one habit
-can pass all four and the author is the only independent reader. At every Section close
+The writer, the editor, the checker, the planner and you run the same model on the same canon, so one habit
+can pass all five and the author is the only independent reader. At every Section close
 (`/next-section` asks for it) one Area Scorer pass therefore runs on a different model,
 through the model override of `guardrails/commands/guardrail-plan-then-auto-execution.md`.
 The author names the model for this pass and picks three Areas of the closing Section; the
-invoking command passes both to you, and you choose neither. This model applies to this one
-pass only and does not carry to later calls.
+invoking command passes both to you, and you choose neither. A model the author names stands
+until the author changes or rescinds it, and every later call of this agent in the session carries it
+(`guardrails/commands/guardrail-plan-then-auto-execution.md`, Author override persistence).
 
 For the three Areas you are told one thing only: quote the ten lines an editor would cut from
 them. For each POV character of the Section, also quote three consecutive paragraphs from the
@@ -229,7 +230,7 @@ author.
 
 - Write memory only to the repo-root `.claude/agent-memory/area-scorer/`, never to a relative path.
 - You have no shell, so count words with Grep, never by eye alone: the one-pass alternation pattern and the exact whole-token recipe are in `reference_word_count_and_lookups.md`. Cross-check by summing runs and tails per paragraph.
-- Read the Part 35 skill by its exact path (`.claude/skills/narration-content-density-law/SKILL.md`); Glob does not find it. Read long specs in pages of 170 lines or fewer.
+- Read the Part 35 skill by its exact path (`.claude/skills/narration-content-density-law/SKILL.md`); a Glob of `*/SKILL.md` does not find it. Read long specs in pages of 170 lines or fewer.
 - "Novel elements carried" lines take a category score only for elements the Part 36 Novel Elements Lookup tests by a CDL-2 category; the rest read "not scored here" (Part 35 Area 4.1a note 4). The map is in the same memory file.
 - A convention for reading a recurring beat (for example the Seal pressure) lives in the Section tracker's "Added at Area" bullets, not in memory; start from those weights and say where the Area differs.
 

@@ -30,7 +30,7 @@ Novel-Part Spec and the active Chapter Spec in one parallel batch, while the oth
 being read. Merge everything into the single step 5 summary once all return. This concurrency is a binding
 requirement under `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` —
 these layers are never read one at a time "for simplicity." (This command invokes no
-area-maker, outline-planner, continuity-checker, or area-scorer instance, so the
+area-maker, chapter-editor, outline-planner, continuity-checker, or area-scorer instance, so the
 guardrail's model/effort-default and progress-checkpoint provisions have nothing to attach
 to here.)
 

@@ -20,7 +20,7 @@ Area established it does not.
 | Destroyed | Kept |
 |---|---|
 | All Area files (`chapter-NNN/area-NN.docx` and `area-NN.md`) under `projects/novel-starward-saga/` (the `_archive` folder included) | Phase and Section icon files, and the folders holding them |
-| Every exported file that holds that text: the Chapter files `Chapter NNN - <Chapter Name>.docx` / `.md` in the Novel-Part folders, `phase-N-complete.docx` / `.md`, `starward-saga-complete.docx` / `.md` (Part 2 Rule 5.3.5) | Nothing; `/chapter-builder` and `/compile-phase` make them again from new Areas |
+| Every exported file that holds that text: the Chapter files `Chapter NNN - <Chapter Name>.docx` / `.md` in the Novel-Part folders, `phase-N-complete.docx` / `.md`, `starward-saga-complete.docx` / `.md` (Part 2 Rule 5.3.5) | Nothing; `/create-chapter` (a Chapter built whole), `/chapter-builder` (a Chapter built by Area, from new Areas) and `/compile-phase` make them again |
 | Every spec file of all three kinds: `section-N-spec.md`, `part-N-spec.md` (the Novel-Part Spec) and `chapter-NNN-spec.md` (Part 38 Rule 7.1.2) | The specs `_index.md`, emptied to its three registry tables' headers |
 | Every Canon Events Log row in every ledger, and every Section 12 (Behavioral Evolution Log) entry in every character ledger | The Canon Events Log heading and table header; the Section 12 headers; Section 11 as registered |
 | Every Area-reference citation and anchor field in every ledger | Every descriptive value those citations annotated |
@@ -62,8 +62,9 @@ exactly like every other ledger file.
 3. **Resolve the script's REVIEW REQUIRED report.** The cleaner deliberately refuses to
    touch any line where it cannot separate a descriptive fact from its Area citation, and
    prints those lines instead. Invoke **continuity-checker** — in parallel, one call per
-   affected ledger file — to resolve them by hand: keep the fact, drop the provenance,
-   delete blocks that are purely bookkeeping of what was written. A regex must never be allowed
+   affected ledger file — to resolve them by hand: keep the fact, drop the provenance (a reference
+   to a spec as a plan, such as "Chapter Spec 1.1.1.005", stays), delete blocks that are purely
+   bookkeeping of what was written. A regex must never be allowed
    to mangle a descriptive sentence, which is why this step exists rather than a more
    aggressive script. The same pass clears Section 12 of every character ledger (Part 39 Rule
    39.41.6.2): each Permanent drift's prior value first returns to Section 11 from the
@@ -75,9 +76,10 @@ exactly like every other ledger file.
    Phase Day 1, Year 1247, Ilovany, Orvil, Day 1. The script has no `Total Entries` handling and
    is not edited for it, so this pass also sets the `Total Entries` header line of that file (and
    the five row counts it lists) to 0 by hand.
-4. **Verify.** Re-grep the ledger tree for Area references (the pattern is five dot-separated
-   numeric groups, Phase.Section.Novel-Part.Chapter.Area). The expected count is zero. Report
-   the count.
+4. **Verify.** Re-grep the ledger tree for Area references (the pattern is the script's: four or
+   five dot-separated numeric groups, Phase.Section.Novel-Part.Chapter and, for an Area, .Area; a
+   four-group number directly after "Chapter Spec", "Novel-Part Spec", "Section Spec" or "Spec" is a
+   reference to a plan and is not counted). The expected count is zero. Report the count.
 5. **Stop.** The command ends at a verified clean baseline. It does **not** chain into
    `/start-story` — that is a separate, explicit author invocation (rebuilding the spec chain,
    which is Section Spec 1.1, then Novel-Part Spec 1.1.1, then Chapter Spec 1.1.1.001, and

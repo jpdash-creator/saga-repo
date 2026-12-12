@@ -18,4 +18,9 @@ conversation and are asked again in a new session, because the Chapter Spec reco
 Gate 2 as-built sync. Running `/next-area` again abandons the pending draft.
 If the two Area files are already written, finish the Step 6 and 7 lanes before stopping, or leave
 the Area to be repaired by `/force-ledger-audit` (`/status` lists it as `incomplete Gate 2`).
+A Chapter being built whole by `/create-chapter` is paused the same way. Its pending text is staged
+in `.claude/temp/` (an input, not a Chapter file), and nothing is written or updated for it until
+`[CONFIRM WRITE]`; a new session starts again at `/create-chapter`. If the Chapter file pair is
+already written, finish the three Gate 2 lanes (its Step 8) before stopping, or leave the Chapter to
+be repaired by `/force-ledger-audit` (`/status` lists it as `incomplete Gate 2 at P.S.N.CCC`).
 Do not perform a ledger update for anything not yet confirmed at Gate 2.

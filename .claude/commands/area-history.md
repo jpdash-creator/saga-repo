@@ -1,6 +1,6 @@
 ---
 description: List the last N written Areas with their references and one-line descriptions.
-argument-hint: <N>
+argument-hint: <N, default 5>
 user-invocable: true
 ---
 

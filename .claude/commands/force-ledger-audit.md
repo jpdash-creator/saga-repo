@@ -29,7 +29,7 @@ restored Areas back to `WRITTEN`). Nothing else in this pass touches a spec file
 | | Gate 2 mode | Standalone mode |
 |---|---|---|
 | When | At every Gate 2, as the Post-Write Ledger Update lane | Invoked on its own for a full reconciliation pass, and as the reconciliation pass of a destructive or rewind command or of `/restore-archive` |
-| Reads | Only the new Area, the entities it names, the Area window, the Current Position block and the Area's row of the calendar ledger, and the active Chapter Spec | Every `ledger-*` folder and every written Area (never `_archive`) |
+| Reads | Only the new Area, the entities it names, the Area window, the Current Position block and the Area's row of the calendar ledger, and the active Chapter Spec | Every `ledger-*` folder and every written Area or whole-built Chapter file (never `_archive`) |
 | Agents | One scoped **continuity-checker** instance | One **continuity-checker** per ledger folder, in parallel |
 | Steps | The Gate 2 mode steps below (create-file, state record, Section 10 row, Section 12, summary, calendar rows, spec sync) | Steps 1 to 5 below |
 | Confirmation | The author's `[CONFIRM WRITE]` at Gate 1 is the confirmation; what was changed is reported after the write | Preview and confirm before any write (Step 5) |
@@ -65,7 +65,8 @@ does not fan out; it runs in parallel with the audit and scorer lanes, as `/next
 Steps 1 to 5 are standalone mode; Gate 2 mode follows them.
 
 1. Invoke **continuity-checker** to read every `.claude/story-memory/ledger-*/` folder and
-   every written Area file under `projects/novel-starward-saga/` (never the `_archive` folder).
+   every written Area file and every Chapter file of a Chapter built whole under
+   `projects/novel-starward-saga/` (never the `_archive` folder).
 2. For each entity: verify Baseline (B) fields are unmodified and Living (L) fields reflect
    the latest accepted Area (`.claude/guardrails/ledger/guardrail-ledger-schema-law.md`). The
    `ledger-character-monster/` folder is one of the `ledger-*` folders read and verified here:
@@ -181,6 +182,25 @@ written Area has a spec row that is not `WRITTEN`, or ledger rows that are missi
 incomplete Gate 2 that `/status` lists as `incomplete Gate 2 at <ref>` (Part 38 Rule 6.2.1) —
 the standalone run performs the Rule 3.6.1 sync for that Area; the missing ledger rows are
 written by the ordinary reconciliation of Steps 1 to 3.
+
+**Whole-built Chapters.** A Chapter built whole by `/create-chapter` (Build mode `whole`; Area rows
+`WRITTEN(P.S.N.CCC)`) has no Area files: its text is the Chapter file pair (`Chapter NNN - <Name>.md` and
+`.docx` in the Novel-Part folder, never `_archive`), and the `.md` carries one hidden `<!-- AREA NN -->`
+marker at the start of each Area block of its Chapter Spec. For it, this command reads Chapter where it says
+Area (`guardrails/ledger/guardrail-ledger-update-law.md`, "A Chapter built whole is updated in one batch";
+`guardrails/audit/guardrail-audit-gate-law.md`, Whole-Chapter Gate 1, its Gate 2 step). Gate 2 mode is one
+batched update for the Chapter, and every entry cites the Chapter reference `P.S.N.CCC` only: no Area-level
+or scene-level code is written into a ledger, and the markers are bookkeeping, never citations. The calendar
+rows are one per date segment, written from the date lines of the Chapter `.md` with the rollups and the
+Current Position block, and the standalone rebuild of Step 3 reads them the same way. The spec sync sets
+every Area row of the Chapter Spec to `WRITTEN(P.S.N.CCC)` and flips the Signatures-fired rows per Area
+block, using the markers. As the reconciliation pass of `/rewind-to`, `/reset-chapter`, `/reset-phase` or
+`/redraft-chapter`, the instance treats every row that cites an archived or deleted Chapter reference as
+non-canonical, rolls the Area rows of that Chapter Spec back from `WRITTEN(P.S.N.CCC)` to `PLANNED` with a
+variance note, and removes the Chapter's calendar rows; as the reconciliation pass of `/restore-archive` it
+does the reverse. A Chapter file on disk whose Chapter Spec rows are not `WRITTEN(P.S.N.CCC)`, or that no
+Section 10 row or calendar row cites, is the `incomplete Gate 2 at P.S.N.CCC` that `/status` lists, and the
+standalone run performs the Rule 3.6.1 sync for it.
 
 ## Failure/abort
 

@@ -502,11 +502,13 @@ and the write is made at that `[CONFIRM SPEC]`, bottom-up with the outgoing Chap
 Section Spec when a Section ends), in one write step. A `[SKIP SPEC]` anywhere in the chain writes no
 completion.
 
-**At the end of Phase 1** no boundary command completes Section 8's last Novel-Part Spec: `/next-phase`
-does not (Part 38 Rule 9.1.4). The author runs `/part-spec complete` for it, which takes the last Chapter's
+**At the end of Phase 1** `/next-phase` is the boundary command that completes Section 8's last Novel-Part
+Spec (Part 38 Rules 9.1.4 and 9.7.3): it runs the Section-close reviews and asks the completion of the last
+Chapter, the last Novel-Part and Section 8 once each, in that order. The author may instead run
+`/part-spec complete` for it, which takes the last Chapter's
 completion questions first and writes that Chapter's pieces in the same bottom-up step, and then
-`/section-spec complete` for Section 8, so the author still runs two commands; each writes at once,
-and the `/next-phase` note says so.
+`/section-spec complete` for Section 8, so the author then runs two commands; each writes at once,
+and `/next-phase` does not ask again for a completion already made.
 
 ## Failure/abort
 

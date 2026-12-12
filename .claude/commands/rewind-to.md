@@ -47,13 +47,14 @@ Corresponds to canon command `[REWIND TO: ref]` (C-16).
    surviving record (`WRITTEN` → `PLANNED`, each with a variance note recording the rewind);
    blocks at or before the reference keep their statuses, and the pacing and size target the
    spec records stay (a Chapter's status is re-derived from its blocks; Part 38 Rules 2.4.9 and
-   7.2.1). The `COMPLETED` rollback (Part 38 Rule 9.8.1), the variance note, the built-against stamps and the Coverage-cell refresh are stated once, in `/force-ledger-audit` under "Gate 2 and destructive-command invocations" (Part 38 Rules 1.2.2, 10.1.2 and 11.1.2); this command adds only its scope: a Chapter Spec none of whose blocks roll back keeps its status, a rewind to a Chapter or Section reference needs no special case, and a spec that ends at or before the target keeps its status.. Invoke
-   **area-scorer** to remove the scores of the archived Areas from the CDL-2 tracker (per-Area
-   rows) and recompute the Section running aggregate. Ledger rows and entity files whose first
+   7.2.1). The `COMPLETED` rollback (Part 38 Rule 9.8.1), the variance note, the built-against stamps and the Coverage-cell refresh are stated once, in `/force-ledger-audit` under "Gate 2 and destructive-command invocations" (Part 38 Rules 1.2.2, 10.1.2 and 11.1.2); this command adds only its scope: a Chapter Spec none of whose blocks roll back keeps its status, a rewind to a Chapter or Section reference needs no special case, and a spec that ends at or before the target keeps its status. Ledger rows and entity files whose first
    appearance is in archived Areas are listed in the reconciliation preview for removal or an
    `archived` note in their Status field, the form being the author's to choose at the preview;
    none is removed without the author's confirmation. A spec reference stamp that cites an
    archived Area reverts to its unstamped form (Part 38 Rule 7.2.1).
+4. Invoke **area-scorer** (launched together with Step 3, since the two write disjoint files) to
+   remove the scores of the archived Areas from the CDL-2 tracker (per-Area rows) and recompute the
+   Section running aggregate.
 
 ## Whole-built Chapters
 
@@ -78,4 +79,4 @@ A rewind can stop after Step 2 and before Step 3 is done: the author declines th
 reconciliation preview, the audit stops at `NEW ENTITY TYPE`, or the run is interrupted. The
 Areas are then archived while the ledgers, spec blocks and scores still show them. This state
 is named *moved, not reconciled*. Re-run `/rewind-to` with the same target reference: Step 2 is
-skipped for files already moved, and Step 3 runs again.
+skipped for files already moved, and Step 3 runs again, with Step 4 launched alongside it as before.

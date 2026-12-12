@@ -19,6 +19,10 @@ written again, from the Chapter Spec's plan, as a fresh Area.
   Spec are `CONFIRMED` or `COMPLETED`. Step 1 is a `/chapter-spec` revise flow, which refuses
   to run under a parent spec that is `DRAFT`, `AMENDED-PENDING-RECONFIRM` or `RETIRED`
   (Part 38 Rule 9.1.1).
+- **Refuse a whole-built Chapter.** If the Area's Chapter was built whole (its Chapter Spec's `Build mode`
+  is `whole` and its Area rows read `WRITTEN(P.S.N.CCC)`, with no `area-NN` files), stop before Step 1 and
+  say: "Chapter P.S.N.CCC was built whole by /create-chapter and has no Area files; use /redraft-chapter to
+  write it afresh or /revise-chapter to change it." Nothing is moved and nothing is written.
 
 ## Plan Mode → Auto Mode
 

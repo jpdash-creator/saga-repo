@@ -47,6 +47,18 @@ Phase's Area files (all its Sections/Novel-Parts/Chapters, `chapter-NNN/area-NN.
    (`.claude/story-memory/cdl2-density-tracking/`). Pass it the references of the deleted
    Areas: their per-Area rows are removed and each Section's running aggregate is recomputed.
 
+## Whole-built Chapters
+
+A Chapter built whole by `/create-chapter` (Build mode `whole`; Area rows `WRITTEN(P.S.N.CCC)`) has no Area
+files. Its Chapter file pair (`Chapter NNN - <Name>.md` and `.docx` in the Novel-Part folder) is one of
+the Phase's exported files, so Step 2 deletes it, with the archived copies of that pair under
+`projects/novel-starward-saga/_archive/`; the listing and the confirming question count each such
+Chapter as a file pair, for example "Reset Phase 1, 63 Areas, 3 Chapter file pairs, 9 archived pairs".
+Step 3 reconciles every row citing a Chapter reference `P.S.N.CCC` of the Phase, and the Area rows of
+each such Chapter Spec roll back from `WRITTEN(P.S.N.CCC)` to `PLANNED` (variance note recording the
+reset; pacing, size targets, Scene Map and stretch stay). Step 4 removes each such Chapter's single
+CDL-2 block in place of per-Area rows. The Chapter is afterwards written again by `/create-chapter`.
+
 ## Failure/abort
 
 Do not run without the confirming answer that names the Phase in scope; Cancel, or any

@@ -1,5 +1,5 @@
 ---
-description: Move the Area files of one archive folder back to their original places, then reconcile the ledgers, set the spec Area blocks back to WRITTEN and score the restored Areas again. Human-invocation only.
+description: Move the Area files (or the Chapter file pair of a whole-built Chapter) of one archive folder back to their original places, then reconcile the ledgers, set the spec Area blocks back to WRITTEN and score the restored Areas again. Human-invocation only.
 argument-hint: <date-time of the archive folder, YYYY-MM-DD_HHMM>
 user-invocable: true
 disable-model-invocation: true
@@ -7,11 +7,13 @@ disable-model-invocation: true
 
 # `/restore-archive`
 
-The way back from `/rewind-to`, `/redraft-area` and `/redraft-chapter`, which move Area files to
+The way back from `/rewind-to`, `/redraft-area`, `/redraft-chapter` and `/revise-chapter`, which move
+Area files (or the Chapter file pair of a Chapter built whole) to
 `projects/novel-starward-saga/_archive/<date-time>/` and never delete them (Part 2 Rule 5.3.2a in
 `narration-novel-book-structure-law` Area 5). The command has no command code. It takes one
 archive folder, named by its `<date-time>` (`YYYY-MM-DD_HHMM`), puts that folder's file pairs
-(`area-NN.docx` and `area-NN.md`) back at the paths they came from and makes the Areas canon
+(`area-NN.docx` and `area-NN.md`, or `Chapter NNN - <Name>.docx` and `.md`; see Whole-built Chapters
+below) back at the paths they came from and makes the Areas (or the Chapter) canon
 again. It lists paths under `_archive/` and never opens a file's text.
 
 ## Sequence
@@ -63,6 +65,22 @@ again. It lists paths under `_archive/` and never opens a file's text.
    Each gets its per-Area row in the CDL-2 tracker
    (`.claude/story-memory/cdl2-density-tracking/`), and the Section running aggregate is
    recomputed.
+
+## Whole-built Chapters
+
+A Chapter built whole by `/create-chapter` (Build mode `whole`; Area rows `WRITTEN(P.S.N.CCC)`) has no
+Area files, so an archive folder made by `/rewind-to`, `/redraft-chapter` or `/revise-chapter` may hold
+its Chapter file pair instead: `Chapter NNN - <Name>.md`, whose hidden `<!-- AREA NN -->` markers are
+bookkeeping, and `Chapter NNN - <Name>.docx`, which has none. The pair is restored like an Area pair.
+Step 1 lists it with its destination in the Novel-Part folder and stops, with nothing moved, if that
+destination already holds a file; the confirming answer names the file pair, for example "Restore
+Chapter 2, 1 file pair, from archive 2026-10-01_1435". Step 2 moves it back without overwriting and sets
+its modified time to now. In Step 3 the reconciliation treats every row citing the Chapter reference
+`P.S.N.CCC` as canon again (one batch, citing the Chapter reference only), sets the Area rows of the
+Chapter Spec back to `WRITTEN(P.S.N.CCC)` with a variance note recording the restore, and rebuilds the
+Chapter's calendar rows, one per date segment, from the date lines of the restored `.md`, each checked
+by the dating check of Part 41 Area 6; the markers are never written into a ledger. Step 4 scores the
+Chapter again as one CDL-2 block, not as per-Area rows.
 
 ## Failure/abort
 
