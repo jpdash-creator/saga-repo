@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Continental Region (contained within Nine Suns Continent)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -19,9 +19,9 @@
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** nine-suns-continent.md (the Southern March is one of five internal regions of the Nine Suns Continent)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The broad southern plain and river basin of the Nine Suns Continent, descending to the Southern Sea. Holds kingdoms by the dozen. Contains the mouth of the Lyraen River (delta at Saltmere). Border kingdoms sit between the continent's agricultural heartland and the water. Raw material abundance and river infrastructure support manufacturing at scale.
 **Cultural Association (Part 25):** Technology-dominant sub-culture predominates; water-affinity cultivation is present and distinctive along the Lyraen basin; the region is bounded by the agricultural heartland of the continent and by open water
 
@@ -36,6 +36,7 @@
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 45% — below continental average; technology-dominant character predominates
 **Technology Synergy % (TS%) (Part 31 Area 21):** 65% — above continental average; raw material abundance and river infrastructure drive manufacturing scale
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as regional civilizational balance shifts]*
 
@@ -70,3 +71,9 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 [Lore subsections to be populated as prose evidence accumulates]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

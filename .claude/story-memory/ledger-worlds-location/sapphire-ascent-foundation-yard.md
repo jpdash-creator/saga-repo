@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31, 39 (Area 41.4 — location-form Collective Behavior Code)
 **Location Tier (Part 13):** Sub-World — Sub-Location (the floor yard of Sapphire Ascent Academy, within Azorion); the Part 13 class is not set
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.1
 **Subsequent Area Appearances:** none
 
@@ -19,8 +19,10 @@
 **Sacred Ground Status (Part 13 Area 9):** Not established
 **Special Zone Status (Part 13 Area 2.5):** None established
 **Historical Depth (Part 13):** Not established
-**Immediate Parent (file name):** `azorion.md` — the Academy stands in Azorion (`azure-sky-kingdom.md` §5.5; `azorion.md` §5.5)
-**Containing Complex / City / World:** Sapphire Ascent Academy (`azure-sky-kingdom.md` §5.5; `azorion.md` §5.5) → Azorion (`azorion.md`) → Sapphire Basin (`sapphire-basin.md`) → Azure Sky Kingdom (`azure-sky-kingdom.md`) → Saha (`saha.md`) → Sol Star System (`sol-star-system.md`)
+**Immediate Parent (file name):** `azorion.md` — the Academy stands in Azorion (`ledger-worlds-location/azure-sky-kingdom.md` §5.5; `azorion.md` §5.5)
+**Containing Complex / City / World:** Sapphire Ascent Academy (`ledger-worlds-location/azure-sky-kingdom.md` §5.5; `azorion.md` §5.5) → Azorion (`azorion.md`) → Sapphire Basin (`sapphire-basin.md`) → Azure Sky Kingdom (`ledger-worlds-location/azure-sky-kingdom.md`) → Saha (`saha.md`) → Sol Star System (`sol-star-system.md`)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** **Three rings** lie in a row on the packed earth, each a circle of white sand poured into a groove. **The rack** stands along the far wall, with sixty wooden swords on their pegs and a shelf at its foot that holds the *Brightwater Wash* in its clear bottle beside a stack of cloths. **The benches:** five benches seat a year's intake, and the youngest sit on the near bench; the intake stands in three ranks before the rack. **A rail** runs beside the rings, where the older pupils stand, with a gap in it through which one steps onto the sand. **The groove** is the mark that ends an exchange if a foot crosses it, and a pupil in grey rakes the sand smooth between bouts. There is a gate in the yard's wall and a gable at the north end with banners on it. The yard smells of oiled wood and raked earth, and of leather and trodden earth, and a dropped wooden sword beyond the rack is heard all the way round it. The youngest children take the *First Grip* on their first morning at the practice rack. The rings are shut to the youngest, and the older pupils fill them with noise. **Not established:** the yard's overall size, its other walls, whether more than the three rings stand in it, and its place within the Academy and the city.
 **Cultural Association (Part 25):** The Academy under the Nine Halls (`ledger-people-society-faction/nine-halls.md`). The floor's customs are the pointer block below.
 
@@ -66,7 +68,7 @@
 
 ### 5.1 — Function and Jurisdiction
 
-The foundation yard is the floor yard of Sapphire Ascent Academy, the primary foundation school of the Nine Halls' three academies (`azure-sky-kingdom.md` §5.5): the place where the Academy's floor practice is done. Its head is the Academy's Headmaster, Grandmaster Yun Ashvale. The customs of the floor are the pointer block below; the rest of its identity is open.
+The foundation yard is the floor yard of Sapphire Ascent Academy, the primary foundation school of the Nine Halls' three academies (`ledger-worlds-location/azure-sky-kingdom.md` §5.5): the place where the Academy's floor practice is done. Its head is the Academy's Headmaster, Grandmaster Yun Ashvale. The customs of the floor are the pointer block below; the rest of its identity is open.
 
 ### 5.2 — Open items — flag, do not invent
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Ocean (contained within Saha; bounds Nine Suns Continent eastern face)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -14,10 +14,14 @@
 **Common Name / Aliases:** Eastern Ocean; The Greater Eastern
 **Location Tier (Part 13):** Sub-World — continental ocean; bounds the Nine Suns Continent on its eastern face
 **Cosmological Area (Part 13):** Oceanic feature of Saha; adjacent to Nine Suns Continent (cross-ref: nine-suns-continent.md)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** Maritime — wind-affinity cultivation kingdoms use this ocean face for maritime training and trade; open ocean
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** saha.md (the ocean is contained within Saha and bounds the Nine Suns Continent's eastern face, Location Tier line above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The ocean that fronts the long eastern coast of the Nine Suns Continent. Wind-affinity cultivation kingdoms keep their maritime approaches clear for training and trade. Gale Kingdom's Long Coast faces this ocean. Extent and depth not yet established in prose beyond named existence and eastern boundary role.
 **Cultural Association (Part 25):** Maritime; wind-affinity cultivation kingdoms use this ocean for training and commerce; Long Coast maritime culture faces east onto this body of water
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Wind (dominant near the Long Coast and Eastern Windward approaches)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established — oceanic zone; to be defined in prose
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet established — to be defined in prose
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as activity on this ocean shifts]*
 
@@ -63,3 +69,9 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 [Lore subsections to be populated as prose evidence accumulates]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

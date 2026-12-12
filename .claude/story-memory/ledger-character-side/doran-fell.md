@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 28 (Area 20 — Entity Naming Law), 21, 22, 23, 26, 27, **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -17,9 +17,9 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology); specifically Sword Court civil-administrative staff
 **Physical Description:** Not yet established — to be defined in prose
-**Voice Register (per Part 29):** A clerk of record who gives every person alive the complete address form of the court's own system, in both directions of a hierarchy that is built to grade formality by rank gap; whose anger adds not one courtesy to a form already complete and instead stops eliding them, performing each separately and at full length until the form itself becomes the accusation; and who, when the answer is no, keeps the whole ceremony intact and empties only the words inside it. (author-set) Schema: **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.** He is **Tier A**, and §4.3.3 entitles a Tier A side character to a voice *"as distinct and governed as any hero or villain voice"* — this field is written to that depth and takes no economy of scope. **Part 29 Area 16 is the governing Area for this character**, not Area 4, and it is worked out in its own block below.
+**Voice Register (per Part 29) (B/L):** A clerk of record who gives every person alive the complete address form of the court's own system, in both directions of a hierarchy that is built to grade formality by rank gap; whose anger adds not one courtesy to a form already complete and instead stops eliding them, performing each separately and at full length until the form itself becomes the accusation; and who, when the answer is no, keeps the whole ceremony intact and empties only the words inside it. (author-set) Schema: **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.** He is **Tier A**, and §4.3.3 entitles a Tier A side character to a voice *"as distinct and governed as any hero or villain voice"* — this field is written to that depth and takes no economy of scope. **Part 29 Area 16 is the governing Area for this character**, not Area 4, and it is worked out in its own block below.
 
-**The eight identity-content determinants of §4.2 land on him as follows.** **Cultivation realm and technology tier are UNSET and stay unset.** §2 carries every field open — Cultivation Realm, CC-Class, Technology Tier, Soul Talent, Affinity Type, Combat Level Advantage, CA, TA, CS% and TS% all read *not yet established* — and §11's own Realm discipline line holds him realm-unclassified under Rule 39.2.3.2. **This field assigns nothing, implies nothing, and bounds nothing.** The consequence for the register is exact and is stated so that no drafting agent reaches past it: **Area 5.2's realm-graded speech gradations do not apply to him at all**, because there is no tier to grade from, and no confidence, patience, scope of reference or assertion-weight may be derived from a realm he does not have. What the dual-track culture does reach his lexicon through is conduct rather than tier: `B39-L24-TECH-99` registers instruments of record learned exactly, used only as far as the form requires, and nothing adopted until he has been shown it twice, so the technology side arrives as **documentary apparatus and never as fluency, enthusiasm or capability.** No tier may be read out of that line and none is implied by it. **Cultural origin (CPT)** is Azure Sky Kingdom, Nine Suns Continent, dual-track integrated, specifically Sword Court civil-administrative staff (§1). **No Part 25 court speech norm is established for the Azure Sky Kingdom anywhere in the ledger**, and §11.5 records by search that **no Collective Behavior Code block yet exists on the kingdom, palace or Sword Court ledgers** — so every band assignment in the Area 6 table below is derived from Area 6's own definitions applied to established structural facts, and is flagged. Three structural facts do exist and do reach the register: the court's working code **permits an abbreviated form for small petitions and expects it when the hall is full** (`B39-L19-SEAM-99`, the registered institutional deviation); the courts open on their respective sides every working morning (azorion.md); and the Sword Court hears cultivation petitions, military audience and academy matters (azure-sky-kingdom.md), which is why Area 16's CAT-7 vocabulary can arrive on his floor in another person's mouth. **Ideology** is unestablished (§4) and none is set here. What reaches the sentence is the one operative conduct belief he carries, `B39-L06-RULE-99` — *custom is harder law than statute: the forms owed a petitioner are less negotiable than the statutes governing what the petitioner may be given* — and, far more consequentially for the page, its companion `B39-L08-GAP-99`: **he states no ethic at all; the whole of it is legible in how long he takes and on whom.** That is a hard prosodic constraint and the strongest single guard in his file: **no sentence of his articulates his principle**, and element 4's epigram fence rests on it. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2; §5 unestablished). What reaches his sentences is `B39-L03-ONSET-99` (**feeling reaches him after the item is finished, never during it**, so an utterance made while a matter is live carries no affective content whatever), `B39-L03-LATENCY-99` (wide latency at the table, narrow on the floor among the waiting, so the gap between feeling and showing shortens exactly where his office says it should not), `B39-L03-CHANNEL-99` (feeling goes into the hands and the pace and nowhere else) and the absolute at `B39-L03-UNFAKE-99` — **he can render the full form to anyone alive and cannot counterfeit the respect behind it; the form arrives complete and empty, and the people who have watched him a long time can tell the difference.** **Social position** is a clerk of record on the sword side, serving directly under King Varys (§7): procedurally central, socially minor, and priced for it (`B39-L36-COST-99`, author-locked). `B39-L26-IMAGE-99` registers that **he sizes himself as a clerk and is not being modest**, and the register consequence is countable — **he makes no claim of standing in any sentence and never invokes his office as authority.** What he invokes is the form. **Relationship context** modulates almost nothing, and the non-modulation IS the registration: `B39-L19-RANKMOD-99` (unchanged before superiors), `B39-L26-PATIENCE-99` (patience entirely unmodulated by the other party's weight), `B39-L13-DOWN-99` (register unchanged by a degree wherever any junior is present), and `L14-DELTA-01` at 11.4a (**no delta** between his King and a stranger on the floor). **Exactly one degree of relaxation is registered anywhere** — `B39-L13-MASK-99`, in the lower town, and *the degree is the only privacy he has.* **Emotional state** is element 2, and it is the most striking thing in the register: **anger adds nothing and slows everything**, so that the rebuke is invisible in a transcript and unmistakable in the room. **Information state** is a holder: `B39-L09-CONCEAL-99` keeps his own history on that floor, the private account, and his opinion of any ruling whatever; `B39-L09-MECH-99` conceals **by completing the form and adding nothing**, the omission living in what the form has no place for; and `B39-L09-CAPACITY-99` registers that **he cannot lie outright — he goes wooden, and the forms keep running while the man behind them stops.**
+**The eight identity-content determinants of §4.2 land on him as follows.** **Cultivation realm and technology tier are UNSET and stay unset.** §2 carries every field open — Cultivation Realm, CC-Class, Technology Tier, Soul Talent, Affinity Type, Combat Level Advantage, CA, TA, CS% and TS% all read *not yet established* — and §11's own Realm discipline line holds him realm-unclassified under Rule 39.2.3.2. **This field assigns nothing, implies nothing, and bounds nothing.** The consequence for the register is exact and is stated so that no drafting agent reaches past it: **Area 5.2's realm-graded speech gradations do not apply to him at all**, because there is no tier to grade from, and no confidence, patience, scope of reference or assertion-weight may be derived from a realm he does not have. What the dual-track culture does reach his lexicon through is conduct rather than tier: `B39-L24-TECH-99` registers instruments of record learned exactly, used only as far as the form requires, and nothing adopted until he has been shown it twice, so the technology side arrives as **documentary apparatus and never as fluency, enthusiasm or capability.** No tier may be read out of that line and none is implied by it. **Cultural origin (CPT)** is Azure Sky Kingdom, Nine Suns Continent, dual-track integrated, specifically Sword Court civil-administrative staff (§1). **No Part 25 court speech norm is established for the Azure Sky Kingdom anywhere in the ledger**, and §11.5 records that **the kingdom's Collective Behavior Code is Registered and the palace block was registered 2026-10-06, and that neither assigns an Area 6 formality band to any room** — so every band assignment in the Area 6 table below is derived from Area 6's own definitions applied to established structural facts, and is flagged. Three structural facts do exist and do reach the register: the court's working code **permits an abbreviated form for small petitions and expects it when the hall is full** (`B39-L19-SEAM-99`, the registered institutional deviation); the courts open on their respective sides every working morning (azorion.md); and the Sword Court hears cultivation petitions, military audience and academy matters (azure-sky-kingdom.md), which is why Area 16's CAT-7 vocabulary can arrive on his floor in another person's mouth. **Ideology** is unestablished (§4) and none is set here. What reaches the sentence is the one operative conduct belief he carries, `B39-L06-RULE-99` — *custom is harder law than statute: the forms owed a petitioner are less negotiable than the statutes governing what the petitioner may be given* — and, far more consequentially for the page, its companion `B39-L08-GAP-99`: **he states no ethic at all; the whole of it is legible in how long he takes and on whom.** That is a hard prosodic constraint and the strongest single guard in his file: **no sentence of his articulates his principle**, and element 4's epigram fence rests on it. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2; §5 unestablished). What reaches his sentences is `B39-L03-ONSET-99` (**feeling reaches him after the item is finished, never during it**, so an utterance made while a matter is live carries no affective content whatever), `B39-L03-LATENCY-99` (wide latency at the table, narrow on the floor among the waiting, so the gap between feeling and showing shortens exactly where his office says it should not), `B39-L03-CHANNEL-99` (feeling goes into the hands and the pace and nowhere else) and the absolute at `B39-L03-UNFAKE-99` — **he can render the full form to anyone alive and cannot counterfeit the respect behind it; the form arrives complete and empty, and the people who have watched him a long time can tell the difference.** **Social position** is a clerk of record on the sword side, serving directly under King Varys (§7): procedurally central, socially minor, and priced for it (`B39-L36-COST-99`, author-locked). `B39-L26-IMAGE-99` registers that **he sizes himself as a clerk and is not being modest**, and the register consequence is countable — **he makes no claim of standing in any sentence and never invokes his office as authority.** What he invokes is the form. **Relationship context** modulates almost nothing, and the non-modulation IS the registration: `B39-L19-RANKMOD-99` (unchanged before superiors), `B39-L26-PATIENCE-99` (patience entirely unmodulated by the other party's weight), `B39-L13-DOWN-99` (register unchanged by a degree wherever any junior is present), and `L14-DELTA-01` at 11.4a (**no delta** between his King and a stranger on the floor). **Exactly one degree of relaxation is registered anywhere** — `B39-L13-MASK-99`, in the lower town, and *the degree is the only privacy he has.* **Emotional state** is element 2, and it is the most striking thing in the register: **anger adds nothing and slows everything**, so that the rebuke is invisible in a transcript and unmistakable in the room. **Information state** is a holder: `B39-L09-CONCEAL-99` keeps his own history on that floor, the private account, and his opinion of any ruling whatever; `B39-L09-MECH-99` conceals **by completing the form and adding nothing**, the omission living in what the form has no place for; and `B39-L09-CAPACITY-99` registers that **he cannot lie outright — he goes wooden, and the forms keep running while the man behind them stops.**
 
 **The register that results is one complete address form given in both directions of a hierarchy built to grade formality by rank gap; sentences that finish every clause they open and qualify nothing anywhere; and a ceremony that does not close when the news lands.**
 
@@ -50,7 +50,7 @@
 > **⚠️⚠️ THE HARD CONSTRAINT: HIS ADDRESS TERMS, IN EITHER DIRECTION, ARE THOSE OF HIS §7 RELATIONAL ADDRESS STANDARDS BLOCK (PART 29 AREA 16), AND A TERM THAT BLOCK LEAVES `[AUTHOR-PENDING]` IS NOT ESTABLISHED.** **What he calls King Varys, what he calls a petitioner, what a Great Officer is called and what the court calls him are each read from that block.** Rules P29-13.5, P29-13.7.2 and P29-13.3.3 all make the specific words Negotiable Canon under Part 28's Establishment Threshold, fixed at first use in prose and immutable from that moment. **This field coins nothing. A drafting agent needing a term that block leaves `[AUTHOR-PENDING]` must stop and say so.**
 
 > ### AREA 6 — THE FIVE FORMALITY REGISTERS, ASSIGNED. `[DERIVED]` `[FLAGGED FOR AUTHOR CONFIRMATION]`
-> **The honest basis, stated first.** **No Part 25 court speech norm is established for the Azure Sky Kingdom anywhere in the ledger, and §11.5 records by search that no Collective Behavior Code block exists on the kingdom, palace or Sword Court ledgers.** The *Native band* column is therefore derived from **Area 6 §6.2's own definitions applied to the established structural facts about each room**, and from nothing else. **If the author ever fixes the kingdom's court norms or authors those code blocks, this column is the first thing to re-check**, and §11.5's own re-check instruction covers the conduct side of the same gap.
+> **The honest basis, stated first.** **No Part 25 court speech norm is established for the Azure Sky Kingdom anywhere in the ledger, and §11.5 records that the kingdom's Collective Behavior Code is Registered and the palace block was registered 2026-10-06, and that neither assigns an Area 6 formality band to any room.** The *Native band* column is therefore derived from **Area 6 §6.2's own definitions applied to the established structural facts about each room**, and from nothing else. **If the author ever fixes the kingdom's court norms or amends those code blocks, this column is the first thing to re-check**, and §11.5 carries the conduct side.
 >
 > | Room / interlocutor | Native band of that room | His band | Overshoot |
 > |---|---|---|---|
@@ -175,10 +175,12 @@
 **Registration notes (Part 29 Area 4 compliance).**
 
 - **Rule 29.4.4.4 — Friction Floor source, and one finding worth stating.** §4.4 routes the per-character friction material to **Part 39 Layers L10 and L29**, and his are substantial: `B39-L10-INTERRUPT-99`, `B39-L10-SILENCE-99`, `B39-L10-FILLER-99`, `B39-L10-TURN-99`, `B39-L29-WAIT-99` `[SIGNATURE]`, `B39-L29-SILENCE-99`, `B39-L29-TOLER-99`, `B39-L29-WATCH-99`. **The finding: `B39-L10-INTERRUPT-99`'s resumption at the exact word he was cut off from is an authentic-imperfection beat enacted INSIDE the speech** — a visible repair, plain and slightly odd, occurring in the line rather than around it, which is precisely the class §4.4 asks for and it costs him none of element 4(a)'s completeness. **`B39-L09-CAPACITY-99` supplies a second** — *he goes wooden and the forms keep running while the man behind them stops* — which is a genuine in-speech failure with a real situational source. **This exempts no scene**, the floor being per-scene, and **it licenses no inserted stumble**: a disfluency with no source in his mouth is both a completeness breach and the Check #19 qualitative finding the law names.
-- **⚠️ Rules 29.2.1.1b and 29.2.1.1c — untouched, binding, and specifically at risk in a register like this one.** The **em-dash is categorically prohibited in the prose body** and **contractions are categorically prohibited across every register including Ceremonial**, and neither prohibition admits any exception from this field. *[Canon Amendment 2026-10-08: contractions are now lawful in this character's dialogue (Part 29 Rule 29.2.1.1c as amended) and stay barred in narration; the em-dash prohibition is unchanged, so a later agent's example line obeys the em-dash ban and may use contractions; the traits registered here, his ceremonial forms included, are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* **The specific danger is named because a ceremonial register is exactly where a drafting agent reaches for archaism-as-decoration: P29-7 prohibits register collapse AND colloquialism categorically**, and the two failures are the same failure at opposite ends. **An invented antique flourish is not a Part 29 register; it is a Part 28 canon violation and an Area 16 error at once**, **and a modern colloquial slip inside his forms is register collapse under P29-7.** Element 4(a)'s completeness value and element 4(b)'s zero-qualifier count are both satisfiable in ordinary complete grammar with no antique vocabulary whatever. **Sample lines of speech are allowed in this field, and the traits registered above define the speech and the voice**. A sample line that uses an address form takes it from his §7 block, in which a term left `[AUTHOR-PENDING]` is not established, so such a line never supplies a term the block does not (Area 16 block, hard constraint).
+- **⚠️ Rules 29.2.1.1b and 29.2.1.1c — untouched, binding, and specifically at risk in a register like this one.** The **em-dash is categorically prohibited in the prose body** and **contractions are categorically prohibited across every register including Ceremonial**, and neither prohibition admits any exception from this field. **The specific danger is named because a ceremonial register is exactly where a drafting agent reaches for archaism-as-decoration: P29-7 prohibits register collapse AND colloquialism categorically**, and the two failures are the same failure at opposite ends. **An invented antique flourish is not a Part 29 register; it is a Part 28 canon violation and an Area 16 error at once**, **and a modern colloquial slip inside his forms is register collapse under P29-7.** Element 4(a)'s completeness value and element 4(b)'s zero-qualifier count are both satisfiable in ordinary complete grammar with no antique vocabulary whatever. **Sample lines of speech are allowed in this field, and the traits registered above define the speech and the voice**. A sample line that uses an address form takes it from his §7 block, in which a term left `[AUTHOR-PENDING]` is not established, so such a line never supplies a term the block does not (Area 16 block, hard constraint).
 - **Rule 39.2.3.1 and the §4.4 boundary paragraph — the Part 29 side only.** Every dimension code above is **cited as an anchor** and its conduct text is untouched; the register stands at **36/36 Layers, 291/291 dimensions, 12 Signatures and 2 immutables**. Turn-taking, use of silence, listening conduct, interruption tolerance, refusal form, apology form, praise and criticism delivery, **naming habit**, oath and expletive style, and what he does when he has nothing to say are **Layer L10** and are cited above as conduct rather than re-registered in prosodic language; they are audited at **Check #20** and this field at **Check #19**.
 - **Rule 39.2.3.2 — no inner-state or classification value is set here.** No PIS level, CSS grade, IE event, ideology category, Heart level, soul rung, affinity, technology tier or age band is set, implied or revised. `B39-L27-PIS5-99` and `B39-L27-PIS7-99` are cited as **states, not registers**, and no prosodic value is derived from either; PIS-driven alteration of speech at draft time is **Part 29 Area 10's** work, applied from the registered state rather than pre-written here. **His age remains unestablished (§1) and Layer L30 remains gated.**
-- **NO CROSS-CHARACTER COMPARISONS.** Per the author ruling and the ruling: **no cross-character comparison appears anywhere in this register and none may be added to it.** Prosodic overlap with any other character is **permitted as it stands**; **no distinctness check was run at derivation time.** **King Varys appears only as the superior §7 and 11.4a already establish, and no conduct, register or comparison is registered for him.**
+- **NO CROSS-CHARACTER COMPARISONS.** Per the author ruling: **no cross-character comparison appears anywhere in this register and none may be added to it.** Prosodic overlap with any other character is **permitted as it stands**; **no distinctness check was run at derivation time.** **King Varys appears only as the superior §7 and 11.4a already establish, and no conduct, register or comparison is registered for him.**
+
+*[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
 
 ---
 
@@ -195,7 +197,7 @@
 **CS% (Part 31 Area 21):** Not yet established — to be defined in prose
 **TS% (Part 31 Area 21):** Not yet established — to be defined in prose
 
-*[L — Updated at every breakthrough, classification change, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -203,7 +205,7 @@
 
 **Signature Named Moves (Part 6):** Not yet established — to be defined in prose
 
-**Innate Moves (Part 6 Area 12):** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
+**Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
 
 **Manual Kit (Part 42):** none; no manual kit, eligibility rule applies (`ledger-manuals/eligibility-rules.md`). The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit DRF`.
 
@@ -231,7 +233,7 @@
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -241,7 +243,7 @@
 **Active Psychological Wounds:** Not yet established — to be defined in prose
 **Psychological Archetype (Part 18 — villains only):** N/A — Side Character classification
 
-*[L — Updated at every PIS-3+ change or new wound event]*
+*[L — Updated at every PIS-4+ change or new wound event; PIS-3 events are a one-line tally per Section (Part 26 Area 1.3)]*
 
 ---
 
@@ -253,7 +255,7 @@
 **Resolved Consequence Events:** OPEN-AREA
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** OPEN-AREA
 
-*[L — Updated after every CSS-3+ event]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
@@ -261,7 +263,7 @@
 
 **Faction Affiliation (Part 22):** Azure Sky Kingdom — Sword Court civil-administrative staff, clerk of record (cultivation-side petitions), serving directly under King Varys (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md)
 **Affiliation Bonds (Part 23):** Serves in King Varys's Sword Court as clerk of record (explicit per office structure — see Faction Affiliation above); no personal/informal bonds yet established
-**Allies:** King Varys (direct superior)
+**Allies:** King Varys (direct superior), Trust Capital: OPEN-AREA
 **Antagonists:** Not yet established — to be defined in prose
 
 ### Relational Address Standards (Part 29 Area 16) — Clerk of Record Doran Fell (B/L)
@@ -337,7 +339,7 @@
 
 *[B/L — Address standards; governed by **Part 29 Area 16** through the Azure Sky Kingdom's own Relational Address System block at `azure-sky-kingdom-state.md`; Updated when a ruling, an office change, or a first Area use fixes a form under Part 28's Establishment Threshold. **Every form above tagged `[DERIVED]` becomes immutable at first Area use** (A16.7).]*
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -349,7 +351,7 @@
 **CPM Holdings (Part 11):** Not yet established — to be defined in prose
 **Debts and Obligations (money):** OPEN-AREA
 
-*[L — Updated when resources are gained, lost, or significantly altered]*
+*[L — Updated when resources are gained, lost, or significantly altered, or when a debt, wage or promised payment is first written, paid, defaulted or forgiven]*
 
 ---
 
@@ -377,7 +379,7 @@
 
 **Part 39 Registration Status:** Complete — 36/36 Layers addressed, 291/291 dimensions registered, 12 Signatures
 **Registration Date:** 2026-08-24
-**Tier Requirement (Part 39 Area 4.1):** Side Character Tier A — 36 Layers, minimum 12 Signatures, 2 contradiction pairs, 1 costly behavior
+**Tier Guide (Part 39 Area 4):** Side Character Tier A — all 36 Layers, 12 Signatures, 2 contradiction pairs, 1 costly behavior (counts are guides; a short count is information only)
 **Signature Spread (Rule 39.3.3.5):** 12 Signatures across **11 distinct Layers** — L02, L03, L06, L08×2, L10, L19, L20, L21, L23, L28, L29. **Compliant:** ≥6 distinct Layers (11), ≤3 per Layer (max 2).
 **Immutable core (Rule 39.35.1.1):** **exactly 2** of the 12 — `L08-POWERLESS-99` (FULL FORMALITY FOR THE POWERLESS, author-locked `[ASKED]`) and `L06-MEM-99` (THE PRIVATE ACCOUNT, `[DERIVED]`). *(Provenance for Check #21: the author locked ONE permanent, the formality. Rule 39.35.1.1 requires at least two, so the second immutable was selected by this registration from his own Signature set — the private account of how each person treats those who cannot answer back, which is the interior instrument the locked formality is the outward half of. It is recorded as `[DERIVED]`, not presented as an author line-item, and is flagged for author confirmation at Check #21.)*
 **Cross-character comparison:** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
@@ -398,6 +400,7 @@
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 **Group I — Body and Senses (L01–L05)**
 
@@ -582,7 +585,7 @@
 
 **Group V — World (L19–L23)**
 
-- `B39-L19-CONFORM-99` — high conformance with one named seam (below): the court's code is worn completely, and the single place it does not hold is the place that matters to him. No Collective Behavior Code block yet exists on the kingdom, palace, or Sword Court ledgers (verified), so conformance is registered by reference and re-checked when those blocks are authored (11.5) `[DERIVED]` *(derivation candidate (c))*
+- `B39-L19-CONFORM-99` — high conformance with one named seam (below): the court's code is worn completely, and the single place it does not hold is the place that matters to him. The kingdom's Collective Behavior Code is Registered and lists him among the members bound, and the palace block was registered 2026-10-06; conformance was registered by reference before those blocks existed and stands as registered (11.5) `[DERIVED]` *(derivation candidate (c))*
 - `B39-L19-SEAM-99` — **HE WILL NOT HURRY THE POWERLESS THROUGH PROTOCOL: the court's working code permits an abbreviated form for small petitions and expects it when the hall is full; he does not use it, has never used it, and lets the room want it** `[DERIVED]` `[SIGNATURE]` *(derivation candidate (a), drawn from the Signature soil; the institutional face of the locked permanent; provenance at 11.2 row 8)*
 - `B39-L19-INGROUP-99` — among court staff alone his register does not change; the seam shows most clearly when only staff are present and the forms could be dropped without cost `[DERIVED]`
 - `B39-L19-OUTGROUP-99` — outsiders receive the same complete form, which outsiders read as unusual welcome and insiders read as a waste of the morning `[DERIVED]`
@@ -823,7 +826,8 @@ OPEN-AREA
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Fell → King Varys (direct superior, §7 — his one established relationship).** `L14-DELTA-01` **no delta**: the same man with his King as with a stranger on the floor — the identical complete form, the identical unhurried pace, the identical listening posture. The invariance is itself the registration and is the strongest single thing this Layer holds for him. `L14-TRIGGER-01` the office held — the trigger is the seat, not the person, and he would tell you so if the question were put to him in a form that allowed an answer. `L14-PHYSICAL` a fixed standing-place at the table's floor end, self-assigned, never varied, whoever else is standing where. `L14-FORBIDDEN` his own opinion of a ruling, unasked — and it has never been asked. `L14-STABILITY-01` stable, held as long as the office has been held. `L14-WITNESS-01` unchanged observed or not; there is nothing in it that company could alter.
 
@@ -835,9 +839,10 @@ OPEN-AREA
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** the Azure Sky Kingdom ruling state; the Azure Sky Palace Sword Court's working code. **No Collective Behavior Code block yet exists on the kingdom, palace, or Sword Court ledgers** (verified by search), so conformance below is registered by reference against those ledgers' standing structural descriptions and is re-checked the moment the blocks are authored (Part 37 Area 2.4).
+**Active collective codes:** the Azure Sky Kingdom ruling state; the Azure Sky Palace Sword Court's working code. **The Collective Behavior Code block of the Azure Sky Kingdom is Registered and lists him among the members bound** (`ledger-people-society-faction/azure-sky-kingdom-state.md`, "Collective Behavior Code (Part 39 Layer L19)"; the block quotes his conformance and seam below as registered here and alters neither). **The palace block was registered 2026-10-06 by author approval** (`ledger-worlds-location/azure-sky-palace.md`: one block for the whole palace complex, in which the Sword Court is a row of that file and takes no block of its own; Part 37 Area 2.4). Neither block assigns an Area 6 formality band to any room. Conformance below was registered by reference against those ledgers' standing structural descriptions before the blocks existed and stands as registered.
 **Conformance — `L19-CONFORM-99`:** high, with one named seam. The court's code is worn completely everywhere except at the seam.
 **Deviation seam — `L19-SEAM-99`:** he will not hurry the powerless through protocol, even when the room wants it — the abbreviated form for small petitions is available to him and is never used.
+**Rank modulation (`L19-RANKMOD-99`):** unchanged before superiors: the invariance is the registration, and it interfaces the L14 Varys entry at 11.4a `[DERIVED]`
 **Institutional note:** the Sword Court hears cultivation petitions, military audience, and academy matters (azure-sky-kingdom.md); it and the Signet Court open on their respective sides every working morning (azorion.md); a short covered timber span joins the two (azure-sky-palace.md §1). These are structural facts and are cited as his stage, never as his conduct. No clerk's oath is established anywhere in canon and none is invented (the §7.5 Oath Network is sovereign and inter-state); `L18-WEIGHT-99` registers his personal weighting only.
 
 ---
@@ -869,7 +874,7 @@ OPEN-AREA
 **Reputation gap (`L33-REP-99`):** he is known for the slowness and not for what the slowness is. Both descriptions are of the same act, and only one of them has ever been said out loud.
 **Last revised:** 2026-08-24 (registration).
 
-*[L — 11.1 non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -877,22 +882,19 @@ OPEN-AREA
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `L08-POWERLESS-99` (FULL FORMALITY FOR THE POWERLESS — author-locked) and `L06-MEM-99` (THE PRIVATE ACCOUNT — `[DERIVED]`, registration-selected to complete Rule 39.35.1.1, flagged for author confirmation at Check #21) — two Signatures, unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-08-24 |
-| P1 | — (PLANNED) | First kill — no combat capability and no violent history exist in canon and none is invented; content is a `[DERIVED]` proposal pending author confirmation | T-1 | `L25-KILL-01`; `L08-LINE-99`; `L27-PIS5-99` | Killing conduct unregistered by design | THE ENTRY HE CANNOT MAKE — the event that will not go into the record's form; the private account takes it and the formality thickens past use around the gap | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 1) — **status: PLANNED `[DERIVED]`, author-gated** | 2026-08-24 |
-| P2 | — (PLANNED) | First significant defeat — THE FORM WAS NOT COMPLETE ENOUGH | T-1 | `L06-SPEED-99`; `L20-SEAL-99` execution intensity; `L36-COST-99` intensity | Slow in proportion to how little the matter is worth; the career cap accepted without comment | The defeat read as his own abbreviation; the thoroughness deepens past defensibility and the cost stops being survivable | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 2) — **status: PLANNED `[DERIVED]`** | 2026-08-24 |
-| P3 | — (PLANNED) | First PIS-5 event — HE IS OVERRULED | T-5 | `L27-PIS5-99`; `L28-FAILED-99` under load; `L08-POWERLESS-99` rendered without function | The full form given and the matter carried | A petition he handled correctly is thrown out above him and he must be the one to tell them; the complete formality is given to the person he is refusing and cannot then be stopped | Temporary | `[ASKED]` — author-ruled | Registration (drift map row 3) — **status: PLANNED `[ASKED]`, author-locked** | 2026-08-24 |
-| P4 | — (PLANNED) | Realm/tier crossing | T-4 | — | — | `[N-A]` with reason — realm-unclassified (§2); Part 39 may not classify him (Rule 39.2.3.2); the row is authored if the author ever does (Rule 39.42.5.2) | `[N-A]` | none | Registration (drift map row 4) — **status: PLANNED `[N-A]`** | 2026-08-24 |
-| P5 | — (PLANNED) | Age-band crossing | T-8 | — | — | `[N-A]` with reason — age not established (§1); Part 39 may not set an age band (Rule 39.2.3.2) | `[N-A]` | none | Registration (drift map row 5) — **status: PLANNED `[N-A]`** | 2026-08-24 |
-| P6 | — (PLANNED) | Loss of the most significant registered relationship (King Varys, direct superior — a structural identification, flagged for the author) — THE OFFICE WITHOUT THE MAN | T-2 | `L13-UP-99`; `L14-DELTA` (11.4a); `L19-RANKMOD-99`; `L13-LOYAL-99` | The identical register given to the King and the floor alike | The identical register given to the successor from day one; the invariance begins to read as refusal, and loyalty-as-memory hardens into the only service left | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 6) — **status: PLANNED `[DERIVED]`** | 2026-08-24 |
 
-**Superseded behaviors available for reversion (Part 39 P39-10):** none — no drift has executed, and no pre-registration behavioral history exists in canon (he has not yet appeared in the written novel). The table opens when the first drift row executes.
+**Superseded behaviors available for reversion (Part 39 P39-10):**
+| Code | Superseded value | Reverts under | Last seen |
+|---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -915,6 +917,19 @@ OPEN-AREA
 **Last changed:** none recorded at story start
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
+
+---
+
+## Section 14 — Evolution Entries (L)
+
+*[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
+
+**Reset note:** none
+
+| # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
+|---|---|---|---|---|---|---|---|---|
+
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

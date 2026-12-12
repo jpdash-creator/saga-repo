@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 11, 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Region, site (a shard mine and its yard). A mine is not one of the sixteen tiers and is not a landform listed in Part 13 Area 2.6; the rule for a landform not listed records it as a Sub-World Region and names its kind in the Classification cell.
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. The mine itself is not described: no shaft, building, yard or worker at work is set; it is known by what it sends down the lower road and the people who go with it. Every axis not set reads not established, and nothing is inferred.
@@ -20,9 +20,9 @@
 **Sacred Ground Status (Part 13 Area 9):** Not established
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
-**Immediate Parent (file name):** azure-sky-kingdom.md: the hills of Azure Sky's north-western frontier (`[ASKED]` Author ruling, 2026-10-18 (map consultation)). The mine stands "at the top" of the lower road (`lower-road.md`); the Region, Range or settlement by name it stands in is not set, and who controls the mine is still not established (Section 3).
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** ledger-worlds-location/azure-sky-kingdom.md: the hills of Azure Sky's north-western frontier (`[ASKED]` Author ruling, 2026-10-18 (map consultation)). The mine stands "at the top" of the lower road (`lower-road.md`); the Region, Range or settlement by name it stands in is not set, and who controls the mine is still not established (Section 3).
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** None given. The only things set are its output (shard), that it has a yard from which its file of wagons sets out (the mine's yard), and that it stands at the top of the lower road.
 **Cultural Association (Part 25):** Not established
 
@@ -45,7 +45,7 @@
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** Not established. The mine keeps a guard of its own ("the mine's guard"), commanded by Ansel Roke (Tier C, Warrior Level 1 Mid), and has a clerk, carters and a yard; who owns or governs the mine, and whether it answers to the crown or to a guild, is not set (OPEN-AREA). Its file travels under a paired banner, the cultivators' sigil on one cloth and the makers' sigil on the other, "as every guild crew and household in the kingdom hung theirs" (cross-ref: `azure-sky-kingdom.md` §5.4).
+**Controlling Faction(s):** Not established. The mine keeps a guard of its own ("the mine's guard"), commanded by Ansel Roke (Tier C, Warrior Level 1 Mid), and has a clerk, carters and a yard; who owns or governs the mine, and whether it answers to the crown or to a guild, is not set (OPEN-AREA). Its file travels under a paired banner, the cultivators' sigil on one cloth and the makers' sigil on the other, "as every guild crew and household in the kingdom hung theirs" (cross-ref: `ledger-worlds-location/azure-sky-kingdom.md` §5.4).
 **Contested Status:** On 1246.12.8 / PD -19 a company of about twenty took two chests of shard from the mine's file on the lower road. The company's king wanted that road, and the mine at the top of it, and the company had been told so (`ledger-people-society-faction/redhaft-vanguard.md` Section 4). After the raid the Court doubles the post on the road; the mine itself is not established as held or guarded by any other body.
 **Known Characters Present:** The mine's people are the guard commanded by Ansel Roke (named: Davin Tarn, Jessa Lowe, Gareth Sefton, Wil Harker; four more are unnamed, among them the rear pair who kept the banner), the carters (named: Edric Gower, Hobb Marlow, Emmet Wicker; two more unnamed) and the clerk Perrin Lisle (cross-ref: `ledger-character-side/_index.md`).
 

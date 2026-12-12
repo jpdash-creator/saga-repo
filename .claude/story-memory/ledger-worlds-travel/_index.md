@@ -46,8 +46,8 @@
 
 ## Registry A — Named Travel Routes
 
-| File | Route Name | From | To | Paradigm Band | Travel Time | Faction Control | Status | Last Updated |
-|---|---|---|---|---|---|---|---|---|
+| Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | From | To | Travel Time | Faction Control |
+|---|---|---|---|---|---|---|---|---|---|
 
 *No standalone files yet. Named routes established in world-building lore (location ledgers) pending traversal in an Area:*
 - **The Sapphire Road** — Azure Sky capital ↔ Gale Kingdom via Lyraen crossings (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.11); travel time not yet established as a standard (sketch legs: `ledger-worlds-distance` DIST-010, DIST-012 and DIST-013). The road carries northbound loads of blue-steel bar stock and southbound loads of dried wind-herb past Stonemill Crossing (`ledger-worlds-location/stonemill-crossing.md`). The journey from the Aerie Palace to Azorion's Hammer-and-Hilt Gate by this road is three days by carriage and wagon, with Lee Halt on the first day, the Lyraen crossing and the relay post Gullrock (`gullrock.md`; the *Hourline* has not reached it at story start and does later in 1247, planned for Sorvelle) on the second, then Barley Halt, and the Gate on the third (`ledger-worlds-distance` DIST-010). No hazard or faction control is set, so no route file is made.
@@ -61,8 +61,8 @@
 
 ## Registry B — Named Gate Networks
 
-| File | Gate Name | Node A | Node B | Gate Type | Range | Activation Status | Controller | Last Updated |
-|---|---|---|---|---|---|---|---|---|
+| Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Node A | Node B | Range | Controller |
+|---|---|---|---|---|---|---|---|---|---|
 
 *No entries yet. Files created as named gate pairs are introduced in prose.*
 
@@ -70,10 +70,10 @@
 
 ## Registry C — Named Infrastructure
 
-| File | Hub Name | Location | Type | Function | Faction Control | Status | Last Updated |
+| Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Location | Faction Control |
 |---|---|---|---|---|---|---|---|
-| alder-bridge.md | Alder Bridge | Greenhollow Cross (`ledger-worlds-location/greenhollow-cross.md`, §5.8) | Bridge with a toll collector | The cart road crosses the village stream here on grey planks over stone legs, and a toll collector at the near end works a bar (its short end is pulled down to raise the long pole clear of the road), counts each load and each person who goes through, and marks a slate that hangs from the post | Not established (the toll collector is Pasco Cobb; whom he answers to, the toll and who receives it are open) | Operational | 2026-12-11 |
-| gullrock.md | Gullrock | The Gale side of the Lyraen crossing, "on the last rise above the river", at the roadside before the bridge (`ledger-worlds-location/lyraen-river.md`, §5.2) | Relay post of the *Hourline* (a waypoint on the wire, once the wire reaches it) | Once the wire reaches it (planned for Year 1247, Sorvelle), the post takes in what comes along the *Hourline* and sends it on up the road by rider until the wire is through: a keeper keeps it, and a clerk writes out each slip that comes in, which a rider takes up the road | Not established (the keeper keeps the post; no kingdom, crown or office is established as its owner; Collective Behavior Code: None, by the author's ruling of 2026-10-31) | Under construction (the *Hourline* is still being built at story start and has not reached the hut) | 2026-12-12 |
+| Alder Bridge | Bridge with a toll collector | Not yet established | alder-bridge.md | Operational | 2026-12-11 | Greenhollow Cross (`ledger-worlds-location/greenhollow-cross.md`, §5.8) | Not established (the toll collector is Pasco Cobb; whom he answers to, the toll and who receives it are open) |
+| Gullrock | Relay post of the *Hourline* (a waypoint on the wire, once the wire reaches it) | Not yet established | gullrock.md | Under construction (the *Hourline* is still being built at story start and has not reached the hut) | 2026-12-12 | The Gale side of the Lyraen crossing, "on the last rise above the river", at the roadside before the bridge (`ledger-worlds-location/lyraen-river.md`, §5.2) | Not established (the keeper keeps the post; no kingdom, crown or office is established as its owner; Collective Behavior Code: None, by the author's ruling of 2026-10-31) |
 
 *Two entries so far. Further files are created as named infrastructure is introduced in prose.*
 

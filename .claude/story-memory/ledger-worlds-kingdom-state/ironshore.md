@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 30, 31
 **State Type:** Kingdom
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.1
 
 > **Depth standard.** The geographic baseline stands as the author's ruling of 2026-10-18 set it. No aim, ruler, person, force or capability is established.
@@ -35,8 +35,9 @@
 **Dominant Affinity Type (Part 4):** Water — water-affinity cultivators service hulls and navigation instruments
 **Technology Tier Average (Part 8):** Not yet established — ironwood shipyard technology present; tier to be confirmed in prose
 **Firmament Lock ceiling (if applicable):** Inherits from Sol Star System — Technology: Tier 6. Cultivation ceiling: Absolute God Level 8 High (Saha planetary cap); Phase 1 narrative ceiling Ruler Level 9 early; the Firmament Lock value is the system ceiling only
+**Faction Power Tier (FPT) (Part 22):** OPEN-AREA
 
-*[L — CS%/TS% updated as kingdom's civilizational balance shifts]*
+*[L — CS%/TS% and FPT updated as kingdom's civilizational balance or capability shifts]*
 
 ---
 

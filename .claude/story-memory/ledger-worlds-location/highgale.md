@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 4 — Capital (the Gale Kingdom's capital city, on the Aerie Plateau floor)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-chosen name, `consulted` 2026-10-18 (map consultation)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.5
 
 > **Depth standard: Proportionality Exception.** Made at the author's ruling of 2026-10-18 (map consultation). Sections 1 to 3 carry what the author ruled, in the author's words where words were given; §5.3 and §5.4 hold the further detail; every other field reads OPEN-AREA or not yet established. **Nothing is inferred.**
@@ -26,11 +26,11 @@
 **Sacred Ground Status (Part 13 Area 9):** Not yet established
 **Special Zone Status (Part 13 Area 2.5):** Not yet established
 **Historical Depth (Part 13):** Not yet established
-**Immediate Parent (file name):** aerie-plateau.md (the city stands on the Aerie Plateau floor, beneath the royal seat; `[ASKED]` Author ruling, 2026-10-18 (map consultation)). The kingdom is the Gale Kingdom (cross-ref: gale-kingdom.md).
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** aerie-plateau.md (the city stands on the Aerie Plateau floor, beneath the royal seat; `[ASKED]` Author ruling, 2026-10-18 (map consultation)). The kingdom is the Gale Kingdom (cross-ref: ledger-worlds-location/gale-kingdom.md).
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** Not yet established beyond its place. It is the Gale capital city, on the Aerie Plateau floor beneath the royal seat, about 12 km east-south-east of the Aerie Palace (DIST-011; the distance stays SKETCH, and the name is `[ASKED]`). From the palace terrace it lies at the end of the road on the plateau floor with its smoke leaning west, an hour at a rider's pace east-south-east, and it is read by eight named districts (§5.3). On the road in from the south-west it has no wall and no gate (§5.4); whether a wall or a gate stands on any other side is not established. Its look, size, limits and streets are otherwise OPEN-AREA.
-**Cultural Association (Part 25):** Not yet established beyond the Gale Kingdom's culture it sits inside (cross-ref: gale-kingdom.md §5.4).
+**Cultural Association (Part 25):** Not yet established beyond the Gale Kingdom's culture it sits inside (cross-ref: ledger-worlds-location/gale-kingdom.md §5.4).
 
 ---
 
@@ -53,7 +53,7 @@
 
 **Controlling Faction(s):** Gale Kingdom — sovereign territory; the kingdom's capital city (cross-ref: `ledger-worlds-kingdom-state/gale-kingdom.md` and `ledger-people-society-faction/gale-kingdom-state.md`). Who governs the city itself is not established.
 **Contested Status:** Not yet established
-**Known Characters Present:** None resident is established for the city; Gunnar Stavik, Commander of the Twinpost detachment, was born in Highgale. King Aeries and Queen Aalia are recorded at the Aerie Palace (cross-ref: aerie-palace.md Section 3). The Aerie Academy stands at the royal seat, "co-located with the royal seat on the Aerie Plateau" (cross-ref: gale-kingdom.md §5.5); the ledgers do not place it in the city. Wind-academy monasteries stand on Elders' Rise, and the Windward Host and the Wind-Sworn Militia drill on Muster Field (§5.3); who governs the city is not established.
+**Known Characters Present:** None resident is established for the city; Gunnar Stavik, Commander of the Twinpost detachment, was born in Highgale. King Aeries and Queen Aalia are recorded at the Aerie Palace (cross-ref: aerie-palace.md Section 3). The Aerie Academy stands at the royal seat, "co-located with the royal seat on the Aerie Plateau" (cross-ref: ledger-worlds-location/gale-kingdom.md §5.5); the ledgers do not place it in the city. Wind-academy monasteries stand on Elders' Rise, and the Windward Host and the Wind-Sworn Militia drill on Muster Field (§5.3); who governs the city is not established.
 
 *[L — Updated at every control change, character arrival/departure, or battle event]*
 
@@ -85,7 +85,7 @@
 | 1 | What the city looks like: its size, walls, gates, streets, districts, landmarks and sensory signature | Answered in part: eight named districts, each with a one-clause picture, and the city's smoke leaning west (§5.3); on the road in from the south-west, no wall and no gate (§5.4). Size, any wall or gate elsewhere, streets and every other landmark: not established (OPEN-AREA). |
 | 2 | Governance of the city, founding, ruling authority, culture, cultivation profile, technology profile, economy, population, diplomatic posture | Not established (OPEN-AREA); the kingdom's figures are not inherited |
 | 3 | Part 13 class, CS%/TS%, ambient energy class | Not established |
-| 4 | Whether any academy, hall or institution of the kingdom stands in the city (the Aerie Academy stands at the royal seat, `gale-kingdom.md` §5.5) | Answered in part: wind-academy monasteries stand on Elders' Rise and the Windward Host and the Wind-Sworn Militia drill on Muster Field (§5.3, §5.4). Which academy the monasteries belong to, and every other institution: not established (OPEN-AREA). |
+| 4 | Whether any academy, hall or institution of the kingdom stands in the city (the Aerie Academy stands at the royal seat, `ledger-worlds-location/gale-kingdom.md` §5.5) | Answered in part: wind-academy monasteries stand on Elders' Rise and the Windward Host and the Wind-Sworn Militia drill on Muster Field (§5.3, §5.4). Which academy the monasteries belong to, and every other institution: not established (OPEN-AREA). |
 | 5 | The first Area that names or shows the city | Not yet written (the plan: Chapter Spec 1.1.1.005 reads the city from the palace terrace; Chapter Spec 1.1.1.009 rides through it) |
 
 ### 5.3 — The Eight Districts and the Stair

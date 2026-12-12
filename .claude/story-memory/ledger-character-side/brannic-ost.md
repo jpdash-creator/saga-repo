@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 21, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 1 §1.1 P29-7; Area 2 §2.1 Rules 29.2.1.1b and 29.2.1.1c; Area 4 — Character Voice Architecture, including §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 13 §13.1 N29-1 through N29-13; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Character Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier C, Named Incidental (Part 19); the depth recorded in this file beyond Tier C is plan baseline, not required
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -17,10 +17,10 @@
 **Species:** Human (consistent with the registered concept's cliff-harbor fishing family and with no contrary canon; the Aerie Plateau's partial dragon-lineage availability is a Part 16 classification act the author has not exercised; Part 16 confirmation noted at §11 L32)
 **Cultural Origin (CPT per Part 25):** Gale Kingdom — the Long Coast, cliff-harbor raised (author-locked concept; zone placement per gale-kingdom.md §5.1), Nine Suns Continent, Saha, Sol Star System — K-4 cultivation-dominant culture, oath-under-wind frame
 **Physical Description:** Not yet established — to be defined by author ruling
-**Voice Register (per Part 29):** **REGISTERED.** Schema: **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.**
+**Voice Register (per Part 29) (B/L):** **REGISTERED.** Schema: **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.**
 
 > ### ⚠️ TIER C — DEPTH BEYOND TIER C IS PLAN BASELINE, NOT REQUIRED; WHAT §4.3.3 ENTITLES HIM TO, STATED FIRST BECAUSE IT BOUNDS EVERY LINE BELOW. `[DERIVED]` *(scope determination; flagged for author confirmation at Check #21)*
-> **He is a Tier C (Named Incidental) side character, and the depth recorded in this file beyond Tier C is plan baseline, not required** (file header §4; §9; Part 19), **and Part 29 §4.3.3's clause for his category is exactly one sentence:** *"Tier B side characters have a consistent voice within their limited scope."* **The Tier A entitlement in the same paragraph — a voice *"as distinct and governed as any hero or villain voice"* — is expressly NOT claimed for him, is not written here, and may not be read out of the length of this field.**
+> **He is a Tier C (Named Incidental) side character, and the depth recorded in this file beyond Tier C is plan baseline, not required** (file header §4; §9; Part 19), **and Part 29 §4.3.3 says of Tier C that such characters are** *"rendered with economic specificity"*; **the depth this field records beyond Tier C is built on the Tier B clause, which is exactly one sentence:** *"Tier B side characters have a consistent voice within their limited scope."* **The Tier A entitlement in the same paragraph — a voice *"as distinct and governed as any hero or villain voice"* — is expressly NOT claimed for him, is not written here, and may not be read out of the length of this field.**
 > **Both halves of that sentence are made operative, so the limit is usable rather than decorative.**
 > - **CONSISTENT.** Inside his scope the register is **fully specified and audit-checkable.** The five elements in the Prosodic Signatures field carry countable forms, and Gate 1 Check #19 can score them by reading. The recorded depth buys no vagueness anywhere: an Ost line inside the scope either satisfies the countable form or fails it.
 > - **LIMITED SCOPE, and here is the boundary.** **The registered scope is the working life of a Wing ranker on a rotation: the road, the halt, the camp, the muster, the kit and the stores, the weather call, the report upward, the working exchange with the men of his own contingent, and the ordinary conversation of a soldier at a fire.** Everything below is written for rooms of that kind.
@@ -33,7 +33,7 @@
 
 **Cultivation realm and technology tier.** **Champion Level 2 Mid**, **CA 60%**, **TA 60%** — **supplied by the author.** What they give his speech is a working professional confidence about the task in front of him, and **nothing else.** `B39-L26-IMAGE-10` registers that *his own capacity is genuinely unknown to him; he has never tested his limit*, and `B39-L03-UNFAKE-06` that confidence *cannot be assembled* — so **no sentence of his rests its weight on what he is**, and there is no assertion anywhere in his register whose authority comes from a ladder position. **No realm vocabulary is licensed by this field and none may be read out of the figures.** §2's supersession note governs how far the supply reaches: it settles Cultivation Realm, CA and TA and **nothing further is inferred**, so CC-Class point value, Technology Tier, Combat Level Advantage, Soul Talent, Affinity Type, CS% and TS% stand exactly as §2 leaves them, and **no realm-, affinity- or tier-derived figure is estimated anywhere in this field.** An affinity percentage is a resonance figure on the 0–100 ledger scale rather than a tier, here as in §2. **No comparative phrasing about the figures appears anywhere in this field, no differentiating rationale is offered for them, and none is owed** — per the author rulings and, characters are registered separately and overlaps with any other registration are expressly permitted.
 
-**Cultural origin (CPT, §1)** — Gale Kingdom, the Long Coast, cliff-harbor raised, Nine Suns Continent, K-4 cultivation-dominant culture, oath-under-wind frame. **This is the determinant the whole register sits on**, because the CPT gave him an idiom pool and element 1 below is what he did to it. **⚠️ NO PART 29 AREA 6 FORMALITY BAND IS ALLOCATED HERE.** No Part 25 speech norm allocating F1 through F5 to Gale situations exists anywhere in the ledger; **the bands are not assigned for him and none is invented — this gap is reported and owed, not filled.** One negative statement is safe because registered dimensions carry it: **F1 Ceremonial is a register he does not command.** `[DERIVED]` `B39-L20-PREC-04` records that he *does not know the order of precedence and watches others to find his place*, `B39-L20-DEVIATE-09` that he *deviates unknowingly, having learned the form slightly wrong and never been corrected*, and `B39-L20-FAITH-05` that his one fixed annual observance is kept *plainly and without display.* **Cross-reference, and nothing more than a cross-reference:** the **Gale Kingdom Collective Behavior Code (Part 39 Layer L19) was authored** on the faction ledger (`ledger-people-society-faction/gale-kingdom-state.md`, Collective Behavior Code block), which lists **Brannic Ost among the five members bound** and enters his §11.5 seam verbatim as his per-member deviation. Its **SPOKEN INTO THE WIND** provision — nothing binding is written, and the record of an agreement is the people who heard it — **is a fact about the culture his register operates in and bears directly on element 3 below.** **This field registers no conduct for the faction, restates no provision of the code into his register, and adds nothing to it.**
+**Cultural origin (CPT, §1)** — Gale Kingdom, the Long Coast, cliff-harbor raised, Nine Suns Continent, K-4 cultivation-dominant culture, oath-under-wind frame. **This is the determinant the whole register sits on**, because the CPT gave him an idiom pool and element 1 below is what he did to it. **⚠️ NO PART 29 AREA 6 FORMALITY BAND IS ALLOCATED HERE.** No Part 25 speech norm allocating F1 through F5 to Gale situations exists anywhere in the ledger; **the bands are not assigned for him and none is invented — this gap is reported and owed, not filled.** One negative statement is safe because registered dimensions carry it: **F1 Ceremonial is a register he does not command.** `[DERIVED]` `B39-L20-PREC-04` records that he *does not know the order of precedence and watches others to find his place*, `B39-L20-DEVIATE-09` that he *deviates unknowingly, having learned the form slightly wrong and never been corrected*, and `B39-L20-FAITH-05` that his one fixed annual observance is kept *plainly and without display.* **Cross-reference, and nothing more than a cross-reference:** the **Gale Kingdom Collective Behavior Code (Part 39 Layer L19) was authored** on the faction ledger (`ledger-people-society-faction/gale-kingdom-state.md`, Collective Behavior Code block), which lists **Brannic Ost among the seven members bound** and enters his §11.5 seam verbatim as his per-member deviation. Its **SPOKEN INTO THE WIND** provision — nothing binding is written, and the record of an agreement is the people who heard it — **is a fact about the culture his register operates in and bears directly on element 3 below.** **This field registers no conduct for the faction, restates no provision of the code into his register, and adds nothing to it.**
 
 **Ideology (§4) is not established, and no ideology-derived voice content is written here or reconstructed.** Part 39 never assigns an ideology category (Rule 39.2.3.2) and §4 carries *Not set* on every line. What stands in its place is registered conduct that has a speech face, cited strictly as conduct and never converted into a belief statement: `B39-L08-LINE-06` (*will not take payment for a thing he would have done anyway*), `B39-L06-RULE-07` (*holds himself to a stricter standard than the rule requires: the ration regulation states a quantity and he carries several times it*), `B39-L08-GAP-09` (*he holds himself to the stated ethic and nobody else*) and `B39-L09-CAPACITY-05` (*lies only by omission and holds that this is not lying*).
 
@@ -51,7 +51,7 @@
 > - **ALLY VOICE GOVERNS, WITH ONE QUALIFICATION THAT IS THE WHOLE MAN.** §4.3.3 defines it as *"the voice of commitment ... they are involved, they are invested, they have costs at play ... someone who has chosen to be in this with another person, with all the specific friction and complexity that implies."* `B39-L13-LOYAL-07` is that paragraph in his own registered terms — *loyalty is provision: gives things, arranges things, pays for things* — with `B39-L13-GROUP-08` (*the provisioner: manages the group's physical needs unasked*) and the costs named at `B39-L36-COST-99`. **The qualification: the commitment is total and is never declared.** `B39-L18-FORM-07` registers that he *never commits explicitly; commitment is signalled by beginning the work*, and `B39-L10-APOL-02` that he *never apologizes in words.* **§4.3.3's *"not supportive in a passive sense"* is satisfied by the act inside the sentence and by nothing he states about himself.** A drafting agent who writes him declaring that he is in it with someone has replaced the registered mechanism with the generic one.
 > - **MENTOR VOICE APPLIES ONLY IN SUBSTANCE, AND ITS SIGNATURE FORMULA IS BARRED OUTRIGHT.** §11's L16 note records that **no dependent, ward or student of his is established**; the Layer registers conduct toward anyone newer to the work. §4.3.3 says mentor voice *"asks questions that already contain the answer."* **That formula must never be written for him**, and the bar is stronger than the dormancy: `B39-L16-CORRECT-09` registers correction as **physical** (*a hand repositioned, a strap taken and returned*), `B39-L10-CRIT-08` registers criticism as **demonstration without comment** (*he re-ties the strap and says nothing about it*), and `B39-L16-TEACH-03` as **apprenticeship**. A leading question is a verbal instrument, and this register does its teaching with its hands. A polished leading question would additionally spend an epigram budget set at zero. **The clause of §4.3.3 that does fit exactly is its last one** — that mentor voice *"speaks in ways that require the student to do the final work of understanding"* — which is `B39-L16-TEACH-03`'s apprenticeship and `B39-L16-TRANSMIT-99`'s *discipline of the small check between long boredoms* in his own registered terms.
 > - **RIVAL VOICE DOES NOT APPLY.** §7 Antagonists reads *Not yet established*; **no rival is invented here.**
-**Prosodic Signatures (Rule 29.4.4.1):** **REGISTERED.** **All nine determinants of the Prosodic Signature Menu are addressed.** **Item 1** (sentence-length distribution) and **item 5** (hedging versus bluntness) are **author-locked at element 4**, and **they discharge Rule 29.4.4.1's floor of two on their own**, so the floor stands nowhere near a derived or pending field. **Item 4** (question habit) is **author-locked inside element 2(b)'s condition only** and is **expressly not generalized** to his ordinary register, which is left unregistered and routes to author ruling. **Item 6** (epigram appetite) is **RULED NOT EPIGRAMMATIC AT ZERO by explicit author ruling**, `` `[ASKED]` `` at element 4. **Items 2, 3, 7, 8 and 9 are `` `[DERIVED]` `` at element 5 and flagged for author confirmation at Check #21.** **Two author-locked §4.2 identity-content facts are registered and deliberately NOT claimed as menu determinants** — element 1's vocabulary-and-conduct split and element 3's margin — because no menu item owns a lexical self-editing policy or a quantity discipline, and none of the nine is stretched to cover them. Every element below is anchored to an existing Part 39 dimension **by citation only**. **Sample lines of speech are allowed in this field; the traits registered in the elements below define the speech and the voice.**
+**Prosodic Signatures (Rule 29.4.4.1):** **REGISTERED.** **All nine determinants of the Prosodic Signature Menu are addressed.** **Item 1** (sentence-length distribution) and **item 5** (hedging versus bluntness) are **author-locked at element 4**, and **they cover Rule 29.4.4.1's usual two on their own**, so that number stands nowhere near a derived or pending field. **Item 4** (question habit) is **author-locked inside element 2(b)'s condition only** and is **expressly not generalized** to his ordinary register, which is left unregistered and routes to author ruling. **Item 6** (epigram appetite) is **RULED NOT EPIGRAMMATIC AT ZERO by explicit author ruling**, `` `[ASKED]` `` at element 4. **Items 2, 3, 7, 8 and 9 are `` `[DERIVED]` `` at element 5 and flagged for author confirmation at Check #21.** **Two author-locked §4.2 identity-content facts are registered and deliberately NOT claimed as menu determinants** — element 1's vocabulary-and-conduct split and element 3's margin — because no menu item owns a lexical self-editing policy or a quantity discipline, and none of the nine is stretched to cover them. Every element below is anchored to an existing Part 39 dimension **by citation only**. **Sample lines of speech are allowed in this field; the traits registered in the elements below define the speech and the voice.**
 
 **1. THE SEA VOCABULARY IS TRAINED DOWN, AND THE CONDUCT IS KEPT — TWO THINGS, AND THEY ARE NOT THE SAME THING.** `[ASKED]` *(author interview)*. Registered as a §4.2 **Cultural Origin** element with **Social Position** behind it, and **deliberately not claimed as one of the nine menu determinants.**
 **Anchor:** `B39-L02-DEFORM-09` `[SIGNATURE]` — **THE SEA-READ SKY**: *reads everything as weather — what is coming, how long there is, what must be done before it arrives — and reads mountain weather by sea signs.*
@@ -69,7 +69,7 @@
 - **(b) THE SENTENCE SHAPE RETURNS.** **The short call-and-check cadence of a working deck**, where **every sentence expects an answer and none of them are for conversation.** This is **menu item 4, author-locked, and registered inside this condition only.** A man too tired to construct sentences falls back on the form drilled into him before any other, **which is what a reversion is.**
 
 > ### ⚠️ HARD RENDERING RULE — BINDING, AND THE LOAD-BEARING RULE OF THIS ENTIRE REGISTER
-> **Rule 29.2.1.1c prohibits contractions categorically, in every register, every tier and every emotional state, and admits no vitality exception (Rule 29.4.4.4(a) restates it). P29-7 prohibits colloquialism and register collapse.** *[Canon Amendment 2026-10-08: Rule 29.2.1.1c now bars contractions in narration only and lets dialogue use them; a contraction in this character's speech is lawful as ordinary speech, but the coast is still never carried by dropped letters, apostrophes, phonetic spelling or eye-dialect (Part 29 Rule 29.18.3.3), and a contraction is never a friction beat. The rule below stands for accent. The traits registered here are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* Therefore:
+> **Rule 29.2.1.1c prohibits contractions categorically, in every register, every tier and every emotional state, and admits no vitality exception (Rule 29.4.4.4(a) restates it). P29-7 prohibits colloquialism and register collapse.** Therefore:
 > **THE COAST RETURNS AS WORD CHOICE AND SYNTAX ONLY. NEVER AS DROPPED LETTERS, ELISION, APOSTROPHES, PHONETIC SPELLING, OR EYE-DIALECT OF ANY KIND.** Not at any fatigue level, not at any PIS tier, not in any room, not once.
 > **The permitted channels are the ones the rules already provide, and they are sufficient:**
 > - **DICTION** — which noun and which verb he reaches for. This is the whole of (a), and it is invisible to the contraction rule because it changes the word chosen and never the spelling of a word.
@@ -111,9 +111,11 @@
 
 **FRICTION FLOOR (Rule 29.4.4.4) — ADDRESSED, NOT EXEMPTED.** The per-character source material is drawn from Layers L10 and L29 as the rule directs, and this register carries more than one channel: `B39-L02-BEAUTY-04` (the sky taking the sentence — an unfinished thought); `B39-L06-ERROR-01` (self-correction, immediate and in the first person, before anyone else can); `B39-L10-INTERRUPT-08` (**he interrupts with a gesture rather than a word** — a hand on the strap that is about to fail, which satisfies the rule's interruption channel in the surrounding prose rather than in his line); `B39-L10-FILLER-04` (with nothing to say, he produces a task and begins it); `B39-L09-CAUGHT-08` (caught out, he laughs, and the laugh is the whole response); `B39-L03-UNFAKE-06` (the plain unpolished sentence under pressure, or the visible absence of one); and element 2's reverted syntax where the trigger is established. **Rule 29.4.4.4's two absolute boundaries are untouched and are restated here because element 2 puts pressure on both: (a) the floor is NEVER satisfied by contractions, and (b) the em-dash remains categorically prohibited.** **A disfluency with no situational source is itself a failure** and this register supplies plenty of sourced ones.
 
-**UNREGISTERED BY CHOICE, AND FENCED.** **Menu item 4 in his ordinary register** is deliberately left unregistered: the author locked the question habit **inside element 2(b)'s exhausted condition**, and **it may not be generalized to his rested speech by anyone** — a drafting agent who needs to know whether a rested Ost advances by asking must stop and say so, and it routes at Check #21 detection class D-2. **Nothing about accent is registered anywhere in this file** and none may be invented; per the hard rendering rule above, accent has no permitted written channel in this system in any case. **No address form, title, honorific, oath text, expletive, unit nickname, figure, age, ideology, PIS level, affinity, Heart level, soul rung or technology tier is established by this field** (Part 28 Area 20; Rule 39.2.3.2). **Rule 29.4.4.2's cross-character distinctness test was NOT run at derivation time**, per the author ruling twice restated: characters are registered separately, and **prosodic overlap with any other registration is expressly permitted.**
+**UNREGISTERED BY CHOICE, AND FENCED.** **Menu item 4 in his ordinary register** is deliberately left unregistered: the author locked the question habit **inside element 2(b)'s exhausted condition**, and **it may not be generalized to his rested speech by anyone** — a drafting agent who needs to know whether a rested Ost advances by asking must stop and say so, and it routes at Check #21 detection class D-2. **Nothing about accent is registered anywhere in this file** and none may be invented; per the hard rendering rule above, accent has no permitted written channel in this system in any case. **No address form, title, honorific, oath text, expletive, unit nickname, figure, age, ideology, PIS level, affinity, Heart level, soul rung or technology tier is established by this field** (Part 28 Area 20; Rule 39.2.3.2). **No cross-character distinctness test was run at derivation time** (Rule 29.4.4.2 is the Own-Signature Test, and speakers are never compared with one another), per the author ruling twice restated: characters are registered separately, and **prosodic overlap with any other registration is expressly permitted.**
 
 **Wind-Name:** A personal wind-name presumably exists (the Wind-Naming Rite at ~14 is a universal Gale rite — gale-kingdom.md §5.4); its content and any surfacing are author naming decisions (Part 28 Area 20) — not set here.
+
+*[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
 
 ---
 
@@ -136,14 +138,14 @@
 
 > **Supersession note — cultivation classification supplied by the author.** The three fields the author has supplied are Cultivation Realm, CA and TA. The standing "deliberately unclassified" ruling **remains in force for every field still marked "Not yet established"** above: nothing further is inferred from the supplied values, and no realm-, affinity- or tier-derived figure is estimated anywhere in this file. §11 was written so that no registered behavior depends on a realm value; the arrival of one therefore requires no revision there.
 
-*[L — Updated at every breakthrough, classification change, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
 ## Section 3 — Power and Capability Snapshot (B/L)
 
 **Signature Named Moves (Part 6):** None registered — nothing in surviving canon grants any (Part 6 gate)
-**Innate Moves (Part 6 Area 12):** (none registered — Species Human per Section 1; no non-baseline anatomical substrate established)
+**Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:** (none registered — Species Human per Section 1; no non-baseline anatomical substrate established)
 **Known Weapon Systems:** Not yet established — standard Wing kit presumed structurally; specifics to be defined by author ruling
 **Effective Combat Range:** Not yet established — to be defined by author ruling
 
@@ -168,7 +170,7 @@
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -178,7 +180,7 @@
 **Active Psychological Wounds:** None established at story start
 **Psychological Archetype (Part 18 — villains only):** N/A — Side Character classification
 
-*[L — Updated at every PIS-3+ change or new wound event]*
+*[L — Updated at every PIS-4+ change or new wound event; PIS-3 events are a one-line tally per Section (Part 26 Area 1.3)]*
 
 ---
 
@@ -190,16 +192,16 @@
 **Resolved Consequence Events:** OPEN-AREA
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** OPEN-AREA
 
-*[L — Updated after every CSS-3+ event]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
 ## Section 7 — Relationships and Faction Positions (B/L)
 
 **Faction Affiliation (Part 22):** Gale Kingdom — Northern Accord Expeditionary Wing, rank not established; his contingent ("contingent" is a national-contribution word, not a unit rung) completed a combined rotation at Windward Pass (length OPEN-AREA; gale-kingdom-state.md §7.4; windward-pass.md §3); route east through the Twinpost toward the Lyraen crossings and the Aerie Plateau (twinpost.md §§1, 3)
-**Affiliation Bonds (Part 23):** Structural only — an unnamed Wing officer above him; unit-mates unnamed persons of the same contingent (the registry records the contingent's composition; no personal bond content survives) *(Author ruling, 2026-10-22: for the duty of the picked detachment at the post below the Twinpost the Wing's two command posts are held by Corin Vale and Gunnar Stavik; `northern-accord-expeditionary-wing.md`.)*
+**Affiliation Bonds (Part 23):** Structural only — an unnamed Wing officer above him; he and Vaneth are the one Gale pair of the Ninth, Sword-Sergeant Corin Vale's squad of eight pairs, sixteen soldiers (author's squad-count ruling; the Ninth's composition is owned by `ledger-people-society-faction/azure-sky-military.md` §3 and §6.7 and `ledger-people-society-faction/northern-accord-expeditionary-wing.md` §3 and §6.1, cited and not restated; no personal bond content survives) *(Author ruling, 2026-10-22: for the duty of the picked detachment at the post below the Twinpost the Wing's two command posts are held by Corin Vale and Gunnar Stavik; `northern-accord-expeditionary-wing.md`.)*
 **Family:** Per the registered concept (§11, author-locked): a cliff-harbor fishing family of the Long Coast holding a boat-share that two lean seasons emptied — the reason he came uphill for Host pay, and the destination of most of his wage. Persons unnamed; naming is a Part 28 Area 20 author act. Shape recorded at §11.4a.
-**Allies / Key Relationship to Hero:** None yet — proximity only; allied-kingdom soldier (`_index.md` row)
+**Allies:** None yet — proximity only; allied-kingdom soldier (`_index.md` row)
 **Antagonists:** Not yet established
 
 ---
@@ -257,7 +259,7 @@ The kingdom system settles which **register** is in play and supplies the **term
 
 ---
 
-**Consistency note, not a registration.** `[DERIVED]` The acknowledgment's constituent order is **fixed and places the vocative first** (§G16.2.2, §G16.2.3). His Section 11 `B39-L10-NAME-06` is **conduct** and is cited here for consistency only — **it is not restated, not re-registered, not given content and not extended, and this block adds nothing to Section 11.** The one thing worth a drafting agent's attention is a **term** fact and belongs here: **the acknowledgment's first slot is the OFFICE-NOUN, not a person's name** (§G16.4.1), so what fills the leading position depends on whether an **office** or a **person** is being addressed — an office-noun in the first case, a birth name or, on a sworn matter, a wind-name in the second. Here it is a birth name, or the wind-name if the speaker chooses; the wind-name is required only in an official court ruling or at the three named rites
+**Consistency note, not a registration.** `[DERIVED]` The acknowledgment's constituent order is **fixed and places the vocative first** (§G16.2.2, §G16.2.3). His Section 11 `B39-L10-NAME-06` is **conduct** and is cited here for consistency only — **it is not restated, not re-registered, not given content and not extended, and this block adds nothing to Section 11.** The one thing worth a drafting agent's attention is a **term** fact and belongs here: **the acknowledgment's first slot is the OFFICE-NOUN, not a person's name** (§G16.4.1), so what fills the leading position depends on whether an **office** or a **person** is being addressed — an office-noun in the first case, a birth name or, on a sworn matter, a wind-name in the second. Here it is a birth name, or the wind-name if the speaker chooses; the wind-name is required only in an official court ruling or at the three named rites.
 
 ---
 
@@ -265,7 +267,7 @@ The kingdom system settles which **register** is in play and supplies the **term
 
 **Depth — constituent count: THREE. He speaks the acknowledgment at its HIGHEST depth.** `[DERIVED]` **Rule P29-13.7.3** puts the **commoner petitioner in formal court** at the highest formality floor, and §G16.2.4 expresses that floor as **all three constituents**. He is an **unranked ranker** of a cliff-harbor fishing household — not a seated official, not palace staff, nothing about him on any standing record — so the whole of it is his to constitute:
 
-> ***"[Office], I stand in hearing. I am [wind-name]. Heard by [wind-name], and by [wind-name]."*** Read [wind-name] as [name] outside an official court ruling or the three named rites: his given name, Brannic, or his wind-name if he chooses; the family name never enters (1A). He still holds a wind-name, and the depth stays THREE constituents (kingdom §G16.1.6)
+> ***"[Office], I stand in hearing. I am [wind-name]. Heard by [wind-name], and by [wind-name]."*** Read [wind-name] as [name] outside an official court ruling or the three named rites: his given name, Brannic, or his wind-name if he chooses; the family name never enters (1A). He still holds a wind-name, and the depth stays THREE constituents (kingdom §G16.1.6).
 
 | # | Constituent | What it does |
 |---|---|---|
@@ -338,16 +340,16 @@ The kingdom system settles which **register** is in play and supplies the **term
 
 **Open and routed — nothing below is filled here.** `[AUTHOR-PENDING]`
 
-- **His wind-name — unset and uncoined.** Every *[wind-name]* above is a **slot**, never a name (Part 28 Area 20; kingdom open item 12). Read as [name] outside an official court ruling or the three named rites
+- **His wind-name — unset and uncoined.** Every *[wind-name]* above is a **slot**, never a name (Part 28 Area 20; kingdom open item 12). Read as [name] outside an official court ruling or the three named rites.
 - **Whether the full form *"Brannic Ost"* is ever spoken as one address, and where** — **not established; the ruling does not fix it and none is fixed here.**
 - **His rank** — not established; §4 above. **Gale military address, the Long Coast Warden's military hat included,** is registered at `gale-kingdom-military.md` §6.11 (kingdom open items 14 and 15, recorded there as resolved), and that register states no form for him.
 - **Whether a withheld acknowledgment is one of the kingdom's few absolute lines, and what the response to it is** — kingdom open item 3.
-- **Whether the Stone Tribunal's proceedings run wholly in the sworn register** — kingdom open item 2. CONFIRMED (kingdom §G16.1.7)
+- **Whether the Stone Tribunal's proceedings run wholly in the sworn register** — kingdom open item 2. CONFIRMED (kingdom §G16.1.7).
 - **The individual titles of Stone Tribunal members** — kingdom open item 6; none coined.
 
 *[B — Address terms; governed by Part 29 Area 16 and by the Gale Relational Address System block on `gale-kingdom-state.md`. Naming habit is Part 39 Layer L10 and lives in Section 11.]*
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -360,14 +362,14 @@ The kingdom system settles which **register** is in play and supplies the **term
 **CPM Holdings (Part 11):** Not established — no value registered: no elixir/resource access asserted
 **Debts and Obligations (money):** OPEN-AREA
 
-*[L — Updated when resources are gained, lost, or significantly altered]*
+*[L — Updated when resources are gained, lost, or significantly altered, or when a debt, wage or promised payment is first written, paid, defaulted or forgiven]*
 
 ---
 
 ## Section 9 — Narrative Role and Arc Status (B/L)
 
 **Side Character Tier (Part 19):** Tier C — Named Incidental (author ruling; the explicit future-recurrence commitment in the registry row is recorded as a narrative hook and does not raise the tier). The depth recorded in this file beyond Tier C is plan baseline, not required, and nothing in this file uses it as a requirement.
-**Narrative Function:** Gale Kingdom Northern Accord soldier; Corin's frontier counterpart; carries an explicit future-recurrence commitment (`_index.md` registry wording — the counterpart phrase is the row's function statement, not a comparison license, and this file derives nothing from it)
+**Narrative Function:** Gale Kingdom Northern Accord soldier; Corin's frontier counterpart; carries an explicit future-recurrence commitment (`_index.md` registry wording, except the counterpart phrase, which the row does not carry: it is not a comparison license, and this file derives nothing from it)
 **Arc Trajectory:** Not yet established — to be defined by author ruling
 **Survival Status:** Active (plan baseline)
 
@@ -388,7 +390,7 @@ The kingdom system settles which **register** is in play and supplies the **term
 
 **Part 39 Registration Status:** Complete — 36/36 Layers addressed, 291/291 dimensions registered, 12 Signatures
 **Registration Date:** 2026-08-24
-**Tier Requirement (Part 39 Area 4.1):** Tier C — mandatory-core six Layers and 1 Signature. The 36 Layers, 12 Signatures, 2 contradiction pairs and 1 costly behavior recorded in this file are plan baseline, not required
+**Tier Guide (Part 39 Area 4):** Tier C — mandatory-core six Layers and 1 Signature. The 36 Layers, 12 Signatures, 2 contradiction pairs and 1 costly behavior recorded in this file are plan baseline, not required
 **Signature Spread (Rule 39.3.3.5):** 12 Signatures across **9 distinct Layers** — L01, L02×2, L04, L05, L06, L22×2, L23×2, L27, L29. **Compliant:** ≥6 distinct Layers (9), ≤3 per Layer (max 2).
 **Immutable core (Rule 39.35.1.1):** **exactly 2** of the 12, author-locked — `L22-PACK-99` (EVERYTHING LASHED AND PROVISIONED PAST NEED) and `L23-MONEY-99` (THE WAGE SENT HOME FIRST). Everything else is free to move.
 **Cross-character comparison (author ruling):** none registered. Each character is registered separately; overlaps with any other registration are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide via AskUserQuestion. No collision-axis material appears in this file or the index.
@@ -409,6 +411,7 @@ The kingdom system settles which **register** is in play and supplies the **term
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 **Group I — Body and Senses (L01–L05)**
 
@@ -827,7 +830,8 @@ OPEN-AREA
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Ost → parents and the cliff-harbor household (persons unnamed — naming is a Part 28 Area 20 author act).** `L14-DELTA-10` reverts to an earlier, superseded version of himself entirely: in that house he is the son who left, and the uphill years do not travel down the cliff with him. `L14-TRIGGER-03` debt owed, in one direction — the boat-share, and what emptying it cost them. `L14-PHYSICAL` he does the boat's work without being asked and without deciding to: gear checked, cordage spliced, the store counted. `L14-FORBIDDEN` what the money is for, in either direction — the arithmetic is done and not discussed. `L14-STABILITY-01` stable; held for years and expected to hold. `L14-WITNESS-02` the delta disappears entirely in company and returns in private. *(Living/dead status, the household's exact shape, and the boat's present condition: not established — author's to set.)*
 
@@ -845,11 +849,11 @@ OPEN-AREA
 
 ### 11.5 — Collective Code Binding (B/L)
 
-> **BOUND, LIVE CODE.** The Part 37 Area 2.6 **Gale Kingdom Collective Behavior Code** was registered at `ledger-people-society-faction/gale-kingdom-state.md`, and **Brannic Ost is one of its five bound members**. Its shared conduct is **FEW RULES, ABSOLUTE** and **SPOKEN INTO THE WIND**. The faction block enters his seam verbatim as his per-member deviation entry; **this sub-section is the reciprocal character-side cross-reference the block calls for.** **Every `L19` value below is the one registered; no conduct is re-registered here.**
+> **BOUND, LIVE CODE.** The Part 37 Area 2.6 **Gale Kingdom Collective Behavior Code** was registered at `ledger-people-society-faction/gale-kingdom-state.md`, and **Brannic Ost is one of its seven bound members**. Its shared conduct is **FEW RULES, ABSOLUTE** and **SPOKEN INTO THE WIND**. The faction block enters his seam verbatim as his per-member deviation entry; **this sub-section is the reciprocal character-side cross-reference the block calls for.** **Every `L19` value below is the one registered; no conduct is re-registered here.**
 
 **Named collectives:** **Gale Kingdom ruling-state code — BOUND to the LIVE Collective Behavior Code** (`gale-kingdom-state.md`, Part 37 Area 2.6 addendum, registered; cross-ref §§7.2–7.4). **Northern Accord Expeditionary Wing — BOUND to its own LIVE Collective Behavior Code** (`ledger-people-society-faction/northern-accord-expeditionary-wing.md`, Part 37 Area 2.6 addendum, registered) `[ASKED]` — see the binding note below. **Still pending:** the Long Coast as a cultural collective (`gale-kingdom.md` §5.1 — **block ABSENT**).
 
-> **THE WING BINDING.** `[ASKED]` The author ruled that the Wing is **one combined bilateral formation containing both Azure Sky and Gale soldiers, serving together** — not two same-named contributions — and commissioned its Collective Behavior Code. **That block exists and Brannic Ost is one of its three bound members**, entered there with his own per-member row. The code's shared conduct is **one author-locked provision — NOBODY PATROLS ALONE**: every patrol is mixed, never a party from one kingdom only, **enforced without exception, including when it is inconvenient and when it costs time the corridor does not have.** **It has exactly one provision, that is deliberate, and it is complete as registered — it is not a partial code awaiting more.**
+> **THE WING BINDING.** `[ASKED]` The author ruled that the Wing is **one combined bilateral formation containing both Azure Sky and Gale soldiers, serving together** — not two same-named contributions — and commissioned its Collective Behavior Code. **That block exists and Brannic Ost is one of its four bound members**, entered there with his own per-member row. The code's shared conduct is **one author-locked provision — NOBODY PATROLS ALONE**: every patrol is mixed, never a party from one kingdom only, **enforced without exception, including when it is inconvenient and when it costs time the corridor does not have.** **It has exactly one provision, that is deliberate, and it is complete as registered — it is not a partial code awaiting more.**
 >
 > **His Gale Kingdom binding is untouched and stands in full.** This is an **addition, not a routing away.** Where he stands in a scene under more than one code, **each code is rendered on its own terms, and the Rule 39.23.1.3 group-scene test is applied per code, not per room.**
 >
@@ -892,7 +896,7 @@ OPEN-AREA
 **Reputation gap (`L33-REP-99`):** no reputation established — an unremarked Wing ranker; at most, within his own contingent, the man who has the spare. Nothing wider exists and nothing is invented.
 **Last revised:** 2026-08-24 (registration).
 
-*[L — 11.1 non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -900,19 +904,14 @@ OPEN-AREA
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `L22-PACK-99` (EVERYTHING LASHED AND PROVISIONED PAST NEED), `L23-MONEY-99` (THE WAGE SENT HOME FIRST) — two Signatures, author-locked, unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-08-24 |
-| P1 | — (PLANNED) | First kill — THE THING HE COULD NOT MAKE FAST: `L25-KILL-01` registered live as the Provisional best-supported reading (peace-era alliance patrol; no history invented) `[DERIVED — flagged for Check #21]` | T-1 | `L25-KILL-01` → `-02`/`-04` shading; `L20-DEAD-02` | Has not killed | The body handled the way gear is handled — squared, covered, made fast, the words skipped; surrounding conduct author-ruled at the event | Provisional / Permanent once set | author ruling at Check #21 (Rule 39.42.5.2) | Registration (drift map row 1) — **status: PLANNED [PROVISIONAL]** | 2026-08-24 |
-| P2 | — (PLANNED) | First significant defeat — THE LOAD GROWS `[DERIVED — flagged for Check #21]` | T-1 | `L28-LOSE-07` execution; `L36-COST-99` intensity; `L22-NAV-99` conditionally | The provisioning at its current weight | Whatever ran short is carried thereafter; the immutable enlarges rather than moves, and the cost sharpens | Permanent | none pre-declared; Check #21 | Registration (drift map row 2) — **status: PLANNED** | 2026-08-24 |
-| P3 | — (PLANNED) | First PIS-5 — HE IS CAUGHT SHORT (author-locked worst moment) | T-5 | `L27-PIS5-99`; `L05-STRESS-99` execution; `L07-FORBID-99` breached | The pack as the answer to every question | The one event his life is arranged against; the inventorying continues and stops helping | Temporary in execution; Permanent residue (the first proven shortfall) | recovery per Rule 39.31.1.3: the stores made good by his own hand, the pack closed on a full count; Check #21 | Registration (drift map row 3) — **status: PLANNED** | 2026-08-24 |
-| P4 | — (PLANNED) | Realm/tier crossing | T-4 | — | — | [Author-gated — the row was logged when his condition was deliberately unclassified; **the Part 3 classification act has since occurred** (§2 — **Champion Level 2 Mid**, supplied), so **Check #21 D-4 is recorded as fired.** The row is deliberately not written here — its content is an author decision and no crossing has occurred] | [N-A pending] | author classification act | Registration (drift map row 4) — **status: PLANNED [GATED]**; row rationale routed to Check #21, no drift executed | 2026-08-24 |
-| P5 | — (PLANNED) | Age-band crossing | T-8 | — | — | [Author-gated — band deliberately unset; mapped when `L30-BAND` is ruled] | [N-A pending] | author band ruling | Registration (drift map row 5) — **status: PLANNED [GATED]** | 2026-08-24 |
-| P6 | — (PLANNED) | Loss of the most significant registered relationship (the cliff-harbor household and its boat-share) — THE WAGE WITH NOWHERE TO GO `[DERIVED — flagged for Check #21]` | T-2 | `L23-MONEY-99` execution; `L22-PACK-99` execution; `L06-RISK-99`; `L33-INTIMATE-07` | The wage aimed at a living household | The division survives its destination: money set aside and set aside, the margin a habit with no season attached | Permanent | none pre-declared; Check #21 (Rule 39.42.3.1) | Registration (drift map row 6) — **status: PLANNED** | 2026-08-24 |
-| A1 | — (AMENDMENT; not a drift event) | Author ruling: the spoken wind-name is required only in an official court ruling or at the three named rites and is available elsewhere. **Supersedes in part** the sworn-register wording of the Relational Address section parts 1, 1A, 2 and 3 and error row 7 (a birth-name term in constituent 2); the family-name rule ("I am Ost" stays wrong) and the given-name ruling stand. Rows P1 to P6 are unaffected | — | none: address TERMS only; `B39-L10-NAME-06` untouched, and no Section 11 dimension line is created, altered or implied | The wind-name the sworn-register term, with any birth-name term in constituent 2 an error | The wind-name required only in an official court ruling or at the three named rites; his given name Brannic may fill constituent 2 elsewhere; the family name never does | Permanent (author-ruled) | none pre-declared; the author's | author ruling — *"remove the wind-name mandatory check apart from official court rulings"*; *"All five registered files now, one yes each"* | 2026-10-03 |
+| A1 | — (AMENDMENT; not a drift event) | Author ruling: the spoken wind-name is required only in an official court ruling or at the three named rites and is available elsewhere. **Supersedes in part** the sworn-register wording of the Relational Address section parts 1, 1A, 2 and 3 and error row 7 (a birth-name term in constituent 2); the family-name rule ("I am Ost" stays wrong) and the given-name ruling stand. Rows 1 to 6 of the 11.6 Conditional Drift Map are unaffected | — | none: address TERMS only; `B39-L10-NAME-06` untouched, and no Section 11 dimension line is created, altered or implied | The wind-name the sworn-register term, with any birth-name term in constituent 2 an error | The wind-name required only in an official court ruling or at the three named rites; his given name Brannic may fill constituent 2 elsewhere; the family name never does | Permanent (author-ruled) | none pre-declared; the author's | author ruling — *"remove the wind-name mandatory check apart from official court rulings"*; *"All five registered files now, one yes each"* | 2026-10-03 |
 
 **Superseded behaviors available for reversion (Part 39 P39-10):**
 
@@ -920,7 +919,7 @@ OPEN-AREA
 |---|---|---|---|
 | (none) | No superseded conduct exists — this is the character's first registration. The coast conduct is not superseded behavior: it is live, registered across the Layer set, and its surfacing under exhaustion is a registered Signature (`L27-FATIGUE-99`), not a reversion | — | — |
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -943,6 +942,19 @@ OPEN-AREA
 **Last changed:** none recorded at story start
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
+
+---
+
+## Section 14 — Evolution Entries (L)
+
+*[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
+
+**Reset note:** none
+
+| # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
+|---|---|---|---|---|---|---|---|---|
+
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

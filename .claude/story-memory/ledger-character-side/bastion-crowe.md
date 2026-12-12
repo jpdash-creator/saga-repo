@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.2 Voice Determinants, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39
 **Ledger Type:** Side Character — Tier B (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -18,7 +18,7 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description:** He walks heavily, his boots striking the boards as if the floor might give, and he turns a flat brass disc (the piece he sets on his maps for a patrol) from palm to palm. His face, hair, build, height and age are not given (OPEN-AREA; deliberately not invented, per the Establishment Rule).
-**Voice Register (per Part 29):** **REGISTERED.** Schema is **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the hero template and does not govern this file.**
+**Voice Register (per Part 29) (B/L):** **REGISTERED.** Schema is **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the hero template and does not govern this file.**
 
 > ### ⚠️ TIER B DEPTH — WHAT §4.3.3 ENTITLES HIM TO, STATED FIRST BECAUSE IT BOUNDS EVERY LINE BELOW. `[DERIVED]` *(scope determination; flagged for author confirmation)*
 > **He is a Tier B side character (§4 of the file header; §9; author instruction), and Part 29 §4.3.3's clause for his category is exactly one sentence:** *"Tier B side characters have a consistent voice within their limited scope."* **The Tier A entitlement in the same paragraph — a voice *"as distinct and governed as any hero or villain voice"* — is expressly NOT claimed for him, is not written here, and may not be read out of the length of this field.**
@@ -183,6 +183,8 @@
 - **Standing canon, honoured absolutely: no war has existed in his lifetime to blood anyone.** The Twin Host last mobilised three generations ago (`azure-sky-kingdom-state.md` §7.4). **No combat history is invented by this field**, `B39-L25-KILL-99`'s Provisional not-killed reading stands untouched, and **no line above presumes a battle, a campaign, a kill, a wound or a veteran's authority.** Every reference to opposition in element 3 is **an exercise, a briefing, or an expected future**, which is exactly what the registered material supports.
 - **No canon was invented.** No figure, address form, unit name, age, ideology, PIS level, affinity, Heart level, soul rung, technology tier or relationship is established by this field.
 
+*[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
+
 ---
 
 ## Section 2 — Classification (B/L)
@@ -204,7 +206,7 @@
 
 > **Classification note — cultivation classification supplied by the author.** The realm-unclassified discipline — authority rendered via the sensory register, no numeric classification — does not apply to the three fields the author has supplied (Cultivation Realm, CA, TA). It **remains in force for every field still marked "Not yet established"** above: nothing further is inferred from the supplied values, and no realm-, affinity- or tier-derived figure is estimated anywhere in this file. The sensory-register convention for rendering authority in prose is a narration choice and is unaffected by the arrival of a number in this Section.
 
-*[L — Updated at every breakthrough, classification change, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -212,7 +214,7 @@
 
 **Signature Named Moves (Part 6):** Not yet established — to be defined in prose
 
-**Innate Moves (Part 6 Area 12):** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
+**Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
 
 **Manual Kit (Part 42):** MAN-BAS-SAB-009; MAN-INT-SAB-003. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit BSC`.
 
@@ -240,7 +242,7 @@
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -250,7 +252,7 @@
 **Active Psychological Wounds:** Not yet established — to be defined by author ruling
 **Psychological Archetype (Part 18 — villains only):** N/A — Side Character classification
 
-*[L — Updated at every PIS-3+ change or new wound event]*
+*[L — Updated at every PIS-4+ change or new wound event; PIS-3 events are a one-line tally per Section (Part 26 Area 1.3)]*
 
 ---
 
@@ -262,7 +264,7 @@
 **Resolved Consequence Events:** OPEN-AREA
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** OPEN-AREA
 
-*[L — Updated after every CSS-3+ event]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
@@ -270,7 +272,7 @@
 
 **Faction Affiliation (Part 22):** Azure Sky Kingdom (Ruling State) — Marshal-Lieutenant, the Grand Marshal's office, seconded to the Skysworn, the cultivation-side front-line military order (order per author instruction; order canon: ledger-people-society-faction/azure-sky-kingdom-state.md §7.4)
 **Affiliation Bonds (Part 23):** Reports to Grand Marshal Ossian Kade, sole commander of both military orders (office fact — azure-sky-kingdom-state.md §7.4; cross-ref: ossian-kade.md). Carries the cultivation-side oath *(new canon proposed: derived office fact — the Skysworn are "directly sworn to the cultivation-side oath" and "bound by personal oath rather than birthright," §7.4; an officer of the order carrying the order's oath follows structurally; author may confirm or amend)*. No personal or informal bonds established.
-**Allies:** None established. Structural office peer: Marshal-Lieutenant Isolde Farrow, the other holder of the rank, assigned to the Azure Guard (office fact only — rank parallel per author instruction; cross-ref: isolde-farrow.md; no relationship content of any kind is established between them).
+**Allies:** None established. Structural office peer: Marshal-Lieutenant Isolde Farrow, the other holder of the rank, assigned to the Azure Guard (office fact only — rank parallel per author instruction; cross-ref: isolde-farrow.md; no relationship content of any kind is established between them); Trust Capital: OPEN-AREA.
 **Antagonists:** Not yet established — to be defined in prose
 
 ---
@@ -348,7 +350,7 @@
 
 ---
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -360,7 +362,7 @@
 **CPM Holdings (Part 11):** Not yet established — to be defined in prose
 **Debts and Obligations (money):** OPEN-AREA
 
-*[L — Updated when resources are gained, lost, or significantly altered]*
+*[L — Updated when resources are gained, lost, or significantly altered, or when a debt, wage or promised payment is first written, paid, defaulted or forgiven]*
 
 ---
 
@@ -388,8 +390,8 @@
 
 **Part 39 Registration Status:** Complete — 36/36 Layers addressed, 291/291 dimensions registered, 13 Signatures
 **Registration Date:** 2026-08-24
-**Tier Requirement (Part 39 Area 4.1):** Side Character Tier B — all 36 Layers, minimum 12 Signatures, 2 contradiction pairs, 1 costly behavior, six usual drift entries. *(Storage note: Tier B normally registers in the `_index.md` abbreviated block; this character carries a full ledger file by the standing author-directed exception recorded in the header's Ledger Type field, and the index row points here per Area 2.11.)*
-**Signature Spread (Rule 39.3.3.5):** 13 Signatures across **12 distinct Layers** — L01, L02, L06, L09, L11, L15×2, L16, L23, L24, L25, L28, L29. **Compliant:** ≥6 distinct Layers (12), ≤3 per Layer (max 2).
+**Tier Guide (Part 39 Area 4):** Side Character Tier B — all 36 Layers, 12 Signatures, 2 contradiction pairs, 1 costly behavior (counts are guides; a short count is information only), six usual drift entries. *(Storage note: a Tier B character carries a full ledger file, and the registry row in `_index.md` points at it (Part 37 Threshold C-1; Part 39 Area 41.3).)*
+**Signature Spread (Rule 39.3.3.5):** 13 Signatures across **12 distinct Layers** — L01, L02, L06, L09, L11, L15×2, L16, L23, L24, L25, L28, L29. **Within the guide:** six or more distinct Layers (12), about three or fewer per Layer (max 2).
 **Immutable core (Rule 39.35.1.1):** **exactly 2** of the 13, author-locked — `L24-SESSION-99` (THE GAMES) and `L15-ANNOUNCE-99` (NAMING IT OUT LOUD).
 **Cross-character comparison (author ruling):** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
 **Provenance and evidence regime:** Scene chronicles in world files are not cited for behavior; structural canon is cited freely (`azure-sky-kingdom-state.md` §7.2, §7.4; `azure-sky-kingdom.md` §2–3, §5).
@@ -413,6 +415,7 @@
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 **Group I — Body and Senses (L01–L05)**
 
@@ -609,7 +612,7 @@
 
 **Group V — World (L19–L23)**
 
-*(Binding: Azure Sky Kingdom state code, AZS §7.2 doctrine; the Skysworn order code, AZS §7.4. Collective Behavior Code blocks pending on the faction ledger — see 11.5.)*
+*(Binding: the Azure Sky Kingdom Collective Behavior Code, registered on the faction ledger; the AZS §7.2 doctrine; the Skysworn's canon description, AZS §7.4. A distinct Skysworn code is not established. See 11.5.)*
 
 - `B39-L19-CONFORM-99` — full conformance to the Skysworn code, inhabited with appetite: the drill, the oath-rites, the field standards are the game's rules and he plays by them entirely `[DERIVED]`
 - `B39-L19-SEAM-99` — the named seam is Proportional Investment (AZS §7.2): he keeps every code exactly except the doctrine of how much readiness is enough — there his exercise tempo runs past the doctrine's spirit, openly, at standing friction with the offices that fund and staff it `[DERIVED]` *(ties the author-locked cost, 11.3)*
@@ -805,7 +808,7 @@
 | 12 | `B39-L28-AMBIG-99` | **THE EXERCISE THAT PROVES NOTHING** — an ambiguous result gnaws at him: a game that cannot fail honestly is redesigned until it can, and he will not run a scenario twice that cannot produce a verdict | **L34-CLASS-06** sustained conditions: a career of exercises that could only ever prove so much — the itch is that career's sediment, sharpened rather than soothed by every game that ended in shrugs. `L34-STATUS-02` ledger-established. `L34-KNOWN-01` knows it and would say so — an unfalsifiable exercise is a parade. `L34-END-10` nothing short of the terminal states of Part 26 | No |
 | 13 | `B39-L29-TOLER-99` | **HE HAS NEVER BEEN BORED** — waiting converts to preparation so completely that he has never experienced it as waiting; the institution that waits is served by the one man for whom the interval has never once been empty | **L34-CLASS-06** sustained conditions: a front-line order in a three-generation peace is an institution that waits, and he was formed inside it — the conversion was survival before it was craft. `L34-STATUS-02` ledger-established. `L34-KNOWN-05` knows he is never idle; would be genuinely surprised to be told he has been waiting his whole career. `L34-END-08` sustained conditions of the opposite kind: a war long enough to make waiting precious | No |
 
-**Spread check (Rule 39.3.3.5):** 13 Signatures across **12 distinct Layers** — L01 (1), L02 (1), L06 (1), L09 (1), L11 (1), L15 (2), L16 (1), L23 (1), L24 (1), L25 (1), L28 (1), L29 (1). **Compliant:** ≥6 distinct Layers, ≤3 per Layer, ≥12 Signatures.
+**Spread check (Rule 39.3.3.5):** 13 Signatures across **12 distinct Layers** — L01 (1), L02 (1), L06 (1), L09 (1), L11 (1), L15 (2), L16 (1), L23 (1), L24 (1), L25 (1), L28 (1), L29 (1). **Within the guide:** six or more distinct Layers, about three or fewer per Layer, 12 Signatures.
 **Immutable count (Rule 39.35.1.1):** exactly 2 of 13 — `L24-SESSION-99` and `L15-ANNOUNCE-99` (author-locked).
 **Renderability check (Rule 39.3.3.3):** all thirteen can be shown in a single beat without narrator explanation. Compliant.
 **Signature provenance note:** Signatures 1–3 are the author's locked conducts (`[ASKED]`). Signatures 4–13 are drawn from the derivation's Signature soil for the locked concept, per registration mechanics; their values are `[DERIVED]` and confirmed by the locked concept, and their Signature designation is recorded here as a registration act, not an author line-item.
@@ -863,7 +866,8 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Crowe → parents / guardians (usual entry).** None established in canon (§1, §7; derivation G10 — the concept deliberately leaves the household unspecified). Entry registered RESERVED, not invented; cells fill when the author creates any.
 
@@ -881,9 +885,10 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** the Azure Sky Kingdom ruling state; the Skysworn code. Collective Behavior Code blocks are pending on the faction ledger (Part 37 Area 2.6); until they are registered there, conformance is recorded against the order's canon description (AZS §7.2, §7.4).
+**Active collective codes:** the Azure Sky Kingdom Collective Behavior Code, registered on the faction ledger (`ledger-people-society-faction/azure-sky-kingdom-state.md`, Code Status: Registered), where Bastion Crowe is listed among the bound members and holds a per-member entry. Whether the Skysworn carries a distinct code of its own is not established (`ledger-people-society-faction/azure-sky-military.md`). His conformance to the order is recorded at order level, against the order's canon description (AZS §7.2, §7.4), and the words "the Skysworn code" in the Conformance value (here and in 11.1) name that conformance, not a separate Collective Behavior Code.
 **Conformance — `L19-CONFORM-99`:** full conformance to the Skysworn code, inhabited with appetite — the drill, the oath-rites and the field standards are the game's rules, and he plays by them entirely.
 **Deviation seam — `L19-SEAM-99`:** Proportional Investment (AZS §7.2) — every code kept exactly except the doctrine of how much readiness is enough; his exercise tempo runs past its spirit, openly, at standing friction with the offices that fund and staff it.
+**Rank modulation (`L19-RANKMOD-99`):** rank changes his audience, not his conduct: the same manner to the Crown and the recruit; what scales with rank is only how expensive his honesty is `[DERIVED]`
 **Doctrine note:** the Non-Aggression Default and Paired Legitimacy (AZS §7.2) are state doctrine he serves, not codes he authored; their conduct faces are registered at `L06-RULE-99`, `L06-DILEM-99`, `L25-ESCAL-99`, `L18-COLLIDE-99`. His carrying of the cultivation-side oath is §7-proposed new canon, flagged for author confirmation; nothing in this Section depends on its resolution.
 
 ---
@@ -915,7 +920,7 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 **Reputation gap (`L33-REP-99`):** split — the army's story is the master of invented wars, half affection, half joke; the capital's story is the man who plays soldiers with real soldiers. Nobody's story includes the ledger, which is the point.
 **Last revised:** 2026-08-24 (registration).
 
-*[L — 11.1 non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -923,22 +928,19 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `L24-SESSION-99` (THE GAMES), `L15-ANNOUNCE-99` (NAMING IT OUT LOUD) — two Signatures, unmoved since registration. *(Author-locked.)*
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-08-24 |
-| P1 | — (PLANNED) | First kill — no kill history exists in canon and none is invented; `L25-KILL-99` carries the Provisional not-killed reading, flagged | T-1 | `L25-KILL-99`; `L27-GRIEF-99`; `L24-SESSION-99` execution texture | The untested variable, planned for in several versions | THE FIRST TESTED DATUM — the first entry of tested fact in the private ledger; the containing scenario re-run once and retired; the cheer over that table never fully returns | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 1) — **status: PLANNED `[DERIVED]`, author-gated** | 2026-08-24 |
-| P2 | — (PLANNED) | First significant defeat — THE SCENARIO HE DID NOT WRITE | T-1 | `L15-DELEG-99`; `L24-SESSION-99` authorship; `L36-SUBOPT-99` intensity | Sole scenario authorship | The blind spot proved; scenario authorship opened to other hands — the library rebuilt by many authors | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 2) — **status: PLANNED `[DERIVED]`** | 2026-08-24 |
-| P3 | — (PLANNED) | First PIS-5 event — HE IS PROVED RIGHT THE WORST WAY | T-5 | `L27-PIS5-99`; `L11-MECH-99` suppressed; `L24-SESSION-99` runs silent (texture only) | The cheer and the games running bright | The contingency everyone called absurd arrives; being right costs more than being wrong would have — the only one ready, and unable to save them anyway | Temporary | author-ruled; recovery requires an event (Part 26) | Registration (drift map row 3) — **status: PLANNED `[ASKED]`, author-locked** | 2026-08-24 |
-| P4 | — (PLANNED) | Realm/tier crossing — author-gated; the row was logged when he was realm-unclassified, and the author has since classified him (§2 — **Ruler Level 1 Mid**, supplied). This row still classifies nothing and executes nothing | T-4 | — | — | THE TABLES ARE REDRAWN — conditional proposal, **unexecuted**; the trigger is a **crossing**, none has occurred, and the classification act itself is routed to Check #21 under Rule 39.42.5.2 rather than resolved here | Author-gated (Permanent proposed) | none pre-declared; Check #21 | Registration (drift map row 4) — **status: PLANNED `[DERIVED]`, author-gated**; row rationale corrected, no drift executed | 2026-08-24 |
-| P5 | — (PLANNED) | Age-band crossing — author-gated: age band unestablished (§1; Rule 39.2.3.2); this row sets none | T-8 | — | — | THE GAME ACQUIRES AN HEIR — conditional proposal, live only when the author fixes his age and a band boundary is crossed | Author-gated (Permanent proposed) | none pre-declared; Check #21 | Registration (drift map row 5) — **status: PLANNED `[DERIVED]`, author-gated** | 2026-08-24 |
-| P6 | — (PLANNED) | Loss of the most significant registered relationship (provisionally the sworn ranks as a class — the line itself; identification flagged for the author) — THE LINE BREAKS | T-2 | `L25-OPEN-99`; `L15-ROOM-99`; `L13-DOWN-99`; `L15-DEGRADE-99` | Command from inside the line | He stops fighting from inside the line — pulled out, ordered back, or unable to make himself stand there again | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 6) — **status: PLANNED `[ASKED]`, author-locked** | 2026-08-24 |
 
-**Superseded behaviors available for reversion (Part 39 P39-10):** none — no drift has executed, and no pre-registration behavioral history exists in canon (he has never appeared in any prose; nothing was ever withdrawn for him — the slate was clean by construction). The table opens when the first drift row executes.
+**Superseded behaviors available for reversion (Part 39 P39-10):**
+| Code | Superseded value | Reverts under | Last seen |
+|---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -961,6 +963,19 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 **Last changed:** none recorded at story start
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
+
+---
+
+## Section 14 — Evolution Entries (L)
+
+*[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
+
+**Reset note:** none
+
+| # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
+|---|---|---|---|---|---|---|---|---|
+
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

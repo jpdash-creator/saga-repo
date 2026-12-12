@@ -4,20 +4,30 @@
 **Location Tier (Part 13 Area 2.1):** Tier 2 — Town (a naval port, Azure Sky Kingdom, southern coast)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-authored, `consulted`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
-> **Depth standard: Proportionality Exception.** Only what the prose established. **Nothing is inferred.**
+> **Depth standard: Proportionality Exception.** Only what is established. **Nothing is inferred.**
 >
-> **Azure Sky coastal entity.** The Azure Sky Kingdom holds a southern coast and a standing fleet (`azure-sky-kingdom.md` §5.1, `azure-sky-military.md`). **Gale's Long Coast, Long Coast Fleet, Shipwrights' Order, harbor-lords and Long Coast Warden are cited nowhere in this file**: they are that kingdom's, on its **eastern** maritime frontier.
+> **Azure Sky coastal entity.** The Azure Sky Kingdom holds a southern coast and a standing fleet (`ledger-worlds-location/azure-sky-kingdom.md` §5.1, `azure-sky-military.md`). **Gale's Long Coast, Long Coast Fleet, Shipwrights' Order, harbor-lords and Long Coast Warden are cited nowhere in this file**: they are that kingdom's, on its **eastern** maritime frontier.
 
 ---
 
 ## Section 1 — Identity and Classification (B)
 
 **Full Name:** Farrowharbor
-**Naming etymology (established, immutable — author-supplied at spec build, delivered in prose):** named for **a *farrow* of rocky islets** guarding the approach.
-**Containing Kingdom:** Azure Sky Kingdom (cross-ref: `azure-sky-kingdom.md`) — **southern coast.**
+**Naming etymology (established, immutable — author-supplied at spec build):** named for **a *farrow* of rocky islets** guarding the approach.
+**Common Name / Aliases:** OPEN-AREA
+**Location Tier (Part 13 Area 2.1):** Tier 2 Town (a naval port, Azure Sky Kingdom, southern coast)
+**Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** OPEN-AREA
+**Sacred Ground Status (Part 13 Area 9):** OPEN-AREA
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** ledger-worlds-location/azure-sky-kingdom.md (the town stands on the Azure Sky southern coast; see Containing Kingdom below)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
+**Containing Kingdom:** Azure Sky Kingdom (cross-ref: `ledger-worlds-location/azure-sky-kingdom.md`) — **southern coast.**
 **Physical Description (author-authored, pre-prose — immutable):** The kingdom's **fleet home port**. **The keels go down here and the war fleet winters here.** The approach lies **behind a farrow of rocky islets that no man can find a way in through unless he has been sailing it since he was a boy.**
 **Cultural Association (Part 25):** A working naval port. Not separately established beyond that.
 
@@ -25,14 +35,22 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Position:** **The southern coast of the Azure Sky Kingdom.** `azure-sky-kingdom.md` §5.1 fixes the southern frontier as **open plain transitioning to the Lyraen lowland basin**; the coast lies beyond that. **The sea it faces is the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `southern-sea.md`), and **the Lyraen delta lies about 200 km east along the coast** (same ruling; `ledger-worlds-distance/_index.md` DIST-015). **The rest of its coastal geography and the distance from Azorion (a SKETCH, DIST-008) are NOT established** and are not inferred.
-**Travel time:** SKETCH only: see `ledger-worlds-distance/_index.md` DIST-008.
+**Position:** **The southern coast of the Azure Sky Kingdom.** `ledger-worlds-location/azure-sky-kingdom.md` §5.1 fixes the southern frontier as **open plain transitioning to the Lyraen lowland basin**; the coast lies beyond that. **The sea it faces is the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `southern-sea.md`), and **the Lyraen delta lies about 200 km east along the coast** (same ruling; `ledger-worlds-distance/_index.md` DIST-015). **The rest of its coastal geography and the distance from Azorion (a SKETCH, DIST-008) are NOT established** and are not inferred.
+**Distance from Key Reference Points (Part 14 CMS):** OPEN-AREA
+**Travel Time from Key Points (Part 15):** SKETCH only: see `ledger-worlds-distance/_index.md` DIST-008.
+**Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA
+**Dominant Affinity Presence (Part 4):** OPEN-AREA
+**Cultivation Synergy % (CS%) (Part 31 Area 21):** OPEN-AREA
+**Technology Synergy % (TS%) (Part 31 Area 21):** OPEN-AREA
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 ---
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction:** Azure Sky Kingdom sovereign territory.
+**Contested Status:** OPEN-AREA
 **Military Significance:** **Home port of the Azure Sky fleet; the war fleet winters here and keels are laid here.** The fleet's own structure lives at `azure-sky-military.md` and is **cross-referenced, never duplicated**.
 **Known Characters Present:** None resident. OPEN-AREA: a first Area may show who is present here.
 **OPEN-AREA:** a first Area may show the port's administration, its dealings with the capital and its coastal officers. None is established here.
@@ -47,6 +65,10 @@
 ---
 
 ## Section 5 — Lore (Part 28 Area 17)
+
+**Schema:** Part 28 Area 17.2, Location Domain (town tier)
+**Depth Standard:** Part 28 Area 17.3, Proportionality Exception: populated to what is established; every other axis reads not established.
+**Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 ### 5.1 — The Approach
 
@@ -63,4 +85,8 @@ The islets are the port's defence and its character at once: **an approach no on
 | 3 | Population, governance, founding, Part 13 classification, CS%/TS% | Not established; kingdom figures **not inherited** |
 
 ---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Region (contained within Nine Suns Continent)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -14,10 +14,14 @@
 **Common Name / Aliases:** The Highlands
 **Location Tier (Part 13):** Sub-World — continental region-scale; one of five canonical internal geographic regions of the Nine Suns Continent
 **Cosmological Area (Part 13):** Sub-region of Nine Suns Continent (cross-ref: nine-suns-continent.md)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** Cultivation-dominant with dual-track exceptions — cultivation-dominant kingdoms cluster here given high ambient energy density rewarding the investment; Azure Sky Kingdom (Balanced) is the notable dual-track exception
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** nine-suns-continent.md (the region is one of the five internal regions of the Nine Suns Continent, Cosmological Area line above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The mid-continent plateau and mountain belt of the Nine Suns Continent. Occupies the center of the continent. Bounded on the north by the Windward Range; contains the Aerie Plateau. Home to Azure Sky Kingdom and Gale Kingdom. Cultivation-dominant kingdoms cluster here due to high ambient energy density.
 **Cultural Association (Part 25):** Cultivation-dominant culture predominates; dual-track integration (Azure Sky) and wind-affinity depth (Gale) are the region's two defining cultural expressions; paired-versus-singular oath ideology is the continental cultural axis anchored here
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Wind (prominent — Gale Kingdom's founding identity and Windward Range proximity); Mixed (Azure Sky Kingdom's dual-track zone)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 70% — cultivation-heavy sub-region; above the continental average
 **Technology Synergy % (TS%) (Part 31 Area 21):** 55% — below continental average in most sub-zones; Azure Sky pulls the regional TS% above zero
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as regional civilizational balance shifts]*
 
@@ -64,3 +70,9 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 [Lore subsections to be populated as prose evidence accumulates — geographic, cultural, ambient energy, kingdom relationships]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

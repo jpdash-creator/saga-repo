@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Highland Plateau (within Gale Kingdom, Central Highlands)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.4
 
 ---
@@ -19,10 +19,10 @@
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
-**Physical Description:** The high central tableland of the Gale Kingdom's territory (the kingdom's central heartland, `gale-kingdom.md` §5.1). The kingdom descends from this plateau eastward to the Long Coast. Aerion the First-Winged gathered the Aerie Plateau clans here at the Gale founding. The Aerie Palace is situated here. The plateau is cultivation-terraced (modest yield). Home to the Aerie Plateau Governor (a direct appointee of the Wind-Crown). Wind-academy monasteries and the Oath-Voices oral tradition are grounded here.
+**Immediate Parent (file name):** central-highlands.md (the plateau lies in the Central Highlands region, §5.1; Gale Kingdom holds it, Section 3)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
+**Physical Description:** The high central tableland of the Gale Kingdom's territory (the kingdom's central heartland, `ledger-worlds-location/gale-kingdom.md` §5.1). The kingdom descends from this plateau eastward to the Long Coast. Aerion the First-Winged gathered the Aerie Plateau clans here at the Gale founding. The Aerie Palace is situated here. The plateau is cultivation-terraced (modest yield). Home to the Aerie Plateau Governor (a direct appointee of the Wind-Crown). Wind-academy monasteries and the Oath-Voices oral tradition are grounded here.
 **Cultural Association (Part 25):** Wind-affinity cultivation; the sacred origin of Gale Kingdom; the Returning Wing belief (Aerion's wind-spirit still circles the Windward Range) is broadly held on the Aerie Plateau; Dragon-Human lineage culture
 
 ---
@@ -36,6 +36,7 @@
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 75% — cultivation-dominant sub-zone; highest CS% in Gale Kingdom territory
 **Technology Synergy % (TS%) (Part 31 Area 21):** 30% — low technology presence; cultivation terracing is low-yield; the plateau is culturally wind-oriented
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as plateau civilizational balance shifts]*
 
@@ -84,7 +85,7 @@ Wind first and last, steady from the east, with a dry rattle in the short grass 
 
 **The plateau read by its wind.** In early spring the east wind comes up cold, thin and clear out of the Tempest Valleys; read from the open edge of the palace terrace, it gives the plateau in order: the long steady press of wind along the foot of the Windward Range, where the mountain narrows it to one course; a warmer current off the terraced fields, each ledge of them handing back a little of the sun; and the high ground where the masts of the Kite Line stand one after another. Below the masts the road runs down to Highgale, an hour at a rider's pace to the east-south-east (DIST-011 in `ledger-worlds-distance/_index.md`), and the city lies at the end of it on the plateau floor with its smoke leaning west (`highgale.md`).
 
-**The Kite Line, its northern end and its stop.** The line is a row of masts on the plateau's high ground, one after another, each whistling on its kite-chains in the same thin note. The line stops in bad weather at the plateau's north edge, and it does not reach the mine road. How many masts stand, what the line carries and how it is kept are not established (the Aerie Artificers' College builds its frames, `gale-kingdom.md` §5.6).
+**The Kite Line, its northern end and its stop.** The line is a row of masts on the plateau's high ground, one after another, each whistling on its kite-chains in the same thin note. The line stops in bad weather at the plateau's north edge, and it does not reach the mine road. How many masts stand, what the line carries and how it is kept are not established (the Aerie Artificers' College builds its frames, `ledger-worlds-location/gale-kingdom.md` §5.6).
 
 **The terraces and a case of water.** The terraced fields are stepped, with walls and drains. Ottar Haug's terrace wall stood forty years until it came down across his field after his neighbour Knut Dahl dug a drain above it in the autumn and the thaw followed; Dahl says he dug the drain where the ground fell away from his own terrace and that nobody had told him a spring ran under it, and he says the spring comes out below Haug's wall and that Haug's father once complained of a wet corner. The dispute is not settled.
 
@@ -111,3 +112,7 @@ At the lip of the plateau the wind falls away behind a descending traveller. The
 [Further lore subsections to be populated as prose evidence accumulates — founding history, Oath-Voices tradition]
 
 ---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

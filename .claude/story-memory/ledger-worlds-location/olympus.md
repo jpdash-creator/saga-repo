@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** To be established — Olympus is described as the seat of the Empire of Gods; likely World-tier or higher given that it is a divine civilization home
 **Part 13 Classification:** To be established in prose — likely Sacred World (W-8 or W-9) or higher given its nature as the home of gods
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -16,7 +16,13 @@
 **Location Tier (Part 13):** Not yet fully established — classified as a major location of extraordinary significance; likely World-tier or higher; the home civilization of the gods suggests a power scale far above the Sol Star System
 **Cosmological Area (Part 13):** Not yet established — Olympus may or may not be within the Sol Star System; given the Firmament Lock restricts the Sol Star System, and that Hercules and Bison were "banished from Olympus and are now lost in the Sol Star System," Olympus is most likely located outside the Sol Star System — in another Star System, Star Cluster, or higher cosmological region. Exact location to be established in prose.
 **Part 13 Classification:** Classification pending — likely Sacred World (W-8 or W-9) given it is the permanent seat of divine-realm entities (Zeus, Nandi, and the broader Empire of Gods). Sacred Ground status almost certainly present at apex grade (S7–S8).
+**Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** OPEN-AREA
 **Sacred Ground Status:** Probable apex — not yet confirmed in prose; the home of gods implies Sacred Ground conditions of the highest order
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** OPEN-AREA
+**Containing World:** OPEN-AREA
 **Containing Star System / Region:** Unknown — not yet established in prose; likely outside the Sol Star System
 **Physical Description:**
 Olympus is the home of the Empire of Gods — the civilization to which Zeus, Nandi, Hercules, and Bison belong (or belonged). It is described as an empire of gods, indicating the population are divine-realm or equivalent beings. Hercules and Bison were banished from Olympus on false charges before the start of the Starward Saga. The exact physical nature of Olympus — whether it is a planet, a dimensional realm, a celestial body, or something beyond standard spatial classification — is not yet established in prose.
@@ -36,6 +42,8 @@ Olympus is the home of the Empire of Gods — the civilization to which Zeus, Na
 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established — expected to be extremely high (90%+) given divine-civilization nature; to be confirmed in prose
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet established — to be confirmed in prose
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — all spatial data to be updated as Olympus is revealed in prose]*
 
@@ -72,3 +80,9 @@ Olympus is the home of the Empire of Gods — the civilization to which Zeus, Na
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 **Stub:** Olympus: the seat of the Empire of Gods, outside the Sol Star System. Every other Part 28 Area 17.2 axis reads OPEN-AREA until a scene needs it.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Kingdom Sub-Region (within Azure Sky Kingdom, Nine Suns Continent)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -13,15 +13,15 @@
 **Full Name:** The Sapphire Basin
 **Common Name / Aliases:** Sapphire Basin; The Basin; The Central Basin
 **Location Tier (Part 13 Area 2.1):** Sub-World — kingdom sub-region; the central agricultural and urban heartland of Azure Sky Kingdom
-**Cosmological Area (Part 13):** Sub-region of Azure Sky Kingdom; within Nine Suns Continent (cross-ref: azure-sky-kingdom.md)
+**Cosmological Area (Part 13):** Sub-region of Azure Sky Kingdom; within Nine Suns Continent (cross-ref: ledger-worlds-location/azure-sky-kingdom.md)
 **Part 13 Character:** Dual-track (cultivation + technology) — the agricultural and urban heartland of Azure Sky Kingdom; the capital city, **Azorion**, sits at its center (cross-ref: azorion.md); blue-flecked bedrock is the defining physical characteristic
 **Sacred Ground Status:** Contains the Twin Oath Shrine (the foundational ritual site where Theron the Twinned swore the original Twin Oath); formal sacred ground status of the Shrine to be established in prose
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** ledger-worlds-location/azure-sky-kingdom.md (the Sapphire Basin is a sub-region of the Azure Sky Kingdom)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** Named for the kingdom's sapphire-flecked bedrock. Sapphire Basin stone is blue-flecked and dense, laid without mortar in the old highland style. The central agricultural-urban heartland of Azure Sky Kingdom. The capital city, **Azorion**, sits at its center. Contains the Royal Palace of Twin Courts. The azure roof tiles that give the kingdom its name catch light in this basin. The Paired Forges (industrial quarter) emit the smell of dual-flux solder.
 **Cultural Association (Part 25):** The cultural heart of Azure Sky Kingdom; the paired-duality tradition is most densely expressed here; annual Festival of the Twin Oath centers on the Twin Oath Shrine; Paired Banners Plaza holds the capital's ceremonial gatherings; the Sapphire Road connects this basin to Gale Kingdom
 
@@ -36,6 +36,7 @@
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 70% — the kingdom's primary cultivation and governance institutions are concentrated here
 **Technology Synergy % (TS%) (Part 31 Area 21):** 70% — the Paired Forges and Azure Crafters' Concord headquarters are both in this basin
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as basin civilizational balance shifts]*
 
@@ -63,9 +64,15 @@
 **Schema:** Part 28 Area 17.2 — Location Domain (kingdom sub-region tier)
 **Depth Standard:** Part 28 Area 17.3 — Breadth-and-Depth (full depth — Phase 1 primary setting substrate; the physical and cultural heart of Azure Sky Kingdom)
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
-**Cross-Reference:** azure-sky-kingdom.md §5.1 and §5.8 contain the full Sapphire Basin geographic and landmark lore; this ledger entry records the basin's physical character and cross-references.
+**Cross-Reference:** ledger-worlds-location/azure-sky-kingdom.md §5.1 and §5.8 contain the full Sapphire Basin geographic and landmark lore; this ledger entry records the basin's physical character and cross-references.
 
-[Lore subsections — see azure-sky-kingdom.md §5.1 (geographic extent and Sapphire Basin description), §5.8 (Twin Oath Shrine, Sapphire Basin landmarks, Paired Banners Plaza)]
+[Lore subsections — see ledger-worlds-location/azure-sky-kingdom.md §5.1 (geographic extent and Sapphire Basin description), §5.8 (Twin Oath Shrine, Sapphire Basin landmarks, Paired Banners Plaza)]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered
 
 ---
 

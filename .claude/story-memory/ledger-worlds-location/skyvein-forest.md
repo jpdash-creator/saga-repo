@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World Region — forest (ancient, tall-growth, dense-canopy). A landform not listed in Part 13 Area 2.6 is recorded as a Sub-World Region and names its kind (Part 13 Area 2.6). Region and placement were left open by the author until the author's ruling of 2026-10-18 (map consultation), which places the forest (Section 1 Immediate Parent; §5.1).
 **Part 13 Classification:** OPEN-AREA — a forest has no class table; its kind is named here and in the registry. **MAJOR entity per Part 28 Area 20.4(e)** — author-given name and author-authored description, `consulted` 2026-10-06
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 > **Depth standard.** The author's own description of 2026-10-06 is adopted as this place's canon description and is carried word for word in Section 1 and in §5.1 to §5.8 and §5.12; it replaces the compact Settled summary in Chapter Spec 1.1.1.002 (the ledger governs from here). The author's status line stands: **named and described only; not yet placed on any map, and no Area has been written in it.** Every axis that has not been set is recorded as not established rather than filled. **Nothing here is inferred.** **Update, 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)):** the forest is now placed (Section 1 Immediate Parent; §5.1); the author's status line above is kept as written, and no line of the author's own description was touched.
@@ -21,9 +21,9 @@
 **Sacred Ground Status (Part 13 Area 9):** Not established
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
-**Immediate Parent (file name):** azure-sky-kingdom.md, by the author's ruling of 2026-10-18 (map consultation), `[ASKED]`: the forest lies on Azure Sky ground, on the slopes below the Windward Range's western end, in the hill and timber country of the kingdom's north-western frontier (`azure-sky-kingdom.md` §5.1). Until that ruling the field read OPEN-AUTHOR, and the author's words were: "Region / Placement: Left open. To be set by the Section Spec that first needs it." One edge of it lies behind Greenhollow Cross, at the border of the Azure Sky Kingdom (cross-ref: greenhollow-cross.md); another runs along the lower road, with a ditch between the road and the trees (§5.14; `lower-road.md`). The ruling places the forest as above and does not say whether the two edges are one stretch.
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** ledger-worlds-location/azure-sky-kingdom.md, by the author's ruling of 2026-10-18 (map consultation), `[ASKED]`: the forest lies on Azure Sky ground, on the slopes below the Windward Range's western end, in the hill and timber country of the kingdom's north-western frontier (`ledger-worlds-location/azure-sky-kingdom.md` §5.1). Until that ruling the field read OPEN-AUTHOR, and the author's words were: "Region / Placement: Left open. To be set by the Section Spec that first needs it." One edge of it lies behind Greenhollow Cross, at the border of the Azure Sky Kingdom (cross-ref: greenhollow-cross.md); another runs along the lower road, with a ditch between the road and the trees (§5.14; `lower-road.md`). The ruling places the forest as above and does not say whether the two edges are one stretch.
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 
 **Physical Description (author-authored, pre-prose, 2026-10-06 — immutable, Part 28 Area 3.4 / Area 17.5):**
 **Kind:** Forest (ancient, tall-growth, dense-canopy)

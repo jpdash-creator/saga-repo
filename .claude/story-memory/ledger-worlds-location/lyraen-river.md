@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Waterway (contained within Nine Suns Continent and Saha)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.1
 
 ---
@@ -14,10 +14,14 @@
 **Common Name / Aliases:** The Lyraen; The Riverway (folk register — barge trade); Lyraen delta (the river's mouth zone)
 **Location Tier (Part 13):** Sub-World — continental waterway; the Nine Suns Continent's longest river
 **Cosmological Area (Part 13):** Waterway feature of Nine Suns Continent; flows from Windward Range headwaters to the Southern Sea (cross-ref: nine-suns-continent.md)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** Multi-kingdom shared resource; trade artery; water-affinity cultivation present along the basin; governed by the Lyraen River Compact
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** nine-suns-continent.md (a waterway feature of the Nine Suns Continent, Cosmological Area line above; the polities that use it are listed in Section 3)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The continent's longest river. Flows from Windward Range headwaters south to the Southern Sea, emptying at the Lyraen delta where Saltmere (at the mouth) and Ironshore (eastern bank) are sited. The river forms the eastern boundary of the Azure Sky Kingdom's territory — the Lyraen River is the eastern edge, with the far bank lying within Gale Kingdom's sphere of customary use. The Lyraen River Compact governs the entire corridor from headwaters to sea.
 **Cultural Association (Part 25):** The continent's primary trade artery; multi-kingdom river compact framework; water-affinity cultivation concentrated along its basin; the Riverway (Lyraen barge trade south) is a principal trade route
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Water (dominant along the river basin and delta zone)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established — water-affinity cultivation present along the basin
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet established — shipyards and barge infrastructure present; to be defined in prose
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as riverine civilization balance shifts]*
 
@@ -84,3 +90,9 @@
 **Not established:** the bridge's name, length and age; the clerks' names and offices; the toll house's keeper and what is paid; what the two banners are; any boat or barge on the water; and the river's width in any figure.
 
 [Lore subsections still to be populated as prose evidence accumulates — trade route character, water-affinity cultivation presence, Compact governance history]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

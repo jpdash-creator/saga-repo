@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Entry Type:** Named Infrastructure
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.1
 
 > **Depth standard.** A proportional entry for a village bridge. The name is kept by the author's ruling of 2026-10-07 (Chapter Spec 1.1.1.002, Settled). The role is from the author's description of Greenhollow Cross (2026-10-06, carried in `ledger-worlds-location/greenhollow-cross.md` §5.6). Nothing here is inferred. What the bridge looks like as a place is carried in `greenhollow-cross.md` §5.8 and is cited here, not copied; this file holds what the bridge does to travellers.
@@ -13,7 +13,7 @@
 ## Section 1 — Identity (B)
 
 **Full Name:** Alder Bridge
-**Common Name / Aliases:** None established. The author directed on 2026-10-07 that the bridge be named. It is a MINOR name (Part 28 Area 20.3) that stands by the author's ruling of 2026-10-07 (Chapter Spec 1.1.1.002, Settled). "Alder" is a tree word, but it is not one of the fifteen trees of Skyvein Forest.
+**Common Name / Aliases:** None established. The author directed on 2026-10-07 that the bridge be named. It is a MINOR name (Part 28 Area 20.4) that stands by the author's ruling of 2026-10-07 (Chapter Spec 1.1.1.002, Settled). "Alder" is a tree word, but it is not one of the fifteen trees of Skyvein Forest.
 **Location (hub):** Greenhollow Cross (`ledger-worlds-location/greenhollow-cross.md`, §5.8), a village by the author's word (Part 13 Area 2.1, Tier 1), at the border of the Azure Sky Kingdom, where the cart road crosses the village's stream at the crossing. The registry row of `ledger-worlds-location/_index.md` points at the village file.
 
 ---

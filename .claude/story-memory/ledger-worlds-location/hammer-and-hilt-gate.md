@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — City Gate (Azorion, Azure Sky Kingdom)
 **Part 13 Classification:** Named capital gate; minor-to-moderate significance (Part 28 Area 20.4 MINOR entity — AI-named, autonomous; strong thematic register fit)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.2
 
 ---
@@ -18,22 +18,33 @@
 **Physical Description:** Opens inward on the second stroke of the paired morning bells (brass, then resonant alloy). A muster stone stands just inside the gate, staffed by wardens who process returning military personnel by name, rank, and formation before they are permitted into the city proper. On opening, the whole waiting mass of carts and crews and apprentices goes in through it like water finding a channel.
 **Cultural Association (Part 25):** The gate's opening is timed to the paired bells — a small daily civic ritual, not a ceremonial event in itself, but structurally bound to the kingdom's paired-duality timekeeping.
 **Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** OPEN-AREA
+**Sacred Ground Status (Part 13 Area 9):** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
+**Immediate Parent (file name):** azorion.md (the Gate is Azorion's northern gate; Location Tier line above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 
 ---
 
 ## Section 2 — Spatial Data (B/L)
 
 **Distance from Key Reference Points (Part 14 CMS):** Azorion's northern gate, on the Sapphire Road approach from Stonemill Crossing. Just inside the arch lies the carts' yard of packed earth, with the muster stone in it; a long grey slab, worn hollow by wheels, lies across the inner mouth of the arch and marks where the Gate ends and the city begins; the Accord Hall stands inside the Gate, off the street, long and low and built of grey stone (`azorion.md`); and the street climbs from the yard toward the palace (`bellway.md`).
+**Travel Time from Key Points (Part 15):** OPEN-AREA
+**Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA
+**Dominant Affinity Presence (Part 4):** OPEN-AREA
+**Cultivation Synergy % (CS%) (Part 31 Area 21):** OPEN-AREA
+**Technology Synergy % (TS%) (Part 31 Area 21):** OPEN-AREA
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 ---
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Azure Sky Kingdom — municipal/military gate administration
+**Contested Status:** OPEN-AREA
 **Known Characters Present:** Halric Mear (senior warden; a Senior of the middle Levels), Brya Tull (junior warden; a Senior of the lower Levels) — cross-ref: ledger-character-side/_index.md, Tier C. A gateman stands at each of the two doors by the winding gear.
 
 ---

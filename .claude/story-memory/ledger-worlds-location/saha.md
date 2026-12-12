@@ -4,20 +4,25 @@
 **Location Tier (Part 13):** World — Tier 7
 **Part 13 Classification:** W-5 Rich World (dual-track, mixed affinity profile) — Cultivation-Heavy and Technology-Heavy zones coexist across continents
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
 
 ## Section 1 — Identity and Classification (B)
 
-**Full Name:** Saha
+**Full Name:** Saha *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Common Name:** Saha / Planet Saha / The World of Saha
 **Location Tier (Part 13):** Tier 7 — World
 **Cosmological Area (Part 13):** Area 15 — World Classification System
 **Part 13 World Class:** W-5 Rich World (dual-track, mixed affinity profile) — a large-scale world with a dual-track civilizational character; cultivation-heavy regions and technology-heavy regions coexist across the multiple continents and island groupings; no single affinity dominates at the planetary scale
+**Part 13 Class Code:** W-5
+**Part 13 Character:** OPEN-AREA
 **Sacred Ground Status:** Not yet established — to be defined in prose
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA (the Firmament Lock is inherited, Section 2)
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** sol-star-system.md (Saha is a world of the Sol Star System)
+**Containing World:** Not applicable: Saha is itself a World-tier body (Tier 7)
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
 **Physical Description:**
 Saha is a very large planet by galactic standards. It completes its rotation once every twenty-six standard hours. It is the third world inward from its star within the Sol Star System — one of eight orbital bodies around a single yellow star. It hosts multiple continents and island groupings of significant geographic and political diversity. The planet sustains multiple civilizational paradigms simultaneously — some regions are cultivation-dominant, others are technology-dominant, and some (notably the Nine Suns Continent, home of Azure Sky Kingdom and Gale Kingdom) operate at high-level dual integration. The planet is orbited by one large habitable moon (the Moon of Saha — unnamed; cross-ref: moon-of-saha.md).
@@ -53,6 +58,9 @@ The Firmament Lock suppression field (see sol-star-system.md Section 2) applies 
 
 > **Note on Dual 65% Values:** CS% and TS% are independent axes (Part 31 Area 21). A world can be simultaneously cultivation-dominant and technology-dominant if different populations and regions drive each axis. Saha's dual-65% profile indicates a planet where both tracks are robustly present, though different areas may skew more heavily toward one or the other. This is a rare but canon-valid configuration for a balanced-integration world.
 
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
+
 *[L — CS%/TS% updated when major civilizational events (wars, breakthroughs, collapse events) alter planetary paradigm balance]*
 
 ---
@@ -61,8 +69,8 @@ The Firmament Lock suppression field (see sol-star-system.md Section 2) applies 
 
 **Controlling Faction(s) (cross-ref: ledger-people-society-faction):** No single planetary government. Multiple kingdoms, empires, and political entities control different geographic zones.
 - Nine Suns Continent known controlling entities:
-  - Azure Sky Kingdom (cross-ref: azure-sky-kingdom.md)
-  - Gale Kingdom (cross-ref: gale-kingdom.md)
+  - Azure Sky Kingdom (cross-ref: ledger-worlds-kingdom-state/azure-sky-kingdom.md)
+  - Gale Kingdom (cross-ref: ledger-worlds-kingdom-state/gale-kingdom.md)
   - Additional kingdoms on Nine Suns Continent — not yet named
 - Other continents: controlling entities not yet named — to be established in prose
 
@@ -94,3 +102,9 @@ The Firmament Lock suppression field (see sol-star-system.md Section 2) applies 
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 **Stub:** Saha: the primary inhabited planet of the Sol Star System, home to the Nine Suns Continent. Every other Part 28 Area 17.2 axis reads OPEN-AREA until a scene needs it.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

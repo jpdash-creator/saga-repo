@@ -4,7 +4,7 @@
 **Faction Category (Part 22 Area 2.1):** Not yet established — to be defined by author ruling (OPEN-AUTHOR). **Not** chosen here.
 **Faction Type:** The Azure Sky healing house of Azorion, the kingdom's hospital (the author's description, 2026-10-17). Whether it is a crown institution, a crown office or a chartered body is not established (OPEN-AUTHOR).
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 > **Why this file exists (short form; full record at the end).** The author ruled that **the kingdom hospital becomes a new faction named Aster House**, with no separate leader: **Queen Valia leads it directly as Healer Prime of Azorion** *(Author ruling, 2026-10-17)*. The author also registered the house's Collective Behavior Code in one line, and the Pre-Write Ledger Check requires a code to be registered before any scene in which its members appear together (Part 39 Rule 39.23.1.5). This file is the author-directed faction file (Part 37 Area 1.4), made before the first Area that shows the house, and it records First Area Appearance as not yet established.
@@ -86,7 +86,7 @@ Aster House is the Azure Sky Kingdom's healing house, the hospital of the capita
 
 **The kingdom hospital.** What the Court calls "the kingdom hospital" is, from the author's ruling of 2026-10-17, the ward of Aster House; the pointer is at `ledger-worlds-location/azure-sky-kingdom.md` §5.16 and in the registry row of `ledger-worlds-location/_index.md`.
 
-**A drafting guard on the name.** The Manual Ledger already holds three cultivation moves whose names begin with "Aster" (***Aster Fist***, ***Aster Ward***, ***Aster Step***, CMV-BAS-CEL-005-01 to -03). Nothing changes, and the prose keeps "Aster" and "ward" out of one sentence (the Continuity Checker's advice of 2026-10-17, recorded in Chapter Spec, Names).
+**A drafting guard on the name.** The Manual Ledger already holds three cultivation moves whose names begin with "Aster" (***Aster Fist***, ***Aster Ward***, ***Aster Step***, CMV-BAS-CEL-005-01 to -03). Nothing changes, and the prose keeps "Aster" and "ward" out of one sentence (the Continuity Checker's advice of 2026-10-17, recorded in Chapter Spec 1.1.1.004, Names).
 
 ### 6.2 — Open Items Register — flag, do not invent
 
@@ -97,7 +97,7 @@ Aster House is the Azure Sky Kingdom's healing house, the hospital of the capita
 | 3 | The Part 22 category, scale, FPT and CS%/TS% of the house | Not established; nothing is inferred from the description |
 | 4 | How the house stands in the kingdom's governance (a crown institution, a crown office, a chartered body); whether any Great Officer holds it | **OPEN-AUTHOR.** The author's ruling is only that Valia leads it directly |
 | 5 | Whether "primary healer" and "prime healer" name one office | **OPEN-AUTHOR** (§6.1). |
-| 6 | The address entry for the title **Healer Prime of Azorion** in `azure-sky-kingdom-state.md` (A16.4), and the forms the healers use to the Healer Prime and to the children | **Forms ruled; the entry stays OPEN-AUTHOR.** The author's rulings of 2026-10-17 (Settled in Chapter Spec) have the healers say "Madam" to Valia and "Healer Prime" in the house and give the children their titles. The open item is `azure-sky-kingdom-state.md` A16.8, item 17 |
+| 6 | The address entry for the title **Healer Prime of Azorion** in `azure-sky-kingdom-state.md` (A16.4), and the forms the healers use to the Healer Prime and to the children | **Forms ruled; the entry stays OPEN-AUTHOR.** The author's rulings of 2026-10-17 (Settled in Chapter Spec 1.1.1.004) have the healers say "Madam" to Valia and "Healer Prime" in the house and give the children their titles. The open item is `azure-sky-kingdom-state.md` A16.8, item 17 |
 | 7 | Founding, founder, charter, fees, wages, the technology medicines' sources, and admission of patients | Not established; no fee, rite, rank or oath is invented. |
 | 8 | Why the house's own healers could not make Ansel Roke's wound take (the healers closed the cut in the first week, and the wound has not taken to mending since) | **The author's held card.** Never shown, never explained and never hinted; no agent supplies a cause. |
 
@@ -109,7 +109,7 @@ Aster House is the Azure Sky Kingdom's healing house, the hospital of the capita
 
 *(Part 37 Area 2.6 Collective Behavior Code addendum; block schema per Part 39 Area 41.4; governing rules 39.23.1.1 through 39.23.1.5. **Authored from one author-given line.** Provenance is marked field by field: `[ASKED]` marks the author's own content, which is the whole substance of this code; every other field reads not established and nothing is derived to fill it. This code is written on its own terms only — no comparison to, contrast with, or derivation from any other faction's or institution's code appears anywhere in this block.)*
 
-**Code Status:** **Registered 2026-10-17** *(Author ruling, 2026-10-17: the author registered the one-line code at the ledger step before Chapter Spec is drafted; Part 39 Rule 39.23.1.5)*.
+**Code Status:** **Registered 2026-10-17** *(Author ruling, 2026-10-17: the author registered the one-line code at the ledger step before Chapter Spec 1.1.1.004 is drafted; Part 39 Rule 39.23.1.5)*.
 
 **Members currently bound:** **Queen Valia**, head (Healer Prime of Azorion; `ledger-character-hero/valia.md`) — her binding to this code as head is set with the code, and her `valia.md` §11.5 second-binding line is written (2026-10-18). The healers of the house, as a class, are the members whose conduct the code describes. Berta Thaxter and Ida Norcott (one Tier D row each in `ledger-character-side/_index.md`) show the collective code as conformance, not membership (Part 39 Rule 39.3.5.4), so neither is a bound member with a registered seam. *(The Azure Sky ruling-state code also binds Valia, `valia.md` §11.5; where she stands in a scene with members bound to another code, each renders the code they are actually bound to, and the Rule 39.23.1.3 group-scene test is applied per code, not per room.)*
 
@@ -147,4 +147,4 @@ Aster House is the Azure Sky Kingdom's healing house, the hospital of the capita
 
 **What this file does NOT do.** It sets **no** exact siting, **no** branch city, **no** category, scale, FPT or CS%/TS%, **no** founding fact, fee, rite, oath or penalty, and **no** healer's level beyond the author's composition and the two Tier D healers named above. It does not name or hint at the author's held card (open item 8 of §6.2).
 
-*Authority note: the creation of this file, the name Aster House, the title Healer Prime of Azorion, the composition, the branches, the means of healing, the leadership by Valia and the one-line code are the author's rulings of 2026-10-17 (Chapter Spec, Settled). Every other field is flagged open. No cross-character comparison appears anywhere in this file.*
+*Authority note: the creation of this file, the name Aster House, the title Healer Prime of Azorion, the composition, the branches, the means of healing, the leadership by Valia and the one-line code are the author's rulings of 2026-10-17 (Chapter Spec 1.1.1.004, Settled). Every other field is flagged open. No cross-character comparison appears anywhere in this file.*

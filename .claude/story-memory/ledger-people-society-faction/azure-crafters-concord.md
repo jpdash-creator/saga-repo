@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 8, 13, 22, 23, 25, 28, 31
 **Faction Type:** Guild — craft/trade concord (weapons, armor, dual-purpose combat implements)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** 10.0
 
 ---
@@ -96,6 +96,8 @@ No proceeding involving the Concord is established. Its conduct record is OPEN-A
 - The Concord's relationship to the **Iron Dawn** (the crown's own forges, `azure-sky-kingdom-state.md` §7.9) — whether they are rivals, suppliers, overlapping memberships, or simply parallel: **not established anywhere**.
 - Whether the Concord holds charters or standing at any venue **other** than the levy weighing.
 - Faction Tier, FPT, CS%, TS% — all unestablished; none inherited from Azorion or the kingdom.
+
+**Lore-axis completeness against the folder's eleven required axes:** 1 Name and aliases: populated (§1) · 2 Founding date and founder: `OPEN-AREA` (§1, §6.4) · 3 Ideological orientation: `OPEN-AREA` · 4 Membership size class: `OPEN-AREA` (§1, §6.4) · 5 Resource class: a precision proof-beam kept under seal as working equipment, and a seat in the forge quarter of Azorion (§1, §2); nothing further is set · 6 Governance archetype: a chartered counterparty of the crown and not an organ of it (§6.2); internal governance is `OPEN-AREA` (§6.4) · 7 Public face: the trade body that weighs the kingdom's blue-steel export lots at the levy weighing (§6.1); nothing further is set · 8 Private reality: `OPEN-AREA` · 9 Known rivals and allies: the crown's levy office is the counterparty whose interest in the weighing is opposed (§4); the Concord's relation to the Iron Dawn is not established (§6.4) · 10 Signature methods: `OPEN-AREA` · 11 Recruitment practices: `OPEN-AREA` (admission practice, §6.4).
 
 ---
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Palace Workroom (a small room on the household side of the Azure Sky Palace, within the royal seat)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -19,8 +19,8 @@
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
 **Immediate Parent (file name):** azure-sky-palace.md
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 
 **Physical Description:** A room hardly bigger than a linen cupboard, entered by a door that stands open at the end of a turn of the household side's planked corridor, beyond the cross-passage (cross-ref: azure-sky-palace.md §5.5). The boards answer under a man's weight. Pegs run along the outer wall at a height for someone short. From the peg nearest the door hangs a long cloak, much too long for anyone in the room, its hem on the floor, and tools hang from the other pegs at the same low height. Under the high window stand a table and a stool; a rag lies at the table's far side, and a jar of oil stands near it with a feather in it. The air smells of oil and cold metal. The window shows only sky, which at first light has no colour in it yet. Nothing outside the room is visible from it: no courtyard, platform, stair or bridge.
 

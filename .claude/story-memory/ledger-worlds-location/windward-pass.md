@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Mountain Pass (within Windward Range)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.1
 
 ---
@@ -19,9 +19,9 @@
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** windward-range.md (the Pass cuts the southern flank of the Windward Range)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** A named mountain pass within the Windward Range. A bilateral monitoring corridor maintained together by Azure Sky and Gale under the Northern Accord; further physical and geographic detail not yet established in prose.
 **Cultural Association (Part 25):** Pilgrimage site (Windward Range tradition — exact status of this specific pass not yet established); combined patrol culture between Azure Sky and Gale
 
@@ -36,6 +36,7 @@
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established — to be defined in prose
 **Technology Synergy % (TS%) (Part 31 Area 21):** 40% — Northern Accord monitoring infrastructure present
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as formation status and bilateral response develop]*
 
@@ -81,4 +82,10 @@ Cold stone and moving air. The pass wind comes down the channel steadily and is 
 
 [Further lore subsections to be populated as prose evidence accumulates — monitoring history, bilateral response protocol]
 
-**Cross-link note:** The pass is a combined Azure Sky/Gale patrol corridor with a marked corridor-split point, the Twinpost, at its Azure Sky-facing boundary. See also twinpost.md, which sits at the boundary between this pass and Azure Sky Kingdom's own Windward Reach (azure-sky-kingdom.md §5.1) — a distinct, internal Azure Sky highland zone lying beyond this pass on the descent toward Azure Sky, not the pass itself.
+**Cross-link note:** The pass is a combined Azure Sky/Gale patrol corridor with a marked corridor-split point, the Twinpost, at its Azure Sky-facing boundary. See also twinpost.md, which sits at the boundary between this pass and Azure Sky Kingdom's own Windward Reach (ledger-worlds-location/azure-sky-kingdom.md §5.1) — a distinct, internal Azure Sky highland zone lying beyond this pass on the descent toward Azure Sky, not the pass itself.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

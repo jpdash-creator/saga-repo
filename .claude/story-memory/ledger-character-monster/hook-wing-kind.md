@@ -5,9 +5,9 @@
 **Entry Type:** Kind
 **Status:** Kind registered on the author's rulings of 2026-10-19. The location mirror is made, no Named Move (none) and no Individual exists. Lines marked `[DRAFT-SOURCED]` below are the Chapter Spec's plan values that the author accepted with the Kind's name.
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
-**Source:** the author's rulings of 2026-10-19 (the six Kinds, their names, Tier C, Warrior level, return at Section scale, Skyvein Forest, non-sentient) `[ASKED]`; class, band, count, body and six-trait lines from the Chapter 006 spec DRAFT section 5.0b (a proposal, not canon) `[DRAFT-SOURCED]`; other lines `[DERIVED]` with the evidence named, or OPEN-AREA.
+**Source:** the author's rulings of 2026-10-19 (the six Kinds, their names, Tier C, Warrior level, return at Section scale, Skyvein Forest, non-sentient) `[ASKED]`; class, band, count, body and six-trait lines from section 5.0b of Chapter Spec 1.1.1.006, CONFIRMED v1.0 (a plan, not canon) `[DRAFT-SOURCED]`; other lines `[DERIVED]` with the evidence named, or OPEN-AREA.
 
 ---
 
@@ -56,7 +56,7 @@
 
 ## Section 4 — Behaviour Traits and Ideology (B)
 
-Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = the spec DRAFT section 5.0b; `[DERIVED: evidence]` = inferred from the draft lines named; OPEN-AREA = the draft is silent and nothing supports a value. Codes are the Part 39 dimensions reused (Rule 40.5.1.2).
+Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = section 5.0b of Chapter Spec 1.1.1.006, CONFIRMED v1.0; `[DERIVED: evidence]` = inferred from the draft lines named; OPEN-AREA = the draft is silent and nothing supports a value. Codes are the Part 39 dimensions reused (Rule 40.5.1.2).
 
 | # | Trait | Value | Part 39 dimension reused |
 |---|---|---|---|

@@ -20,9 +20,9 @@
 **Sacred Ground Status (Part 13 Area 9):** Not established
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
-**Immediate Parent (file name):** `gale-kingdom.md`, as the polity whose Host rides the road and whose caravan used it (Section 3). The physical parent (Part 13 Area 2.6) is the mountain slopes the caravan comes down, with snow going off the slopes below Shalegate Pass in early spring. No file exists for those slopes and no Region, Range or place is named for them (OPEN-AREA). The Chapter Spec's plan puts the road at the foot of the Windward Range on Gale's northern frontier (Settled, 2026-10-18), a plan fact.
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** `ledger-worlds-location/gale-kingdom.md`, as the polity whose Host rides the road and whose caravan used it (Section 3). The physical parent (Part 13 Area 2.6) is the mountain slopes the caravan comes down, with snow going off the slopes below Shalegate Pass in early spring. No file exists for those slopes and no Region, Range or place is named for them (OPEN-AREA). The Chapter Spec's plan puts the road at the foot of the Windward Range on Gale's northern frontier (Settled, 2026-10-18), a plan fact.
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** see §5.1 to §5.5.
 **Cultural Association (Part 25):** Not established
 

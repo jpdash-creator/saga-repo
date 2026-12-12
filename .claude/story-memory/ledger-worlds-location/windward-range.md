@@ -14,10 +14,14 @@
 **Common Name / Aliases:** The Range; Windward Mountains
 **Location Tier (Part 13):** Sub-World — continental mountain system; the spine separating the Central Highlands from the Northern Frozen Marches
 **Cosmological Area (Part 13):** Mountain system of Nine Suns Continent; shared jurisdictionally between Azure Sky Kingdom and Gale Kingdom (cross-ref: nine-suns-continent.md §5.8)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** High-elevation mountain system; wind-affinity ambient energy concentration; patrolled together under Northern Accord
 **Sacred Ground Status:** Not yet established — mountain passes are sites of Windward Range pilgrimage tradition (non-sect cultural rite); to be formally established in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** nine-suns-continent.md (the Range is a mountain system of the Nine Suns Continent)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** Visible from the Azure Sky Palace platform on clear mornings as *"a dark and irregular line above the plain."* The air above the passes moves in patterns that experienced cultivators can read for weather prediction. The range is the source of the Lyraen River's headwaters.
 **Cultural Association (Part 25):** A pilgrimage tradition — citizens of many kingdoms undertake a pilgrimage to one or more Windward Range passes as a personal threshold rite; routes protected together under the Northern Accord; the range is the northern boundary of civilization on the continent's central spine
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Wind (dominant — the range generates the winds that define the Eastern Windward region and Gale Kingdom's affinity culture); ambient wind-energy concentration
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 70% — high cultivation density; wind-affinity cultivation concentration; combined patrol zone with cultivation monitoring infrastructure
 **Technology Synergy % (TS%) (Part 31 Area 21):** 45% — bilateral monitoring infrastructure (Northern Accord) present; technology monitoring arrays active
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as pass activity and monitoring intensity shifts]*
 
@@ -68,7 +74,7 @@
 
 **From the Azure Sky Palace's west-edge platform.** The Range lies along the north as the far edge of what can be seen: in the last dark hour it is a dark, irregular line, no blacker than the sky above it but surer, with a few stars over it. Between the Range and the city lies the Azure Sky Kingdom's plain (`azorion.md` §5.1), and a pale road crosses the plain and runs out toward the Range. Nothing north of the Range's near edge is established from here: no pass, pilgrim, patrol, formation, village or forest. The distance from the platform to the Range is not stated.
 
-**Ruling, 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), verbatim:** **"One range running west to east along the north of both kingdoms. The Windward Pass cuts its southern flank north-north-east of Azorion; the Aerie Plateau is tucked under its eastern stretch; Gale's 'climb' is through the Stormbreak Foothills on the Range's southern side."** The pass, the plateau and the foothills are placed against the Range as the ruling says (`windward-pass.md` Section 2, `aerie-plateau.md` §5.1, `gale-kingdom.md` §5.1). The ruling sets no length and no distance, and the distance from the platform to the Range is still not stated.
+**Ruling, 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), verbatim:** **"One range running west to east along the north of both kingdoms. The Windward Pass cuts its southern flank north-north-east of Azorion; the Aerie Plateau is tucked under its eastern stretch; Gale's 'climb' is through the Stormbreak Foothills on the Range's southern side."** The pass, the plateau and the foothills are placed against the Range as the ruling says (`windward-pass.md` Section 2, `aerie-plateau.md` §5.1, `ledger-worlds-location/gale-kingdom.md` §5.1). The ruling sets no length and no distance, and the distance from the platform to the Range is still not stated.
 
 ### 5.2 — Distinctive Sensory Signature (axis 12)
 
@@ -89,3 +95,9 @@ As the dark thins, the single line comes apart into ridges, each a different bla
 **The Range from the Aerie Palace.** Seen from the open edge of the palace's terrace, the Range lies to the north of the plateau and its palace: the wind presses along its foot (§5.3), a line of masts of the Kite Line stands on the high ground of the plateau, and the weather that sits on the Range silences the last two masts to the north (`aerie-plateau.md` §5.4). The Range stands in the window of the family wing's bedroom (`aerie-palace.md` §5.5). Its height and any pass of it beyond Shalegate Pass are not established, and no ground north of its near edge is established.
 
 [Lore subsections still to be populated as prose evidence accumulates — pass pilgrimage tradition, bilateral patrol history, ambient energy concentration character]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

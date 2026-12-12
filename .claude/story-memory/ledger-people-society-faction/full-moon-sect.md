@@ -6,7 +6,7 @@
 **Phase 1 Status (Part 30 Law P30-L8 — Locked Canon):** FORBIDDEN ENTITY — Phase 2+ only. The Full Moon Sect may not be named, mentioned, depicted, referenced, or alluded to in any Phase 1 Area in any form. See Part 30 Law P30-L8.
 **FPT (Faction Power Tier):** not yet computed (Part 22 Area 21.1 formula); CS-F SCL-8; not an Apex Faction in the Part 22 Area 19 sense. Local standing: one of the three strongest sects in the Sol Star System; operates at or near the Moon's local cap (Core Formation Level 3 High)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** 10.0
 
 ---
@@ -69,5 +69,42 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+
+---
+
+## Section 7 — Lore (Part 28 Area 17)
+
+**Schema:** Part 28 Area 17.2 — Faction domain, per the eleven required axes in `ledger-people-society-faction/_index.md`.
+**Depth Standard:** Part 28 Area 17.3 Proportionality Exception: a stub record, which holds the name, a one-line role and only the axes this file already touches. Every other axis reads OPEN-AREA, and an axis that reads OPEN-AREA counts as present. The sect is a Phase 2+ Forbidden Entity (Part 30 Law P30-L8), and no lore is invented before it is authorized to appear.
+**Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`) (Lore Completeness Alignment).
+
+**Name and one-line role:** Full Moon Sect (Full Moon; The Full Moon), a Cultivation Sect (CS-F) of Time affinity, one of the three co-governing seats on the Moon of Saha (Section 1).
+
+**Lore axes (the eleven required axes of the folder's `_index.md`).** Where an earlier section of this file already holds a related value, the value stays in that section (one owner, Part 37 Area 5) and the axis below reads OPEN-AREA for its Lore reading.
+
+1. **Faction Name and Known Aliases:** Full Moon Sect; Full Moon; The Full Moon (Section 1).
+2. **Founding Date and Founder:** OPEN-AREA
+3. **Ideological Orientation:** OPEN-AREA
+4. **Membership Size Class:** OPEN-AREA
+5. **Resource Class:** OPEN-AREA
+6. **Governance Archetype:** OPEN-AREA
+7. **Public Face:** OPEN-AREA
+8. **Private Reality:** OPEN-AREA
+9. **Known Rivals and Allies:** OPEN-AREA
+10. **Signature Methods:** OPEN-AREA
+11. **Recruitment Practices:** OPEN-AREA
+
+**Depth Test (Part 28 Area 17.3):** not claimed; a stub record needs no scene-seed.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+*(Part 37 Area 2.6 Collective Behavior Code addendum; block schema per Part 39 Area 41.4.)*
+
+**Code Status:** Not yet registered. No author ruling exists for this sect, and the conduct its members would share is not inferred here (OPEN-AUTHOR). Fields are written when the author rules.
+**Members currently bound:** None.
+
+*[L — updated when membership, leadership or circumstance changes the code.]*
 
 ---

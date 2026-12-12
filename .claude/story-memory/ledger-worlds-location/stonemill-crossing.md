@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — Road Junction (Sapphire Basin, Azure Sky Kingdom)
 **Part 13 Classification:** Minor named waypoint on the Sapphire Road (Part 28 Area 20.4 MINOR entity — AI-named, autonomous)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.2
 
 ---
@@ -13,13 +13,17 @@
 
 **Full Name:** Stonemill Crossing
 **Common Name / Aliases:** Stonemill Crossing; "the Crossing"
-**Location Tier (Part 13 Area 2.1):** Sub-World — the point where the descent road from the Windward Reach joins the Sapphire Road (cross-ref: azure-sky-kingdom.md §5.11 — Sapphire Road, "capital to Gale via the Lyraen crossings")
+**Location Tier (Part 13 Area 2.1):** Sub-World — the point where the descent road from the Windward Reach joins the Sapphire Road (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.11 — Sapphire Road, "capital to Gale via the Lyraen crossings")
+**Part 13 Character:** OPEN-AREA
+**Sacred Ground Status (Part 13 Area 9):** OPEN-AREA
 **Physical Description:** A water trough and staging point where wagons stand three deep; northbound traffic carries blue-steel bar stock bound for Gale's storm-cavalry, southbound traffic carries wind-affinity ingredient down from the Aerie Plateau. The Crossing is a waypoint on the Sapphire Road; the corridor-split where the Gale road goes east and the Azure Sky road goes south is the **Twinpost** (`twinpost.md`).
 **Cultural Association (Part 25):** A working trade/dispersal waypoint, not a ceremonial site — carters, forge-crews, and Gale-side loads pass through in the ordinary business of the Sapphire Road trade.
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
+**Immediate Parent (file name):** sapphire-basin.md (the Location Tier line puts the Crossing in the Sapphire Basin, Azure Sky Kingdom)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 
 ---
 
@@ -27,13 +31,19 @@
 
 **Distance from Key Reference Points (Part 14 CMS):** North of Azorion on the Sapphire Road; the point where the Windward Reach descent road terminates into the Sapphire Road. The Sapphire Road runs north from Azorion past the Crossing, then east to the Lyraen crossings (`ledger-worlds-distance/_index.md` DIST-010)
 **Travel Time from Key Points (Part 15):** Within the half hour's ride of Azorion's Hammer-and-Hilt Gate at the paired morning bells
+**Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA
+**Dominant Affinity Presence (Part 4):** OPEN-AREA
+**Cultivation Synergy % (CS%) (Part 31 Area 21):** OPEN-AREA
+**Technology Synergy % (TS%) (Part 31 Area 21):** OPEN-AREA
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 ---
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Azure Sky Kingdom sovereign territory; not garrisoned, a civilian trade waypoint
+**Contested Status:** OPEN-AREA
 **Known Characters Present:** None resident; no scene established here. Wenna Tarr (carter) is a recorded character — cross-ref: ledger-character-side/_index.md, Tier C. A Crossing house with clerks stands there; it is not described.
 
 ---

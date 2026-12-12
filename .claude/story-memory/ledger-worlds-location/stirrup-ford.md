@@ -21,8 +21,8 @@
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
 **Immediate Parent (file name):** `seam-road.md` (the ford lies on the Seam Road; the road drops to the water through the cutting here).
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** see §5.1.
 **Cultural Association (Part 25):** Not established
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Ocean (contained within Saha; bounds Nine Suns Continent western face)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -14,10 +14,14 @@
 **Common Name / Aliases:** Western Reach
 **Location Tier (Part 13):** Sub-World — continental ocean; narrower ocean face bounding the Nine Suns Continent on its western side
 **Cosmological Area (Part 13):** Oceanic feature of Saha; adjacent to Nine Suns Continent (cross-ref: nine-suns-continent.md)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** Narrower ocean face than the Greater Eastern Ocean; fronted by the volcanic ridges of the Ember Reach
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** saha.md (an oceanic feature of Saha)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** A narrower ocean face on the western side of the Nine Suns Continent, fronted by the volcanic ridges of the Ember Reach. Narrower than the Greater Eastern Ocean. The volcanic character of the Ember Reach defines the coastal interface here.
 **Cultural Association (Part 25):** Ember Reach volcanic-coast culture; fire-affinity and stone-affinity kingdoms face this sea
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Fire (Ember Reach volcanic interface); Stone (volcanic ridge coastal character)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet established
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as activity on this ocean shifts]*
 
@@ -60,3 +66,9 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 [Lore subsections to be populated as prose evidence accumulates]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

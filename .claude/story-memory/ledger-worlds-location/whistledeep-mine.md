@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 11, 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Region, site (a mine). A mine is not one of the sixteen tiers and is not a landform listed in Part 13 Area 2.6; the rule for a landform not listed records it as a Sub-World Region and names its kind in the Classification cell (the same reading as `bluecleft-mine.md`).
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. The mine itself is not described: no shaft, building, yard or worker at work is set; it is known by the caravan that carries its ore down the Seam Road. Every axis not set reads not established, and nothing is inferred.
@@ -20,9 +20,9 @@
 **Sacred Ground Status (Part 13 Area 9):** Not established
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
-**Immediate Parent (file name):** `gale-kingdom.md`, as the polity whose Host escorts its ore (Section 3). The mine is up the mountain from the Seam Road: its caravan is bound down the mountain for the Aerie Artificers' College, and the ore is due on the Aerie Plateau. The Region, Range or place by name it stands in is not set (OPEN-AREA); the Chapter Spec's plan puts it in the north of Gale on the Windward Range, which is the plan's reading.
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** `ledger-worlds-location/gale-kingdom.md`, as the polity whose Host escorts its ore (Section 3). The mine is up the mountain from the Seam Road: its caravan is bound down the mountain for the Aerie Artificers' College, and the ore is due on the Aerie Plateau. The Region, Range or place by name it stands in is not set (OPEN-AREA); the Chapter Spec's plan puts it in the north of Gale on the Windward Range, which is the plan's reading.
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** None given. The only things set are its output (low-grade Power Crystal, in sacks), that its ore goes down the Seam Road in a caravan of wagons and mules, and that it stands up the mountain from that road.
 **Cultural Association (Part 25):** Not established
 

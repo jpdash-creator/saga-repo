@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World road (Part 13 Area 2.6, "Road or Waypoint"). A road is not one of the sixteen tiers; it is a Sub-World location inside the place it runs through, and the registry labels it a Sub-World Road.
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. Every axis not set reads not established. No distance, bearing or journey time is set, and nothing is inferred. "The lower road" is a descriptor and not a proper name; the file carries that label. The lower ford, the narrow, the last toll-house and the relay hut by the ford are parts of the road and are held here (§5.2 to §5.5); the registry rows for the ford, the toll-house and the hut point at this file.
@@ -20,9 +20,9 @@
 **Sacred Ground Status (Part 13 Area 9):** Not established
 **Special Zone Status (Part 13 Area 2.5):** Not established
 **Historical Depth (Part 13):** Not established
-**Immediate Parent (file name):** `azure-sky-kingdom.md`, as the polity whose patrol holds the road (Section 3). The physical parent (Part 13 Area 2.6) is the hills of Azure Sky's north-western frontier (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); no file exists for those hills and no name is set. The Region, Pass or Range by name is still not set (OPEN-AREA).
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** `ledger-worlds-location/azure-sky-kingdom.md`, as the polity whose patrol holds the road (Section 3). The physical parent (Part 13 Area 2.6) is the hills of Azure Sky's north-western frontier (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); no file exists for those hills and no name is set. The Region, Pass or Range by name is still not set (OPEN-AREA).
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** see §5.1 to §5.5.
 **Cultural Association (Part 25):** Not established
 
@@ -45,7 +45,7 @@
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** The Azure Sky crown holds a post on the road, "the patrol's post", a body of soldiers under Captain Elowen Tregear (the Skysworn's, by `ledger-people-society-faction/azure-sky-military.md`, Section 5). After the raid of 1246.12.8 / PD -19, Bastion Crowe of the Skysworn "doubled the post on the lower road" and gave up the month's exercise there to pay for it. The doubled post, eight pairs in all, holds the road from the ford to the last toll-house with a rider at each end. The toll-houses are kept by keepers; whom the keepers answer to is not established.
+**Controlling Faction(s):** The Azure Sky crown holds a post on the road, "the patrol's post", a body of soldiers under Captain Elowen Tregear (the Skysworn's). After the raid of 1246.12.8 / PD -19, Bastion Crowe of the Skysworn "doubled the post on the lower road" and gave up the month's exercise there to pay for it. The doubled post, eight pairs in all, holds the road from the ford to the last toll-house with a rider at each end. The toll-houses are kept by keepers; whom the keepers answer to is not established.
 **Contested Status:** On 1246.12.8 / PD -19 a company of about twenty Warriors in plain coats, with halberds and no mark of any kingdom, took the front of the mine's file on the road; the Court does not know who they were.
 **Known Characters Present:** On 1246.12.8 / PD -19 (a flashback date): Ansel Roke, who commands the mine's guard, and the mine's guards, carters and clerk with the file; Captain Tregear's patrol of nine, coming down from the ford side; the raiding company (`ledger-people-society-faction/redhaft-vanguard.md`). After the raid the hurt were carried up the road to the patrol's post, and Kade went to the road and to the relay hut by the ford (§5.5).
 

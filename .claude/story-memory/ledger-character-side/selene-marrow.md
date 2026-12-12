@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29, 31, 37 (Area 2.1 — thirteen-section character template), 39
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -13,7 +13,7 @@
 **Full Name:** Selene Marrow
 **Aliases / Titles / Epithets:** Vice Artificer — the Grand Artificer's second. Cross-ref: bramwell-cog.md §7/§9; azure-sky-kingdom-state.md §7.3 (deputies-attend-the-Queen custom).
 
-**HOMONYM GUARD (standing, inherited by every future unit) — "Marrow" is also the name of the seventh Mortal Tier 1 cultivation stage (Part 3 §1.2.1: Unawakened → Skin → Muscle → Tendon → Bone → Blood → **Marrow** → Soul; cross-ref ledger-worlds-location/sol-star-system.md, ledger-character-hero/varya.md, aegon.md).** This is a standing guard on the character: Vice Artificer Marrow is kept clear of Mortal-Tier stage-vocabulary contexts (name homonym with the Marrow stage). **Practical effect:** she must never be placed in a scene, sentence, or list where a Mortal-Tier stage vocabulary is live (an awakening, a stage-progression report, a cultivation-classification exchange), because "Marrow" would then read as a stage rather than as a surname. This guard is **not** a naming defect: the name is author-given and is not to be changed; it is a placement constraint only. Sibling precedent in this folder: the Ashvale/Ashworth distinctiveness guard.
+**HOMONYM GUARD (standing, inherited by every future unit) — "Marrow" is also the name of the seventh Mortal Tier 1 cultivation stage (Part 3 §1.2.1: Unawakened → Skin → Muscle → Tendon → Bone → Blood → **Marrow** → Soul; cross-ref ledger-worlds-location/sol-star-system.md, ledger-character-hero/varya.md, aegon.md).** This is a standing guard on the character: Vice Artificer Marrow is kept clear of Mortal-Tier stage-vocabulary contexts (name homonym with the Marrow stage). **Practical effect:** she must never be placed in a scene, sentence, or list where a Mortal-Tier stage vocabulary is live (an awakening, a stage-progression report, a cultivation-classification exchange), because "Marrow" would then read as a stage rather than as a surname. This guard is **not** a naming defect: the name is author-given and is not to be changed; it is a placement constraint only.
 
 **Age at Story Start:** Not yet established — to be defined in prose
 **Gender:** Female
@@ -21,7 +21,7 @@
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description (immutable per the Establishment Rule):** Not yet established — to be defined in prose
 
-**Voice Register (per Part 29):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles her to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."*
+**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles her to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."*
 
 **Her whole registered friction is a register problem, so Part 29 Area 5 and Area 6 are load-bearing here in a way they are not obliged to be for every speaker, and both are worked out in full below.** The finding of this field, stated once at the top so nothing further can be misread: **there is nothing wrong with her register. There is something wrong with where it is being used.** The registered concept names the fault in its own words — *"the wrong register with the wrong people"* — and the accent belongs on *with the wrong people*, not on *wrong*. The eight identity-content determinants of §4.2 land on her as follows.
 
@@ -74,7 +74,7 @@
 
 - **THE COUNTABLE STATEMENT, and Check #19 can score it by reading.** **Her column never changes. Five rooms, one band.** The expected column moves across three bands. **The delta is 0, 1 or 2 and is never negative** — she is never *more* formal than the room asks, except in the one non-deferential case at (d). An auditor reads the room, reads the expected band, reads her lines, and finds F3 every time.
 - **(c) THE F1 DISTINCTION, WHICH IS THE PRECISE PART AND MUST NOT BE COARSENED.** `[DERIVED]` **She is not a general non-conformer, and writing her as one is the commonest way to get this element wrong.** `B39-L19-CONFORM-04` is selective: *conforms exactly on the forms that matter — the record, the finding, the charter's substantive acts — and neglects the ornamental rest openly.* `B39-L18-FORM-07` puts the office's findings in the charter's written form, *which is the instrument's, not hers.* `B39-L20-SEAL-04` performs a formal act quickly, *the act is the substance and the flourish is somebody else's trade.* **Therefore: where a required form supplies its own words, she gives the words, and the F1 in the room belongs to the instrument rather than to her. She quotes F1; she does not speak it.** The moment the fixed words end she is back in F3, and **the seam is audible, which is why the delta above is largest exactly at the seam.**
-  - **Cross-reference, and no faction conduct is registered by it.** The Azure Sky Kingdom **Collective Behavior Code** is registered (`ledger-people-society-faction/azure-sky-kingdom-state.md`, Part 37 Area 2.6 addendum); she is one of the twelve members bound. Its fifth provision, **THE FORMS ARE KEPT**, requires an audience to contain the paired acknowledgement, the petition heard in full, **the finding given aloud and given plainly**, the dual signature, and the record made, *none of them waived for rank, for haste, for familiarity, or for the smallness of the matter*, and separately states the **register** those forms are expected to be carried at. **On the first half she reads as a conformer and the plainness requirement is her register's native output** (element 3, and element 5(b)'s zero hedging). **Her departure falls on the second half, the register**, which is exactly this element.
+  - **Cross-reference, and no faction conduct is registered by it.** The Azure Sky Kingdom **Collective Behavior Code** is registered (`ledger-people-society-faction/azure-sky-kingdom-state.md`, Part 37 Area 2.6 addendum); she is one of the thirteen members bound. Its fifth provision, **THE FORMS ARE KEPT**, requires an audience to contain the paired acknowledgement, the petition heard in full, **the finding given aloud and given plainly**, the dual signature, and the record made, *none of them waived for rank, for haste, for familiarity, or for the smallness of the matter*, and separately states the **register** those forms are expected to be carried at. **On the first half she reads as a conformer and the plainness requirement is her register's native output** (element 3, and element 5(b)'s zero hedging). **Her departure falls on the second half, the register**, which is exactly this element.
 - **(d) THE ONE LAWFUL RISE OUT OF F3, AND IT IS NEVER DEFERENCE.** `[DERIVED]` `B39-L03-MASK-05` registers that *anger presents as courtesy, and the courtesy is how the room knows: the deference she learned late is worn only as anger — **when Marrow goes formal, floors clear.*** `B39-L03-ANGER-01` and `B39-L27-RAGE-99` carry the same movement, `B39-L19-CRIT-99` and `B39-L13-BOUND-99` name two of its triggers. **The consequence for this element is exact and countable: an F2 line from her is a marked emotional event, never a rank response.** A drafting agent who raises her band to acknowledge a superior has written the anger signal by accident and has told the room she is furious. **The F2 apparatus exists in her and is reserved for exactly one purpose.**
 - **(e) STRUCTURAL, NOT CLUMSY — THE AUTHOR WAS OFFERED THE TRYING-AND-MISSING READING AND DECLINED IT.** `[ASKED]` **She is not failing at deference. She is not performing it at all.** There is no attempt in the sentence to find, no near-miss to render, and no fumble to write. The registered material says so in three places: `B39-L19-SEAM-07` carries *no intention of completing the training*; `B39-L31-AWARE-99` records the transplant as *a choice she re-makes daily*, with the price of the declined polish nameable by her; `B39-L23-DRESS-09` `[SIGNATURE]` is the same daily choice worn — *the polish she declines is declined here first, daily, visibly.* **`B39-L33-MISREAD-99` closes it in the ledger's own words: she knows the court's rules increasingly well and declines them.**
   - **⚠️ BARRED ABSOLUTELY, because each of these writes the reading the author declined:** an honorific reached for and dropped; a bow-phrase begun and abandoned; a courtly formula attempted and mangled; a beat in which she remembers the form too late; a narrator line calling her manner an attempt, an effort, a struggle, or a failure of polish; any rendering in which the court's formality is something she cannot do rather than something she does not do.
@@ -106,7 +106,7 @@
 - **THE COUNTABLE FORM.** `[DERIVED]` **Every declining or deferring utterance has two parts: the decline, and the condition.** An auditor reads any beat in which she will not yet decide, certify, sign or find, and confirms the condition is present, is specific, and is about the world rather than about her. **A decline with no condition attached is out of register and routes to an author ruling.**
 - **THE CONSEQUENCE, AND IT IS THE ELEMENT'S POINT.** **Nobody who deals with her is ever left guessing**, and **she is impossible to press, because the answer to pressure is already in the room.** Pressing produces nothing new: the condition was stated at the first decline, and a second application of pressure gets the same condition or nothing at all. `B39-L12-WEAK-99` carries the transactional face of this (*out-leveraged, she states the finding anyway: leverage moves outcomes, not findings*) and `B39-L26-PATIENCE-99` the temporal one (*she can wait a season for a cure to set*).
 - **⚠️ THE APPARENT COLLISION WITH `B39-L10-REFUSE-01`, RESOLVED WITHOUT ALTERING IT.** `[DERIVED]` That dimension registers *a flat no, with the reason offered only if asked.* **The two govern different speech acts and the distinction is exact.** `B39-L10-REFUSE-01` is **refusal**: she is asked to do something and declines, and **the reason** — which is retrospective, and about her — is withheld unless asked. `B39-L06-SPEED-06` is **deferral of a decision**: she is asked to decide, certify or find, and declines to do so **yet**, and **the condition** — which is prospective, and about the object — is stated aloud, always. **She withholds the reason and never withholds the condition.** `B39-L10-REFUSE-01` is Layer L10 conduct at Check #20, is untouched by this field, and must not be used to license a bare unconditioned deferral.
-- **THE ONE REGISTERED CIRCUMSTANCE IN WHICH THE ELEMENT IS ABSENT, AND ITS ABSENCE IS THE LOUDEST THING IN THE SCENE.** `B39-L27-PIS5-99` `[ASKED]`, the author-locked worst moment, registers that in that state **the stated condition can no longer be stated: she cannot name what would settle her.** `B39-L06-DILEM-99` registers the second silence — *a dilemma with no measurable part stops her completely.* **Both are pre-registered failures of this element rather than exceptions to it**, and neither is a licence to drop the condition anywhere else. Drift map row 3 and §12 row P3 carry the first; §11.6's unmapped-trigger note carries the second.
+- **THE ONE REGISTERED CIRCUMSTANCE IN WHICH THE ELEMENT IS ABSENT, AND ITS ABSENCE IS THE LOUDEST THING IN THE SCENE.** `B39-L27-PIS5-99` `[ASKED]`, the author-locked worst moment, registers that in that state **the stated condition can no longer be stated: she cannot name what would settle her.** `B39-L06-DILEM-99` registers the second silence — *a dilemma with no measurable part stops her completely.* **Both are pre-registered failures of this element rather than exceptions to it**, and neither is a licence to drop the condition anywhere else. Drift map row 3 carries the first; §11.6's unmapped-trigger note carries the second.
 - **Registered support, cited and not re-registered:** `B39-L12-OPEN-05` (*opens with the constraint: what is impossible before what is possible*), `B39-L18-REFUSE-02` (*will not swear to anything she has not personally verified*), `B39-L28-AMBIG-05` (*an uninterpretable outcome is converted to a procedural question: what does the record say*), `B39-L15-ANNOUNCE-07` (*the finding is the charter's, the office's, never Selene's*).
 
 **4. THE LAUGH IS THE ONE OVERSIZED THING — AND EVERYTHING ELSE ABOUT HER VOICE IS NORMAL FOR THE ROOM.** `[ASKED]`. Registered as a §4.2 **Emotional State** element and **deliberately not claimed as one of the nine menu determinants** — a laugh is not a sentence property and none of the nine items reaches it.
@@ -185,6 +185,8 @@
 - **Standing instruction (author).** **Any further determinant registered for this character must be `[DERIVED]` and flagged for author confirmation.** Every `[DERIVED]` tag above is such a flag and is collected at Gate 1 Check #21. **The author-locked set is exactly: elements 1(a), 1(e), 1(f) and the values quoted from her locked concept; element 2's value, freshness property and label-not-catchphrase status; element 3's value and its unprompted, non-optional character; and element 4's only-the-laugh lock.** Everything else above is derived, marked, and open.
 - **No canon was invented.** **No address form, honorific, age, figure, realm vocabulary, instrument name, maker name, rival or faction ruling is established by this field**, and Rule 39.2.3.2 is honored throughout: **no PIS level, CSS grade, IE event, ideology category, Heart level, soul rung, affinity type, age band or technology tier is set or implied.**
 
+*[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
+
 ---
 
 ## Section 2 — Classification (B/L)
@@ -204,9 +206,9 @@
 **CS% (Part 31 Area 21):** **Not yet established — author will supply.** Part 31 Area 21.4 lists determinants, not a formula, and Rule 21.1.2 states expressly that a character's CS% is not set by cultivation realm alone. Rule 21.14.1 requires the value be grounded in established canonical history — cultivation-ecology participation, formation-array interaction, CPM production and contribution, Sacred Ground access — none of which is established for this character. Area 21.4's reference range for the profile "Mortal Tier 2 cultivator (Senior–Monarch), mid-tech civilization" is CS% 20%–40%, and is typical-case calibration only, not a determination.
 **TS% (Part 31 Area 21):** **Not yet established — author will supply.** Same governance: the Area 21.4 TS% determinants — technology-tier access, CI Technology operational level, Named Weapon and Named Vehicle tier in active use, technology education and institutional affiliation, any architectural technology integration — are all unestablished, and Rule 21.14.1 forbids a value without that basis. Area 21.4's reference range for the same profile is TS% 15%–35%, typical-case calibration only.
 
-> **Classification discipline.** The folder-wide discipline is that a named roster of officers, deputies, instructors and the war-table master carries no numeric realm classification, their authority rendered via the Heavenly Scale sensory register. It does not apply to the three fields supplied above (Cultivation Realm, CA, TA). It applies in two places and only two: (a) every field of this Section still marked "Not yet established" — nothing further is inferred from the supplied values here; and (b) the files that received no author-supplied classification, namely `doran-fell.md` and `tamsin-holt.md`, which stay unclassified and must not be back-filled. The sensory-register convention for rendering authority in prose is a narration choice and is unaffected by the numeric values in this Section.
+> **Classification discipline.** The folder-wide discipline is that a named roster of officers, deputies, instructors and the war-table master carries no numeric realm classification, their authority rendered via the Heavenly Scale sensory register. It does not apply to the three fields supplied above (Cultivation Realm, CA, TA). It applies in two places and only two: (a) every field of this Section still marked "Not yet established" — nothing further is inferred from the supplied values here; and (b) the files that received no author-supplied classification, namely `doran-fell.md`, which stays unclassified and must not be back-filled; `tamsin-holt.md` received a single author-supplied line on 2026-10-17, her Cultivation Realm, recorded in that file's Section 2, and every other classification line there stays unclassified and must not be back-filled. The sensory-register convention for rendering authority in prose is a narration choice and is unaffected by the numeric values in this Section.
 
-*[L — Updated at every breakthrough, classification change, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -214,7 +216,7 @@
 
 **Signature Named Moves (Part 6):** Not yet established — to be defined in prose
 
-**Innate Moves (Part 6 Area 12):** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
+**Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
 
 **Manual Kit (Part 42):** none; no manual kit, eligibility rule applies (`ledger-manuals/eligibility-rules.md`). The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit SLM`.
 
@@ -330,7 +332,7 @@
 | **Petitioners and the public** | — | **"Vice Artificer"** / "Vice Artificer Marrow" (**U-4**) | Office title | `[DERIVED]` A16.4 |
 | **Princess Varya** | **Office title** | **Office title** | Office title or role descriptor | `[ASKED]` A16.6's noble-child-to-high-rank-adult row |
 
-**⚠️ THE THREE ERRORS MOST LIKELY WHEN DRAFTING HER.**
+**⚠️ THE FOUR ERRORS MOST LIKELY WHEN DRAFTING HER.**
 1. **DROPPING HER ADDRESS TERM. THE AUTHOR HAS RULED AND IT IS NOW A PLAIN ERROR.** `[ASKED]` **Author ruling — *"Address terms are among the forms that matter."*** **She gets the address right.** `B39-L10-NAME-99`'s *forgets honorifics* was never a licence against a **Locked Canon** CAT-5 rule, and it is now expressly not one: **the forgetting reaches the flourishes, the courtesies and the softenings around the term, and not the term.** **Writing her out of the CAT-5 form is the failure. The correct rendering gives the address exactly as the law provides it, with the ornament around it absent** — two different faculties, both on the page at once.
 2. **THE LAYER ERROR — MAJOR under §13.14.** Putting the **ceremonial style in her mouth on a floor, in a yard, at a bench, mid-inspection, or in the Signet Court's halls between the session's formal openings.** The ruling **forbids it outright**: no formal court opening and no petition means **no style at all**.
 3. **THE DEPTH ERROR.** Even at a lawful ceremonial occasion, **she speaks element 1 and stops** — **a Vice office stands on A16.3.2's MODERATE row**, and elements 2 through 5 in her mouth is a wrong-depth error. **Depth is set by her standing, not by the room or the weight of the finding she carries** (Rule P29-13.1).
@@ -362,7 +364,7 @@ The question: **whether Vice Artificer Marrow, in a formal Signet Court session 
 
 ---
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -426,6 +428,7 @@ The question: **whether Vice Artificer Marrow, in a formal Signet Court session 
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 **Group I — Body and Senses (L01–L05)**
 
@@ -575,7 +578,7 @@ The question: **whether Vice Artificer Marrow, in a formal Signet Court session 
 - `B39-L15-BLAME-99` — blame goes where the evidence says, including onto herself, at the same volume; credit is read aloud with names — makers get named `[DERIVED]`
 - `B39-L15-ROOM-06` — holds a room by object: the thing itself, placed on the table, does the talking she declines to do `[DERIVED]`
 - `B39-L15-RECV-99` — receiving a report, she walks to the thing reported: a report is an invitation to go and see `[DERIVED]`
-- `B39-L15-ANNOUNCE-07` — announces every decision as the institution's rather than her own: the finding is the charter's, the office's, never Selene's `[DERIVED]` *(the immovability wears the office, not the woman — E6's condition-not-instruction doctrine, institutional)*
+- `B39-L15-ANNOUNCE-07` — announces every decision as the institution's rather than her own: the finding is the charter's, the office's, never Selene's `[DERIVED]` *(the immovability wears the office, not the woman — E6, institutional)*
 - `B39-L15-FAIL-99` — a subordinate's failure is inspected like a failed part: conditions first, blame after; the person is re-tasked, not discarded `[DERIVED]`
 - `B39-L15-DEGRADE-99` — as conditions degrade she reverts wholly to floor command: physical, front-of-the-work, hands on; the late-learned deference is the first thing the emergency deletes `[DERIVED]` *(consistent with `L27-PIS3-02`)*
 
@@ -813,7 +816,12 @@ Author-locked. Her finding follows the object whatever the finding does, and the
 ### 11.3a — Owed Beats (L)
 *[One line per beat a rule owes this character, in the form rule · code · shown in Area NN or OPEN. Opened with the registration and written at Gate 2 by the Post-Write Ledger Update (Part 39 Rule 39.41.5.2).]*
 
-none recorded
+| Rule | Code | Shown in Area |
+|---|---|---|
+| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-05` | OPEN |
+| Rule 39.17.1.1, the mask shown both sides | `B39-L13-MASK-99` | OPEN |
+| Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-05` | OPEN |
+| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
 
 ---
 
@@ -834,7 +842,8 @@ none recorded
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Marrow → Grand Artificer Bramwell Cog (immediate superior — USUAL ENTRY, Rule 39.18.1.2; content open).** Canon establishes the reporting line only (E2: second to the Grand Artificer; the deputies-attend-the-Queen custom, E3; the craft-witness devolution, E4). **"Cog and Marrow have not shared a scene; nothing about their working relationship is established"** — and nothing here establishes it. Registered from her side, as concept-derived prediction only, all cells flagged for confirmation at their first shared scene: `L14-DELTA` predicted — the one superior whose rank she can read without translation, because the office above her is a maker's office; the register predicts her conduct toward him runs on `L13-UP-08` (rank is competence) with the competence question already answered by the office's nature — but HOW it is answered is not asserted. `L14-TRIGGER` reserved. `L14-PHYSICAL` reserved *(the Rule's two-relationships-with-markers obligation carries forward as rows accrue)*. `L14-FORBIDDEN` reserved. `L14-STABILITY` reserved. `L14-WITNESS` reserved. **All content accrues via Section 12 at first shared scene; this row exists because the Rule names it as a usual entry, not because canon fills it.**
 
@@ -851,7 +860,9 @@ none recorded
 ### 11.5 — Collective Code Binding (B/L)
 
 **Active collective codes: BOUND, LIVE CODE.** Her office sits within the Azure Sky Kingdom crown institution (§7: the Grand Artificer's office, Ruling State), and Part 39 Area 41.4 binds L19 against the faction's Collective Behavior Code. **That code is registered at `ledger-people-society-faction/azure-sky-kingdom-state.md`** from five author-locked elements, and **Vice Artificer Selene Marrow is listed among its bound members**. The faction block records her binding by name. **No conduct is registered here beyond the `L19` values.**
-**Binding:** `L19-CONFORM-04` and `L19-SEAM-07` bind against the registered code and are consistent with the crown-institution conduct attested in the ledgers — the deputies-attend-the-Queen custom (E3), the craft-witness charter and its devolution "by its working end" (E4/E5), and the standards law's oath-parity and physical-masters doctrine (E6). **Any conflict a later reading finds is to be surfaced to the author once, plainly, rather than resolved here.**
+**Conformance (L19-CONFORM):** `L19-CONFORM-04` binds against the registered code.
+**Deviation seam (L19-SEAM):** `L19-SEAM-07` binds against the registered code.
+**Binding:** both are consistent with the crown-institution conduct attested in the ledgers — the deputies-attend-the-Queen custom (E3), the craft-witness charter and its devolution "by its working end" (E4/E5), and the standards law's oath-parity and physical-masters doctrine (E6). **Any conflict a later reading finds is to be surfaced to the author once, plainly, rather than resolved here.**
 **Open institutional field (E9, not asserted):** whether the Grand Artificer's office sits formally within the Iron Dawn is NOT established; no binding to any Iron Dawn code is registered or implied.
 **No guild code binds her:** she is trade-formed but holds crown office; no Azure Crafters' Concord membership is established or implied — the Concord's institutional record (E6) is cited for the standards law only. The guild masters' partial reading of her is registered at `L33-BYRANK-99`.
 **Rank modulation:** `L19-RANKMOD-99` — a superior's presence changes nothing, and the not-changing is the registered conduct (the seam's most visible face).
@@ -871,7 +882,7 @@ none recorded
 | **Age-band crossing** | T-8 | `L04-CHRONIC-99` (the Nine-Year Rule 39.8.1.2 line) | The yard in the feet and knees, carried daily | **[Gated on the author's age ruling** (§1: age not established; Rule 39.2.3.2 — Part 39 may not set a band)**, with the Nine-Year movement pre-registered against the age trigger:** the joints worsen across Phase 1's nine years whatever the band — the sitting comes sooner, the standing costs more — and band-crossing conduct registers when age is established**]** | Nine-Year movement: **Permanent**; band conduct: gated | author age ruling (a Section 1 fact) |
 | **Loss of the most significant registered relationship** (the reporting line to Grand Artificer Cog — the only registered L14 row; content open) | T-2 | `L20-PREC-08` execution; `L15` block goes standing; `L19-PLACE-99` intensity | The office devolves to her "by its working end" and goes home again (E4); the dais is always someone else's | **THE BRIDGE LOSES ITS BANK.** `[DERIVED from the locked concept — flagged for Check #21.]` If the line above her breaks — death, removal, rupture — the craft-witness office stops devolving and starts residing: the yardmaster is forced fully into marble. Near-the-thing collides with a dais that is now hers; the command conduct goes from floor-formed habit to standing institutional fact; the foreignness stops being survivable as friction and must be resolved or paid daily | **Permanent** | none pre-declared; this row re-opens for content when the 11.4a Cog row fills (its actual relationship content is unestablished) — Check #21 (Rule 39.42.3.1) |
 
-**Unmapped-trigger note:** the author's age ruling, any realm classification, the first true finding against one of her own (CP-2 fired at full cost), the Collective Behavior Code block's arrival (11.5 reconciliation), and any Iron Dawn ruling (E9) are deliberately NOT pre-mapped; each fires Gate 1 Check #21 detection class D-2 and is ruled by the author, then written back into this map (Rule 39.42.5.2).
+**Unmapped-trigger note:** the author's age ruling, any realm classification, the first true finding against one of her own (CP-2 fired at full cost), and any Iron Dawn ruling (E9) are deliberately NOT pre-mapped; each fires Gate 1 Check #21 detection class D-2 and is ruled by the author, then written back into this map (Rule 39.42.5.2).
 **Drift count:** nothing moved at registration; 0 dimensions moved this Section (information only; Rule 39.35.1.3).
 
 ---
@@ -885,7 +896,7 @@ none recorded
 **Reputation gap (`L33-REP-99`):** the reputation runs harder than the conduct — the immovable witness who cannot be bought, bent or begged arrives ahead of the woman who learns the under-clerks' names and stops for every artisan; new parties brace for a hanging judge and meet a forewoman, and the discovery disarms some and enrages others.
 **Last revised:** 2026-08-23 (registration).
 
-*[L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -893,18 +904,13 @@ none recorded
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `L08-LINE-99` (THE OBJECT DECIDES — author-locked) and `L02-PEOPLE-01` (BY THE HANDS — derived second, flagged for confirmation) — two Signatures, unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-08-23 |
-| P1 | — (PLANNED) | First kill — live trigger; no history invented (`L25-KILL-01`) `[DERIVED predicted shape; flagged for Check #21]` | T-1 | `L25-KILL-01`; `L21-STREET-07` execution; `L23-OFFDUTY-02` intensity; `L08-GUILT-99` | Has not killed | [Opens at event — predicted shape in drift map row 1; author-ruled when it fires] | Opens at event | author ruling at the event (Rule 39.42.5.2) | Registration (drift map row 1) — **status: PLANNED [LIVE TRIGGER]** | 2026-08-23 |
-| P2 | — (PLANNED) | First significant defeat — THE GAUGE NARROWS `[DERIVED from the locked concept; flagged for Check #21]` | T-1 | `L13-UP-08` execution; `L19-CONFORM-04` scope; `L12-WEAK-99` intensity | Rank-as-competence extended court-wide in good faith | The competence test hardens toward the offices that buried a true finding; documented formality replaces peer conduct there; the court-friction stops being innocent | Permanent — a narrowing, not a wound | none pre-declared; Check #21 | Registration (drift map row 2) — **status: PLANNED** | 2026-08-23 |
-| P3 | — (PLANNED) | First PIS-5 event — THE OBJECT LIES (author-locked, canon decision 3) | T-5 | `L27-PIS5-99`; `L06-SPEED-06` execution; `L36-SUBOPT-99` cost landing; `L08-GUILT-99` | The method total; the stated condition always stateable; the refusal to weigh unexamined | Right by her own method and wrong in the world: an innocent ruined by a correct reading of innocently misleading evidence; the immutable holds; the stated condition learns to name what the object cannot say; the refusal to weigh is seen, for the first time, as a choice with a price | Temporary in state; Permanent in residue (the roll's unanswerable entry; the condition's new clause) | recovery per Rule 39.31.1.3 — an event, not time: the case stood back up against the physical masters and the record corrected in the instrument itself (E6) | Registration (drift map row 3) — **status: PLANNED** | 2026-08-23 |
-| P4 | — (PLANNED) | Realm/tier crossing | T-4 | — | — | [Gated — the author supplied **Ruler Level 1 Low** (§2). It stays Gated because no crossing has occurred; the classification act is routed to Check #21 (Rule 39.42.5.2) and nothing is inferred (Rule 39.2.3.2)] | [Gated] | author classification ruling | Registration (drift map row 4) — **status: PLANNED [GATED]**; no drift executed | 2026-08-23 |
-| P5 | — (PLANNED) | Age-band crossing | T-8 | `L04-CHRONIC-99` (Nine-Year Rule 39.8.1.2) | The yard in the feet and knees | [Gated on the author's age ruling (§1; Rule 39.2.3.2); the Nine-Year movement pre-registered against the age trigger: the joints worsen across Phase 1's nine years whatever the band] | Nine-Year movement Permanent; band conduct gated | author age ruling (a Section 1 fact) | Registration (drift map row 5) — **status: PLANNED [GATED + NINE-YEAR CARRIER]** | 2026-08-23 |
-| P6 | — (PLANNED) | Loss of the most significant registered relationship (the reporting line to Grand Artificer Cog — only registered L14 row; content open) — THE BRIDGE LOSES ITS BANK `[DERIVED from the locked concept; flagged for Check #21]` | T-2 | `L20-PREC-08` execution; `L15` block standing; `L19-PLACE-99` intensity | The office devolves and goes home again (E4); the dais is always someone else's | The office stops devolving and starts residing: the yardmaster forced fully into marble; near-the-thing collides with a dais that is now hers; the foreignness must be resolved or paid daily | Permanent | none pre-declared; row re-opens when the 11.4a Cog row fills — Check #21 (Rule 39.42.3.1) | Registration (drift map row 6) — **status: PLANNED** | 2026-08-23 |
 
 **Superseded behaviors available for reversion (Part 39 P39-10):**
 
@@ -912,7 +918,7 @@ none recorded
 |---|---|---|---|
 | (none) | no behavior has been superseded; the register is at baseline — pre-registration history (the yards, the floor she ran) is formation canon from the author-locked concept, not executed drift | — | — |
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -935,6 +941,19 @@ none recorded
 **Last changed:** none recorded at story start
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
+
+---
+
+## Section 14 — Evolution Entries (L)
+
+*[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
+
+**Reset note:** none
+
+| # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
+|---|---|---|---|---|---|---|---|---|
+
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

@@ -3,8 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -19,7 +18,7 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description:** Not yet established — to be defined in prose
-**Voice Register (per Part 29):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles him to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."* This field is therefore written to full depth and carries no economy of scope. Schema is **Part 37 Area 2.1**, the thirteen-section side-character template; Area 2.3 is the hero template and does not govern this file.
+**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles him to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."* This field is therefore written to full depth and carries no economy of scope. Schema is **Part 37 Area 2.1**, the thirteen-section side-character template; Area 2.3 is the hero template and does not govern this file.
 
 **A man who has exactly one conversational structure, applies it to everything including the things that are not transactions, and is never once caught at it.** The eight identity-content determinants of §4.2 land on him as follows. **Cultivation realm and technology tier** (§2, supplied by the author — **Ruler Level 1 Low**, Heavenly Scale Grade 4 Silver Peak, **CA 75% / TA 45%**; Technology Tier unset because Part 8 fixes no per-character value) give him the settled working confidence of a Mortal Tier 2 office-holder whose scope of reference is granaries, roads, registries and stores rather than anything above them — and give his speech **nothing else**. No sentence of his rests its weight on what he is; `B39-L26-IMAGE-99` registers that he sizes himself by what he came from and consistently undercounts what he holds, which is the opposite of a man who speaks from a rung. **No realm-relative or affinity-relative claim of any kind is made anywhere in this field, no lexical preference is derived from either supplied percentage, and none may be read out of them.** **Cultural origin** (Azure Sky, dual-track, §1) is doubled in him and the doubling is the whole register: the kingdom's court code learned from outside and held consciously (`B39-L19-CONFORM-99` — *nothing inherited*), sitting over a market vocabulary older than his literacy (`B39-L12-OPEN-99` `[SIGNATURE]`; 11.2 row 6 records that he learned to bargain before he learned to read). **Ideology** is unset at §4 and none is invented here; what reaches his sentences instead is the registered operative belief-in-conduct at `B39-L08-GAP-99` — he says the office is a machine and behaves as though it is rescue equipment — and `B39-L06-RULE-99`, rules defended from the bottom of the column rather than from the statute. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2); what reaches his speech is `B39-L03-MASK-99`, anger presenting as **more** courtesy rather than less, and `B39-L03-ANGER-99` `[SIGNATURE]`, which puts the first life into the stride and the shoulders while the manner holds flawless above it. **Social position** is the Chancellor's second running her office day-to-day (§1, §7, §9): `B39-L13-UP-99` gives a seamless public second, `B39-L15-ORDER-99` gives requests carrying the force of command, and `B39-L19-RANKMOD-99` records everything one notch more exact before the Chancellor and the sovereigns. **Relationship context** modulates warmth, place and tempo and never structure — `B39-L19-INGROUP-99` loosens the courtesy by one degree inside the office, `B39-L19-PLACE-99` registers the old quarter as the one place he is at ease, and 11.4a registers four working relationships and no intimates. **Emotional state** reaches the body first and the sentence last, which is element 5(b) below and is the single most invertible thing in this file. **Information state** is a man who conceals by default and invents badly: `B39-L09-CAPACITY-99` (withholds masterfully, near-zero appetite for outright falsehood), `B39-L09-MECH-99` (conceals by volunteering something true and adjacent, generously, at length), `B39-L09-TELL-99` (the tell is generosity), and `B39-L09-CONCEAL-99`, which seals the first life, the giving, and how much of his working day goes to people with no standing.
 
@@ -67,7 +66,7 @@ The register that results is **the four moves of a market, run at a formality on
   3. **THE CEILING, AND IT MATTERS BECAUSE HE SITS AT THE QUEEN'S TABLE.** `[DERIVED]` Area 6.2 defines **F1 Ceremonial** as a register the **occasion** demands, whose fixed phrases and ritual formulations mark their distance from ordinary speech; and Rule 29.6.3.1 makes an unearned register a social event that other characters register. So the offset **is capped at the top of F2**. In an F2 room he reaches for F2's most formal edge and does **not** cross into ritual construction, because a ceremonial formula outside its occasion is exactly the visible social failure the author excluded.
   4. **AT F1 THE OFFSET HAS NOWHERE TO GO, AND WHAT IT DOES INSTEAD IS ALREADY IN THE LEDGER.** `[DERIVED]` When the occasion itself is Ceremonial, the extra step **discharges into exactness rather than elevation**: `B39-L19-RANKMOD-99` registers precisely this — *sharper before the Chancellor and before the sovereigns: everything one notch more exact* — and `B39-L20-PREC-99` registers precedence handled so smoothly that nobody ever sees it handled. **The one notch is spent on accuracy when it cannot be spent on height.**
   5. **THE OLD QUARTER DOES NOT SUSPEND THE OFFSET, AND THIS IS THE CASE A DRAFTING AGENT WILL GET WRONG.** `[DERIVED]` `B39-L19-PLACE-99` registers the quarter as the one place he is at ease and `B39-L21-STREET-99` registers that stall-keepers treat him as trade rather than as court. **Both remain true with the offset running, because band and warmth are different axes.** The offset is a **formality** offset; `B39-L19-INGROUP-99`'s one degree of loosening and `B39-L21-KNOWN-99`'s ease are **warmth**. He is one band above the stalls and completely at home in them, and there is no contradiction in that.
-- **HOW AN AUDITOR COUNTS A BAND WHEN THE ORDINARY MARKERS ARE UNAVAILABLE.** `[DERIVED]` **Area 6.2 characterises F2 partly by the avoidance of contractions, and that marker is worthless here**, because Rule 29.2.1.1c bars contractions cast-wide in every register from every speaker. *[Canon Amendment 2026-10-08: Rule 29.2.1.1c no longer bars contractions in speech, so where a speaker's voice avoids them that avoidance can again be read as an F2 marker; the other markers below still apply.]* The band must therefore be counted from what remains:
+- **HOW AN AUDITOR COUNTS A BAND WHEN THE ORDINARY MARKERS ARE UNAVAILABLE.** `[DERIVED]` **Area 6.2 characterises F2 partly by the avoidance of contractions, and that marker is worthless here**, because Rule 29.2.1.1c bars contractions cast-wide in every register from every speaker. The band must therefore be counted from what remains:
   - **address and title use** (full titles versus given names);
   - **the presence or absence of a performed greeting and leave-taking**, rather than a cold open;
   - **syntactic completeness and courtesy formulas** — whether a request-shaped courtesy frame is present at all;
@@ -107,7 +106,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 **(d) THE DRAMATIC CONSEQUENCE — recorded, routed, and deliberately not written.** `[ASKED]`
 - **The day he finally has to ask for something is the largest event available in this register.** Everything above is an absence, and the absence is total, so the single sentence that ends it carries more weight than anything else his voice can do.
-- **IT IS ALREADY REGISTERED AS AN AUTHOR-LOCKED EVENT AND IT IS NOT THIS FIELD'S TO AUTHOR.** `B39-L27-PIS5-99` `[ASKED]` — **HE MUST ASK: he has to ask, genuinely, with nothing to offer back, and it costs him more than the failure would have** — with 11.6 row 3 and §12 row P3 carrying the drift. §11 already fixes the shape (*the asking is done once, in the plainest words available to him, and afterward he cannot be in a room with the person who granted it*) and routes the recovery to author ruling at Check #21.
+- **IT IS ALREADY REGISTERED AS AN AUTHOR-LOCKED EVENT AND IT IS NOT THIS FIELD'S TO AUTHOR.** `B39-L27-PIS5-99` `[ASKED]` — **HE MUST ASK: he has to ask, genuinely, with nothing to offer back, and it costs him more than the failure would have** — with 11.6 row 3 carrying the drift. §11 already fixes the shape (*the asking is done once, in the plainest words available to him, and afterward he cannot be in a room with the person who granted it*) and routes the recovery to author ruling at Check #21.
 - **⚠️ BINDING: THIS FIELD SUPPLIES NO WORDS FOR IT AND NONE MAY BE INVENTED.** No specimen line, no shape, no register value is set for the asking. **It is routed to author ruling, exactly as instructed**, and a drafting agent who reaches that moment stops. Note in passing that §11's *plainest words available to him* is a **stripping** of everything element 2 does: the man who is one band above every room he has ever entered asks in the register of the room he came from. That is the observation, and it is not a licence to write the line.
 
 **4. THE PAUSE IS HIS INSTRUMENT, AND IT IS DELIBERATE — pause and trail-off profile (menu item 8). With it: hedging (menu item 5) ZERO, sentence length (menu item 1) SHORT OFFERS, and epigram appetite (menu item 6) ZERO.** `[ASKED]`. **Items 8 and 5 are author-locked and discharge Rule 29.4.4.1's floor of two on their own**, so the floor rests on nothing pending and nothing derived.
@@ -180,7 +179,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 **Registration notes (Part 29 Area 4 compliance).**
 
-- **⚠️ RULES 29.2.1.1b AND 29.2.1.1c — UNTOUCHED, BINDING, AND THIS MATTERS UNUSUALLY MUCH FOR THIS CHARACTER.** The **em-dash is categorically prohibited in the prose body** and **contractions are categorically prohibited in all novel prose, dialogue and narration alike, across every register including Intimate and Degraded.** *[Canon Amendment 2026-10-08: contractions are now lawful in this character's dialogue (Part 29 Rule 29.2.1.1c as amended; Principle P29-7 as amended keeps the bar on colloquialism and register collapse and no longer bars contractions in speech) and stay barred in narration; the em-dash prohibition is unchanged, so a later agent's example line obeys the em-dash ban and may use contractions; the traits registered here are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* **A market voice is exactly where a drafting agent reaches for a contraction or a colloquialism**, and the reach will be strongest in the three places this register makes most vivid: the haggle, the old quarter, and the loud market laugh at `B39-L03-JOY-99`. **P29-7 forecloses all of it categorically** — no contractions, **no colloquialisms**, and **no register collapse**, in any register, at any tier, in any emotional state. There is no market exception, no gutter-born exception, no off-duty exception and no anger exception. **Element 2 is the positive statement of the same law for him** (his band is the room's plus one, never below it), and **element 5(b) is its enforcement under pressure** (the anger beat holds the band or raises it). **Rule 29.4.4.4's Friction Floor is never satisfied by an elision**, and interruptions and trail-offs are rendered through ellipses, broken-off sentences and narrated cut-offs rather than through the em-dash. **No illustrative dialogue is written anywhere in this field**, deliberately: the one specimen construction at element 3(a) is an audit example of a lawful order form, it contains neither an em-dash nor a contraction, and any example a later agent writes must obey both prohibitions.
+- **⚠️ RULES 29.2.1.1b AND 29.2.1.1c — UNTOUCHED, BINDING, AND THIS MATTERS UNUSUALLY MUCH FOR THIS CHARACTER.** The **em-dash is categorically prohibited in the prose body** and **contractions are categorically prohibited in all novel prose, dialogue and narration alike, across every register including Intimate and Degraded.** **A market voice is exactly where a drafting agent reaches for a contraction or a colloquialism**, and the reach will be strongest in the three places this register makes most vivid: the haggle, the old quarter, and the loud market laugh at `B39-L03-JOY-99`. **P29-7 forecloses all of it categorically** — no contractions, **no colloquialisms**, and **no register collapse**, in any register, at any tier, in any emotional state. There is no market exception, no gutter-born exception, no off-duty exception and no anger exception. **Element 2 is the positive statement of the same law for him** (his band is the room's plus one, never below it), and **element 5(b) is its enforcement under pressure** (the anger beat holds the band or raises it). **Rule 29.4.4.4's Friction Floor is never satisfied by an elision**, and interruptions and trail-offs are rendered through ellipses, broken-off sentences and narrated cut-offs rather than through the em-dash. **No illustrative dialogue is written anywhere in this field**, deliberately: the one specimen construction at element 3(a) is an audit example of a lawful order form, it contains neither an em-dash nor a contraction, and any example a later agent writes must obey both prohibitions.
 - **Rule 29.4.4.4 — Friction Floor source, and the difficulty stated plainly.** §4.4 directs the per-character friction material to **Part 39 Layers L10 and L29**. **The difficulty:** element 4(a) removes the trail-off, the hesitation and the word-search; element 4(b) removes the qualifier; element 4(c) removes the length a fumble would need; element 2 removes the register drop. **He is not thereby exempted, and the floor is a scene obligation rather than a per-speaker one.** **Available from his own register:** `B39-L36-TEXTURE-99` (**the best single source in the file** — he cannot keep the names of wines, courses and ceremonial dishes in his head and covers it by praising all of them equally and identically, which is a repeated flat formula that fails in front of people), `B39-L10-INTERRUPT-99` (he interrupts a clerk for exactly one reason, to stop them apologizing — an interruption beat with a registered emotional source rather than an inserted stumble), `B39-L19-SEAM-99` `[SIGNATURE]` (he reaches for the jug and catches himself **exactly one motion late**, in front of anyone), `B39-L02-BLIND-99` (his own hunger and fatigue arrive hours late), `B39-L25-HURT-99` (injury concealed and worked through until the handwriting gives him away), and `B39-L11-RECV-99` (a genuine laugh that fine rooms find slightly loud). **The floor is also satisfied from the other speakers in his scenes**, whose interruptions and misunderstandings he is registered to absorb rather than to produce.
 - **Rule 39.2.3.1 and the §4.4 boundary paragraph — the Part 29 side only.** Every dimension code above is **cited as an anchor**. Turn-taking, silence, listening conduct, interruption tolerance, refusal form, apology form, praise and criticism delivery, **naming habit**, **oath and expletive style**, and what he does when he has nothing to say are **Layer L10** and are cited above as conduct rather than re-registered in prosodic language. **Conduct is audited at Check #20, prosody here at Check #19, and neither substitutes for the other.**
 - **Rule 39.2.3.2 — no psychological, ideological or cultivation value is set here.** No PIS level, CSS grade, IE event, ideology category, moral orientation, Heart level, soul rung, age band or technology tier is set, implied or revised by this field. `B39-L27-PIS5-99` registers a state and not a register, and **no prosodic value is derived from it**; element 3(d) expressly routes it to author ruling and writes nothing. PIS-driven alteration of speech at draft time is Part 29 Area 10's work, applied from the registered state rather than pre-set here.
@@ -188,7 +187,9 @@ The register that results is **the four moves of a market, run at a formality on
 - **NO COMBAT CAPABILITY IS IMPLIED ANYWHERE IN THIS REGISTER, AND THE §11 GATE IS RESTATED RATHER THAN TESTED.** `B39-L25-OPEN-99` resolves the whole Layer as **not a fighter**: no combat capability, weapon, training or violent history is established (§2, §3) and **none is invented**; `B39-L25-GUARD-01` through `B39-L25-POST-01` and `B39-L25-KILL-01` stand `[N-A]`. **Nothing above gives him a threat register, an ultimatum form, a duel address, or any speech act that presupposes force.** **Element 1 move 4 is a half-turn toward a door and is never a threat to leave a fight**; element 4(a)'s pause is a **negotiating** silence and is never a standoff; element 4(b)'s absence of hedging is **commercial** flatness and is never menace; and element 5(b)'s anger rule is expressly a rule about **not** escalating in speech. `B39-L25-PROTECT-99` (*he protects by removal: the protected person is elsewhere before the danger finishes forming*) and `B39-L21-PANIC-99` (*in a panic he organizes provision and exits, in that order*) are cited as the civil and logistical conduct they are registered as. Part 29 Area 7.1's combat-speech provisions have **no application** to this character.
 - **⚠️ `B39-L08-UNSEEN-99` (THE OTHER NAME) IS SEALED, AND THIS FIELD GIVES A DRAFTING AGENT NO VERBAL ROUTE TO IT.** The Signature registers that he gives, quietly and substantially, to the quarter that made him, **under a name that is not his**, has never let it be traced, **and denies it flatly if it is put to him.** **No element above supplies a word, a construction, a slip, a tell, an almost-said, or a context in which it surfaces.** Specifically: **element 4(a)'s pause is not a place where it nearly comes out**; **element 4(b)'s absence of hedging is not a route to a blurted admission**; **element 5(a)'s trade lexicon is not a channel for it**, and the concrete-and-priced default may not be used to smuggle in the quarter's accounts; **element 1's condolence case runs on provision he gives openly as the Chancellor's second and never on the other name**; and **element 5(b)'s anger rule expressly forbids the register loosening under pressure**, which closes the one door a drafting agent would try. `B39-L09-CONCEAL-99` and `B39-L23-OFFDUTY-99` are cited as the seal and are untouched. **The denial itself is `B39-L10-REFUSE-99` conduct at Check #20 and no wording for it is set here.** If a scene appears to require the name, the scene routes to author ruling.
 - **Rule 29.4.4.2 — cross-character distinctness.** Per the author ruling, prosodic overlap between characters is **permitted** and **no distinctness check is run at derivation time.** Per the standing author ruling, **twice restated**, **no cross-character comparison appears anywhere in this register and none may be added to it.** Chancellor Maren Cole, Queen Valia, Marshal-Lieutenant Isolde Farrow and Vice Artificer Selene Marrow are named only where §1, §7 or 11.4a already name them and for no other reason: **no conduct is registered for any of them, nothing is derived from any of their files, no comparison, complementarity or contrast with any other register is registered or implied, and nothing about anybody else's side is pre-decided.**
-- **Flagged for the author at Check #21:** the `B39-L18-COLLIDE-99` wording against element 3(a)'s absolute; the item 7 cultivation-and-technology lexical ruling; the generalization of element 4(c) beyond the negotiating register; the superseded realm-unclassified language still standing in §11 and §12; and **every `[DERIVED]` tag in this field**, per the standing instruction.
+- **Flagged for the author at Check #21:** the `B39-L18-COLLIDE-99` wording against element 3(a)'s absolute; the item 7 cultivation-and-technology lexical ruling; the generalization of element 4(c) beyond the negotiating register; the superseded realm-unclassified language still standing in §11; and **every `[DERIVED]` tag in this field**, per the standing instruction.
+
+*[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
 
 ---
 
@@ -200,7 +201,7 @@ The register that results is **the four moves of a market, run at a formality on
 > *Heavenly Scale (Part 3 Area 3.3): Grade 4 — Silver Peak, the signature band of the Ruler realm.*
 
 **CC-Class (Part 16):** **CC-Class Stratum 2** — derived from the realm above via the Part 16 Area 2.1 classification table, which places the whole Mortal Tier 2 ladder (Senior through Monarch) in Stratum 2 (Part 25 Area 6.2).
-**Technology Tier (Part 8):** **Not yet established — author will supply.** Part 8 fixes no per-character tier: P8-10 (Area 25.2) assesses technology tier at civilization scale and routes individual technology access to Parts 22 and 25. What Part 8 does fix is the ceiling — the Technology Ceiling (P8-2; Area 4.1) caps any individual value at the home civilization's tier, recorded for Azure Sky Kingdom as Tier 3–4 with a Firmament-Lock maximum of Tier 6 (`ledger-people-society-faction/azure-sky-kingdom-state.md` §2, "Technology Level (Part 8)").
+**Technology Tier (Part 8):** **Not yet established — author will supply.** Part 8 fixes no per-character tier: P8-10 (Area 25.2) assesses technology tier at civilization scale and routes individual technology access to Parts 22 and 25. What Part 8 does fix is the ceiling — the Technology Ceiling (P8-2; Area 4.1) caps any individual value at the home civilization's tier, recorded for Azure Sky Kingdom as Tier 3 active with a Firmament-Lock maximum of Tier 6 (`ledger-worlds-kingdom-state/azure-sky-kingdom.md` §2, "Technology Tier Average (Part 8)").
 **Soul Talent (Part 4):** Not yet established — author will supply (proposals pending)
 **Affinity Type(s) (Part 4):** Not yet established — author will supply (proposals pending)
 **Combat Level Advantage (Part 16 Rule 16.16.4.2):** **Not yet established — author will supply.** Part 3 Area 7 fixes the bound, not the value. The 3-Level Rule (Area 7.2) makes a gap of 3 minor steps within a Realm absolute, so no advantage beyond that bound is available to anyone; and the modifiers Part 3 names as producing an advantage — Harmony-level-or-above affinity amplification (Area 7.2, deferring to Part 4 Area 1.5), Part 6 move mastery (half a Level), environmental advantage (half a Level) — all key off values left unset above (affinity type and level, Named Moves, Meridian Root). Part 5 governs engagement structure, force legitimacy and termination; it assigns no per-character level advantage.
@@ -211,7 +212,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 > The realm-unclassified discipline — authority rendered via the sensory register, no numeric classification — applies to **every field still marked "Not yet established"** above; the three fields the author supplied (Cultivation Realm, CA, TA) carry their supplied values. Nothing further is inferred from the supplied values, and no realm-, affinity- or tier-derived figure is estimated anywhere in this file. The sensory-register convention for rendering authority in prose is a narration choice and is unaffected by a number in this Section.
 
-*[L — Updated at every breakthrough, classification change, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -219,7 +220,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 **Signature Named Moves (Part 6):** Not yet established — to be defined in prose
 
-**Innate Moves (Part 6 Area 12):** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
+**Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
 
 **Manual Kit (Part 42):** none; no manual kit, eligibility rule applies (`ledger-manuals/eligibility-rules.md`). The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit EDV`.
 
@@ -247,7 +248,7 @@ The register that results is **the four moves of a market, run at a formality on
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -257,7 +258,7 @@ The register that results is **the four moves of a market, run at a formality on
 **Active Psychological Wounds:** Not yet established — to be defined in prose
 **Psychological Archetype (Part 18 — villains only):** N/A — Side Character classification
 
-*[L — Updated at every PIS-3+ change or new wound event]*
+*[L — Updated at every PIS-4+ change or new wound event; PIS-3 events are a one-line tally per Section (Part 26 Area 1.3)]*
 
 ---
 
@@ -269,7 +270,7 @@ The register that results is **the four moves of a market, run at a formality on
 **Resolved Consequence Events:** OPEN-AREA
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** OPEN-AREA
 
-*[L — Updated after every CSS-3+ event]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
@@ -277,7 +278,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 **Faction Affiliation (Part 22):** Azure Sky Kingdom (Ruling State) — Vice Chancellor, the Chancellor's office (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md §7.3)
 **Affiliation Bonds (Part 23):** Reports to Chancellor Maren Cole — runs her office day-to-day (cross-ref: maren-cole.md); attends Queen Valia when the Great Officers sit with the King, per the seconds-sit-with-the-Queen custom (azure-sky-kingdom-state.md §7.3)
-**Allies:** Working pairing with Marshal-Lieutenant Isolde Farrow (cross-ref: isolde-farrow.md). Working pairing with Vice Artificer Selene Marrow (cross-ref: selene-marrow.md §7); no prior acquaintance is established between them and none is invented.
+**Allies:** Working pairing with Marshal-Lieutenant Isolde Farrow (cross-ref: isolde-farrow.md), Trust Capital: OPEN-AREA. Working pairing with Vice Artificer Selene Marrow (cross-ref: selene-marrow.md §7), Trust Capital: OPEN-AREA; no prior acquaintance is established between them and none is invented.
 **Antagonists:** Not yet established — to be defined in prose
 
 ### Relational Address Standards (Part 29 Area 16) — Vice Chancellor Edran Voss (B/L)
@@ -356,7 +357,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 *[B/L — Address standards; governed by **Part 29 Area 16** through the Azure Sky Kingdom's own Relational Address System block at `azure-sky-kingdom-state.md`. Updated when a ruling, an office change, or a first Area use fixes a form under Part 28's Establishment Threshold. **Every form above tagged `[DERIVED]` becomes immutable at first Area use** (A16.7).]*
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -368,7 +369,7 @@ The register that results is **the four moves of a market, run at a formality on
 **CPM Holdings (Part 11):** Not yet established — to be defined in prose
 **Debts and Obligations (money):** OPEN-AREA
 
-*[L — Updated when resources are gained, lost, or significantly altered]*
+*[L — Updated when resources are gained, lost, or significantly altered, or when a debt, wage or promised payment is first written, paid, defaulted or forgiven]*
 
 ---
 
@@ -394,7 +395,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 **Part 39 Registration Status:** Complete — 36/36 Layers addressed, 291/291 dimensions registered, 12 Signatures
 **Registration Date:** 2026-08-24
-**Tier Requirement (Part 39 Area 4.1):** Side Character Tier A — 36 Layers, minimum 12 Signatures, 2 contradiction pairs, 1 costly behavior
+**Tier Guide (Part 39 Area 4):** Side Character Tier A — all 36 Layers, 12 Signatures, 2 contradiction pairs, 1 costly behavior (counts are guides; a short count is information only)
 **Signature Spread (Rule 39.3.3.5):** 12 Signatures across **10 distinct Layers** — L01, L02, L03, L05, L08, L12, L13×2, L16, L19, L23×2. **Compliant:** ≥6 distinct Layers (10), ≤3 per Layer (max 2).
 **Immutable core (Rule 39.35.1.1):** **exactly 2** of the 12 — `L13-DEBT-99` (HE WILL NOT BORROW, author-locked `[ASKED]`) and `L05-FOOD-99` (THE PLATE IS FINISHED, `[DERIVED]`). *(Provenance for Check #21: the author locked ONE permanent, the refusal to borrow. Rule 39.35.1.1 requires at least two, so the second immutable was selected by this registration from his own Signature set — the eating conduct of a body that has been without, which the locked concept names in the same breath as the pride and which is the only registered behavior he does not know he performs. It is recorded as `[DERIVED]`, not presented as an author line-item, and is flagged for author confirmation at Check #21.)*
 **Cross-character comparison:** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
@@ -416,6 +417,7 @@ The register that results is **the four moves of a market, run at a formality on
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 **Group I — Body and Senses (L01–L05)**
 
@@ -600,7 +602,7 @@ The register that results is **the four moves of a market, run at a formality on
 
 **Group V — World (L19–L23)**
 
-- `B39-L19-CONFORM-99` — near-total conformance, consciously performed: he learned the code from outside and every rule of it is deliberate, nothing inherited. No Collective Behavior Code block yet exists on the faction ledger, so conformance is registered by reference and re-checked when it is authored (11.5) `[DERIVED]`
+- `B39-L19-CONFORM-99` — near-total conformance, consciously performed: he learned the code from outside and every rule of it is deliberate, nothing inherited. The kingdom's Collective Behavior Code block is Registered on the faction ledger and lists him among the members bound; conformance was registered by reference before it existed and stands as registered (11.5) `[DERIVED]`
 - `B39-L19-SEAM-99` — **HE SERVES HIMSELF: he stacks his own plates, carries his own case, and reaches for the jug before the servant does — at state tables, in front of anyone; he catches himself every single time, exactly one motion late, and has never managed to stop** `[DERIVED]` `[SIGNATURE]` *(drawn from the locked concept; provenance at 11.2 row 12; consistent with, and not derived from, the registered `valia.md` §11 class entry recording the Queen's service by her own hand)*
 - `B39-L19-INGROUP-99` — with the office alone the courtesy loosens by one degree and the humor appears `[DERIVED]`
 - `B39-L19-OUTGROUP-99` — outsiders receive the complete code, because the complete code is what he needed once and did not get `[DERIVED]`
@@ -841,7 +843,8 @@ OPEN-AREA
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Voss → Chancellor Maren Cole (his principal; he runs her office day-to-day, §7; azure-sky-kingdom-state.md §7.3).** `L14-DELTA-99` the complete second: whatever was argued inside the office, her position is his own outside it without a seam — and one delta belongs to her alone, in that she is the only person in the register he takes a question to rather than carrying it (`L18-COLLIDE-99`). `L14-TRIGGER-99` the office, plus her authority over the portfolio; no personal history is established between them and none is invented. `L14-PHYSICAL` he stands rather than sits when she is working, and hands her things directly rather than through the clerks. `L14-FORBIDDEN` he does not let her see the size of what he is carrying alone. `L14-STABILITY-99` stable, structurally anchored. `L14-WITNESS-99` unchanged in company; the disagreements never leave the room.
 
@@ -857,9 +860,10 @@ OPEN-AREA
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** the Azure Sky Kingdom ruling state; the Chancellor's office as an institution. **No Collective Behavior Code block yet exists on the faction ledger** (`azure-sky-kingdom-state.md`, Part 37 Area 2.4), so conformance below is registered by reference against that ledger's standing structural description and is re-checked the moment the block is authored.
+**Active collective codes:** the Azure Sky Kingdom ruling state; the Chancellor's office as an institution. **The kingdom's Collective Behavior Code block is Registered on the faction ledger and lists him among the members bound** (`azure-sky-kingdom-state.md`, "Collective Behavior Code (Part 39 Layer L19)", Part 37 Area 2.4). Conformance below was registered by reference against that ledger's standing structural description before the block existed and stands as registered.
 **Conformance — `L19-CONFORM-99`:** near-total, and consciously performed; he learned the code from outside and holds every rule of it deliberately.
 **Deviation seam — `L19-SEAM-99`:** he serves himself — plates stacked, case carried, the jug reached for before the servant; caught every time, exactly one motion late.
+**Rank modulation (`L19-RANKMOD-99`):** sharper before the Chancellor and before the sovereigns: everything one notch more exact; register with `L13-UP-99` for coherence `[DERIVED]`
 **Institutional note (structural canon only):** the Chancellor's portfolio his office administers is civil administration — treasuries, registries, provisioning, provincial affairs; the treasury reserve is held at constitutional minima; the uniform provincial structure of paired Governor-and-Chartermaster seats is coordinated through the office (azure-sky-kingdom-state.md §7.3, §7.6). The deputies' attendance custom — the seconds sitting with the Queen when the Great Officers sit with the King — is unwritten institutional practice (§7.3). These are cited as his stage and his duty, never as his conduct; the §7 scene records are excluded as character evidence in full.
 
 ---
@@ -891,7 +895,7 @@ OPEN-AREA
 **Reputation gap (`L33-REP-99`):** he is called self-made as a compliment, and hears it as a description of what he has to keep doing.
 **Last revised:** 2026-08-24 (registration).
 
-*[L — 11.1 non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -899,22 +903,19 @@ OPEN-AREA
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `L13-DEBT-99` (HE WILL NOT BORROW — author-locked) and `L05-FOOD-99` (THE PLATE IS FINISHED — `[DERIVED]`, registration-selected to complete Rule 39.35.1.1, flagged for author confirmation at Check #21) — two Signatures, unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-08-24 |
-| P1 | — (PLANNED) | First kill — no combat capability and no violent history exist in canon and none is invented; content is a `[DERIVED]` proposal pending author confirmation | T-1 | `L25-KILL-01`; `L08-GUILT-99`; `L13-DEBT-99` intensity | Killing conduct unregistered by design | THE DEBT HE CANNOT PAY — the one account restitution cannot settle; the giving increases past purpose and the refusal to be helped becomes total | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 1) — **status: PLANNED `[DERIVED]`, author-gated** | 2026-08-24 |
-| P2 | — (PLANNED) | First significant defeat — HE PAYS IT HIMSELF | T-1 | `L12-WEAK-99`; `L15-DEGRADE-99`; `L36-COST-99` intensity | Losses absorbed onto his own account | He covers the loss before anyone learns its size; the isolation deepens into a bottleneck the office cannot route around | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 2) — **status: PLANNED `[DERIVED]`** | 2026-08-24 |
-| P3 | — (PLANNED) | First PIS-5 event — HE MUST ASK | T-5 | `L27-PIS5-99`; `L13-DEBT-99` overridden for one act | The refusal running absolutely | He asks, genuinely, with nothing to offer back; it costs him more than the failure would have, and he cannot afterward be in a room with the person who granted it | Temporary | `[ASKED]` — author-ruled | Registration (drift map row 3) — **status: PLANNED `[ASKED]`, author-locked** | 2026-08-24 |
-| P4 | — (PLANNED) | Realm/tier crossing | T-4 | — | — | `[N-A]` with reason — the author supplied **Ruler Level 1 Low** (§2). It stays `[N-A]` because no crossing has occurred; it is authored if and when one does (Rule 39.42.5.2) | `[N-A]` | none | Registration (drift map row 4) — **status: PLANNED `[N-A]`**; no drift executed | 2026-08-24 |
-| P5 | — (PLANNED) | Age-band crossing | T-8 | — | — | `[N-A]` with reason — age not established (§1); Part 39 may not set an age band (Rule 39.2.3.2) | `[N-A]` | none | Registration (drift map row 5) — **status: PLANNED `[N-A]`** | 2026-08-24 |
-| P6 | — (PLANNED) | Loss of the most significant registered relationship (Chancellor Maren Cole, his principal — a structural identification, flagged for the author) — THE SECOND WITHOUT A FIRST | T-2 | `L13-UP-99`; `L14-DELTA` (11.4a, Cole row); `L18-COLLIDE-99`; `L36-SUBOPT-99` intensity | The complete second, with one question he is willing to take to her | The conduct has nowhere to stand; the one place he asks closes; the whole load taken onto himself and the sub-optimality unchecked | Permanent (proposed) | none pre-declared; Check #21 | Registration (drift map row 6) — **status: PLANNED `[DERIVED]`** | 2026-08-24 |
 
-**Superseded behaviors available for reversion (Part 39 P39-10):** none — no drift has executed, and no pre-registration behavioral history exists in canon (he has not yet appeared in the written novel). The table opens when the first drift row executes.
+**Superseded behaviors available for reversion (Part 39 P39-10):**
+| Code | Superseded value | Reverts under | Last seen |
+|---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -937,6 +938,19 @@ OPEN-AREA
 **Last changed:** none recorded at story start
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
+
+---
+
+## Section 14 — Evolution Entries (L)
+
+*[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
+
+**Reset note:** none
+
+| # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
+|---|---|---|---|---|---|---|---|---|
+
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

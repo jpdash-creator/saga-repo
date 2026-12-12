@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Royal Seat (within Azure Sky Kingdom, Sapphire Basin capital)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -13,15 +13,15 @@
 **Full Name:** The Azure Sky Palace
 **Common Name / Aliases:** Azure Sky Palace; The Palace; Royal Palace of Twin Courts (full formal name)
 **Location Tier (Part 13 Area 2.1):** Sub-World — royal seat; the primary residence and governance complex of Azure Sky Kingdom's ruling sovereigns
-**Cosmological Area (Part 13):** Sub-location within the Sapphire Basin capital; within Azure Sky Kingdom (cross-ref: sapphire-basin.md, azure-sky-kingdom.md)
+**Cosmological Area (Part 13):** Sub-location within the Sapphire Basin capital; within Azure Sky Kingdom (cross-ref: sapphire-basin.md, ledger-worlds-location/azure-sky-kingdom.md)
 **Part 13 Character:** Dual-track (cultivation + technology) — paired architectural complex; inscription bands in both cultivation-script and technology-schematic; azure roof tiling
 **Sacred Ground Status:** Not yet established — Twin Oath Shrine is nearby in the Sapphire Basin capital; palace itself not yet formally designated sacred
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** azorion.md (the palace stands in the Sapphire Basin capital, Azorion; Cosmological Area line above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description (pre-established canon; precise scene-of-origin to be reconfirmed when this location is actually written):**
 
 **The upper courtyard platform (west edge):**
@@ -47,7 +47,7 @@
 > - **The span and the central reconciliation chamber are one structure, the Twin Courts Bridge.**
 > - **It is elevated.** The bridge crosses above the palace platform, so that standing on it puts a person over Azorion with the basin and the Windward Range beyond, and someone standing on the platform below is visible from it.
 > - It is short, covered, timber-floored between the stone of the two halls, and a working crossing, not a ceremonial one.
-> - **The chamber's ratification function:** dual-signature edicts are ratified here, as §5.1 and `azure-sky-kingdom.md` §5.3 record. The Twin Courts Bridge is where the two halves of a kingdom are reconciled, and it is also the way across.
+> - **The chamber's ratification function:** dual-signature edicts are ratified here, as §5.1 and `ledger-worlds-location/azure-sky-kingdom.md` §5.3 record. The Twin Courts Bridge is where the two halves of a kingdom are reconciled, and it is also the way across.
 > - The west-edge upper courtyard platform (§5.2) is visible from above. Varys's registered pre-dawn practice there (`B39-L24-SESSION-99` THE DEFENDED HOUR) is unchanged.
 >
 > **Fixed (Part 28 Area 17.5 / Area 3.4).** Its name (the Twin Courts Bridge) and its elevation (overhead of the west-edge platform) are fixed. Seen from the platform below, it crosses the dark overhead with a flame lit in its span, yellow against the night and going thin against the white of first light. What holds the flame and who tends it are not established.
@@ -73,6 +73,7 @@
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 70% — dual-track palace; cultivation-side (Sword Court, academy connections)
 **Technology Synergy % (TS%) (Part 31 Area 21):** 70% — dual-track palace; technology-side (Signet Court, guild hall connections)
 **Flora and Fauna:** Pigeons roost on a ledge near the last door of the household side's walk and clatter up from it at first light. Everything else is OPEN-AREA.
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated if palace character changes]*
 

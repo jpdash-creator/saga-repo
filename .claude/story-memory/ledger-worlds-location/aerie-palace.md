@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Royal Seat (within Gale Kingdom, Aerie Plateau)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.6
 
 ---
@@ -13,15 +13,15 @@
 **Full Name:** The Aerie Palace
 **Common Name / Aliases:** Aerie Palace; The Aerie
 **Location Tier (Part 13 Area 2.1):** Sub-World — royal seat; the primary residence and governance seat of Gale Kingdom's ruling sovereigns
-**Cosmological Area (Part 13):** Sub-location within Aerie Plateau; within Gale Kingdom (cross-ref: aerie-plateau.md, gale-kingdom.md)
+**Cosmological Area (Part 13):** Sub-location within Aerie Plateau; within Gale Kingdom (cross-ref: aerie-plateau.md, ledger-worlds-location/gale-kingdom.md)
 **Part 13 Character:** Cultivation-dominant — wind-cultivation wards replace walls entirely; no conventional fortification; the palace is defined by the wind
 **Sacred Ground Status:** Not yet formally established — the Stone Tribunal is held on a named ring of stones at the Aerie Palace precinct; formal sacred status to be established in prose
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** aerie-plateau.md (the palace stands on the western rise of the Aerie Plateau, §5.1)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** *"The palace of his successors, the Aerie Palace, has no walls. Wind-cultivation wards define its perimeter and its shelter."* The palace has no conventional walls; its boundary and shelter are entirely defined by wind-cultivation wards. The Stone Tribunal is held on a named ring of stones at the Aerie Palace precinct. Aerion's Landing Stone is within or adjacent to the precinct and is garrisoned by the Stone Vigil (ceremonial-plus-operational garrison). The palace has an open terrace with its flagstones, a row of pillars, an open edge and a stair, the Stone Ring (the ring of stones, §5.2), the Landing Stone, the Wind Crossing, the ward-line with its stations, and the family wing, whose doors open onto the flags (§5.5). A bedroom of the family wing, whose door shuts on the flags, holds a bed against the inner wall, a chest, two chairs, a low table under the window with a lamp and two cups, a curtain that the air moves, a slot cut in the wall above the window through which the wind whistles, and pegs on which the king's greatsword hangs in its harness (§5.5). From the plateau road the palace shows as a long spine of pale stone standing clear of the plateau, carved and pierced by ages of wind, with a thin whistle in its holes that carries down the road; its edge is set by the wards, felt on the skin as a coolness, and the road ends at a gap in front of the stone. From the far end of the Wind Crossing the terrace shows the Stone Ring and the Court's boards, the clerks' table, the Landing Stone and the open edge (§5.5).
 **Cultural Association (Part 25):** The embodiment of Gale Kingdom's cultivation-dominant doctrine — no walls because the wind itself is the fortress; the palace as a statement of the Oath-Under-Wind; the Dragon-Human royal lineage's primary residence
 
@@ -36,6 +36,7 @@
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 80% — highest in Gale Kingdom; the palace is a pure cultivation-infrastructure site
 **Technology Synergy % (TS%) (Part 31 Area 21):** 25% — minimal technology infrastructure; cultivation-defined space
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated if palace character changes]*
 
@@ -43,7 +44,7 @@
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** Gale Kingdom — sovereign seat; held by King Aeries and Queen Aalia *(Author ruling, 2026-10-18 (Chapter Spec 1.1.1.005, Settled: the address of Gale people): the office-nouns Wind-Crown and Storm-Counsel, the spoken acknowledgment and wind-names are not used, so this line names the sovereigns by name. The offices themselves stay recorded in `ledger-people-society-faction/gale-kingdom-state.md` §7.3.)*
+**Controlling Faction(s):** Gale Kingdom — sovereign seat; held by King Aeries and Queen Aalia *(Author ruling, 2026-10-18 (Chapter Spec 1.1.1.005, Settled: the address of Gale people): the office-nouns Wind-Crown and Storm-Counsel and the spoken acknowledgment are not used, and a wind-name is never spoken as a form of address (a wind-name keeps its rites and the holding rule, `ledger-people-society-faction/gale-kingdom-state.md` §G16.1; author, 2026-12-12), so this line names the sovereigns by name. The offices themselves stay recorded in `ledger-people-society-faction/gale-kingdom-state.md` §7.3.)*
 **Contested Status:** Not contested at story start
 **Known Characters Present:** King Aeries and Queen Aalia (both resident); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house at the Azure Sky Palace for the school term, coming home for visits and holidays; the Stone Vigil's garrison, of which two sentries are named, Gudrun Nyland, a Senior of the middle Levels, and Leif Bakke, a Senior of the upper Levels (the rest of the garrison is unnamed); the Court's steward, Ranulf Skeld; the keepers of the ward-line's stations, of whom Ragna Holm, keeper of the third station, is named (the rest unnamed) (cross-ref: `ledger-character-side/_index.md`).
 
@@ -98,7 +99,7 @@ The first thing a visitor meets is sound. The wind does not stop, and the palace
 
 **The bedroom of the family wing.** The bedroom lies in the family wing, and its door opens, like every door of the house, on the flags. Beyond it the wing runs away both ways, the queen's own rooms at the near end and the prince's door at the far. It is a plain one: a bed against the inner wall, a chest, two chairs, a low table under the window with the lamp on it and two cups, and a curtain that the air moves; the stone floor is cool and dry, and a draught comes from the window to the ankles before it reaches the face. A slot is cut in the wall above the window, and the wind finds its way through it as a thin whistle that rises a half-step, holds and falls back (the wind-apertures of §5.3). The king's greatsword hangs flat on its pegs beside the door, in its harness. The window looks to the Range. The room smells of lamp oil and the wool of the bed's cover. In private there the king's stillness is gone and his hands are restless. What is said in the room is said in private and binds nothing (the OPEN EDGE code below). *Not established:* the room's place in the wing beyond this, its size, whether the two always share it, and whether the wind-slot is one of several (OPEN-AREA).
 
-**The pause.** Gale custom puts a long pause between the reading of a thing and its seal; the queen calls the king's pause the one silence in the house that she has never needed to place. The custom is recorded at `ledger-people-society-faction/gale-kingdom-state.md`, Section 6.
+**The pause.** Gale custom puts a long pause between the reading of a thing and its seal; the queen calls the king's pause the one silence in the house that she has never needed to place.
 
 **The road's end and the Crossing at first light.** The palace road ends, on the far side of the Wind Crossing from the palace, in a patch of beaten ground marked with old wheel ruts. Seen from the Crossing, the first light lies on the tall stones of the Ring; the palace whistles faintly in the wind, the stone underfoot is cold and dry, and on both sides the gap drops away into shadow (`aerie-plateau.md` §5.6).
 

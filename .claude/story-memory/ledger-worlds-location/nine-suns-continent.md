@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World Continental, within Saha (World Tier 7); contains multiple kingdom-tier polities
 **Part 13 Classification:** Mixed character — cultivation-heavy and technology-heavy zones coexist across the continent; no single dominant class at the continental scale
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -20,9 +20,9 @@
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** saha.md (the continent lies on Saha)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:**
 A very large continent on the planet Saha. It contains multiple kingdoms and other political entities of varying power levels. The continent's geography includes diverse terrain types (not yet established in prose — plains, mountain ranges, forests, coastlines, etc. to be defined). Azure Sky Kingdom and Gale Kingdom are neighboring kingdoms within this continent. The continent is bounded by the Greater Eastern Ocean, the Southern Sea, the Western Reach and the Northern Ice (see §5.1).
 
@@ -43,6 +43,7 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 60% — continental average; cultivation-heavy kingdoms pull this higher; technology-heavy areas pull it lower
 **Technology Synergy % (TS%) (Part 31 Area 21):** 60% — continental average; technology-dominant kingdoms and the high dual-integration of Azure Sky Kingdom and Gale Kingdom support a strong TS% baseline
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as continental political and civilizational balance shifts]*
 
@@ -52,8 +53,8 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 
 **Controlling Faction(s) (cross-ref: ledger-people-society-faction):**
 Multiple kingdoms control territories across the Nine Suns Continent. No single entity controls the continent as a whole at story start.
-- **Azure Sky Kingdom** — controls its sovereign territory; Varys's kingdom (cross-ref: azure-sky-kingdom.md)
-- **Gale Kingdom** — controls its sovereign territory; Aeries's kingdom; neighboring Azure Sky Kingdom (cross-ref: gale-kingdom.md)
+- **Azure Sky Kingdom** — controls its sovereign territory; Varys's kingdom (cross-ref: ledger-worlds-kingdom-state/azure-sky-kingdom.md)
+- **Gale Kingdom** — controls its sovereign territory; Aeries's kingdom; neighboring Azure Sky Kingdom (cross-ref: ledger-worlds-kingdom-state/gale-kingdom.md)
 - Additional kingdoms across the continent — not yet named; to be established in prose
 
 **Controlling Civilization (cross-ref: ledger-people-society-civilization):** The Nine Suns Continent peoples (nine-suns-continent-peoples.md), Industrial (CCT-3). Each kingdom keeps its own kingdom-state ledger.
@@ -111,8 +112,8 @@ The continent contains the following canonical political tiers at story start:
 - **Balanced Kingdoms** — Azure Sky Kingdom (lead exemplar; dual-track high integration).
 - **Cultivation-Dominant Kingdoms** — Gale Kingdom (lead exemplar).
 - **Technology-Dominant Kingdoms** — present in the Southern March and Ember Reach; specific kingdoms to be named in prose.
-- **Sect-Held Valleys** — Moon Sect (Fallen, Full, Dark) held valleys and mountain refuges in the Northern Frozen Marches (cross-ref: moon-sects ledger files, PENDING).
-- **Border Kingdoms of the Southern March** — a grouping of smaller kingdoms on the Southern Sea frontier; Azure Sky cordial-but-cautious posture documented in azure-sky-kingdom.md §5.9.
+- **Sect-Held Valleys** — Moon Sect (Fallen, Full, Dark) held valleys and mountain refuges in the Northern Frozen Marches (cross-ref: ledger-people-society-faction/fallen-moon-sect.md, full-moon-sect.md, dark-moon-sect.md).
+- **Border Kingdoms of the Southern March** — a grouping of smaller kingdoms on the Southern Sea frontier; Azure Sky cordial-but-cautious posture documented in ledger-worlds-location/azure-sky-kingdom.md §5.9.
 
 **Negotiable Canon — Southern March and Ember Reach kingdoms (pre-established canon; precise scene-of-origin to be reconfirmed when these locations are actually written):**
 
@@ -222,6 +223,12 @@ There is no single continental architectural grammar; each kingdom expresses its
 - **The Third Faction (Part 30 Setups and Payoffs Table, row 4)**: planted in Section 3, escalating in Sections 4 to 6, paid in Section 7. No entity exists yet. Its name, aim and leader are OPEN-AUTHOR. Status: open.
 - **The World Tree: preparation and discovery (row 7)**: explicit narrative preparation before it appears, by Section 5 at the latest; discovery in Section 6. How it is foreshadowed is OPEN-AREA. Status: open.
 - **The World Tree's commission (row 9)**: set in Section 6, given in Section 7, acted on in Section 8. Its content is OPEN-AUTHOR. Status: open.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered
 
 ---
 

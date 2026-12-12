@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 16 — Relational Address and Respect Law), 31, 37 (Area 2.1 — thirteen-section character template; Thresholds C-1 and C-2), 39, 42 (Manual and Weapon Style Law), 43, 44 (Battle Plausibility Law), 45 (Situational Combat Mechanics Law)
 **Ledger Type:** Side Character — Tier B (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 PARTIAL (pre-draft plan-baseline registration; Tier B interview held 2026-10-22)**
 
 > **PRE-DRAFT REGISTRATION, 2026-10-22 (Part 39 Rule 39.4.3.1, Route 1; Rule 39.45.1.4).** This file was made before any prose shows him, at the author-directed ledger step that precedes the draft of Chapter Spec 1.1.1.009, *The Pass Holds* (Ref: 1.1.1.009), so that he can be drafted into the Area blocks that plan him: he acts and speaks in Area block 01 and holds the viewpoint of Area blocks 02, 07 and 08. **"Plan baseline" in this file means a value the author ruled in that Chapter Spec's build on 2026-10-22, or a fact the confirmed Chapter Spec plans.** A spec is a planning input and not canon (Part 38 Rule 1.3.2): it settles what this registration holds and records no event. **Nothing here says that any fight, ride, report or wound has happened.** The page facts the plan gives him are the plan's and are not written as events (Section 9 names them as plan baseline and nothing else). Every field the plan and the interview do not give reads `OPEN-AREA` (prose may set it, one small fact at a time, under Part 28 Area 17) or `OPEN-AUTHOR` (only the author sets it). No value is invented, and no comparison with any other character is made.
@@ -22,7 +22,7 @@
 **Species:** Human `[DERIVED]` *(no non-baseline substrate is planned; Chapter Spec 1.1.1.009 plans no non-human person and bars sentient monsters, Law P30-L9)*
 **Cultural Origin (CPT per Part 25):** Gale Kingdom — of Highgale `[ASKED]` *(the author's words: "Gale, of Highgale"; the Gale capital on the Aerie Plateau floor, `ledger-worlds-location/highgale.md`)*, Nine Suns Continent, Saha, Sol Star System. His district, family and home, and the CPT classification beyond this, are `OPEN-AREA`. He was born in Highgale.
 **Physical Description:** **Medium height, broad, grey-flecked cropped hair, wind-cracked hands; he stands square** `[ASKED]` *(the author's bearing answer of 2026-10-22. The planner's reason, recorded as the planner's and not the author's: the raiders' leader is "the tall man who walks", so Stavik is not tall.)* **Wind-reddened** `[DERIVED]` *(the packet's L01 default, "square, still, wind-reddened"; skin weathered by the pass and plateau wind; flagged)*. His face, eyes, build beyond "broad", scars and dress are `OPEN-AREA`. He stands at the table and eats where he stands.
-**Voice Register (per Part 29):** **REGISTERED — Tier B scope: his office and his craft** `[ASKED]` *(the author's answer at question 13 of the Tier B interview, 2026-10-22)*. Schema is **Part 37 Area 2.1**. Part 29 §4.3.3 gives a Tier B side character *"a consistent voice within their limited scope"*; the Tier A entitlement (a voice as distinct and governed as a hero's) is not claimed and may not be read out of this field.
+**Voice Register (per Part 29) (B/L):** **REGISTERED — Tier B scope: his office and his craft** `[ASKED]` *(the author's answer at question 13 of the Tier B interview, 2026-10-22)*. Schema is **Part 37 Area 2.1**. Part 29 §4.3.3 gives a Tier B side character *"a consistent voice within their limited scope"*; the Tier A entitlement (a voice as distinct and governed as a hero's) is not claimed and may not be read out of this field.
 - **Scope (the author's words):** the watch order, the count, the handover, the report to the Court and to the Marshal, the road, and the mess table. **Courtship, philosophy and speech about his own grief are unregistered.** *(The count of the dead, said aloud, is a report and is inside the scope; his own grief spoken about is not.)* **Outside the scope nothing is registered and nothing may be invented.** A drafting agent who needs him in such a room stops and says so (Check #21, detection class D-2 route).
 - **His thought is under the same register.** He is a viewpoint holder (Area blocks 02, 07 and 08 of the plan). What his mind is like is set at Layer L07 (Section 11.1: `B39-L07-MODE-01`, verbal, in sentences close to what he would say aloud) and is not restated here. The thought is not a second voice.
 - **Contractions and the em dash are barred in every line of his, speech and thought alike** (Rules 29.2.1.1b and 29.2.1.1c, as amended by the Canon Amendment of 2026-10-16); dialogue is natural and flowing in full connected sentences (Rules 29.2.1.7 and 29.2.1.7a). The author's answer says the same: no contractions, no em dash.
@@ -54,7 +54,7 @@
 
 > **Classification note.** The Cultivation Realm, the Soul Sensitivity and the Affinity are set. **Nothing further is inferred from them:** no Depth, Coherence, Technology, CA/TA or CS%/TS% figure is estimated anywhere in this file, and no realm vocabulary beyond the realm's own name is licensed by this field. On the page his level is shown by speech, a short identification or the lower body giving way, and never by a gap computation (Part 29 Rule 29.12.1.3; Part 44 Rule 44.5.3).
 
-*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -93,7 +93,7 @@
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2); no second document is kept.]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -115,7 +115,7 @@
 **Resolved Consequence Events:** none
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** none established
 
-*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
@@ -159,7 +159,7 @@ He calls a soldier of his own by first name, downward. The old sergeant who taug
 
 **Family:** not set (`OPEN-AREA`); no person is named and none is invented.
 
-*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1) once one is set.]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -200,7 +200,7 @@ He calls a soldier of his own by first name, downward. The old sergeant who taug
 
 **Part 39 Registration Status:** **Partial — plan-baseline registration extended by the Tier B interview of 2026-10-22 (Rules 39.41.5.1, 39.4.3.1 and 39.45.1.4).** **291 of 291 dimensions accounted for; 19 `[ASKED]`, 47 `[DERIVED]`, 13 `[N-A]`, 212 `OPEN-AREA`, 0 `OPEN-AUTHOR`.** **Twelve Signatures (two of them immutable), two contradiction pairs, the costly behavior and the kill state are the author's answers.** **Every item that blocks drafting a viewpoint Area is set** (Part 36 Rules 18.2.1 and 18.2.7; Part 39 Rule 39.4.3.1): the viewpoint Layers L02 and L07, the feeling package of L03, the fight doctrine and kill state of L25, the collective code and his seam (L19) and the wait set (L29). The mandatory-core six each carry a defining line: L01 (`B39-L01-POSTURE-99`, `-STILL-01`), L03 (the package), L08 (`B39-L08-REFLEX-04`, `-LINE-99`), L10 (`B39-L10-NAME-03`), L29 (the wait set) and L34 (an origin for every Signature, at 11.2). *The counts are guides and never hold a draft (Rule 39.4.3.1); the registration stays partial because 212 dimensions read `OPEN-AREA` (prose sets them one small fact at a time, Part 28 Area 17), and what it sets is what Chapter Spec 1.1.1.009 needs of him and what the author gave in the interview. Check #21 is expected at the Gate 1 that first shows him (Area block 01), where the flagged lines are raised once.*
 **Registration Date:** 2026-10-22
-**Tier Requirement (Part 39 Area 4.1):** Side Character Tier B — all 36 Layers, 12 Signatures (the guide), 2 contradiction pairs, 1 costly behavior, six usual drift entries.
+**Tier Guide (Part 39 Area 4):** Side Character Tier B — all 36 Layers, 12 Signatures (the guide), 2 contradiction pairs, 1 costly behavior, six usual drift entries.
 **Signature Spread (Rule 39.3.3.5):** **12 Signatures across 10 Layers** — L02 (2), L03 (1), L07 (1), L08 (1), L15 (2), L19 (1), L20 (1), L22 (1), L25 (1), L29 (1). Ten Layers meets the guide of six or more, and no Layer holds more than two. *(Information only.)*
 **Immutable core (Rule 39.35.1.1):** **exactly 2** of the 12, `[ASKED]` — `B39-L20-SEAL-08` (names witnesses where none is required) and `B39-L07-FORM-02` ("a thing told before its hearers are gathered is gossip"), registered through `B39-L31-IMMUTABLE-99` (11.1). Both take `L34-END-01` at 11.2. Everything else is free to move.
 **Cross-character comparison (author ruling):** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
@@ -210,6 +210,7 @@ He calls a soldier of his own by first name, downward. The old sergeant who taug
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 *(Format per line: `B39-Lnn-DIM-nn — value [tag]`. Open dimensions are listed by mnemonic, one line per Layer, so that all 291 are accounted for. `OPEN-AREA` means prose may set the value, one small fact at a time, and log it here; `OPEN-AUTHOR` means only the author sets it. "The packet" is the planner's interview packet of 2026-10-22. A `[DERIVED]` line is the packet's proposal, accepted by the author for the draft and flagged for review. Where the recorder picked the nearest catalog option to the packet's words, the line says so and names the other option considered.)*
 
@@ -363,12 +364,12 @@ He calls a soldier of his own by first name, downward. The old sergeant who taug
 | 11 | `B39-L22-ARRIVE-01` | Reports first, rests second, without exception | **L34-CLASS-01** institutional drill: Host duty `[ASKED]`. `L34-STATUS-04` author-supplied. `L34-KNOWN-01`. `L34-END-02` repudiation of the institution that drilled it | No |
 | 12 | `B39-L08-REFLEX-04` | Secures the position first and helps second, and is not ashamed of the order: he secures the position, then the hurt | **L34-CLASS-04** trade necessity `[ASKED]`. `L34-STATUS-04` author-supplied. `L34-KNOWN-01`. `L34-END-04` leaving the trade | No |
 
-**The twelve Signatures are the author's picks (`[ASKED]`) at the Tier B interview of 2026-10-22** (Signatures 1 to 6 at question 7 and 7 to 12 at question 8), with their origin classes as the packet proposed them and the author accepted them. The Chapter Spec 1.1.1.009 Behavioral Plan rows for him say the codes are "to be fixed by his Route 1 registration"; they are fixed here, and the Spec's sync is not part of this update.
+**The twelve Signatures are the author's picks (`[ASKED]`) at the Tier B interview of 2026-10-22** (Signatures 1 to 6 at question 7 and 7 to 12 at question 8), with their origin classes as the packet proposed them and the author accepted them. The Chapter Spec 1.1.1.009 Behavioral Plan rows for him carry these codes, each marked "filled from his registration".
 **Spread check (Rule 39.3.3.5):** 12 Signatures across 10 Layers — L02 (2), L03 (1), L07 (1), L08 (1), L15 (2), L19 (1), L20 (1), L22 (1), L25 (1), L29 (1). At least six distinct Layers and no Layer above two: compliant.
 **Immutable count (Rule 39.35.1.1):** exactly 2, rows 1 and 2 (`B39-L31-IMMUTABLE-99`, 11.1), both with `L34-END-01`.
 **L34 origin check (Rule 39.38.1.1):** all twelve name an origin class, a canon status, a knowledge state and an ending condition, each a single clause (Rule 39.38.1.4: no backstory). The classes are `-01` (rows 1, 6, 11), `-02` (row 2), `-04` (rows 3, 12), `-05` (row 8), `-06` (rows 5, 7, 9), `-08` (row 4) and `-11` (row 10). The statuses are `-04` (rows 1, 2, 5, 6, 7, 8, 9, 11, 12), `-03` (rows 3 and 4) and `-02` (row 10). Every `L34-KNOWN` is `-01`. The endings are `-01` (rows 1, 2), `-02` (rows 6, 11), `-04` (rows 3, 12), `-06` (row 8) and `-08` (rows 4, 5, 7, 9, 10). The classes and the statuses `-04` are the packet's; the other statuses, the knowledge states and the endings are `[DERIVED]` and flagged. No origin names a person or a place: the sergeant of row 2 is unnamed, and the death of row 8 is unset.
 **Renderability check (Rule 39.3.3.3):** each of the twelve can be shown in a single beat, by action or by his own words, without narrator explanation. The one to watch is `B39-L15-DEGRADE-05`, shown by the form he falls back on and not by a statement of his loss.
-**Fires, per the plan (information).** The confirmed Chapter Spec 1.1.1.009 names no code for him ("to be fixed by his Route 1 registration"), and the Gate 2 writes the "Signatures fired" cells. The packet's mapping of the picks to the Area blocks that plan him is: **Area block 01:** `SEAL-08` (the watch order said outside, with witnesses named), `WAIT-01`, `SEAM-03`; **Area block 02:** `ORDER-03` (the call to the bank), `TARGET-05`, `REFLEX-04`, with the wound a plan fact for `BLIND-04`; **Area block 04:** `SEAL-08` and `DEGRADE-05` (the handover before riding), `DECAY-09` (the names); **Area block 07:** `FORM-02` (what he does not tell his soldiers), `LEAD-09` (the easterly), `ARRIVE-01`; **Area block 08:** `WAIT-01` (the edge of the boards), `DECAY-09` (the count), `LEAD-09` (the gap wind), `ARRIVE-01`. This is the planner's mapping and not a record of events.
+**Fires, per the plan (information).** The confirmed Chapter Spec 1.1.1.009 carries his codes in its Behavioral Plan rows, each marked "filled from his registration", and the Gate 2 writes the "Signatures fired" cells. The packet's mapping of the picks to the Area blocks that plan him is: **Area block 01:** `SEAL-08` (the watch order said outside, with witnesses named), `WAIT-01`, `SEAM-03`; **Area block 02:** `ORDER-03` (the call to the bank), `TARGET-05`, `REFLEX-04`, with the wound a plan fact for `BLIND-04`; **Area block 04:** `SEAL-08` and `DEGRADE-05` (the handover before riding), `DECAY-09` (the names); **Area block 07:** `FORM-02` (what he does not tell his soldiers), `LEAD-09` (the easterly), `ARRIVE-01`; **Area block 08:** `WAIT-01` (the edge of the boards), `DECAY-09` (the count), `LEAD-09` (the gap wind), `ARRIVE-01`. This is the planner's mapping and not a record of events.
 **Registration flags (information, for the author; nothing here holds a draft).** (1) The AUTHOR-SPECIFIED slot carries `B39-L31-IMMUTABLE-99` (no catalog option names the two immutables), `B39-L01-POSTURE-99` (no option reads "stands square") and `B39-L08-LINE-99` (no option reads "no binding word without hearers"). (2) Row 2 takes `L34-CLASS-02` with the teacher unnamed, as the author said. (3) The Wing's file still records "no Gale rank title" for him; the interview supplies Captain of the Windward Host, and the Wing's lane adds the dated note. (4) The packet's other defaults are **not written** and read `OPEN-AREA`: L04 (the plan's wound), L05, L11, L13 and L14, L15 `RECV`, L16, L17, L18, L20 `DEAD`, L23, L24, L28, L33 and `L09-DISCLOSE-02`. (5) The Gale Kingdom code's member list (`gale-kingdom-state.md`) and the Wing's list of bound members do not yet name him; the faction lane adds him (the Wing's file says so itself). (6) The senior hand of the Gale half, who receives the standing orders in the plan, is a Tier D person who holds a story-changing decision: the Gate 1 flags him to the author (Part 19 Rule 19.1.2.4). (7) The packet's clause "the king uses the full birth name for him" is not in the author's relayed answers and is not written (Section 7). *(Flags (3), (5) and (6) are discharged. (3) The Wing's file carries the rank in a dated note at its Section 3 and at open item 13; (5) both member lists name him (`gale-kingdom-state.md` and `northern-accord-expeditionary-wing.md`); (6) the author ruled on 2026-10-23 to keep Haldor Vinje Tier D. The other flags stand.)*
 **Signature provenance note:** all twelve are `[ASKED]`: the author picked each at the Tier B interview of 2026-10-22, and a pick designates the Signature.
 **Cross-character note (author ruling):** no collision axes, uniqueness tests, or swap tests are recorded for this registration.
@@ -414,7 +415,8 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Stavik → parents / guardians (usual entry).** None established. Entry registered RESERVED, not invented.
 **Stavik → child or ward (usual entry).** None established. Entry registered RESERVED, not invented.
@@ -461,7 +463,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 **Reputation gap (`L33-REP`):** `OPEN-AREA`
 **Last revised:** 2026-10-22 (the Tier B interview).
 
-*[L — 11.1 non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -469,20 +471,21 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `B39-L31-IMMUTABLE-99` — `B39-L20-SEAL-08` (names witnesses where none is required) and `B39-L07-FORM-02` ("a thing told before its hearers are gathered is gossip") — two Signatures, author-locked, unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-10-22 |
 
-*Tier B interview, 2026-10-22 (before any Area is written): the registration is made, not drifted. No dimension moved, so the Drift Count above stays 0 and no row is added to the log table above; row 0 stays the baseline. The six Conditional Drift Map rows are at Section 11.6. No Deferred row is created, because nothing was deferred, and no Evolution Entry is written, because his rank and post are his baseline.*
+*Tier B interview, 2026-10-22 (before any Area is written): the registration is made, not drifted. No dimension moved, so the Drift Count above stays 0 and no row is added to the log table above. The six Conditional Drift Map rows are at Section 11.6. No Deferred row is created, because nothing was deferred, and no Evolution Entry is written, because his rank and post are his baseline.*
 
 **Superseded behaviors available for reversion (Part 39 P39-10):**
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. The Deferred Check #21 table is created by the first deferral.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 

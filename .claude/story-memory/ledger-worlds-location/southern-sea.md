@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Ocean (contained within Saha; bounds Nine Suns Continent southern face)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -14,10 +14,14 @@
 **Common Name / Aliases:** Southern Sea
 **Location Tier (Part 13):** Sub-World — continental ocean; bounds the Nine Suns Continent on its southern face
 **Cosmological Area (Part 13):** Oceanic feature of Saha; adjacent to Nine Suns Continent (cross-ref: nine-suns-continent.md)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** Maritime — the Lyraen River empties into this sea at the delta mouth where Saltmere sits; border kingdoms of the Southern March face this sea
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** saha.md (an oceanic feature of Saha)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The ocean that borders the southern plains of the Nine Suns Continent. The border kingdoms of the Southern March sit between the continent's agricultural heartland and this sea. The continent's longest river (the Lyraen) empties into it at the delta where Saltmere sits. Water-affinity cultivation and maritime technology are dominant in kingdoms facing this sea. **Ruling, 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)):** the Southern Sea is "the same water the Lyraen delta empties into, one continuous southern shoreline from Saltmarsh east to Saltmere and Ironshore", and it is the sea the Azure Sky Kingdom's southern coast (the Tide March, with Farrowharbor and Saltmarsh) faces. The delta lies about 200 km east of Farrowharbor along the coast (`ledger-worlds-distance/_index.md` DIST-015).
 **Cultural Association (Part 25):** Maritime; water-affinity cultivation kingdoms (Saltmere, Ironshore) face this sea; trade and fishing economy implied
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Water (dominant near the Lyraen delta and Southern March coastline)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established — oceanic zone
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet established — maritime technology infrastructure present along the coastline
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as activity on this sea shifts]*
 
@@ -65,3 +71,9 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 [Lore subsections to be populated as prose evidence accumulates]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

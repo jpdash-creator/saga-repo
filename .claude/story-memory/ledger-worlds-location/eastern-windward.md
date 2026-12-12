@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Region (contained within Nine Suns Continent)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -14,10 +14,14 @@
 **Common Name / Aliases:** Eastern Windward; The Windward Descent
 **Location Tier (Part 13):** Sub-World — continental region-scale; one of five canonical internal geographic regions of the Nine Suns Continent
 **Cosmological Area (Part 13):** Sub-region of Nine Suns Continent (cross-ref: nine-suns-continent.md)
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** Wind-affinity cultivation dominant — cultivation-dominant kingdoms cluster here given high ambient energy density; wind-affinity cultivation kingdoms keep maritime approaches clear for training and trade
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** nine-suns-continent.md (the region is one of the five internal regions of the Nine Suns Continent, Cosmological Area line above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The descent from the Central Highlands plateau to the long eastern shore of the Nine Suns Continent. Wind-affinity cultivation kingdoms keep their maritime approaches clear for training and trade. The region transitions from highland terrain to coastal plain, descending toward the Greater Eastern Ocean. Includes the Tempest Valleys (named in nine-suns-continent.md §5.1) and the Long Coast.
 **Cultural Association (Part 25):** Wind-affinity cultivation dominant; maritime orientation; cultivation kingdoms with strong sea-trade character
 
@@ -31,6 +35,8 @@
 **Dominant Affinity Presence (Part 4):** Wind (dominant — wind-affinity cultivation kingdoms cluster here)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 65% — cultivation-dominant region; wind-affinity kingdoms drive above-average CS%
 **Technology Synergy % (TS%) (Part 31 Area 21):** 45% — below continental average; cultivation-dominant character
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as regional civilizational balance shifts]*
 
@@ -43,7 +49,7 @@
 - Additional Eastern Windward kingdoms — wind-affinity cultivation kingdoms; not yet named
 
 **Contested Status:** Not yet established — maritime approaches maintained by wind-affinity kingdoms
-**Known Characters Present:** King Aeries and Queen Aalia (Gale Kingdom — Long Coast portion)
+**Known Characters Present:** King Aeries and Queen Aalia (the rulers of the Gale Kingdom, whose Long Coast portion lies in this region; both live at the Aerie Palace, `aerie-palace.md`)
 
 *[L — Updated at every control change, character arrival/departure, or battle event]*
 
@@ -63,3 +69,9 @@
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 [Lore subsections to be populated as prose evidence accumulates]
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

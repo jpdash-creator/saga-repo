@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 21, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -17,7 +17,7 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description:** An old man with a smith's forearms, whose grin is wide, unguarded and sudden. His face, hair, build, height and exact age are not given (OPEN-AREA).
-**Voice Register (per Part 29):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles him to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."*
+**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles him to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."*
 
 **A man who does not argue, because he has never needed to.** His rhetoric is a claim cashed in front of the room; his sentences are fastened to a thing in his hands; and the thing travels to the listener while the sentence is still running. The eight identity-content determinants of §4.2 land on him as follows.
 
@@ -39,13 +39,13 @@
 
 **The register that results, in one line:** *he predicts, the object proves it, and you are already holding the object; he says* we *about all of it, including the parts that were never his to give away; and at a number he stops being charming.*
 
-> ### ⚠️ EVIDENCE BOUNDARY — `azure-sky-kingdom-state.md` §7.9 IS EXCLUDED AND WAS NOT USED. The finding is recorded here so the next agent does not re-open it, and the open question it leaves is reported rather than decided. `[DERIVED]` *(status determination; flagged for author confirmation)* *(Deferred by the author on 2026-10-17.)*
-> **The material.** `ledger-people-society-faction/azure-sky-kingdom-state.md` §7.9 ("Iron Dawn and Nine Halls: Operational Capacity") carries what reads as attested Cog dialogue at a Sword Court capacity report, together with kitting figures, an inscriber-pair bottleneck, a refusal to round, and a joint-calendar order.
+> ### ⚠️ EVIDENCE BOUNDARY — `azure-sky-kingdom-state.md` §7.9 WAS EXCLUDED AND WAS NOT USED. The finding is recorded here so the next agent does not re-open it, and the open question it left was ruled by the author on 2026-12-12 (last paragraph of this box). `[DERIVED]` *(status determination, made before that ruling)* *(Deferred by the author on 2026-10-17; ruled by the author on 2026-12-12.)*
+> **The material.** `ledger-people-society-faction/azure-sky-kingdom-state.md` §7.9 ("Iron Dawn and Nine Halls: Operational Capacity") carries Cog's quoted lines as his stated position on the Iron Dawn's capacity, together with kitting figures, an inscriber-pair bottleneck, a refusal to round, and a joint-calendar order.
 > **The determination: EXCLUDED. Two independent grounds.**
-> 1. **A peer registration already ruled it.** `ossian-kade.md` §11's provenance line states that *"`azure-sky-kingdom-state.md` §7.9–§7.11 scene material is excluded in full."*
-> 2. **This file's §11 permission does not reach it.** §11 permits that *"Sections 1–10 structural facts are cited freely."* §7.9 is scene material, not a structural fact.
+> 1. **A peer registration already ruled it.** `ossian-kade.md` §11's provenance line stated, before the ruling of 2026-12-12 below, that *"`azure-sky-kingdom-state.md` §7.9–§7.11 scene material is excluded in full."* That line now reads *"`azure-sky-kingdom-state.md` §7.9 holds pre-story canon (the operational capacity of the Iron Dawn and the Nine Halls; author, 2026-12-12), and §7.10 and §7.11 are plan baseline; none of the three holds scene material, and structural canon is cited freely."*
+> 2. **This file's §11 permission did not reach it.** §11 permits that *"Sections 1–10 structural facts are cited freely."* §7.9 was read as scene material, not a structural fact; the ruling below replaces that reading.
 > **⚠️ THE ONE PLACE A READER WILL SUSPECT LEAKAGE, ANSWERED DIRECTLY.** Element 4 registers that he is immovably exact at a number and treats a request to round as a request to be wrong. **That value is author-supplied at the interview and is `[ASKED]`.** It is **not** a recovery, reconstruction, or inversion of §7.9's refusal-to-round detail. **No figure, quotation, date, interlocutor, institution-internal fact, or scene event from §7.9 appears anywhere in this registration**, and none may be reintroduced from it: the register states a **disposition toward quantities in general** and supplies **no quantity of any kind**.
-> **REPORTED, NOT DECIDED — an open question for the author.** §7.9 remains live in the Kingdom-State ledger while the same material stands excluded by this character ledger and by `ossian-kade.md`. The inconsistency is raised rather than resolved: either §7.9 carries a withdrawal marker of its own, or the exclusion is confirmed as character-ledger-scoped and §7.9 stands as faction lore that no character register may draw voice or conduct from. **Until that ruling, treat §7.9 as excluded for every Part 29 and Part 39 purpose.** A related and narrower flag already stands in this file at §7, where the craft-witness charter is kept as *"design canon set before any Area is written"* on a borderline read of §7.3 and §7.11; that flag is not extended to §7.9.
+> **RULED (author, 2026-12-12): §7.9 is pre-story canon.** The question this box raised is closed. §7.9 stays live in the Kingdom-State ledger with no withdrawal marker: the author ruled that every fact in it is kept and that the section is restated as present-tense facts about the two institutions, with the quoted lines standing as each man's stated position. Before this ruling, this file treated §7.9 as excluded for every Part 29 and Part 39 purpose; the ruling changes no value of this registration. A related and narrower flag already stands in this file at §7, where the craft-witness charter is kept as *"design canon set before any Area is written"* on a borderline read of §7.3 and §7.11; that flag is not extended to §7.9.
 
 > ### ⚠️ §4.3.3's THREE NAMED SIDE-CHARACTER VOICE PARAGRAPHS — WHICH GOVERNS HIM, AND THE ONE CLAUSE THAT MUST NOT BE WRITTEN. Stated because §4.3.3 is the governing paragraph for his category and a drafting agent will reach for it. `[DERIVED]` *(flagged for author confirmation)* *(Deferred by the author on 2026-10-17.)*
 > - **ALLY VOICE GOVERNS.** §4.3.3 defines it as *"the voice of commitment ... they are involved, they are invested, they have costs at play ... someone who has chosen to be in this with another person, with all the specific friction and complexity that implies."* `B39-L13-LOYAL-99` is that paragraph in his own registered terms — *loyalty is building for someone: hours are his currency of faith* — and `B39-L36-COST-99` names the cost. **It is not supportive in a passive sense**, which §4.3.3 says explicitly and `B39-L10-CRIT-99` enacts: the piece is dismantled and the maker is fed.
@@ -60,7 +60,7 @@
 - **(a) PREDICTION, THEN PROOF. His entire rhetoric is a claim immediately cashed in front of the room.** He says what the thing is about to do, and then it does it. **The gasp is the argument winning.** This is why he does not argue: he has never needed to, because the object settles it.
   - **The countable form.** `[DERIVED]` In any beat where he is persuading, the sequence is **claim, then event, then nothing**. He does not restate the claim after the event, he does not draw the moral, and he does not press the advantage. The proof having happened, the sentence is finished.
   - **The registered constraint on what he will predict.** `B39-L28-UNEARNED-99`: *he will not demonstrate what he cannot yet explain.* The prediction is therefore never a boast and never a guess. It is a specification he is about to satisfy in front of witnesses.
-  - **The registered wound if the proof does not come.** `B39-L28-HUMIL-99` `[SIGNATURE]` — *THE DYING DEMONSTRATION: a demonstration that dies in front of an audience costs him weeks, though only his closest can tell.* **A drafting agent writing a prediction that fails to land is writing his wound, not a light beat**, and drift row P2 in §12 is pre-mapped to that event class. The rhetoric is a bet, and the ledger already prices losing it.
+  - **The registered wound if the proof does not come.** `B39-L28-HUMIL-99` `[SIGNATURE]` — *THE DYING DEMONSTRATION: a demonstration that dies in front of an audience costs him weeks, though only his closest can tell.* **A drafting agent writing a prediction that fails to land is writing his wound, not a light beat**, and drift row 2 of the map at 11.6 is pre-mapped to that event class. The rhetoric is a bet, and the ledger already prices losing it.
   - **Registered support, cited and not re-registered:** `B39-L12-OPEN-99` (*the model is on the table before the talk begins*), `B39-L15-ANNOUNCE-99` (*announces by unveiling*), `B39-L07-REHEARSE-99` (*demonstrations staged in the mind down to where the light falls*). Those are Layer L07, L12 and L15 **conduct**, audited at Check #20; **this element is the Part 29 half only**, and it registers what the sentences do, not what the hands do. Neither registry substitutes for the other.
 - **(b) HIS SENTENCES ARE CAPTIONS. Everything he says is fastened to a thing he is holding or pointing at.** The object is the subject, and the sentence is what the object is doing, is about to do, or has just done.
   - **The countable form.** `[DERIVED]` Take any Cog line. **Ask what it is a caption on.** If the answer is a thing present in the scene, the line is in register. If the answer is a proposition, the line is out of register and needs either an object or an author ruling.
@@ -108,7 +108,7 @@
 
 > ### ELEMENT 2 STANDS ON ITS OWN AS HIS IDIOM. `[ASKED]` *(the consequences marked `[DERIVED]` below are reasoned from the locked material and flagged)*
 > **CONSEQUENCE 1 — THERE IS NO REVEAL TO WRITE.** `[DERIVED]` The credit is said plainly from Novel-Part 1 on; there is no single reveal and no unveiling. There is no admission to write and no scene in which he decides to tell.
-> - **⚠️ BINDING: DO NOT WRITE A CONFESSION SCENE.** The rail stands. Its reason is his voice and idiom: he is heard; he does not tell. `L34-END-06` and row P3 are addressed at 11.2, 11.6 and Section 12.
+> - **⚠️ BINDING: DO NOT WRITE A CONFESSION SCENE.** The rail stands. Its reason is his voice and idiom: he is heard; he does not tell. `L34-END-06` and drift row 3 are addressed at 11.2 and 11.6.
 > - The Queen's conduct when the credit is said is registered on her own file (`valia.md`, `B39-L24-TECH-99`) and not here. No conduct is registered for her, nothing is derived from her file, and no listener is nominated.
 > **CONSEQUENCE 2 — IT COSTS HIM NOTHING.** `[DERIVED]` **He is not maintaining anything.** There is no vigilance, no bookkeeping, no second version to keep consistent and no moment of decision before he speaks. `B39-L09-HOLD-99` records the same fact from the conduct side: he is *comfortable only on the one subject decades have worn smooth*; nothing is concealed, so nothing is maintained and nothing is paid, and his ease is simply ease.
 > - **This is why the author locked that he would be GENUINELY OFFENDED by any suggestion that it troubles him** (`B39-L09-CONCEAL-99`, `B39-L15-BLAME-99`, both author-locked, both carrying the clause verbatim). The offence is not defensiveness and must never be written as defensiveness. **The premise of the question is simply false to him**, and `L34-KNOWN-01` on the immutable records that he knows the habit, would say so, and would say so **with genuine offence at the premise.**
@@ -175,6 +175,8 @@
 - **Classification discipline (§2).** The author's supply governs, no realm-unclassified language is reintroduced anywhere in this field, and **no technology-tier claim of any kind is made or implied.**
 - **No canon was invented.** No figure, address form, part name, device description, rival, or age is established by this field.
 
+*[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
+
 ---
 
 ## Section 2 — Classification (B/L)
@@ -196,7 +198,7 @@
 
 > **Cultivation classification supplied by the author (Cultivation Realm, CA, TA).** The realm-unclassified discipline **remains in force for every field still marked "Not yet established"** above: nothing further is inferred from the supplied values, and no realm-, affinity- or tier-derived figure is estimated anywhere in this file. A high technology affinity is not a technology tier, and the two are not converted into one another here.
 
-*[L — Updated at every breakthrough, classification change, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -204,7 +206,7 @@
 
 **Signature Named Moves (Part 6):** Not yet established — to be defined in prose
 
-**Innate Moves (Part 6 Area 12):** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
+**Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:** (none registered — no non-baseline anatomical substrate established; Species Human per Section 1)
 
 **Manual Kit (Part 42):** none; no manual kit, eligibility rule applies (`ledger-manuals/eligibility-rules.md`). The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit BRC`.
 
@@ -262,8 +264,8 @@
 
 **Faction Affiliation (Part 22):** Azure Sky Kingdom (Ruling State) — Grand Artificer of the Iron Dawn; Great Officer of the Crown (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md)
 **Affiliation Bonds (Part 23):** Answers directly to King Varys and Queen Valia on invention, infrastructure, and the machinery of war and peace alike (explicit per office structure, azure-sky-kingdom-state.md §7.3).
-**Allies:** King Varys and Queen Valia (superior authority; direct reporting relationship per office structure); Grand Marshal Ossian Kade (working peer among the Four Great Officers); Grandmaster Yun Ashvale (working peer among the Four Great Officers).
-**Deputy:** **Vice Artificer Selene Marrow** — his second (cross-ref: selene-marrow.md). **His office holds the crown's craft-witness duty by charter, and that duty devolves to her whenever he is with the King.** Its devolution to the Vice Artificer on Great-Officer mornings is the ordinary case, which extends the deputies-attend-the-Queen custom (azure-sky-kingdom-state.md §7.3) to the Artificer's office. **Nothing about the Cog–Marrow working relationship is established beyond the charter line.** *[Borderline: the craft-witness charter and its devolution custom are registered independently at azure-sky-kingdom-state.md §7.3 and §7.11 and are treated here as design canon set before any Area is written, not Area-derived evidence. If that registration is itself revised, this line follows it.]*
+**Allies:** King Varys and Queen Valia (superior authority; direct reporting relationship per office structure), Trust Capital: OPEN-AREA for each of the two; Grand Marshal Ossian Kade (working peer among the Four Great Officers), Trust Capital: OPEN-AREA; Grandmaster Yun Ashvale (working peer among the Four Great Officers), Trust Capital: OPEN-AREA.
+**Deputy:** **Vice Artificer Selene Marrow** — his second (cross-ref: selene-marrow.md). **His office holds the crown's craft-witness duty by charter, and that duty devolves to her whenever he is with the King.** Its devolution to the Vice Artificer on Great-Officer mornings is the ordinary case, which extends the deputies-attend-the-Queen custom (azure-sky-kingdom-state.md §7.3) to the Artificer's office. **Nothing about the Cog–Marrow working relationship is established beyond the charter line.** Trust Capital: OPEN-AREA. *[Borderline: the craft-witness charter and its devolution custom are registered independently at azure-sky-kingdom-state.md §7.3 and §7.11 and are treated here as design canon set before any Area is written, not Area-derived evidence. If that registration is itself revised, this line follows it.]*
 **Antagonists:** Not yet established — to be defined in prose
 
 ---
@@ -272,7 +274,7 @@
 
 > **GOVERNING LAW.** Part 29 **Area 16 — Relational Address and Respect Law**, subsections cited as **§13.x**. The kingdom's own instantiation of it is the **`## Relational Address System (Part 29 Area 16)`** block at **`ledger-people-society-faction/azure-sky-kingdom-state.md`** — **A16.2** (CAT-1 through CAT-7), **A16.2a** (the royal heir), **A16.3** (the ceremonial layer and the three depths), **A16.4** (institutional address vocabulary), **A16.4a** (*the trade IS the title*), **A16.5** (military — authored elsewhere), **A16.6** (the §13.13 matrix), **A16.7** (establishment threshold), **A16.8** (open items). **Rule P29-13.1 — an address form is relational FACT, not style choice**, and **FCIA dimensions FC-4 and FC-8 audit it in every Area** (§13.14). **Nothing below is invented.** Every term comes from that kingdom block, from Area 16's own universal forms, or from canon this file already carries; where a slot has no term it is marked `[AUTHOR-PENDING]` and left empty (Part 28 Area 20 Entity Naming Law; the `ledger-character-side/_index.md` drafting bar).
 > **BOUNDARY, DECLARED ONCE — Rule 39.2.3.1.** This block writes **address TERMS and nothing else.** **Naming HABIT is Part 39 Layer L10** and is **already registered** at §11.1 — `B39-L10-NAME-99` and the rest of that Layer. **Those lines are cited only. They are not duplicated, restated, re-registered, contradicted, narrowed or extended here.** **`B39-L19-CONFORM-99`** (*exactly enough to hold the chair, not a thread more*), **`B39-L19-SEAM-99`** (*the shop grip or a nod, for everyone*) and **§11.5's code binding are Part 39 conduct, not terms.** **Section 1's Voice Register and Prosodic Signature fields are Part 29 Area 4's.**
-> **EVIDENCE BOUNDARY CARRIED FORWARD, not re-opened.** §1's evidence boundary excludes `azure-sky-kingdom-state.md` **§7.9** for **every Part 29 and Part 39 purpose** until the author rules. **This block honours it in full: no figure, rung, pairing, quotation or scene fact from §7.9 is used anywhere below**, and the Iron Dawn's internal structure is treated as **unregistered throughout** (kingdom open item 6).
+> **EVIDENCE BOUNDARY CARRIED FORWARD, not re-opened.** §1's evidence boundary excluded `azure-sky-kingdom-state.md` **§7.9** for **every Part 29 and Part 39 purpose** until the author's ruling of 2026-12-12 (pre-story canon; see §1). **This block honours it in full: no figure, rung, pairing, quotation or scene fact from §7.9 is used anywhere below**, and the Iron Dawn's internal structure is treated as **unregistered throughout** (kingdom open item 6).
 
 **WHICH HIERARCHY IS LIVE — decide this before choosing any form.** `[ASKED]` **Rule P29-13.2.1 and §13.10.** His office is **craft, invention and infrastructure inside the crown** (§1, §7, §9), and every room canon places him in — the Crown-in-Twin's table, a works floor, a witness table at a standards proceeding (§7.11), a court assembly — is **political, administrative or professional, never a cultivation event**. **Social/political rank therefore governs every exchange he is written into**, and the cultivation hierarchy governs none of them unless an event's **PRIMARY PURPOSE** is a cultivation event (Rule P29-13.2.1), which nothing in his registered portfolio is.
 - **§13.11 places the kingdom in the *Government Body* row** — *"Social/political rank governs; Sovereign title + kingdom-specific forms; official role-title for all below sovereign."* **His own institution takes the *Guilds / Technology Factions* row's professional-rank logic applied INSIDE that crown institution** — A16.4's placement, not a separate system. **§13.11's four universal rules run unmodified:** **U-1** internal hierarchy produces vocabulary; **U-2** host-territory default; **U-3** address at a contested moment reveals real position; **U-4** the most formal applicable register is the new-encounter default.
@@ -316,7 +318,7 @@
 **THE IRON DAWN HOLDS NO INSTITUTIONAL VOCABULARY OF ITS OWN, AND NONE IS CREATED HERE.** `[DERIVED]`
 - **It is a subordinate crown institution, not an independent faction.** A16.4 places it as the **Guilds / Technology row's professional-rank logic applied INSIDE a crown institution** — a **modifier on top of the kingdom's Government Body row**, never a parallel system. **It holds no faction ledger and no Collective Behavior Code**; the crown's code is the kingdom's own, registered on `azure-sky-kingdom-state.md`. **Code binding is Part 39 Layer L19's, lives at this file's §11.5, and is cited here and left exactly as it stands.**
 - **THE ONLY IRON DAWN FORMS CANON REGISTERS ARE THE TWO OFFICES — "Grand Artificer" and "Vice Artificer"** (A16.4; A16.6's *Iron Dawn member → Grand Artificer / Vice Artificer* row). **Below them, ADDRESS is available wherever the work is known (A16.4a) and the RUNG NAMES are not built.**
-- **⚠️ WHETHER THE IRON DAWN HAS INTERNAL RUNGS OF ITS OWN IS NOT ESTABLISHED.** `[AUTHOR-PENDING]` **Kingdom open item 6 asks exactly that question and is untouched and still open.** **§13.11's Rule U-1 — *internal hierarchy produces vocabulary* — anticipates a vocabulary canon has not registered.** **A drafting agent who needs a rung must stop and say so; a drafting agent who needs an address has one.** **No rung, ladder, office or pairing is drawn from `azure-sky-kingdom-state.md` §7.9, which §1's evidence boundary excludes for this file.**
+- **⚠️ WHETHER THE IRON DAWN HAS INTERNAL RUNGS OF ITS OWN IS NOT ESTABLISHED.** `[AUTHOR-PENDING]` **Kingdom open item 6 asks exactly that question and is untouched and still open.** **§13.11's Rule U-1 — *internal hierarchy produces vocabulary* — anticipates a vocabulary canon has not registered.** **A drafting agent who needs a rung must stop and say so; a drafting agent who needs an address has one.** **No rung, ladder, office or pairing is drawn from `azure-sky-kingdom-state.md` §7.9, which §1's evidence boundary excluded for this file before the author's ruling of 2026-12-12.**
 
 **⚠️ THE WORKS' IN-GROUP FORM — A SEAM BETWEEN REGISTERED CONDUCT AND AN UNREGISTERED AREA 16 SLOT. REPORTED, NOT RESOLVED.** `[AUTHOR-PENDING]` `B39-L19-INGROUP-99` registers, **as Part 39 Layer L19 conduct**, that inside the works **the title disappears entirely** and he **answers faster to the plain name.** **Area 16's registered institutional form for him is the office**, and **canon registers no in-group address vocabulary for the Iron Dawn at all** (open item 6). **This block therefore does nothing with that line: it is not restated, widened, narrowed, re-registered or converted into an Area 16 term, and no in-group form is coined.** **The open question routed to the author is whether the works' usage is an Area 16 in-group address form under §13.11's Rule U-1, or purely L19 conduct standing alongside an office form that remains the Area 16 term throughout.** **Either way the office form is what this block registers, and the L19 line stands exactly as it is.**
 
@@ -364,7 +366,7 @@
 
 **OPEN AND DELIBERATELY UNFILLED — flag, do not invent.** `[AUTHOR-PENDING]`
 - **⚠️ The workbench collision** — whether `B39-L19-RANKMOD-99`'s *"none left at all"* reaches the **address term** as well as the conduct, and if so whether the bench is a **Rule P29-13.7.4 private-service register**. **Reported above and resolved nowhere; neither side adjusted.** Kingdom **open item 3** carries the private-service slot as unestablished.
-- **⚠️ Whether the Iron Dawn has internal rungs of its own, and any in-group address vocabulary under Rule U-1** — **not established, none created.** Kingdom **open item 6**, untouched and still open. **`azure-sky-kingdom-state.md` §7.9 is excluded for this file (§1) and supplied nothing here.**
+- **⚠️ Whether the Iron Dawn has internal rungs of its own, and any in-group address vocabulary under Rule U-1** — **not established, none created.** Kingdom **open item 6**, untouched and still open. **`azure-sky-kingdom-state.md` §7.9 was excluded for this file (§1) before the author's ruling of 2026-12-12 and supplied nothing here.**
 - **Whether any of the Four Great Officers uses a personal name to another.** **Expressly unestablished** — kingdom **open item 5**; §11.4a's peer row registers structural peer relations only, with no tone established, at `[N-A]`.
 - **Whether the personal relationship P29-13.8.3 requires exists between him and either sovereign**, which is what would make a name-form downward toward him lawful. **The sovereigns' files govern their own mouths.** The same question stands between him and **Vice Artificer Marrow** in both directions; §7 records nothing beyond the charter line.
 - **Whether a §7.11 standards proceeding passes A16.2 CAT-5's occasion gate.** Not established; **treat as Layer 1 until ruled.**
@@ -378,7 +380,7 @@
 
 ---
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -445,6 +447,7 @@
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 **Group I — Body and Senses (L01–L05)**
 
@@ -875,7 +878,8 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 *(Canon roster per §7: King Varys and Queen Valia — direct reporting; peers Kade, Cole, Ashvale — named working peers, no tone established; Vice Artificer Selene Marrow — charter line only. The Valia row below registers the author-locked partnership from COG'S SIDE ONLY: `valia.md` is already Part 39-registered — that file is not edited, no comparison material is derived, and nothing here pre-decides her side of any conduct. Canon-consistency only.)*
 
@@ -900,11 +904,11 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** none registered — the Azure Sky Kingdom faction ledger (azure-sky-kingdom-state.md) carries no Collective Behavior Code block yet (Part 39 Area 41.4). Conformance below binds to the Twin Oath structural doctrine (§7.2) as the standing proxy and re-binds when the block is registered.
+**Active collective codes:** the Azure Sky Kingdom Collective Behavior Code (Part 39 Area 41.4), registered on the faction ledger (`ledger-people-society-faction/azure-sky-kingdom-state.md`, Code Status: Registered), where Bramwell Cog is listed among the bound members and holds a per-member entry. The three values below agree with that entry.
 **Conformance — `L19-CONFORM-99`:** exactly enough to hold the chair, not a thread more.
 **Deviation seam — `L19-SEAM-99`:** the courtier's empty handshake refused — the shop grip or a nod, for everyone.
 **Rank modulation — `L19-RANKMOD-99`:** at a workbench, none left at all (Signature; author-locked mode 3).
-**Forward note (planned, not executed):** when the kingdom-state ledger registers its Collective Behavior Code block, re-bind this section and register his conformance against the actual code via Section 12.
+**Re-bind:** made in the first line of this section. It is not a drift event, so Section 12 holds no row for it.
 
 ---
 
@@ -937,7 +941,7 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 **Reputation gap (`L33-REP-99`):** reputation says brilliant and warm, and both readings are true — the gap is what the reputation leaves out, not what it gets wrong.
 **Last revised:** 2026-10-03.
 
-*[L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -945,34 +949,29 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `L06-HORIZON-99` (HE ALWAYS BUILDS YEARS EARLY) and `L15-BLAME-99` (HE ALWAYS YIELDS THE CREDIT) — exactly two, author-locked, unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-08-23 |
-| P1 | — (PLANNED) | First kill in-Phase (no pre-story history exists or is invented; `L25-KILL-99` reserved; not a fighter — any killing arrives through the works) — THE HANDS GO QUIET | T-1 | `L29-HANDS-99`; `L23-SUPER-99` | The idle hands that always find small work | For an interval the hands stop finding work; the superstition stops being a joke | author-ruled at Check #21 | author-ruled | Registration (drift map row 1) — **status: PLANNED `[DERIVED]`, flagged** | 2026-08-23 |
-| P2 | — (PLANNED) | First significant defeat — a demonstration dies at stakes that matter — HE STOPS DEMONSTRATING | T-1 | `L21-ASSEMBLY-99` execution; `L28-HUMIL-99` | The showman's grammar | The works see him only at the bench; announcements arrive by deputy; the private room gains its item | Provisional | the next time a thing works in front of anyone; Check #21 | Registration (drift map row 2) — **status: PLANNED `[DERIVED]`, flagged** | 2026-08-23 |
-| P3 | — (PLANNED) | First PIS-5 — THE SHELF IS OPENED BY SOMEONE ELSE | T-5 | `L27-PIS5-99`; `L06-HORIZON-99` execution; `L09-CONCEAL-99` intensity; `L23-SPACE-99` | The shelf trusted; the future stored with the Queen until its moment | The shelved work taken, used, released or claimed by another, before its time and without him — the future arrives wrong; he still builds early, but no longer shelves trustingly; CP-1 fires (the guilds claim their share; he does not mind until it matters); the immutables are not moved | author-ruled at Check #21 | author-ruled | Registration (drift map row 3) — **status: PLANNED, author-locked** | 2026-08-23 |
-| P4 | — (PLANNED) | Next realm or tier crossing | T-4 | — | — | [N-A with reason — the author supplied **Ruler Level 2 Low** (§2). It stays [N-A] because no crossing is established in Phase 1; unmapped-trigger path if established later] | [N-A] | none | Registration (drift map row 4) — **status: PLANNED [N-A]**; no drift executed | 2026-08-23 |
-| P5 | — (PLANNED) | Next age-band crossing | T-8 | — | — | [N-A with reason — age unestablished (§1); "old man" is conduct texture, not a band; no band set here] | [N-A] | none | Registration (drift map row 5) — **status: PLANNED [N-A]** | 2026-08-23 |
-| P6 | — (PLANNED) | Loss of the most significant registered relationship (Queen Valia — the partnership) — THE REACH LOSES ITS RUDDER | T-2 | `L06-INFO-99`; `L24-SESSION-99` execution; `L09-CONCEAL-99`; `L06-ATTN-99` | The impossibles sorted by her sentence; the reach paced by her far dates | He builds more and finishes less | Permanent | none pre-declared; Check #21 | Registration (drift map row 6) — **status: PLANNED `[DERIVED]`, flagged** | 2026-08-23 |
 
 **Deferred Check #21 questions (Part 39 Area 44.4):**
 
 | # | Area Ref | Character | Detection class | Evidence | Deferral | Date |
 |---|---|---|---|---|---|---|
+
 **Superseded behaviors available for reversion (Part 39 P39-10):**
 
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
-| (none) | No behavior has been superseded at registration. Withdrawn pre-reset content has **no ghost** and is not recorded here as superseded behavior — the slots were empty, not replaced. | — | — |
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
-*Office, title (Grand Artificer of the Iron Dawn), and the brief role description above are fixed, Locked-in-name Major Canon (Part 28 Area 20.4 — author-consulted), taken directly from the author's Decision Consultation Gate resolution. See ledger-people-society-faction/azure-sky-kingdom-state.md §7.3, §7.6 and ledger-worlds-kingdom-state/azure-sky-kingdom.md §7 for the full governance-structure correction record.*
+*Office, title (Grand Artificer of the Iron Dawn), and the brief role description in Sections 1 and 9 are fixed, Locked-in-name Major Canon (Part 28 Area 20.4 — author-consulted), taken directly from the author's Decision Consultation Gate resolution. See ledger-people-society-faction/azure-sky-kingdom-state.md §7.3, §7.6 and ledger-worlds-kingdom-state/azure-sky-kingdom.md §7 for the full governance-structure correction record.*
 
 ---
 
@@ -995,6 +994,19 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 **Last changed:** none recorded at story start
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
+
+---
+
+## Section 14 — Evolution Entries (L)
+
+*[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
+
+**Reset note:** none
+
+| # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
+|---|---|---|---|---|---|---|---|---|
+
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

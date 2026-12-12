@@ -6,7 +6,7 @@
 **AFF Spectrum Position (Part 23):** AFF-3 Strategic Partnership — mutual obligation, combined patrol, mutual aid; not a discretionary partnership
 **Status:** Active — in force at story start; all provisions operational
 **First Area Establishment:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** 10.0
 
 **Cross-References:**
@@ -48,7 +48,7 @@
 
 1. **Combined Patrol of Windward Range Passes** — Azure Sky and Gale share patrol jurisdiction of the Windward Range passes under a combined corridor, held by **a single combined bilateral formation, the Northern Accord Expeditionary Wing, containing both Azure Sky and Gale soldiers serving together**, under **paired command — one Azure Sky officer and one Gale officer, neither outranking the other**; patrol-jurisdiction questions are governed by session protocol (see Provisions 5 and 6 below)
 
-   *(Author ruling `[ASKED]`, verbatim: **"A single Northern Accord Expeditionary Wing containing both Azure Sky and Gale soldiers, serving together."** **One formation appearing under one instrument, not two contributions.** The formation's own ledger, which governs, is `ledger-people-society-faction/northern-accord-expeditionary-wing.md`. **Both command posts are recorded there as named-but-not-yet-established, and no officer is named, invented or implied here.**)*
+   *(Author ruling `[ASKED]`, verbatim: **"A single Northern Accord Expeditionary Wing containing both Azure Sky and Gale soldiers, serving together."** **One formation appearing under one instrument, not two contributions.** The formation's own ledger, which governs, is `ledger-people-society-faction/northern-accord-expeditionary-wing.md`. **Both command posts are recorded there as named-but-not-yet-established, and no officer is named, invented or implied here.**)* *(Author ruling, 2026-10-22: for the duty of the picked detachment at the post below the Twinpost, the two posts are held by two named men, as the formation's own ledger records. The sentence above is kept as it stood and reads with that ruling.)*
 
 2. **Mutual Right of Asylum** — each kingdom is obligated to extend asylum to recognized nationals of the other in defined emergency circumstances; terms not yet established in prose beyond named existence
 
@@ -123,9 +123,5 @@ The Windward Protocol is a named sub-instrument of the Northern Accord governing
 **Schema:** Part 28 Area 17.2 — Affiliation Agreement
 **Depth Standard:** Part 28 Area 17.3 — proportional: the agreement is structural background at story start (Part 37 Area 3.3, "an agreement file takes Section 8 when next touched").
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
-
-
----
-
 
 ---

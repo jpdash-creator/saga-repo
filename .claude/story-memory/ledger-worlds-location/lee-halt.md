@@ -17,9 +17,13 @@
 **Common Name / Aliases:** None established. The name "Lee Halt" is the planner's pick (Part 28 Rule 20.9, Chapter Spec 1.1.2.001). *Author answer, 2026-12-11 (given in chat): keep, open to change. "Lee Halt" is a name the plan uses, and no written prose shows it; a rewrite of the Chapter may rename it.*
 **Location Tier (Part 13 Area 2.1):** Sub-World — roadside halt on the road that leaves the Aerie Plateau by its lip and drops into the foothills
 **Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** OPEN-AREA
+**Sacred Ground Status (Part 13 Area 9):** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA (a fire pit black with old fires and no history)
-**Immediate Parent (file name):** gale-kingdom.md (Gale ground, below the plateau's lip; `aerie-plateau.md` §5.1 names the foothills below the plateau the Stormbreak Foothills)
+**Immediate Parent (file name):** ledger-worlds-location/gale-kingdom.md (Gale ground, below the plateau's lip; `aerie-plateau.md` §5.1 names the foothills below the plateau the Stormbreak Foothills)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** A shelf of beaten ground in the lee of a ridge, out of the worst of the wind. Its one way in is from the road, with the ridge behind it, and the road goes on from it. It holds a stone trough, a fire pit black with old fires and a plank table on folding legs. The note of the masts of the *Kite Line* is not heard here.
 **Cultural Association (Part 25):** Not established.
 
@@ -30,6 +34,9 @@
 **Distance from Key Reference Points (Part 14 CMS):** On the road down from the Aerie Plateau, one day's drive by carriage and wagon from the far end of the Wind Crossing, from first light to dusk. No distance is given, and none is invented here (`ledger-worlds-distance/_index.md` DIST-010 holds the journey).
 **Travel Time from Key Points (Part 15):** Nothing is set beyond the day's drive above.
 **Ambient Energy Class (Part 13 Area 2.3):** Not established.
+**Dominant Affinity Presence (Part 4):** OPEN-AREA
+**Cultivation Synergy % (CS%) (Part 31 Area 21):** OPEN-AREA
+**Technology Synergy % (TS%) (Part 31 Area 21):** OPEN-AREA
 **Flora and Fauna:** Not established.
 **Monster Kinds Present (Part 40):** none established
 

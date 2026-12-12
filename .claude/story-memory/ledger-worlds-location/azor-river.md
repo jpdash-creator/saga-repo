@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — River (a tributary of the Lyraen River, within the Azure Sky Kingdom)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-chosen name, `consulted` 2026-10-18 (map consultation)
 **First Area Appearance:** Not yet established — not yet named on the page
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 > **Depth standard: Proportionality Exception.** Made at the author's ruling of 2026-10-18 (map consultation), before any Area names or shows the river. Sections 1 to 3 carry only what the author ruled, in the author's words where words were given; every other field reads OPEN-AREA or not yet established. **Nothing is inferred.** The river is not named on the page.
@@ -26,9 +26,9 @@
 **Sacred Ground Status (Part 13 Area 9):** Not yet established
 **Special Zone Status (Part 13 Area 2.5):** Not yet established
 **Historical Depth (Part 13):** Not yet established
-**Immediate Parent (file name):** azure-sky-kingdom.md (an Azure Sky river that runs through Millbrook and Azorion; `[ASKED]` Author ruling, 2026-10-18 (map consultation)). It is a tributary of the Lyraen River (cross-ref: lyraen-river.md).
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** ledger-worlds-location/azure-sky-kingdom.md (an Azure Sky river that runs through Millbrook and Azorion; `[ASKED]` Author ruling, 2026-10-18 (map consultation)). It is a tributary of the Lyraen River (cross-ref: lyraen-river.md).
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** The author's chosen course description (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): "a river rising in the Windward Reach, running south through Millbrook and Azorion, then east or south-east to join the Lyraen". Nothing of its width, depth, current, banks or crossings is established. The exact confluence is OPEN-AREA.
 **Cultural Association (Part 25):** Not yet established. The one cultural fact on record is the author's reading of Azorion as the city on the Azor, "the way many old cities carry their river's name".
 
@@ -36,7 +36,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** The river rises in the Windward Reach, the northern highland of the Azure Sky Kingdom (cross-ref: azure-sky-kingdom.md §5.1), and runs south through Millbrook and Azorion. Millbrook lies about 60 km north-north-west of Azorion direct, a SKETCH value owned by `ledger-worlds-distance/_index.md` DIST-004 and not restated as canon here. No other length is set.
+**Distance from Key Reference Points (Part 14 CMS):** The river rises in the Windward Reach, the northern highland of the Azure Sky Kingdom (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.1), and runs south through Millbrook and Azorion. Millbrook lies about 60 km north-north-west of Azorion direct, a SKETCH value owned by `ledger-worlds-distance/_index.md` DIST-004 and not restated as canon here. No other length is set.
 **Travel Time from Key Points (Part 15):** SKETCH only: see `ledger-worlds-distance/_index.md` DIST-004 (Millbrook to Azorion).
 **Ambient Energy Class (Part 13 Area 2.3):** Not yet established (OPEN-AREA); no class is inherited from the kingdom or the Lyraen
 **Dominant Affinity Presence (Part 4):** Not yet established

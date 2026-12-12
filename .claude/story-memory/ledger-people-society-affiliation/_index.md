@@ -61,7 +61,7 @@
 
 ## Registry B — Faction-Pair Relationship State
 
-| Faction A | Faction B | Current AFF Position | Axis Positions (Mil / Eco / Intel / Pol / Ideo / Cult) | Public Layer | Covert Layer | Structural Tie | Combined-Force File(s) | Last Updated |
+| Faction A (B) | Faction B (B) | Current AFF Position (L) | Axis Positions (Mil / Eco / Intel / Pol / Ideo / Cult) (L) | Public Layer (L) | Covert Layer (L) | Structural Tie (L) | Combined-Force File(s) (L) | Last Updated (L) |
 |---|---|---|---|---|---|---|---|---|
 | Azure Sky Kingdom | Gale Kingdom | AFF-3 Strategic Partnership | AFF-3 / AFF-4 / AFF-5 / AFF-3 / AFF-6 / AFF-5 | Northern Accord; combined Windward patrol; Lyraen customs partner | None established | none (sovereign co-signatories) | The Northern Accord Expeditionary Wing (Registry C) | 2026-09-29 |
 
@@ -69,7 +69,7 @@
 
 ## Registry C — Combined-Force Files
 
-| File | Activity Name | Kind | Contributing Nations | Contributing Forces | Command Arrangement | Status | Governing Agreement | First Area Appearance | Last Updated |
+| File (L) | Activity Name (B) | Kind (B) | Contributing Nations (B) | Contributing Forces (B) | Command Arrangement (B) | Status (L) | Governing Agreement (B) | First Area Appearance (B) | Last Updated (L) |
 |---|---|---|---|---|---|---|---|---|---|
 | `ledger-people-society-faction/northern-accord-expeditionary-wing.md` (faction ledger; no second file) | The Northern Accord Expeditionary Wing, patrolling the Windward Range passes | Combined Station | Azure Sky Kingdom + Gale Kingdom | One standing company, both kingdoms counted together: 144 at establishment; **112 now** | Paired command (two posts, held for the duty by Corin Vale and Gunnar Stavik by the author's ruling of 2026-10-22, otherwise empty; as first entered, both not yet established) | Active | The Northern Accord, Provision 1 and the Windward Protocol | Not yet established | 2026-12-11 |
 

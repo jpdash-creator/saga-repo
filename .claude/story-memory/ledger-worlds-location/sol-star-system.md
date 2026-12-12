@@ -4,20 +4,26 @@
 **Location Tier (Part 13):** Star System — Tier 8
 **Part 13 Classification:** SS-5 Rich System (modified — see Special Zone: Firmament Lock)
 **First Area Appearance:** Not yet established -- to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
 
 ## Section 1 — Identity and Classification (B)
 
-**Full Name:** Sol Star System
+**Full Name:** Sol Star System *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Common Name:** Sol System / The Sol System
 **Location Tier (Part 13):** Tier 8 — Star System
 **Cosmological Area (Part 13):** Area 16 — Star System Classification
 **Part 13 Star System Class:** SS-5 Rich System (baseline classification; superseded in effective capability by the Firmament Lock Special Zone — see Section 2)
+**Part 13 Class Code:** SS-5
+**Part 13 Character:** OPEN-AREA
 **Sacred Ground Status:** Not yet established — to be defined in prose
 **Special Zone Status (Part 13 Area 2.5):** Firmament Lock (Section 2); every other zone OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** OPEN-AREA
+**Containing World:** Not applicable: a star system is not on a world
+**Containing Star System:** Not applicable: this entry is the Sol Star System itself
 **Physical Description:**
 A star system anchored by a single primary star (yellow star), with eight bodies in steady orbit around it. Named bodies of significance:
 - **Saha** — primary habitable planet; large-scale world with multiple continents, kingdoms, and empires; orbited by one habitable moon (the Moon of Saha; its canonical name is open)
@@ -115,6 +121,8 @@ Additional celestial bodies (gas giants, asteroid fields, uninhabitable worlds) 
 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 55% — system-wide baseline; reflects active cultivation civilizations on Saha and Moon of Saha, offset by the Firmament Lock ceiling
 **Technology Synergy % (TS%) (Part 31 Area 21):** 60% — system-wide baseline; reflects Tier 3 current technology level, read against the Tier 6 Firmament Lock ceiling (Part 31 Area 21.9), the same reading as the continent value (nine-suns-continent.md). Will rise as technology advances toward Tier 6.
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated when civilizational CTD (Civilization Tier Designation per Part 21) or Firmament Lock status changes]*
 
@@ -123,8 +131,8 @@ Additional celestial bodies (gas giants, asteroid fields, uninhabitable worlds) 
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s) (cross-ref: ledger-people-society-faction):** No single system-wide controlling faction at story start. Multiple kingdoms and empires on Saha and Three Moon Sects on Moon of Saha constitute the power structure.
-- Azure Sky Kingdom — controls its territory on Nine Suns Continent, Saha (cross-ref: azure-sky-kingdom.md)
-- Gale Kingdom — controls its territory on Nine Suns Continent, Saha (cross-ref: gale-kingdom.md)
+- Azure Sky Kingdom — controls its territory on Nine Suns Continent, Saha (cross-ref: ledger-worlds-kingdom-state/azure-sky-kingdom.md)
+- Gale Kingdom — controls its territory on Nine Suns Continent, Saha (cross-ref: ledger-worlds-kingdom-state/gale-kingdom.md)
 - Fallen Moon Sect — controls Moon of Saha (cross-ref: fallen-moon-sect.md)
 - Full Moon Sect — controls Moon of Saha (cross-ref: full-moon-sect.md)
 - Dark Moon Sect — controls Moon of Saha (cross-ref: dark-moon-sect.md)
@@ -158,3 +166,9 @@ Additional celestial bodies (gas giants, asteroid fields, uninhabitable worlds) 
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 **Stub:** Sol Star System: the star system that holds Saha, the Moon of Saha and Nivalis, under the Firmament Lock (Section 2). Every other Part 28 Area 17.2 axis reads OPEN-AREA until a scene needs it.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

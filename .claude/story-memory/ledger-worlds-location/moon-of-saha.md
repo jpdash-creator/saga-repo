@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** World — Tier 7 (habitable moon classified as a World-tier body)
 **Part 13 Classification:** W-6 Vortex World (multiple affinity presences driven by Three Moon Sects; matches the Class 5–6 ambient estimate; Sacred Ground is a separate open question, see Sacred Ground Status)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -16,9 +16,14 @@
 **Location Tier (Part 13):** Tier 7 — World (habitable moon; classified at World tier due to size, habitability, and hosted civilizations)
 **Cosmological Area (Part 13):** Area 15 — World Classification System
 **Part 13 World Class:** W-6 Vortex World — the simultaneous presence of three apex-level cultivation sects specializing in Space, Time, and Darkness affinities creates a potent multi-affinity environment; Sacred Ground is a separate open question (see Sacred Ground Status), pending long-term sect habitation assessment
+**Part 13 Class Code:** W-6
+**Part 13 Character:** OPEN-AREA
 **Sacred Ground Status:** Probable — not yet confirmed in prose; the permanent habitation of three Void God+ sects suggests Sacred Ground formation conditions may be met or approaching; formal grade to be established in prose
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** sol-star-system.md (the Moon is a body of the Sol Star System; it orbits Saha, see Orbiting World)
+**Containing World:** Not applicable: the Moon of Saha is itself a World-tier body (Tier 7). The world it orbits is Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Orbiting World:** Saha (cross-ref: saha.md)
 **Physical Description:**
 A large habitable moon orbiting Saha, comparable in scale to a small world. The moon's environment has been shaped over an extended period by the presence of the Three Moon Sects — Fallen Moon Sect (Space), Full Moon Sect (Time), Dark Moon Sect (Darkness). The convergence of three advanced cultivation powers of distinct and rare affinities has created an ambient energy environment of exceptional quality and unusual character. The moon is formally restricted: only Demigods (Demigod Level 1 and above) and Void Gods and above may enter. This entry restriction is imposed and enforced by the Three Moon Sects collectively.
@@ -53,6 +58,8 @@ The Firmament Lock suppression field applies across the Moon of Saha as part of 
 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 90% — extremely cultivation-dominant; the Three Moon Sects represent among the highest cultivation integration possible within the Firmament Lock's constraints; technology presence is minimal
 **Technology Synergy % (TS%) (Part 31 Area 21):** 10% — minimal technology presence; the moon is a pure cultivation environment maintained by apex-level sects
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated if sect presence or moon civilizational character changes]*
 
@@ -86,3 +93,9 @@ The Moon of Saha is controlled collectively by the Three Moon Sects — the thre
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 **Stub:** Moon of Saha: the habitable moon of Saha, home of the Three Moon Sects. Every other Part 28 Area 17.2 axis reads OPEN-AREA until a scene needs it.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

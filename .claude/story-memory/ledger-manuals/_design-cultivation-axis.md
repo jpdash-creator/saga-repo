@@ -1,6 +1,6 @@
 # Design: the Cultivation Axis of the Manual Ledger (Canon Amendment 2026-10-16)
 
-**Status:** DESIGN ONLY. No manual or move row exists yet. Authority: author directive 2026-10-16 point 8 (cultivation-based moves from Warrior and above, a separate axis beside weapons, "same shape as weapons, scaled by affinity prominence", all eight grades, full ledger build before any chapter rewrite). The law text is Part 42 Area 16 (`skills/manual-and-weapon-style-law/SKILL.md`), Part 37 Area 3.12 (`skills/ledger-schema-law/SKILL.md`) and `guardrails/ledger/guardrail-ledger-schema-law.md`. Where this file and Part 42 Area 16 differ, Part 42 stands.
+**Status:** the design record of a built axis. The axis is generated: all 65 disciplines have files, and the `validate` command of `manual_ledger_query.py` counted 2,837 manuals (the total of section 6) and 26,785 moves (section 6 estimated about 28,200) on 2026-12-12. `cultivation/personal/` and `cultivation/characters-ext.csv` are not written yet (sections 3 and 10). Authority: author directive 2026-10-16 point 8 (cultivation-based moves from Warrior and above, a separate axis beside weapons, "same shape as weapons, scaled by affinity prominence", all eight grades, full ledger build before any chapter rewrite). The law text is Part 42 Area 16 (`skills/manual-and-weapon-style-law/SKILL.md`), Part 37 Area 3.12 (`skills/ledger-schema-law/SKILL.md`) and `guardrails/ledger/guardrail-ledger-schema-law.md`. Where this file and Part 42 Area 16 differ, Part 42 stands.
 **Markers:** `[ASKED]` the author said it. `[DERIVED]` the drafter inferred it; the author may override. Items marked OPEN are listed at the end.
 
 ## 1. What the axis is
@@ -198,6 +198,8 @@ A Fusion-type move sits in the FUS grade of the primary affinity file and starts
 
 ## 11. Validator changes: `.claude/tools/manual_ledger_query.py` (specification; the tool stays read-only)
 
+**Status:** done. `manual_ledger_query.py` reads both axes (`--axis weapon|cultivation|both`), runs the checks C-23 to C-31 and has the `affinity CODE` command (Part 42 Rule 42.16.7.1). The text below is the specification it was built from.
+
 Do not edit the tool until the author approves; then:
 1. New constants: `AXIS_DIR = "cultivation"`, header constants `H_CAFF`, `H_CMANUALS`, `H_CMOVES`, `H_CKINGDOM`, `H_CPERSONAL`, `H_CKITS`, `H_CCHARS`; regexes `RE_CMAN`, `RE_CMV`, `RE_CKING` (`CAZ|CGA`), `RE_PCM`, `RE_PCMMV`; `AFF_CODES` (65); `FUNCTIONS["Support"]` extended with `Revive` and `Cleanse`; `SR_CODES`, `HL_CODES`; the cultivation windows; the Soul-type Early Awakening exception.
 2. `parse_id` returns the axis; `manual ID`, `moves ID`, `find-name`, `stats` accept both axes. New `affinity CODE` command (the `affinities.csv` row, its expected and present counts by grade). `--axis weapon|cultivation|both` (default both).
@@ -208,6 +210,8 @@ Do not edit the tool until the author approves; then:
 Weapon-axis checks C-1 to C-22 and the existing 80-line `weapons.csv` stay unchanged and green.
 
 ## 12. Work-unit split: 40 units (about 700 moves each)
+
+**Status:** done. All units are generated: none of the 520 manuals files and 520 moves files (eight grades by 65 disciplines) is absent, and the `validate` command counts 2,837 manuals.
 
 Weights are estimated moves. Each worker owns the files `manuals/<grade>/<AFF>.csv` and `moves/<grade>/<AFF>.csv` of its disciplines for all eight grades and writes kingdom rows to `.claude/temp/cultivation-staging/<AFF>-kingdoms.csv` (merged later). U40 also builds `affinities.csv` and, after all units report, the merge and validate step.
 
@@ -229,3 +233,5 @@ Total 40 units, 2,837 manuals, about 28,200 moves. Healing-source units (U11 HEA
 - OPEN-4: the four "other" disciplines (Body Path, Qi Path, Heart, Formation) are in (recommended) or only the affinities and soul types?
 - OPEN-5: three-word share read per (grade, discipline) file (recommended) or per manual?
 - OPEN-6: Revive and Cleanse as new Support functions (recommended).
+
+**Status (2026-12-12):** the build took the recommended option of each question, and Part 42 Area 16 carries each as a rule: OPEN-1 in Rule 42.16.4.3, OPEN-2 in Rule 42.16.3.1, OPEN-3 in Rule 42.16.1.3, OPEN-4 in Rule 42.16.2.1, OPEN-5 in Rule 42.16.6.1, OPEN-6 in Rule 42.16.5.1 (with Part 6 Area 3.7.4 and 3.7.5). Rules 42.16.2.1, 42.16.4.3 and 42.16.6.1 carry `[DERIVED]`, so the author may still override them.

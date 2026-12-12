@@ -3,8 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law), 31, 37 (Area 2.1 — thirteen-section character template; Thresholds C-1 and C-2), 39, 42 (Manual and Weapon Style Law), 43, 44 (Battle Plausibility Law)
 **Ledger Type:** Side Character — Tier B (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 PARTIAL (plan-baseline registration; Tier B interview held 2026-10-17)**
 
 > **PRE-DRAFT REGISTRATION, 2026-10-17 (Part 39 Rule 39.4.3.1, Route 1).** This file was made before any prose shows him, at the author-directed ledger step that precedes the draft of Chapter Spec 1.1.1.004, *The Measure of a Gift* (Ref: 1.1.1.004), so that he can be drafted into the Area blocks that plan him. **"Plan baseline" in this file means a value the author ruled in that Chapter Spec's build on 2026-10-17, or a code that the confirmed Chapter Spec names.** A spec is a planning input and not canon (Part 38 Rule 1.3.2): it settles what this registration holds and records no event. **Nothing here says that any bout has happened.** The registration holds only what the planned Areas show of him; every field the plan does not give reads `OPEN-AREA` (prose may set it, one small fact at a time, under Part 28 Area 17) or `OPEN-AUTHOR` (only the author sets it). No value is invented, and no comparison with any other character is made. **One gap was flagged for the author at that step and was not filled by invention:** the Chapter Spec's Area 05 Signature row says his Signatures are "set at his Tier B registration" and names no code, so no Signature was designated and his two prosodic determinants were not set. **That gap is closed by the Tier B interview of 2026-10-17, recorded in the next note.**
@@ -23,7 +22,7 @@
 **Species:** Human `[DERIVED]` *(no non-baseline substrate is planned; Chapter Spec 1.1.1.004 plans no non-human person and bars sentient monsters, Law P30-L9)*
 **Cultural Origin (CPT per Part 25):** OPEN-AREA. He is a pupil of Sapphire Ascent Academy in Azorion (plan baseline); his home, family and origin are not set.
 **Physical Description:** Not yet established (OPEN-AREA). Face, hair, build, height and dress are not set. *(Plan evidence on record, not canon: he carries a sword, a wooden blade on the floor, and has an easy bearing, leaning on whatever is near.)*
-**Voice Register (per Part 29):** **REGISTERED — Tier B scope, the practice floor only** `[ASKED]` *(the author's pick at question 16 of the Tier B interview, 2026-10-17)*. *(Scope extended 2026-10-20 by Evolution Entry 1, Section 14: it also covers his talk as an older-pupil helper in the cultivation classroom of Hall 5; this heading is the base and stays as written.)* Schema is **Part 37 Area 2.1**. Part 29 §4.3.3 gives a Tier B side character *"a consistent voice within their limited scope"*; the Tier A entitlement (a voice as distinct and governed as a hero's) is not claimed and may not be read out of this field.
+**Voice Register (per Part 29) (B/L):** **REGISTERED — Tier B scope, the practice floor only** `[ASKED]` *(the author's pick at question 16 of the Tier B interview, 2026-10-17)*. *(Scope extended 2026-10-20 by Evolution Entry 1, Section 14: it also covers his talk as an older-pupil helper in the cultivation classroom of Hall 5; this heading is the base and stays as written.)* Schema is **Part 37 Area 2.1**. Part 29 §4.3.3 gives a Tier B side character *"a consistent voice within their limited scope"*; the Tier A entitlement (a voice as distinct and governed as a hero's) is not claimed and may not be read out of this field.
 - **Scope:** his talk on the practice floor of the foundation yard of Sapphire Ascent Academy: in the ring and at the rail, to the pupils he fights, to the judge and to the floor, in the bouts and in the talk round them. **Outside the scope nothing is registered and nothing may be invented:** a speech or an exchange in any other room or company. A drafting agent who needs him in such a room stops and says so (Check #21, detection class D-2 route). **Scope extended 2026-10-20 (author ruling 2026-10-20; Evolution Entry 1, Section 14):** it also covers his talk as an older-pupil helper in the cultivation classroom of Hall 5 of the Academy; the text of this bullet is the base and stays as written, and a room or company outside the practice floor and that classroom is still not registered.
 - **Evidence on record (plan, not canon):** in Area block 05 of Chapter Spec 1.1.1.004 he talks all the way through the bout, easy and friendly, to each of the five by name, in full connected sentences, and the five answer in plain calls. That is the plan's evidence for the scope; the two determinants below are the author's.
 **Prosodic Signatures (Rule 29.4.4.1):** two determinants of the Prosodic Signature Menu, both `[ASKED]` *(the author's picks at question 16, 2026-10-17)*:
@@ -53,7 +52,7 @@
 
 > **Classification note.** Only the realm and the affinity level are supplied. **Nothing further is inferred from them:** no affinity type, soul, technology, CA/TA or CS%/TS% figure is estimated anywhere in this file, and no realm vocabulary beyond the realm's own name is licensed by this field. On the page his level is shown by speech, a short identification or the lower body giving way, and never by a gap computation (Part 29 Rule 29.12.1.3; Part 44 Rule 44.5.3).
 
-*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -93,7 +92,7 @@
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2); no second document is kept.]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -115,7 +114,7 @@
 **Resolved Consequence Events:** none
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** none established
 
-*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
@@ -132,7 +131,7 @@
 
 On the floor and in the Academy everyone is addressed by name, with no title (the author's ruling of 2026-10-17: titles stay outside). **No other address form, honorific or rank word is coined for him or for what is said to him** (Part 28 Area 20; Part 29 Area 16), and the student grades are never vocatives (`nine-halls.md` §6.1b). **A drafting agent that needs one stops and says so.**
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -144,7 +143,7 @@ On the floor and in the Academy everyone is addressed by name, with no title (th
 **CPM Holdings (Part 11):** OPEN-AREA
 **Debts and Obligations (money):** none yet established
 
-*[L — Updated when resources are gained, lost, or significantly altered]*
+*[L — Updated when resources are gained, lost, or significantly altered, or when a debt, wage or promised payment is first written, paid, defaulted or forgiven]*
 
 ---
 
@@ -173,7 +172,7 @@ On the floor and in the Academy everyone is addressed by name, with no title (th
 
 **Part 39 Registration Status:** **Partial — plan-baseline registration extended by the Tier B interview of 2026-10-17 (Rules 39.41.5.1, 39.4.3.1 and 39.45.1.4).** **291 of 291 dimensions accounted for; 23 `[ASKED]`, 16 `[DERIVED]`, 15 `[N-A]`, 236 `OPEN-AREA`, 1 `OPEN-AUTHOR`.** **Twenty-two Signatures, two contradiction pairs, the costly behavior and the six drift entries are registered.** The mandatory-core six each carry a defining line: L01 (`B39-L01-HANDS-04`), L03 (`B39-L03-JOY-04`, derived), L08 (`B39-L08-LINE-04`, `-COST-08`), L10 (`B39-L10-PRAISE-02`, `-INTERRUPT-02`, `-FILLER-06`), L29 (`B39-L29-WAIT-05`, `-WATCH-02`, `-SILENCE-01`) and L34 (an origin for every Signature, at 11.2). *The counts are guides and never hold a draft (Rule 39.4.3.1); the registration stays partial because 236 dimensions read `OPEN-AREA` (prose sets them one small fact at a time, Part 28 Area 17), and what it sets is what Chapter Spec 1.1.1.004 Areas 03 to 06 need of him and what the author gave in the interview.*
 **Registration Date:** 2026-10-17
-**Tier Requirement (Part 39 Area 4.1):** Side Character Tier B — all 36 Layers, 12 Signatures (the guide), 2 contradiction pairs, 1 costly behavior, six usual drift entries. **The Tier B interview of Rule 39.45.1.4 was held on 2026-10-17** (sixteen questions in four calls): the Signatures with their Layer L34 origins, the two contradiction pairs, the costly behavior and the Voice Register are the author's answers (`[ASKED]`). The planner's digest of the other Layers is written here as `[DERIVED]` with its evidence and is not yet ruled by the author; where the digest had no evidence the line reads `OPEN-AREA` or `OPEN-AUTHOR`. Nothing is guessed to fill a gap.
+**Tier Guide (Part 39 Area 4):** Side Character Tier B — all 36 Layers, 12 Signatures (the guide), 2 contradiction pairs, 1 costly behavior, six usual drift entries. **The Tier B interview of Rule 39.45.1.4 was held on 2026-10-17** (sixteen questions in four calls): the Signatures with their Layer L34 origins, the two contradiction pairs, the costly behavior and the Voice Register are the author's answers (`[ASKED]`). The planner's digest of the other Layers is written here as `[DERIVED]` with its evidence and is not yet ruled by the author; where the digest had no evidence the line reads `OPEN-AREA` or `OPEN-AUTHOR`. Nothing is guessed to fill a gap.
 **Signature Spread (Rule 39.3.3.5):** **22 Signatures across 10 Layers** — L01 (1), L08 (2), L10 (3), L11 (3), L24 (1), L25 (2), L26 (4), L27 (1), L28 (2), L29 (3). The guide is twelve; the author ruled the count a guide and kept every pick. Ten Layers meets the guide of six or more; L26 holds four against the guide of about three or fewer from one Layer. *(Information only.)* **Three dimensions carry two Signature codes each** (`L26-WEAKER`: `-05` and `-04`; `L26-IMAGE`: `-03` and `-05`; `L28-AMBIG`: `-07` and `-04`), the author's own pick and the plan's option that he added beside it. Part 39 sets no one-code-per-dimension limit for a Tier B person (the one code per Layer is the Tier D code's rule, Rule 39.3.5.3), so both codes are registered as Signatures, as `L30-ANCHOR` carries three codes in one dimension.
 **Immutable core (Rule 39.35.1.1):** none registered `[DERIVED]` *(derived from: no pick of the interview is designated immutable, and nothing in the plan or the confirmed Chapter Spec calls any behavior of his unchangeable; the guide of two is not met and is not claimed. An immutable is always the author's to designate, so the line is flagged for the author and an agent never sets one.)*
 **Cross-character comparison (author ruling):** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
@@ -183,6 +182,7 @@ On the floor and in the Academy everyone is addressed by name, with no title (th
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 *(Format per line: `B39-Lnn-DIM-nn — value [tag]`. Open dimensions are listed by mnemonic, one line per Layer, so that all 291 are accounted for. `OPEN-AREA` means prose may set the value, one small fact at a time, and log it here; `OPEN-AUTHOR` means only the author sets it.)*
 
@@ -190,7 +190,7 @@ On the floor and in the Academy everyone is addressed by name, with no title (th
 
 - `B39-L01-HANDS-04` — goes to a weapon, tool or instrument without drawing it, purely as a place for the hand to be `[ASKED]` `[SIGNATURE]` *(the author's pick at question 1; the Core Layer L01 defining line. Plan evidence: in the ring he stands easy with his blade resting on his shoulder (Area block 05 anchor 1) and leans on his blade at the centre in the pause (anchor 4). Origin at 11.2 row 1)*
 - **L01 open (11), `OPEN-AREA`:** `STILL`, `POSTURE`, `GAIT`, `GAZE`, `PROX`, `TOUCH`, `OBJ`, `ENTRY`, `EXIT`, `STARTLE`, `BREATH`.
-- **L02 open (8), `OPEN-AREA`:** `LEAD`, `FIRST`, `DEFORM`, `BLIND`, `RANGE`, `PEOPLE`, `THREAT`, `BEAUTY`. *(He is not a viewpoint holder in the plan; he is seen through Varya. The Chapter Spec's Area 05 Signature row names "L02 speech"; the interview read that as L10 speech conduct and Part 29 prosody, and the author's answers at questions 2 and 16 follow that reading, so L02 stays open.)*
+- **L02 open (8), `OPEN-AREA`:** `LEAD`, `FIRST`, `DEFORM`, `BLIND`, `RANGE`, `PEOPLE`, `THREAT`, `BEAUTY`. *(He is not a viewpoint holder in the plan; he is seen through Varya. The Chapter Spec's Area 05 Signature row once named "L02 speech" (the phrase is gone from the spec); the interview read that as L10 speech conduct and Part 29 prosody, and the author's answers at questions 2 and 16 follow that reading, so L02 stays open.)*
 - `B39-L03-JOY-04` — teasing; he only mocks people he is pleased with `[DERIVED]` *(derived from: Chapter Spec 1.1.1.004 Area 05 anchor 2, where he talks all the way through the bout, easy and friendly, to each of the five by name, and the author's picks `B39-L11-TEASE-01` and `B39-L11-RECV-05`; the Core Layer L03 defining line. Flagged for author confirmation; the digest's alternatives were `-07`, talk, where the word count doubles and the subject stops mattering, and `B39-L03-CHANNEL-06`, into the jaw, throat and breath)*
 - **L03 open (8), `OPEN-AREA`:** `CHANNEL`, `ONSET`, `DECAY`, `LATENCY`, `MASK`, `LEAK`, `UNFAKE`, `ANGER`.
 - **L04 open (7), `OPEN-AREA`:** `CHRONIC`, `OLDWOUND`, `WEATHER`, `ILLNESS`, `AGING`, `AUGMENT`, `RECOVER`.
@@ -200,7 +200,7 @@ On the floor and in the Academy everyone is addressed by name, with no title (th
 
 - **L06 open (10), `OPEN-AREA`:** `SPEED`, `INFO`, `RISK`, `HORIZON`, `ERROR`, `ATTN`, `MEM`, `RULE`, `TIME`, `DILEM`.
 - **L07 open (9), `OPEN-AREA`:** `COUNT`, `MODE`, `SELF`, `RUMIN`, `FORM`, `REHEARSE`, `FORBID`, `PACE`, `JUDGE`. *(He is not a viewpoint holder in the plan.)*
-- `B39-L08-LINE-04` — will not strike a person who cannot strike back `[ASKED]` `[SIGNATURE]` *(the author's pick at question 3; the Core Layer L08 defining line. The Chapter Spec says the bout reaches "L08 conduct under strain" and names no code. Plan evidence: in the bout ***Quillon Barrier*** twists one sword out of a grip and the next pupil is already in the front (Area block 05 anchor 4). Origin at 11.2 row 5)*
+- `B39-L08-LINE-04` — will not strike a person who cannot strike back `[ASKED]` `[SIGNATURE]` *(the author's pick at question 3; the Core Layer L08 defining line. The Chapter Spec's Behavioral Plan of Area 05 lists this code. Plan evidence: in the bout ***Quillon Barrier*** twists one sword out of a grip and the next pupil is already in the front (Area block 05 anchor 4). Origin at 11.2 row 5)*
 - `B39-L08-COST-08` — the price he will pay is his reputation: he will accept being thought worse than he is `[ASKED]` `[SIGNATURE]` *(question 3; origin at 11.2 row 6)*
 - **L08 open (6), `OPEN-AREA`:** `REFLEX`, `UNSEEN`, `POWERLESS`, `ADVANT`, `GUILT`, `GAP`.
 - **L09 open (8), `OPEN-AREA`:** `CONCEAL`, `CAPACITY`, `MECH`, `TELL`, `HOLD`, `CAUGHT`, `DISCLOSE`, `OTHERS`.
@@ -321,8 +321,8 @@ On the floor and in the Academy everyone is addressed by name, with no title (th
 **Immutable count (Rule 39.35.1.1):** none of the twenty-two is designated immutable (`B39-L31-IMMUTABLE`, `[DERIVED]` and flagged; 11.1).
 **L34 origin check (Rule 39.38.1.1):** all twenty-two name an origin class, a canon status, a knowledge state and an ending condition, each a single clause. The classes are `-01` (rows 2, 5, 12, 18), `-04` (rows 1, 7), `-05` (row 15), `-07` (rows 4, 16, 22), `-08` (rows 3, 8, 9, 19, 20, 21), `-09` (rows 6, 13, 14, 17) and `-11` (rows 10, 11). The statuses are `-03` (rows 2, 3, 8, 9, 19, 20, 21), `-02` (row 22) and `-05` (the other fourteen); `L34-STATUS-01` is used nowhere. Every `L34-KNOWN` is `-01`. The endings are `-02` (rows 2, 5, 12, 18), `-04` (rows 1, 7), `-06` (row 15), `-08` (rows 3, 4, 8, 9, 10, 11, 16, 19, 20, 21, 22) and `-09` (rows 6, 13, 14, 17); `-08` ends eleven of the twenty-two *(information only)*. No origin names a person or a place, because his home, family and past are `OPEN-AUTHOR`.
 **Renderability check (Rule 39.3.3.3):** each of the twenty-two can be shown in a single beat, by action or by his own words, without narrator explanation (`INTERRUPT-02` is rendered by a broken-off sentence or a narrated cut-off and never by an em dash). The two the interview marked to watch are `B39-L26-IMAGE-05` (shown by his own reference to the victory or by conduct modelled on it) and `B39-L24-LEARN-09` (shown by what he names and what he does not change); `B39-L25-TEMPO-07` and `B39-L25-BUDGET-10` work across a bout and show in a beat as a change of pace or a slowing arm. Compliant.
-**Fires, per the plan (information).** The confirmed Chapter Spec 1.1.1.004 names for him only `B39-L29-WAIT-05` (Areas 03, 04 and 05) and the three age-band anchors, and says his other Signatures are "set at his Tier B registration"; the Gate 2 writes the "Signatures fired" cells. The planner's mapping of the interview, shown to the author with each option, is: **Areas 03 and 04** (at the rail, then the step into the ring): `HANDS-04`, `WAIT-05`, `WATCH-02` and `SILENCE-01` (a few lines at the rail); at the close of Area 04 `IMAGE-03` and `IMAGE-05`. **Area 05** (the long bout): anchor 1 `HANDS-04`; anchor 2 `PRAISE-02`, `RECV-05` (with the age-band anchor of easy banter) and `TEMPO-07`; anchor 3 `TEMPO-07` and pair 1 (`CONTRA-08`); anchor 4 `HANDS-04`, `WAIT-05` (on his blade at the centre in the pause), `FILLER-06` (he says how his arm feels), `LINE-04` (he does not press the pupil left disarmed), `BUDGET-10` and `FATIGUE-02` (the easy talk goes on and slips a little); throughout `INTERRUPT-02`, `WITH-07`, `TEASE-01`, `WEAKER-05`, `WEAKER-04` (strokes land on guards and stop short), `COST-08` (the five read his restraint as condescension and he lets it stand), `IMAGE-03`, `IMAGE-05`, `LEARN-09` and the costly behavior `COST-04`; at the close `AMBIG-07` and `AMBIG-04`. **Area 06:** `IMAGE-05` (his eyes on the nick in his blade as the five are named), `AMBIG-04`, `LEARN-09` (a gift and an order), pair 2 (`CONTRA-04`) and `COST-04`.
-**Registration flags (information, for the author; nothing here holds a draft).** (1) Three dimensions carry two codes each, as the author directed (11, Signature Spread). (2) `B39-L25-TEMPO-07` is recorded with the reading the interview gave before the author picked (an easy, unforced opening that quickens once the rotation holds); Chapter Spec 1.1.1.004 Area 05 anchor 4 has his arm slow from the length of the spend, so the Gate 1 reads the page against both the tempo and the budget. (3) The Chapter Spec's Area 05 Signature row names "L02 speech" and is read as L10 conduct and Part 29 prosody (11.1, L02). (4) The Chapter Spec's Area 05 Behavioral Plan still reads "the codes and wording are set at the registration and none is chosen here" for his Signatures, and its Areas 03, 04 and 06 name for him only `B39-L29-WAIT-05` and the age-band anchors; the codes above are not yet named in the Spec, whose sync is not part of this update.
+**Fires, per the plan (information).** The confirmed Chapter Spec 1.1.1.004 lists his Signatures per Area in the Behavioral Plans of Areas 03 to 06, with the three age-band anchors; the Gate 2 writes the "Signatures fired" cells. The planner's mapping of the interview, shown to the author with each option, is: **Areas 03 and 04** (at the rail, then the step into the ring): `HANDS-04`, `WAIT-05`, `WATCH-02` and `SILENCE-01` (a few lines at the rail); at the close of Area 04 `IMAGE-03` and `IMAGE-05`. **Area 05** (the long bout): anchor 1 `HANDS-04`; anchor 2 `PRAISE-02`, `RECV-05` (with the age-band anchor of easy banter) and `TEMPO-07`; anchor 3 `TEMPO-07` and pair 1 (`CONTRA-08`); anchor 4 `HANDS-04`, `WAIT-05` (on his blade at the centre in the pause), `FILLER-06` (he says how his arm feels), `LINE-04` (he does not press the pupil left disarmed), `BUDGET-10` and `FATIGUE-02` (the easy talk goes on and slips a little); throughout `INTERRUPT-02`, `WITH-07`, `TEASE-01`, `WEAKER-05`, `WEAKER-04` (strokes land on guards and stop short), `COST-08` (the five read his restraint as condescension and he lets it stand), `IMAGE-03`, `IMAGE-05`, `LEARN-09` and the costly behavior `COST-04`; at the close `AMBIG-07` and `AMBIG-04`. **Area 06:** `IMAGE-05` (his eyes on the nick in his blade as the five are named), `AMBIG-04`, `LEARN-09` (a gift and an order), pair 2 (`CONTRA-04`) and `COST-04`.
+**Registration flags (information, for the author; nothing here holds a draft).** (1) Three dimensions carry two codes each, as the author directed (11, Signature Spread). (2) `B39-L25-TEMPO-07` is recorded with the reading the interview gave before the author picked (an easy, unforced opening that quickens once the rotation holds); Chapter Spec 1.1.1.004 Area 05 anchor 4 has his arm slow from the length of the spend, so the Gate 1 reads the page against both the tempo and the budget. (3) The Chapter Spec's Area 05 Signature row once named "L02 speech", read as L10 conduct and Part 29 prosody (11.1, L02); the phrase is gone from the spec. (4) The Chapter Spec's Behavioral Plans of Areas 03 to 06 list the codes above; the Area 05 row that read "the codes and wording are set at the registration and none is chosen here" was replaced by the registered picks.
 **Signature provenance note:** all twenty-two are `[ASKED]`: the author picked each at the Tier B interview of 2026-10-17, and a pick designates the Signature. `B39-L29-WAIT-05` was first registered as `[DERIVED]` from the Chapter Spec and is now the author's pick. Rows 13, 15 and 18 (`WEAKER-04`, `IMAGE-05`, `AMBIG-04`) are the planner's recommended options, which the author added beside his own picks in rows 12, 14 and 17. The `L34-CLASS` and `L34-END` values are the interview's, offered inside each option; `L34-STATUS-03` and `-02` stand where an option cites them, and `L34-STATUS-05` and `L34-KNOWN-01` are the interview's stated defaults, `[DERIVED]` and flagged for author confirmation.
 **Cross-character note (author ruling):** no collision axes, uniqueness tests, or swap tests are recorded for this registration.
 
@@ -369,7 +369,8 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Max → parents / guardians (usual entry).** None established. Entry registered RESERVED, not invented.
 **Max → child or ward (usual entry).** None established. Entry registered RESERVED, not invented.
@@ -415,7 +416,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 **Reputation gap (`L33-REP-04`):** the reputation is for the wrong thing entirely: the floor honours the gift and not the work `[DERIVED]` *(flagged for author confirmation; see 11.1)*
 **Last revised:** 2026-10-17 (the Tier B interview).
 
-*[L — 11.1 non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -423,14 +424,15 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** none registered (`OPEN-AUTHOR`). *(Added 2026-10-17: the Tier B interview records `B39-L31-IMMUTABLE` as none registered, `[DERIVED]` and flagged for the author, Section 11.1; no Signature is designated immutable.)*
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-10-17 |
 
-*Tier B interview, 2026-10-17 (before any Area is written): the registration is extended, not drifted. No dimension moved, so the Drift Count above stays 0 and no row is added to the log table above; row 0 stays the baseline. The six Conditional Drift Map rows are at Section 11.6. No Deferred row is created, because nothing was deferred.*
+*Tier B interview, 2026-10-17 (before any Area is written): the registration is extended, not drifted. No dimension moved, so the Drift Count above stays 0 and no row is added to the log table above. The six Conditional Drift Map rows are at Section 11.6. No Deferred row is created, because nothing was deferred.*
 
 **Deferred Check #21 questions (Part 39 Area 44.4):**
 
@@ -443,7 +445,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. The Deferred Check #21 table is created by the first deferral.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -484,5 +486,5 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 ---
 
 **Changelog:** Created 2026-10-17: pre-draft registration for Chapter Spec 1.1.1.004 at the author's direction (Tier B file; Part 39 partial plan-baseline registration: one core line (L29), the age band and the three age-band anchors, all `[DERIVED]` from the plan; the Voice Register, the prosodic determinants, the Signatures, the contradiction pairs, the costly behavior and the other core lines left `OPEN-AREA` or `OPEN-AUTHOR`).
-**Changelog:** Updated 2026-10-17 (Tier B interview of Rule 39.45.1.4, author-directed, before the draft of Chapter Spec 1.1.1.004): the twenty-two Signatures with their Layer L34 origins, the two contradiction pairs, the costly behavior and the Voice Register for the practice floor (PSM-1, PSM-7) written from the author's answers (`[ASKED]`); `B39-L29-WAIT-05` moved from `[DERIVED]` to the author's pick; the planner's digest values written as `[DERIVED]` and flagged (`B39-L03-JOY-04`, `B39-L19-CONFORM-02`, `B39-L19-SEAM-08`, `B39-L25-GUARD-02`, `B39-L25-ESCAL-05`, `B39-L31-IMMUTABLE` none, `B39-L33-FIRST-07`, `B39-L33-MISREAD-99`, `B39-L33-REP-04`, `B39-L36-SUBOPT-08`, the L34 status and knowledge defaults, two context rows and the six drift entries); the Owed Beats record opened for the costly behavior; the notes in the header, Sections 1, 9, 10, 11 and 12 written. Nothing else changed; Sections 2 to 8, 13 and 14 are as registered.
-**Changelog:** Updated 2026-10-20 (author-directed ledger step after the confirm of Chapter Spec 1.1.1.007 and before Chapter 1.1.1.007 is drafted; author ruling 2026-10-20): Evolution Entry 1 (Section 14, ADD) extends the Voice Register scope of Section 1 to his talk as an older-pupil helper in the cultivation classroom of Hall 5, with a pointer at the heading and at the Scope bullet of Section 1, an italic note in Section 12 (Drift Count unchanged, no log row, nothing superseded) and a Section 10 row. The base profile is not overwritten, and nothing else changed.
+**Changelog:** Updated 2026-10-17 (Tier B interview of Rule 39.45.1.4, author-directed, before the draft of Chapter Spec 1.1.1.004): the twenty-two Signatures with their Layer L34 origins, the two contradiction pairs, the costly behavior and the Voice Register for the practice floor (PSM-1, PSM-7) written from the author's answers (`[ASKED]`); `B39-L29-WAIT-05` moved from `[DERIVED]` to the author's pick; the planner's digest values written as `[DERIVED]` and flagged (`B39-L03-JOY-04`, `B39-L19-CONFORM-02`, `B39-L19-SEAM-08`, `B39-L25-GUARD-02`, `B39-L25-ESCAL-05`, `B39-L31-IMMUTABLE` none, `B39-L33-FIRST-07`, `B39-L33-MISREAD-99`, `B39-L33-REP-04`, `B39-L36-SUBOPT-08`, the L34 status and knowledge defaults, two context rows and the six drift entries); the Owed Beats record opened for the costly behavior; the notes in the header, Sections 1, 9, 11 and 12 written. Nothing else changed; Sections 2 to 8, 13 and 14 are as registered.
+**Changelog:** Updated 2026-10-20 (author-directed ledger step after the confirm of Chapter Spec 1.1.1.007 and before Chapter 1.1.1.007 is drafted; author ruling 2026-10-20): Evolution Entry 1 (Section 14, ADD) extends the Voice Register scope of Section 1 to his talk as an older-pupil helper in the cultivation classroom of Hall 5, with a pointer at the heading and at the Scope bullet of Section 1 and an italic note in Section 12 (Drift Count unchanged, no log row, nothing superseded). The base profile is not overwritten, and nothing else changed.

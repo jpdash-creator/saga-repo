@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Cultivation-Dominant Kingdom type (high cultivation focus, technology secondary; cultivation-dominant dual-track; CA and TA values are owned by aeries.md and aalia.md)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -19,16 +19,17 @@
 **Sacred Ground Status:** Not yet established — to be defined in prose
 **Containing Continent:** Nine Suns Continent (cross-ref: nine-suns-continent.md)
 **Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** Cultivation-dominant, technology secondary; see Part 13 Kingdom Class above (Cultivation-Dominant Kingdom type)
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** nine-suns-continent.md (the kingdom lies on the Nine Suns Continent; Containing Continent above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:**
 The Gale Kingdom is a sovereign kingdom on the Nine Suns Continent of Saha, immediately neighboring the Azure Sky Kingdom. It is ruled by King Aeries (Dragon-Human; realm: aeries.md) and Queen Aalia (Dragon-Human; realm: aalia.md). Aeries's friendship with Varys creates a strong diplomatic and personal alliance between Gale Kingdom and Azure Sky Kingdom.
 
 **Neighboring Entities:**
-- Azure Sky Kingdom — immediate neighbor; allied; ruled by King Varys and Queen Valia (cross-ref: azure-sky-kingdom.md)
+- Azure Sky Kingdom — immediate neighbor; allied; ruled by King Varys and Queen Valia (cross-ref: ledger-worlds-location/azure-sky-kingdom.md)
 - Additional neighboring kingdoms — not yet named
 
 **Cultural Association (Part 25):** Cultivation-dominant culture with technology integration; Dragon-Human royal lineage gives the kingdom a distinct species/cultural identity; specific traditions not yet established in prose
@@ -48,6 +49,7 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** As recorded in `ledger-worlds-kingdom-state/gale-kingdom.md` Section 2 (single owner); cultivation-dominant kingdom, the royal pair's high cultivation affinity (CA values are owned by aeries.md and aalia.md) drives the kingdom's CS% above the continental average
 **Technology Synergy % (TS%) (Part 31 Area 21):** As recorded in `ledger-worlds-kingdom-state/gale-kingdom.md` Section 2 (single owner); secondary technology presence, present and integrated but not the primary paradigm (TA values are owned by aeries.md and aalia.md)
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as kingdom civilizational character changes]*
 
@@ -180,5 +182,9 @@ Gale's architectural grammar: low wind-streamlined construction on the plateau; 
 - **The Silent Tower** — a named but unexplored structure on the Long Coast, commonly said to have "no wind inside it." Canonical hook for future prose.
 
 ---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered
 
 

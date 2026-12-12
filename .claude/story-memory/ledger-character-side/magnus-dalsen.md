@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 22 (Area 5.4 — Military Internal Hierarchy Archetype, Command Chain), 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 16 — Relational Address and Respect Law), 31, 37 (Area 2.1 — thirteen-section character template; Thresholds C-1 and C-2), 39, 42 (Manual and Weapon Style Law), 43 (Character Evolution Law), 44 (Battle Plausibility Law)
 **Ledger Type:** Side Character — Tier B (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.2 — **P39 PARTIAL (plan-baseline registration; Tier B interview held 2026-10-22)**; Evolution Entry 1 (2026-10-31)
 
 > **PRE-DRAFT REGISTRATION, 2026-10-22 (Part 39 Rules 39.4.3.1 and 39.41.5.1, Route 1).** This file was made before any prose shows him, at the author-directed ledger step that follows the confirm of Chapter Spec 1.1.1.009, *The Pass Holds* (Ref: 1.1.1.009), so that he can be drafted into Area block 08, where he speaks (Chapter Spec section 5.0c, R2; Open notes O4 and O8). **"Plan baseline" in this file means a value the author ruled in that Chapter Spec's build on 2026-10-22, or a code that the confirmed Chapter Spec names.** A spec is a planning input and not canon (Part 38 Rule 1.3.2): it settles what this registration holds and records no event. **Nothing here says that any scene has happened.** He is the first holder of the post of Windward Host Marshal (`ledger-people-society-faction/gale-kingdom-military.md` Section 3), so he has no predecessor; how and before whom he received the kingdom's top standing orders is `OPEN-AUTHOR` (military §6.8 point 9 (c); open item 20), and no origin, backstory or scene in this file invents it.
@@ -55,7 +55,7 @@
 
 > **Classification note.** The realm and Level, the Soul Sensitivity and the affinity are set. **Nothing further is inferred from them:** no Depth, Coherence, Technology, CA/TA or CS%/TS% figure is estimated anywhere in this file, and no realm vocabulary beyond the realm's own name is licensed by this field. On the page his level is shown by Stavik's sense, by the way a lower man stands before him and by the wind turning round him, and never by a gap computation (Part 29 Rule 29.12.1.3; Part 44 Rule 44.5.3).
 
-*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty, or CS%/TS%-triggering event]*
+*[L — Updated at every breakthrough, classification change, change of affinity or sovereignty (for the Relative Power line), or CS%/TS%-triggering event]*
 
 ---
 
@@ -94,7 +94,7 @@
 | Event | Type | Impact | Result |
 |---|---|---|---|
 
-*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2); no second document is kept.]*
+*[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
 ---
 
@@ -117,7 +117,7 @@
 **Resolved Consequence Events:** none
 **Pending Consequence Cascades (Part 27 Delayed Consequence Rule):** none established. *(The Chapter Spec's planned Part 27 consequence for the Host, the nine Gale dead entering the Host's roll and the families being told, belongs to the Host and to the Chapter's Gate 2, where the author rules its grade; it lands on no registered value of his.)*
 
-*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
+*[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening. A cascade moves to Resolved Consequence Events, with the Area ref, when it lands. The earliest and latest points are information: a cascade past its latest Section is shown to the author as a question and never blocks an Area, and the Chapter Spec decides when a consequence lands. Standing conditions (an injury, a scar, a limit, a debt) are the Section 13 Current Condition block and are not entered here as well.]*
 
 ---
 
@@ -166,7 +166,7 @@
 
 *[B — Address standards are Base Information; registered; governed by Part 29 Area 16 and by the Relational Address System block at `gale-kingdom-state.md`. Becomes immutable at first use in an Area per the Part 28 Establishment Threshold. Every slot marked OPEN-AREA is flagged, not filled.]*
 
-*[L — Updated at every significant relationship change or faction event]*
+*[L — Updated at every significant relationship change or faction event. Each relationship line carries a Trust Capital word (Part 27 Area 4.1).]*
 
 ---
 
@@ -178,7 +178,7 @@
 **CPM Holdings (Part 11):** OPEN-AREA
 **Debts and Obligations (money):** none yet established
 
-*[L — Updated when resources are gained, lost, or significantly altered]*
+*[L — Updated when resources are gained, lost, or significantly altered, or when a debt, wage or promised payment is first written, paid, defaulted or forgiven]*
 
 ---
 
@@ -207,7 +207,7 @@
 
 **Part 39 Registration Status:** **Partial — plan-baseline registration extended by the Tier B interview of 2026-10-22 (Rules 39.41.5.1, 39.4.3.1 and 39.45.1.4).** **291 of 291 dimensions accounted for: 21 `[ASKED]`, 8 `[DERIVED]`, 8 `[N-A]`, 254 `OPEN-AREA`, 0 `OPEN-AUTHOR`.** **Twelve Signatures, two contradiction pairs, the costly behavior and the six usual drift entries are registered.** Every item that blocks drafting a speaking, non-viewpoint Tier B person is set (Part 39 Rule 39.4.3.1): the mandatory-core six each carry a defining line (L01 `B39-L01-POSTURE-09`, L03 `B39-L03-LATENCY-03`, L08 `B39-L08-REFLEX-99`, L10 `B39-L10-SILENCE-10`, L29 `B39-L29-WAIT-04` and L34, an origin for every Signature at 11.2), and so do the Layers the page of Area block 08 uses: the Voice Register and the address block (Section 1 and Section 7), L19 (the Gale code and the Aerie code, 11.5), L15, L13, L12, L20, L26 and L33-FIRST. L02 and L07 are viewpoint-only (`OPEN-AREA`, "non-viewpoint; set on promotion to a viewpoint") and L25 is `OPEN-AREA` except the kill state. *The counts are guides and never hold a draft; the registration stays partial because 254 dimensions read `OPEN-AREA` (prose sets them one small fact at a time), and what it sets is what Area block 08 needs of him and what the author gave in the interview.*
 **Registration Date:** 2026-10-22
-**Tier Requirement (Part 39 Area 4.1):** Side Character Tier B — all 36 Layers, 12 Signatures, 2 contradiction pairs, 1 costly behavior, six usual drift entries. **The Tier B interview of Rule 39.45.1.4 was held on 2026-10-22** (twelve questions): the Signatures with their Layer L34 origins, the immutable core, the two contradiction pairs, the costly behavior, the kill state and the Voice Register are the author's answers (`[ASKED]`). The planner's derived defaults for the other Layers are written `[DERIVED]` with their evidence and flagged; where the packet had no evidence the line reads `OPEN-AREA` or `OPEN-AUTHOR`. Nothing is guessed to fill a gap.
+**Tier Guide (Part 39 Area 4):** Side Character Tier B — all 36 Layers, 12 Signatures, 2 contradiction pairs, 1 costly behavior, six usual drift entries. **The Tier B interview of Rule 39.45.1.4 was held on 2026-10-22** (twelve questions): the Signatures with their Layer L34 origins, the immutable core, the two contradiction pairs, the costly behavior, the kill state and the Voice Register are the author's answers (`[ASKED]`). The planner's derived defaults for the other Layers are written `[DERIVED]` with their evidence and flagged; where the packet had no evidence the line reads `OPEN-AREA` or `OPEN-AUTHOR`. Nothing is guessed to fill a gap.
 **Signature Spread (Rule 39.3.3.5):** **12 Signatures across 10 Layers** — L01 (1), L10 (1), L12 (1), L13 (1), L15 (2), L19 (1), L20 (1), L26 (2), L29 (1), L33 (1). Ten Layers meets the guide of six or more, and no Layer holds more than two. *(Information only.)*
 **Immutable core (Rule 39.35.1.1):** `B39-L15-ORDER-99` and `B39-L15-RECV-01` `[ASKED]` *(packet Q8, option (a); registered at L31 as `B39-L31-IMMUTABLE-99`, because no catalog option of L31-IMMUTABLE names a Layer L15 behavior)*.
 **Cross-character comparison (author ruling):** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
@@ -217,6 +217,7 @@
 ---
 
 ### 11.1 — Layer Register
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
 *(Format per line: `B39-Lnn-DIM-nn — value [tag]`. Open dimensions are listed by mnemonic, one line per Layer, so that all 291 are accounted for. `OPEN-AREA` means prose may set the value, one small fact at a time, and log it here; `OPEN-AUTHOR` means only the author sets it. "Packet" is the Tier B interview packet of 2026-10-22; its question numbers are cited.)*
 
@@ -334,8 +335,8 @@
 **Immutable count (Rule 39.35.1.1):** two, rows 1 and 5 (`B39-L31-IMMUTABLE-99`, 11.1). **Coherence note (Rule 39.42.5.3; information, for the author):** row 1 is immutable and carries `L34-END-04`, leaving the trade, which names a condition that would end it; an immutable does not move for any trigger, and the catalog's matching ending is `L34-END-01`, nothing, the behavior is immutable. The author's `END-04` is recorded as given and is not changed here. Row 5 carries no `L34-END`.
 **L34 origin check (Rule 39.38.1.1):** all twelve name an origin class, each a single clause (Rule 39.38.1.4). The classes are `-04` (rows 1, 6, 7, 11), `-01` (rows 2, 4), `-08` (rows 3, 5, 8) and `-11` (rows 9, 10, 12). The statuses given are `-03` (rows 1, 3, 5, 8) and `-02` (rows 2, 4; Author ruling, 2026-12-11); six cells read `OPEN-AREA`. The knowledge states given are `-01` (rows 1, 3, 8) and `-05` (rows 2, 4); seven cells read `OPEN-AREA`. The endings given are `-04` (row 1) and `-02` (rows 2, 4); nine cells read `OPEN-AREA`. Where an origin is an institution's, the ending is checked against the drift map (11.6): no mapped row changes a Permanent value, so Rule 39.42.5.3 raises nothing. No origin names a person or a place, because his home, family, teacher and predecessor are `OPEN-AUTHOR`.
 **Renderability check (Rule 39.3.3.3):** each of the twelve can be shown in a single beat, by action or by his own words, without narrator explanation: a stillness while a report runs, a held position, a pause left alone, a body squared to a speaker, an ask in place of an order, a record opened with, a thing already done, a form kept while the urgency waits, a lower man standing in front of him, a step kept careful, a cost of keeping every line, and a room that adjusts. Compliant.
-**Fires, per the plan (information).** The confirmed Chapter Spec 1.1.1.009, Area block 08, names for him only that his Signatures are "to be fixed by his Route 1 registration (R2)"; the beats it gives are the questions about the Host and the red, the remark about the wire and the deference to the storm-keeper's voice (anchors 3, 5 and 7), first on the page. The packet's mapping, shown to the author with each option, is: group 1 at anchors 1, 2, 4 and 8 (the formal held position at the king's right hand; the count heard whole; the rest of the report; the pause he does not speak into) and group 2 at anchors 3, 5 and 7 (the forms at the open edge; the record of Stirrup Ford; the ask in place of an order). Group 3 is tied to no anchor; the wind turning round him is planned at anchor 1 (Chapter Spec 5.0a). The Gate 2 writes the "Signatures fired" cells.
-**Registration flags (information, for the author; nothing here holds a draft).** (1) **Recorder's picks where the packet gave words and no code:** `B39-L03-LATENCY-03`, `B39-L08-REFLEX-99`, `B39-L11-MECH-10`, `B39-L24-AFFIN-08` and `B39-L31-IMMUTABLE-99` (11.1 gives each pick, its evidence and its alternatives). (2) **Catalog text against the author's gloss:** `B39-L10-SILENCE-10` reads in the catalog as a courtesy that lets another reach a conclusion unaided, and the author's gloss is "does not speak into another's pause"; `-10` is the nearest of the ten options and is registered with both. (3) The coherence note on row 1 above. (4) **Origin cells the packet did not give** read `OPEN-AREA` and no interview default is claimed. (5) `B39-L33-MISREAD` is owed by Rule 39.37.1.2 and is not invented. (6) The Core, Operational and Surface beliefs, the packet's "author's words", were not in the relay (Section 4). (7) The Chapter Spec's Signature table for Area block 08 still reads "to be fixed by his Route 1 registration"; its sync is the spec lane's. (8) The Manual Ledger rows and the `Members currently bound` lines of the Gale ruling-state code are not written by this file (Sections 3 and 11.5).
+**Fires, per the plan (information).** The confirmed Chapter Spec 1.1.1.009, Area block 08, names eight of his codes, each marked "filled from his registration"; the beats it gives are the questions about the Host and the red, the remark about the wire and the deference to the storm-keeper's voice (anchors 3, 5 and 7), first on the page. The packet's mapping, shown to the author with each option, is: group 1 at anchors 1, 2, 4 and 8 (the formal held position at the king's right hand; the count heard whole; the rest of the report; the pause he does not speak into) and group 2 at anchors 3, 5 and 7 (the forms at the open edge; the record of Stirrup Ford; the ask in place of an order). Group 3 is tied to no anchor; the wind turning round him is planned at anchor 1 (Chapter Spec 5.0a). The Gate 2 writes the "Signatures fired" cells.
+**Registration flags (information, for the author; nothing here holds a draft).** (1) **Recorder's picks where the packet gave words and no code:** `B39-L03-LATENCY-03`, `B39-L08-REFLEX-99`, `B39-L11-MECH-10`, `B39-L24-AFFIN-08` and `B39-L31-IMMUTABLE-99` (11.1 gives each pick, its evidence and its alternatives). (2) **Catalog text against the author's gloss:** `B39-L10-SILENCE-10` reads in the catalog as a courtesy that lets another reach a conclusion unaided, and the author's gloss is "does not speak into another's pause"; `-10` is the nearest of the ten options and is registered with both. (3) The coherence note on row 1 above. (4) **Origin cells the packet did not give** read `OPEN-AREA` and no interview default is claimed. (5) `B39-L33-MISREAD` is owed by Rule 39.37.1.2 and is not invented. (6) The Core, Operational and Surface beliefs, the packet's "author's words", were not in the relay (Section 4). (7) The Chapter Spec's Signature table for Area block 08 carries eight of his codes, each marked "filled from his registration". (8) The Manual Ledger rows and the `Members currently bound` lines of the Gale ruling-state code are not written by this file (Sections 3 and 11.5).
 **Signature provenance note:** all twelve are `[ASKED]`: the author picked each at the Tier B interview of 2026-10-22, and a pick designates the Signature. The `L34-CLASS` values are the packet's; `L34-STATUS`, `L34-KNOWN` and `L34-END` stand where the packet gave them. *Author ruling, 2026-12-11 (given in chat):* the `L34-STATUS` of rows 2 and 4 (`B39-L29-WAIT-04`, `B39-L01-POSTURE-09`), first given as the status established in an Area, is `B39-L34-STATUS-02`, established in the ledger and not yet shown in prose (the catalog's `-02`, Part 39 Area 38.2: "Established in the ledger and not yet in an Area"); the drill those two rows rest on is recorded in `ledger-worlds-location/highgale.md` §5.3 and §5.4, and no prose shows it. The `L34-KNOWN-05` and `L34-END-02` values of those rows are a state of knowledge and an ending condition and not page events, so they stand as given.
 **Cross-character note (author ruling):** no collision axes, uniqueness tests, or swap tests are recorded for this registration.
 
@@ -384,7 +385,8 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.17.1.1 and 39.22.1.1) attac
 
 ---
 
-### 11.4a — Relational Behavior Matrix (Layer L14)
+### 11.4a — Relational Behavior Matrix (Layer L14) (B/L)
+*[One entry per named relationship, in the form `[Character] → [Person] ([relationship])`, carrying the six Layer L14 dimensions (Part 39 Area 18). An entry states only where this character's conduct departs from their baseline in that person's presence; no departure is recorded as `no delta`. Usual entries per Part 39 Rule 39.18.1.2.]*
 
 **Dalsen → parents / guardians (usual entry).** None established. Entry registered RESERVED, not invented.
 **Dalsen → child or ward (usual entry).** None established. Entry registered RESERVED, not invented.
@@ -431,7 +433,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.17.1.1 and 39.22.1.1) attac
 **Reputation gap (`L33-REP`):** `OPEN-AREA`
 **Last revised:** 2026-10-22 (the Tier B interview).
 
-*[L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. 11.2, 11.3 and 11.6 are Baseline.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
 
 ---
 
@@ -439,14 +441,15 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.17.1.1 and 39.22.1.1) attac
 
 *[Governed by Part 39 Area 41.2. Append-only: entries are never edited or deleted; a correction is a new entry that supersedes and says so.]*
 
+*[A Part 29 voice change is logged here too (Part 29 Rule 29.4.1.2): Dimension = Voice Register element n, Trigger Event = the governed event that caused the change (for example a First Awakening or a new Base Register band). The Section 1 Voice Register is edited only from such a logged entry.]*
+
 **Drift Count (Part 39 Rule 39.35.1.3):** 0 dimensions moved this Section (information only).
 **Immutable Core (Layer L31-IMMUTABLE):** `B39-L15-ORDER-99` and `B39-L15-RECV-01` (`B39-L31-IMMUTABLE-99`) — unmoved since registration.
 
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0 | — | *Registration baseline established; no drift executed.* | — | — | — | — | — | — | Registration | 2026-10-22 |
 
-*Tier B interview, 2026-10-22 (before any Area is written): the registration is made, not drifted. No dimension moved, so the Drift Count above stays 0 and no row is added to the log table above; row 0 stays the baseline. The six Conditional Drift Map rows are at Section 11.6. No Deferred row is created, because nothing was deferred. **Check #21 is expected at his first Area (Chapter 1.1.1.009, Area block 08, his first speech)** as the flag-triggered class on the `[DERIVED]` lines of Section 11.1 and on the context rows and drift rows; for a Tier B person the Gate 1 continuity-checker decides and records its reasons (Part 43), except that any change to an immutable goes to the author.*
+*Tier B interview, 2026-10-22 (before any Area is written): the registration is made, not drifted. No dimension moved, so the Drift Count above stays 0 and no row is added to the log table above. The six Conditional Drift Map rows are at Section 11.6. No Deferred row is created, because nothing was deferred. **Check #21 is expected at his first Area (Chapter 1.1.1.009, Area block 08, his first speech)** as the flag-triggered class on the `[DERIVED]` lines of Section 11.1 and on the context rows and drift rows; for a Tier B person the Gate 1 continuity-checker decides and records its reasons (Part 43), except that any change to an immutable goes to the author.*
 
 *Evolution Entry 1, 2026-10-31 (author ruling 2026-10-31; Chapter Spec 1.1.2.001, section 5.0b R1; Part 29 Rule 29.4.1.2 and Part 43; Ref: 1.1.2.001; no Chapter written). The Voice Register scope of Section 1, the Host's day, is widened by an Evolution Entry in Section 14, additive: the base Scope stays as written, and the two prosodic determinants (PSM-1 and PSM-5), the twelve Signatures and the immutables `B39-L15-ORDER-99` and `B39-L15-RECV-01` stand. It is a ruled evolution and not drift (Part 43 Rule 43.6.2.1): no dimension moved, so the Drift Count above stays 0, no row is added to the log table, nothing is superseded and no Deferred row is created.*
 
@@ -456,7 +459,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.17.1.1 and 39.22.1.1) attac
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. The Deferred Check #21 table is created by the first deferral.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -498,6 +501,6 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.17.1.1 and 39.22.1.1) attac
 
 **Changelog (author answer given in chat, 2026-12-11):** Updated 2026-12-11 at the author's answer: the `B39-L34-STATUS` of Signature rows 2 and 4 (`B39-L29-WAIT-04`, `B39-L01-POSTURE-09`) moves from the status established in an Area to `B39-L34-STATUS-02`, established in the ledger and not yet shown in prose. Touched: the `B39-L34-STATUS` line of 11.1, the origin cells of rows 2 and 4 of 11.2, the L34 origin check and the Signature provenance note of 11.2. The coverage tally and the Layer sums are unchanged (they count by dimension and not by value); no `[ASKED]` tag moved; no Section 12 row or Section 14 entry was added, because no behavior moved; the version is unchanged. Nothing else changed.
 
-**Changelog (author-directed pre-draft ledger step of 2026-10-31):** Updated 2026-10-31 for Chapter Spec 1.1.2.001 (Ref: 1.1.2.001; author ruling 2026-10-31; no Chapter written): Evolution Entry 1 (Section 14, ADD) widens the Voice Register scope of Section 1 to his talk on the road, at the muster, in ceremony and at table, and his lines at the Gate's muster stone, at the Accord Hall's door, at the halt's table, in the practice yard at the joint practice of Chapter 1.1.2.002 and in the council of Chapter 1.1.2.005, with a pointer at the heading and at the Scope bullet of Section 1, an italic note in Section 12 (Drift Count unchanged, no log row, nothing superseded) and a Section 10 row; the header date moved. The base profile is not overwritten: the two prosodic determinants, the twelve Signatures and the two immutables are as registered, and nothing else changed.
+**Changelog (author-directed pre-draft ledger step of 2026-10-31):** Updated 2026-10-31 for Chapter Spec 1.1.2.001 (Ref: 1.1.2.001; author ruling 2026-10-31; no Chapter written): Evolution Entry 1 (Section 14, ADD) widens the Voice Register scope of Section 1 to his talk on the road, at the muster, in ceremony and at table, and his lines at the Gate's muster stone, at the Accord Hall's door, at the halt's table, in the practice yard at the joint practice of Chapter 1.1.2.002 and in the council of Chapter 1.1.2.005, with a pointer at the heading and at the Scope bullet of Section 1 and an italic note in Section 12 (Drift Count unchanged, no log row, nothing superseded); the header date moved. The base profile is not overwritten: the two prosodic determinants, the twelve Signatures and the two immutables are as registered, and nothing else changed.
 
 **Changelog:** Created 2026-10-22: pre-draft registration for Chapter Spec 1.1.1.009 at the author's direction, with the Tier B interview of Rule 39.45.1.4 held the same day (Tier B file; Part 39 partial plan-baseline registration): the age, the realm and Level, the Soul Sensitivity, the affinity, the ideology bundle, the twelve Signatures with their Layer L34 origins, the immutable core, the two contradiction pairs, the costly behavior, the kill state and the Voice Register (the Host's day, PSM-1 and PSM-5, the address facts) written from the author's answers (`[ASKED]`); the packet's derived defaults written `[DERIVED]` and flagged (`B39-L03-LATENCY-03`, `B39-L08-REFLEX-99`, `B39-L11-MECH-10`, `B39-L19-CONFORM-01`, `B39-L21-ASSEMBLY-07`, `B39-L24-AFFIN-08`, `B39-L32-TYPE-01`, `B39-L36-OFFREG-01`, PIS-1 with no wound, Gender, Species, the context rows and the drift rows); the Owed Beats record opened for the costly behavior, the humorlessness registration and the perfect-conformance seam; every other dimension left `OPEN-AREA`. Nothing else changed; the Manual Ledger rows (`char_id` `MGD`) and the side index row are written by their own lanes, and the Gale ledger lines (`gale-kingdom-military.md` Section 3 and its pointers, `gale-kingdom-state.md` §7.8) were written in the same step.

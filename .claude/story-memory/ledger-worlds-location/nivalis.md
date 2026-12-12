@@ -4,7 +4,7 @@
 **Location Tier (Part 13):** World — Tier 7
 **Part 13 Classification:** W-4 Affinity World (Ice/Cold dominant) — Elemental World (Part 13 Area 15.1)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -16,8 +16,14 @@
 **Location Tier (Part 13):** Tier 7 — World
 **Cosmological Area (Part 13):** Area 15 — World Classification System
 **Part 13 World Class:** W-4 Affinity World — Nivalis is defined entirely by an extreme cold/ice affinity that renders the planetary environment lethally hostile to any cultivator below Core Formation realm. The planet's ambient energy is cold-dominant in both character and physical expression. It is not merely cold in climate — the ambient energy of the planet itself is lethally hostile to sub-Core cultivators at the biological level.
+**Part 13 Class Code:** W-4
+**Part 13 Character:** OPEN-AREA
 **Sacred Ground Status:** Not yet established — to be defined in prose
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** sol-star-system.md (Nivalis is a planet of the Sol Star System)
+**Containing World:** Not applicable: Nivalis is itself a World-tier body (Tier 7)
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Physical Description:**
 Nivalis is a frigid ice planet. Its surface, atmosphere, and ambient energy environment are all ice/cold dominant. The planetary conditions are so extreme that only Core Formation realm cultivators and above possess the physical fortitude, energy output, and Core stability required to survive entry and prolonged exposure. Lower-realm cultivators — regardless of protection technology or equipment — cannot survive on Nivalis's surface. The mechanisms of this lethality (ambient energy suppression of sub-Core cultivators, extreme physical temperature, dimensional cold, or a combination) are not yet fully established in prose.
 
@@ -50,6 +56,8 @@ The Firmament Lock suppression field applies across Nivalis as part of the Sol S
 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet established — 0% by default (no known cultivator population); to be updated if prose establishes inhabitants
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet established — 0% by default (no known technology infrastructure); to be updated if prose establishes inhabitants
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated when/if Nivalis is established as inhabited or explored in prose]*
 
@@ -78,3 +86,9 @@ The Firmament Lock suppression field applies across Nivalis as part of the Sol S
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
 **Stub:** Nivalis: the frigid ice planet of the Sol Star System, uninhabited. Every other Part 28 Area 17.2 axis reads OPEN-AREA until a scene needs it.
+
+---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered

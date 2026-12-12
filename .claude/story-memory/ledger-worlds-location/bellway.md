@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — Principal Thoroughfare (Azorion, Azure Sky Kingdom)
 **Part 13 Classification:** Named capital street/plaza approach; minor significance (Part 28 Area 20.4 MINOR entity — AI-named, autonomous)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.3
 
 ---
@@ -23,22 +23,33 @@
 - **No character entry created for the woman.** She is street texture belonging to this location record, not a side character. Do not promote her to `ledger-character-side` on the strength of this row.
 
 **Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** OPEN-AREA
+**Sacred Ground Status (Part 13 Area 9):** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
+**Immediate Parent (file name):** azorion.md (the Bellway is Azorion's principal thoroughfare; Location Tier line above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 
 ---
 
 ## Section 2 — Spatial Data (B/L)
 
 **Distance from Key Reference Points (Part 14 CMS):** Runs from the Hammer-and-Hilt Gate to the plaza beneath the Royal Palace of Twin Courts, within Azorion; the Accord Hall lies off it just inside the Gate. No length and no walking time is set for it.
+**Travel Time from Key Points (Part 15):** OPEN-AREA
+**Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA
+**Dominant Affinity Presence (Part 4):** OPEN-AREA
+**Cultivation Synergy % (CS%) (Part 31 Area 21):** OPEN-AREA
+**Technology Synergy % (TS%) (Part 31 Area 21):** OPEN-AREA
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 ---
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Azure Sky Kingdom — public thoroughfare, Azorion
+**Contested Status:** OPEN-AREA
 **Known Characters Present:** None resident. The people on it are street texture and unnamed: forge crews, apprentice cohorts, guild carts, water sellers, and the woman on a step with a child (Section 1: no character entry is made for her).
 
 ---

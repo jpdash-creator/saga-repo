@@ -5,7 +5,7 @@
 **Template:** Part 37 Area 3.4 — Schema Template: Information Ledger
 **Last Updated:** 2026-12-11
 **Index Version:** 10.0
-**Total Entries:** 0
+**Total Entries:** 1
 
 > **Purpose:** This folder tracks the canonical information state of the novel — what each named character knows, what intelligence assets are active, what information is classified and at what tier, and what secrecy doctrines are in force for active factions. This is the authoritative record that prevents information continuity errors (a character "knowing" something they were never told, or "forgetting" something they canonically learned).
 
@@ -39,6 +39,7 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Kind (B) |
 |---|---|---|---|---|---|---|
+| World and Star System Names | OPEN-AUTHOR | Not yet established | world-and-star-system-names.md | Active: a secret in force. The world is Saha and its star system the Sol Star System; no hero, character or reader knows either name, and neither is stated in narration or dialogue until the author rules the reveal (author, 2026-12-12). | 2026-12-12 | Intelligence Asset |
 
 ---
 
@@ -70,5 +71,6 @@
 
 | File | Entity/Asset Name | Type | Lore Status | Last Lore Update |
 |---|---|---|---|---|
+| world-and-star-system-names.md | World and Star System Names | Intelligence Asset | STUB (Part 28 Area 17.3 Proportionality Exception); the seven axes sit in Sections 2 and 3 of the file, each OPEN-AUTHOR except where the ruling of 2026-12-12 sets it | 2026-12-12 |
 
-*No entries yet. Schema applies to all future information files from creation.*
+*One entry so far. Schema applies to all future information files from creation.*

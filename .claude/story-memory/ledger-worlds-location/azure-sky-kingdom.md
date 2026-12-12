@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Balanced Kingdom type (dual-track: high-level cultivation + high-level technology integration, ruled by Varys)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0
 
 ---
@@ -19,16 +19,17 @@
 **Sacred Ground Status:** Not yet established — to be defined in prose
 **Containing Continent:** Nine Suns Continent (cross-ref: nine-suns-continent.md)
 **Part 13 Class Code:** OPEN-AREA
+**Part 13 Character:** Dual-track (cultivation + technology); see Part 13 Kingdom Class above (Balanced Kingdom type)
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
 **Historical Depth (Part 13):** OPEN-AREA
-**Immediate Parent (file name):** OPEN-AREA
-**Containing World:** Saha (cross-ref: saha.md)
-**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md)
+**Immediate Parent (file name):** nine-suns-continent.md (the kingdom lies on the Nine Suns Continent; Containing Continent above)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:**
 The Azure Sky Kingdom is a sovereign kingdom on the Nine Suns Continent of Saha. It is ruled by King Varys and Queen Valia (realms: varys.md, valia.md). The kingdom is notable for operating at a genuinely high level in both cultivation and technology — a rare dual integration among the kingdoms of the Nine Suns Continent. Its territory neighbors the Gale Kingdom (ruled by King Aeries).
 
 **Neighboring Entities:**
-- Gale Kingdom — immediate neighbor; allied; ruled by King Aeries and Queen Aalia (cross-ref: gale-kingdom.md)
+- Gale Kingdom — immediate neighbor; allied; ruled by King Aeries and Queen Aalia (cross-ref: ledger-worlds-location/gale-kingdom.md)
 - Additional neighboring kingdoms — not yet named; a small village on the border between Azure Sky Kingdom and neighboring kingdoms is where Hercules and Bison are lost at story start; it is Greenhollow Cross, on Azure Sky ground at the border of the Azure Sky Kingdom (the author, 2026-10-06; the border wording 2026-10-07), and it sits on the kingdom's north-western frontier, where the kingdom, Brackenhold and the Ember Reach polities meet (`[ASKED]` Author ruling, 2026-10-18 (map consultation); §5.1; cross-ref: greenhollow-cross.md)
 - Brackenhold — kingdom to the north-west, across the lower ford, bordering Azure Sky and the Ember Reach polities (`[ASKED]` Author ruling, 2026-10-18 (map consultation); §5.1; cross-ref: `ledger-worlds-kingdom-state/brackenhold.md`)
 
@@ -49,6 +50,7 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** As recorded in `ledger-worlds-kingdom-state/azure-sky-kingdom.md` Section 2 (single owner); the royal family's affinities are owned by varys.md and valia.md
 **Technology Synergy % (TS%) (Part 31 Area 21):** As recorded in `ledger-worlds-kingdom-state/azure-sky-kingdom.md` Section 2 (single owner); the kingdom delves into technology at a high level alongside cultivation (TA values are owned by varys.md and valia.md)
 **Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated as kingdom civilizational character or technology tier changes]*
 
@@ -163,7 +165,7 @@ Signature canonical technologies:
 
 ### 5.9 — Diplomatic Posture
 
-The kingdom is a signatory to the **Northern Accord** — the primary canonical treaty with the Gale Kingdom (see gale-kingdom.md §5.9) covering combined patrol of the Windward Range passes, mutual right of asylum, customs-sharing on the Lyraen, and mutual military aid clauses against external aggressors. Varys and Aeries are the current co-signatories of record.
+The kingdom is a signatory to the **Northern Accord** — the primary canonical treaty with the Gale Kingdom (see ledger-worlds-location/gale-kingdom.md §5.9) covering combined patrol of the Windward Range passes, mutual right of asylum, customs-sharing on the Lyraen, and mutual military aid clauses against external aggressors. Varys and Aeries are the current co-signatories of record.
 
 Secondary diplomatic postures: **Border Kingdoms of the Southern March** — cordial but cautious; the Ember Reach boundary is policed rather than open. **Lyraen River Compact** — a trade-and-customs framework on the Lyraen shared with Gale and the Lyraen-bordering southern kingdoms (specific boundary geography and Compact port names reserved for authored prose). **Moon Sect relations** — see §5.13. **[P30-L8: Phase 1 Forbidden Entity — ledger reference only; not activatable in Phase 1 prose.]**
 
@@ -216,7 +218,7 @@ Azure Sky's architectural grammar: paired structures; polished blue-flecked Sapp
 
 None is placed in the kingdom. The registry rows of `_index.md` for the kingdom hospital, the ferry landing and the hay market gate point here.
 
-- **The kingdom hospital.** Where Ansel Roke and the mine's clerk, Perrin Lisle, lie badly hurt; it has healers. **Update, 2026-10-17 (Author ruling, 2026-10-17; Chapter Spec 1.1.1.004, Settled):** from this ruling the kingdom hospital is the **ward of Aster House**, a faction of its own (`ledger-people-society-faction/aster-house.md`), which Queen Valia leads directly as Healer Prime of Azorion; its siting inside Azorion is OPEN-AUTHOR. The facts of the house live in that file and are not copied here, and the registry row of `_index.md` for the kingdom hospital points there as well.
+- **The kingdom hospital.** It has healers. **Update, 2026-10-17 (Author ruling, 2026-10-17; Chapter Spec 1.1.1.004, Settled):** from this ruling the kingdom hospital is the **ward of Aster House**, a faction of its own (`ledger-people-society-faction/aster-house.md`), which Queen Valia leads directly as Healer Prime of Azorion; its siting inside Azorion is OPEN-AUTHOR. The facts of the house live in that file and are not copied here, and the registry row of `_index.md` for the kingdom hospital points there as well.
   - **Collective Behavior Code (Part 39 Layer L19) (B/L) — pointer, for the kingdom hospital only.** **Code Status:** Registered 2026-10-17 — inherited from the one block of the faction file `ledger-people-society-faction/aster-house.md` (Collective Behavior Code, Registered 2026-10-17); the kingdom hospital is the ward of that house and takes no block of its own (Part 39 Rule 39.23.1.5, registered at the author's ruling of 2026-10-17 before Chapter Spec 1.1.1.004 is drafted). The members bound, the shared conduct (**the healers give no verdict on a patient's outcome until they hold one**, the author's line) and the registered deviations are that block's and are not restated here. This pointer gives the kingdom as a whole no location-form code.
  - **The house and the ward (Aster House).** A long, low building of grey stone with two doors, each under its two carved bands; inside, the noise of the road stops as if a lid had been laid on it. A first room is used by the healers (glass instruments and qi at work side by side), with a young healer waiting at the inner door. The ward runs the length of the building, six windows on one side laying the afternoon across the floor in gold bars, with eight beds; screens can be drawn round a bed at the window end, and a bench stands by the door at the door end. The queen calls it a house on the far side of the hill, and it is reached on foot through the capital from the school (four corners to the broad street); its exact siting inside Azorion stays OPEN-AUTHOR (`azorion.md` §5.13). The house's people and conduct live in `aster-house.md` and are not copied here.
 - **The ferry landing and the east road.** The east road runs to a ferry landing with a slope below it that ices in a night frost and is sanded. Three inns stand on the east road. Where the landing is, what water it serves and how far down the east road it lies are not established.
@@ -226,6 +228,10 @@ None is placed in the kingdom. The registry rows of `_index.md` for the kingdom 
 **Not established:** the town, quarter or district for any of these places, and whether the Court's yard and the yard of the hoists are one (OPEN-AREA). The kingdom hospital is the ward of Aster House, placed in Azorion by the author's ruling of 2026-10-17; the siting inside the city stays OPEN-AUTHOR. The ferry landing and the hay market gate stay unplaced.
 
 ---
+
+## Collective Behavior Code (Part 39 Layer L19) (B/L)
+
+**Code Status:** Not yet registered
 
 
 

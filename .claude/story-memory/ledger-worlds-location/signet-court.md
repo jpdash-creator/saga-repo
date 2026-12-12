@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13):** Sub-World — Palace Audience Hall (sub-location within the Azure Sky Palace / Royal Palace of Twin Courts, Azorion)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.1
 **Subsequent Area Appearances:** none
 
@@ -14,9 +14,15 @@
 **Full Name:** The Signet Court
 **Common Name / Aliases:** The Signet Court; "the signet side" (in-world usage, paired against "the sword side"); the technology-petitions hall of the Royal Palace of Twin Courts; also "the Court" and "the hall"
 **Location Tier (Part 13):** Sub-World — palace audience hall; one of the two physically separated audience halls of the Azure Sky Palace (cross-ref: azure-sky-palace.md §1), within Azorion (cross-ref: azorion.md), Sapphire Basin, Azure Sky Kingdom
+**Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** The technology-side hall of a dual-track palace — the wax half of Paired Legitimacy; the schematic band of the paired doorway lintels (cultivation-script above, schematic below) is the Signet Court's side. Cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md §7.10, which holds the counter-signature doctrine this mirrors
 **Sacred Ground Status:** Not established
-**Containing Complex / City / World:** Azure Sky Palace (azure-sky-palace.md) → Azorion (azorion.md) → Sapphire Basin (sapphire-basin.md) → Azure Sky Kingdom (azure-sky-kingdom.md) → Saha (saha.md) → Sol Star System (sol-star-system.md)
+**Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
+**Historical Depth (Part 13):** OPEN-AREA
+**Immediate Parent (file name):** azure-sky-palace.md (the hall is a sub-location of the Azure Sky Palace)
+**Containing Complex / City / World:** Azure Sky Palace (azure-sky-palace.md) → Azorion (azorion.md) → Sapphire Basin (sapphire-basin.md) → Azure Sky Kingdom (ledger-worlds-location/azure-sky-kingdom.md) → Saha (saha.md) → Sol Star System (sol-star-system.md)
+**Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
+**Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 
 **Physical Description:** The technology-petitions hall of the paired palace, kept as the counterpoint to the Sword Court, whose cold is an intentional architectural property (cross-ref: azure-sky-palace.md §1). The hall's interior, light, furniture, record-keeping, crossing arrangements and traffic are described at §5.2 and §5.3; its dimensions, archive and the rest stay OPEN-AREA. Its far door opens onto the covered span to the Sword Court.
 
@@ -32,6 +38,8 @@
 **Dominant Affinity Presence (Part 4):** Not yet separately established — the palace as a whole is mixed dual-track
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** Not yet separately established
 **Technology Synergy % (TS%) (Part 31 Area 21):** Not yet separately established — the hall is the named technology-side expression of the palace's TS% 70% character (cross-ref: azure-sky-palace.md §2); no separate figure invented here
+**Flora and Fauna:** OPEN-AREA
+**Monster Kinds Present (Part 40):** OPEN-AREA
 
 *[L — CS%/TS% updated if the hall's character is ever separately classified]*
 
