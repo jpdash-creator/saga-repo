@@ -45,7 +45,7 @@
 ## Section 3 — Key Members (B/L)
 
 **Leadership Characters:** **Queen Valia** — Healer Prime of Azorion; leads the house directly (`ledger-character-hero/valia.md`; hero ledger, frozen: its edits wait for the author's permission or the Gate 2). Her Part 39 binding to this house's code, as its head, is recorded here at the Collective Behavior Code below; her own `valia.md` §11.5 line records it.
-**Named Members:** **Berta Thaxter** (Tier D; ***Champion Level 8 Mid***, one of the house's five primary healers; she reports to the Healer Prime in the ward) and **Ida Norcott** (Tier D; a Warrior less than a year, the young healer at the inner door). Each is one row of `ledger-character-side/_index.md`, which owns their facts and codes; nothing of those rows is copied here.
+**Named Members:** **Berta Thaxter** (Tier D; ***Champion Level 8 Mid***, one of the house's five primary healers; she reports to the Healer Prime in the ward) and **Ida Norcott** (Tier D; a Warrior less than a year, the young healer at the inner door). Each is one row of `ledger-character-side/_tier-d.md`, which owns their facts and codes; nothing of those rows is copied here.
 **Patients known to the ledgers (not members):** Ansel Roke (`ledger-character-side/_index.md`, Tier C), Hobb Marlow, Emmet Wicker and Perrin Lisle (Tier D rows), people hurt on the lower road. The ward has eight beds. Their facts live in their own entries and rows.
 
 *[L — Updated when members are named, join, leave, die, or change role]*
@@ -111,7 +111,7 @@ Aster House is the Azure Sky Kingdom's healing house, the hospital of the capita
 
 **Code Status:** **Registered 2026-10-17** *(Author ruling, 2026-10-17: the author registered the one-line code at the ledger step before Chapter Spec 1.1.1.004 is drafted; Part 39 Rule 39.23.1.5)*.
 
-**Members currently bound:** **Queen Valia**, head (Healer Prime of Azorion; `ledger-character-hero/valia.md`) — her binding to this code as head is set with the code, and her `valia.md` §11.5 second-binding line is written (2026-10-18). The healers of the house, as a class, are the members whose conduct the code describes. Berta Thaxter and Ida Norcott (one Tier D row each in `ledger-character-side/_index.md`) show the collective code as conformance, not membership (Part 39 Rule 39.3.5.4), so neither is a bound member with a registered seam. *(The Azure Sky ruling-state code also binds Valia, `valia.md` §11.5; where she stands in a scene with members bound to another code, each renders the code they are actually bound to, and the Rule 39.23.1.3 group-scene test is applied per code, not per room.)*
+**Members currently bound:** **Queen Valia**, head (Healer Prime of Azorion; `ledger-character-hero/valia.md`) — her binding to this code as head is set with the code, and her `valia.md` §11.5 second-binding line is written (2026-10-18). The healers of the house, as a class, are the members whose conduct the code describes. Berta Thaxter and Ida Norcott (one Tier D row each in `ledger-character-side/_tier-d.md`) show the collective code as conformance, not membership (Part 39 Rule 39.3.5.4), so neither is a bound member with a registered seam. *(The Azure Sky ruling-state code also binds Valia, `valia.md` §11.5; where she stands in a scene with members bound to another code, each renders the code they are actually bound to, and the Rule 39.23.1.3 group-scene test is applied per code, not per room.)*
 
 **Shared conduct — what every member displays:**
 

@@ -75,7 +75,7 @@ The Moon of Saha is controlled collectively by the Three Moon Sects — the thre
 
 **Controlling Civilization (cross-ref: ledger-people-society-civilization):** None — the moon is not governed by a civilian civilization; it is governed exclusively by the Three Moon Sects
 **Contested Status:** Not contested — the Three Moon Sects hold unchallenged authority over the Moon of Saha within the Sol Star System's power hierarchy
-**Known Characters Present (cross-ref: character ledgers):** None of the primary protagonists are present on the Moon of Saha at story start
+**Known Characters Present (cross-ref: character ledgers):** None of the eight Co-Equal heroes is present on the Moon of Saha at story start
 
 ---
 

@@ -68,7 +68,7 @@ The Firmament Lock suppression field applies across Nivalis as part of the Sol S
 **Controlling Faction(s) (cross-ref: ledger-people-society-faction):** None — Nivalis is an uninhabited frontier world at story start. No known faction controls or inhabits it.
 **Controlling Civilization (cross-ref: ledger-people-society-civilization):** None — uninhabited at story start
 **Contested Status:** Not applicable — uninhabited; no territorial claims established in prose
-**Known Characters Present (cross-ref: character ledgers):** None of the primary protagonists are present on Nivalis at story start
+**Known Characters Present (cross-ref: character ledgers):** None of the eight Co-Equal heroes is present on Nivalis at story start
 
 ---
 

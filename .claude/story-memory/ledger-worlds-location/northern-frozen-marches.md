@@ -49,7 +49,7 @@
 - Additional controlling entities — not yet established; permanent winter limits occupation
 
 **Contested Status:** Not yet established — the Northern Frozen Marches are the continental frontier; their political status beyond sect-held valleys is not established in prose
-**Known Characters Present:** None of the primary protagonist group located here at story start
+**Known Characters Present:** None of the eight Co-Equal heroes is located here at story start
 
 *[L — Updated at every control change, character arrival/departure, or battle event]*
 

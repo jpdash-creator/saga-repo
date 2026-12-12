@@ -205,7 +205,7 @@ fallback.
   the register and the two prosodic items colour how they speak across the scene, as traits and never as a
   formula applied to every line (Part 29 Rule 29.2.1.7), conduct shown as action and never
   named. A returning Tier D person is drawn from their row, which you find by Grep of the name in the Tier D
-  registry of `ledger-character-side/_index.md` (or in `_tier-d.md` once the registry has moved there); never read the
+  registry of `ledger-character-side/_tier-d.md`; never read the
   registry table whole. You do not re-pick and you do not list their code again.
 - **The date line (Part 41 Area 5, The date line, which owns
   the rule in full).** The first line of your text is the date line. It sits directly under the Area
