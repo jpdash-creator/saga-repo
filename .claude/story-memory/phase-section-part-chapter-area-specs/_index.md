@@ -23,9 +23,9 @@ phase-N/
   their Chapters.
 - A **Novel-Part Spec** (command `/part-spec`) lists every Chapter of one Novel-Part in depth.
 - A **Chapter Spec** is the plan of one Chapter: its Areas, and for each Area its block (title, pacing, size
-  target of 1,600, 1,800 or 2,000 words, opening and closing type, scene anchors, whether the scene continues in
-  the next Area, thread, viewpoint, time, story link, setups and payoffs, and the rest). The Area is the written
-  unit.
+  target of 1,600, 1,800 or 2,000 words (a Chapter built whole may carry the raised figure that Part 38 Rule
+  2.3.9 gives it), opening and closing type, scene anchors, whether the scene continues in the next Area,
+  thread, viewpoint, time, story link, setups and payoffs, and the rest). The Area is the written unit.
 
 Every spec reads clean: its body carries no inline settlement tags, and every settled, open, deferred,
 skipped, provenance, variance and audit note is gathered in a final section, **Audit and Settlement Notes**, at
@@ -47,11 +47,15 @@ and ledger tooling skip it.
 
 **Reset behaviour (Part 38 Rules 7.1.1–7.1.2 and Rule 9.8.1).** All three kinds of spec survive every
 destructive and rewind command: `[REWIND TO]`, `[RESET STORY]`, `[RESET CHAPTER]`, `[RESET PHASE]`,
-`[REDRAFT AREA]` and `[REDRAFT CHAPTER]`. A Chapter Spec has its per-Area statuses rolled back. When written
-Areas are removed, a COMPLETED Chapter Spec returns to CONFIRMED, and a COMPLETED Novel-Part Spec or Section
-Spec returns to CONFIRMED as soon as any spec under it is no longer COMPLETED; the completion text is kept.
-The sole exception is `[HARD RESET]` (C-1), which deletes every spec file of all three kinds and
-empties this registry to its headers.
+`[REDRAFT AREA]`, `[REDRAFT CHAPTER]` and `[CLEAN SLATE]` (C-44). A Chapter Spec has its per-Area statuses
+rolled back. When written Areas are removed, a COMPLETED Chapter Spec returns to CONFIRMED, and a COMPLETED
+Novel-Part Spec or Section Spec returns to CONFIRMED as soon as any spec under it is no longer COMPLETED; the
+completion text is kept, except under `[CLEAN SLATE]`. That command rolls the statuses back in the same way and
+then removes the written history from every spec (Gate records, as-built sync blocks, completion records, reset
+and rollback blocks, `Last Sync` histories and citations that point at written text), and it keeps the whole
+plan: every Area block, every scene anchor and every settled, deferred, skipped, open and variance entry that
+concerns the plan (`commands/clean-slate.md`). The sole exception is `[HARD RESET]` (C-1), which deletes every
+spec file of all three kinds and empties this registry to its headers.
 
 ## Registry
 
