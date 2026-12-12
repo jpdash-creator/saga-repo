@@ -547,6 +547,10 @@ any time. You edit nothing in this mode either.
   file, against `ledger-worlds-calendar/_index.md` in both directions (a line with no row, a
   row with no written Area), and each Chapter, Novel-Part, Section and Phase row against the
   rollup of the rows beneath it (Part 41 Area 9, The calendar ledger).
+- **Harness lanes and scorecard** (`guardrails/audit/guardrail-canon-scorecard.md`): in `/run-canon-audit` you
+  may be handed a harness lane (commands, or agents and tooling). Read that guardrail, check the files you
+  are handed, edit none of them, and report each finding with its severity, file and line, plus any file you
+  did not read.
 - **Ledger updates** (`guardrails/ledger/guardrail-ledger-update-law.md`): you are the one who performs
   the Pre-Write Ledger Check and the Post-Write Ledger Update against
   `.claude/story-memory/ledger-*/` — reading current state, then writing the state changes

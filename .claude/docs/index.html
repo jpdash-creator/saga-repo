@@ -992,16 +992,18 @@ footer{
       <div class="card" data-cat="audit">
         <div class="card-head"><h3 class="card-title">/run-canon-audit</h3><span class="badge cat-audit">C-10</span></div>
         <div class="kv"><span class="argh">arg: chapter or section for the FCIA pass</span></div>
-        <p class="card-desc">Full canon audit — CCIA + FCIA + ALCA — across all skills, guardrails and ledgers, and the written Areas of the Chapter or Section you name. The escalation target for any unresolved conflict.</p>
+        <p class="card-desc">Full canon audit — CCIA + FCIA + ALCA + harness — across everything under <code>.claude/</code> and the written Areas of the Chapter or Section you name, ending in a weighted scorecard. The escalation target for any unresolved conflict.</p>
         <ol class="seq">
+          <li>Inventory every file under <code>.claude/</code> and run the read-only Manual Ledger validation.</li>
           <li>Invoke <b>continuity-checker</b>: CCIA — governance/structure integrity.</li>
           <li>Invoke <b>continuity-checker</b>: FCIA — the written Areas of the Chapter or Section you name (the current Section when none is named).</li>
           <li>Invoke <b>continuity-checker</b>: ALCA Mode B — across all ledger folders.</li>
-          <li>Calibration check, only when the audit follows a change to an agent file or to Part 28, 29, 36 or 39 (or when that is not known): a fourth <b>continuity-checker</b> runs the passages in <code>story-memory/calibration/</code> and reports each as CAUGHT or MISSED; a MISSED passage goes to the author and nothing is edited to make it pass.</li>
-          <li>Produce a Unified Audit Summary; log to <code>session-log/</code>.</li>
+          <li>Invoke <b>continuity-checker</b> ×2: the harness lanes (commands; agents, agent memory, tools, settings and loose files).</li>
+          <li>Calibration check, only when the audit follows a change to an agent file or to Part 28, 29, 36 or 39 (or when that is not known): a sixth <b>continuity-checker</b> runs the passages in <code>story-memory/calibration/</code> and reports each as CAUGHT or MISSED; a MISSED passage goes to the author and nothing is edited to make it pass.</li>
+          <li>Produce a Unified Audit Summary with the scorecard (severity deductions, category scores, weighted overall; the score blocks nothing); log to <code>session-log/</code>.</li>
         </ol>
         <div class="fail"><b>Note:</b> any finding implying a structural change is reported for explicit decision, never auto-applied.</div>
-        <div class="invokes"><span class="pill">continuity-checker</span> ×3 (a fourth for the calibration check when it applies)</div>
+        <div class="invokes"><span class="pill">continuity-checker</span> ×5 (a sixth for the calibration check when it applies)</div>
       </div>
 
       <div class="card" data-cat="audit">

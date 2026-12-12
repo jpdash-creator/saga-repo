@@ -1,5 +1,5 @@
 ---
-description: Run a full canon audit (CCIA + FCIA + ALCA) across all skills, guardrails and story-memory ledgers, and the written Areas of the Chapter or Section you name. The escalation target whenever an agent or command detects an unresolved conflict.
+description: Run a full canon audit (CCIA + FCIA + ALCA + harness) across everything under .claude and the written Areas of the Chapter or Section you name, ending in a scorecard. The escalation target whenever an agent or command detects an unresolved conflict.
 argument-hint: [chapter or section for the FCIA pass]
 user-invocable: true
 ---
@@ -18,7 +18,7 @@ whenever a conflict needs full-system verification rather than a narrow single-u
 
 ## Plan Mode → Auto Mode
 
-This command has no pre-work consultation step — it launches straight into the three
+This command has no pre-work consultation step — it launches straight into the
 audits with no author-facing questions, so Plan Mode is trivial/immediate here. Everything
 from Step 1 onward runs in Auto Mode; the one mandatory stop this command preserves is the
 Failure/abort escalation below, and Auto Mode never waives it — a finding that implies a
@@ -27,8 +27,13 @@ structural change is still reported for explicit decision, never auto-applied
 
 ## Sequence
 
-1. Launch **three continuity-checker agents in parallel** (single message, three Agent
-   calls) — the three audits are independent, read-only over different layers:
+0. **Inventory** (`.claude/guardrails/audit/guardrail-canon-scorecard.md`). The orchestrating command lists every
+   file under `.claude/`, assigns each to a category, and runs the read-only Manual Ledger check
+   (`python -X utf8 -B .claude/tools/manual_ledger_query.py validate`). Each lane is handed its file list, and
+   the ALCA lane also gets the check output.
+1. Launch **five continuity-checker agents in parallel** (single message, five Agent
+   calls) — the lanes are independent and read-only. Each reports its findings with a severity, a file and line,
+   and the files it did not read:
    - **CCIA** (`.claude/guardrails/audit/guardrail-ccia.md`) — governance/structure
      integrity across skills, guardrails, and the canon manifest. The Continuity Checker runs
      the CCIA docs-page check (`.claude/docs/index.html` against `commands/` and `agents/`) in
@@ -39,10 +44,14 @@ structural change is still reported for explicit decision, never auto-applied
    - **ALCA Mode B** (`audit/guardrail-alca.md`) — the full AL-1–AL-10 pass: its
      ledger-facing dimensions read `.claude/story-memory/ledger-*/`, its rule-facing
      dimensions (Rule Internal Consistency, Cross-Part Consistency, Version Consistency,
-     Canon-Manifest Accuracy) read the 39 consolidated skills and `.claude/canon-manifest/`.
+     Canon-Manifest Accuracy) read the consolidated skills and `.claude/canon-manifest/`.
+   - **Harness: commands** (`audit/guardrail-canon-scorecard.md`, The harness lanes) — every
+     `.claude/commands/*.md` file.
+   - **Harness: agents and tooling** (same section) — `agents/`, `agent-memory/`, `tools/`, `settings*.json`,
+     `temp/` and loose files.
    - **Calibration check** (only when this audit follows a change to an agent file in
      `.claude/agents/` or to Part 28, 29, 36 or 39; when it is not known whether such a change
-     happened, it runs) — a fourth continuity-checker agent, launched in the same message,
+     happened, it runs) — a sixth continuity-checker agent, launched in the same message,
      runs the checker over each passage in `.claude/story-memory/calibration/`. It treats each
      passage as the Area under audit for the one check its header names, reads nothing but
      that passage and the Part the header names, and reports the passage as CAUGHT or MISSED as
@@ -52,12 +61,14 @@ structural change is still reported for explicit decision, never auto-applied
      reads them, no ledger is updated from them, and a folder with no passages ends this lane
      at once.
    Each agent logs its own timestamped file to `.claude/story-memory/session-log/`
-   (distinct files — no write conflict). This three-way parallel launch is a binding
+   (distinct files — no write conflict). This parallel launch is a binding
    requirement under `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` —
-   the three audits are never issued one at a time "for simplicity," and the calibration
+   the audits are never issued one at a time "for simplicity," and the calibration
    check, when it applies, goes in the same message.
 2. Once all the agents return, produce a Unified Audit Summary from their reports (the
-   calibration check adds one CAUGHT or MISSED line per passage) and log it to
+   calibration check adds one CAUGHT or MISSED line per passage). Merge findings that share a root cause, then
+   score it as `guardrail-canon-scorecard.md` sets out: the overall score and band, a row per category, the
+   findings most severe first, and the files not audited. Print it and log it to
    `.claude/story-memory/session-log/`.
 
 ## Failure/abort
