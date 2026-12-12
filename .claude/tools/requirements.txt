@@ -1,9 +1,10 @@
 # Starward Saga authorized tool scripts -- dependencies
 # Per .claude/guardrails/tools/guardrail-authorized-scripts-only.md, exactly these
-# 5 scripts are canon-authorized: area_docx_creator.py, area_md_creator.py,
-# reset_story.py, saga_image_creator.py, manual_ledger_query.py (read-only, standard library only).
+# 6 scripts are canon-authorized: area_docx_creator.py, area_md_creator.py,
+# reset_story.py, saga_image_creator.py, manual_ledger_query.py (read-only, standard library only),
+# chapter_builder.py.
 
-# Required by area_docx_creator.py (novel-grade .docx generation)
+# Required by area_docx_creator.py (novel-grade .docx generation) and by chapter_builder.py (it imports docx too)
 python-docx>=1.1.0
 
 # Optional, only needed if saga_image_creator.py is invoked in the corresponding mode:

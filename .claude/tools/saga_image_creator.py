@@ -6,7 +6,7 @@
 # Three generation modes:
 #   Mode A — OpenAI DALL-E (gpt-image-1 / dall-e-3)
 #   Mode B — Stability AI (Stable Diffusion via REST API)
-#   Mode C — Pure Python SVG (programmatic; uses AskUserQuestion input)
+#   Mode C — Pure Python SVG (programmatic; the prompt and parameters come from the command line, the script asks nothing)
 #
 # Images saved as:
 #   Phase:   novel-starward-saga/phase-N/phase-icon.png  +  phase-icon.svg
@@ -16,7 +16,7 @@
 #   /create-image-phase   — generate / regenerate Phase N icon
 #   /create-image-section — generate / regenerate Section N icon
 #
-# Usage (direct invocation from Gate 2 / command handler):
+# Usage (called by /create-image-phase and /create-image-section after the author has confirmed the mode and prompt):
 #   python saga_image_creator.py phase   --phase 1 --name "The Roots of Becoming" \
 #          --prompt "..." --mode openai --output-root /path/to/novel-starward-saga
 #
@@ -24,7 +24,7 @@
 #          --name "Azure Sky and Gale" --prompt "..." \
 #          --mode stability --output-root /path/to/novel-starward-saga
 #
-# AI invocation (via Gate 2 executor):
+# Python import (the two commands above call the command line, not this import):
 #   from saga_image_creator import generate_phase_image, generate_section_image
 # ═══════════════════════════════════════════════════════════════════════════
 

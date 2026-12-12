@@ -58,6 +58,20 @@
 #       --phase 1 --section 1 --part 1 --chapter 2 --chapter-name "..." --phase-name "..." --section-name "..." \
 #       --novel-part-name "..." [--first-of-phase] [--first-of-section] [--phase-epigraph-file P.txt] \
 #       [--section-epigraph-file S.txt] [--output-root DIR] [--overwrite]
+#   Whole mode, only after the author has confirmed an out-of-band count: add --accept-out-of-band to measure or write.
+#     An Area block or the Chapter total outside its word band then no longer refuses; the out-of-band figures are
+#     printed with a line saying the author's confirmation was given. Every other refusal (a missing or duplicated
+#     marker, structure, Area files, an existing file) stays. Without the flag nothing changes.
+#   Read-only read-back of a written pair (writes nothing; exit 0 when every line is PASS, 1 on any FAIL, 2 when the pair is not found):
+#   python .claude/tools/chapter_builder.py check --mode whole [--spec-file SPEC.md] \
+#       --phase 1 --section 1 --part 1 --chapter 2 [--chapter-name "..."] [--output-root DIR]
+#     (five lines, PASS or FAIL: Chapter Header Block present; opening date line follows it; `---` scene breaks agree
+#      between the .md and the .docx; .md holds one <!-- AREA NN --> marker per Area block in order and the .docx none;
+#      no `Area N` title line. --mode condensed (the default) expects no marker in either file.)
+#   python .claude/tools/chapter_builder.py check --deps     # only confirms python-docx imports; prints the pip line if not
+#   A staged text that opens with the Chapter Header Block (and, for the first Chapter of a Phase or Section, the Title
+#   Page block before it), such as a verbatim copy of a written .md, is accepted by measure and write: the block is
+#   skipped before the date-line check and the counts.
 #   With no arguments the script runs its self-test.
 # The Chapter text file is an input kept outside projects/ (the staging folder .claude/temp/), not a script and
 # not a Chapter file.
@@ -70,14 +84,26 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.opc.exceptions import PackageNotFoundError
+# python-docx is imported inside a guard so that `check --deps` can run, and print the install line, when it is missing.
+try:
+    from docx import Document
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    from docx.opc.exceptions import PackageNotFoundError
 
-import area_docx_creator as dx
-import area_md_creator as mdc
+    import area_docx_creator as dx
+    import area_md_creator as mdc
+    _DEPS_ERROR = None
+except ImportError as _exc:                      # python-docx missing: only `check --deps` can run
+    _DEPS_ERROR = str(_exc)
+    dx = mdc = None
 
-DEFAULT_OUTPUT_ROOT = dx.DEFAULT_OUTPUT_ROOT
+    class PackageNotFoundError(Exception):
+        pass
+
+    DEFAULT_OUTPUT_ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                                       "projects", "novel-starward-saga")
+else:
+    DEFAULT_OUTPUT_ROOT = dx.DEFAULT_OUTPUT_ROOT
 MIN_RATIO = 0.50
 MAX_RATIO = 0.60
 SCENE_BREAK = "---"
@@ -147,9 +173,44 @@ def source_length(phase: int, section: int, part: int, chapter: int, output_root
     return total
 
 
+def _strip_front(text: str) -> str:
+    """
+    A staged copy of a written Chapter .md (/revise-chapter) opens with the Chapter Header Block, and for the first
+    Chapter of a Phase or Section with the Title Page block before it. The script prints both itself, so they are
+    skipped here, before the date-line check and the counts; nothing else about the text is relaxed.
+    Header block: `# STARWARD SAGA` ... `# Chapter N ...` then a `---` line. Title Page block: a `---` line, a
+    `# PHASE ...` line, ... up to the next `---` line. A text that opens with its date line is returned as it is.
+    """
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+
+    def first_nonblank(k):
+        while k < len(lines) and not lines[k].strip():
+            k += 1
+        return k
+    k = first_nonblank(0)
+    if k < len(lines) and lines[k].strip() == "---":
+        j = first_nonblank(k + 1)
+        if j < len(lines) and re.match(r"^# PHASE\b", lines[j]):
+            end = next((i for i in range(j + 1, len(lines)) if lines[i].strip() == "---"), None)
+            if end is None:
+                raise ValueError("the Title Page block at the top of the Chapter text has no closing --- line")
+            k = first_nonblank(end + 1)
+    if k < len(lines) and re.match(r"^# STARWARD SAGA\s*$", lines[k]):
+        ch = next((i for i in range(k + 1, len(lines)) if re.match(r"^# Chapter \d+\b", lines[i])), None)
+        end = None
+        if ch is not None:
+            end = next((i for i in range(ch + 1, len(lines)) if lines[i].strip()), None)
+        if ch is None or end is None or lines[end].strip() != "---":
+            raise ValueError("the Chapter Header Block at the top of the Chapter text is incomplete "
+                             "(expected # STARWARD SAGA ... # Chapter N ... then a --- line)")
+        k = end + 1
+    return "\n".join(lines[k:]).lstrip("\n")
+
+
 def measure(text: str, phase: int, section: int, part: int, chapter: int,
             output_root: str = DEFAULT_OUTPUT_ROOT) -> tuple:
     """(condensed chars, source chars, ratio, in band)."""
+    text = _strip_front(text)
     condensed = _count(_body_paragraphs(text))
     source = source_length(phase, section, part, chapter, output_root)
     ratio = condensed / source if source else 0.0
@@ -176,7 +237,8 @@ def _check_text(paras: list) -> None:
 
 
 # ─── DOCX ─────────────────────────────────────────────────────────────────
-def _append_body_docx(doc, paras: list, font_name: str = dx.FONT_NAME) -> None:
+def _append_body_docx(doc, paras: list, font_name: str = None) -> None:
+    font_name = font_name or dx.FONT_NAME
     after_break = False
     opening = True      # the next narration paragraph takes the drop cap (after a date line)
     for p in paras:
@@ -260,6 +322,7 @@ def write_chapter(phase: int, section: int, part: int, chapter: int, text: str, 
         raise ValueError("a Chapter name is mandatory (Part 28 Area 18)")
     if phase_epigraph.strip() and not first_of_phase:
         raise ValueError("a Phase epigraph line is printed only with the first Chapter of a Phase")
+    text = _strip_front(text)
     paras = _paragraphs(text)
     _check_text(paras)
     condensed, source, ratio, ok = measure(text, phase, section, part, chapter, output_root)
@@ -359,8 +422,14 @@ def area_file_names(phase: int, section: int, part: int, chapter: int, output_ro
 
 
 def measure_whole(text: str, spec_text: str, phase: int = 0, section: int = 0, part: int = 0, chapter: int = 0,
-                  output_root: str = DEFAULT_OUTPUT_ROOT) -> dict:
-    """Every whole-mode check. Returns a dict; result['ok'] is True only when all of them pass."""
+                  output_root: str = DEFAULT_OUTPUT_ROOT, accept_out_of_band: bool = False) -> dict:
+    """
+    Every whole-mode check. Returns a dict; result['ok'] is True only when all of them pass.
+    With accept_out_of_band (the author's confirmation, --accept-out-of-band) an Area block or a Chapter total that is
+    outside its word band no longer fails the result; result['accepted'] is then True when a band was in fact missed.
+    A missing or duplicated marker, a structure error and Area files still fail.
+    """
+    text = _strip_front(text)
     spec = parse_spec_areas(spec_text)
     spec_nums = [n for n, _t, _s in spec]
     toks = _tokens(text)
@@ -409,20 +478,25 @@ def measure_whole(text: str, spec_text: str, phase: int = 0, section: int = 0, p
     except ValueError as exc:
         structure = str(exc)
     areas = area_file_names(phase, section, part, chapter, output_root) if phase else []
-    ok = not errors and all(r["ok"] for r in rows) and total_ok and structure is None and not areas
+    band_ok = all(r["ok"] for r in rows) and total_ok
+    ok = not errors and (band_ok or accept_out_of_band) and structure is None and not areas
     return {"rows": rows, "T": T, "total": total, "ratio": total / T, "total_ok": total_ok,
-            "marker_errors": errors, "structure_error": structure, "area_files": areas, "ok": ok}
+            "marker_errors": errors, "structure_error": structure, "area_files": areas, "ok": ok,
+            "band_ok": band_ok, "accepted": bool(accept_out_of_band and not band_ok)}
 
 
 def format_whole(res: dict) -> str:
     out = [f"{'Area':<6}{'target':>8}{'words':>8}{'ratio':>8}  band"]
+    miss = "OUT OF BAND (accepted)" if res.get("accepted") else "OUT OF BAND"
     for r in res["rows"]:
         band = f"{WHOLE_MIN:.0%}-{r['top']:.0%}" + (" (stretch)" if r["stretch"] else "")
         out.append(f"{r['n']:02d}    {r['target']:>8,}{r['words']:>8,}{r['ratio']:>8.1%}  {band}  "
-                   + ("PASS" if r["ok"] else "OUT OF BAND"))
+                   + ("PASS" if r["ok"] else miss))
     out.append(f"Chapter: {res['total']:,} words of T = {res['T']:,} ({res['ratio']:.1%}); allowed "
                f"{WHOLE_MIN * res['T']:,.0f} to {WHOLE_STRETCH_MAX * res['T']:,.0f} words: "
-               + ("PASS" if res["total_ok"] else "OUT OF BAND"))
+               + ("PASS" if res["total_ok"] else miss))
+    if res.get("accepted"):
+        out.append("out-of-band figures accepted: the author's confirmation was given (--accept-out-of-band)")
     for e in res["marker_errors"]:
         out.append("markers: " + e)
     if res["structure_error"]:
@@ -438,17 +512,21 @@ def write_chapter_whole(phase: int, section: int, part: int, chapter: int, text:
                         chapter_name: str, phase_name: str = "", section_name: str = "", novel_part_name: str = "",
                         first_of_phase: bool = False, first_of_section: bool = False,
                         phase_epigraph: str = "", section_epigraph: str = "",
-                        output_root: str = DEFAULT_OUTPUT_ROOT, overwrite: bool = False) -> tuple:
+                        output_root: str = DEFAULT_OUTPUT_ROOT, overwrite: bool = False,
+                        accept_out_of_band: bool = False) -> tuple:
     """
     Write a whole-built Chapter pair. Refuses, before any file is written, everything measure_whole reports as a
     failure (band, markers, structure, Area files) plus the checks of write_chapter (name, epigraph, existing files).
-    The .md keeps the hidden Area markers; the .docx has them stripped. Returns (md path, docx path).
+    With accept_out_of_band (--accept-out-of-band, the author's confirmation) a word band that is missed no longer
+    refuses; every other refusal stays. The .md keeps the hidden Area markers; the .docx has them stripped.
+    Returns (md path, docx path).
     """
     if not chapter_name:
         raise ValueError("a Chapter name is mandatory (Part 28 Area 18)")
     if phase_epigraph.strip() and not first_of_phase:
         raise ValueError("a Phase epigraph line is printed only with the first Chapter of a Phase")
-    res = measure_whole(text, spec_text, phase, section, part, chapter, output_root)
+    text = _strip_front(text)
+    res = measure_whole(text, spec_text, phase, section, part, chapter, output_root, accept_out_of_band)
     if not res["ok"]:
         raise ValueError("the Chapter text fails the whole-mode checks. Nothing was written.\n" + format_whole(res))
     toks = _tokens(text)
@@ -471,6 +549,134 @@ def write_chapter_whole(phase: int, section: int, part: int, chapter: int, text:
     return md_path, docx_path
 
 
+# ─── CHECK (read-only read-back of a written Chapter pair) ────────────────
+_MD_HEADER_RES = [re.compile(p) for p in (r"^# STARWARD SAGA\s*$", r"^## Phase \d+\b", r"^## Section \d+\b",
+                                          r"^## Part \d+\b", r"^# Chapter \d+\b")]
+_AREA_TITLE_RE = re.compile(r"^(?:#{1,6}\s*)?Area\s+\d+\b(?:\s*[—–-].*)?$", re.I)
+
+
+def check_deps() -> tuple:
+    """(ok, message): python-docx imports, or the pip install line. Reads and writes nothing."""
+    try:
+        import docx  # noqa: F401
+    except ImportError:
+        return False, 'python-docx is NOT installed. Install it with:  pip install "python-docx>=1.1.0"'
+    return True, "python-docx: OK (import docx succeeds)"
+
+
+def find_chapter_pair(phase: int, section: int, part: int, chapter: int, chapter_name: str,
+                      output_root: str) -> tuple:
+    """(md path, docx path) of the written Chapter pair in the Novel-Part folder; raises when not exactly one each."""
+    folder = get_part_dir(phase, section, part, output_root)
+    names = os.listdir(folder) if os.path.isdir(folder) else []
+    found = []
+    for ext in (".md", ".docx"):
+        if chapter_name:
+            want = chapter_stem(chapter, chapter_name) + ext
+            hits = [n for n in names if n == want]
+        else:
+            hits = sorted(n for n in names
+                          if re.match(r"^Chapter %03d(?: - .+)?%s$" % (chapter, re.escape(ext)), n))
+        if len(hits) != 1:
+            raise FileNotFoundError(f"expected exactly one 'Chapter {chapter:03d}*{ext}' in {folder}; found {len(hits)}")
+        found.append(os.path.join(folder, hits[0]))
+    return found[0], found[1]
+
+
+def _md_split(text: str) -> tuple:
+    """(header found, body lines, note): the .md split after the Chapter Header Block (`---` closes it)."""
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    nonblank = [(i, l) for i, l in enumerate(lines) if l.strip()]
+    for k, (_i, line) in enumerate(nonblank):
+        if not _MD_HEADER_RES[0].match(line):
+            continue
+        seq = nonblank[k:k + 5]
+        if len(seq) < 5 or not all(rx.match(s[1]) for rx, s in zip(_MD_HEADER_RES, seq)):
+            return False, lines, "the header lines (# STARWARD SAGA, ## Phase, ## Section, ## Part, # Chapter) are incomplete or out of order"
+        after = nonblank[k + 5:k + 6]
+        if not after or after[0][1].strip() != "---":
+            return False, lines[seq[-1][0] + 1:], "no --- line closes the Chapter Header Block"
+        return True, lines[after[0][0] + 1:], ""
+    return False, lines, "no '# STARWARD SAGA' line"
+
+
+def _docx_split(texts: list) -> tuple:
+    """(header found, body paragraph texts, note): the .docx split after the 'Chapter NNN' paragraph."""
+    for i in range(len(texts) - 5):
+        if (texts[i].strip() == "STARWARD SAGA" and texts[i + 1].startswith("PHASE ")
+                and texts[i + 2].startswith("SECTION ") and texts[i + 3].startswith("PART ")
+                and not texts[i + 4].strip() and re.match(r"^Chapter \d{3}\b", texts[i + 5])):
+            return True, texts[i + 6:], ""
+    return False, texts, "no STARWARD SAGA / PHASE / SECTION / PART / Chapter NNN paragraphs in that order"
+
+
+def check_chapter(md_path: str, docx_path: str, mode: str = "condensed", spec_text: str = "") -> list:
+    """
+    Read the written pair back and return [(name, ok, detail)], five checks. Writes nothing.
+    mode whole: the .md must hold one <!-- AREA NN --> marker per Area block, in order (against the Chapter Spec's
+    block numbers when spec_text is given), and the .docx none. mode condensed: neither file holds a marker.
+    """
+    md_ok, md_body, md_note = _md_split(dx._read_utf8(md_path))
+    texts = [p.text for p in Document(docx_path).paragraphs]
+    dx_ok, dx_body, dx_note = _docx_split(texts)
+    out = []
+
+    # 1. Chapter Header Block present in both files
+    notes = [f"{n}: {note}" for n, ok, note in (("md", md_ok, md_note), ("docx", dx_ok, dx_note)) if not ok]
+    out.append(("Chapter Header Block present (md and docx)", not notes,
+                "; ".join(notes) if notes else "both files open with it"))
+
+    # 2. the opening date line follows the block
+    def md_first():
+        for line in md_body:
+            if line.strip() and not _MARKER_RE.match(line):
+                return line.strip()
+        return ""
+    md_date = md_first() if md_ok else ""
+    dx_first = next((t.strip() for t in dx_body if t.strip()), "") if dx_ok else ""
+    dx_date = dx_first
+    date_ok = (md_ok and dx_ok and dx._date_line_text(md_date) is not None
+               and dx._date_line_text("*" + dx_date + "*") is not None)
+    if not (md_ok and dx_ok):
+        date_detail = "cannot place the date line without the header block in both files"
+    elif date_ok:
+        date_detail = "md and docx: " + dx_date
+    else:
+        date_detail = f"md first line {md_date[:60]!r}; docx first paragraph {dx_date[:60]!r}"
+    out.append(("opening date line follows the header block", date_ok, date_detail))
+
+    # 3. scene breaks agree
+    md_breaks = sum(1 for l in md_body if l.strip() == SCENE_BREAK)
+    dx_breaks = sum(1 for t in dx_body if t.strip() == SCENE_BREAK_DOCX)
+    out.append(("scene breaks agree", md_breaks == dx_breaks, f"md {md_breaks} '---', docx {dx_breaks} '{SCENE_BREAK_DOCX}'"))
+
+    # 4. Area markers: md one per block in order; docx none
+    md_marks = [int(m.group(1)) for m in (_MARKER_RE.match(l) for l in md_body) if m]
+    dx_marks = [t for t in texts if "<!--" in t or re.match(r"^\s*AREA\s+\d+\s*$", t, re.I)]
+    if mode == "whole":
+        want = [n for n, _t, _s in parse_spec_areas(spec_text)] if spec_text else None
+        ordered = bool(md_marks) and md_marks == sorted(set(md_marks))
+        md_good = (md_marks == want) if want is not None else ordered
+        mdetail = "md markers " + (", ".join("%02d" % n for n in md_marks) or "none")
+        if want is not None and not md_good:
+            mdetail += " (Chapter Spec runs " + ", ".join("%02d" % n for n in want) + ")"
+        elif want is None and not md_good:
+            mdetail += " (expected one per Area block, ascending, none repeated)"
+    else:
+        md_good = not md_marks
+        mdetail = "condensed Chapter: md markers " + (", ".join("%02d" % n for n in md_marks) or "none")
+    out.append(("Area markers: md one per Area block in order, docx none", md_good and not dx_marks,
+                mdetail + f"; docx markers {len(dx_marks)}"))
+
+    # 5. no Area N title line
+    md_titles = [l.strip() for l in md_body if _AREA_TITLE_RE.match(l.strip())]
+    dx_titles = [t.strip() for t in dx_body if _AREA_TITLE_RE.match(t.strip())]
+    out.append(("no 'Area N' title line", not md_titles and not dx_titles,
+                f"md {len(md_titles)}, docx {len(dx_titles)}" + (": " + (md_titles + dx_titles)[0][:60]
+                                                                if md_titles or dx_titles else "")))
+    return out
+
+
 # ─── COMMAND LINE ─────────────────────────────────────────────────────────
 def _build_parser():
     parser = argparse.ArgumentParser(
@@ -491,6 +697,9 @@ def _build_parser():
         for field in ("phase", "section", "part", "chapter"):
             s.add_argument("--" + field, type=int, required=True)
         s.add_argument("--output-root", default=DEFAULT_OUTPUT_ROOT)
+        s.add_argument("--accept-out-of-band", action="store_true",
+                       help="whole mode only, after the author has confirmed: an Area block or the Chapter total "
+                            "outside its word band no longer refuses (measure reports it); the figures are printed")
         if name == "write":
             for field in ("chapter-name", "phase-name", "section-name", "novel-part-name"):
                 s.add_argument("--" + field, default="")
@@ -502,6 +711,20 @@ def _build_parser():
             s.add_argument("--section-epigraph-file", default="")
             s.add_argument("--overwrite", action="store_true",
                            help="replace an existing Chapter file (after the author has confirmed)")
+    c = sub.add_parser("check", allow_abbrev=False,
+                       help="read-only: read a written Chapter .md and .docx back and report PASS or FAIL per check; "
+                            "with --deps only confirm python-docx imports")
+    c.add_argument("--deps", action="store_true",
+                   help="only confirm python-docx imports; print the pip install line if it does not (no other argument)")
+    c.add_argument("--mode", choices=("condensed", "whole"), default="condensed",
+                   help="whole: the .md must hold one <!-- AREA NN --> marker per Area block, in order")
+    c.add_argument("--spec-file", default="",
+                   help="whole mode, optional: the Chapter Spec .md; the markers are then compared with its Area blocks")
+    for field in ("phase", "section", "part", "chapter"):
+        c.add_argument("--" + field, type=int, default=None)
+    c.add_argument("--chapter-name", default="",
+                   help="optional: pick the pair by name; without it the one 'Chapter NNN*' pair of the Novel-Part folder")
+    c.add_argument("--output-root", default=DEFAULT_OUTPUT_ROOT)
     return parser
 
 
@@ -513,18 +736,49 @@ def main(argv=None) -> int:
             pass
     argv = sys.argv[1:] if argv is None else list(argv)
     if not argv:
+        if _DEPS_ERROR:
+            print("refused: " + check_deps()[1], file=sys.stderr)
+            return 2
         _self_test()
         return 0
     parser = _build_parser()
     args = parser.parse_args(argv)
+    if args.command == "check" and args.deps:
+        ok, message = check_deps()
+        print(message)
+        return 0 if ok else 1
+    if _DEPS_ERROR:
+        print("refused: " + check_deps()[1], file=sys.stderr)
+        return 2
+    if args.command == "check":
+        for field in ("phase", "section", "part", "chapter"):
+            if getattr(args, field) is None:
+                parser.error("check needs --phase, --section, --part and --chapter (or only --deps)")
+        root = os.path.abspath(args.output_root)
+        try:
+            md_path, docx_path = find_chapter_pair(args.phase, args.section, args.part, args.chapter,
+                                                   args.chapter_name, root)
+            spec_text = dx._read_utf8(args.spec_file) if (args.mode == "whole" and args.spec_file) else ""
+            results = check_chapter(md_path, docx_path, args.mode, spec_text)
+        except (FileNotFoundError, ValueError, PackageNotFoundError) as exc:
+            print("refused: " + str(exc), file=sys.stderr)
+            return 2
+        for name, ok, detail in results:
+            print(("PASS" if ok else "FAIL") + "  " + name + ": " + detail)
+        all_ok = all(ok for _n, ok, _d in results)
+        print("result: " + ("PASS" if all_ok else "FAIL"))
+        return 0 if all_ok else 1
     if args.mode == "whole" and not args.spec_file:
         parser.error("--mode whole needs --spec-file <Chapter Spec path>")
+    if args.accept_out_of_band and args.mode != "whole":
+        parser.error("--accept-out-of-band applies only to --mode whole")
     root = os.path.abspath(args.output_root)
     try:
         text = dx._read_utf8(args.text_file)
         spec_text = dx._read_utf8(args.spec_file) if args.mode == "whole" else ""
         if args.command == "measure" and args.mode == "whole":
-            res = measure_whole(text, spec_text, args.phase, args.section, args.part, args.chapter, root)
+            res = measure_whole(text, spec_text, args.phase, args.section, args.part, args.chapter, root,
+                                args.accept_out_of_band)
             print(format_whole(res))
             return 0 if res["ok"] else 1
         if args.command == "measure":
@@ -539,13 +793,18 @@ def main(argv=None) -> int:
             value = (dx._read_utf8(file_) if file_ else inline).strip()
             return "" if value.lower() == "unset" else value
         extra = (spec_text,) if args.mode == "whole" else ()
+        more = {"accept_out_of_band": args.accept_out_of_band} if args.mode == "whole" else {}
         md_path, docx_path = (write_chapter_whole if args.mode == "whole" else write_chapter)(
             args.phase, args.section, args.part, args.chapter, text, *extra, args.chapter_name,
             phase_name=args.phase_name, section_name=args.section_name, novel_part_name=args.novel_part_name,
             first_of_phase=args.first_of_phase, first_of_section=args.first_of_section,
             phase_epigraph=_given(args.phase_epigraph, args.phase_epigraph_file),
             section_epigraph=_given(args.section_epigraph, args.section_epigraph_file),
-            output_root=root, overwrite=args.overwrite)
+            output_root=root, overwrite=args.overwrite, **more)
+        if args.mode == "whole" and args.accept_out_of_band:
+            res = measure_whole(text, spec_text, args.phase, args.section, args.part, args.chapter, root, True)
+            print(format_whole(res) if res["accepted"]
+                  else "--accept-out-of-band was given, but every word band was met; it was not needed")
         print("wrote: " + os.path.abspath(md_path))
         print("wrote: " + os.path.abspath(docx_path))
         return 0
@@ -634,8 +893,23 @@ def _self_test_whole() -> None:
         texts = [p.text for p in Document(docx_path).paragraphs]
         ps = Document(docx_path).paragraphs
         i2 = texts.index("Year 1247, A, B, Day 2")
+        checks = check_chapter(md_path, docx_path, "whole", spec)
+        check_ok = all(c[1] for c in checks) and len(checks) == 5
+        staged_copy_ok = measure_whole(md, spec, 1, 1, 1, 2, tmp)["ok"]          # verbatim copy with its header block
+        low = good.replace(words(120, "end"), words(40, "end"))
+        flag_ok = (measure_whole(low, spec, 1, 1, 1, 2, tmp, True)["ok"]
+                   and not measure_whole(low, spec, 1, 1, 1, 2, tmp)["ok"])
+        try:
+            write_chapter_whole(1, 1, 1, 2, low.replace("<!-- AREA 03 -->\n", ""), spec, "The Whole", output_root=tmp,
+                                overwrite=True, accept_out_of_band=True)
+            flag_still_refuses = False
+        except ValueError:
+            flag_still_refuses = True
+        write_chapter_whole(1, 1, 1, 2, low, spec, "The Whole", output_root=tmp, overwrite=True,
+                            accept_out_of_band=True)
         ok = (res["ok"] and stretch_parsed and out_of_band and r_band and r_missing and r_dup and r_order
               and r_open and r_total and r_areas and r_exists
+              and check_ok and staged_copy_ok and flag_ok and flag_still_refuses
               and all(f"<!-- AREA {n:02d} -->" in md for n in (1, 2, 3))
               and not any("AREA" in t for t in texts)
               and texts.count(SCENE_BREAK_DOCX) == 1

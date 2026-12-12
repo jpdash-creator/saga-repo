@@ -11,11 +11,12 @@ Usage:
                           --keep-specs \
                           --keep-agent-memory    # [RESET LEDGERS] scope
 
-The three reset commands differ only in which flags they pass:
+The four reset commands differ only in which flags they pass:
 
     command           areas  session-log  specs  ledgers  agent-memory
     /hard-reset        yes       yes       yes     yes        yes
     /reset-story       yes       yes       no      yes        no
+    /clean-slate       yes       yes       no      yes        no     (same flags as /reset-story)
     /reset-ledgers     no        yes       no      yes        no
 
 What this script does (in order):
@@ -46,11 +47,19 @@ What this script does (in order):
        - Refreshes Last Updated
      Entity files are never deleted, and no descriptive value is ever discarded.
   5. Empties Area-reference rows from every ledger _index.md.
+  5b. Resets the `first_area` cell of every row of the Manual Ledger CSV files (Part 42) to
+     'Not yet established'. Folders reset, all under .claude/story-memory/ledger-manuals/:
+     manuals/, moves/, personal/, cultivation/manuals/, cultivation/moves/. Not reset:
+     found/ and cultivation/personal/ (no file exists there today). Nothing else in a CSV
+     is touched and no file is deleted.
   6. Wipes .claude/agent-memory/ note files, leaving each agent's MEMORY.md at its
      header with no entries.
   7. Prints a REVIEW REQUIRED report of every line that still carries an Area
      reference the cleaner could not confidently resolve. Those lines are left
      untouched on purpose -- a regex must never mangle a descriptive sentence.
+     A four-part reference directly after "Chapter Spec", "Novel-Part Spec", "Section Spec" or
+     "Spec" (for example "Chapter Spec 1.1.1.005") is a reference to a plan, not to written
+     text: it is never counted as an Area reference, stripped or flagged.
      Section 12 (Behavioral Evolution Log) rows are among them on purpose: a Permanent
      drift's prior value must first return to Section 11 from the superseded-behaviors
      table, and then the checker empties Section 12 (Part 39 Rule 39.41.6.2), so this
@@ -117,7 +126,13 @@ EXPORT_NAME_RE = re.compile(
     r'^(?:chapter-\d{3}\.(?:md|docx)|Chapter \d{3}(?: - .+)?\.(?:md|docx)|phase-\d+-complete\.[A-Za-z0-9]+|starward-saga-complete\.[A-Za-z0-9]+)$')
 
 # An Area reference:  1.1.1.001.01  (Phase.Section.Novel-Part.Chapter.Area)
-AREA_REF = r'\d+\.\d+\.\d+\.\d{3}(?:\.\d{1,2})?(?!\d)'   # five parts; or Chapter-only (four parts) for whole-built Chapters
+# Five parts; or Chapter-only (four parts) for whole-built Chapters. A four-part reference that directly follows the
+# words "Chapter Spec", "Novel-Part Spec", "Section Spec" or "Spec" (e.g. "Chapter Spec 1.1.1.005") is a reference to a
+# PLAN, not to written text: it is not an Area reference, so it is never counted, stripped or flagged. The first
+# alternative skips it with the (?<!Spec ) look-behind; the second keeps a five-part reference after "Spec " an Area
+# reference. (?<!\d) stops a match from starting inside a longer number.
+AREA_REF = (r'(?<!\d)(?:(?<!Spec )(?<!Spec  )\d+\.\d+\.\d+\.\d{3}(?:\.\d{1,2})?'
+            r'|(?:(?<=Spec )|(?<=Spec  ))\d+\.\d+\.\d+\.\d{3}\.\d{1,2})(?!\d)')
 AREA_REF_RE = re.compile(AREA_REF)
 
 # An Area-event table row, in either recorded style:
@@ -599,9 +614,11 @@ def step5_clean_indexes(smd):
 
 def step5b_reset_manual_ledger(smd):
     """
-    Part 42 Manual Ledger: restore every `first_area` cell of the manual and move CSVs
-    (manuals/, moves/, personal/, cultivation/manuals/, cultivation/moves/) to 'Not yet established'. Nothing else in the CSVs
-    is touched, and no file is deleted. The script's other steps never read these files.
+    Part 42 Manual Ledger: restore every `first_area` cell of the CSV files under exactly these five folders of
+    .claude/story-memory/ledger-manuals/ to 'Not yet established':
+        manuals/, moves/, personal/, cultivation/manuals/, cultivation/moves/
+    NOT reset (no file exists there today): found/ (found-manuals.csv, found-moves.csv) and cultivation/personal/.
+    Nothing else in the CSVs is touched, and no file is deleted. The script's other steps never read these files.
     """
     import csv
     import io
