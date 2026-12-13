@@ -20,7 +20,7 @@ from what a prior turn's summary said, at three fixed checkpoints:
 re-read from disk, never from memory:
 
 - `dependency-graph.json`, `domain-map.json` and `ledger-architecture-map.json` are read in
-  full (about 2,700 lines together; the figure changes when the manifest is rebuilt, and the read is in full whatever the size).
+  full (about 2,800 lines together; the figure changes when the manifest is rebuilt, and the read is in full whatever the size).
 - `skill-index.json` is read only for the Part and Area rows the Area touches, found by
   searching the file in that turn.
 - Only this index file is read selectively. Every Part skill and every ledger is still read

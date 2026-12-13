@@ -87,7 +87,7 @@ what you recall a prior turn saying — at exactly these three checkpoints, ever
 3. **Gate 2 Audit Pass** — again, after the files are written, independently of your Gate 1 read.
 
 Each checkpoint read is **targeted**: `dependency-graph.json`, `domain-map.json` and
-`ledger-architecture-map.json` in full (about 2,700 lines together), and `skill-index.json`
+`ledger-architecture-map.json` in full (about 2,800 lines together), and `skill-index.json`
 only for the Part and Area rows the Area touches. It is still a real re-read from disk every
 time, never from memory. Only this index file is read selectively; every Part skill and every
 ledger is still read in full, as Gate 1 and Gate 2 require.
