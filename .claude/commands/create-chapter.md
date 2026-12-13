@@ -57,6 +57,11 @@ it, write nothing, and stop:
    item is missing and direct the author to `/chapter-spec` (revise). A Build mode of `by-area` is also a
    stop: the Chapter is built with `/next-area`; the author changes the mode only through `/chapter-spec`
    (revise).
+
+   **Review warning (never a stop).** If the Audit and Settlement Notes hold no "Full review passed"
+   note, say that the Chapter Spec has not had the full review, name `/chapter-spec review`, and ask
+   with `AskUserQuestion` whether to review first ("Review first (Recommended)" or "Write anyway").
+   "Write anyway" continues.
 3. **The Chapter has no Area files and is not already built whole.** Look in
    `projects/novel-starward-saga/phase-P/section-S/part-N/chapter-NNN/` (never `_archive`) for any
    `area-NN.md` or `area-NN.docx`. If any exist, refuse, list them, and point to `/chapter-builder` (condense

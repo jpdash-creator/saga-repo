@@ -1,6 +1,6 @@
 ---
-description: Build, revise, show, or complete a per-Chapter story specification (Part 38 Story Specification Law) -- the author-confirmed Rich-schema plan every Area in the Chapter is written against, and the last link of the spec chain (Section Spec, Novel-Part Spec, Chapter Spec).
-argument-hint: "[build|revise|show|complete] [chapter reference]"
+description: Build, review, revise, show, or complete a per-Chapter story specification (Part 38 Story Specification Law) -- the author-confirmed Rich-schema plan every Area in the Chapter is written against, reviewed by agents and then by the author until it is ready for /create-chapter, and the last link of the spec chain (Section Spec, Novel-Part Spec, Chapter Spec).
+argument-hint: "[build|review|revise|show|complete] [chapter reference]"
 user-invocable: true
 ---
 
@@ -37,6 +37,10 @@ Chapter reference, and when it is left out the command works on the active Chapt
   consultation. When a spec for the Chapter already exists (a `DRAFT` saved by `[SKIP SPEC]`,
   or one that survived a reset or a rewind), `build` runs as `revise` on it — never a blind
   rebuild.
+- **`review`** — review an existing spec and revise it until the author says it is ready for
+  `/create-chapter`: the full review of Step 2 and the author's review rounds of Step 3, run on the
+  spec file as it stands (see "`review`" below). `build` and `revise` run the same review before
+  their confirm.
 - **`revise`** — amend an existing spec (`DRAFT`, `CONFIRMED`, `AMENDED-PENDING-RECONFIRM` or
   `COMPLETED`; a `DRAFT` is taken up again and finished). A spec is retired only through an
   explicit `revise` that marks it `RETIRED`, never silently (Part 38 Rule 7.2.2).
@@ -218,7 +222,8 @@ sweep and the author's "nothing further to steer" answer) is this command's
 **Plan Mode**: every genuine open branch at the Chapter's own level is asked and resolved
 (answered, or explicitly skipped, or deferred by the author) across as many `AskUserQuestion` rounds as it takes
 (the Exhaustive Clarity Mandate, Rule 38.13). Steps 1–2 then run in **Auto Mode** with no
-further discretionary questions — but Auto Mode never waives a mandatory stop: the Step 3
+further discretionary questions (the one exception: a review finding that only the author can
+settle, Step 2) — but Auto Mode never waives a mandatory stop: the Step 3 review rounds and its
 `[CONFIRM SPEC]` token is a hard pause exactly as Gate 1's `[CONFIRM WRITE]` is in
 `/next-area`. `show` is read-only and has no Plan Mode boundary; `complete` consults on
 unresolved Open and Deferred notes in the Audit and Settlement Notes and asks one confirmation before it writes COMPLETED.
@@ -499,10 +504,30 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    Audit and Settlement Notes (section 7). There is no Epigraph line: the title-page epigraph comes from
    the Section Spec, and for a Phase's first Area also from Part 30 (the Phase line, printed above
    Section 1's own; Part 38 Rule 10.3.1), and no agent ever writes epigraph text.
-2. **Light continuity-checker spec audit** — report-only, writes nothing. Before it, this command runs
+2. **Full review and revise** (agents). The draft is reviewed, fixed and reviewed again before the
+   author sees it. Two report-only reviewers run in parallel, neither of which writes anything:
+   - **continuity-checker** — *canon and ledgers* (the audit list below, plus every power level,
+     date, distance, travel time, name and planned character behavior in the Area blocks checked
+     against the ledger entry and the law that owns it) and *open items* (every Open, Deferred and
+     Skipped note, and every open or author-pending point on a ledger entry the Chapter leans on).
+   - a **fresh outline-planner instance**, not the one that drafted — *story quality* (for each Area:
+     want, obstacle and stake, tension, what changes, variety of openings, closings and pacing,
+     setups and payoffs, whether the Area is worth reading, and whether the Chapter delivers its
+     purpose and closing beat) and *writing readiness* (whether a drafter could write each Area
+     without guessing: anchors, Viewpoint, scene map, join states, level table, word budget, the
+     places a conversation or a fight needs more than the block says).
+
+   The drafting outline-planner then revises. It fixes only what has one correct answer inside what
+   the author has already settled. A finding that would change a settled answer, or that has more
+   than one reasonable answer, is put to the author with `AskUserQuestion` (2 to 3 options plus
+   `SKIP — let AI decide`), never chosen silently. The reviewers then check what changed. The loop
+   ends when neither reports a blocking finding; a finding still open after three passes is shown
+   to the author with the reason.
+
+   *The canon and ledger audit list.* Before it, this command runs
    `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each new Named Move
    or manual name the draft spec proposes (Part 42 Rule 42.12.6.1; no agent has a shell) and passes the
-   output to the checker. It audits: Locked-Canon
+   output to the checker. The checker audits: Locked-Canon
    conflict scan; P30-L8 forbidden entities + P30-L9 (no sentient monster in Phase 1, save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9)) + no-Sapphire-Line; Entity Naming Law flags
    (`guardrails/quality/guardrail-entity-naming-law.md`); all seven template sections present, including the Standing Exclusions block and the P30-L5 row; the Behavioral Plan (an
    acting character without a tier-compliant registration is a blocking finding; a Tier D character planned to speak is not; one planned to act
@@ -530,7 +555,8 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    substantial change of the Novel-Part Spec, Part 38 Rule 9.4.2); the author is asked, and the change goes through
    `/part-spec revise` (or `/section-spec revise`, where it is the Section Spec's own plan that would
    move).
-3. **Present the spec + audit summary** (with the chapter's run of opening and closing
+3. **Author review rounds, then confirm.** **Present the spec + review summary** (what the review
+   found, what it changed and what is still open; with the chapter's run of opening and closing
    types laid side by side) **and the departures**: each header line that differs from what the
    Novel-Part entry fixes (purpose, calendar window, threads in and out, who is on the page, key
    events, reveals owed, opening hook, closing beat), with the entry's original beside it, and says
@@ -539,7 +565,14 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    whether to **amend the plan too** (the Novel-Part entry, with the planner's proposed wording of
    the amended entry shown beside the question) or **leave the original as the plan baseline**; both
    answers are lawful, the notes are left either way, and this question is part of the confirm
-   step, not a new round of consultation. Then wait for an explicit `[CONFIRM SPEC]` /
+   step, not a new round of consultation.
+
+   Then ask with `AskUserQuestion`: "Is this spec ready for /create-chapter?", with "Ready",
+   "Change something" and "Show me one Area in detail". On "Change something" take the author's
+   changes, have the planner revise, run the Step 2 reviewers on what changed, show the changed
+   parts and ask again. There is no limit on rounds: only the author says when it is ready. When
+   the author answers "Ready", add the Audit note "Full review passed, author says ready for
+   /create-chapter (date)" to the Audit and Settlement Notes. Then wait for an explicit `[CONFIRM SPEC]` /
    `[REVISE SPEC]` / `[SKIP SPEC]` — never assume confirmation. The prompt names the artifact and
    its reference ("Chapter Spec 1.2.3.004"), and the `[CONFIRM SPEC]` is not accepted if a parent has gone
    out of force since the build began (Part 38 Rule 9.1.1). `[REVISE SPEC]` loops back
@@ -575,6 +608,22 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    mode, the artifact and its reference (for example "Chapter Spec 1.2.3.004"), confirmation token,
    any departures and what the author chose for each, and any Open or Deferred notes the author
    deliberately left in the Audit and Settlement Notes.
+
+### `review`
+
+For a spec that already exists (any status but `RETIRED`), with the chain in force as for `revise`.
+Read the spec file, then run Step 2 on it as it stands, and the author review rounds of Step 3. No
+build consultation is repeated: only the review's own questions are asked.
+
+- **Nothing in plan content changed:** add the "Full review passed" Audit note on the author's
+  "Ready"; the Spec Status does not change and no `[CONFIRM SPEC]` is needed.
+- **Plan content changed:** the changes are a `revise` (the light and substantial rules under Modes
+  apply): a substantial change reads `AMENDED-PENDING-RECONFIRM` until `[CONFIRM SPEC]`, and
+  departures and variance notes follow Steps 3 and 4.
+- **The author stops before "Ready":** keep the changes the author accepted, write no
+  "Full review passed" note, and say that the review is not finished.
+
+A later `revise` that makes a substantial change removes the "Full review passed" note.
 
 ### `show`
 
