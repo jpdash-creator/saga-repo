@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Royal Seat (within Gale Kingdom, Aerie Plateau)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.6
 
 ---
@@ -44,7 +44,7 @@
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** Gale Kingdom — sovereign seat; held by King Aeries and Queen Aalia *(Author ruling, 2026-10-18 (Chapter Spec 1.1.1.005, Settled: the address of Gale people): the office-nouns Wind-Crown and Storm-Counsel and the spoken acknowledgment are not used, and a wind-name is never spoken as a form of address (a wind-name keeps its rites and the holding rule, `ledger-people-society-faction/gale-kingdom-state.md` §G16.1; author, 2026-12-12), so this line names the sovereigns by name. The offices themselves stay recorded in `ledger-people-society-faction/gale-kingdom-state.md` §7.3.)*
+**Controlling Faction(s):** Gale Kingdom — sovereign seat; held by King Aeries and Queen Aalia *(Author ruling, 2026-10-18 (Chapter Spec 1.1.1.005, Settled: the address of Gale people): the old office-nouns for the king and the queen and the spoken acknowledgment are not used, and a wind-name is never spoken as a form of address (a wind-name keeps its rites and the holding rule, `ledger-people-society-faction/gale-kingdom-state.md` §G16.1; author, 2026-12-12), so this line names the sovereigns by name. The offices themselves stay recorded in `ledger-people-society-faction/gale-kingdom-state.md` §7.3.)*
 **Contested Status:** Not contested at story start
 **Known Characters Present:** King Aeries and Queen Aalia (both resident); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house at the Azure Sky Palace for the school term, coming home for visits and holidays; the Stone Vigil's garrison, of which two sentries are named, Gudrun Nyland, a Senior of the middle Levels, and Leif Bakke, a Senior of the upper Levels (the rest of the garrison is unnamed); the Court's steward, Ranulf Skeld; the keepers of the ward-line's stations, of whom Ragna Holm, keeper of the third station, is named (the rest unnamed) (cross-ref: `ledger-character-side/_index.md`).
 

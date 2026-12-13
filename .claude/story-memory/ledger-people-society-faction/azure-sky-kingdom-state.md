@@ -5,7 +5,7 @@
 **Scale Code (Part 22):** Kingdom-scale; sub-continental; single-world
 **FPT (Faction Power Tier):** As recorded in `ledger-worlds-kingdom-state/azure-sky-kingdom.md` Section 2 (single owner)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** 10.0
 
 ---
@@ -112,8 +112,8 @@ The Azure Sky ruling state's foundational doctrine is the **Twin Oath**: cultiva
 ### 7.3 — Governance Structure
 
 The state is a constitutional monarchy with three principal organs:
-- **The Crown-in-Twin** — the sovereign pair (Varys + Valia) acting jointly; the primary executive and lawgiving authority.
-- **The Four Great Officers** *(author-set)* — four parallel offices, each answering directly to the Crown-in-Twin rather than sitting in a two-caucus council: **Grand Marshal Ossian Kade** (military — sole command of both the Skysworn and the Azure Guard), **Chancellor Maren Cole** (civil administration — treasuries, registries, provisioning, provincial affairs), **Grandmaster Yun Ashvale** (Grandmaster of the Nine Halls — the crown's cultivation authority (anyone can learn, 2026-10-07); guardian and disciplinarian of the training halls where structured instruction is given; others can train and be trained as well (anyone can learn, 2026-10-07); second only to the King and Queen; treats cultivation as both a craft to be taught and a danger to be governed), and **Grand Artificer Bramwell Cog** (Grand Artificer of the Iron Dawn — the crown's chief inventor and engineer; commands the forges, workshops, and experimental works pushing Azure Sky's craft beyond tradition alone; answers directly to the King and Queen on invention, infrastructure, and the machinery of war and peace alike). None of the four outranks another; each is parallel in power. (Cross-ref: ledger-character-side/ossian-kade.md, maren-cole.md, yun-ashvale.md, bramwell-cog.md.)
+- **The King and the Queen** — the sovereign pair (Varys + Valia) acting jointly; the primary executive and lawgiving authority. The pair was named "the Crown-in-Twin" until the author's ruling of 2026-12-12, which gave the ruling offices of every kingdom plain names (author, 2026-12-12).
+- **The Four Great Officers** *(author-set)* — four parallel offices, each answering directly to the King and the Queen rather than sitting in a two-caucus council: **Grand Marshal Ossian Kade** (military — sole command of both the Skysworn and the Azure Guard), **Chancellor Maren Cole** (civil administration — treasuries, registries, provisioning, provincial affairs), **Grandmaster Yun Ashvale** (Grandmaster of the Nine Halls — the crown's cultivation authority (anyone can learn, 2026-10-07); guardian and disciplinarian of the training halls where structured instruction is given; others can train and be trained as well (anyone can learn, 2026-10-07); second only to the King and Queen; treats cultivation as both a craft to be taught and a danger to be governed), and **Grand Artificer Bramwell Cog** (Grand Artificer of the Iron Dawn — the crown's chief inventor and engineer; commands the forges, workshops, and experimental works pushing Azure Sky's craft beyond tradition alone; answers directly to the King and Queen on invention, infrastructure, and the machinery of war and peace alike). None of the four outranks another; each is parallel in power. (Cross-ref: ledger-character-side/ossian-kade.md, maren-cole.md, yun-ashvale.md, bramwell-cog.md.)
 - **The Twin Tribunals** — the paired judicial bodies; the **Sword Tribunal** handles cultivation-related legal matters (academy discipline, cultivation disputes, cultivation-inflected criminal cases) and the **Signet Tribunal** handles technology-related legal matters (guild disputes, charter enforcement, technology-inflected criminal cases); matters spanning both tracks go to the **Reconciliation Tribunal**, which sits en banc. *(The Tribunals are a judicial, not executive, organ, and are not tied to any Great Officer's portfolio.)*
 
 **Portfolio mapping:** all military-command authority (the Skysworn and the Azure Guard) is unified under **Grand Marshal Ossian Kade** alone (§7.4); the academy and training-hall function sits with **Grandmaster Yun Ashvale**; the guild and technology-invention function with **Grand Artificer Bramwell Cog**; the treasury-reserve-minima function with **Chancellor Maren Cole** (§7.6). No office named "Master of Arms", "Master of Charters", "Grand Marshal of Swords" or "Grand Marshal of Signets" exists.
@@ -398,7 +398,7 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 
 **The external half is already Locked** at `varys.md` §7 and `valia.md` §7 (private first names; formal-session opening titles; §13.12's opening-title-then-first-names protocol; **Rule P29-13.6.4** reverting to formal titles whenever a third party is present). **It is not re-authored here.**
 
-**The internal half — the Crown-in-Twin to itself — is this kingdom's own slot and is filled:**
+**The internal half — the King and the Queen to each other — is this kingdom's own slot and is filled:**
 
 | Context | Form | Basis |
 |---|---|---|
@@ -406,7 +406,7 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 | Open court, before subjects, foreign observers or formal witnesses | **"King Varys" / "Queen Valia"** — sovereign title plus name, **not the honorific** | **Rule P29-13.6.3** `[DERIVED]`, flagged |
 | Interior thought | First name | §13.13 |
 
-**Why the honorific is wrong between them, stated from canon rather than asserted.** The two are **co-equal**: §7.3 makes the Crown-in-Twin one authority acting jointly, and §7.10 records that *"the law counted her seal a signature entire"* — a co-equal signing act, not an attestation of the other's. **"Your Majesty" is the CAT-5 form, spoken upward across a rank gap**, and **there is no rank gap inside the Crown-in-Twin.** `[DERIVED]`
+**Why the honorific is wrong between them, stated from canon rather than asserted.** The two are **co-equal**: §7.3 makes the King and the Queen one authority acting jointly, and §7.10 records that *"the law counted her seal a signature entire"* — a co-equal signing act, not an attestation of the other's. **"Your Majesty" is the CAT-5 form, spoken upward across a rank gap**, and **there is no rank gap inside the joint rule of the King and the Queen.** `[DERIVED]`
 
 #### CAT-5 — Lower Rank to Sovereign (§13.7) — **THE LOAD-BEARING CATEGORY**
 
@@ -472,23 +472,23 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 
 **⚠️ SCOPE OF THIS WHOLE SUBSECTION, set by the CAT-5 two-layer ruling.** `[ASKED]` **Everything in A16.3 belongs to CAT-5's CEREMONIAL layer and to nothing else.** It is spoken **only at a formal court opening and only at a petition.** It **does not govern ordinary working speech, corridor exchange or private audience** — those are the everyday layer's, and there **the Locked palette (`varys.md` §7) chooses the word by formality of setting** (A16.2 CAT-5). **The three depths below graduate THIS layer at THOSE occasions.** Nothing here is rewritten; it is **rescoped.**
 
-**Why a style exists at all.** Ruling 3 makes ceremonial depth a matter of **how much of the sovereign's full style is spoken.** That mechanism requires a style. The style below is **composed from established canon only** — the Crown-in-Twin, the Twin Oath, the two courts, the paired institutional pattern, and the kingdom's own recorded titles and holdings. **No territory, no holding and no epithet is invented.** The style itself is **`[DERIVED]` and flagged for author confirmation**: the *elements* are canon, but the *order*, the *connective wording*, and the *decision that elements 2 through 5 are identical for both sovereigns* are this block's work.
+**Why a style exists at all.** Ruling 3 makes ceremonial depth a matter of **how much of the sovereign's full style is spoken.** That mechanism requires a style. The style below is **composed from established canon only** — the joint rule of the King and the Queen, the Twin Oath, the two courts, the paired institutional pattern, and the kingdom's own recorded titles and holdings. **No territory, no holding and no epithet is invented.** The style itself is **`[DERIVED]` and flagged for author confirmation**: the *elements* are canon, but the *order*, the *connective wording*, and the *decision that elements 2 through 5 are identical for both sovereigns* are this block's work.
 
 #### A16.3.1 — The five elements
 
 | # | Element | King Varys | Queen Valia | Canon source |
 |---|---|---|---|---|
 | **1** | **The name and the crown** | *"Varys, King of the Azure Sky Kingdom"* | *"Valia, Queen of the Azure Sky Kingdom"* | §1 Full Name and Common Name; §2 Leadership Hierarchy |
-| **2** | **The paired office** | *"of the Crown-in-Twin"* | *"of the Crown-in-Twin"* | §7.3 — the sovereign pair acting jointly, the primary executive and lawgiving authority |
+| **2** | **The paired office** | *"of the joint rule of the King and the Queen"* | *"of the joint rule of the King and the Queen"* | §7.3 — the sovereign pair acting jointly, the primary executive and lawgiving authority |
 | **3** | **The oath** | *"sworn to the Twin Oath"* | *"sworn to the Twin Oath"* | §7.2 the foundational doctrine; §7.5 **the Sovereign Accession Oath**, which binds the incoming sovereign to the Twin Oath under penalty of throne-voiding |
 | **4** | **The two courts** | *"who holds the Sword Court and the Signet Court"* | *"who holds the Sword Court and the Signet Court"* | §7.1 the twin Compact archives; §7.3; `azorion.md` §5.3 — the two halls open on their respective sides every working morning and the sovereigns hold court there |
 | **5** | **The seat and the ground** | *"of the Royal Palace of Twin Courts at Azorion in the Sapphire Basin"* | *"of the Royal Palace of Twin Courts at Azorion in the Sapphire Basin"* | `azure-sky-kingdom.md` §5.3, §5.8; `azorion.md` §5.1, §5.3 |
 
 **The full style, spoken in full, closing into the honorific:**
 
-> *"Varys, King of the Azure Sky Kingdom, of the Crown-in-Twin, sworn to the Twin Oath, who holds the Sword Court and the Signet Court, of the Royal Palace of Twin Courts at Azorion in the Sapphire Basin. Your Majesty."*
+> *"Varys, King of the Azure Sky Kingdom, of the joint rule of the King and the Queen, sworn to the Twin Oath, who holds the Sword Court and the Signet Court, of the Royal Palace of Twin Courts at Azorion in the Sapphire Basin. Your Majesty."*
 
-> *"Valia, Queen of the Azure Sky Kingdom, of the Crown-in-Twin, sworn to the Twin Oath, who holds the Sword Court and the Signet Court, of the Royal Palace of Twin Courts at Azorion in the Sapphire Basin. Your Majesty."*
+> *"Valia, Queen of the Azure Sky Kingdom, of the joint rule of the King and the Queen, sworn to the Twin Oath, who holds the Sword Court and the Signet Court, of the Royal Palace of Twin Courts at Azorion in the Sapphire Basin. Your Majesty."*
 
 **Elements 2 through 5 are word-for-word identical for both sovereigns, and that is doctrine rather than convenience.** §7.2 **Paired Legitimacy** makes no kingdom-wide edict lawful without dual signature, and §7.10 counts the seal a signature entire. **Neither crown may carry a longer style than the other**; a style that lengthened on one side would state a precedence the Twin Oath denies. `[DERIVED]` Only element 1, the name and the crown, differs between them.
 
@@ -508,12 +508,12 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 | Formality floor | Who stands there | Portion of the style spoken **at a formal court opening or a petition** | Worked ceremonial line |
 |---|---|---|---|
 | **MODERATE** — Rule P29-13.7.3's *"senior court official addressing the king"* | A **Great Officer** (§7.3); a **Vice office** (§7.3); a **clerk of record** on his own court's floor (§7.9, §7.10); a long-serving senior of the household | **Element 1 alone, once, at the opening. Nothing further, ever — and nothing at all on any other occasion**, where the everyday layer governs | Session opening: *"Varys, King of the Azure Sky Kingdom. Your Majesty."* Every other exchange of that officer's working day: **the everyday layer's word, no style** |
-| **HIGH** — Rule P29-13.7.3's *"new palace staff member addressing the queen"* | Anyone whose service is **new**, whatever their competence or their office's dignity | **Elements 1 through 3, once, at the opening; the everyday layer for the remainder of the hearing and for all ordinary service** | *"Valia, Queen of the Azure Sky Kingdom, of the Crown-in-Twin, sworn to the Twin Oath. Your Majesty."* |
+| **HIGH** — Rule P29-13.7.3's *"new palace staff member addressing the queen"* | Anyone whose service is **new**, whatever their competence or their office's dignity | **Elements 1 through 3, once, at the opening; the everyday layer for the remainder of the hearing and for all ordinary service** | *"Valia, Queen of the Azure Sky Kingdom, of the joint rule of the King and the Queen, sworn to the Twin Oath. Your Majesty."* |
 | **HIGHEST** — Rule P29-13.7.3's *"commoner petitioner in a formal court session"* | A petitioner without office reaching the floor of the **Sword Court** or the **Signet Court** | **All five elements, once, at the opening of the petition; the everyday layer for the remainder of the hearing** | The full style at A16.3.1 (see A16.3.4: by the author's direction of 2026-10-06 the full style is not spoken at a petition) |
 
 **Both sovereigns take the same three depths.** The floors key to **the speaker's standing**, not to which sovereign is addressed (§7.2 Paired Legitimacy; §7.10). `[DERIVED]`
 
-**Joint address to the Crown-in-Twin, where both sit:** **"Your Majesties,"** with the style spoken **once** and covering both, since elements 2 through 5 are shared and only element 1 doubles. `[DERIVED]` — flagged; whether the Crown-in-Twin is addressed jointly at all, or always singly even when both sit, is **not established** (open item 7).
+**Joint address to the King and the Queen, where both sit:** **"Your Majesties,"** with the style spoken **once** and covering both, since elements 2 through 5 are shared and only element 1 doubles. `[DERIVED]` — flagged; whether the King and the Queen are addressed jointly at all, or always singly even when both sit, is **not established** (open item 7).
 
 #### A16.3.3 — ✅ RESOLVED: the Locked palette (`varys.md` §7) and the ceremonial style
 
@@ -549,7 +549,7 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 
 | Office (canon §) | §13.11 row | Direct address | With name | Provenance |
 |---|---|---|---|---|
-| **The Crown-in-Twin** (§7.3) | Government Body | **"Your Majesty"**; **"Your Majesties"** jointly | — | `[ASKED]` core; joint form `[DERIVED]` |
+| **The King and the Queen** (§7.3) | Government Body | **"Your Majesty"**; **"Your Majesties"** jointly | — | `[ASKED]` core; joint form `[DERIVED]` |
 | **Grand Marshal** (§7.3) — Ossian Kade | Government Body **at court**; Military row **in service** | **"Grand Marshal"** *(crown-court capacity only)* | "Grand Marshal Kade" | `[DERIVED]` — **his in-service military address is AUTHORED ELSEWHERE, A16.5** |
 | **Chancellor** (§7.3) — Maren Cole | Government Body | **"Chancellor"** | "Chancellor Cole" | `[DERIVED]` |
 | **Grandmaster** (§7.3; `nine-halls.md`) — Yun Ashvale | Government Body + cultivation-institution modifier | **"Grandmaster"** | "Grandmaster Ashvale" | `[DERIVED]`; carried into court by **Rule P29-13.9.1** |
@@ -694,10 +694,10 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 | 1 | **The sovereign's full style itself** — the five elements, their order, the connective wording, and the decision that elements 2 through 5 are identical for both sovereigns | `[DERIVED]` **Routed to the author for confirmation.** Every element traces to an existing canon name and nothing is coined; the *composition* is this block's work and is not treated as settled (see A16.3) |
 | **2** | **Reconciliation with the Locked palette (`varys.md` §7)** — **✅ CLOSED. NOT OUTSTANDING.** **Answered by the author** | `[ASKED]` **Closed by author ruling:** *"The palette governs the word; the full style is ceremonial only. Everyday address uses the palette exactly as locked. The graduated full style is a separate ceremonial layer, spoken only at formal court openings and petitions, and does not touch ordinary speech."* **CAT-5 runs on two layers (A16.2 CAT-5); the ceremonial layer and its three depths are A16.3; the resolution is recorded at A16.3.3.** The palette is **unnarrowed, unrelocated and untouched**, the retraction of "Oathholder" stands, and this block does not assign any palette term to any setting |
 | 3 | **Rule P29-13.7.4 private service registers** — a modified respectful-intimate register for a long-serving attendant, tutor or healer | **Not established.** §13.7.4 requires establishment in prose and forbids assumption. None invented |
-| 4 | **The co-sovereign public form** — "King Varys" / "Queen Valia" derived from Rule P29-13.6.3 | `[DERIVED]` Whether the Crown-in-Twin's internal public address takes a distinct form of its own is **not established** |
+| 4 | **The co-sovereign public form** — "King Varys" / "Queen Valia" derived from Rule P29-13.6.3 | `[DERIVED]` Whether the internal public address of the King and the Queen takes a distinct form of its own is **not established** |
 | 5 | **The Four Great Officers among themselves** — office titles registered; whether any uses a personal name to another | **Expressly unestablished** (`maren-cole.md` §7). **Not decided here** |
 | 6 | **Everything below the Head Elder and the class of elders, the Vice Artificer, and the Governor-and-Chartermaster pair** — hall masters, instructors, students, inscriber pairs, provincial clerks, levy-weighing keepers; **and the address forms of the Head Elder and the other elders** (*Author ruling, 2026-10-17*; `nine-halls.md` §6.5 item 14) | **Not established, none created** *(Author ruling, 2026-10-20: the pupils' form "Teacher" for an instructor of Sapphire Ascent Academy is set at `nine-halls.md` §6.1b; the other forms in this row stay not established)* |
-| 7 | **"Your Majesties"** and joint address generally — whether the Crown-in-Twin is addressed jointly at all, or always singly even when both sit | `[DERIVED]` **Routed** |
+| 7 | **"Your Majesties"** and joint address generally — whether the King and the Queen are addressed jointly at all, or always singly even when both sit | `[DERIVED]` **Routed** |
 | 8 | **Clerk-of-record address** — "Clerk [Name]", derived from the role-name canon already uses at §7.10 | `[DERIVED]` **Routed.** This is the class of form the largest number of waiting character ledgers actually need |
 | 9 | **Whether a court officer speaks the style on a petitioner's behalf**, or the petitioner always speaks it themselves | **Not established.** This block assumes the speaker's own mouth and flags the assumption (A16.3.1) |
 | 10 | **CAT-2 inside Azure Sky** — any internal fictive kinship designation | **None established** (Rule P29-13.4.3 requires it). **None created** |

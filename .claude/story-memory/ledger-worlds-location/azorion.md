@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 4 — Capital (within Sapphire Basin, Azure Sky Kingdom)
 **Part 13 Classification:** Dual-track capital settlement; seat of the Royal Palace of Twin Courts
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.2
 
 ---
@@ -55,7 +55,7 @@ This is a MAJOR entity per Part 28 Area 20.4(e) (Section-scale recurring — Pha
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** Azure Sky Kingdom (Ruling State) — sovereign capital; seat of the Crown-in-Twin (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md)
+**Controlling Faction(s):** Azure Sky Kingdom (Ruling State) — sovereign capital; seat of the King and the Queen (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md)
 **Contested Status:** Not contested at story start
 **Known Characters Present (cross-ref: character ledgers):**
 - King Varys, Queen Valia — hold court at the Royal Palace of Twin Courts above the city (cross-ref: varys.md, valia.md, azure-sky-palace.md)
@@ -106,7 +106,7 @@ Azorion sits at the center of the Sapphire Basin, Azure Sky Kingdom's central ag
 Azorion inherits the Azure Sky Kingdom's founding history in full (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.2 — Theron the Twinned, the Twin Oath, the seven sovereigns from Theron to King Varys); the city's own founding as a settlement is not yet separately dated. The Twin Oath Shrine within the city is the site of Theron's original oath.
 
 ### 5.3 — Ruling Authority
-Seat of the Crown-in-Twin (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md §7.3): the Royal Palace of Twin Courts stands above the city; the Sword Court and Signet Court open on their respective sides every working morning, and no kingdom-wide edict leaves the hill without both Varys's and Valia's marks.
+Seat of the King and the Queen (cross-ref: ledger-people-society-faction/azure-sky-kingdom-state.md §7.3): the Royal Palace of Twin Courts stands above the city; the Sword Court and Signet Court open on their respective sides every working morning, and no kingdom-wide edict leaves the hill without both Varys's and Valia's marks.
 
 **Doctrinal cross-note — the deadlock corollary as capital street knowledge:** in Azorion the dual-mark rule is not only known but understood down to its consequence. Ordinary citizens on the Bellway can state, unprompted and without ceremony, what happens when the two courts disagree: nobody wins — the courts agree, or the matter waits. The full adjudication is recorded at `bellway.md` §1: it is an entailment of Paired Legitimacy (`ledger-people-society-faction/azure-sky-kingdom-state.md` §7.2), it does not conflict with the ratification function of the Twin Courts Bridge, the central reconciliation chamber (the span and the chamber are one structure; §5.8 cross-ref; `azure-sky-palace.md` §1), and it introduces no new entity. Useful for future capital-set scenes as a register fact: constitutional mechanics are civic small talk here, delivered in the flat tone of the obvious, and the ordinary citizen's private opinion of the arrangement may differ from their acceptance of it.
 

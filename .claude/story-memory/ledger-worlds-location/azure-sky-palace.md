@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Royal Seat (within Azure Sky Kingdom, Sapphire Basin capital)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0
 
 ---
@@ -81,7 +81,7 @@
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** Azure Sky Kingdom — sovereign seat; controlled by the Crown-in-Twin (Varys + Valia)
+**Controlling Faction(s):** Azure Sky Kingdom — sovereign seat; controlled by the King and the Queen (Varys + Valia)
 **Contested Status:** Not contested at story start
 **Known Characters Present:** King Varys (resident), Queen Valia (resident), Princess Varya (resident of Azure Sky Kingdom; where she lives in the palace is not yet established; her workroom is the Peg Room, 5.5); Prince Aegon of Gale Kingdom, who lodges in the king's house for the school term as a guest of the house; Ivo Lathram (Tier D), the palace's night wire clerk, who waits at the foot of the platform stair with the night's slips; Nessa Pryor (Tier D), the floor clerk of the Sword Court; the workers of the household and the palace's steward are unnamed.
 

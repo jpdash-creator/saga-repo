@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 28 (Area 20 — Entity Naming Law), 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -257,7 +257,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 > **BOUNDARY, DECLARED ONCE — Rule 39.2.3.1.** This block writes **address TERMS and nothing else.** **Naming HABIT is Part 39 Layer L10** and is **already registered** at §11.1 as **`B39-L10-NAME-99`**, whose own note reads *address-term law untouched (Part 29 Area 16 governs the terms themselves)*. **That line is not duplicated, restated, re-registered, contradicted or extended here**, and **no `B39-L` dimension line was added, removed or altered by this block.** **Section 1's Voice Register and Prosodic Signature fields are Part 29 Area 4's, are complete, and were not read for content, written to, or implied.**
 
 **WHICH HIERARCHY IS LIVE — decide this before choosing any form.** `[ASKED]` **Rule P29-13.2.1 and §13.10.** He stands in **two** authority structures at once and the address changes with the structure, never with his mood or the room's size.
-- **CROWN AND COURT — social/political rank governs.** A court session, a council of the Crown-in-Twin, a standards proceeding at the Signet Court (§7.11), any political-administrative event: he is a **Great Officer of the crown** and takes the crown-court forms below.
+- **CROWN AND COURT — social/political rank governs.** A court session, a council of the King and the Queen, a standards proceeding at the Signet Court (§7.11), any political-administrative event: he is a **Great Officer of the crown** and takes the crown-court forms below.
 - **IN SERVICE — the military hierarchy governs, and its address is AUTHORED ELSEWHERE.** `[IMMUTABLE]` §13.10's own row is categorical: *"Military engagement → military rank → command hierarchy addresses apply regardless of cultivation tier."* **Every rank form he gives or receives in service lives at `ledger-people-society-faction/azure-sky-military.md`** and is **deliberately absent here** by **A16.5**. **A drafting agent must take it from that file and must never coin one from this block.**
 - **A MIXED ROOM.** **Rule P29-13.2.1's PRIMARY-PURPOSE test decides it** — the event's purpose, not the uniform in the doorway.
 
@@ -272,12 +272,12 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 
 | Addressee | Private / working | Public / formal | Interior thought | Basis |
 |---|---|---|---|---|
-| **King Varys · Queen Valia** (his only superiors — §7 above: he reports directly to the Crown-in-Twin, §7.3) | **LAYER 1** — the Locked palette's term for the setting (`varys.md` §7 / `valia.md` §7). **No style** | **LAYER 1 by default.** **CEREMONIAL only at a formal session's opening: element 1 alone, once**, then Layer 1 | Sovereign title or office | `[ASKED]` A16.2 CAT-5; A16.3.2 MODERATE; A16.6 |
+| **King Varys · Queen Valia** (his only superiors — §7 above: he reports directly to the King and the Queen, §7.3) | **LAYER 1** — the Locked palette's term for the setting (`varys.md` §7 / `valia.md` §7). **No style** | **LAYER 1 by default.** **CEREMONIAL only at a formal session's opening: element 1 alone, once**, then Layer 1 | Sovereign title or office | `[ASKED]` A16.2 CAT-5; A16.3.2 MODERATE; A16.6 |
 | **Both sovereigns together** | **LAYER 1 — the palette's term. No style** | **"Your Majesties"**, the style spoken **once** and only at an opening or petition | — | `[DERIVED]` A16.3.2 — **flagged; kingdom open item 7** |
 | **Chancellor Maren Cole · Grandmaster Yun Ashvale · Grand Artificer Bramwell Cog** (structural peers, §7 above) | **"Chancellor" · "Grandmaster" · "Grand Artificer"** — **office, and never an honorific** | Same, **plus surname where more than one office-holder is present**: "Chancellor Cole," "Grandmaster Ashvale," "Grand Artificer Cog" | Office title | `[ASKED]` §7.3 — ***"None of the four outranks another; each is parallel in power"***; A16.4; A16.6 |
 | **Vice Chancellor Edran Voss · Vice Artificer Selene Marrow** (Vice offices, §7.3) | **"Vice Chancellor" · "Vice Artificer"** | Same, with surname where the record needs it | Office title | `[DERIVED]` A16.4; §13.11's *"official role-title for all below sovereign"* |
 | **Clerk of record**, Sword Court (Doran Fell) or Signet Court (Tamsin Holt) | **"Clerk"** | **"Clerk Fell" / "Clerk Holt"** | Office title | `[DERIVED]` A16.4 — **flagged; kingdom open item 8** |
-| **Princess Varya** (the heir, at court) | **"Princess Varya"** | **"Princess Varya"** | Rank title | `[DERIVED]` **Rule P29-13.8.2** rank title; **P29-13.8.1's first-name latitude is expressly for *adults to the children of PEER adults* and he is not a peer of the Crown-in-Twin**, so no private rung below the rank title is established — **flagged for Check #21** |
+| **Princess Varya** (the heir, at court) | **"Princess Varya"** | **"Princess Varya"** | Rank title | `[DERIVED]` **Rule P29-13.8.2** rank title; **P29-13.8.1's first-name latitude is expressly for *adults to the children of PEER adults* and he is not a peer of the King and the Queen**, so no private rung below the rank title is established — **flagged for Check #21** |
 | **Marshal-Lieutenant Isolde Farrow, and every uniformed subordinate** | **AUTHORED ELSEWHERE — `azure-sky-military.md`** | **AUTHORED ELSEWHERE** | **AUTHORED ELSEWHERE** | `[IMMUTABLE]` **A16.5**; §13.10 |
 | **Non-military court staff under his hand** | Name or office (**P29-13.8.3**) | **Office title** | Name or office | `[DERIVED]` A16.4; A16.6 |
 | **A petitioner or a member of the public, office known** | — | **The office title** (A16.4) | Office or role descriptor | `[DERIVED]` §13.11 Government Body row; **U-4** |

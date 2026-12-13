@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Highland Plateau (within Gale Kingdom, Central Highlands)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.4
 
 ---
@@ -22,7 +22,7 @@
 **Immediate Parent (file name):** central-highlands.md (the plateau lies in the Central Highlands region, §5.1; Gale Kingdom holds it, Section 3)
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** The high central tableland of the Gale Kingdom's territory (the kingdom's central heartland, `ledger-worlds-location/gale-kingdom.md` §5.1). The kingdom descends from this plateau eastward to the Long Coast. Aerion the First-Winged gathered the Aerie Plateau clans here at the Gale founding. The Aerie Palace is situated here. The plateau is cultivation-terraced (modest yield). Home to the Aerie Plateau Governor (a direct appointee of the Wind-Crown). Wind-academy monasteries and the Oath-Voices oral tradition are grounded here.
+**Physical Description:** The high central tableland of the Gale Kingdom's territory (the kingdom's central heartland, `ledger-worlds-location/gale-kingdom.md` §5.1). The kingdom descends from this plateau eastward to the Long Coast. Aerion the First-Winged gathered the Aerie Plateau clans here at the Gale founding. The Aerie Palace is situated here. The plateau is cultivation-terraced (modest yield). Home to the Aerie Plateau Governor (a direct appointee of the King). Wind-academy monasteries and the Oath-Voices oral tradition are grounded here.
 **Cultural Association (Part 25):** Wind-affinity cultivation; the sacred origin of Gale Kingdom; the Returning Wing belief (Aerion's wind-spirit still circles the Windward Range) is broadly held on the Aerie Plateau; Dragon-Human lineage culture
 
 ---
@@ -44,7 +44,7 @@
 
 ## Section 3 — Faction/Civilization Control (B/L)
 
-**Controlling Faction(s):** Gale Kingdom — sovereign territory; Aerie Plateau Governor (direct Wind-Crown appointee)
+**Controlling Faction(s):** Gale Kingdom — sovereign territory; Aerie Plateau Governor (direct appointee of the King)
 **Contested Status:** Not contested at story start
 **Known Characters Present:** King Aeries (Aerie Palace), Queen Aalia (Aerie Palace); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house for the school term, coming home for visits and holidays. The people of the palace are listed at `aerie-palace.md` Section 3; the terrace farmers Ottar Haug and Knut Dahl and the old woman Hallgerd Vorn live on the plateau (cross-ref: `ledger-character-side/_index.md`; her stair is recorded at `highgale.md` §5.3).
 
@@ -67,7 +67,7 @@
 
 ### 5.1 — Geography
 
-The Aerie Plateau is the high ground of the central Gale Kingdom: a broad, wind-scoured tableland that lifts out of the Stormbreak Foothills on its west and south, runs under the Windward Range along its north edge, and tips away to the east into the Tempest Valleys and so down to the Long Coast. It lies in the Central Highlands at an altitude that thins the air and keeps the nights cold, and its ambient wind-energy is Class 4 to 5. The ground is stone and short grass, worked into stepped terraces on the slopes where the plateau clans grow what will grow, a modest yield. The prevailing wind is easterly, coming up the Tempest Valleys, and every building on the plateau is low and set to ride it. The plateau holds the kingdom's people in their densest numbers: the clan holdings, the wind-academy monasteries, the markets, and the capital city, Highgale (named by the author's ruling of 2026-10-18, `[ASKED]`; cross-ref: highgale.md), beneath the royal seat. The Aerie Plateau Governor, a direct appointee of the Wind-Crown, governs it. The Windward Trail, the seasonal highland trail across the Range, is reached from its north edge; whether the Trail runs through the Windward Pass is OPEN-AUTHOR. The Trail opens to horses in the first days of spring; whether the Trail runs through Shalegate Pass is likewise OPEN-AUTHOR (`windward-range.md` §5.5). By the author's ruling of 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), the plateau is tucked under the Windward Range's eastern stretch (`windward-range.md` §5.1). The plateau is reached from the south-west by a road that comes up from the Stormbreak Foothills and ends the climb at the plateau's lip; the season stands a week further on up on the plateau than in the foothills below (§5.5).
+The Aerie Plateau is the high ground of the central Gale Kingdom: a broad, wind-scoured tableland that lifts out of the Stormbreak Foothills on its west and south, runs under the Windward Range along its north edge, and tips away to the east into the Tempest Valleys and so down to the Long Coast. It lies in the Central Highlands at an altitude that thins the air and keeps the nights cold, and its ambient wind-energy is Class 4 to 5. The ground is stone and short grass, worked into stepped terraces on the slopes where the plateau clans grow what will grow, a modest yield. The prevailing wind is easterly, coming up the Tempest Valleys, and every building on the plateau is low and set to ride it. The plateau holds the kingdom's people in their densest numbers: the clan holdings, the wind-academy monasteries, the markets, and the capital city, Highgale (named by the author's ruling of 2026-10-18, `[ASKED]`; cross-ref: highgale.md), beneath the royal seat. The Aerie Plateau Governor, a direct appointee of the King, governs it. The Windward Trail, the seasonal highland trail across the Range, is reached from its north edge; whether the Trail runs through the Windward Pass is OPEN-AUTHOR. The Trail opens to horses in the first days of spring; whether the Trail runs through Shalegate Pass is likewise OPEN-AUTHOR (`windward-range.md` §5.5). By the author's ruling of 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), the plateau is tucked under the Windward Range's eastern stretch (`windward-range.md` §5.1). The plateau is reached from the south-west by a road that comes up from the Stormbreak Foothills and ends the climb at the plateau's lip; the season stands a week further on up on the plateau than in the foothills below (§5.5).
 
 ### 5.2 — Three Landmarks
 

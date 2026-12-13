@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 21, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 1 §1.1 P29-7; Area 2 §2.1 Rules 29.2.1.1b and 29.2.1.1c; Area 4 — Character Voice Architecture, including §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 13 §13.1 N29-1 through N29-13; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Character Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier C, Named Incidental (Part 19); the depth recorded in this file beyond Tier C is plan baseline, not required
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0
 
 ---
@@ -295,8 +295,8 @@ The kingdom system settles which **register** is in play and supplies the **term
 |---|---|---|---|
 | **Unit-mates of his own contingent; any Gale person, ordinary matter** | **Birth name** | birth name, or the wind-name if the speaker chooses it to escalate; required only in an official court ruling or at the three named rites | `[DERIVED]` |
 | **Any Gale character under fourteen** | **Birth name only — no wind-name exists**, and no sworn register is available in either direction | **None exists** | `[DERIVED]` |
-| **The sovereign in office** | — | **"Wind-Crown"** as the acknowledgment's vocative; **"the Wind-Crown"** in indirect reference and interior thought | `[DERIVED]` |
-| **The storm-keeper in office** | — | **"Storm-Counsel"**, same construction | `[DERIVED]` |
+| **The sovereign in office** | — | **"Sire"** (private) or **"Your Majesty"** (public) as the vocative; **"the King"** in indirect reference and interior thought | `[DERIVED]` |
+| **The storm-keeper in office** | — | **"Madam"** (private) or **"Your Majesty"** (public) as the vocative; **"the Queen"**, same construction | `[DERIVED]` |
 | **The Stone Tribunal** | — | **"Stone Tribunal"** as vocative; **and before the Tribunal all parties speak in the sworn register, wind-names throughout, without exception of rank** — an official court ruling (kingdom §G16.1.7); here the wind-name is REQUIRED, and kingdom open item 2 is CONFIRMED | `[DERIVED]` — kingdom open item 2, flagged |
 | **The Wind-Council** | — | **"Wind-Council"** for the body; its members by their own terms | `[DERIVED]` |
 | **A governance-zone head** | Office-noun; the acknowledgment where the matter is official | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** | `[DERIVED]` |

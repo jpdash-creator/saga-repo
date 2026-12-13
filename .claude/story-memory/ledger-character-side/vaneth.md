@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 21, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 1 §1.1 P29-7; Area 2 §2.1 Rules 29.2.1.1b and 29.2.1.1c; Area 4 — Character Voice Architecture, including §4.2 Voice Determinants, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 13 §13.1 N29-1 through N29-13; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Character Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier C, Named Incidental (Part 19); the depth recorded in this file beyond Tier C is plan baseline, not required
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -366,8 +366,8 @@
 |---|---|---|---|
 | **Unit-mates of his own contingent; any Gale person, ordinary matter** | **Birth name** | birth name, or the wind-name if the speaker chooses it to escalate; required only in an official court ruling or at the three named rites | `[DERIVED]` |
 | **Any Gale character under fourteen** | **Birth name only — no wind-name exists**, and no sworn register is available in either direction | **None exists** | `[DERIVED]` |
-| **The sovereign in office** | — | **"Wind-Crown"** as the acknowledgment's vocative; **"the Wind-Crown"** as the office-noun in indirect reference and in interior thought | `[DERIVED]` |
-| **The storm-keeper in office** | — | **"Storm-Counsel"**, same construction | `[DERIVED]` |
+| **The sovereign in office** | — | **"Sire"** (private) or **"Your Majesty"** (public) as the vocative; **"the King"** as the office-noun in indirect reference and in interior thought | `[DERIVED]` |
+| **The storm-keeper in office** | — | **"Madam"** (private) or **"Your Majesty"** (public) as the vocative; **"the Queen"**, same construction | `[DERIVED]` |
 | **The Stone Tribunal** | — | **"Stone Tribunal"** as vocative; **and before the Tribunal all parties speak in the sworn register, wind-names throughout, without exception of rank** — an official court ruling (kingdom §G16.1.7); here the wind-name is REQUIRED, and kingdom open item 2 is CONFIRMED | `[DERIVED]` — kingdom open item 2, flagged |
 | **The Wind-Council** | — | **"Wind-Council"** for the body; its members by their own terms | `[DERIVED]` |
 | **A governance-zone head** | Office-noun; the acknowledgment where the matter is official | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** | `[DERIVED]` |
@@ -392,7 +392,7 @@
 
 **What is settled.** `[ASKED]` **(i)** **Pay and water administration are governance-zone business.** The claim is addressed to **the head of the zone in which it arises**, and **NO NEW OFFICE IS CREATED AND NO NEW NOUN IS COINED** (Part 28 Area 20). **(ii)** **The address term is that zone head's EXISTING office-noun, unmodified** — **§G16.4.1** governs without exception: **no honorific, no possessive**, the office-noun **points and does not elevate.** **(iii)** The consequence in the ruling's own words: **a ranker's water claim is a matter for the same office that runs his whole zone.** It is not routed to a separate administrative organ, **because there is none.**
 
-**Applied to him.** `[DERIVED]` §1 and the §11 registered concept place his family's stone-stepped terraces on the **Aerie Plateau**, and §7 records his route east toward that plateau. **The office is therefore the "Aerie Plateau Governor," in-zone short form "Governor."** `[AUTHOR-PENDING]` **Kingdom open item 11 is unchanged and is not resolved here:** that zone's head is canonically a **direct appointee of the Wind-Crown** (§7.3), and **whether that carries any address consequence is not established** — **the term is identical to the other two Governors'.**
+**Applied to him.** `[DERIVED]` §1 and the §11 registered concept place his family's stone-stepped terraces on the **Aerie Plateau**, and §7 records his route east toward that plateau. **The office is therefore the "Aerie Plateau Governor," in-zone short form "Governor."** `[AUTHOR-PENDING]` **Kingdom open item 11 is unchanged and is not resolved here:** that zone's head is canonically a **direct appointee of the King** (§7.3), and **whether that carries any address consequence is not established** — **the term is identical to the other two Governors'.**
 
 **⚠️ WHICH TERM APPLIES IN WHICH ZONE — SAID PLAINLY, BECAUSE THE SUBSTITUTION IS AN ALREADY-REGISTERED MAJOR ERROR CLASS.** `[ASKED]` on the ruling; the terms are §G16.4.4's and are unchanged by it.
 
@@ -447,7 +447,7 @@
 - **His wind-name — unset and uncoined.** Every *[wind-name]* above is a **slot**, never a name (Part 28 Area 20; kingdom open item 12). Read as [name] outside an official court ruling or the three named rites: the birth name, or the wind-name if he chooses.
 - ✅ **CLOSED — the office his claim is addressed to.** **Author ruling: THE ZONE HEAD's office handles it**, and the address term is that head's **existing** office-noun — **"Aerie Plateau Governor," in-zone "Governor,"** for his family's holding (§3A). **No new office and no new noun was created.**
 - **Whether Gale holds a role-title for the staff and clerks of a zone head's office** — kingdom open item 20. **Not established; nothing is coined below the zone head**, and such a staff member is addressed by name-term under §G16.1.
-- **Whether the Aerie Plateau Governor's status as direct Wind-Crown appointee carries any address consequence** — kingdom open item 11. **Not established; none created. The term is identical to the other two Governors'.**
+- **Whether the Aerie Plateau Governor's status as a direct appointee of the King carries any address consequence** — kingdom open item 11. **Not established; none created. The term is identical to the other two Governors'.**
 - **His rank** — not established; §4 above. **Gale military address** is registered at `gale-kingdom-military.md` §6.11 (kingdom open items 14 and 15, recorded there as resolved), and that register states no form for him.
 - **The depth descent at an office that already holds his name** — `[DERIVED]` at §2, flagged, and not written as settled.
 - **Whether a withheld acknowledgment is one of the kingdom's few absolute lines, and what the response to it is** — kingdom open item 3.

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 30, 31
 **State Type:** Kingdom — Cultivation-Dominant
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0
 
 ---
@@ -102,7 +102,7 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 11, 13 and 14) are at Level 2, which
 **Cultivation Academies:** Wind academies (names not yet established in prose); the Oath-Voices — a lineage of wind-academy masters holding the oral Founding Oath transmission chain
 **Technology Guilds:** Aerie Artificers' College; Long Coast Shipwrights' Order (named in Section 2 and in the location ledger)
 **Information Services (Part 24):** Northern perimeter monitoring station — cultivation energy monitoring infrastructure on the Windward Range northern face; bilateral data-share with Azure Sky under Windward Protocol terms
-**Law Enforcement / Internal Security:** The Stone Tribunal — held on a named ring of stones at the Aerie Palace precinct; adjudicates wind-oath violations, dragon-lineage disputes, inter-clan matters; the Storm-Counsel (Aalia's counter-sign authority for military matters)
+**Law Enforcement / Internal Security:** The Stone Tribunal — held on a named ring of stones at the Aerie Palace precinct; adjudicates wind-oath violations, dragon-lineage disputes, inter-clan matters; the Queen (Aalia's counter-sign authority for military matters)
 
 *[L — Updated when institutions are introduced or significantly changed]*
 
