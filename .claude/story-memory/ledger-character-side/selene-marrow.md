@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29, 31, 37 (Area 2.1 — thirteen-section character template), 39
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -335,7 +335,7 @@
 **⚠️ THE FOUR ERRORS MOST LIKELY WHEN DRAFTING HER.**
 1. **DROPPING HER ADDRESS TERM. THE AUTHOR HAS RULED AND IT IS NOW A PLAIN ERROR.** `[ASKED]` **Author ruling — *"Address terms are among the forms that matter."*** **She gets the address right.** `B39-L10-NAME-99`'s *forgets honorifics* was never a licence against a **Locked Canon** CAT-5 rule, and it is now expressly not one: **the forgetting reaches the flourishes, the courtesies and the softenings around the term, and not the term.** **Writing her out of the CAT-5 form is the failure. The correct rendering gives the address exactly as the law provides it, with the ornament around it absent** — two different faculties, both on the page at once.
 2. **THE LAYER ERROR — MAJOR under §13.14.** Putting the **ceremonial style in her mouth on a floor, in a yard, at a bench, mid-inspection, or in the Signet Court's halls between the session's formal openings.** The ruling **forbids it outright**: no formal court opening and no petition means **no style at all**.
-3. **THE DEPTH ERROR.** Even at a lawful ceremonial occasion, **she speaks element 1 and stops** — **a Vice office stands on A16.3.2's MODERATE row**, and elements 2 through 5 in her mouth is a wrong-depth error. **Depth is set by her standing, not by the room or the weight of the finding she carries** (Rule P29-13.1).
+3. **THE DEPTH ERROR.** Even at a lawful ceremonial occasion, **she speaks element 1 and stops** — **a Vice office stands on A16.3.2's MODERATE row**, and elements 3 through 5 in her mouth is a wrong-depth error. **Depth is set by her standing, not by the room or the weight of the finding she carries** (Rule P29-13.1).
 4. **USING "CRAFT WITNESS" OUTSIDE ITS OCCASION, OR COINING A FORM FOR A MAKER, A KEEPER OR AN INSCRIBER.** The craft-witness form belongs to the **chartered office discharged at a standards proceeding** (§7.11) and to nothing else; **below the Vice Artificer, canon builds no address form at all.**
 
 **✅ RESOLVED — THE RULING SECTION 1 ROUTED. AUTHOR RULING.** `[ASKED]`
@@ -358,7 +358,7 @@ The question: **whether Vice Artificer Marrow, in a formal Signet Court session 
 - **Whether the personal relationship P29-13.8.3 requires exists between her and Grand Artificer Cog**, or between her and either sovereign, which is what would make a name-form lawful in either direction. **§7 records that nothing about the Cog relationship is established.**
 - **The RUNG NAMES below the Vice Artificer are unbuilt** `[AUTHOR-PENDING]` **(kingdom open item 6)** — the trade ruling gives an address, never a rung; **the case where NEITHER a trade NOR a function in the matter is known** `[AUTHOR-PENDING]` **(kingdom open item 14)**; and **whether the rule generalises beyond this kingdom** `[AUTHOR-PENDING]` **(kingdom open item 13).**
 - **The clerk-of-record form** *"Clerk [Name]"* (kingdom open item 8), the **joint form "Your Majesties"** (open item 7) and the **"craft witness"** direct-address form itself are `[DERIVED]` at kingdom level and carried here with their flags intact.
-- **The composition of the sovereign's five-element full style itself** is `[DERIVED]` and routed to the author at kingdom **open item 1**; the depth assignment above does not depend on the wording being confirmed, only on element 1 existing.
+- **The composition of the sovereign's four-element full style itself** is `[DERIVED]` and routed to the author at kingdom **open item 1** (element 2 is no longer spoken, author, 2026-12-13); the depth assignment above does not depend on the wording being confirmed, only on element 1 existing.
 
 *[B/L — Address standards; governed by Part 29 Area 16 and by the Relational Address System block at `azure-sky-kingdom-state.md`. Locked per the Part 28 Establishment Threshold at first Area use of each `[DERIVED]` form; the `[ASKED]` rulings are already immutable and do not wait on prose (A16.7).]*
 

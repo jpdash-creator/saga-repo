@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.2 Voice Determinants, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39
 **Ledger Type:** Side Character — Tier B (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -333,7 +333,7 @@
 
 **LAYER 1 GOVERNS ALMOST EVERY SCENE HE HAS.** `[DERIVED]` His registered ground is the field order — drill standards, rotation rosters, oath intake and field dispatch traffic (§9) — and **none of that is a formal court opening and none of it is a petition.** **Layer 2 reaches him only where a scene puts him at one**, and then for one line at the opening.
 
-**DEPTH, worked out and stated plainly: MODERATE.** `[DERIVED]` **flagged for author confirmation at Check #21.** **Rule P29-13.7.3**'s moderate floor is *"a senior court official addressing the king,"* and **A16.3.2 populates that row with the crown's own senior office-holders, expressly including a Vice office — the standing class of a Great Officer's second.** He **is** a Great Officer's second: **the Grand Marshal's standing second for one of the two military orders, deputizing for the highest office in the kingdom's military within that order** (§7, §9). **The HIGHEST row is excluded on its own terms** — its population is *"a petitioner without office"* and he holds a substantial one. **THE ONE CONTINGENCY IS RECORDED RATHER THAN ASSUMED:** the **HIGH** row keys to service that is **NEW**, *"whatever their competence or their office's dignity,"* and **nothing in canon establishes when he came to his post** — so **if a scene establishes his service as new, the HIGH row governs instead and his portion becomes elements 1 through 3.** On the record as it stands, **his portion at a formal opening is ELEMENT 1 ALONE, spoken ONCE, and nothing further** — the honorific never dropped inside that layer, and the everyday layer resuming immediately after.
+**DEPTH, worked out and stated plainly: MODERATE.** `[DERIVED]` **flagged for author confirmation at Check #21.** **Rule P29-13.7.3**'s moderate floor is *"a senior court official addressing the king,"* and **A16.3.2 populates that row with the crown's own senior office-holders, expressly including a Vice office — the standing class of a Great Officer's second.** He **is** a Great Officer's second: **the Grand Marshal's standing second for one of the two military orders, deputizing for the highest office in the kingdom's military within that order** (§7, §9). **The HIGHEST row is excluded on its own terms** — its population is *"a petitioner without office"* and he holds a substantial one. **THE ONE CONTINGENCY IS RECORDED RATHER THAN ASSUMED:** the **HIGH** row keys to service that is **NEW**, *"whatever their competence or their office's dignity,"* and **nothing in canon establishes when he came to his post** — so **if a scene establishes his service as new, the HIGH row governs instead and his portion becomes elements 1 and 3 (element 2 is no longer spoken, author, 2026-12-13).** On the record as it stands, **his portion at a formal opening is ELEMENT 1 ALONE, spoken ONCE, and nothing further** — the honorific never dropped inside that layer, and the everyday layer resuming immediately after.
 
 #### AUTHOR RULINGS ON ADDRESS
 

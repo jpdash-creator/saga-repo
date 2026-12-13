@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Behavioral Signature, Sections 11–12)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -283,7 +283,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 - **THE LAYER IS SET BY THE OCCASION, NEVER BY HER RANK** (A16.2 CAT-5, author ruling). **The one-question test: *is this scene a formal court opening or a petition?*** **No → LAYER 1, everyday: the palette's word, chosen by the formality of the setting, and NO STYLE AT ALL.** **Yes → LAYER 2, ceremonial: the graduated full style at her depth, spoken ONCE at the opening, then Layer 1 for the remainder.**
 - **THE SCENES HER §7 ACTUALLY PLACES HER IN ARE LAYER 1 WITHOUT EXCEPTION** `[DERIVED]` — road and dispatch traffic reaching the Queen's hall, the Queen's table on a working morning under the §7.3 deputies' attendance custom, and the Grand Marshal's own chain. **Layer 2 reaches her only when she is on the floor of a formal court opening.**
 - **HER DEPTH: MODERATE (Rule P29-13.7.3) — element 1 alone, once, at a formal opening.** `[DERIVED]` **Worked out from her own standing and flagged, because A16.3.2's MODERATE population list does NOT name her office.** The list reads *Great Officer; Vice office; clerk of record on his own court's floor; long-serving senior of the household.* The placement is therefore taken from **Rule P29-13.7.3's own words** — *"a senior court official addressing the king has a moderate formality floor"* — applied to a **named standing second of a Great Officer at §7.3** who sits at the Queen's table by that section's own custom. **The line she would speak:** *"Varys, King of the Azure Sky Kingdom. Your Majesty."* / *"Valia, Queen of the Azure Sky Kingdom. Your Majesty."* (A16.3.1 element 1, A16.3.2 MODERATE row.)
-- **⚠️ THE ONE CONDITIONAL ON THAT DEPTH, AND IT IS OPEN.** `[AUTHOR-PENDING]` *(Deferred by the author on 2026-10-17.)* A16.3.2's **HIGH** row keys to a single fact — *"anyone whose service is **new**, whatever their competence or their office's dignity."* **Whether her palace service is new is NOT ESTABLISHED in canon** (no tenure figure stands in this file). **If the author establishes her service as new, HIGH governs instead and the opening runs elements 1–3.** **This block does not decide it and derives nothing from any Part 39 registration to decide it.**
+- **⚠️ THE ONE CONDITIONAL ON THAT DEPTH, AND IT IS OPEN.** `[AUTHOR-PENDING]` *(Deferred by the author on 2026-10-17.)* A16.3.2's **HIGH** row keys to a single fact — *"anyone whose service is **new**, whatever their competence or their office's dignity."* **Whether her palace service is new is NOT ESTABLISHED in canon** (no tenure figure stands in this file). **If the author establishes her service as new, HIGH governs instead and the opening runs elements 1 and 3.** **This block does not decide it and derives nothing from any Part 39 registration to decide it.**
 
 **WHAT SHE CALLS — by register.** *(Basis column cites the kingdom block; every `[DERIVED]` row is flagged for author confirmation at the next Check #21.)*
 
