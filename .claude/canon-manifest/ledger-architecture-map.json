@@ -136,7 +136,7 @@
   "ledger_folder": "ledger-character-monster",
   "domain": "Monsters: Kinds and named Individuals of beasts that hold their own qi or are body-refined and dangerous from strength alone; depth tiers A to D (depth of record); sentient monsters reserved",
   "governing_parts": "Part 40 (Monster Law), Part 37 Area 3.10, Part 3, Part 6 (Area 12, Rule 6.5), Part 11, Part 16 Area 12.2, Part 19 Area 1.2, Part 39",
-  "template_source": "Part 37 Area 3.10 (authoritative) — thirteen-section Kind and Individual files plus registry tables in _index.md",
+  "template_source": "Part 37 Area 3.10 (authoritative) — fourteen-section Kind and Individual files plus registry tables in _index.md",
   "cs_ts_applicable": "YES — Section 2 (a Kind records a typical band; a wild monster with no technology contact sits at the low-technology end)"
  },
  {
@@ -148,7 +148,7 @@
  },
  {
   "ledger_folder": "ledger-manuals",
-  "domain": "Manuals: every manual (a written or encoded transmission text holding 5 to 15 Named Moves for one weapon type), its manual-borne Named Moves, the 79 weapon types, the kingdom stocks of Azure Sky and Gale, the personal manuals of individuals, and which character holds which manual (CSV files keyed by one ID scheme, queried by ID; the register of record for manual-borne moves until a move is first written in prose)",
+  "domain": "Manuals: every manual (a written or encoded transmission text holding 5 to 15 Named Moves for one weapon type), its manual-borne Named Moves, the 79 weapon types, the kingdom stocks of Azure Sky, Gale and Brackenhold, the personal manuals of individuals, and which character holds which manual, the cultivation axis (65 disciplines, 2,837 manuals), and the rename record with the retired-name list (CSV files keyed by one ID scheme, queried by ID; the register of record for manual-borne moves until a move is first written in prose)",
   "governing_parts": "Part 42 (Manual and Weapon Style Law), Part 6 (Areas 2 to 7 and 9, Rule 6.5), Part 33, Part 28 (Rule 20.8), Part 37, Part 3 Area 16.2, Part 4 Area 1",
   "template_source": "Part 37 Area 3.12 (the content is Part 42 Area 10) — CSV set with an _index.md design record, no entity files",
   "cs_ts_applicable": "NO (register; any CS%/TS% sits in the character's entry)"

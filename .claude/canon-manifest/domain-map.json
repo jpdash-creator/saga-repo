@@ -2,26 +2,26 @@
  {
   "domain": "Canon Governance and Audit",
   "authority_part": 1,
-  "authority_tier": 0,
+  "authority_tier": null,
   "sub_domains": "Authority tiers, domain routing, conflict resolution, audit law, ledger law, commands law, CCIA"
  },
  {
   "domain": "Meta-Canon Knowledge Graph + NSA",
   "authority_part": 34,
-  "authority_tier": 0,
+  "authority_tier": null,
   "sub_domains": "Inter-Part relationships, entity registry, CCIA run log, NSA framework"
  },
  {
   "domain": "Novel Book Structure",
   "authority_part": 2,
   "authority_tier": 1,
-  "sub_domains": "Phase/Section/Novel-Part/Chapter/Area five-tier hierarchy; the Area as the written unit (a complete scene, or a scene continued over consecutive Areas) with its size targets of 1,600, 1,800 or 2,000 words and passing range of 1,280 to 2,400, and the Area-to-Area carry-over rule; Area depth mandate; closure rules; the date line that opens every Area is the one lawful mark under the Area Title Block, and it is not narration for the size and Area rules (the date line itself is owned by Part 41)"
+  "sub_domains": "Phase/Section/Novel-Part/Chapter/Area five-tier hierarchy; the Area as the written unit (a complete scene, or a scene continued over consecutive Areas) with its size targets of 1,600, 1,800 or 2,000 words and passing range of 1,280 to 2,400 (an Area block of a Chapter built whole may state a raised or custom target), and the Area-to-Area carry-over rule; Area depth mandate; closure rules; the date line that opens every Area is the one lawful mark under the Area Title Block, and it is not narration for the size and Area rules (the date line itself is owned by Part 41)"
  },
  {
   "domain": "Cultivation Realm System",
   "authority_part": 3,
   "authority_tier": 1,
-  "sub_domains": "All cultivation realms, breakthrough conditions, realm classification, realm names"
+  "sub_domains": "All cultivation realms, breakthrough conditions, realm classification, realm names; the Relative Power Table and power comparison with the limit break and striving, lifespan, power density and the Heavenly Scale (Grades 0 to 17, Area 3.3), cultivation talent (Meridian Root), growth speed, damage tolerance and recovery, the energy reserve and qi architecture, meridians, cultivation environment and ambient energy, Qi Deviation"
  },
  {
   "domain": "Affinity, Heart and Soul Law",
@@ -33,7 +33,7 @@
   "domain": "Combat Law",
   "authority_part": 5,
   "authority_tier": 1,
-  "sub_domains": "All forms of combat resolution, weapon discharge rules, psych-state modifiers, rank authority"
+  "sub_domains": "All forms of combat resolution: force legitimacy, escalation tiers E1 to E7 and the Formal Duel Protocol, engagement recognition, intensity containment, third-party and proxy combat, battlefield constraints, multi-faction chaos, leader death and command continuity, termination and victory, civil war, retreat and tactical reset, escalation coherence and writing a battle"
  },
  {
   "domain": "Move Taxonomy",
@@ -45,13 +45,13 @@
   "domain": "Fusion Law",
   "authority_part": 7,
   "authority_tier": 1,
-  "sub_domains": "Cultivation-Technology fusion mechanics, hybrid techniques"
+  "sub_domains": "The five fusion domains (affinity, cultivation path, cultivation-relic, technology-relic, cultivation-technology fusion), the fusion spectrum, hybrid techniques, stability and Failure Categories I to IV, fusion in combat and fusion narration"
  },
  {
   "domain": "Technology Scale",
   "authority_part": 8,
   "authority_tier": 1,
-  "sub_domains": "Technology tier system (Tiers 1–20), Type 8 domain levels, weapon tier source"
+  "sub_domains": "Technology tier system (Tiers 1–20), the fourteen Technology Type domains, Type 8 domain levels (weapon tier source), Type 9 domain levels (vehicle tier source), the Technology Ceiling, the Technology Axis (TA-1 to TA-20)"
  },
  {
   "domain": "Technology Growth Law",
@@ -69,7 +69,7 @@
   "domain": "Cultivation Energy Substance Law",
   "authority_part": 11,
   "authority_tier": 1,
-  "sub_domains": "CPM Grade 1–20, energy resource types, Heavenly Scale Grade 1–17"
+  "sub_domains": "Condensed Power Material: the five substance states (Power Crystal, Gem, Shard, Core, Divine Liquid), the fourteen substance grades per state (Grades 1 to 9, then Rare, Epic, Legendary, Ancient, Mythic), formation, affinity typing, usage, absorption, hazard, fuel, Beast Cores, currency and technology use"
  },
  {
   "domain": "Energy Relics and Artifacts",
@@ -81,13 +81,13 @@
   "domain": "World Systems and Location",
   "authority_part": 13,
   "authority_tier": 1,
-  "sub_domains": "All location tiers (Village through Galaxy), Three Universal Axes, Sacred Ground, Void Zones, climate, weather and seasons (the in-world facts of the seasons, weather and climate stay here and are set by the first Area that shows them; the calendar itself, the year, the months and the week, belongs to Part 41)"
+  "sub_domains": "The sixteen location tiers (Village through the Primordium / Absolute Chaos), Ambient Energy Class, Affinity Profile, Special Zone status, settlement and political territory classification, Sacred Ground, Energy Formation, Void, Dimensional, Resonance Plane and Ruins Zones, environmental and cross-location interaction,climate, weather and seasons (the in-world facts of the seasons, weather and climate stay here and are set by the first Area that shows them; the calendar itself, the year, the months and the week, belongs to Part 41)"
  },
  {
   "domain": "Cosmic Measurement System",
   "authority_part": 14,
   "authority_tier": 1,
-  "sub_domains": "CMS real-world metric units, astronomical units, weapon range (authoritative)"
+  "sub_domains": "CMS real-world metric units, astronomical units, distance thresholds by cosmological scale, soul sense ranges and technique reach by realm, sensor, communication and weapon ranges by technology tier (authoritative), formation array distances, Sacred Ground influence zones, distance narration standards"
  },
  {
   "domain": "Travel Law",
@@ -99,7 +99,7 @@
   "domain": "Character Classification",
   "authority_part": 16,
   "authority_tier": 1,
-  "sub_domains": "What constitutes a character, character tiers, Classification fields, Ledger routing"
+  "sub_domains": "What constitutes a character, classification by cultivation, technology, role and location, Classification fields, power equivalence, special character types and young characters, Ledger routing (the depth tiers are Part 18 Area 6.3 and Part 19 Area 1.2)"
  },
  {
   "domain": "Hero Law",
@@ -117,13 +117,13 @@
   "domain": "Side Character Law",
   "authority_part": 19,
   "authority_tier": 1,
-  "sub_domains": "Side character tiers A/B/C, Mentor Death Law, ledger-character-side"
+  "sub_domains": "Side character Depth Spectrum Tier A to D, Mentor Death Law, ledger-character-side"
  },
  {
   "domain": "Ideology Law",
   "authority_part": 20,
   "authority_tier": 1,
-  "sub_domains": "Ideology Instability State (IS-state), IE events, Ideology Ledger Section 4"
+  "sub_domains": "Ideological Stability States (IS-1 to IS-5),IE events, Ideology Ledger Section 4"
  },
  {
   "domain": "Civilization Law",
@@ -135,19 +135,19 @@
   "domain": "Faction Law",
   "authority_part": 22,
   "authority_tier": 1,
-  "sub_domains": "Faction classification, faction CS%/TS% reference ranges, SII"
+  "sub_domains": "Faction classification (the twenty-two faction categories and the SCL-1 to SCL-16 scale codes), SII, faction governance (faction CS%/TS% reference ranges are Part 31 Area 21.8)"
  },
  {
   "domain": "Affiliation Law",
   "authority_part": 23,
   "authority_tier": 1,
-  "sub_domains": "Character-to-faction/civilization bonds, affiliation mechanics"
+  "sub_domains": "Inter-faction affiliation and relationship governance: the Affiliation Spectrum (AFF-1 to AFF-14), structural, peer, antagonistic, hidden and unknowing affiliation, formation and transformation, affiliation webs, and the individual character's experience of affiliation"
  },
  {
   "domain": "Information and Secrecy Law",
   "authority_part": 24,
   "authority_tier": 1,
-  "sub_domains": "Information tiers, secrecy doctrine, intelligence assets, Tier I Sovereign Secrets; the ledger-society-information folder stores all information, including a register row for every named document and every named agreement, treaty or accord"
+  "sub_domains": "Information tiers, secrecy doctrine, reputation as information (who knows what; its value and spread as a consequence are Part 27's),intelligence assets, Tier I Sovereign Secrets; the ledger-society-information folder stores all information, including a register row for every named document and every named agreement, treaty or accord"
  },
  {
   "domain": "Culture and Social Law",
@@ -165,19 +165,19 @@
   "domain": "Consequence Law",
   "authority_part": 27,
   "authority_tier": 1,
-  "sub_domains": "CSS arcs, consequence magnitude scale, consequence evasion"
+  "sub_domains": "CSS arcs, consequence magnitude scale, consequence evasion, the value and spread of reputation as a consequence (reputation as information is Part 24's)"
  },
  {
   "domain": "Creative Flexibility Law",
   "authority_part": 28,
   "authority_tier": 0,
-  "sub_domains": "Negotiable vs. Locked Canon, Tier 1/Tier 2 flexibility, prose-to-Base-Info conversion; the Entity Naming Law (Area 20), including named items: their italic form, roman inside an italic passage, and their Gate 2 register (Rule 20.8): the Types of item, relics and artifacts as items, the article that is never part of a name, the emphasis guard, and named documents (italic) and agreements (roman) registered in ledger-society-information (Rules 20.8.1 to 20.8.7)"
+  "sub_domains": "Negotiable vs. Locked Canon, Tier 1/Tier 2 flexibility, prose-to-Base-Info conversion; the Entity Naming Law (Area 20), including named items: their italic form, roman inside an italic passage, and their Gate 2 register (Rule 20.8): the Types of item, relics and artifacts as items, the article that is never part of a name, the emphasis guard, and named documents (italic) and agreements (roman) registered in ledger-society-information (Rules 20.8.1 to 20.8.7); Prose Depth and the Depth Pillars (Area 4), the Authorization Protocol (Area 9), Prohibited Creative Acts (Area 12), Narration Standards (Area 13), the Contextual Earning Law (Area 15), the Lore Creation Law (Area 17), the Structural Naming Mandate (Area 18), the Decision Consultation Gate (Area 19)"
  },
  {
   "domain": "Dialogue and Social Interaction",
   "authority_part": 29,
   "authority_tier": 0,
-  "sub_domains": "Dialogue standards, social interaction mechanics, cross-language and species speech, idiom, oaths and proverbs"
+  "sub_domains": "Dialogue standards, social interaction mechanics, cross-language and species speech, idiom, oaths and proverbs; the em-dash and contraction bars, the Flowing Dialogue and Directness standards, character voice and prosody (Area 4), relational address, the MHDAI, Cultivation Visibility and the Level-Once Rule (Rule 29.12.1.3), channel forms"
  },
  {
   "domain": "Novel Macro Story Law",
@@ -189,7 +189,7 @@
   "domain": "Cultivation-Technology Synergy",
   "authority_part": 31,
   "authority_tier": 1,
-  "sub_domains": "CS%/TS% system, 10-band definitions, interaction zones, all entity CS%/TS% governance"
+  "sub_domains": "CS%/TS% system, 10-band definitions, interaction zones, all entity CS%/TS% governance; the Three Pillars of synergy capacity, Integration Models A to D, Integrated Practitioners, the Equalizer Effect, synergy access, limits and advancement"
  },
  {
   "domain": "Vehicle Law",
@@ -207,7 +207,7 @@
   "domain": "Content Density Law",
   "authority_part": 35,
   "authority_tier": 1,
-  "sub_domains": "CDL-2 eleven independent content categories scored 0–100% (Emotions and Character Development named); four Universal Anchor Floors (Combat, Cultivation Growth, Dialogue & Social Interaction, Lore & World-Building); Area scoring protocol, word-count-weighted Section aggregates and four-level enforcement pyramid with Section Override Protocol; Phase 1 Section × Category Low–Anchor–High target table; Completeness Indicator formats (Area, Chapter, Section) and report order; governing laws CDL2-L1 through CDL2-L7 with the content floor and the Named-Move runs counted over Areas; supersession of the retired CDL-1 framework"
+  "sub_domains": "CDL-2 eleven independent content categories scored 0–100% (Emotions and Character Development named); four Universal Anchor Floors (Combat, Cultivation Growth, Dialogue & Social Interaction, Lore & World-Building); Area scoring protocol, word-count-weighted Section aggregates and three-level enforcement pyramid (Levels 2 to 4) with Section Override Protocol; Phase 1 Section × Category Low–Anchor–High target table; Completeness Indicator formats (Area, Chapter, Section) and report order; governing laws CDL2-L1 through CDL2-L8 with the content floor and the Named-Move runs counted over Areas; supersession of the retired CDL-1 framework"
  },
  {
   "domain": "Narration Novel Thematic Law",
@@ -249,13 +249,13 @@
   "domain": "Manuals and Weapon Style",
   "authority_part": 42,
   "authority_tier": 1,
-  "sub_domains": "Manuals as the written or encoded transmission texts (Part 6 Method L-2) that hold 5 to 15 Named Moves for exactly one weapon type; the eight grades (Basic, Intermediate, Advanced, Elite, Signature, Fusion, Catastrophic, Mythic) with their fixed move-type composition, the rounding rule and the 8-grade by N=5..15 composition table; Known but Latent (each move in a held manual is Usable, Conditional or Latent for a character, computed from the unamended Part 6 Access Table) and the general Seal Rule (an effective-realm cap plus a blocked-type list, as the Olympus Suppression Seal binds Hercules and Bison); School Moves versus a personal Signature (the Part 6 identity binding amended in scope, purpose kept); the five realm bands M1, M2, XT, CF and DV and the per-grade distribution; the four requirement ladders (energy, cultivation, affinity, sovereignty) and their per-grade defaults; acquisition channels, institutions, access, copy-control and rarity; learning and mastery with manuals (Novice start, no skipping); the registry of the 79 weapon types and the relation of a style to the Part 33 technology weapon taxonomy (Tier 3 handling sheet in Phase 1); the Manual Ledger ledger-manuals (CSV files keyed by one ID scheme, exact headers, checks and the read-only manual_ledger_query.py); characters, kits and the eligibility rule for Tier C and Tier D characters; manual titles as plain-italic named items and manual moves as bold-italic Named Moves, the Azorion and Gale registers; narration standards N42-1 to N42-9; and the amendments required of Parts 6, 12, 17, 18, 19, 28, 33 and 37"
+  "sub_domains": "Manuals as the written or encoded transmission texts (Part 6 Method L-2) that hold 5 to 15 Named Moves for exactly one weapon type; the eight grades (Basic, Intermediate, Advanced, Elite, Signature, Fusion, Catastrophic, Mythic) with their fixed move-type composition, the rounding rule and the 8-grade by N=5..15 composition table; Known but Latent (each move in a held manual is Usable, Conditional or Latent for a character, computed from the unamended Part 6 Access Table) and the general Seal Rule (an effective-realm cap plus a blocked-type list, as the Olympus Suppression Seal binds Hercules and Bison); School Moves versus a personal Signature (the Part 6 identity binding amended in scope, purpose kept); the five realm bands M1, M2, XT, CF and DV and the per-grade distribution; the four requirement ladders (energy, cultivation, affinity, sovereignty) and their per-grade defaults; acquisition channels, institutions, access, copy-control and rarity; learning and mastery with manuals (Novice start, no skipping); the registry of the 79 weapon types and the relation of a style to the Part 33 technology weapon taxonomy (Tier 3 handling sheet in Phase 1); the Manual Ledger ledger-manuals (CSV files keyed by one ID scheme, exact headers, checks and the read-only manual_ledger_query.py); characters, kits and the eligibility rule for Tier C and Tier D characters; manual titles as plain-italic named items and manual moves as bold-italic Named Moves, the Azorion and Gale registers; narration standards N42-1 to N42-9; and the amendments required of Parts 6, 12, 17, 18, 19, 28, 33 and 37; the cultivation axis (Area 16, 65 disciplines) and the rename record with the retired-name list"
  },
  {
   "domain": "Character Evolution Law",
   "authority_part": 43,
   "authority_tier": 1,
-  "sub_domains": "How every recorded character changes over the story: nothing recorded is permanently locked; who rules (the author for heroes and Tier A side characters, villains and monsters; the Gate 1 continuity-checker for Tier B, C and D with a recorded reason; the author always for an immutable; Gate 2 presents every evolution); what can evolve (the 36 Layers and 12 Signatures and the properties of Parts 16 to 20, 26, 27, 29, 40); the dated Evolution Entry (ADD, CHANGE, RETIRE) in character ledger Section 14, the base profile never overwritten, current profile = base plus entries; reset to a date the author names; a ruled evolution is not drift; no new command (detection inside Gate 1 Check #21 and Gate 2, send-back through /revise-area)"
+  "sub_domains": "How every recorded character changes over the story: nothing recorded is permanently locked; who rules (the author for heroes and for Tier A and Tier B characters, villains and monsters; the Gate 1 continuity-checker for Tier C and D with a recorded reason; the author always for an immutable and for a departure from a speaker's own recorded voice; Gate 2 presents every evolution); what can evolve (the 36 Layers and 12 Signatures and the properties of Parts 16 to 20, 26, 27, 29, 40); the dated Evolution Entry (ADD, CHANGE, RETIRE) in character ledger Section 14, the base profile never overwritten, current profile = base plus entries; reset to a date the author names; a ruled evolution is not drift; no new command (detection inside Gate 1 Check #21 and Gate 2, send-back through /revise-area)"
  },
  {
   "domain": "Battle Plausibility Law",
@@ -267,6 +267,6 @@
   "domain": "Situational Combat Mechanics Law",
   "authority_part": 45,
   "authority_tier": 1,
-  "sub_domains": "Which move a fighter uses in a specific situation: no order rule (any move a fighter holds and may use, at any point; no move of a higher type must follow or be paired with a lower-type move in a scene; the link codes of Part 42 are eligibility only); effort and fatigue, not sequence, are the limit; the Situation Frame of fourteen readings (ground and footing, space and cover, posture of both sides, reach and height, size and anatomy of people and beasts, tempo, numbers, people to protect, light and weather, witnesses, hands and weapon, injury and energy, intent and style); the posture table and the worked table of fifteen situations; cost, fatigue and the energy budget of a fight (a couple of Advanced moves can finish a fight); chaining, finishing and mercy; the Move Selection Test; the anti-patterns (fixed ladder, move-name spam, ignoring posture); the Situation line of the Chapter Spec Fight line; Gate 1 Check #24 (24-1 to 24-7 block, 24-8 reported as information); the Seal of Part 42 Rule 42.3.4.2 unchanged; future writing only, from Chapter 006"
+  "sub_domains": "Which move a fighter uses in a specific situation: no order rule (any move a fighter holds and may use, at any point; no move of a higher type must follow or be paired with a lower-type move in a scene; the link codes of Part 42 are eligibility only); effort and fatigue, not sequence, are the limit; the Situation Frame of fourteen readings (ground and footing, space and cover, posture of both sides, reach and height, size and anatomy of people and beasts, tempo, numbers, people to protect, light and weather, witnesses, hands and weapon, injury and energy, intent and style); the posture table and the worked table of fifteen situations; cost, fatigue and the energy budget of a fight (a couple of Advanced moves can finish a fight); chaining, finishing and mercy; the Move Selection Test; the anti-patterns (fixed ladder, move-name spam, ignoring posture); the Situation line of the Chapter Spec Fight line; Gate 1 Check #24 (24-1 to 24-7 block, 24-8 reported as information); the Seal of Part 42 Rule 42.3.4.2 unchanged; applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included"
  }
 ]

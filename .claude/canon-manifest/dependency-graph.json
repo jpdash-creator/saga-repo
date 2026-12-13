@@ -16,13 +16,6 @@
  {
   "dependent_part": 3,
   "authority_part": 4,
-  "topic": "Realm definitions require CPM Grade mappings",
-  "strength": "HARD",
-  "nsa_note": "Critical — core cultivation graph root"
- },
- {
-  "dependent_part": 3,
-  "authority_part": 4,
   "topic": "Cultivation realm progression requires soul system definitions",
   "strength": "HARD",
   "nsa_note": "High — parallel progression track"
@@ -30,7 +23,7 @@
  {
   "dependent_part": 4,
   "authority_part": 11,
-  "topic": "CPM Grade (14 levels per state) maps to energy resource grades",
+  "topic": "Affinity-aligned substances and soul resources that act on affinity and soul development are Part 11's (Areas 2.2 and 5.4)",
   "strength": "HARD",
   "nsa_note": "High — resource-to-practitioner link"
  },
@@ -121,21 +114,21 @@
  {
   "dependent_part": 8,
   "authority_part": 33,
-  "topic": "Type 8 domain levels are weapon tier source",
+  "topic": "Rule 15.8.4 reads the Part 33 defence-threshold table (Area 4.1, Rule 33.4.1) for technology weapons against cultivation shielding",
   "strength": "HARD",
-  "nsa_note": "Critical — weapon classification root"
+  "nsa_note": "Medium — defence-threshold table"
  },
  {
   "dependent_part": 4,
   "authority_part": 3,
-  "topic": "Soul system stages correspond to cultivation realm progression",
+  "topic": "Affinity levels, soul rungs and Heart effects are set against the realm ladder, talent, breakthrough and power rules of Part 3",
   "strength": "HARD",
   "nsa_note": "High — parallel soul-realm mapping"
  },
  {
   "dependent_part": 11,
   "authority_part": 4,
-  "topic": "Energy resource grades use CPM Grade framework",
+  "topic": "Affinity-typed substances are typed by the Part 4 affinity types (Area 1.3), and their resonance follows them (Part 11 Area 5)",
   "strength": "HARD",
   "nsa_note": "High — resource measurement system"
  },
@@ -149,9 +142,9 @@
  {
   "dependent_part": 12,
   "authority_part": 11,
-  "topic": "Relic energy function draws on Part 11 resource framework",
-  "strength": "SOFT",
-  "nsa_note": "Medium — energy interaction"
+  "topic": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values",
+  "strength": "HARD",
+  "nsa_note": "High — energy interaction"
  },
  {
   "dependent_part": 12,
@@ -170,21 +163,14 @@
  {
   "dependent_part": 13,
   "authority_part": 4,
-  "topic": "Energy Field rating maps to CPM Grade",
+  "topic": "A location's Affinity Profile names its affinities by the Part 4 affinity types (Part 13 Area 2.4)",
   "strength": "HARD",
   "nsa_note": "High — world-to-practitioner energy"
  },
  {
   "dependent_part": 13,
-  "authority_part": 16,
-  "topic": "Location-Character Context table maps character tiers to location tiers",
-  "strength": "HARD",
-  "nsa_note": "High — compatibility constraint"
- },
- {
-  "dependent_part": 13,
   "authority_part": 31,
-  "topic": "Location CS%/TS% reference ranges source from Part 13 World Classification",
+  "topic": "Sacred Ground Synergy Step-Up and technology approximation of Sacred Ground are regulated by Part 31 Area 10",
   "strength": "HARD",
   "nsa_note": "High — world synergy root"
  },
@@ -289,7 +275,7 @@
  {
   "dependent_part": 17,
   "authority_part": 31,
-  "topic": "Hero CS%/TS% stored in Ledger Section 2 per Part 31 Area 21.3",
+  "topic": "Hero CS%/TS% stored in Ledger Section 2 per Part 31 Area 21.4 (Rule 21.4.1)",
   "strength": "HARD",
   "nsa_note": "High — ledger state"
  },
@@ -317,7 +303,7 @@
  {
   "dependent_part": 18,
   "authority_part": 31,
-  "topic": "Villain CS%/TS% stored in Ledger Section 2 per Part 31 Area 21.3",
+  "topic": "Villain CS%/TS% stored in Ledger Section 2 per Part 31 Area 21.4 (Rule 21.4.1)",
   "strength": "HARD",
   "nsa_note": "High — ledger state"
  },
@@ -331,7 +317,7 @@
  {
   "dependent_part": 19,
   "authority_part": 31,
-  "topic": "Side character CS%/TS% per Part 31 Area 21.3",
+  "topic": "Side character CS%/TS% per Part 31 Area 21.4 (Rule 21.4.1)",
   "strength": "HARD",
   "nsa_note": "High — ledger state"
  },
@@ -408,7 +394,7 @@
  {
   "dependent_part": 24,
   "authority_part": 31,
-  "topic": "Integration-model knowledge is synergy-sensitive (Part 31 Area 21.14)",
+  "topic": "Integration-model knowledge is synergy-sensitive (Part 31 Area 18)",
   "strength": "HARD",
   "nsa_note": "High — information exposure"
  },
@@ -604,14 +590,14 @@
  {
   "dependent_part": 37,
   "authority_part": 3,
-  "topic": "Character schema templates include Cultivation Realm field (Part 3 definitions)",
+  "topic": "Character schema templates include Cultivation Realm and Meridian Root fields (Part 3 definitions)",
   "strength": "HARD",
   "nsa_note": "High — schema field dependency"
  },
  {
   "dependent_part": 37,
   "authority_part": 4,
-  "topic": "Character schema templates include Affinity Type, Meridian Root, Soul Talent, Heart Level fields (Part 4)",
+  "topic": "Character schema templates include Affinity Type, Soul Talent, Heart Level fields (Part 4)",
   "strength": "HARD",
   "nsa_note": "High — schema field dependency"
  },
@@ -709,9 +695,9 @@
  {
   "dependent_part": 37,
   "authority_part": 27,
-  "topic": "Character schemas include Consequence Arc section (Part 27 CSS arc fields)",
-  "strength": "SOFT",
-  "nsa_note": "Medium — consequence section dependency"
+  "topic": "Character schemas include Consequence Arc section (Part 27 CSS arc fields) and the standing debt or limit in Section 13",
+  "strength": "HARD",
+  "nsa_note": "High — consequence section dependency"
  },
  {
   "dependent_part": 37,
@@ -730,7 +716,7 @@
  {
   "dependent_part": 37,
   "authority_part": 31,
-  "topic": "All schema templates include CS%/TS% fields per Part 31 Area 21.3–21.12",
+  "topic": "All schema templates include CS%/TS% fields per Part 31 Areas 21.4–21.13",
   "strength": "HARD",
   "nsa_note": "High — synergy field dependency"
  },
@@ -1004,8 +990,7 @@
   "dependent_part": 38,
   "authority_part": 28,
   "topic": "Spec-settled items are valid decision inputs under Part 28 Rule 19.4, and so are the settled items of a confirmed Section Spec or Novel-Part Spec, carried into the Chapter Spec and recorded with their source in its Audit and Settlement Notes (Rule 19.3 category 1 and the Rule 19.4 No-Asking list); Rule 19.4 persistent consultation until 100% clarity cross-refers Part 38 Rule 38.13, the one definition that governs the three spec builds; pacing and size are decided per Area in the Chapter Spec and carried at writing, never asked again; Establishment boundary per Rule 18.4.4 for structural names (proposed vs locked-at-Gate-1) and Area 20.3 for in-world names (proposed vs locked-at-Gate-2), with no Establishment tag stored in a Section Spec or Novel-Part Spec and Rules 18.4.1 to 18.4.3 applied to their working labels as advice only; MAJOR/MINOR name consultation split per Area 20.4; Rule 18.7 Position Header ranges draw through the spec-backed brackets; no pacing question is asked at writing time",
-  "strength": "HARD",
-  "nsa_note": "Critical — DCG, naming, and Establishment interface"
+  "strength": "HARD",  "nsa_note": "Critical — DCG, naming, and Establishment interface"
  },
  {
   "dependent_part": 38,
@@ -1032,8 +1017,8 @@
   "dependent_part": 38,
   "authority_part": 37,
   "topic": "NOT-a-ledger delineation: Part 37 does not govern the spec folder (absent from the Area 4 Ledger Folder Registry; C-38 skips it); specs reference ledger entries by name/ref and never restate their content; ledger supersedes spec",
-  "strength": "SOFT",
-  "nsa_note": "Medium — domain boundary with ledger law"
+  "strength": "HARD",
+  "nsa_note": "High — domain boundary with ledger law"
  },
  {
   "dependent_part": 2,
@@ -1080,7 +1065,7 @@
  {
   "dependent_part": 39,
   "authority_part": 27,
-  "topic": "Part 27 grades consequence; Part 39 Layer L28 renders aftermath conduct and never sets a CSS grade",
+  "topic": "Part 27 grades consequence, reputation as a consequence among them; Part 39 Layer L28 renders aftermath conduct and never sets a CSS grade",
   "strength": "HARD",
   "nsa_note": "High — binding constraint"
  },
@@ -1158,13 +1143,13 @@
   "dependent_part": 39,
   "authority_part": 2,
   "topic": "Part 2 owns POV governance and the four combat elements; Part 39 supplies their per-character content",
-  "strength": "SOFT",
-  "nsa_note": "Low — informational reference"
+  "strength": "HARD",
+  "nsa_note": "High — binding constraint"
  },
  {
   "dependent_part": 39,
   "authority_part": 24,
-  "topic": "Part 24 owns information and reputation as assets; Part 39 Layers L09/L33 own concealment mechanics and perception",
+  "topic": "Part 24 owns information state and tiers, reputation as information among them; Part 39 Layers L09/L33 own concealment mechanics and the perceptual half of reputation",
   "strength": "SOFT",
   "nsa_note": "Low — informational reference"
  },
@@ -1172,8 +1157,8 @@
   "dependent_part": 39,
   "authority_part": 4,
   "topic": "Part 4 owns affinity, soul and Heart; Part 39 Layer L24 owns the conduct of practising them",
-  "strength": "SOFT",
-  "nsa_note": "Low — informational reference"
+  "strength": "HARD",
+  "nsa_note": "High — binding constraint"
  },
  {
   "dependent_part": 37,
@@ -1389,8 +1374,8 @@
   "dependent_part": 38,
   "authority_part": 28,
   "topic": "Part 38 Rule 9.6.4 (the shape of a question in all three spec builds) reads Part 28 Rule 20.9: naming is never offered as a cost, risk or downside of an option, and the named version is the recommended one; a name proposed in a spec stays a proposal (Rule 1.3.2)",
-  "strength": "SOFT",
-  "nsa_note": "Medium — consultation interface"
+  "strength": "HARD",
+  "nsa_note": "High — consultation interface"
  },
  {
   "dependent_part": 40,
@@ -1578,8 +1563,8 @@
   "dependent_part": 40,
   "authority_part": 38,
   "topic": "Part 40 and Part 38: the template section 3 standing exclusion for sentient monsters (Law P30-L9), monsters in the Behavioral Plan by Kind and tier, and the Phase 1 Kind defined and named at its Chapter Spec as a proposed name (Part 38 Rule 1.3.2)",
-  "strength": "HARD",
-  "nsa_note": "High — spec planning"
+  "strength": "SOFT",
+  "nsa_note": "Medium — spec planning"
  },
  {
   "dependent_part": 40,
@@ -1634,8 +1619,8 @@
   "dependent_part": 41,
   "authority_part": 13,
   "topic": "Part 41 Areas 2 and 10 leave to Part 13 Area 27 the climate, the weather, the in-world season names and the length of daylight (left open until the first Area that shows them) and read Saha's 26-hour day from it; the season words of the month table are plan words only",
-  "strength": "SOFT",
-  "nsa_note": "Medium — seasons and Saha day"
+  "strength": "HARD",
+  "nsa_note": "High — seasons and Saha day"
  },
  {
   "dependent_part": 41,
@@ -1655,8 +1640,8 @@
   "dependent_part": 41,
   "authority_part": 16,
   "topic": "Part 41 Area 8 reads Part 16 Rule 16.16.1.1 (age counted in a Saha calendar year) and derives the eight birth years and the age on a date from it",
-  "strength": "SOFT",
-  "nsa_note": "Medium — age and birth year"
+  "strength": "HARD",
+  "nsa_note": "High — age and birth year"
  },
  {
   "dependent_part": 41,
@@ -1669,8 +1654,8 @@
   "dependent_part": 41,
   "authority_part": 25,
   "topic": "Part 41 Area 7 fixes the Twin Oath and the Gale Ascent by month and day and Area 3 lets a market day or a rite name a weekday; what a festival or an observance is, requires, forbids and costs stays Part 25's",
-  "strength": "SOFT",
-  "nsa_note": "Medium — festival days"
+  "strength": "HARD",
+  "nsa_note": "High — festival days"
  },
  {
   "dependent_part": 41,
@@ -1717,7 +1702,7 @@
  {
   "dependent_part": 14,
   "authority_part": 41,
-  "topic": "Part 14 Area 2 points at Part 41 Area 10: weeks and months are answered for Saha and a day of a journey is a Saha day",
+  "topic": "Part 14 Area 2 points at Part 41 Areas 2 and 3: weeks and months are answered for Saha and a day of a journey is a Saha day",
   "strength": "SOFT",
   "nsa_note": "Low — pointer"
  },
@@ -1759,7 +1744,7 @@
  {
   "dependent_part": 29,
   "authority_part": 41,
-  "topic": "Part 29 Rules 29.4.4.2 to 29.4.4.4 read the last paragraph of an Area; Part 41 Area 5 (Rule 41.5.6.1) sets the date line outside every such reading, carried through Part 2 Rule P2-Area-1a",
+  "topic": "Part 41 Area 5 (Rule 41.5.6.1): Part 29 Rules 29.4.4.2 to 29.4.4.4 do not count the date line",
   "strength": "SOFT",
   "nsa_note": "Low — last-paragraph readings"
  },
@@ -2215,8 +2200,8 @@
   "dependent_part": 45,
   "authority_part": 5,
   "topic": "Part 45 reads Part 5: end classes, battlefield footprint, writing a battle (Area 16); Part 5 is unchanged",
-  "strength": "SOFT",
-  "nsa_note": "Low - reads"
+  "strength": "HARD",
+  "nsa_note": "High - reads"
  },
  {
   "dependent_part": 45,
@@ -2266,5 +2251,159 @@
   "topic": "Part 45 reads Part 16 and Part 17 (combat signature) and Part 39 (behavioural style) to rank the moves that pass the Move Selection Test",
   "strength": "SOFT",
   "nsa_note": "Low - style"
+ },
+ {
+  "dependent_part": 2,
+  "authority_part": 6,
+  "topic": "Part 2 Rule 3.3.6: every combat Area satisfies Part 6 Move Taxonomy Law",
+  "strength": "HARD",
+  "nsa_note": "High — combat prose"
+ },
+ {
+  "dependent_part": 2,
+  "authority_part": 27,
+  "topic": "Part 2 Rule 3.3.6: any consequence of combat complies with Part 27 Consequence Law",
+  "strength": "HARD",
+  "nsa_note": "High — combat consequence"
+ },
+ {
+  "dependent_part": 2,
+  "authority_part": 29,
+  "topic": "Part 2 Rule 2.3.6: dialogue satisfies Part 29 Dialogue and Social Interaction Law",
+  "strength": "HARD",
+  "nsa_note": "High — dialogue prose"
+ },
+ {
+  "dependent_part": 5,
+  "authority_part": 45,
+  "topic": "Part 5 Appendix A points to Part 45; Part 5 is unchanged",
+  "strength": "SOFT",
+  "nsa_note": "Low - pointer"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 31,
+  "topic": "Part 8 holds the technology-side thresholds for the integration models; Part 31 governs every synergy output",
+  "strength": "SOFT",
+  "nsa_note": "Medium — synergy interface"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 3,
+  "topic": "Cultivation realm progression sets what cultivation-assisted discovery is available to technology research (Part 9 Appendix A)",
+  "strength": "HARD",
+  "nsa_note": "High — cultivation-assisted discovery"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 4,
+  "topic": "Soul cultivation is the source of the soul-sense perception that Part 9 Area 6.6 credits with reference data for AI consciousness architecture",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 10,
+  "topic": "Scientific prerequisites of each tier are Part 10 Area 3; Part 9 governs how and when a civilization advances",
+  "strength": "HARD",
+  "nsa_note": "High — technology advancement pair"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 3,
+  "topic": "Realm progression sets the level and timing of cultivation contributions to science (Part 10 Appendix A)",
+  "strength": "HARD",
+  "nsa_note": "High — cultivation contributions to science"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 9,
+  "topic": "Part 10 holds what a discovery requires; Part 9 holds the timelines, resource and institutional prerequisites and acceleration figures",
+  "strength": "HARD",
+  "nsa_note": "High — technology advancement pair"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 3,
+  "topic": "Realm ladder and breakthrough, damage and recovery and CPM absorption physiology (Part 3 Areas 1, 4, 8 and 18)",
+  "strength": "HARD",
+  "nsa_note": "High — practitioner limits on substance use"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 33,
+  "topic": "A WS-VI or WS-VII weapon is classed by Part 33 Area 1.2; its deployment goes to the Part 21 Absolute Authorization Protocol",
+  "strength": "HARD",
+  "nsa_note": "High — joint authorization"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 21,
+  "topic": "Civilization tier sets the weapon tier ceiling; WS-VI and above need Part 21 authorization",
+  "strength": "HARD",
+  "nsa_note": "High — joint authorization"
+ },
+ {
+  "dependent_part": 32,
+  "authority_part": 11,
+  "topic": "Condensed Power Material fuels the P-IV Formation Drives; grade compatibility draws on Part 11 grades and absorption-conflict rules",
+  "strength": "SOFT",
+  "nsa_note": "Medium — vehicle fuel"
+ },
+ {
+  "dependent_part": 32,
+  "authority_part": 12,
+  "topic": "CHV formation arrays and drives are Part 12 objects; fuel storage meets Part 12 containment",
+  "strength": "SOFT",
+  "nsa_note": "Medium — vehicle formation arrays"
+ },
+ {
+  "dependent_part": 32,
+  "authority_part": 15,
+  "topic": "Technology travel mechanics, gates, FTL and infrastructure are Part 15; joint authority with Part 32",
+  "strength": "HARD",
+  "nsa_note": "High — joint travel authority"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 8,
+  "topic": "Technology tiers set which medical healing of the mind is available (Part 26 Area 8.1)",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 36,
+  "topic": "Shared Lightness (Part 26 Area 6.2.4) is rendered under Part 36 Area 27.5",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 38,
+  "topic": "The Emotional line of a Chapter Spec is written as a Part 26 Area 16 state (Standard N26-9)",
+  "strength": "SOFT",
+  "nsa_note": "Low — spec interface"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 30,
+  "topic": "The current Phase's technology ceiling in Part 30 Area 1 sets which weapon tiers can appear in the story",
+  "strength": "SOFT",
+  "nsa_note": "Medium — Phase technology ceiling"
+ },
+ {
+  "dependent_part": 38,
+  "authority_part": 40,
+  "topic": "Part 38 and Part 40 are mutual: the Chapter Spec defines and names a Phase 1 Kind, and the standing exclusion for sentient monsters applies",
+  "strength": "SOFT",
+  "nsa_note": "Medium — spec planning"
+ },
+ {
+  "dependent_part": 42,
+  "authority_part": 27,
+  "topic": "A successful Mythic-type move and each use of Revive is a Part 27 consequence event",
+  "strength": "SOFT",
+  "nsa_note": "Low — consequence event"
  }
 ]
