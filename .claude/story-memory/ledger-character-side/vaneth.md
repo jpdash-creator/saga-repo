@@ -367,7 +367,7 @@
 | **Unit-mates of his own contingent; any Gale person, ordinary matter** | **Birth name** | birth name, or the wind-name if the speaker chooses it to escalate; required only at the three named rites | `[DERIVED]` |
 | **Any Gale character under fourteen** | **Birth name only — no wind-name exists**, and no sworn register is available in either direction | **None exists** | `[DERIVED]` |
 | **The sovereign in office** | — | **"Sire"** (private) or **"Your Majesty"** (public) as the vocative; **"the King"** as the office-noun in indirect reference and in interior thought | `[DERIVED]` |
-| **The storm-keeper in office** | — | **"Madam"** (private) or **"Your Majesty"** (public) as the vocative; **"the Queen"**, same construction | `[DERIVED]` |
+| **The Queen in office** | — | **"Madam"** (private) or **"Your Majesty"** (public) as the vocative; **"the Queen"**, same construction | `[DERIVED]` |
 | **The Stone Tribunal** | — | **"Stone Tribunal"** as vocative; **and before the Tribunal a person must hold a wind-name, without exception of rank,** and what the Tribunal calls a person is `OPEN-AUTHOR` (author, 2026-12-12; kingdom §G16.1.7), an official court ruling; kingdom open item 2 is CONFIRMED | `[DERIVED]` — kingdom open item 2, flagged |
 | **The Wind-Council** | — | **"Wind-Council"** for the body; its members by their own terms | `[DERIVED]` |
 | **A governance-zone head** | Office-noun; the acknowledgment where the matter is official | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** | `[DERIVED]` |

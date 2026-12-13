@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Cultivation-Dominant Kingdom type (high cultivation focus, technology secondary; cultivation-dominant dual-track; CA and TA values are owned by aeries.md and aalia.md)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0
 
 ---
@@ -110,7 +110,7 @@ Aerion's direct descent runs through five named intervening sovereigns before Ae
 
 ### 5.3 — Ruling Authority
 
-The reigning sovereigns are **King Aeries** (Dragon-Human; tracked in aeries.md) and **Queen Aalia** (Dragon-Human; tracked in aalia.md); realms, CA and TA values are owned by aeries.md and aalia.md. Their heir is Prince **Aegon** (tracked in aegon.md). The throne is held by single oath under the wind; both sovereigns swear the same oath, with Aeries as primary wind-bearer and Aalia as primary storm-keeper (a canonical sub-distinction — wind is the steady sovereign force, storm is its kinetic manifestation; Aalia's storm-keeper role governs the kingdom's military wind-cultivation orders).
+The reigning sovereigns are **King Aeries** (Dragon-Human; tracked in aeries.md) and **Queen Aalia** (Dragon-Human; tracked in aalia.md); realms, CA and TA values are owned by aeries.md and aalia.md. Their heir is Prince **Aegon** (tracked in aegon.md). The throne is held by single oath under the wind; both sovereigns swear the same oath, with the King holding the executive authority and the Queen holding the counter-sign for military-force matters (a canonical sub-distinction — wind is the steady sovereign force, storm is its kinetic manifestation; the Queen's office governs the kingdom's military wind-cultivation orders).
 
 The royal seat is the **Aerie Palace**, a highland fortress-monastery on the Aerie Plateau, built into and around a natural wind-carved stone formation. The palace has no walls in the ordinary sense — its defenses are altitude, wind-cultivation wards, and the sworn dragon-lineage cultivators who garrison it. Petitioners arriving at the palace must undergo the **Wind Crossing** — a ritual passage along an exposed stone causeway where the ambient wind is said to "measure the petitioner's intent." Refusal of a petitioner by the palace-wind is canonically rare and treated as an omen.
 
