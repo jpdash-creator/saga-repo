@@ -41,7 +41,7 @@ for an explicit amendment decision every time, never silently proceeds
 
 ## Rename pass (Part 28 Rule 18.4.4)
 
-Retitling a delivered Chapter or Area is one pass of this command with the container as the entity. The author names the old and the new name, and that ruling is the Canon amendment Step 2 asks for. The pass rewrites the old name to the new one in every ledger event row that carries one of the container's Reference Codes, keeps each row's full name-chain (Part 28 Rule 18.3.4) and changes nothing else. `/revise-area` is needed only for a Chapter name.
+Retitling a delivered Chapter or Area is one pass of this command with the container as the entity. The author names the old and the new name, and that ruling is the Canon amendment Step 2 asks for. The pass rewrites the old name to the new one in every ledger event row that carries one of the container's Reference Codes, keeps each row's full name-chain (Part 28 Rule 18.3.4) and changes nothing else. `/revise-area` is needed only for a Chapter name. How the file pair of a Chapter built whole (one Chapter file and no Area files) takes a new name is `OPEN-AUTHOR`: no route is set, and the author rules it when such a rename is first needed (author, 2026-12-12).
 
 ## Failure/abort
 
