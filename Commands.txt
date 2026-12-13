@@ -1,0 +1,60 @@
+Status and story lookup
+Command	What it does
+/status	Shows the current position, story date, spec status, and open ledger work.
+/load-canon	Refreshes the session with current canon, specs, ledgers, and story position.
+/find <name or phrase>	Searches written prose and ledgers.
+/timeline [section]	Shows planned and recorded dates, locations, and time skips.
+/threads	Lists open setups, promises, cliffhangers, and carried threads.
+/area-history [N]	Lists the last N written Areas. Defaults to five.
+/chapter-summary [chapter]	Summarizes what happened in a chapter.
+/preview-chapter	Previews the current chapter’s assembled Area prose.
+/pause	Pauses an in-progress workflow cleanly.
+
+
+Planning, writing, and revision
+Command	What it does
+/section-spec [build|revise|show|complete] [ref]	Manages the Section plan.
+/part-spec [build|revise|show|complete] [ref]	Manages the Novel-Part plan and its chapter list.
+/chapter-spec [build|review|revise|show|complete] [ref]	Manages the detailed chapter plan and its approval.
+/start-story	Reviews or builds the opening spec chain and proceeds to Chapter 1.
+/create-chapter <chapter> [section] [part] [phase]	Drafts one whole chapter from its confirmed spec, audits it, and saves it after approval.
+/next-area	Drafts the next Area in the by-Area workflow.
+/next-chapter, /next-part, /next-section, /next-phase	Advance at the respective story boundary, with planning or writing as the workflow calls for.
+/revise-area <area>	Makes a targeted revision to a written Area.
+/revise-chapter <chapter ref> <change>	Makes a targeted revision to a whole-built chapter.
+/redraft-area <area>, /redraft-chapter [chapter]	Rewrite the selected Area or chapter from its plan. These replace existing work and require confirmation.
+
+
+Characters, ledgers, and audits
+Command	What it does
+/new-character <name> <role>	Creates the baseline record for a major character or monster.
+/character-behavior <name>	Registers or reviews a character’s Behavioral Signature.
+/character-sheet <name>	Produces a readable character profile from the ledger.
+/review-ledger <entity>	Displays the entity’s current ledger entry.
+/update-ledger <entity>	Makes a targeted ledger correction or addition.
+/canon-check <passage or claim>	Checks a specific passage or claim against canon.
+/ideology-audit <name>	Checks a character’s ideological development.
+/consequence-audit <name>	Checks whether established consequences carry through the character’s arc.
+/force-ledger-audit	Reconciles ledgers against accepted prose and previews proposed changes for confirmation.
+/run-canon-audit [chapter or section]	Runs the formal canon and workflow audit. Its current parallel execution requirement exceeds this Codex session’s capacity.
+
+
+Export and artwork
+Command	What it does
+/chapter-builder <chapter> [section] [part] [phase]	Condenses a completed by-Area chapter into Markdown and Word after review.
+/compile-phase [phase], /compile-phase-md [phase]	Compiles a phase into Word or Markdown.
+/compile-novel, /compile-novel-md	Compiles completed phases into a single Word or Markdown manuscript.
+/create-image-phase <phase>	Generates a phase icon in PNG and SVG.
+/create-image-section <phase> <section>	Generates a section icon in PNG and SVG.
+
+
+Reset, rewind, and restore
+Command	What it does
+/reset-chapter [chapter]	Clears one chapter’s written material and reopens it for drafting.
+/reset-phase <phase>	Clears a phase’s written material and reopens it for drafting.
+/rewind-to <area, chapter or section ref>	Archives written material after the specified point and reconciles story state.
+/restore-archive <YYYY-MM-DD_HHMM>	Restores one archive and reconciles the ledgers, specs, and scores.
+/reset-ledgers	Clears ledger history while preserving written prose, specs, and agent memory.
+/reset-story	Clears written prose and ledger history while preserving specs and agent memory. Spec statuses roll back to reflect the reset.
+/clean-slate	Clears written chapters and their recorded history for a rewrite while keeping specs, settled rulings, and agent memory.
+/hard-reset	Clears written prose, deletes the spec chain, and wipes agent memory. Ledger entity descriptions survive.
