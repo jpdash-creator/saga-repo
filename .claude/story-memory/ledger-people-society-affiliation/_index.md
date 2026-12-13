@@ -3,7 +3,7 @@
 **Ledger Domain:** People & Society — Affiliation Agreements, Faction-Pair Relationship Rows and Combined-Force Files
 **Governed By:** Part 37 (Ledger Schema Law), Part 23 (Affiliation Law)
 **Template:** Part 37 Area 3.3 — Schema Template: Affiliation Agreement Ledger
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-13
 **Index Version:** 10.0
 **Total Entries:** 5 (Named Affiliation Agreements: 4; Registry B pair rows: 1; Combined-Force Files: 0 — the Northern Accord Expeditionary Wing is listed in Registry C by cross-reference to its faction ledger)
 
@@ -48,8 +48,8 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Parties | Established |
 |---|---|---|---|---|---|---|---|
-| The Northern Accord | AFF-3 Strategic Partnership | Not yet established | northern-accord.md | Active | 2026-12-13 | Azure Sky Kingdom + Gale Kingdom + the Three Moon Sects (Fallen, Full, Dark) as a bloc of observers (contested, P30-L8) | Pre-story |
-| The Lyraen River Compact | AFF-5 Cooperation Compact (multi-party, not preferential) | Not yet established | lyraen-river-compact.md | Active | 2026-09-29 | Azure Sky + Gale + Southern March kingdoms (Saltmere + Ironshore identified as candidate signatories via kingdom-lore cross-reference; full party list partially established) | Pre-story |
+| The Northern Accord | AFF-3 Strategic Partnership | Not yet established | northern-accord.md | Active | 2026-12-12 | Azure Sky Kingdom + Gale Kingdom + the Three Moon Sects (Fallen, Full, Dark) as a bloc of observers (contested, P30-L8) | Pre-story |
+| The Lyraen River Compact | AFF-5 Cooperation Compact (multi-party, not preferential) | Not yet established | lyraen-river-compact.md | Active | 2026-12-11 | Azure Sky + Gale + Southern March kingdoms (Saltmere + Ironshore identified as candidate signatories via kingdom-lore cross-reference; full party list partially established) | Pre-story |
 | Southern March Framework | AFF-6 Non-Aggression Pact (estimated) | Not yet established | — | Active | — | Azure Sky + Border Kingdoms of Southern March + southern neighbors | Pre-story |
 | Second Bilateral Infrastructure Accord | Not yet established | Not yet established | — | Historical (pre-story); present force not established | — | Azure Sky + Gale | Pre-story |
 

@@ -74,7 +74,8 @@ written?** World and plan stay. Written history goes.
 
 - `PRESENT TENSE STATE` that written Chapters produced (a wound, a loss, a changed rank earned
   on page) returns to the story-start state. A change the plan schedules stays in the spec only.
-- Spec header: `**Last Sync:** none`; built-against stamp `story start`; `Last Updated` today.
+- Spec header: built-against stamp `story start`; `Last Updated` today; on a Chapter Spec also
+  `**Last Sync:** none` (a Section Spec and a Novel-Part Spec hold no such line, Part 38 Rule 11.3.1).
 
 When a line cannot be sorted by these rules, keep it and list it for the author. Never delete a
 file. Edit by line; do not rewrite whole files.

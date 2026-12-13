@@ -3,7 +3,7 @@
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
 **Spec Status:** CONFIRMED
 **Spec Version:** v1.1 | **Confirmed:** v1.1 on 2026-10-07 via [CONFIRM SPEC] (the whole-build version of Chapter 002; v1.0 confirmed 2026-10-07)
-**Last Updated:** 2026-12-12 | **Last Sync:** none
+**Last Updated:** 2026-12-13 | **Last Sync:** none
 **Light Continuity Audit:** run by the Continuity Checker on 2026-10-07 on the v1.1 draft (0 FAIL; its WARNs answered by the author), then a final sweep re-read the draft before the confirm (0 FAIL; its five new WARNs answered) (Rule 3.3.1)
 **Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section; calendar 1247.1.1 / PD 1), 2026-12-07. Ledger entries the Chapter leans on, by name only: the two hero files `hercules` and `bison` and the hero index; the species entry `minotaur`; the place entries `azure-sky-kingdom`, `nine-suns-continent`, `greenhollow-cross` and `skyvein-forest` and the location index; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves` (neither holds a row this Chapter uses yet); the monster index `ledger-character-monster` (a person of any species is not entered there: the Minotaur is a species and Bison a hero); the side-character index; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
 
@@ -520,7 +520,7 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Section 5, Area 01, Place, in-story time, weather and light** — From: the ledgers (`azure-sky-kingdom`, its border village line; the two hero files) and the author's descriptions of 2026-10-06; the weather values are the planner's draft, since Part 41 fixes no hour of dawn and no length of daylight (2026-10-07).
 
 **Inherited from Novel-Part Spec 1.1.1 (Chapter 002 items and deferrals)**
-- **Header, Protagonist Thread Map (viewpoint)** — Inherited from Novel-Part Spec 1.1.1: Hercules holds the viewpoint in Chapter 002, Bison in Chapter 006 and Hercules in Chapter 008 (answered 2026-10-05; carried 2026-10-07).
+- **Header, Protagonist Thread Map (viewpoint)** — Inherited from Novel-Part Spec 1.1.1: Hercules holds the viewpoint in Chapter 002, Bison in Chapter 006 and Hercules in Chapter 008 (answered 2026-10-05; carried 2026-10-07). Pointer (2026-12-13): this dated note stands as history; Novel-Part Spec 1.1.1 now plans three viewpoints in Chapter 006 and five in Chapter 008.
 - **Header, Calendar Window** — Inherited from Novel-Part Spec 1.1.1: Chapter 001 and Chapter 002 fall on Phase Day 1 (answered 2026-10-05; carried 2026-10-07). For this Chapter the author's direction of 2026-10-07 changes the window to Phase Day 1 to 3 (Settled and Variance); the Novel-Part Spec's own note of 2026-10-07 now reads the same.
 - **Header, Threads Carried Out (the Seal's daily cost)** — Inherited from Novel-Part Spec 1.1.1: Line V of the pressure is the Seal's daily cost in body and work in Chapter 002, the beasts and the villagers' watching in Chapter 006 and the weight of the promise in Chapter 008 (answered 2026-10-05; carried 2026-10-07).
 - **Header, Threads Carried Out** — Inherited from Novel-Part Spec 1.1.1: The thread list is the base set as written (rows 1, 2, 3, 12 and 13, One Sky, The Alliance, The Friendship, The Promise, Messages Between the Kingdoms, Mending and Training); rows 5 and 11 are not planted in this part (answered 2026-10-05; carried 2026-10-07).

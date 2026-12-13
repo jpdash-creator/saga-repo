@@ -486,7 +486,7 @@ Five office facts follow directly from that instruction and are canon: (a) his p
 
 **BINDING LINE 2 — the reading held by those closest to her.**
 
-> - `B39-L33-INTIMATE-99` — the reading held by those closest: that she has already chosen her successors and is quietly growing them, unannounced (§7 — her second unnamed) `[DERIVED]`
+> - `B39-L33-INTIMATE-99` — the reading held by those closest: that she has already chosen her successors and is quietly growing them, unannounced (§7 — her second unnamed) `[DERIVED]` (the wording at the time of the author lock; the current line of `yun-ashvale.md` names her second)
 
 **Honored as follows.** Author lock 2 is **the completion of a gap her own registration left open**, not a new fact laid over it, and the fit is exact on all three clauses — *chosen* (her intimates already read the choice as made), *quietly grown and unannounced* (nothing registered for him makes the succession public), *he knows it* (her line says her intimates know; the author has now said he does). **Three consequences bind the registration to come:** (a) the succession is **not public** in any dimension; (b) the misread available to him at `L33-MISREAD` — that the institution reads his patience as ambition — works precisely *because* the real state is unannounced; (c) **"successors" is plural in her line and stays plural** — the author confirmed Rothe is *that* successor, not that he is the only one, and nothing here closes it.
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 5, 13, 14, 16, 22 (Area 5.4 — Military Internal Hierarchy Archetype), 23, 25, 28 (Areas 17, 20), 29 (Area 16), 30 (Law P30-L8), 31, 37 (Areas 1.4, 2.6, Threshold F-1), 39 (Areas 23, 41.4)
 **Faction Type:** **Combined bilateral military formation** raised under a treaty instrument — the standing frontier formation of the **Northern Accord**, patrolling the **Windward Range** passes under the **Windward Protocol**. It is **not** an organ of either sovereign alone, and it is not itself a sovereign body.
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** 10.0
 
 > **Why this file exists.** The Wing has stood in canon since the earliest kingdom-state authoring as a **§7.4 frontier formation of two separate files** (`azure-sky-kingdom-state.md` §7.4; `gale-kingdom-state.md` §7.4), and both Collective Behavior Code blocks expressly declined to author a code for it: the Gale block's placement note records that whether the Wing "carries a distinct code of its own is **not established and is not decided here**," and the Azure Sky block's entry for its twelfth member records the Wing as "a **separate, still-unwritten target**." **Three character registrations — `corin-vale.md`, `brannic-ost.md` and `vaneth.md` — each name the Wing as a pending §11.5 binding target with the block recorded ABSENT.** The author ruled on the formation's structure, its command, its code and its address, and this file is that ruling executed. It **discharges the prerequisite all three §11.5 sections carry** (Part 39 Rule 39.23.1.1: a collective's code lives on the collective's own ledger and nowhere else, never on a character).
@@ -99,7 +99,7 @@
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 
-*(Author ruling, 2026-10-23: the dead of this detachment that the plan names are kept on this file's casualty roll only, with no Tier D row each.)*
+*(Author ruling, 2026-10-23: the dead of this detachment that the plan names are kept on this file's casualty roll only, with no Tier D row each.)* The file holds no casualty roll yet; it opens at the first recorded death.
 
 ---
 
@@ -200,7 +200,7 @@ The corridor's staffing shortfall is canon, and it is the King's own synthesis a
 
 **Cost of membership.** Not established as an institutional term — **no entry oath, no initiation, no surrender of prior affiliation and no term of service is on record for the Wing**, and none is invented (open item 5 at §6.7). The length of a posting is OPEN-AREA; the soldiers of a rotation part at the **Twinpost** and travel home by different roads (`windward-pass.md` §5.2; `twinpost.md` §1).
 
-### 6.6 — Existing Canon That the Ruling Supersedes — NAMED, NOT EDITED
+### 6.6 — Existing Canon That the Ruling Supersedes
 
 **Under the ruling, any line that reads as though each kingdom fielded a separate force of the same name is superseded in substance; the ruling governs.**
 

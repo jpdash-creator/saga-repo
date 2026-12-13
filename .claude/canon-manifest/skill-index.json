@@ -742,6 +742,42 @@
       "area": 10,
       "relation": "HARD",
       "source": "Named Moves deployed in combat governed by Part 5"
+     },
+     {
+      "consolidated": "cultivation-combat-and-fight-law",
+      "area": 11,
+      "relation": "HARD",
+      "source": "Named Moves deployed in combat are governed by Part 5"
+     },
+     {
+      "consolidated": "cultivation-combat-and-fight-law",
+      "area": 12,
+      "relation": "HARD",
+      "source": "Named Moves deployed in combat are governed by Part 5"
+     },
+     {
+      "consolidated": "cultivation-combat-and-fight-law",
+      "area": 13,
+      "relation": "HARD",
+      "source": "Named Moves deployed in combat are governed by Part 5"
+     },
+     {
+      "consolidated": "cultivation-combat-and-fight-law",
+      "area": 14,
+      "relation": "HARD",
+      "source": "Named Moves deployed in combat are governed by Part 5"
+     },
+     {
+      "consolidated": "cultivation-combat-and-fight-law",
+      "area": 15,
+      "relation": "HARD",
+      "source": "Named Moves deployed in combat are governed by Part 5"
+     },
+     {
+      "consolidated": "cultivation-combat-and-fight-law",
+      "area": 16,
+      "relation": "HARD",
+      "source": "Named Moves deployed in combat are governed by Part 5"
      }
     ]
    },
@@ -4872,61 +4908,61 @@
       "consolidated": "society-civilization-law",
       "area": 1,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 2,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 3,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 4,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 5,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 6,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 7,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 8,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 9,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      },
      {
       "consolidated": "society-civilization-law",
       "area": 10,
       "relation": "SOFT",
-      "source": "Civilization contains/sponsors Factions per Part 22"
+      "source": "Faction parent civilization context from Part 21"
      }
     ]
    },
@@ -5151,6 +5187,12 @@
     "anchor": "area-1-foundational-principles-of-affiliation-law",
     "line_count": 36,
     "related": [
+     {
+      "consolidated": "society-faction-law",
+      "area": 1,
+      "relation": "HARD",
+      "source": "Faction-character affiliation governed by Part 22 faction structure"
+     },
      {
       "consolidated": "character-hero-law",
       "area": 1,
@@ -5420,6 +5462,12 @@
     "anchor": "area-1-foundational-principles",
     "line_count": 36,
     "related": [
+     {
+      "consolidated": "synergy-cultivation-technology-law",
+      "area": 18,
+      "relation": "HARD",
+      "source": "Integration-model knowledge is synergy-sensitive (Part 31 Area 18)"
+     },
      {
       "consolidated": "society-faction-law",
       "area": 1,
@@ -16043,6 +16091,12 @@
      },
      {
       "consolidated": "character-what-is-a-character-law",
+      "area": 17,
+      "relation": "HARD",
+      "source": "Part 16 Areas 17 to 19: the beings that are not monsters"
+     },
+     {
+      "consolidated": "character-what-is-a-character-law",
       "area": 18,
       "relation": "SOFT",
       "source": "Part 16 Area 18: a bipedal species such as the Minotaur is a people and not a monster"
@@ -16226,6 +16280,12 @@
       "area": 4,
       "relation": "HARD",
       "source": "Part 37 Area 4: the twentieth folder"
+     },
+     {
+      "consolidated": "ledger-schema-law",
+      "area": 5,
+      "relation": "HARD",
+      "source": "Part 37 Areas 1 to 5: the monster thresholds, the schema and the folder"
      },
      {
       "consolidated": "spec-story-specification-law",

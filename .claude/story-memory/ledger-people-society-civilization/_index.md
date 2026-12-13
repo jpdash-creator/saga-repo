@@ -3,7 +3,7 @@
 **Ledger Domain:** People, Society — Civilization State
 **Governed By:** Part 37 (Ledger Schema Law), Part 21 (Civilization Law), Part 25 (Culture and Social Law), Part 9 (Technology Growth Law)
 **Template:** Part 37 Area 2.7 — Schema Template: Civilization Ledger
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-13
 **Index Version:** 10.0
 **Total Entries:** 4 (Empire of Gods; Dragon Mountain — Phase 2+ Forbidden Entity per Part 30 Law P30-L8, ledger-tracked but not narratively active in Phase 1; Minotaur — species entry per Part 16 Area 18; Nine Suns Continent peoples — the civilization Phase 1 is set in)
 
@@ -28,10 +28,10 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | CCT | CS% | TS% |
 |---|---|---|---|---|---|---|---|---|
-| Empire of Gods | TBD — supra-system divine civilization | Not yet established | empire-of-gods.md | Background — Olympus home civilization; outside Sol Star System | 2026-09-29 | TBD — apex expected | Not yet established (expected in the 96 to 100 percent band; needs Part 28 Tier 2 Authorization under Part 31 Rule 21.14.3 before prose assigns it) | TBD |
-| Dragon Mountain | Civilization / Empire — macro-scale sovereign entity | Not yet established | dragon-mountain.md | FORBIDDEN ENTITY — Phase 2+ only (Part 30 Law P30-L8); may not be named, mentioned, or alluded to in any Phase 1 Area | 2026-09-29 | TBD | TBD | TBD |
-| Minotaur (species) | TBD — Species-Civilization (Part 16 Area 18); participation mode not yet established (Rule 18.18.7.1) | Not yet established | minotaur.md | Active — canonical species entry for the hero Bison; discharges Rule 18.18.4.1 language block (author rulings); Empire-of-Gods-adjacent facts are ledger-only per P30-L8 | 2026-12-13 | TBD | TBD | TBD |
-| Nine Suns Continent peoples | Civilization — Human Cultural Group; Industrial (CCT-3, Established), BP-Type | Not yet established | nine-suns-continent-peoples.md | Active — the civilization Phase 1 is set in | 2026-10-04 | CCT-3 | 60% | 60% |
+| Empire of Gods | TBD — supra-system divine civilization | Not yet established | empire-of-gods.md | Background — Olympus home civilization; outside Sol Star System | 2026-12-11 | TBD — apex expected | Not yet established (expected in the 96 to 100 percent band; needs Part 28 Tier 2 Authorization under Part 31 Rule 21.14.3 before prose assigns it) | TBD |
+| Dragon Mountain | Civilization / Empire — macro-scale sovereign entity | Not yet established | dragon-mountain.md | FORBIDDEN ENTITY — Phase 2+ only (Part 30 Law P30-L8); may not be named, mentioned, or alluded to in any Phase 1 Area | 2026-12-11 | TBD | TBD | TBD |
+| Minotaur (species) | TBD — Species-Civilization (Part 16 Area 18); participation mode not yet established (Rule 18.18.7.1) | Not yet established | minotaur.md | Active — canonical species entry for the hero Bison; discharges Rule 18.18.4.1 language block (author rulings); Empire-of-Gods-adjacent facts are ledger-only per P30-L8 | 2026-12-12 | TBD | TBD | TBD |
+| Nine Suns Continent peoples | Civilization — Human Cultural Group; Industrial (CCT-3, Established), BP-Type | Not yet established | nine-suns-continent-peoples.md | Active — the civilization Phase 1 is set in | 2026-12-11 | CCT-3 | 60% | 60% |
 
 *Central Highlands paired-oath cultures (`ledger-worlds-location/nine-suns-continent.md` §5.8): no civilization file is wanted now (Threshold V-1 floor, author ruling). Each kingdom's own paired-oath customs stay in its faction and location ledgers; a civilization file is created only if prose describes a culture shared across several polities.*
 

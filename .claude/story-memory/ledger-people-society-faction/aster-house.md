@@ -4,7 +4,7 @@
 **Faction Category (Part 22 Area 2.1):** Not yet established — to be defined by author ruling (OPEN-AUTHOR). **Not** chosen here.
 **Faction Type:** The Azure Sky healing house of Azorion, the kingdom's hospital (the author's description, 2026-10-17). Whether it is a crown institution, a crown office or a chartered body is not established (OPEN-AUTHOR).
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0
 
 > **Why this file exists (short form; full record at the end).** The author ruled that **the kingdom hospital becomes a new faction named Aster House**, with no separate leader: **Queen Valia leads it directly as Healer Prime of Azorion** *(Author ruling, 2026-10-17)*. The author also registered the house's Collective Behavior Code in one line, and the Pre-Write Ledger Check requires a code to be registered before any scene in which its members appear together (Part 39 Rule 39.23.1.5). This file is the author-directed faction file (Part 37 Area 1.4), made before the first Area that shows the house, and it records First Area Appearance as not yet established.
@@ -46,7 +46,7 @@
 
 **Leadership Characters:** **Queen Valia** — Healer Prime of Azorion; leads the house directly (`ledger-character-hero/valia.md`; hero ledger, frozen: its edits wait for the author's permission or the Gate 2). Her Part 39 binding to this house's code, as its head, is recorded here at the Collective Behavior Code below; her own `valia.md` §11.5 line records it.
 **Named Members:** **Berta Thaxter** (Tier D; ***Champion Level 8 Mid***, one of the house's five primary healers; she reports to the Healer Prime in the ward) and **Ida Norcott** (Tier D; a Warrior less than a year, the young healer at the inner door). Each is one row of `ledger-character-side/_tier-d.md`, which owns their facts and codes; nothing of those rows is copied here.
-**Patients known to the ledgers (not members):** Ansel Roke (`ledger-character-side/_index.md`, Tier C), Hobb Marlow, Emmet Wicker and Perrin Lisle (Tier D rows), people hurt on the lower road. The ward has eight beds. Their facts live in their own entries and rows.
+**Patients known to the ledgers (not members):** Ansel Roke (`ledger-character-side/_index.md`, Tier C), Hobb Marlow, Emmet Wicker and Perrin Lisle (Tier D rows), people hurt on the lower road (Chapter Spec 1.1.1.004, as a plan, gives Perrin Lisle an empty bed). The ward has eight beds. Their facts live in their own entries and rows.
 
 *[L — Updated when members are named, join, leave, die, or change role]*
 

@@ -5,7 +5,9 @@ metadata:
   type: reference
 ---
 
-**Version rule (checked 2026-10-19).** Part 38 has no version rule for the as-built sync. Chapter Specs 001 to 004 all kept their version at COMPLETED (v1.1, v1.1, v1.2, v1.0); a version moves at a confirm or at a plan-content revise. Variance-only notes on a parent say "no version is bumped"; only Last Updated moves (the header line and the registry row).
+**History only (corrected 2026-12-13).** The notes below record the planner doing the Gate 2 spec sync and writing registry rows. Under Part 38 the as-built sync belongs to the Gate 2 ledger instance and the registry rows belong to the orchestrating command; the planner writes a spec file only. Read the rest for method and tool traps, not as a lane to take.
+
+**Version rule (checked 2026-10-19).** Part 38 has no version rule for the as-built sync. Before the reset of 2026-12-11, Chapter Specs 001 to 004 all kept their version at COMPLETED (v1.1, v1.1, v1.2, v1.0; none is COMPLETED now); a version moves at a confirm or at a plan-content revise. Variance-only notes on a parent say "no version is bumped"; only Last Updated moves (the header line and the registry row).
 
 **Coverage cells.** Rule 1.2.2 and the story-spec guardrail (the as-built sync item) say the Section and Novel-Part Coverage cell is refreshed at that spec's own confirm, at any completion write step (a child's completion included) and at a reset or rewind rollback, and never at Gate 2. The Gate 2 sync therefore leaves both Coverage cells to `/next-chapter` step 3, as the Chapter 004 lane did. A coordinator ruling of 2026-10-19 once had them refreshed at the whole-Chapter Gate 2 (citing Rule 3.6.1 with Rule 1.2.2); Rule 1.2.2 as it reads today says never at Gate 2, so do not refresh them there.
 

@@ -81,7 +81,7 @@
   "domain": "World Systems and Location",
   "authority_part": 13,
   "authority_tier": 1,
-  "sub_domains": "The sixteen location tiers (Village through the Primordium / Absolute Chaos), Ambient Energy Class, Affinity Profile, Special Zone status, settlement and political territory classification, Sacred Ground, Energy Formation, Void, Dimensional, Resonance Plane and Ruins Zones, environmental and cross-location interaction,climate, weather and seasons (the in-world facts of the seasons, weather and climate stay here and are set by the first Area that shows them; the calendar itself, the year, the months and the week, belongs to Part 41)"
+  "sub_domains": "The sixteen location tiers (Village through the Primordium / Absolute Chaos), Ambient Energy Class, Affinity Profile, Special Zone status, settlement and political territory classification, Sacred Ground, Energy Formation, Void, Dimensional, Resonance Plane and Ruins Zones, environmental and cross-location interaction, climate, weather and seasons (the in-world facts of the seasons, weather and climate stay here and are set by the first Area that shows them; the calendar itself, the year, the months and the week, belongs to Part 41)"
  },
  {
   "domain": "Cosmic Measurement System",
@@ -123,7 +123,7 @@
   "domain": "Ideology Law",
   "authority_part": 20,
   "authority_tier": 1,
-  "sub_domains": "Ideological Stability States (IS-1 to IS-5),IE events, Ideology Ledger Section 4"
+  "sub_domains": "Ideological Stability States (IS-1 to IS-5), IE events, Ideology Ledger Section 4"
  },
  {
   "domain": "Civilization Law",
@@ -147,7 +147,7 @@
   "domain": "Information and Secrecy Law",
   "authority_part": 24,
   "authority_tier": 1,
-  "sub_domains": "Information tiers, secrecy doctrine, reputation as information (who knows what; its value and spread as a consequence are Part 27's),intelligence assets, Tier I Sovereign Secrets; the ledger-society-information folder stores all information, including a register row for every named document and every named agreement, treaty or accord"
+  "sub_domains": "Information tiers, secrecy doctrine, reputation as information (who knows what; its value and spread as a consequence are Part 27's), intelligence assets, Tier I Sovereign Secrets; the ledger-society-information folder stores all information, including a register row for every named document and every named agreement, treaty or accord"
  },
  {
   "domain": "Culture and Social Law",

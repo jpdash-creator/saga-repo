@@ -565,8 +565,8 @@ def generate_section_image(
 def build_phase_prompt(phase: int, phase_name: str, phase_description: str = "") -> str:
     """
     Auto-draft an image prompt for a Phase icon from Part 30 canon context.
-    The AI calls this, presents the result to the user via AskUserQuestion,
-    and the user confirms or edits before the API is called.
+    Fallback used when the script is run by hand with no --prompt; the commands
+    pass --prompt, so no AI calls this function.
 
     Args:
         phase             : Phase number

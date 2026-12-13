@@ -19,6 +19,11 @@ The four reset commands differ only in which flags they pass:
     /clean-slate       yes       yes       no      yes        no     (same flags as /reset-story)
     /reset-ledgers     no        yes       no      yes        no
 
+Limits: --ledgers-only alone keeps neither specs nor agent memory, so a command that wants
+both passes the two keep flags with it. A --dry-run does not preview the folder prune of
+step 1, and the "cleaned" count of the ledger step includes files where only Last Updated
+changes. This script has no confirmation gate of its own; the invoking command holds it.
+
 What this script does (in order):
 
   1. Clears the written Area files from projects/novel-starward-saga/ (every

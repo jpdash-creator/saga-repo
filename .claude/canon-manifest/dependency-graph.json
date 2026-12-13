@@ -2405,5 +2405,145 @@
   "topic": "A successful Mythic-type move and each use of Revive is a Part 27 consequence event",
   "strength": "SOFT",
   "nsa_note": "Low — consequence event"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 8,
+  "topic": "Part 8 defines the 20-Tier Scale, the domains and the Technology Ceiling; Part 9 governs movement through that scale (Part 9 Area 16)",
+  "strength": "HARD",
+  "nsa_note": "High - technology scale pair"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 8,
+  "topic": "Part 8 establishes the tier capability definitions and prerequisite categories that Part 10 fills (Part 10 Area 16)",
+  "strength": "HARD",
+  "nsa_note": "High - technology scale pair"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 10,
+  "topic": "Part 10 is the content authority for the Scientific prerequisites of Part 8 (Part 10 Area 16)",
+  "strength": "HARD",
+  "nsa_note": "High - technology scale pair"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 11,
+  "topic": "Condensed Power Materials are the energy input for cultivation-assisted discovery (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - research energy input"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 9,
+  "topic": "The technology advancement timeline sets when CI Technology reaches the level for each substance interface (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - interface timeline"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 10,
+  "topic": "The science of CPM-technology interaction is a Part 10 prerequisite for Part 11 technology applications (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - science prerequisite"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 21,
+  "topic": "The Part 21 CCT synthesis turns technology axis movement into civilization tier change (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - civilization axis"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 9,
+  "topic": "Technology growth mechanics drive the TA axis of a civilization (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - civilization axis"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 10,
+  "topic": "Scientific prerequisites feed the TA and CA axes of the CCT synthesis (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - civilization axis"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 22,
+  "topic": "Factional competition and suppression speed or slow technology growth (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - faction driver"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 9,
+  "topic": "Growth mechanics are what factions compete over in technology advancement (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - faction driver"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 10,
+  "topic": "Research factions hold and produce the knowledge that Part 10 prerequisites require (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - faction driver"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 25,
+  "topic": "Cultural attitudes toward science are the conditions in which technology growth proceeds or is suppressed (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - cultural condition"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 9,
+  "topic": "The technology advancement timeline is what the culture processes and integrates (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - cultural condition"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 25,
+  "topic": "The Cultural Paradigm Class sets the institutional incentive factor of knowledge accumulation (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - cultural condition"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 10,
+  "topic": "Paradigm-shift events of science meet the cultural paradigm (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - cultural condition"
+ },
+ {
+  "dependent_part": 9,
+  "authority_part": 31,
+  "topic": "Synergy conditions determine what cultivation-assisted discovery is available (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - synergy pair"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 9,
+  "topic": "The technology advancement timeline sets when civilization synergy access levels unlock (Part 9 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - synergy pair"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 31,
+  "topic": "Part 31 governs the acceleration rates of cultivation-assisted research (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - synergy pair"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 10,
+  "topic": "Part 10 governs the knowledge content that cultivation-assisted research produces (Part 10 Area 16)",
+  "strength": "SOFT",
+  "nsa_note": "Medium - synergy pair"
  }
 ]

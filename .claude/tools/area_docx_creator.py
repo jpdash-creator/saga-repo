@@ -16,7 +16,7 @@
 # Title Page (Part 2 Rule 6.3.1b):
 #   When is_first_area_of_phase=True OR is_first_area_of_section=True,
 #   a full-page title page is prepended BEFORE the Chapter Header Block:
-#     1. Phase image (phase-icon.png, centered, full-width)
+#     1. Phase image (phase-icon.png, centered, 4.5 in wide)
 #     2. Phase name heading
 #     3. Section image (section-icon.png, centered)
 #     4. Section name heading
