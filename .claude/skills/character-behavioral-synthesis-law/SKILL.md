@@ -8,8 +8,8 @@ user-invocable: false
 
 **Authority Tier:** 0 (Craft Layer — Behavioral Identity)
 **Domain:** Character — SSC Canon Character Behavioral Synthesis Law: the specification, registration, rendering and governed evolution of character behavior across thirty-six Behavioral Layers; the per-character Behavioral Signature registry held in Character Ledger Sections 11 and 12; the Conditional Drift Map; collective behavioral codes held on faction, civilization and location ledgers; and Gate 1 Checks #20 and #21
-**Version:** Canon v10.0 — Last Updated 2026-10-05
-**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 40, 41
+**Version:** Canon v10.0 — Last Updated 2026-12-12
+**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 7, 8, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 40, 41, 42, 43
 **Dependency:** the gate audit (`guardrails/audit/guardrail-audit-gate-law.md`, the Two-Gate pipeline), Part 16 (classification, young-character bands, hybrid and non-human governance), Parts 17/18/19 (hero, villain and side-character law), Part 20 (ideology), Part 25 (cultural paradigm), Parts 26/27 (psychology and consequence), Part 28 Areas 6/7/15/19 (behavioral authenticity, emotion-from-experience, contextual earning, the Decision Consultation Gate), Part 29 Areas 4/14/16/17 (voice architecture, social interaction beyond speech, relational address, MHDAI), Part 36 Areas 2/8/9/17 (living scene, interiority, sensory palette, prose vitality), Part 37 (ledger schema), Part 38 (chapter spec)
 
 ---
@@ -185,7 +185,7 @@ SPELLING TABLE
 
 Class. **P** is a plain pick and carries no mark, except the one `[SIG]` on a Segment 5 conduct code. **A** is authority-bearing: picked within the limits of Rule 39.3.5.5 and marked `[AI]`. **I** is inherited: copied, never picked, no mark.
 
-Marks. `[SIG]` follows exactly one conduct code and marks the person's Signature: the one code the prose must not contradict. It is not the `[SIGNATURE]` tag of Rule 39.3.3.2; the drafting agent designates it, and it carries no origin, no Signature Recurrence report, no immutability and no drift entry. `[AI]` follows every Class A token and states that the drafting agent picked the value within the limits; it stands until the author replaces it, and no agent replaces, completes or re-picks it. `[ASKED]` replaces `[AI]` on a Class A token the author set. No other mark is written. The `[AI]` mark is not a provenance tag: the tags `[DERIVED]` and `[N-A]` of Rule 39.3.3.1 do not appear in a Tier D code, and `[ASKED]` is here only this Rule's mark for an author-set token and carries no provenance duty.
+Marks. `[SIG]` follows exactly one conduct code and marks the person's Signature: the one code the prose must not contradict. It is not the `[SIGNATURE]` tag of Rule 39.3.3.2; the drafting agent designates it, and it carries no origin, no Signature Recurrence report, no immutability and no drift entry. `[AI]` follows every Class A token and states that the drafting agent picked the value within the limits; it stands until the author replaces it or the checker rules its replacement on an evolution (Rule 39.3.5.6 item 5), and no other agent replaces, completes or re-picks it (Canon Amendment 2026-12-12). `[ASKED]` replaces `[AI]` on a Class A token the author set. No other mark is written. The `[AI]` mark is not a provenance tag: the tags `[DERIVED]` and `[N-A]` of Rule 39.3.3.1 do not appear in a Tier D code, and `[ASKED]` is here only this Rule's mark for an author-set token and carries no provenance duty.
 
 The token forms are this Part's citation forms. The values, names and limits stay with the owning Part, which governs on any disagreement; where the owning Part publishes a spelling (`YC-n`, `CC-Sn`, `F1` to `F5`, `PSM-n`, the Part 20 codes, `IS-n`, `PIS-n`, `CPT-n`), that spelling governs.
 
@@ -231,9 +231,9 @@ Links inside one code. `L24-SESSION`, `L24-PLACE`, `L24-BREAK`, `L24-POST`, `L24
 1. The drafting agent picks alone, while it drafts a newcomer who speaks and carries no consequence, before Gate 1. It asks nobody: it cannot, and there is no in-flow veto. It reads this section, the person's formation ledger, the location ledger and the catalog text of each dimension it picks from (Rule 39.3.2.4); it does not pick from memory.
 2. A newcomer who acts or decides is flagged to the author (Part 19 Rule 19.1.2.4), not coded before the ruling; on a ruling to keep them Tier D the code is picked under item 1 before Gate 1. A newcomer whose first appearance shows a qualifying antagonistic behavior still raises Threshold C-2 (Part 37 Area 1.2). A non-human, hybrid or other sentient speaker is not an instant character and goes to the author (a sentient monster, Part 40 Area 11, is one of these).
 3. Gate 1 identifies the person with name, descriptor and code (Rule 39.4.3.1a) and validates the code (Rule 39.3.5.7); the code is never printed in chat (Rule 39.3.5.7). The author confirms the Area, not the code. Gate 2 writes the row with the code exactly as validated.
-4. A returning Tier D person is drawn from the row, found by Grep of the person's name in the Tier D registry of `ledger-character-side/_index.md` (or of `ledger-character-side/_tier-d.md` once the registry has moved there); the table is never read whole. A Tier D side villain's row lives in the Tier D table of `ledger-character-villain/_index.md` and is found the same way (Part 18 Area 6.3). The drafting agent does not re-pick, complete or list the code again. If a row ever reads `none — note row` in its Code cell, it is drawn from its note and descriptor, and no pass converts the note to a code without the author. A later ledger fact that contradicts a token is surfaced to the author; no agent rewrites the row.
-5. Only the author alters a token, in writing, and a Class A token the author sets carries `[ASKED]` in place of `[AI]`, while any other token the author sets is written unmarked. The Code cell is Baseline, so an alteration is a Canon Amendment as Part 37 Area 2.11 says. A band crossing is the author's change. No drift entry exists at this tier, and Check #21 does not fire for a Tier D person: an event that would fire it is genuine consequence and goes to the author (Part 19 Rule 19.1.2.4).
-6. The `F` and `PSM` tokens are the person's voice record (Part 29 Rule 29.4.4.1); the person speaks those two items in every Area and in that register by default (Part 29 Area 6 governs a change of register).
+4. A returning Tier D person is drawn from the row, found by Grep of the person's name in the Tier D registry of `ledger-character-side/_index.md` (or of `ledger-character-side/_tier-d.md` once the registry has moved there); the table is never read whole. A Tier D side villain's row lives in the Tier D table of `ledger-character-villain/_index.md` and is found the same way (Part 18 Area 6.3). The drafting agent does not re-pick, complete or list the code again. If a row ever reads `none — note row` in its Code cell, it is drawn from its note and descriptor, and no pass converts the note to a code without the author. A later ledger fact that contradicts a token is surfaced to the author; no agent rewrites the row, except to write a replacement that the checker has ruled under item 5.
+5. The author alters a token in writing, and a Class A token the author sets carries `[ASKED]` in place of `[AI]`, while any other token the author sets is written unmarked. The Code cell is Baseline, so an alteration by the author is a Canon Amendment as Part 37 Area 2.11 says. The Gate 1 checker may also rule a replacement of the code of a Tier D person when the prose shows that the person has changed (Part 43 Area 3): it decides that the change is an evolution, records its decision and its reason, and asks no question, and the replacement follows Part 43 Rules 43.2.1.5 and 43.5.1.3, but a departure from a speaker's own recorded voice comes to the author: the checker writes the replacement at Gate 2 only on the author's ruling that it is an evolution, and no Canon Amendment is needed. No other agent decides a change of a token. A band crossing is the author's change. No drift entry exists at this tier. Check #21 runs for a Tier D person and raises no Layer question, because a Tier D person holds no Layer register; an event that would fire it is genuine consequence and goes to the author (Part 19 Rule 19.1.2.4). (Canon Amendment 2026-12-12)
+6. The `F` and `PSM` tokens are the person's voice record (Part 29 Rule 29.4.4.1); the person speaks those two items in every Area and in that register by default (Part 29 Area 6 governs a change of register). A departure from that voice record, as Part 29 Rule 29.4.4.2 defines it, comes to the author as Area 44.1 sets out, and the checker does not decide it (Canon Amendment 2026-12-12).
 7. When the Tier D registry passes about 100 rows, it moves from `ledger-character-side/_index.md` to `ledger-character-side/_tier-d.md`, and `_index.md` keeps a pointer to it. The figure is a signal to split the file and nothing else: it is not a quota, and no count of Tier D people limits, blocks or fails anything (Part 19 Rule 19.1.2.4).
 
 **Rule 39.3.5.7 — Validation at Gate 1 (V1 to V9).** Check #20 element 20-1 applies these nine tests to a new code, and element 20-2 applies V9 in light form. The code is never printed in chat: the Tier D block (name, descriptor, code, result) goes from the Gate 1 report to the orchestrating command, and the author reads the code in the side index after Gate 2. A code that fails a test is corrected by the drafting agent and validated again, and these revision loops are not printed. A failure still open when Gate 1 closes is reported like any other FAIL, naming only the test (V1 to V9) and the token at fault.
@@ -245,7 +245,7 @@ Links inside one code. `L24-SESSION`, `L24-PLACE`, `L24-BREAK`, `L24-POST`, `L24
 - **V6 Marks.** `[AI]` follows every Class A token and no other; `[ASKED]` appears only where the invocation holds the author's instruction; `[SIG]` appears once.
 - **V7 Guide post.** Three to six conduct codes, anchors counted apart. A miss is shown with the computed count as information; it is never auto-fixed.
 - **V8 Consistency and finality.** Canon consistency only: no contradiction with the descriptor, the formation and location ledgers, established prose (never deleted prose) or another token of the same string; no comparison with another character's code. A returning person's code equals the row.
-- **V9 Rendering.** The Area does not contradict a code or the `[SIG]` code (element 20-2, light form) and does not state one as a property (element 20-9); the `[SIG]` code is renderable in a single beat (Rule 39.3.3.3). A finding is cleared by revising the prose or by the author's word, never by a drift entry.
+- **V9 Rendering.** The Area does not contradict a code or the `[SIG]` code (element 20-2, light form) and does not state one as a property (element 20-9); the `[SIG]` code is renderable in a single beat (Rule 39.3.3.3). A finding is cleared by revising the prose, by the author's word or by the checker's decision under Part 43 Rule 43.2.1.5, never by a drift entry (Canon Amendment 2026-12-12).
 
 Worked examples: Appendix A.7.
 
@@ -268,7 +268,7 @@ Worked examples: Appendix A.7.
 | **Side — Tier A** (Part 19) | All 36 | 12 | 2 | 1 | `ledger-character-side/[name].md` §11–12 |
 | **Side — Tier B** (Part 19) | All 36 | 12 | 2 | 1 | `ledger-character-side/[name].md` §11–12 |
 | **Side — Tier C** (Part 19) | Mandatory-core 6 | 1 | 0 | 0 | `ledger-character-side/_index.md` functional row |
-| **Side — Tier D** (Part 19) | **None** | **0** | 0 | 0 | `ledger-character-side/_index.md` **registry row only** — the Part 37 Area 2.11 columns · one-line descriptor · **Code (Baseline)** · **pair-senior or equivalent, where the formation registers one** |
+| **Side — Tier D** (Part 19) | **None** | **0** | 0 | 0 | `ledger-character-side/_index.md` (or `ledger-character-side/_tier-d.md` once the registry has moved there) **registry row only** — the Part 37 Area 2.11 columns · one-line descriptor · **Code (Baseline)** · **pair-senior or equivalent, where the formation registers one** |
 
 > **TIER D — NAMED CONVERSATIONAL.** Part 19 Area 1.2 defines the tier; this Part defines what it owes Part 39, and the answer is **a row and the picked code it holds**. The code is picked, not registered (Section 3.5). **No Layer is addressed. No Signature is registered. No contradiction pair, no costly behavior, no drift map, no provenance tag, no Section 11 and no Section 12 exist for a Tier D character**, and none may be created for one without first promoting them.
 >
@@ -328,7 +328,7 @@ Worked examples: Appendix A.7.
 
 **Rule 39.4.3.2a — Promotion Out of Tier D Carries the Code.** Promotion out of Tier D happens only on the author's ruling on a flagged consequence (Part 19 Rule 19.1.2.4). On a ruling of promote-to-Tier-C, the Tier C registration is completed before the consequential appearance is drafted, and the code is carried as follows.
 1. The promotion digest of Rule 39.45.1.3 opens with every `[AI]` token of the row, shown to the author first.
-2. Each conduct code the row holds from L01, L03, L08, L10 or L29 (the core-six Layers open at Tier D; Rule 39.3.5.3 allows one code per Layer, so no Layer carries two values) becomes the Tier C value for that Layer, tagged `[DERIVED]` with the evidence `Tier D code, Area P.S.N.CCC.AA`, and is written only after the author accepts the digest. L34 is barred at Tier D, so the L34 origin, and every core-six Layer the row does not hold, come from the Behavioral Interview. The `[SIG]` code is offered first as the Signature candidate.
+2. Each conduct code the row holds from L01, L03, L08, L10 or L29 (the core-six Layers open at Tier D; Rule 39.3.5.3 allows one code per Layer, so no Layer carries two values) becomes the Tier C value for that Layer, tagged `[DERIVED]` with the evidence `Tier D code, Area P.S.N.CCC.AA` (for a Chapter built whole, the Chapter reference `P.S.N.CCC` in its place; Part 2 Rule 6.3.4a item 10, Part 38 Rule 2.3.6), and is written only after the author accepts the digest. L34 is barred at Tier D, so the L34 origin, and every core-six Layer the row does not hold, come from the Behavioral Interview. The `[SIG]` code is offered first as the Signature candidate.
 3. Every other conduct code is kept as an extra value in the Tier C behavioral line (Area 41.3).
 4. The `F` and `PSM` tokens stay in the row and seed the Rule 29.4.4.1 interview if the person later reaches Tier B.
 5. The Tier D row becomes a pointer to the Tier C row and keeps its Code cell. The tokens the promoted tier has no field for (Segments 6 to 14) stay in that cell as the author's reference, and the author settles them in the digest. Nothing is deleted.
@@ -2908,7 +2908,7 @@ Part 19 Area 2 owns the Mentor function and Mentor Death Law; Part 17 Area 8 own
 
 **Group:** IV — People · **Layer code:** `L17` · **Dimensions:** 8 · **Mandatory-core:** no
 
-**Governs:** how attraction shows before it is admitted, courtship conduct within the cultural frame, physical affection norms, conduct in an established bond, jealousy behavior, behavior in a partner's absence, how the intimate register differs from every other, and conduct at the end of a bond.
+**Governs:** how attraction shows before it is admitted, courtship conduct within the cultural frame, physical affection norms, conduct in an established bond, jealousy behavior, behavior in a partner's absence, whether the Layer applies and what stage the attraction or bond has reached, and conduct at the end of a bond.
 
 **Boundary:** Part 17 Rule 17.8.6 owns hero romance law and its permissions; Part 25 owns the cultural paradigm and its social conventions and taboos (Areas 9 to 11), which courtship works within, and has no separate courtship frame; Part 16 Area 16's young-character bands govern what is permissible at a given age. L17 grants nothing: a registered attraction behavior does not authorize a romance Part 17 does not permit, and no L17 registration may be made for a character in the YC-1 or YC-2 bands beyond `B39-L17-STAGE-01`.
 
@@ -3062,7 +3062,7 @@ Part 17 Rule 17.8.6 owns romance law and permission; Part 16 Area 16 owns the yo
 
 **Governs:** what a binding word means to this person and what they do around it — the weight they assign an oath, the form they use, conduct when two oaths collide, conduct when a promise becomes costly, conduct toward an oath-breaker, what they will and will not swear to, and what they do with an oath they can no longer keep.
 
-**Boundary:** Part 23 owns affiliation agreements and their formal breach; Part 27 owns oath-breach consequence and the vendetta it may open; Part 22 owns faction oaths and who may administer them. L18 owns the personal conduct around the vow. A registered L18 behavior never alters the binding force Part 23 assigns an agreement.
+**Boundary:** Part 23 owns affiliation agreements, the oath that binds them (its Area 15.3, Blood Oath Affiliations) and their formal breach; Part 27 owns oath-breach consequence and the vendetta it may open. L18 owns the personal conduct around the vow. A registered L18 behavior never alters the binding force Part 23 assigns an agreement.
 
 ### 22.1 — Rendering Rule
 
@@ -3184,7 +3184,7 @@ Part 17 Rule 17.8.6 owns romance law and permission; Part 16 Area 16 owns the yo
 
 ### 22.3 — Cross-References
 
-Part 23 owns affiliation agreements and their formal breach; Part 27 Area 4 owns Vendetta and Enmity Formation and oath-breach cascades; Part 22 owns faction oath administration; Part 20 governs whether a given oath is ideologically coherent for this character; Layer L12 governs the negotiated agreement an oath may formalize.
+Part 23 owns affiliation agreements, the oath that binds them (its Area 15.3, Blood Oath Affiliations) and their formal breach; Part 27 Area 4 owns Vendetta and Enmity Formation and oath-breach cascades; Part 20 governs whether a given oath is ideologically coherent for this character; Layer L12 governs the negotiated agreement an oath may formalize.
 
 ---
 
@@ -3642,7 +3642,7 @@ Part 25 owns cultural and religious form; Part 21 owns institutional ceremony; P
 
 ### 25.3 — Cross-References
 
-Part 21/22 own the political weight of public appearance; Part 5 Area 10 owns multi-faction chaos; Part 24 owns reputation as an information asset; Layer L13 owns the private mask; Layer L15 owns command in public.
+Part 21/22 own the political weight of public appearance; Part 5 Area 10 owns multi-faction chaos; Part 27 owns reputation as a consequence, and Part 24 owns what is known of it (Canon Amendment 2026-12-12); Layer L13 owns the private mask; Layer L15 owns command in public.
 
 ---
 
@@ -4480,7 +4480,7 @@ Part 5 owns legitimacy, escalation, engagement, termination and post-combat obli
 
 **Group:** VI — Practice and Power · **Layer code:** `L26` · **Dimensions:** 7 · **Mandatory-core:** no
 
-**Governs:** how bearing changes as power changes — the direction of change at each realm or tier crossing, patience, tolerance for insult, treatment of the weaker, what stops frightening them and what starts, and the relationship between their registered power and their registered self-image.
+**Governs:** how bearing changes as power changes — the direction of change at each realm or tier crossing, patience, tolerance for insult, treatment of the weaker, what stops frightening them and what starts, the relationship between their registered power and their registered self-image, and conduct on losing power.
 
 **Boundary:** Part 3 owns the ladder and Part 30 owns the locked end-state levels each protagonist reaches. Part 16 owns classification. L26 owns only the conduct that accompanies movement along that ladder, and never alters the ladder, the pace, or the end-state.
 
@@ -5114,7 +5114,7 @@ Part 36 Area 2's Living Scene Standard is most directly served by this Layer; La
 
 **Group:** VII — Pressure and Change · **Layer code:** `L30` · **Dimensions:** 6 · **Mandatory-core:** no
 
-**Governs:** the behavioral band appropriate to a character's age, the child-anchor behaviors that survive prodigy status, the conduct of each transition between bands, what is lost at each crossing, what is retained from the previous band, and the specific risk of writing a child as a small adult.
+**Governs:** the behavioral band appropriate to a character's age, the child-anchor behaviors that survive prodigy status, the conduct of each transition between bands, what is retained from the previous band, where the character runs ahead of their band and where they run behind it, and the specific risk of writing a child as a small adult.
 
 **Boundary:** Part 16 owns the young-character bands YC-1, YC-2 and YC-3 and their governance; Part 29 Area 17's MHDAI owns the Child-Anchor Requirement in *speech*. L30 extends the Child-Anchor principle to *conduct* and never redefines a band.
 
@@ -5371,7 +5371,7 @@ Area 42 owns the Conditional Drift Map mechanism; Area 44 Check #21 owns detecti
 
 # GROUP VIII — IDENTITY GOVERNANCE (Layers L32–L36)
 
-> **Group VIII is the governance half of the Part.** These five Layers carry fewer dimensions than the rest and more binding rules. L32 handles non-baseline-human conduct. L33 governs how other POVs are permitted to perceive the character. L34 requires every designated Signature to name where it came from. L35 is retired (P39-12; Area 39). L36 supplies the counted anti-mechanical notes that Check #20 shows as information. L34 is mandatory-core at every tier.
+> **Group VIII is the governance half of the Part.** These five Layers carry fewer dimensions than the rest and more binding rules. L32 handles non-baseline-human conduct. L33 governs how other POVs are permitted to perceive the character. L34 requires every designated Signature to name where it came from. L35 is retired (P39-12; Area 39). L36 supplies the counted anti-mechanical notes that Check #20 shows as information. L34 is mandatory-core at every registered tier.
 
 ---
 
@@ -5489,7 +5489,7 @@ Part 16 Areas 17, 18 and 19 own hybrid, bipedal-species and other-sentient gover
 
 **Governs:** how other POV characters are permitted to perceive this person — the physical detail every observer notices, the trait most commonly misread and what it is misread as, the differing readings by rank and faction, the reading held by those who know them best, and the gap between reputation and conduct.
 
-**Boundary:** Part 24 owns reputation as an information asset with a value and a propagation path. L33 owns the perceptual content only. A registered L33 reading never establishes a reputation fact in the information ledger.
+**Boundary:** Part 24 owns what information is held and who knows it, general faction reputation being common intelligence there (Tier V); Part 27 owns reputation as a consequence, with its value and its propagation (Canon Amendment 2026-12-12). L33 owns the perceptual content only. A registered L33 reading never establishes a reputation fact in the information ledger.
 
 ### 37.1 — Why This Layer Exists
 
@@ -5585,7 +5585,7 @@ Registered as a short table: how superiors read them, how peers read them, how s
 
 ### 37.3 — Cross-References
 
-Part 24 owns reputation as an information asset; Part 2 governs POV; Part 17 Area 11 owns hero reputation and social mobility; Layer L13-MASK supplies the public-private structure L33 is read against; Area 42 governs the dated revision of an L33 entry.
+Part 27 owns reputation as a consequence, and Part 24 owns what is known of it (Canon Amendment 2026-12-12); Part 2 governs POV; Part 17 Area 11 owns hero reputation and social mobility; Layer L13-MASK supplies the public-private structure L33 is read against; Area 42 governs the dated revision of an L33 entry.
 
 ---
 
@@ -5802,9 +5802,11 @@ Part 28 Area 6.5 owns the Prohibition on Robotic Behavior; Part 36 Area 17's Pro
 
 **Schema authority note.** Part 37 is the schema authority for every ledger file (Part 37 Area 2). Area 41 supplies the *content model* Part 37 incorporates. Where this Area and Part 37 Area 2 disagree on structure, field order, or B/L annotation, **Part 37 governs** and the discrepancy is raised as a Part 39 amendment (Area 49).
 
+**Reference form.** Wherever this Area writes an Area reference (`P.S.N.CCC.AA`), a Chapter built whole has no Area file, and its rows carry the Chapter reference `P.S.N.CCC` instead (Part 38 Rule 2.3.6; Canon Amendment 2026-12-12).
+
 ### 41.1 — Section 11: Behavioral Signature (B/L)
 
-Section 11 is appended to the Side Character (Part 37 Area 2.1), Villain (Area 2.2) and Hero (Area 2.3) templates, in the thirteen-section character template (Sections 11 and 12 are supplied here; Section 13, Current Condition, follows Section 12 and is supplied by Part 37 Area 2.1). It carries seven blocks in fixed order (with the companion blocks 11.3a and 11.4a), matching the Behavioral Profile Object of Area 3.4.
+Section 11 is appended to the Side Character (Part 37 Area 2.1), Villain (Area 2.2) and Hero (Area 2.3) templates, in the fourteen-section character template (Sections 11 and 12 are supplied here; Section 13, Current Condition, follows Section 12, and Section 14, Evolution Entries, follows Section 13; both are supplied by Part 37 Area 2.1). It carries seven blocks in fixed order (with the companion blocks 11.3a and 11.4a), matching the Behavioral Profile Object of Area 3.4.
 
 ```markdown
 ## Section 11 — Behavioral Signature (B/L)
@@ -5855,11 +5857,11 @@ A `[N-A]` line appends its reason.
 
 The designated Signatures, each with its origin and its immutability status. Twelve above Tier C and one at Tier C are the guide, drawn from many Layers (Rule 39.3.3.5).
 
-| # | Code | Behavior | Origin (one clause) | `L34-CLASS` | `L34-STATUS` | `L34-KNOWN` | `L34-END` | Immutable? |
-|---|---|---|---|---|---|---|---|---|
-| 1 | `B39-Lnn-DIM-nn` | [value] | [origin clause] | [code] | [code] | [code] | [code] | [Yes / No] |
+| # | Code | Behavior | Origin (L34) | Immutable? |
+|---|---|---|---|---|
+| 1 | `B39-Lnn-DIM-nn` | [value] | [origin clause, then its four `L34` codes: `L34-CLASS`, `L34-STATUS`, `L34-KNOWN`, `L34-END`] | [Yes / No] |
 
-The four `L34` columns are registered per Signature (Area 38); Part 37 Area 2.1 carries the same columns.
+The four `L34` codes are registered per Signature (Area 38) and sit in the Origin cell; Part 37 Area 2.1 gives the same five-column table (Canon Amendment 2026-12-12).
 
 *[B — Signatures are Baseline. They move only through a logged Section 12 drift event.]*
 
@@ -5938,7 +5940,7 @@ The pre-registered trigger-to-change table. See Part 39 Area 42 for the trigger 
 
 ### 41.2 — Section 12: Behavioral Evolution Log (L)
 
-Section 12 is append-only. Entries are never edited or deleted; a change to a prior entry is made by a new entry that supersedes it and says so. The one exception is rollback, when the Area that caused a drift is archived (Rule 39.41.6.1). The clean rewrite of canon v10.0 folded earlier Section 12 log rows into the body text; no row is restored, and Section 12 is append-only from here on.
+Section 12 is append-only. Entries are never edited or deleted; a change to a prior entry is made by a new entry that supersedes it and says so. The one exception is rollback, when the Area that caused a drift is archived (Rule 39.41.6.1).
 
 ```markdown
 ## Section 12 — Behavioral Evolution Log (L)
@@ -5970,7 +5972,7 @@ Section 12 is append-only. Entries are never edited or deleted; a change to a pr
 
 `**Behavioral (Part 39, core-6):** L01 [value]; L10 [value]; L03 [value]; L08 [value]; L29 [value]; L34 origin — [clause]. SIGNATURE: `B39-Lnn-DIM-nn` — [value].`
 
-**Tier D** characters carry no Section 11 and no Section 12. Their code is stored in the Code cell of their registry row in `ledger-character-side/_index.md` (Section 3.5; Part 37 Area 2.11). On promotion to Tier C the behavioral line above may end with the words "Extra (Tier D code, Area P.S.N.CCC.AA):" followed by the conduct codes outside the core six, each with its value and the tag `[DERIVED]` (Rule 39.4.3.2a).
+**Tier D** characters carry no Section 11 and no Section 12. Their code is stored in the Code cell of their registry row in `ledger-character-side/_index.md`, or in `ledger-character-side/_tier-d.md` once the registry has moved there (Rule 39.3.5.6 item 7; Section 3.5; Part 37 Area 2.11). On promotion to Tier C the behavioral line above may end with the words "Extra (Tier D code, Area P.S.N.CCC.AA):" followed by the conduct codes outside the core six, each with its value and the tag `[DERIVED]` (Rule 39.4.3.2a).
 
 **Side villains and monsters.** A **Tier C side villain** carries the same one-paragraph behavioral line, in the Tier C table of `ledger-character-villain/_index.md`, and a **Tier D side villain** carries its code in the Code cell of its row in the Tier D table of the same `_index.md` (Part 18 Area 6.3). A **sentient monster** carries the full Section 11 and 12 content in its own file in `ledger-character-monster/`, in the same seven-block order as Tier A (Area 41.1). A **non-sentient monster** carries no Section 11 registration: its Part 40 trait lines, and for a Tier A or Tier B Individual its Signature Traits list in Section 11 of its file, reuse Part 39 dimensions by pointer and are not a Layer register (Part 40 Rule 40.5.1.2).
 
@@ -6022,7 +6024,7 @@ Part 37 Areas 2.4 (Location), 2.6 (Faction) and 2.7 (Civilization); a kingdom-st
 
 Each rollback is listed in the reconciliation preview, and nothing is written before the author confirms it (`/force-ledger-audit` Step 5). An entry whose Area survives is never rolled back by this rule.
 
-**Rule 39.41.6.2 — Full Resets Clear Section 12.** `/hard-reset` and `/reset-story` leave no Area, so they clear Section 12 of every character ledger. For each Permanent drift the prior value is returned to Section 11 from the superseded-behaviors table first (Rule 39.41.6.1, step 2); then the log, the Deferred table and the superseded-behaviors table are emptied to their headers, and the Drift Count header returns to its registration text (Rule 39.41.5.1). A Section 11.6 map row written back by a ruling is marked `rolled back` as in step 3. `/reset-ledgers` leaves Section 12 as it is, because the Area it records is still on disk.
+**Rule 39.41.6.2 — Full Resets Clear Section 12.** `/hard-reset`, `/reset-story` and `/clean-slate` leave no Area, so they clear Section 12 of every character ledger (Canon Amendment 2026-12-12). For each Permanent drift the prior value is returned to Section 11 from the superseded-behaviors table first (Rule 39.41.6.1, step 2); then the log, the Deferred table and the superseded-behaviors table are emptied to their headers, and the Drift Count header returns to its registration text (Rule 39.41.5.1). A Section 11.6 map row written back by a ruling is marked `rolled back` as in step 3. `/reset-ledgers` leaves Section 12 as it is, because the Area it records is still on disk.
 
 ---
 
@@ -6109,8 +6111,8 @@ Check #20 asks one question: **does the drafted prose match the registered behav
 
 | Element | Test | Result |
 |---|---|---|
-| **20-1 Registration completeness** | Every character who acts or speaks in this Area holds a Part 39 registration (Rule 39.4.3.1); the element fails on a missing registration or a missing mandatory-core Layer (Rule 39.4.2.1), and a further unaddressed dimension is shown as information. **A Tier C person improvised in this Area** passes by the drafting agent's committed identification at Gate 1 (name, descriptor and tier) and by the registration written at Gate 2 (Rule 39.4.3.1, Route 2). **TIER D:** a **Named Conversational** character satisfies this element **for speech** by their `ledger-character-side/_index.md` registry row and by nothing else — at Gate 1 by the drafting agent's committed identification of them as Tier D, at Gate 2 by the row itself (Rule 39.4.3.1a); for a new person the identification includes the code and the element passes only when the code passes V1 to V9 (Rule 39.3.5.7), the code itself never printed in chat; for a returning person it passes when the identification matches the row (V8). They satisfy it **for speech only**: a Tier D character rendered making a consequential choice, driving a beat, or carrying a story-state decision **FAILS this element**; the remedy is that the character is FLAGGED TO THE AUTHOR and the author rules, promote to Tier C or keep them at Tier D and let the moment stand. The auditor never promotes, never declines to promote, and never widens the tier. The FAIL is cleared by the author's ruling, and an open Tier D consequence flag blocks Gate 2 exactly as a FAIL does. **Recurrence is NOT a finding at this element**: a Tier D character appearing in a later Area is correctly registered by their existing row and is not scored against here | PASS / FAIL — name every unregistered actor, **and name every Tier D character rendered acting beyond speech, with the flag raised rather than a remedy applied** |
-| **20-2 Signature conformance** | No rendered behavior contradicts a registered Signature without a Section 12 drift entry authorizing it. **Tier D, light form:** no rendered behavior contradicts a code of the row's Code cell or its `[SIG]` code (Rule 39.3.5.7 V9); a finding is cleared by revising the prose or by the author's word, never by a drift entry | PASS / FAIL — name the code, the line, and the contradiction |
+| **20-1 Registration completeness** | Every character who acts or speaks in this Area holds a Part 39 registration (Rule 39.4.3.1); the element fails on a missing registration or a missing mandatory-core Layer (Rule 39.4.2.1), and a further unaddressed dimension is shown as information. **A Tier C person improvised in this Area** passes by the drafting agent's committed identification at Gate 1 (name, descriptor and tier) and by the registration written at Gate 2 (Rule 39.4.3.1, Route 2). **TIER D:** a **Named Conversational** character satisfies this element **for speech** by their registry row in `ledger-character-side/_index.md` (or in `ledger-character-side/_tier-d.md` once the registry has moved there) and by nothing else — at Gate 1 by the drafting agent's committed identification of them as Tier D, at Gate 2 by the row itself (Rule 39.4.3.1a); for a new person the identification includes the code and the element passes only when the code passes V1 to V9 (Rule 39.3.5.7), the code itself never printed in chat; for a returning person it passes when the identification matches the row (V8). They satisfy it **for speech only**: a Tier D character rendered making a consequential choice, driving a beat, or carrying a story-state decision **FAILS this element**; the remedy is that the character is FLAGGED TO THE AUTHOR and the author rules, promote to Tier C or keep them at Tier D and let the moment stand. The auditor never promotes, never declines to promote, and never widens the tier. The FAIL is cleared by the author's ruling, and an open Tier D consequence flag blocks Gate 2 exactly as a FAIL does. **Recurrence is NOT a finding at this element**: a Tier D character appearing in a later Area is correctly registered by their existing row and is not scored against here | PASS / FAIL — name every unregistered actor, **and name every Tier D character rendered acting beyond speech, with the flag raised rather than a remedy applied** |
+| **20-2 Signature conformance** | No rendered behavior contradicts a registered Signature without a Section 12 drift entry authorizing it. **Tier D, light form:** no rendered behavior contradicts a code of the row's Code cell or its `[SIG]` code (Rule 39.3.5.7 V9); a finding is cleared by revising the prose, by the author's word or by the checker's decision under Part 43 Rule 43.2.1.5, never by a drift entry (Canon Amendment 2026-12-12) | PASS / FAIL — name the code, the line, and the contradiction |
 | **20-3 Retired** | The Layer L35 swap test is retired; the number is kept so the other elements do not renumber | Not scored |
 | **20-4 Signature recurrence** | Over the last five Areas in which each character appeared, in how many of those five Areas each Signature fired (Rule 39.3.3.4). The five Areas are read from the Signatures-fired records of the last five as-built Area blocks of the chapter spec (Part 38 Rule 3.6.1 item 8), with the Area under audit added | Area count shown per Signature (information only) |
 | **20-5 Contradiction and cost presence** | Where the Area gives occasion, a registered contradiction or costly behavior is rendered rather than smoothed over. Shown as information (never a FAIL; no beat is added to meet it) | Shown (information only) |
@@ -6122,7 +6124,7 @@ Check #20 asks one question: **does the drafted prose match the registered behav
 | **20-11 Age-band anchors (L30)** | In each Area, every YC-1 or YC-2 character present renders at least one registered child-anchor (Rule 39.34.1.1) | PASS / FAIL / N-A |
 | **20-12 Boundary integrity** | No Part 39 registration has been rendered in a way that breaches Part 5, Part 6, Part 3, Part 29 formatting, or any other Part's technical requirement (P39-14) | PASS / FAIL — name the Part and the rule |
 
-**Monsters.** Part 40 Rule 40.5.4.1 owns this reading. Element 20-2 is read in light form for a non-sentient monster: no rendered behavior contradicts a recorded Baseline trait of its Kind or a Living trait of its Individual (Part 40 Area 5). Element 20-1 does not apply to a non-sentient monster, which is not a character, and a sentient monster is registered in full and read by every element. No element is added, and the count of 22 checks is unchanged.
+**Monsters.** Part 40 Rule 40.5.4.1 owns this reading. Element 20-2 is read in light form for a non-sentient monster: no rendered behavior contradicts a recorded Baseline trait of its Kind or a Living trait of its Individual (Part 40 Area 5). Element 20-1 does not apply to a non-sentient monster, which is not a character, and a sentient monster is registered in full and read by every element. No element is added, and the count of 24 checks is unchanged.
 
 ### 43.3 — The Threshold-Consultation Interface
 
@@ -6155,13 +6157,13 @@ RESULT: FAIL (1 element) — Gate 2 blocked pending clean re-audit.
 
 ### 44.1 — Status, Purpose and the Distinction From Check #20
 
-**Check #21 does not run for a Tier D person** (Rule 39.3.5.6 item 5). **Check #21 is a blocking check** performed immediately after Check #20. It blocks by *asking*, not by failing: where it detects a condition, it raises an `AskUserQuestion` and Gate 2 is held until the author rules. Where it detects nothing, it reports SILENT and the pipeline proceeds without interruption.
+**Check #21 runs for a Tier D person**, on the basis set out in the paragraph below that opens "Widened by Part 43": the checker decides at Gate 1, records its decision and its reason, and asks no question (Rule 39.3.5.6 item 5; Canon Amendment 2026-12-12). **Check #21 is a blocking check** performed immediately after Check #20. It blocks by *asking*, not by failing: where it detects a condition, it raises an `AskUserQuestion` and Gate 2 is held until the author rules. Where it detects nothing, it reports SILENT and the pipeline proceeds without interruption.
 
 Check #20 polices drift-as-error. Check #21 surfaces drift-as-growth. The same drafted line — a character behaving against their registration — may be either, and only the author can say which. Check #20 reports it as a conformance question; Check #21 asks whether the profile itself should now move. **A single line may legitimately appear in both checks**, and where it does, the Check #21 ruling governs: an author ruling of `[EVOLVE]` retrospectively clears the Check #20 FAIL for that line.
 
 **Purpose:** this Check exists because a nine-year Phase must be allowed to change people. A registry that only enforced consistency would produce characters who are coherent and dead. Check #21 is the mechanism that keeps the profile living.
 
-**Widened by Part 43 (Character Evolution Law, 2026-10-06).** Check #21 also detects evolution for every character, all tiers, not only the characters that carry a full Layer register: it asks whether anything recorded about the person has changed (behaviour, fighting style, speech, morality, psychology, relationships, routines; Part 43 Area 3). Who rules: for a hero and for a Tier A side character, villain or monster the checker raises the `AskUserQuestion` and the author rules; for a Tier B, C or D character the checker decides at Gate 1 and records its decision and its reason, and asks no question; a change to a registered immutable (any tier) is always put to the author, and an agent never changes an immutable on its own. Gate 2 presents every evolution of the Area, all tiers, with what changed, the layer, the Area, who ruled and the reason. A `[EVOLVE]` ruling writes a dated Evolution Entry into Section 14 of the ledger (Part 37 Area 2.1) and leaves the registered profile as the base; it does not count as drift (Part 43 Rule 43.6.2.1). For a Tier D person the Rule 39.3.5.6 item 5 line above still holds for the Layer questions of this Part: no Layer question is raised, and any evolution of a Tier D code is ruled by the checker under Part 43 Rule 43.2.1.5. The four detection classes and the five-way response set below are unchanged. The full law is Part 43.
+**Widened by Part 43 (Character Evolution Law, 2026-10-06).** Check #21 also detects evolution for every character, all tiers, not only the characters that carry a full Layer register: it asks whether anything recorded about the person has changed (behaviour, fighting style, speech, morality, psychology, relationships, routines; Part 43 Area 3). Who rules: for a hero and for a Tier A or Tier B side character, villain or monster, and for a villain whose tier reads UNMAPPED (Part 18 Rule 18.6.3.3), the checker raises the `AskUserQuestion` and the author rules; for a Tier C or Tier D character the checker decides at Gate 1 and records its decision and its reason, and asks no question (Canon Amendment 2026-12-12); a change to a registered immutable (any tier) is always put to the author, and an agent never changes an immutable on its own. A departure from a speaker's own recorded voice (Part 29 Rule 29.4.4.2) also comes to the author in every tier, and the checker never decides it; for a Tier D person the recorded voice is the `F` and `PSM` tokens of the code (Rule 39.3.5.6 item 6). The Gate 1 report lists the departure, the draft does not fail on it by itself, and the author rules it an evolution, recorded as an Evolution Entry under Part 43, or a slip, and the line is then revised (Canon Amendment 2026-12-12). Gate 2 presents every evolution of the Area, all tiers, with what changed, the layer, the Area, who ruled and the reason. A `[EVOLVE]` ruling writes a dated Evolution Entry into Section 14 of the ledger (Part 37 Area 2.1) and leaves the registered profile as the base; it does not count as drift (Part 43 Rule 43.6.2.1). For a Tier D person no Layer question is raised, because a Tier D person holds no Layer register (Rule 39.3.5.6 item 5); the checker decides any evolution of a Tier D code, replacement of the code included, under Part 43 Rule 43.2.1.5, and records its decision and its reason. The four detection classes and the five-way response set below are unchanged. The full law is Part 43.
 
 ### 44.2 — Firing Cadence
 
@@ -6171,7 +6173,7 @@ Check #21 runs on every Area and *fires* — raises a question — only under th
 |---|---|
 | **Event-triggered** | An unmapped T-1 through T-12 trigger (Area 42.2) occurs in the Area, or a mapped one that breaks L34-END (Rule 39.42.5.3) |
 | **Contradiction-triggered** | The prose renders behavior contradicting a registered Signature (the Check #20 element 20-2 finding) |
-| **Flag-triggered** | A ledger item marked "flagged for author confirmation" (or worded to the same effect) is not yet ruled: it is raised once at the first Area where the character speaks or acts, then at each Area close until the author rules. This firing is separate from the boundary reviews |
+| **Flag-triggered** | A ledger item marked "flagged for author confirmation" (or worded to the same effect) is not yet ruled: its question is asked once, at the first Area where the character speaks or acts, except that an item the author answers `[DEFER]` returns with the deferred questions, as the `[DEFER]` row says; every later Gate 1 report repeats the flag line until the author rules, and the repeated line asks nothing and blocks nothing (Canon Amendment 2026-12-12). This firing is separate from the boundary reviews |
 | **Boundary review — Area close** | At the close of an Area in which the prose shows a POV character's profile moving |
 | **Boundary review — Section close** | At the close of a Section, for characters whose profiles the prose shows moving; run by `/next-section` before the next Section opens, where no Gate 1 or Gate 2 exists |
 | **Automatic** | Any PIS-7 event (Area 31.2, `L27-PIS7`), any CSS-8 event, any age-band crossing, any realm or tier crossing |
@@ -6198,7 +6200,7 @@ When Check #21 fires, the Continuity Checker raises an `AskUserQuestion` present
 | Token | Effect |
 |---|---|
 | **`[KEEP PROFILE]`** | The registration stands. The prose is corrected to match it. Any Check #20 element 20-2 FAIL on the same line remains a FAIL and must be revised. A `[KEEP PROFILE]` ruling on a D-3 firing also appends a Section 12 no-change entry, which resets the D-3 count and clock to the ruling date; Section 12 stays append-only. |
-| **`[EVOLVE]`** | The registration changes permanently. Under Part 43 (2026-10-06) the change is written as a dated Evolution Entry in Section 14 and the registered Section 11 value stays as the base; where a Layer value is moved as before, the prior value moves to the Section 12 superseded table, and a Section 12 entry is written naming the trigger. Any related Check #20 FAIL is cleared. The Conditional Drift Map is updated so the same trigger is mapped in future. |
+| **`[EVOLVE]`** | The registration changes permanently. Under Part 43 (2026-10-06) the change is written as a dated Evolution Entry in Section 14 and the registered Section 11 value stays as the base and is not edited (Part 43 Rule 43.4.2.2); a Section 12 note naming the trigger may point to the entry. The one exception is an `[EVOLVE]` answer to a mapped change that an always-ask trigger sent to Check #21: that change executes as mapped (Rule 39.42.5.1), so Section 11 is edited where the grade is Permanent, the prior value moves to the Section 12 superseded table (Area 42.3), and no Evolution Entry is written (Canon Amendment 2026-12-12). Any related Check #20 FAIL is cleared. The Conditional Drift Map is updated so the same trigger is mapped in future. |
 | **`[REVISE AREA]`** | The prose was wrong in a way that goes beyond wording. The beat is redrafted. Distinct from `[KEEP PROFILE]` in that it acknowledges the drafted event itself, not merely its rendering, was mistaken. |
 | **`[PROVISIONAL]`** | The change is real but temporary. A Section 12 entry is written at Provisional grade with a stated reversion condition. Section 11 is *not* edited. This is the option that prevents a stress reaction from being mistaken for permanent growth. |
 | **`[DEFER]`** | The question carries to the next boundary review. The Area proceeds. Each deferral appends one row to the Deferred table of Section 12 (character, detection class, evidence, and its deferral number), written by the ledger instance on `[CONFIRM WRITE]`; the count of a question is the number of its rows, which keeps Section 12 append-only. Deferred questions are presented together at Area or Section close; a deferred question stays open until the author rules, and no number of deferrals forces a ruling. |
@@ -6224,8 +6226,9 @@ NO MAPPED CHANGE: Section 11.6 has no row for first mercy given. The drafted lin
 `L29-HANDS-02` becoming `-06`.
 
 CHECKER RECOMMENDATION: [EVOLVE] — the contradiction is the character changing at an unmapped
-trigger. Recommend logging to Section 12, editing Section 11.1 and adding a first-mercy-given row
-to Section 11.6 (Permanent) so the gap does not recur (Rule 39.42.5.2).
+trigger. Recommend writing a dated Evolution Entry in Section 14 (the registered Section 11.1 line
+stays as the base) and adding a first-mercy-given row to Section 11.6 (Permanent) so the gap does
+not recur (Rule 39.42.5.2).
 
 Author ruling required: [KEEP PROFILE] / [EVOLVE] / [REVISE AREA] / [PROVISIONAL] / [DEFER]
 ```
@@ -6324,7 +6327,7 @@ Each per-Area block in a chapter spec gains a Behavioral Plan:
 
 > **TIER D.** The rule above applies in full to every registered tier. The one distinction Tier D introduces is the tier's own boundary rather than an exception to it:
 >
-> - **A spec that plans a Tier D character to SPEAK is NOT a blocking item.** Named Conversational characters exist precisely so a planned conversation can have two sides, and their registration is a Gate 2 registry row (Rule 39.4.3.1a). A spec need not name them at all — they are ordinarily introduced by the drafting agent inside the Area — and where a spec does name one, it records them as Tier D and moves on. **Nor is a spec that plans a RETURNING Tier D character a blocking item**: recurrence promotes nothing, the existing registry row still registers them, and the spec records them as Tier D and moves on exactly as for a first appearance.
+> - **A spec that plans a Tier D character to SPEAK is NOT a blocking item.** Named Conversational characters exist precisely so a planned conversation can have two sides, and their registration is a Gate 2 registry row (Rule 39.4.3.1a). A spec names no Tier D person unless the author rules it by name — they are ordinarily introduced by the drafting agent inside the Area — and where a spec names one on that ruling, it records them as Tier D and moves on (Canon Amendment 2026-12-12). **Nor is a spec that plans a RETURNING Tier D character a blocking item**: recurrence promotes nothing, the existing registry row still registers them, and the spec records them as Tier D and moves on exactly as for a first appearance.
 > - **A spec that plans a Tier D character to ACT CONSEQUENTIALLY IS a blocking item, exactly as before.** A planned choice, a planned beat, a planned story-state decision is outside the tier, **and the block is recorded and cleared by AN AUTHOR RULING ON THE FLAG, raised at spec build through the Part 28 Area 19 Decision Consultation Gate (Rule 39.46.2.5). The author rules promote-to-Tier-C or keep-at-Tier-D. The Outline Planner never decides it, never pre-empts it by promoting into the spec, and never clears it by re-labelling the act as conversation.**
 >
 > **The test at spec time is the test at draft time** (Rule 39.4.3.1a): *does the story have to remember what they did?* **The Part 38 side of this reconciliation is at `spec-story-specification-law` Rule 38.2.2a.1**, which is written to the same effect; the two agree and neither is to be read as narrowing the other. Part 19 Rule 19.1.2.4 owns the promotion question and Rule 38.2.2a.1 restates it rather than owning it.
@@ -6414,7 +6417,7 @@ The thirty-six Layers and 291 dimensions were authored to be exhaustive and are 
 
 **Rule 39.49.2 — Codes Are Never Reassigned.** Under every class, a published option code retains its meaning permanently (Rule 39.3.2.2).
 
-**Rule 39.49.3 — Propagation Checklist.** Every A-3 amendment or higher propagates to: this skill file; `canon-manifest/skill-index.json` (area list, counts); `canon-manifest/domain-map.json` and `dependency-graph.json` where dependencies change; `guardrails/quality/guardrail-behavioral-authenticity.md`; `guardrails/audit/guardrail-audit-gate-law.md` where a check element changes; the four agent definitions; `commands/character-behavior.md`; and Part 37 Area 2 where the ledger schema changes. An amendment landed in this file alone is incomplete. Every A-1 or A-2 amendment updates the Appendix B count and the Area header of its dimension in the same pass.
+**Rule 39.49.3 — Propagation Checklist.** Every A-3 amendment or higher propagates to: this skill file; `canon-manifest/skill-index.json` (area list, counts); `canon-manifest/domain-map.json` and `dependency-graph.json` where dependencies change; `guardrails/quality/guardrail-behavioral-authenticity.md`; `guardrails/audit/guardrail-audit-gate-law.md` where a check element changes; the five agent definitions; `commands/character-behavior.md`; and Part 37 Area 2 where the ledger schema changes. An amendment landed in this file alone is incomplete. Every A-1 or A-2 amendment updates the Appendix B count and the Area header of its dimension in the same pass.
 
 **Rule 39.49.4 — Registered Characters Are Surveyed, Never Silently Migrated.** Where an amendment invalidates an existing registration, every affected character is listed and the author rules on each. No registered behavior is rewritten on the system's own judgment.
 
@@ -6442,10 +6445,10 @@ The thirty-six Layers and 291 dimensions were authored to be exhaustive and are 
 | **Part 19** | HARD | The Depth Spectrum tiers, the eight narrative functions, mentor/ally/rival law, lifecycle | Per-tier registration requirements |
 | **Part 20** | HARD | Ideology categories, moral orientations, IE events, polarity, hypocrisy types | The pre-deliberative reflex beneath belief (L08); conduct through which belief is visible |
 | **Part 21–23** | SOFT | Civilizations, factions, affiliations, bonds | Collective Behavior Codes; conduct toward group and outsider (L19); oath conduct (L18) |
-| **Part 24** | SOFT | Information state, reputation as asset | Concealment mechanics (L09); the perceptual half of reputation (L33) |
+| **Part 24** | SOFT | Information state and tiers, general faction reputation as common intelligence (Canon Amendment 2026-12-12) | Concealment mechanics (L09); the perceptual half of reputation (L33) |
 | **Part 25** | HARD | Cultural paradigms, ritual forms, social conventions and taboos, mourning norms | Conduct within cultural form (L20); civilizational body-language codes |
 | **Part 26** | HARD | The four-layer architecture, the PIS scale, accumulation, coping, terminal states, the Powerlessness Burden | The observable transfer function of every psychological state (L03, L27) |
-| **Part 27** | HARD | The five consequence domains, CSS grades, immediacy, propagation, cascades, resolution pathways | Aftermath conduct (L28); relational conduct after betrayal (L13-BETRAY) |
+| **Part 27** | HARD | The five consequence domains, CSS grades, immediacy, propagation, cascades, resolution pathways, reputation as a consequence | Aftermath conduct (L28); relational conduct after betrayal (L13-BETRAY) |
 | **Part 28** | HARD — peer Tier 0 | Behavioral Authenticity Law (Area 6), Emotion-From-Experience (Area 7), Contextual Earning (Area 15), the Decision Consultation Gate (Area 19), prohibited creative acts | The registry and audit that make Area 6's permissions executable; the provenance law that generalizes Area 15 to conduct |
 | **Part 29** | HARD — peer Tier 0 | The nine prosodic determinants, formatting prohibitions, formality registers, address law, MHDAI Child-Anchor | Everything about speech that is not one of the nine determinants (L10); the conduct half of the Child-Anchor principle (L30) |
 | **Part 30** | HARD | Phase structure, locked end-state levels and ages, the Section arc map | Conduct across the nine-year span; age-band and power-tier crossings tied to the locked map |
@@ -6456,6 +6459,9 @@ The thirty-six Layers and 291 dimensions were authored to be exhaustive and are 
 | **Part 37** | HARD — schema authority | The ledger schema system and its precedence | The content model of Sections 11 and 12 and of the Collective Behavior Code block |
 | **Part 38** | HARD | Chapter spec structure, lifecycle, Check #18, the spec authority model | The Behavioral Plan block's content model |
 | **Part 40** | SOFT | The monster definition, the twelve monster traits, the four monster depth tiers, the sentient reserve and the villain tiers of Part 18 Area 6.3 | The dimensions the twelve traits reuse (by pointer), the Check #20 light reading of monster traits, the full registration of a sentient monster, and the Tier C and Tier D rows for side villains (Area 4.1, Area 41.3) |
+| **Part 41** | SOFT | The weekday names of Area 3, which a weekly rhythm with one fixed day may name (Rule 41.3.3.3) | The weekly rhythm with one fixed day (L23, `B39-L23-ROUTINE-05`) |
+| **Part 42** | SOFT | Nothing: Part 42 records the manuals only | A character's relation to a weapon style, as a behavioral signature of its own, which Part 42 leaves to this Part |
+| **Part 43** | SOFT | Who rules an evolution, the dated Evolution Entry in Section 14, and the rule that a ruled evolution does not count as drift (Area 44.1) | Check #21, with its four detection classes and five-way response set, which Part 43 widens and points back to (Area 44) |
 
 ---
 

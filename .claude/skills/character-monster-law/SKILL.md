@@ -92,7 +92,7 @@ A **monster** is a beast that the story tracks because it is dangerous in its ow
 
 | # | Class | What it covers | Lore support | Status |
 |---|---|---|---|---|
-| 1 | Forest and woodland ground beasts | Beasts of forest, wood and scrub that live and hunt on the ground | Strong that such monsters exist: Part 30 plans monsters out of the forest beside the border village at Senior or Champion level. The first Kind itself is not stated. | Open. The first Kind is defined and named at its Chapter Spec (Rule 40.7.5.1) |
+| 1 | Forest and woodland ground beasts | Beasts of forest, wood and scrub that live and hunt on the ground | Strong that such monsters exist: Part 30 plans monsters out of the forest beside the border village at Senior, Warrior or Champion level. The first Kind itself is not stated. | Open. The first Kind is defined and named at its Chapter Spec (Rule 40.7.5.1) |
 | 2 | Sky and wing hunters | Winged or gliding hunters of the air | Partial: Part 30 has Ruler-level monsters attacking the airship of the Phase 1 voyage; that they fly is inferred from the target | Open |
 | 3 | Affinity-typed beasts | Beasts whose body and qi carry one affinity (fire, lightning, water and the rest of Part 4) | Strong for Core Realm beasts (Part 11 Area 11.1, Affinity Typing: every Core Realm beast has an inherent affinity); inferred below Core Realm | Open |
 | 4 | Swarm and minor pack beasts | Small beasts that come in numbers or packs and are drawn by Power Crystals | Strong that minor beasts exist and are drawn by Crystals (Part 11 Area 8.3); swarms are not stated | Open |
@@ -209,7 +209,7 @@ Monsters also have behaviour traits, and those traits are tracked.
 
 ### 5.4 — How the Traits Are Audited
 
-**Rule 40.5.4.1 — Light Reading by Check #20.** Gate 1 Check #20 reads a monster's recorded traits in light form: element 20-2 asks that no rendered behaviour contradicts a recorded Baseline trait of the Kind or a Living trait of the Individual. A finding is cleared by revising the Area or by the author's word, never by a drift entry. Element 20-1 does not apply to a non-sentient monster, which is not a character and holds no registration; a sentient monster is registered in full (Rule 40.11.6.1). No new check is added, and the Gate 1 count stays 22.
+**Rule 40.5.4.1 — Light Reading by Check #20.** Gate 1 Check #20 reads a monster's recorded traits in light form: element 20-2 asks that no rendered behaviour contradicts a recorded Baseline trait of the Kind or a Living trait of the Individual. A finding is cleared by revising the Area or by the author's word, never by a drift entry. Element 20-1 does not apply to a non-sentient monster, which is not a character and holds no registration; a sentient monster is registered in full (Rule 40.11.6.1). No new check is added, and the Gate 1 count stays 24.
 
 ---
 
@@ -286,7 +286,7 @@ The author rules each time: promote it to the next tier, or keep it where it is 
 
 ### 7.5 — The Beasts of Phase 1, and the Frozen Files
 
-**Rule 40.7.5.1 — "Define During Chapter-Spec".** Part 30 plans non-sentient monsters for Phase 1 and fixes their bands: monsters out of the forest beside the border village at Senior or Champion level, and Ruler-level monsters attacking the airship on the Section 8 voyage. This Part creates no Kind for them. The Kind of those beasts is defined and named at the Chapter Spec that plans them, as a proposal in the spec (Part 38 Rule 1.3.2), and its ledger Kind row follows by Threshold M-1, at the Gate 2 of the Area that first describes it, or in the same pass when the author sets the Kind in an interview, or together with a Tier C or Tier D Individual that the Chapter Spec names (Threshold M-2). Until then the Kind's name is `OPEN-AUTHOR`. The beasts are wild pressure, not an opposing force (Rule 40.10.2.1).
+**Rule 40.7.5.1 — "Define During Chapter-Spec".** Part 30 plans non-sentient monsters for Phase 1 and fixes their bands: monsters out of the forest beside the border village at Senior, Warrior or Champion level, and Ruler-level monsters attacking the airship on the Section 8 voyage. This Part creates no Kind for them. The Kind of those beasts is defined and named at the Chapter Spec that plans them, as a proposal in the spec (Part 38 Rule 1.3.2), and its ledger Kind row follows by Threshold M-1, at the Gate 2 of the Area that first describes it, or in the same pass when the author sets the Kind in an interview, or together with a Tier C or Tier D Individual that the Chapter Spec names (Threshold M-2). Until then the Kind's name is `OPEN-AUTHOR`. The beasts are wild pressure, not an opposing force (Rule 40.10.2.1).
 
 **Rule 40.7.5.2 — Existing Mentions Are Read, Not Edited.** The Minotaur species entry in `ledger-people-society-civilization`, the hero ledgers, and Part 30's own Phase 1 monster lines are not edited by this Part. They are pointed at: a Minotaur is a species and Bison a hero (Area 1.2), and Part 30's lines are the source of the first Kinds.
 
@@ -374,7 +374,7 @@ The line points at those rules and restates none. Ordinary butchery (meat, hide)
 
 ### 11.4 — Where They May Live
 
-**Rule 40.11.4.1 — Not Decided; OPEN-AUTHOR.** Where sentient monsters may live is not decided. It will come in future phases. No sentient monster is placed in the Sol Star System, or anywhere else, until the author opens the class, and no entry may record a home for one. The narrative ceiling of Rule 40.3.2.1 is settled and binds every monster in Phase 1 prose. Only whether the Layer 1 physical ceilings of Part 3 Rule 1.7.3, which that rule words for "any cultivator born or residing" in the Sol Star System, bind a sentient monster that lives there is `OPEN-AUTHOR` together with this question and is not ruled here.
+**Rule 40.11.4.1 — Not Decided; OPEN-AUTHOR.** Where sentient monsters may live is not decided. It will come in future phases. No sentient monster is placed in the Sol Star System, or anywhere else, until the author opens the class, and no entry may record a home for one. The one artifact-made king of Canon Amendment 2026-10-19 (Law P30-L9), the lion-kind beast of the Skyvein forest that a named Xiantian artifact made sentient, is not one of this class and is not read against this rule. The narrative ceiling of Rule 40.3.2.1 is settled and binds every monster in Phase 1 prose. Only whether the Layer 1 physical ceilings of Part 3 Rule 1.7.3, which that rule words for "any cultivator born or residing" in the Sol Star System, bind a sentient monster that lives there is `OPEN-AUTHOR` together with this question and is not ruled here.
 
 ### 11.5 — How They Speak
 
@@ -390,7 +390,7 @@ The line points at those rules and restates none. Ordinary butchery (meat, hide)
 
 **Rule 40.11.6.1 — Built by Hand, Registered in Full.** A sentient monster, and a sentient Kind, is never Tier D (Part 16 Rule 16.1.1.1; Part 39 Rule 39.3.5.6 item 2). It is Tier A or Tier B by default, and Tier C only on the author's ruling. It is built by hand with the author before it appears. It takes the full Part 39 registration (every Layer, with `L32-TYPE-06`, Other sentient being), the Part 20 Ideology Profile in Section 4, and the Part 26 psychology in Section 5. If it takes a bipedal form it stays under the Cultivated-Beast framework and not under Part 16 Area 18 (Part 16 Area 18.1).
 
-**Rule 40.11.6.2 — The Reserved Table.** Sentient monsters are listed in the Reserved table of the monster index until a ruling migrates one (Rule 40.12.3.1). The table is empty, with no names, no numbers and no entries, and it stays so until the author opens the class.
+**Rule 40.11.6.2 — The Reserved Table.** Sentient monsters are listed in the Reserved table of the monster index until a ruling migrates one (Rule 40.12.3.1). The table holds no awakened monster, with no names, no numbers and no entries of that class, and it stays so until the author opens the class. It holds the one Reserved fact of Canon Amendment 2026-10-19 (Law P30-L9) and nothing else; that fact is not a registered awakened monster (Rule 40.3.2.2).
 
 ---
 
@@ -466,7 +466,7 @@ The line points at those rules and restates none. Ordinary butchery (meat, hide)
 
 | Dependency Row | Relationship | Governance Rule |
 |----------------|--------------|-----------------|
-| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md` governs all monster content produced under this Part; the monster ledger is a Canon document subject to that audit. The Pre-Write Ledger Check reads it, the Post-Write Ledger Update writes it (Rule 40.7.4.1), and ALCA reads it with the other character ledgers. The Gate 1 count of 22 is unchanged. |
+| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md` governs all monster content produced under this Part; the monster ledger is a Canon document subject to that audit. The Pre-Write Ledger Check reads it, the Post-Write Ledger Update writes it (Rule 40.7.4.1), and ALCA reads it with the other character ledgers. The Gate 1 count of 24 is unchanged. |
 | Canon-Part 2 | Part 40 ↔ Part 2 | Monster names are roman; Named Moves keep the bold-italic of Part 2 Rule 3.2.1; speech of a sentient monster follows the dialogue format of Part 2 Rule 2.2.2 (Areas 11 and 13). |
 | Canon-Part 3 | Part 40 ↔ Part 3 | The ladder, breakthrough, comparison, Ambient Energy Class and footprint are Part 3's (Areas 3, 8). Rule 1.7.3 carries the Phase 1 clause for monsters (Rule 40.3.2.1). |
 | Canon-Part 4 | Part 40 → Part 4 | Affinity of a Core Realm beast; soul rung from Demigod (Rules 40.2.3.2, 40.3.4.1). |

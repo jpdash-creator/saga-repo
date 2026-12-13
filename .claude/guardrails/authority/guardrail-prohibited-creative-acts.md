@@ -26,7 +26,7 @@ Also prohibited: **Civilization Characteristic Violations** — a civilization a
 what its CCT tier and type allow (e.g. a Subsistence-tier civilization deploying
 Galactic-scale force) without a rendered, complete restructuring.
 
-## Forbidden realm vocabulary (hard block, all contexts)
+## Forbidden realm vocabulary (hard block, with one exception for an explicit in-prose correction)
 
 These generic cultivation-novel terms are **not part of this canon** and may never appear in
 prose, dialogue, thought, narration, or ledger text as a realm name or label: *Nascent Soul, Foundation Establishment,
@@ -38,9 +38,9 @@ compound realm name and its use as a Part 3 realm-stage modifier are forbidden.)
 A forbidden term used as a realm name or label anywhere — including inside a canon document
 or ledger file — is a bug requiring immediate corrective edit, not a stylistic choice. The
 terms may be named only inside a prohibition list: Part 28 Area 12.2, this guardrail, and the
-required "Forbidden Realm Vocabulary" statement in a ledger.
+"Forbidden Realm Vocabulary" statement in a ledger, and inside an in-prose act of explicit correction (Part 28 Area 12.2, Enforcement; Canon Amendment 2026-12-12).
 
 ## Enforcement
 
-Any of the above appearing in a drafted Area is an ALCA Mode A failure and a Gate 1
+Any of the above (a forbidden realm term inside an in-prose act of explicit correction excepted) appearing in a drafted Area is an ALCA Mode A failure and a Gate 1
 blocking FAIL — it must be corrected and the audit re-run clean before `[CONFIRM WRITE]`.

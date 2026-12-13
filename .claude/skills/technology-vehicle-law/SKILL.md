@@ -30,7 +30,7 @@ All vehicles in the Starward Saga are classified within one of five transport pa
 
 | Paradigm Band | Designation | Technology Tier Range | Operational Scale |
 |---|---|---|---|
-| Surface Transport | ST-Band | Tiers 1–5 | Planetary surface, atmosphere, ocean; no sustained orbital operation. The three Tier 5 transition craft (EVC-2, ASC-3, PDC-2) are listed in Area 2 by tier and operate under OS-Band rules |
+| Surface Transport | ST-Band | Tiers 1–5 | Planetary surface, atmosphere, ocean; no sustained orbital operation. The three transition craft (EVC-2 at Tier 4, ASC-3 and PDC-2 at Tier 5) are listed in Area 2 by tier and operate under OS-Band rules |
 | Orbital and Inner-System Transport | OS-Band | Tiers 5–7 | Orbit to stellar inner system; no FTL; subluminal inter-planetary |
 | Interstellar Transport | IS-Band | Tiers 8–10 | Between star systems; FTL or near-c drive required; includes gate-capable vessels |
 | Galactic Transport | GT-Band | Tiers 11–14 | Galaxy-scale and intergalactic; high-FTL lanes and gate network integration |
@@ -608,7 +608,7 @@ Cultivation-Hybrid Vehicles require additional prerequisites beyond standard tec
 | CHV-B | Core Realm (subluminal); Divine Transformation (fold drive) formation inscriptor; Part 12 Tier 2–3 capability (Tier 4 for a fold drive); CPM supply chain of Shard grade minimum (Part 11) |
 | CHV-C | Core Realm soul cultivation specialist; CI Technology (Type 12) Level 7+ (Part 8); Part 4 soul technique integration expertise |
 | CHV-D | Heaven Treading+ inscriptor for formation primary systems; CI Technology Level 10+; Part 31 Model C synergy civilization prerequisite |
-| CHV-E | Divine Sea Realm inscriptor; Part 12 Tier 4 formation arrays; Divine Liquid access (Part 11, EA-14+); Part 31 Model D |
+| CHV-E | Divine Sea Realm inscriptor; Part 12 Tier 4 formation arrays; Divine Liquid access (Part 11, EA-11+) (Canon Amendment 2026-12-12); Part 31 Model D |
 
 ---
 
@@ -621,7 +621,7 @@ Cultivation-Hybrid Vehicles require additional prerequisites beyond standard tec
 **Rule 10.1.2 — Cultivator Crew and Vessel Tier:** A cultivator's realm does not substitute for technical training in operating IS-Band and above vehicles. A Divine Realm cultivator without navigation training cannot operate an LLV-3 Lightleaper Merchant's FTL drive safely. Cultivation enhances what trained crews can do; it does not replace the training. Exception: CHV-C and CHV-D vehicles where soul-interface directly substitutes for some conventional training requirements.
 
 **Rule 10.1.3 — Realm Augmentation of Vehicle Performance:** Cultivators operating vehicles within their realm compatibility range can push vehicle performance beyond design specifications through direct qi/energy injection. However:
-- Performance boost ceiling: +30% above design maximum for Xiantian; +60% for Core Realm; +150% for Divine Realm
+- Performance boost ceiling: set by the Enhancement Effect column of the Part 15 Area 15.2 Category 1 table for the pilot's realm and the vessel's tier; Part 15 holds the figures and governs where the two Parts differ (Area 16.2) (Canon Amendment 2026-12-12)
 - Each instance of performance boost causes structural stress (tracked narratively)
 - Accumulated structural stress requires repair before the next boost; ignoring accumulated stress produces failure events
 - Part 3's energy expenditure rules apply: qi-boosting a vehicle is an expenditure event
@@ -636,7 +636,8 @@ Cultivation-Hybrid Vehicles require additional prerequisites beyond standard tec
 | P-II (Fusion/Antimatter) | Fuel isotopes or antimatter | High burn during acceleration; minimal during coast |
 | P-III (FTL Drives) | Exotic energy (Type 7 Level 6+) | Large consumption at FTL initiation; sustained during transit |
 | P-IV (Formation Drive) | CPM (grade determined by array tier) | Continuous CPM consumption during formation drive operation |
-| P-V/Gate Transit | Major energy infrastructure | Gate activation cost is enormous; individual vessel contributes zero — the gate is powered by civilization-scale infrastructure |
+| P-V (Advanced and Post-FTL) | Tier 11+ energy technology (P-V-1, Area 8.6) | High power consumption; continuous operation (P-V-1, Area 8.6) |
+| P-VI (Gate Transit) | Major energy infrastructure | Gate activation cost is enormous; individual vessel contributes zero — the gate is powered by civilization-scale infrastructure |
 
 **Rule 10.2.2 — CPM Fuel Grade Compatibility (CHV Vehicles):** Formation Drive vehicles require CPM grade matched to their array tier per Part 11 and Part 12. Mismatched CPM grade causes absorption conflict equivalent (Part 11, Area 7.6) in the vehicle's energy systems — not in biological meridians, but in the formation energy pathways. This causes degraded performance and eventual formation damage.
 
@@ -669,14 +670,14 @@ All vehicle combat occurs within Part 5's engagement and escalation framework. P
 |---|---|---|---|
 | ST-Band vehicles (any) | MIL | E1–E2 (Tier 1); E3–E4 (Tier 2 warships; Tier 3–5) | E5 formation deployment; E6 for DAV-1 fleets |
 | OS-Band SC-II–III (SWC-1/2) | MIL/PAT | E3 | E5 |
-| OS-Band SC-III–V (SWC-3–5) | MIL | E4 | E6 |
+| OS-Band SC-III–V (SWC-3–5) | MIL (SWC-5: MIL-CAP) | E4 | E6 |
 | OS-Band SC-IV–V (PDC-2 orbital defense platform) | MIL | E5 | E6 |
 | OS-Band SC-VI (FSW-1/2) | MIL-CAP | E6 | E7 |
 | IS-Band SC-II–III (VWT-1/2) | MIL | E3 (VWT-1); E4 (VWT-2) | E5 |
 | IS-Band SC-IV–V (VWT-3/4) | MIL | E5 | E6 (E7 in formation) |
 | IS-Band SC-VI (VWT-5) | MIL-CAP | E6 | E7 |
 | IS-Band SC-III–IV (GWC-1 Gate Guard) | MIL | E4 | E5 (E7 if the gate is weaponized) |
-| IS-Band SC-V (GWC-2 Gate Breaker) | MIL | E6 | E7 |
+| IS-Band SC-V (GWC-2 Gate Breaker) | MIL-CAP | E6 | E7 |
 | IS-Band SC-VI (GWC-3 Cluster Battlefleet Carrier) | MIL-CAP | E7 | E7 |
 | GT-Band (GWF-1) | MIL-CAP | E7 | E7 (Part 28 required) |
 | GT-Band (GWF-2) | MIL-CAP | E7 | E7 (Part 28 required) |
@@ -686,7 +687,7 @@ This table is the single statement of vehicle escalation ranges; where a per-veh
 
 ### 11.3 — Vehicle Destruction Consequences
 
-**Rule 11.3.1 — Soul-Interface Damage (CHV-C/D):** As stated in Rule 7.5.1, destruction or severe damage of a CHV-C or CHV-D vessel while a pilot is soul-interfaced causes automatic soul damage (Part 4, Area 2 governs injury). Severity scales with the abruptness of the disconnection: gradual power-down causes minor to moderate soul injury; catastrophic hull destruction while fully interfaced causes severe to critical soul damage.
+**Rule 11.3.1 — Soul-Interface Damage (CHV-C/D):** As stated in Rule 7.5.1 for CHV-C, destruction or severe damage of a CHV-C or CHV-D vessel while a pilot is soul-interfaced causes automatic soul damage (Part 4, Area 2 governs injury). Severity scales with the abruptness of the disconnection: gradual power-down causes minor to moderate soul injury; catastrophic hull destruction while fully interfaced causes severe to critical soul damage.
 
 **Rule 11.3.2 — Formation Array Vessel Collapse:** Destruction of a CHV-B Formation-Primary or CHV-D vessel causes formation array collapse. Formation array collapse releases all stored CPM energy in the array — this is a combat area effect event governed by Part 11, Area 9 (CPM combat applications) and Part 12, Area 7.5 (Formation Array collapse profiles). Narration must account for the formation collapse release.
 
@@ -717,7 +718,7 @@ Vehicles are primary economic assets in every technology civilization. Their acq
 
 ### 12.3 — Indicative Prices, Surface Transport Tiers 1 to 3
 
-The price of a new vehicle of the class, without crew and, for animal-drawn classes, without the animals unless stated. Figures use the rates of Part 11 Area 12.2 (a Gem is 100 Crystals, a Shard is 1,000 Gems). A state or guild pays at the top of the band. A Tier 3 row in the open market is a Phase 1 rarity (see the Phase 1 Texture Note).
+The price of a new vehicle of the class, without crew and, for animal-drawn classes, without the animals unless stated. Figures use the rates of Part 11 Area 12.2 (a Gem is 100 Crystals, a Shard is 1,000 Gems). A state or guild pays at the top of the band. A Tier 3 row in the open market is a Phase 1 rarity (see the Phase 1 Texture Note in the continent ledger, section 5.6).
 
 | Class | Code | Price band |
 |---|---|---|
@@ -825,11 +826,11 @@ Part 15's Infrastructure Tiers (Part 15 Area 16.1, which owns the tier names and
 
 | Part | Relationship Direction | Governance Interface |
 |---|---|---|
-| Ledger update and audit | `guardrails/ledger/guardrail-ledger-update-law.md` | All exceptions to Part 32 vehicle specifications require a [CANON AMENDMENT] (guardrails/commands/guardrail-command-law.md). Vehicle state — vehicles owned or operated by characters (name, tier, current condition, modifications) — is Living Information (L) in Character Ledger Section 8 (Resources and Possessions). Named canonical vehicles that exceed individual character ownership scope are tracked in the ledger-technology-vehicle folder. Vehicle acquisition, loss, significant modification, or destruction triggers a mandatory post-write ledger update routing to both Character Ledger Section 8 and ledger-technology-vehicle folder as applicable. The pre-write ledger check reads character vehicle possession and vehicle condition from Ledger Section 8 before any prose where vehicle capabilities or availability are plot-relevant. [STATUS] (C-13) can report key vehicle asset state from the ledgers. |
-| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md`: the FCIA governs all Area content produced under this Part — primary FCIA dimensions: FC-2, FC-13. The ALCA governs operational correctness of this Part file — primary ALCA dimension: AL-2, secondary: AL-4. FCIA runs on every accepted Area and at session end; ALCA Mode A runs on every edit to this file; ALCA Mode B runs at session end. [RUN CANON AUDIT] (C-10) manually invokes the FCIA. |
+| Ledger update and audit | `guardrails/ledger/guardrail-ledger-update-law.md` | All exceptions to Part 32 vehicle specifications require a [CANON AMENDMENT] (guardrails/commands/guardrail-command-law.md). Vehicle state — vehicles owned or operated by characters (name, tier, current condition, modifications) — is Living Information (L) in Character Ledger Section 8 (Resources and Possessions). Named canonical vehicles that exceed individual character ownership scope are tracked in the ledger-technology-vehicle folder. Vehicle acquisition, loss, significant modification, or destruction triggers a mandatory post-write ledger update routing to both Character Ledger Section 8 and ledger-technology-vehicle folder as applicable. The pre-write ledger check reads character vehicle possession and vehicle condition from Ledger Section 8 before any prose where vehicle capabilities or availability are plot-relevant. [STATUS] (C-13) carries no vehicle asset report of its own; read vehicle asset state from the ledgers. |
+| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md`: the FCIA governs all Area content produced under this Part — primary FCIA dimensions: FC-2, FC-13. The ALCA governs operational correctness of this Part file — primary ALCA dimension: AL-2, secondary: AL-4. FCIA runs on every accepted Area and at session end; ALCA Mode A runs on every edit to this file; ALCA Mode B runs at session end. [RUN CANON AUDIT] (C-10) runs the full canon audit: the CCIA, the FCIA, the ALCA and the harness lanes. |
 | Canon-Part 2 | ← Part 2 | Part 2's narrative introduction standards and deep-POV requirements apply to all vehicle narration; Area 14 of this Part is jointly governed by Part 2 and Part 32 |
 | Canon-Part 3 | ↔ Part 3 | Cultivator realm governs pilot augmentation of vehicle performance (Rule 10.1.3); realm determines soul-interface capability for CHV-C vehicles; Part 3's qi depletion rules apply to cultivator-augmented vehicle operation |
-| Canon-Part 4 | ↔ Part 4 | Soul cultivation rung determines CHV-C soul-interface depth (Area 7.5); soul damage from CHV-C/D destruction is governed by Part 4 Area 2 taxonomy; Part 4's 40+ affinity types apply to formation-drive array affinity typing |
+| Canon-Part 4 | ↔ Part 4 | Soul cultivation rung determines CHV-C soul-interface depth (Area 7.5); soul damage from CHV-C/D destruction is governed by Part 4 Area 2 taxonomy; Part 4's 50 affinity types apply to formation-drive array affinity typing |
 | Canon-Part 5 | ↔ Part 5 | All vehicle combat occurs within Part 5's engagement and escalation framework; Part 5 governs combat legitimacy, escalation tiers, and termination conditions; Part 32 governs vehicle capabilities and force output; Area 11 of this Part cross-references Part 5 directly |
 | Canon-Part 7 | ← Part 7 | CHV-D Synergy-Class vehicles are the object-layer expression of Part 7's Cultivation-Technology Integration models; the Part 7 integration model threshold determines what CHV class is operable; Fusion Collapse Catastrophe (Part 7, Area 8.4) creates energy events affecting CHV integrity |
 | Canon-Part 8 | ↔ Part 8 | Part 8 Type 9 Transportation Technology domain levels are the foundational authority for all vehicle tier assignments in this Part; the Technology Ceiling (P8-2) caps which vehicles a civilization can build and maintain; Part 8 Technology Force Category table (Area 8.2) applies to vehicle combat; all 14 Type Domains contribute to vehicle construction prerequisites (Area 9 of this Part) |
@@ -846,8 +847,8 @@ Part 15's Infrastructure Tiers (Part 15 Area 16.1, which owns the tier names and
 | Canon-Part 26 | → Part 26 | Vehicle operator psychological impacts — vehicle system failure trauma (the experience of one's integrated vehicle failing catastrophically), post-combat decompression difficulty for high-intensity vehicle combat, and vehicle-as-identity psychological dependency — are Part 26 psychological domains arising from Part 32 operational events; Part 32 governs the vehicle mechanics; Part 26 governs the operator's psychological experience |
 | Canon-Part 27 | → Part 27 | Vehicle destruction, vehicle seizure, and unlawful use of vehicles in combat are Part 27 consequence events; destruction of civilian NC-configured vessels is governed by Part 27 with appropriate consequence protocols |
 | Canon-Part 28 | Part 32 ↔ Part 28 — Bidirectional | Vehicle Scale Class architecture, CT-Band tier structure, vehicle configuration codes, CHV soul-interface classes, and Transport Paradigm Bands are Part 28 Locked Canon; vehicle names, vessel names, crew culture names, named fleet designations, and specific vehicle tactical choices within Part 32's governed framework are Part 28 Negotiable Canon; CT-Band Tier 15–20 vehicles require Part 28 Tier 2 Authorization before narrative deployment — these vehicles operate at galactic-to-cosmological scale and their appearance requires narrative foreshadowing, structural grounding, and consequence preparation; Part 28's Tactical Variation Law (Area 5) governs vehicle combat tactical choices within Part 32 and Part 5's joint authority framework; vehicle crew behavioral dynamics are governed by Part 28's Behavioral Authenticity Law (Area 6) |
-| Canon-Part 31 | ↔ Part 31 | CHV-D and CHV-E Synergy-Class vehicles are the primary platform for Part 31's synergy travel (Area 15); Part 31 governs the synergy mechanism and output; Part 32 governs the vehicle object; the Synergy Travel categories (Part 31 Area 15) correspond directly to CHV classes A through E |
-| Canon-Part 18 | → Part 18 | Villain vehicle assets are tracked in Villain Ledger Section 8 (Resources and Possessions); villain fleet size, configuration, and SC class tier are power base indicators (Part 22 FPT component, Part 32 vehicle taxonomy); a villain commanding SC-VI or SC-VII Titan/Colossus-class vessels represents a civilizational-scale threat requiring E6+ Part 5 escalation governance; villain vehicle destruction during arc progression is a CSS-5+ event tracked in the Villain Ledger; villain CHV capabilities (an Integrated Practitioner villain in a CHV-E Primordial-Class vessel) represent the most extreme villain vehicle threat configuration, requiring joint Part 32/Part 31/Part 18 governance; villain fleet deployment events are Villain Ledger update triggers |
+| Canon-Part 31 | ↔ Part 31 | CHV-D Synergy-Class and CHV-E Primordial-Class vehicles are the primary platform for synergy travel (Part 15 Area 15, with the mechanism governed by Part 31); Part 31 governs the synergy mechanism and output; Part 32 governs the vehicle object; the CHV classes A through E correspond to the Part 31 Integration Models as the Part 32 row of Part 31 Area 18 sets out, and the Synergy Travel categories themselves are those of Part 15 Area 15.2 |
+| Canon-Part 18 | → Part 18 | Villain vehicle assets are tracked in Villain Ledger Section 8 (Resources and Possessions); villain fleet size, configuration, and SC class tier are power base indicators (Part 22 FPT component, Part 32 vehicle taxonomy); a villain commanding SC-VI (Fleet Scale) or SC-VII (Civilization Scale) vessels represents a civilizational-scale threat requiring E6+ Part 5 escalation governance; villain vehicle destruction during arc progression is a CSS-5+ event tracked in the Villain Ledger; villain CHV capabilities (an Integrated Practitioner villain in a CHV-E Primordial-Class vessel) represent the most extreme villain vehicle threat configuration, requiring joint Part 32/Part 31/Part 18 governance; villain fleet deployment events are Villain Ledger update triggers |
 | Canon-Part 19 | → Part 19 | Tier A side character vehicle assets and fleet position are Side Character Profile Section 8 data; ally side characters who provide the hero with vehicle access (gifting a CHV-B vessel, enabling IS-Band FTL travel) are performing the Ally function with major Part 32 material dimension; rival side characters who command superior vehicles (an IS-Band fleet rival confronting a hero with ST-Band capability) create a specific Part 19 power asymmetry that the hero must overcome through cultivation, ingenuity, or alternative resources; side character vehicle destruction events are simultaneously Part 32 vehicle combat outcomes and Part 19 CSS consequence debt events |
 | Canon-Part 33 | ↔ Part 33 — JOINT AUTHORITY on vehicle-mounted weapons | Part 33 (Technology — Weapon Law, Areas 1–18) governs all weapons integrated into vehicle hardpoints (VHM configuration code) in joint authority with Part 32. Part 32 governs what weapon mounting capacity a vehicle has (by Scale Class — Area 9.1 in Part 33) and which configuration codes permit weapons (MIL, MIL-CAP = full weapons; FRT, PAS, COL = non-combat; EXP = defensive only; PAT = standard patrol armament per Part 33 Area 9.2). Part 33 governs what weapons are mounted and how they function, their WS class ceiling by SC class, their energy supply requirements, and their damage vectors. CHV formation weapon arrays are jointly governed: when a CHV's hull formation arrays are directed offensively, they are classified simultaneously as T-FORM weapons under Part 33 and as CHV formation arrays under Part 32 (Rule 33.9.1). CHV soul-interface attacks against external targets are simultaneously a T-PSI/WS-I weapon event under Part 33, a soul-technique escalation event under Part 5 Area 7.6, and a Rule 7.5.1 event under Part 32 — all three frameworks apply together. Authors must consult Part 32 (for vehicle capability and configuration), Part 33 (for weapon type, WS class, damage vectors), and Part 5 (for combat legitimacy) simultaneously for any vehicle weapons engagement scene |
 | Canon-Part 29 | Part 32 → Part 29 | Vehicle crew hierarchy produces command authority dialogue per Part 29 Area 5; vessel-class determines social register for crew interactions (F2–F3 standard; F1 for fleet command); vehicle combat situations trigger combat/high-stakes dialogue law per Part 29 Area 7; vehicle pilot/operator specialization vocabulary enters dialogue register. |
@@ -932,7 +933,7 @@ The shared table (A.1) applies to Areas 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 
 
 | Related Skill | Relation | Source |
 |---|---|---|
-| `synergy-cultivation-technology-law` §Areas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | SOFT | Inherited Part-level relation; ST-Band vehicles here are overwhelmingly non-cultivation technology (aside from the single cultivation-enhanced EBC-3 Ridebeast note in 2.3) — CS%/TS% hybrid synergy governance belongs to `technology-vehicle-law` §Area 7, not this Area — no direct Area-level dependency identified. |
+| `synergy-cultivation-technology-law` §Areas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | SOFT | Inherited Part-level relation; ST-Band vehicles here are overwhelmingly non-cultivation technology (aside from the single cultivation-enhanced EBC-3 Ridebeast note in 2.2) — CS%/TS% governance belongs to `synergy-cultivation-technology-law` §Area 21.12 and hybrid vehicle governance to `technology-vehicle-law` §Area 7, not this Area — no direct Area-level dependency identified. |
 
 ### A.3 — Area 14 Variant
 

@@ -34,7 +34,7 @@ every Area without exception:
 - **Gate 1 Check #16** (defined in `narration-novel-thematic-law` §Area 16)
   is a **blocking FAIL** check across twelve dimensions (16-A Living Scene, 16-B Exposition
   Ceiling, 16-C Narrative Rhythm, 16-D Scene-Type and Element Overlay, 16-E Emotional Specificity,
-  16-F Dual-Track Identity, 16-G Voice Signature,
+  16-F Dual-Track Identity, 16-G Own-Signature Test,
   16-H Demonstrated-Then-Named, 16-I Register Range,
   16-J Area Flow Review, 16-K Voice and Variety, and the named dimension 16-DP Depth Pillars and
   quota-filler test, reported for the author's ruling) — a
@@ -42,17 +42,17 @@ every Area without exception:
   (`.claude/guardrails/audit/guardrail-audit-gate-law.md`).
   The counted readings inside it (the exposition ceiling of 16-B and the three-consecutive-mode
   rule of 16-C) inform only and never produce a FAIL.
-  The craft findings of dimensions 16-A, 16-C, 16-D, 16-E, 16-F, 16-H, 16-K and 16-DP are reported for the author's
+  The craft findings of dimensions 16-A, 16-C, 16-D, 16-E, 16-F, 16-G, 16-H, 16-K and 16-DP are reported for the author's
   ruling and never FAIL; a content-limit breach under 16-D and any
-  contradiction of canon or a ledger, spec conformance or continuity fact still FAIL.
+  contradiction of canon or a ledger, spec conformance or continuity fact still FAIL. Every departure from a speaker's own recorded voice (16-G, the Own-Signature Test) comes to the author, for every tier, and the checker decides none of them; it is not a FAIL by itself, even though the voice is recorded in a ledger, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under Part 43, or a slip, in which case the line is revised (author, 2026-12-12; Canon Amendment 2026-12-12).
 - Check #16 is re-verified at Gate 2 as a file-integrity check — the written file must not
   have degraded relative to the Gate 1-accepted prose (e.g. a save process re-introducing a
   raw explanation block).
 - **Gate 1 Check #19 (Prose Vitality)** — defined canonically in Part 36
   Area 17 (`narration-novel-thematic-law`) — is likewise a **blocking FAIL** check for its
-  qualitative half: Check #16's dimensions 16-G and 16-I can FAIL it, and a 16-H finding is
+  qualitative half: Check #16's dimension 16-I can FAIL it, and a 16-G finding or a 16-H finding is
   reported and fails neither check. Its countable half reads Part 28 Area
-  13's Closer-Variety and Single-Statement rules and Part 29 Area 4's Voice Signature, Epigram
+  13's Closer-Variety and Single-Statement rules and Part 29 Area 4's Own-Signature Test, Epigram
   Budget, and Friction Floor / Human Texture rules as information only: a count is reported with
   its value and never produces a FAIL, and nothing is added or cut to meet it. Its counts run
   over the Area under audit (Part 36 Area 17). A `[CONFIRM WRITE]`

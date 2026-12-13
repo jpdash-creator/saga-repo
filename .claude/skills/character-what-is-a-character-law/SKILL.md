@@ -6,7 +6,7 @@ user-invocable: false
 
 # What is a Character Law
 
-**Authority Tier:** 1 (Domain Authority — Character; Parts 2–27, 30–33, 35, 37–38; see `.claude/guardrails/authority/guardrail-authority-tier-system.md`)
+**Authority Tier:** 1 (Domain Authority — Character; Parts 2–27, 30–33, 35, 37–38 and 40 to 45; see `.claude/guardrails/authority/guardrail-authority-tier-system.md`)
 **Domain:** Character — Character Classification and Governance: Foundational Principles of Character (the sentience criterion, the character's will, the Five Governance Pillars), Character Classification by Cultivation, by Technology, by Military Role, by Academic and Scholarly Role, by Governance and Administrative Role, by Commerce and Resource Role, by Criminal and Underground Role, and by Location and Civilization Context, Character Power Equivalence (Cultivation vs. Technology) and the Equalizer Effect, Character Classification by Affiliation and Social Position, Special Character Types (Legendary and Historical, Non-Human Sentient, Children and Young Characters), Character Development and Change, Narration Standards for Characters (N16-1 through N16-17), the Cross-Part Dependency Master Table, Young Character and Child Governance Law (YC-1/YC-2/YC-3), Hybrid Sentient Character Governance Law, Bipedal Sentient Species Governance Law (SADS and the Species-Innate Anatomy Interface), and Other Sentient Being Governance Law
 **Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 35, 36, 37, 38, 39, 40, 41
 
@@ -93,12 +93,12 @@ Every character in a cultivation-active environment is classified by their posit
 
 **The Complete Cultivation Character Classification:**
 
-| Major Realm | Cultivation Realms | CC-Class Stratum | Governance Notes |
+| Major Realm (Mortal is one Major Realm in two Tiers) | Cultivation Realms | CC-Class Stratum | Governance Notes |
 |-------------|-------------------|-----------------|-----------------|
 | **Mortal Tier 1** | Unawakened / Skin / Muscle / Tendon / Bone / Blood / Marrow / Soul | Stratum 1 | No qi; pure physical capability governed by Part 3 Area 1.2.1 |
 | **Mortal Tier 2** | Senior / Warrior / Champion / Ruler / Monarch | Stratum 2 | First energy use; techniques governed by Parts 5 and 6; qi-based combat begins |
 | **Xiantian Realm** | Demigod / Void God / True God / Absolute God | Stratum 3 | Break from biological limits; aura manifests; cultivation techniques at full power |
-| **Core Realm** | Core Formation / Core Assimilation / Core Solidification | Stratum 4 | Energy internalized; Core as internal reactor; sustained high-output combat; near-immunity to technology weapons WS-I through WS-III |
+| **Core Realm** | Core Formation / Core Assimilation / Core Solidification | Stratum 4 | Energy internalized; Core as internal reactor; sustained high-output combat; near-immunity to the lower technology weapon classes; Part 33 Rule 33.4.1 sets the exact limit (Canon Amendment 2026-12-12) |
 | **Divine Realm** | Divine Transformation / Sea Formation / Heaven Treading / Divine Ascension / Divine Sea Realm | Stratum 5 (Divine Transformation–Sea Formation) / Stratum 6 (Heaven Treading–Divine Sea Realm) | Reality interaction; space-bending; cosmic-scale existence; Divine Sea Realm is singular existence |
 
 The strata are cited in the Tier D code (Part 39 Section 3.5), and may be cited in ledger fields, by the spellings `CC-S1` to `CC-S6`.

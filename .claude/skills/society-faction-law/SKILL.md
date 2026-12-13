@@ -8,7 +8,7 @@ user-invocable: false
 
 **Authority Tier:** 1 (Domain Authority — Society)
 **Domain:** Society — Faction Classification and Governance: the Ten Foundational Principles of Faction Law, the Twenty-Two Faction Categories and the SCL-1 through SCL-16 Faction Scale Code System, Cultivator Sects and Cultivation Alliance Networks, Government Bodies and Judicial Factions, Military and Security Forces, Space Forces and Exploration Factions, Academic and Research Factions, Alchemical and Pharmaceutical Factions, Science and Technology Factions and Synergy Integration Institutes, Mercantile and Trading Factions, Financial and Banking Factions, Artisan and Craft Factions, Intelligence and Espionage Factions, Assassination and Bounty Hunting Factions, Criminal and Underworld Factions, Religious, Ideological, and Cultural Factions, Noble Houses and Aristocratic Factions, Diplomatic and Political Factions, Special Faction Categories (Apex, Hidden, Remnant, Ancient), Trans-Civilization Factions, the Faction Power Tier (FPT) System and Faction Scale Transition Law, Faction Internal Governance Law, Faction Territory and Resource Governance, Inter-Faction Alliance Law, Inter-Faction Conflict Law, Faction Absorption, Merger, and Dissolution, Faction Formation Law, Faction Narration Standards, Faction-Civilization Boundary Governance, and Cross-Part Dependencies
-**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32
+**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 40
 
 ---
 
@@ -201,8 +201,8 @@ Sects grow or shrink in scale based on their accumulated resources, member count
 | Empire Sect | SCL-6 | 5M–50M | Empire territory | Core Formation | Multiple Sacred Grounds; Shards (all grades) and Cores (Grades 1 to 3), with access to Cores of Grade 4 and above |
 | World Sect | SCL-7 | 50M–1B | Full world/planet | Core Assimilation | S-Grade 4–6 Sacred Ground; Cores (Grades 1 to 4) |
 | Star System Sect | SCL-8 | 1B–100B | Star system | Core Solidification | Multiple world Sacred Grounds; Cores (Grades 3 to 6) |
-| Star Cluster Sect | SCL-9 | 100B–1T | Stellar cluster | Divine Transformation | Cross-system Formation Arrays; Cores (Grades 4 to 9) and Divine Liquid |
-| Star Quadrant Sect | SCL-10 | 1T–10T | Star quadrant | Sea Formation | Multi-cluster FTA networks; Divine Liquid reserves |
+| Star Cluster Sect | SCL-9 | 100B–1T | Stellar cluster | Divine Transformation | Cross-system Formation Arrays; Cores (Grades 4 to 9) (Canon Amendment 2026-12-12) |
+| Star Quadrant Sect | SCL-10 | 1T–10T | Star quadrant | Sea Formation | Multi-cluster FTA networks |
 | Galaxy Sect | SCL-11 | 10T+ | Full galaxy | Heaven Treading | Galactic Formation Array networks; extensive Divine Liquid |
 
 ### 3.5 — Cultivation Alliance Networks (CAN)
@@ -364,7 +364,7 @@ All MSF factions use a variant of the command chain hierarchy — linear authori
 | Specialist Grade | Sergeant | Petty Officer | Sergeant | — | Squad | Functional competence floor |
 | Enlisted / Private | Soldier | Seaman | Airman | Cultivator Rank | Individual | Minimum entry requirement |
 
-The Floor column is indicative: it orders the tiers from the faction's upper cultivation or technology band down to its entry level, and the faction's own ledger sets the realms and levels. The Naval and Air columns give the title held at the same tier in each arm; the Air column uses the Land titles with Airman as the entry grade, and the Sect column applies to sect forces.
+The Floor column is indicative: it orders the tiers from the faction's upper cultivation or technology band down to its entry level, and the faction's own ledger sets the realms and levels. The Naval and Air columns give the title held at the same tier in each arm; the Air column uses the Land titles with Airman as the entry grade, and the Sect column applies to sect forces. Where Area 5.4 is silent, the reference skill `reference-military-organization-and-rank` supplies the unit sizes and the rung words; on any conflict Area 5.4 wins (Canon Amendment 2026-12-12).
 
 ### 5.5 — Mercenary and Bounty Hunter Organizations
 
@@ -485,8 +485,8 @@ Alchemical and Pharmaceutical Factions are organized institutions whose primary 
 | Town Apothecary Guild | Processed medicinals; basic CPM concentrates | SCL-2 to SCL-3 | Power Crystals, Grades 3–9; Gems, Grades 1–2 |
 | City Alchemy Association | Refined pills; mid-grade CPM processing; basic elixirs | SCL-3 to SCL-5 | Gems, Grades 1–9; Shards, Grades 1–3 |
 | Kingdom/Empire Pill House | High-grade pills; Core-level CPM processing; medical distribution networks | SCL-5 to SCL-7 | Shards, Grades 3–9; Cores, Grades 1–2 |
-| Grand Alchemy Sect | Complete alchemical tradition; all grades; technique transmission | SCL-6 to SCL-10 | Cores, Grades 2–9; Divine Liquid |
-| Divine Liquid Refiners (Rare) | Divine Liquid containment; highest-grade CPM processing | SCL-8 to SCL-11 | Divine Liquid |
+| Grand Alchemy Sect | Complete alchemical tradition; all grades; technique transmission | SCL-6 to SCL-10 | Cores, Grades 2–9 (Canon Amendment 2026-12-12) |
+| Divine Liquid Refiners (Rare) | Divine Liquid containment; highest-grade CPM processing | SCL-11 | Divine Liquid |
 | Pharmaceutical Corporations (Tech-integrated) | Technology-assisted drug synthesis; CPM-tech hybrid products | SCL-6 to SCL-11 | Varies; CI Level 8+ for tech integration |
 | Poison & Toxin Guilds | Offensive alchemical agents; counter-poison agents | SCL-4 to SCL-9 | Specialized; often criminal adjacency |
 
@@ -494,7 +494,7 @@ Alchemical and Pharmaceutical Factions are organized institutions whose primary 
 
 | Rank | Title | Capability |
 |---|---|---|
-| Grand Alchemist | Grand Pill Master / Sage Alchemist | Core (Grades 4–9) and Divine Liquid processing; legendary technique access |
+| Grand Alchemist | Grand Pill Master / Sage Alchemist | Core (Grades 4–9) processing, and Divine Liquid processing only in a faction at SCL-11 or above; legendary technique access (Canon Amendment 2026-12-12) |
 | High Alchemist | Pill Master / Senior Alchemist | Shard Grade 9 and Core (Grades 1–4) processing |
 | Intermediate Alchemist | Journeyman Alchemist | Gem (Grades 8–9) and Shard (Grades 1–8) processing |
 | Novice Alchemist | Apprentice Alchemist | Power Crystal (Grades 5–9) and Gem (Grades 1–5) processing |
@@ -521,12 +521,12 @@ Science and Technology Factions are organized institutions whose primary purpose
 | Blacksmith / Artisan Workshop | Weapons, tools, basic manufacturing (Type 1) | SCL-1 to SCL-3 | Tier 1–3 |
 | Engineering Guild | Construction, infrastructure, civil engineering (Type 6) | SCL-3 to SCL-6 | Tier 3–6 |
 | Communication Network Corporation | Information infrastructure, communications (Type 2) | SCL-5 to SCL-10 | Tier 5–10 |
-| Shipwright Collective | Spacecraft construction, maintenance (Part 8 Type 9 Transportation for hulls and vehicles; Type 10 for drives and gates) | SCL-7 to SCL-11 | Tier 7–13 |
+| Shipwright Collective | Spacecraft construction, maintenance (Part 8 Type 9 Transportation for hulls, vehicles, drives and gates) | SCL-7 to SCL-11 | Tier 7–13 |
 | AI Development Institute | Artificial intelligence research and deployment (Type 4) | SCL-6 to SCL-12 | Tier 6–12 |
 | Medical Technology Corporation | Medical device development, pharmaceutical tech (Type 5) | SCL-5 to SCL-10 | Tier 5–10 |
 | Energy Technology Corporation | Power generation, distribution, energy infrastructure (Type 7) | SCL-5 to SCL-13 | Tier 5–14 |
 | Military Technology Developer | Weapons systems, military AI, tactical tech (Type 8) | SCL-5 to SCL-13 | Tier 5–14 |
-| Space Technology Corporation | FTL drives, star gates, void engineering (Type 10) | SCL-8 to SCL-14 | Tier 8–16 |
+| Space Technology Corporation | FTL drives and star gates (Type 9), void engineering (Type 10) | SCL-8 to SCL-14 | Tier 8–16 |
 | Environmental Engineering Corporation | Terraforming, planetary engineering, biosphere management (Type 11) | SCL-7 to SCL-12 | Tier 7–13 |
 | CI Technology Institute | Cultivation-integration technology research (Type 12) | SCL-6 to SCL-12 | Tier 6–13 |
 | Nanotechnology Research Corporation | Nano and materials science at extreme scales (Type 14) | SCL-7 to SCL-14 | Tier 7–16 |
@@ -675,7 +675,7 @@ Artisan and Craft Factions are organized institutions whose primary purpose is t
 | Relic Crafters' Association | Relic construction; artifact empowerment | SCL-4 to SCL-10 | Part 12 (Relics and Artifacts) |
 | Talisman & Seal Crafters | Combat consumables; single-use Formation seals | SCL-2 to SCL-7 | Part 12 (Artifacts) |
 | Technology-Relic Hybrid Workshops | Class 1–3 Hybrid construction (Part 7 Area 5.2; Part 12 Area 3) | SCL-7 to SCL-12 | Parts 7, 8, 12 joint governance |
-| Ship Construction Guilds | Spacecraft; void vessels; atmospheric craft | SCL-7 to SCL-12 | Part 8 (Type 9 Transportation for hulls and vehicles; Type 10 for drives and gates) |
+| Ship Construction Guilds | Spacecraft; void vessels; atmospheric craft | SCL-7 to SCL-12 | Part 8 (Type 9 Transportation for hulls, vehicles, drives and gates) |
 | Architectural Engineering Firms | Megastructure construction; habitation engineering | SCL-9 to SCL-13 | Part 8 (Type 6 Engineering) |
 | Formation Array Architecture Firms | Planetary and system-scale formation grid design | SCL-7 to SCL-11 | Part 12 (Formation Arrays) |
 
@@ -946,7 +946,7 @@ Hidden Factions are organized institutions that conceal their existence from all
 Remnant Factions are organizations that once operated at a significantly higher FPT and have since declined but retain knowledge, techniques, relics, or members that reflect their former status.
 
 **Governance Rules:**
-- **Rule 19.3.1 — Remnant FPT Distinction:** A Remnant Faction has a Current FPT (actual operational capability) and a Peak FPT (historical maximum). The distinction matters narratively — a Current FPT-4 faction with Peak FPT-11 may possess Tier 4 Formation Arrays and Divine Liquid reserves that a standard FPT-4 faction could never access.
+- **Rule 19.3.1 — Remnant FPT Distinction:** A Remnant Faction has a Current FPT (actual operational capability) and a Peak FPT (historical maximum). The distinction matters narratively — a Current FPT-4 faction with Peak FPT-11 may possess Tier 4 Formation Arrays that a standard FPT-4 faction could never access (Canon Amendment 2026-12-12).
 - **Rule 19.3.2 — Remnant Factions as Story Treasure:** Remnant Factions are among the most narratively productive faction types — they hold treasures from a greater era in a diminished present, creating story opportunities for discovery, recovery, and restoration.
 - **Rule 19.3.3 — Remnant Factions May Conceal Their True State:** A Remnant Faction may be a Hidden Faction — concealing not just its identity but its former peak status from outsiders.
 
@@ -1038,7 +1038,7 @@ When two factions are separated by 3 or more FPT tiers, their interaction is inh
 No faction permanently operating within a civilization can maintain an FPT more than one FPT row above the row whose Equivalent Scale (Area 21.2) matches the civilization's territory (its Location Axis, LA, Part 21 Area 2.4) without becoming effectively independent of the civilization. A single faction three or more FPT rows above that row is functionally a state-within-a-state.
 
 **Rule 21.3.3 — FPT Fluctuation:**
-FPT is not static — it fluctuates with the faction's current operational condition. A sect that has suffered the death of its top three elders may drop from FPT-7 to FPT-4 instantly. A trading cartel that loses its primary trade route may drop from FPT-8 to FPT-5. FPT is a measure of current functional capability, not historical peak.
+FPT is not static — it fluctuates with the faction's current operational condition. A sect that has suffered the death of its top three elders may drop from FPT-7 to FPT-4 instantly. A trading cartel that loses its primary trade route may drop from FPT-8 to FPT-6 (Canon Amendment 2026-12-12). FPT is a measure of current functional capability, not historical peak.
 
 ---
 
@@ -1135,7 +1135,7 @@ Disputes over Sacred Ground control are among the most common causes of inter-fa
 How a faction distributes its resources to members — CPM substances, technology equipment, financial compensation, Sacred Ground access time, cultivation manual access — is a primary internal governance function. Unfair or opaque resource distribution is the primary cause of internal faction rebellion and defection.
 
 **Rule 23.2.2 — Strategic Resource Control Defines Faction Power:**
-The resources a faction controls define its practical power more than its member count. A faction with five members and a Divine Liquid reserve can be more immediately dangerous than a faction with 50,000 members and Power Crystal access (Resource Control gives at most +1 FPT, Area 21.1). Resource assessment is a required component of FPT calculation.
+The resources a faction controls define its practical power more than its member count. A faction with five members and a Core reserve can be more immediately dangerous than a faction with 50,000 members and Power Crystal access (Resource Control gives at most +1 FPT, Area 21.1). Resource assessment is a required component of FPT calculation.
 
 **Rule 23.2.3 — Resource Transfer Governance:**
 All transfers of strategic resources (Core substance or higher, Tier 4 relics, Class 3 Technology-Relic Hybrids, Divine Liquid) between factions are formal governance events requiring documentation and appropriate authority level approval on both sides.
@@ -1348,7 +1348,7 @@ The quantitative threshold that typically accompanies the four qualitative crite
 |---|---|
 | Faction → Civilization (formal reclassification) | All four qualitative criteria met AND FPT ≥ the CCT equivalent of the governed territory |
 | Faction operating as de facto civilization (dual-classified) | All four qualitative criteria met but FPT < the CCT equivalent — entity governs like a civilization but lacks the resource/cultivation depth to be assessed as one |
-| State-within-a-state (Rule 21.3.2) | Faction FPT more than one FPT row above the row whose scale matches the civilization's territory (its LA) — faction has outgrown the containing civilization but not formally separated (pre-reclassification tension state) |
+| State-within-a-state (Rule 21.3.2) | Faction FPT three or more FPT rows above the row whose scale matches the civilization's territory (its LA; Canon Amendment 2026-12-12) — faction has outgrown the containing civilization but not formally separated (pre-reclassification tension state) |
 
 The "state-within-a-state" tension state (Rule 21.3.2) is the canonical pre-reclassification condition. A faction in this state will either: (a) formalize as an independent civilization; (b) fragment the containing civilization; or (c) be suppressed back into compliance. All three outcomes are Part 27 Consequence Law events.
 
@@ -1398,11 +1398,12 @@ Civilizational collapse, political fragmentation, and civil war often produce th
 | Canon-Part 30 | Part 30 informs Part 22 | Part 30 (Novel Macro Story Law) provides story rhythm guidance on faction political arc pacing; faction dynamics are governed by Part 22 as world-laws; Part 30 guides when faction revelations, collapses, and formations serve the macro story arc |
 | Canon-Part 31 | Part 22 ↔ Part 31 | Synergy Integration Institutes (SII, Area 9.3) are the primary institutional actors for cultivation-technology synergy at faction scale; faction-level synergy access is gated by the CCT of the civilization they operate within (Part 31 Area 8, Civilization Tier Synergy Access Table); synergy combat factions (Synergy Combat Force, Area 5.2) operate synergy outputs governed by Part 31; Part 31 governs the synergy mechanism within faction operations; Part 22 governs the faction organizational structure that uses those synergy outputs |
 | Canon-Part 32 | Part 32 ↔ Part 22 — Active | Part 32 (Technology — Vehicle Law) connects to Part 22 through faction fleet quality as an FPT component indicator and faction-type vehicle governance. Military/Security Forces (MSF, Part 22 Area 5) and Space Force Factions (SPC, Part 22 Area 6) are the primary faction types that own and operate MIL and MIL-CAP configuration code vehicles per Part 32 — their combat vehicle fleet tier (ST-Band through GT-Band) is a direct indicator of their technology-side FPT component. Exploration/Frontier Factions (EFF, Part 22 Area 6.3) operate primarily EXP and PAT configuration code vessels per Part 32. Science/Technology Factions (STF) and Synergy Integration Institutes (SII) operate EXP, DUL, and SYN configuration code vessels specialized for research and synergy deployment. Mercantile/Trading Factions (MTF) and Financial/Banking Factions (FBF) maintain FRT and DUL-H configuration code vessel fleets — their fleet quality and scale is a Part 22 economic resource governance matter. Faction transit network control (Part 22 Area 23 — strategic resource control) includes control of stargate access (IS-Band infrastructure), which is jointly governed by Part 15 (gate travel mechanics) and Part 32 (Gate-Watcher Cruiser vessel governance). Vehicle fleet taxation and insurance (Part 32 Area 12) produces faction economic flows governed by Part 22's resource governance framework. Faction fleet combat classification (MIL vs. non-combatant vessel status per Part 32 configuration codes) directly informs Part 5 force legitimacy classification in fleet engagements, which is the same force legitimacy framework Part 22 uses for E4–E7 escalation governance |
+| Canon-Part 40 | Part 22 informs Part 40 | The Monster Hunting Corps (Area 14.2) hunt the dangerous beasts, which are the monsters of Part 40 (Rule 40.9.1.1), tracked in `ledger-character-monster`; the spirit or anomalous entities in its service line are a reserved class of Part 40 that defines nothing yet |
 ---
 
 ## Appendix A — Cross-References
 
-The cross-references and the governing authority apply to every Area. The Part-to-Part dependency edges (with HARD and SOFT strength) are held once in `canon-manifest/dependency-graph.json`; the per-Part rows above state how each dependency works.
+The cross-references and the governing authority apply to every Area. The dependency graph in `canon-manifest/dependency-graph.json` holds the HARD and SOFT strength of the Part-to-Part edges it records; the per-Part rows above state every dependency of this Part and how each works.
 
 ## Appendix B — Governing Authority
 

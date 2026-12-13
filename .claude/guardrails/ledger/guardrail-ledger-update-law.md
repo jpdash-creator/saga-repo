@@ -10,7 +10,7 @@ Pre-Write Ledger Check. No prose may be accepted into canon without a Post-Write
 Update.** Both are mandatory, every single time, with no exception for "minor" Areas.
 
 - **Pre-Write Ledger Check**: read the relevant `.claude/story-memory/ledger-*/` entries
-  *before* drafting, including the Step 2.5 Power Ceiling / Permitted-Forbidden Realm
+  *before* drafting, including the Power Ceiling line of the location and the Permitted External Realm References block of the point-of-view character where the entries carry them (no ledger template requires either; Canon Amendment 2026-12-12), and the Permitted-Forbidden Realm
   Vocabulary statement (Part 3 Rule 1.7) — know what's allowed to appear before writing it.
   Every character who appears is read with their Current Condition (Part 37 Section 13, or the
   Current Condition cell of their registry row), so a wound, a state of mind or a limit carried
@@ -45,7 +45,7 @@ Update.** Both are mandatory, every single time, with no exception for "minor" A
   Novel-Part Spec, no Section Spec and no Coverage cell of a Section or Novel-Part registry row
   (`.claude/guardrails/audit/guardrail-audit-gate-law.md`, Gate 2 step 6). The same update also writes the Current
   Condition (Part 37 Section 13, or the registry-row cell) of every character the Area
-  affected, whoever caused the change.
+  affected, whoever caused the change. The same update records a power-ceiling line that a location's entry lacks and, for a character with verified in-canon exposure to higher realms, a Permitted External Realm References block that the entry lacks, when the entity is next touched at Gate 2 (Part 3 Rules 1.7.1 and 1.7.2(a); no ledger template requires either; Canon Amendment 2026-12-12).
   The same update fills the Substance Introduction Register in
   `ledger-energy-relics-artifacts/_index.md` when an Area introduces an energy substance state
   to the reader for the first time (Part 11 Area 14.1), so the Pre-Write Ledger Check can read
@@ -84,7 +84,7 @@ Update.** Both are mandatory, every single time, with no exception for "minor" A
   ledger entry is made at Gate 2. A character, faction or location that exists in an accepted
   Area and meets its Part 37 Area 1 threshold must have its ledger entry once Gate 2 has
   run, at the level its tier or threshold calls for (a Tier D person is a row in the
-  side-character index, not a file). The drafting agent is free to create people in the
+  Tier D registry, `ledger-character-side/_tier-d.md`, not a file). The drafting agent is free to create people in the
   Area with no prior ledger entry; that freedom is where Tier D and many Tier C people
   live. A name that is only mentioned (a character named but not present, a place named but
   not described) does not meet the threshold and needs no entry (Part 37 Thresholds C-1 and

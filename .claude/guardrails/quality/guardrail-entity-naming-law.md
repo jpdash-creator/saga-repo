@@ -11,7 +11,7 @@ Area** if ANY of the 5 prongs holds:
 
 1. it **speaks**;
 2. it **acts with story-state consequence**;
-3. it **recurs** (the naming obligation triggers at the recurrence);
+3. it **recurs** and the story makes it matter (a sign among others, Part 28 Rule 20.2 prong 3; the name is given at the recurrence and is never a revision of the earlier unit; Canon Amendment 2026-12-12);
 4. an **IE/CSS/PIS event, relationship bond, or ledger obligation attaches** to it;
 5. the **POV dwells on it with identity-creating detail**.
 
@@ -29,7 +29,7 @@ established (Area 3.4).
 
 **Major/minor consultation split (Area 20.4, Area 19 Rule 19.3 category 2).**
 **MAJOR entities** are author-consulted via the Decision Consultation Gate with 2 to 3 crafted
-candidate names + SKIP (four in all). The MAJOR list is that of Part 28 Rule 20.4(a) to (g), stated once there and not
+candidate names + SKIP (three or four in all). The MAJOR list is that of Part 28 Rule 20.4(a) to (g), stated once there and not
 restated here. For monsters, Rule 20.4(g) makes MAJOR every sentient monster, every Tier A or B monster
 Individual, every Tier A or B monster Kind and any monster Kind that recurs at Section scale. **Every other entity is MINOR**
 and is AI-named autonomously (Part 28 Rule 20.4 lists them, Tier B, C and D side characters among them); the author's veto path is `[REVISE AREA]` before `[CONFIRM WRITE]`.
@@ -78,7 +78,7 @@ not be considered cost, that should be a go forward recommended approach."
   collision scan, a consultation round for a MAJOR name) is routine and is never weighed for or against an
   option, and is never a reason to leave an entity unnamed.
 - **Named is the recommended default.** Where an option could name an entity or leave it unnamed, the
-  named version is the one marked `(Recommended)`, and a plan or spec writes the entity with its name. An
+  named version is the one marked `(Recommended)`, and a plan or spec writes the entity with its name, except that a spec names no Tier D person unless the author rules it by name (Part 19 Rule 19.1.2.1, note on the rule's entry point; Canon Amendment 2026-12-12). An
   unnamed variant is offered only when the author asks for it or the story has a reason of its own.
 - **Still required:** the author consultation for MAJOR entity names (2 to 3 crafted candidates plus SKIP),
   the cultural-register check, the collision scan, the originality check, the no-anachronism rule, name
@@ -170,8 +170,8 @@ A Named Move is not a named item (it stays bold-italic), but its name is an enti
 - **Where it is checked.** Gate 1 Check #17(b) reads each new move name in a draft against the law as the
   entity-type convention for moves, in the Area 20.3 sequence, and a departure blocks like any naming departure. The
   Part 6 Area 6.2 patterns and their three-word-and-longer examples are illustrations and set no minimum length.
-- **Grandfathered.** One name written before the amendment does not meet the law: ***Open Guard Reading Cut***
-  (Varys's personal move, written in the frozen Chapter 001). It stays as written and is no precedent. A name already
+- **Nothing is grandfathered.** The one name written before the amendment that did not meet the law was renamed by the author's decision of 2026-12-11: Varys's personal move now reads ***Lustrous Foible***, a name that meets the law (Canon Amendment 2026-12-12).
+  Its former name is not kept. A name already
   written in a confirmed Area is never replaced (Rule 20.3 and Area 3.4).
 - **Naming is not a cost** (Rule 20.9) applies to moves as to every entity: the register row, the collision scan and
   the Gate 2 entry are routine and never a reason to leave a move unnamed.

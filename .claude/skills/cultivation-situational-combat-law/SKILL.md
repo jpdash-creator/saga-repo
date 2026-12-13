@@ -4,12 +4,12 @@ description: Governs which move a fighter uses in a specific situation, the deci
 user-invocable: false
 ---
 
-# Cultivation Situational Combat Law
+# Situational Combat Mechanics Law
 
 **Authority Tier:** 1 (Domain Authority, Cultivation; see `.claude/guardrails/authority/guardrail-authority-tier-system.md`). Part 45 reads Part 3, Part 5, Part 6, Part 42, Part 44 and Part 40 and does not override any of them: Part 3 owns the levels, the damage thresholds, the Depletion States and the 3-Level Rule; Part 5 owns who may begin, escalate and end a fight; Part 6 owns the move types, functions, energy cost classes and success rates; Part 42 owns the manuals, the Access Table reading, the Seal rule and the Named Move forms; Part 44 owns whether a whole engagement makes sense at the levels written; Part 40 owns the monsters. Part 45 owns the question none of them asks: given this moment, which of the moves this fighter may lawfully use is the best one, and which are impossible or foolish here.
 **Domain:** Cultivation, Situational Combat Mechanics: Foundational Principles, the Situation Frame, Ground and Space, Bodies and Posture, Reach and Anatomy, Tempo and Counter-Windows, Numbers and Protection, Seeing and Being Seen, Hands and Weapons, Cost and Fatigue, Chaining Finishing and Mercy, the Move Selection Test with the Worked Table and the Anti-Patterns, Where the Law Runs and Gate 1 Check #24, and the Cross-Part Dependency Table
-**Governing Canon Parts Cross-Reference:** Parts 3, 5, 6, 16, 17, 27, 29, 36, 38, 39, 40, 42, 44
-**Added:** 2026-10-19 (author directive; Part 45 is the next free Part number, Parts 2 to 44 existing). Applies to future writing only, starting with Chapter 006 (Area 12, Rule 45.12.4.1).
+**Governing Canon Parts Cross-Reference:** Parts 3, 4, 5, 6, 16, 17, 27, 28, 29, 36, 38, 39, 40, 42, 44
+**Added:** 2026-10-19 (author directive; Part 45 is the next free Part number, Parts 2 to 44 existing). Applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included (Area 12, Rule 45.12.4.1).
 
 ---
 
@@ -19,7 +19,7 @@ Part 45 is the Starward Saga Canon's Situational Combat Mechanics Law. Before th
 
 The author removed that rule on 2026-10-19. There is no order rule. Anyone can use any move they have access to, at any point. A Basic move can open and end a fight, an Advanced move can open it, and a couple of Advanced moves can finish it. What limits a fighter is effort: higher-grade moves cost more energy and tire the user. What chooses the move is the situation. A person who is crouching cannot be kicked in the head. A broad cleave cannot be swung in a lane between two walls. A bare-handed fighter has no blade arc. The writer builds the fight around the moment, and the moment decides.
 
-Part 45 turns that into a decision model. It has no formula. A writer reads the Situation Frame (Area 2), runs the Move Selection Test (Area 10) and checks the choice against the worked table and the anti-patterns. It runs in two places that already exist: the Chapter Spec, in the Fight line's Situation line, and Gate 1 Check #24 on every Area with a fight. Part 45 adds no command.
+Part 45 turns that into a decision model. It has no formula. A writer reads the Situation Frame (Area 2), runs the Move Selection Test (Area 11) and checks the choice against the worked table and the anti-patterns. It runs in two places that already exist: the Chapter Spec, in the Fight line's Situation line, and Gate 1 Check #24 on every Area with a fight. Part 45 adds no command.
 
 Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Frame (Area 2); ground, footing, cover, space and crowding (Area 3); bodies and posture (Area 4); reach, range, height, size and anatomy (Area 5); tempo, telegraph and counter-windows (Area 6); numbers, lines and protecting others (Area 7); seeing and being seen (Area 8); hands and weapons (Area 9); cost, fatigue and the energy budget (Area 10); chaining, finishing and mercy, the Move Selection Test, the worked table and the anti-patterns (Area 11); and where the law runs, Check #24 and the cross-Part table (Area 12).
 
@@ -164,7 +164,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.5.2.2: A Person's Anatomy.** A person has two arms, two legs, one head and a centre of weight. A move that needs a third limb, a joint to bend the wrong way, or a reach the body does not have is not available. Fighters of unusual build are read from the ledgers (a very tall or broad person, a child, an old person).
 
-**Rule 45.5.2.3: Size Changes What Works.** A small fighter does not stop a large charge with a bare brace; a large one does not easily follow a small one through a gap. Lawful offsets of size are skill, position and a move built for it (Part 44 Area 3).
+**Rule 45.5.2.3: Size Changes What Works.** A small fighter does not stop a large charge with a bare brace; a large one does not easily follow a small one through a gap. Lawful offsets of size are skill, position and a move built for it (Part 3 Area 7.2, Modifying Factors).
 
 ---
 
@@ -272,7 +272,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 ### 11.1: Chaining and Finishing
 
-**Rule 45.11.1.1: A Chain Follows the Situation.** Moves join because the first one leaves the second possible, not because of their grades. A strike that drops the foe opens a downward finish; a guard that takes a blow opens a counter; a Step that closes range opens a close strike. A chain is two or three links; a long unbroken chain of named moves is the move-name spam of Rule 45.11.4.2.
+**Rule 45.11.1.1: A Chain Follows the Situation.** Moves join because the first one leaves the second possible, not because of their grades. A strike that drops the foe opens a downward finish; a guard that takes a blow opens a counter; a Step that closes range opens a close strike. A chain is two or three links; a long unbroken chain of named moves is the move-name spam of Rule 45.11.5.2.
 
 **Rule 45.11.1.2: Finishing.** A fight ends on the move that the end class (Part 5 Area 12) and the Frame call for. It may be any type. A Basic move on a foe already beaten is a finish; an Advanced move on a foe who will not fall is a finish. The finisher is chosen for the result: stopped, driven off, held, killed or spared.
 
@@ -382,7 +382,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 ### 12.4: Scope in Time
 
-**Rule 45.12.4.1.** Part 45 is not retroactive. It applies to future writing only, starting with Chapter 006, by author ruling of 2026-10-19. Chapters 001 to 005 are left as written: Check #24 is not run on them, no redraft or revision of them is implied, and a written Area is re-checked against Check #24 only if the author orders its revision later, and then the check runs on the revision.
+**Rule 45.12.4.1.** Check #24 applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included, by author ruling of 2026-12-11 (Canon Amendment 2026-12-12). A written Area is re-checked against Check #24 only if the author orders its revision, and then the check runs on the revision.
 
 ### 12.5: Record of What Was Removed
 

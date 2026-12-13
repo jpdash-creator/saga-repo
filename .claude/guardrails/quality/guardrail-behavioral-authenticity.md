@@ -1,7 +1,7 @@
 # Guardrail: Behavioral Authenticity and the Behavioral Signature Registry
 
 **Source:** Part 39 (SSC Canon Character Behavioral Synthesis Law) · Canon v10.0 · full detail: `character-behavioral-synthesis-law`
-**Applies to:** all 4 agents. Area Maker renders registered behavior; Continuity Checker runs Checks #20 and #21 and owns Sections 11/12; Outline Planner builds the Behavioral Plan into Chapter Specs; Area Scorer reads behavioral density into CDL-2 categories.
+**Applies to:** all 5 agents. Area Maker renders registered behavior; Chapter Editor keeps a speaker's registered traits when it edits; Continuity Checker runs Checks #20 and #21 and owns Sections 11/12; Outline Planner builds the Behavioral Plan into Chapter Specs; Area Scorer reads behavioral density into CDL-2 categories.
 
 ## The rule
 
@@ -20,7 +20,7 @@ what this particular person does instead, and records it.
 - **Every governed character holds a registered profile before they are written**
   (P39-2). Registration lives in Character Ledger **Section 11** (Behavioral Signature) with
   the running change record in **Section 12** (Behavioral Evolution Log). The character
-  ledger template is thirteen sections (Section 13 is Current Condition).
+  ledger template is fourteen sections (Section 13 is Current Condition; Section 14 is Evolution Entries).
 - **Villains and monsters.** "Villain" in the next bullet reads
   a Tier A or Tier B villain: a Tier C side villain addresses the mandatory-core six with one Signature
   and a Tier D side villain is a registry row with a compact code (Part 18 Area 6.3; Part 39 Area 4.1).
@@ -32,7 +32,7 @@ what this particular person does instead, and records it.
   **mandatory-core six** — L01 Kinesic, L03 Emotional Expression, L08 Moral Reflex, L10
   Speech-Adjacent, L29 Idle/Waiting, L34 Provenance — with about **1 Signature**, again never a
   gate. **Tier D (Named Conversational) has NO Layer register and
-  NO registered Signature** — its whole registration is a row in `ledger-character-side/_index.md`
+  NO registered Signature** — its whole registration is a row in `ledger-character-side/_tier-d.md`
   carrying a name, a descriptor and **a compact code the drafting agent picks alone** (Part 39 Section 3.5). The code is a picked string, not a registration.
 - **Tier D never promotes automatically.** **Recurrence
   never promotes. Speech never promotes.** A Tier D character may appear in any number of later
@@ -49,7 +49,7 @@ what this particular person does instead, and records it.
   rank, rung, rite or oath.
 - **The Tier D code.** A new Tier D row carries one compact code, picked by
   the drafting agent alone while it drafts (Part 39 Section 3.5; Part 19 Rule 19.1.2.7). Authority-bearing
-  tokens are picked within stated limits and carry an `[AI]` mark; only the author changes them. Check #20
+  tokens are picked within stated limits and carry an `[AI]` mark; only the author changes them, except that the Gate 1 checker may replace a Tier D code when it rules a Tier D evolution, on its recorded decision and reason, but a departure from a speaker's own recorded voice comes to the author: the checker writes the replacement at Gate 2 only on the author's ruling that it is an evolution, and no Canon Amendment is needed (Part 43 Rule 43.2.1.5; Canon Amendment 2026-12-12). Check #20
   element 20-1 validates the code (tests V1 to V9) and element 20-2 runs in light form; the code is never printed in
   chat, and a failure still open when Gate 1 closes is reported like any other FAIL. The code is not a registration and is never compared with another character's
   code. It never widens Tier D: the tier stays cheap, speech is what it is for, nothing promotes
@@ -120,7 +120,7 @@ Check #19.
   `[PROVISIONAL]` / `[DEFER]`**, and the Continuity Checker always presents a reasoned
   recommendation rather than asking cold. Every `[EVOLVE]` and `[PROVISIONAL]` ruling is
   written back into the character's Conditional Drift Map.
-  **Check #21 widened (evolution, 2026-10-06; Part 43, Character Evolution Law):** at Gate 1 it detects EVERY behaviour change in the draft for every character (the 36 Layers, the 12 Signatures and the bound properties). For heroes and Tier A side characters, villains and monsters it asks the author with `AskUserQuestion`; for Tier B, C and D side characters, villains and monsters the Gate 1 continuity-checker decides itself and records its decision and reasons, asking nothing. A change to an immutable trait always needs the author's explicit ruling and a recorded reason, for every tier. Gate 2 presents every evolution (all tiers) with its recorded information. A `[REVISE AREA]` send-back goes through `/revise-area`. No new command exists, and evolution is not drift. The base profile is never overwritten: every evolution is a dated entry (Part 43, the Character Evolution Law; ledger section 'Evolution Entries'), the current profile is the base profile plus the entries in order, and a reset removes entries back to a date the author names.
+  **Check #21 widened (evolution, 2026-10-06; Part 43, Character Evolution Law):** at Gate 1 it detects EVERY behaviour change in the draft for every character (the 36 Layers, the 12 Signatures and the bound properties). For heroes and Tier A and Tier B side characters, villains and monsters, and for a villain whose tier reads UNMAPPED (Part 18 Rule 18.6.3.3), it asks the author with `AskUserQuestion`; for Tier C and D side characters, villains and monsters the Gate 1 continuity-checker decides itself and records its decision and reasons, asking nothing (Canon Amendment 2026-12-12). Every departure from a speaker's own recorded voice (Part 29 Rule 29.4.4.2; Check #16 dimension 16-G) comes to the author, for every tier, and the checker decides none of them; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under Part 43, or a slip, in which case the line is revised (author, 2026-12-12). A change to an immutable trait always needs the author's explicit ruling and a recorded reason, for every tier. Gate 2 presents every evolution (all tiers) with its recorded information. At Gate 1 a `[REVISE AREA]` ruling is the bare gate token of `.claude/guardrails/commands/guardrail-command-law.md` and sends the pending draft back for revision; only an Area already written is sent back through the command `/revise-area` (C-28). No new command exists, and evolution is not drift. The base profile is never overwritten: every evolution is a dated entry (Part 43, the Character Evolution Law; ledger section 'Evolution Entries'), the current profile is the base profile plus the entries in order, and a reset removes entries back to a date the author names.
 
 Check #20 polices drift-as-error; Check #21 surfaces drift-as-growth. The same line may appear
 in both, and where it does the Check #21 ruling governs: an `[EVOLVE]` retrospectively clears

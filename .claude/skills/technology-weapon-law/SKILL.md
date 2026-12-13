@@ -8,7 +8,7 @@ user-invocable: false
 
 **Authority Tier:** 1 (Domain Authority — Technology)
 **Domain:** Technology — Weapon Law: the Weapon Classification System (the five Weapon Deployment Paradigm Bands TW/OW/IW/GW/CW, the seven-level Weapon Scale Class WS-I through WS-VII, the eight-value Weapon Configuration Code, and the six Weapon Tier Bands TB-Alpha through TB-Zeta), the seven-type Weapon Type Taxonomy (T-KIN, T-RAY, T-BURST, T-FORM, T-SYN, T-PSI, T-VEC with all named sub-types), Weapon User Classification (WU-I through WU-VI), the Weapon Tier Reference Table, Weapon Damage Architecture (DV-I through DV-V), Weapon-Cultivation Interaction Law, Weapon Power Consumption and Supply Architecture (WE-I through WE-VIII), Weapon Construction Prerequisites, Vehicle-Mounted Weapon Systems, Weapon Operational Law, Weapon Combat Classification and Part 5 Integration, Autonomous Weapons Governance (AT-1 through AT-4), Restricted Weapons Governance, Weapon Economic Law (WM-I through WM-III), Weapon Culture and Social Law (Prestige Scale P-I through P-VII), Weapon Narration Standards, the Part Dependency and Cross-Reference Master Table, and Domain Ownership Disambiguation
-**Governing Canon Parts Cross-Reference:** Parts 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 24, 25, 26, 27, 28, 29, 31, 32
+**Governing Canon Parts Cross-Reference:** Parts 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 42
 
 ---
 
@@ -70,7 +70,7 @@ Every weapon carries a configuration code that describes its primary operational
 | ORD | Strategic Ordnance | Deployed at WS-V+ scale; requires Strategic Authorization | Part 5 E5–E7; Part 21 civilization governance |
 | CRY | Covert / Restricted | Concealed deployment, targeted assassination, or prohibited weapon class | Part 24 Information and Secrecy Law governance |
 | AUT | Autonomous Weapons Platform | Self-directed targeting and firing without direct operator control | Part 33 Area 12 Autonomous Weapons Governance |
-| SYN | Synergy-Integrated Weapon | Cultivation-technology hybrid weapon; requires Integrated Practitioner | Part 31 + Part 33 joint governance |
+| SYN | Synergy-Integrated Weapon | Cultivation-technology hybrid weapon; requires an operator at the Integration Model the sub-type names (Area 2.6) | Part 31 + Part 33 joint governance |
 | BIO | Biological / Vector Weapon | Delivers biological or genetic disruption agent as primary mechanism | Restricted under Part 33 Area 13; Special authorization |
 
 ---
@@ -102,7 +102,7 @@ All weapons are classified into one of seven primary weapon type categories. Typ
 | T-RAY | Directed Ray Type | Focused energy beam delivery — laser, particle beam, plasma jet, maser | CIC-II (Energetic) |
 | T-BURST | Detonation Burst Type | Explosive energy release at or near target — chemical, nuclear, antimatter, vacuum collapse | CIC-III (Area Energy) |
 | T-FORM | Formation Array Type | Cultivation formation-matrix-derived weapon effect — qi distortion, field suppression, void collapse | CIC-IV (Spiritual Field) |
-| T-SYN | Synergy Strike Type | Cultivation-technology hybrid weapon; requires SYN configuration; integrated practitioner activation | CIC-V (Dual Track) |
+| T-SYN | Synergy Strike Type | Cultivation-technology hybrid weapon; requires SYN configuration; activation by an operator at the Integration Model the sub-type names | CIC-V (Dual Track) |
 | T-PSI | Consciousness Targeting Type | Weapons that target soul architecture, mental continuity, or spiritual substrate rather than physical body | CIC-VI (Soul) |
 | T-VEC | Vector Payload Type | Weapons that deliver a payload agent (biological vector, nanite swarm, CPM contaminator, ecosystem disruptor) | CIC-VII (Systemic) |
 
@@ -201,7 +201,7 @@ Formation Array weapons operate through cultivation formation matrices embedded 
 
 ### 2.6 — Synergy Strike Type (T-SYN) — Full Taxonomy
 
-Synergy Strike weapons are cultivation-technology hybrid weapons that require an Integrated Practitioner (Part 31 governance) as their primary operator. The weapon uses a technology platform to amplify, focus, and deliver cultivation energy in ways neither track can achieve alone. T-SYN weapons require SYN configuration code and are jointly governed by Part 31 and Part 33.
+Synergy Strike weapons are cultivation-technology hybrid weapons that require as their primary operator a person at the Integration Model each sub-type names in the table below (Part 31 governance; Part 31 Area 12.1 calls a Model A or B holder an operator and uses Integrated Practitioner only for Model C or D; Canon Amendment 2026-12-12). The weapon uses a technology platform to amplify, focus, and deliver cultivation energy in ways neither track can achieve alone. T-SYN weapons require SYN configuration code and are jointly governed by Part 31 and Part 33.
 
 **Named Synergy Strike Sub-Types:**
 
@@ -300,6 +300,8 @@ WU-I Individual Operator weapons are subdivided by the operator's primary capabi
 | WU-I-C | Cultivation Weapon User | Cultivator using technology weapons alongside cultivation techniques | All types WS-I–II; T-FORM WS-I–III |
 | WU-I-D | Integrated Weapon Practitioner | Integrated Practitioner (Part 31) using synergy weapons | T-SYN (all certified levels); all other types up to Integration Model ceiling |
 | WU-I-E | Autonomous Combat Agent | AI-directed weapons platform operating at individual scale (drones, autonomous sentinels) | T-KIN, T-RAY only (standard); T-FORM under special restriction |
+
+**Open point:** Which weapon-user class holds a Model A or Model B operator of a T-SYN weapon (Area 2.6) is OPEN-AUTHOR.
 
 ### 3.3 — Weapon Accessibility by Civilization Tier
 
@@ -426,9 +428,9 @@ Cultivators with specific affinities and cultivation focuses may develop enhance
 
 Cultivators can augment technology weapons through cultivation energy injection, improving weapon performance above its baseline. This falls under joint governance with Part 31 (Synergy) and Part 11 (CPM energy).
 
-**Rule 33.6.3 — Augmentation Ceiling:** A cultivator may augment a technology weapon's output up to a maximum of +1 weapon tier equivalent through direct qi injection, provided the cultivator's realm Force Category equivalent meets or exceeds the weapon's current tier. A Tier 5 weapon augmented by a cultivator whose Force Category equivalent meets Tier 5 functions as a Tier 6 weapon for output purposes but remains a Tier 5 weapon for all classification purposes.
+**Rule 33.6.3 — Augmentation Ceiling:** A cultivator may augment a technology weapon's output up to a maximum of +1 weapon tier equivalent through direct qi injection, provided the cultivator's realm Force Category equivalent meets or exceeds the weapon's current tier. A Tier 5 weapon augmented by a cultivator whose Force Category equivalent meets Tier 5 functions as a Tier 6 weapon for output purposes but remains a Tier 5 weapon for all classification purposes. Exception to the +1 cap: an extraordinary cultivator may augment a technology weapon's output up to a maximum of +2 weapon tier equivalents, at the failure probability that Rule 33.6.4 states for +2 tiers. Who counts as an extraordinary cultivator is OPEN-AUTHOR, and the +2 exception may not be used in a scene until the author defines the term (Canon Amendment 2026-12-12).
 
-**Rule 33.6.4 — Augmentation Structural Risk:** Augmenting a technology weapon above its constructed tier creates structural stress. Operating at +1 tier: 15% degradation probability per engagement. At +2 tiers (only possible for extraordinary cultivators): 65% catastrophic failure probability per discharge.
+**Rule 33.6.4 — Augmentation Structural Risk:** Augmenting a technology weapon above its constructed tier creates structural stress. Operating at +1 tier: 15% degradation probability per engagement. At +2 tiers (the exception of Rule 33.6.3; only possible for extraordinary cultivators, a term that is OPEN-AUTHOR): 65% catastrophic failure probability per discharge.
 
 **Rule 33.6.5 — Integrated Practitioner Augmentation:** T-SYN weapons operated by Integrated Practitioners (Part 31 WU-I-D) are designed for cultivation augmentation and carry no augmentation structural risk up to their designed Integration Model ceiling. Exceeding the designed ceiling applies normal augmentation risk rules.
 
@@ -565,7 +567,7 @@ Cultivation-Hybrid Vehicles (CHV-A through CHV-E, Part 32 Area 7) carry unique w
 | CHV-B | WS-II–III (enhanced formation weapon arrays) | Expanded formation array scope |
 | CHV-C | WS-III–IV (capital-grade formation offensive systems) | Advanced unified field weapons |
 | CHV-D | WS-IV–V (civilization-level CHV offensive capacity) | Apex formation weapon integration |
-| CHV-E | WS-V–VI (Absolute-tier CHV weapons) | Highest CHV weapon class |
+| CHV-E | WS-V–VI (Primordial-Class CHV weapons) | Highest CHV weapon class |
 
 ---
 
@@ -665,7 +667,7 @@ The following weapon categories are classified as Absolute Prohibition weapons a
 2. **Cognitive Vector weapons** (T-VEC Cognitive Vector sub-type) — weapons designed to permanently alter spiritual alignment, cultivation trajectory, or soul-level loyalty architecture.
 3. **Consciousness Erase Engine** (T-PSI WS-VI) — mass-scale consciousness destruction weapons.
 4. **Reality Corruptors** (T-VEC Tier 11+) — weapons that permanently alter local physical constants.
-5. **Stellar Igniter class** (T-BURST Tier 9–10) — weapons specifically designed to trigger stellar collapse, deployed without evacuation protocol in inhabited systems.
+5. **Stellar Igniter class** (T-BURST Tier 9–10) — weapons specifically designed to trigger stellar collapse (Canon Amendment 2026-12-12).
 
 **Rule 33.13.1 — Absolute Prohibition Enforcement:** Evidence of production, storage, or use of Absolute Prohibition weapons triggers mandatory civilization-level response under Part 21's collective security framework. Any faction possessing evidence of an Absolute Prohibition weapon is legally authorized to notify the relevant civilization authority and request E6-level military response, regardless of peacetime treaties.
 
@@ -673,11 +675,10 @@ The following weapon categories are classified as Absolute Prohibition weapons a
 
 The following weapon categories are Restricted — permissible only with special multi-level authorization and only in defined conflict contexts:
 
-1. T-PSI weapons above WS-I (all soul-targeting weapons except Memory-Wipe Pulse in non-combat contexts).
+1. T-PSI weapons above WS-I, other than those prohibited in 13.1 (all soul-targeting weapons except Memory-Wipe Pulse in non-combat contexts) (Canon Amendment 2026-12-12).
 2. T-VEC Plague Vial and Cultivator-Bane Toxin above WS-II.
-3. T-BURST Stellar Igniter class — permissible only with civilization authorization and mandatory affected-party notification protocol.
-4. T-VEC Ecosystem Eradicator — permissible only in uninhabited planetary targets with written Part 21 authorization.
-5. AT-4 Strategic-Autonomous weapons — faction-level restriction; civilization authorization required.
+3. T-VEC Ecosystem Eradicator — permissible only in uninhabited planetary targets with written Part 21 authorization.
+4. AT-4 Strategic-Autonomous weapons — faction-level restriction; civilization authorization required.
 
 ---
 
@@ -729,7 +730,7 @@ Weapon culture, social prestige hierarchies around weapon ownership, dueling wea
 
 ### 15.2 — Weapon Prestige Scale
 
-Weapons carry social prestige independently of their combat capability, governed by the following Part 25 / Part 33 joint prestige framework:
+Weapons carry social prestige independently of their combat capability, governed by the following Part 33 prestige scale; what each tier means socially is Part 25's (this Part's Area 15.1; Canon Amendment 2026-12-12):
 
 | Prestige Tier | Weapon Character | Social Signal |
 |---|---|---|
@@ -792,7 +793,7 @@ When Restricted or Absolute Prohibition weapons appear in prose, they carry narr
 | Canon Part | Relationship | Governance Note |
 |---|---|---|
 | Ledger update and audit | `guardrails/ledger/guardrail-ledger-update-law.md` | Weapons owned or carried by characters are Living Information (L) tracked in Character Ledger Section 3 (Power and Capability Snapshot: Known Weapon Systems, the personal loadout) and Section 8 (Resources and Possessions: Named Weapons) — weapon acquisition, loss, or Named Weapon revelation triggers a mandatory post-write ledger update. Named canonical weapons that exceed individual character ownership scope are tracked in the ledger-technology-weapon folder. Rule 33.11.1 weapon discharge events (CR-3 hostile act) trigger a post-write ledger update to the Canon Events Log (Section 10) and may generate CSS consequence events requiring [CONSEQUENCE AUDIT] (C-18). The pre-write ledger check reads character weapon loadout from Ledger Sections 3 and 8 before any prose where weapon deployment is relevant. WU class from Part 33 Area 3 feeds Character Ledger Section 2 (Classification) as part of the technology military rank data tracked there. |
-| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md`: the FCIA governs all Area content produced under this Part — primary FCIA dimensions: FC-2, FC-10, FC-13. The ALCA governs operational correctness of this Part file — primary ALCA dimension: AL-2, secondary: AL-4. FCIA runs on every accepted Area and at session end; ALCA Mode A runs on every edit to this file; ALCA Mode B runs at session end. [RUN CANON AUDIT] (C-10) manually invokes the FCIA. |
+| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md`: the FCIA governs all Area content produced under this Part — primary FCIA dimensions: FC-2, FC-10, FC-13. The ALCA governs operational correctness of this Part file — primary ALCA dimension: AL-2, secondary: AL-4. FCIA runs on every accepted Area and at session end; ALCA Mode A runs on every edit to this file; ALCA Mode B runs at session end. [RUN CANON AUDIT] (C-10) runs the full canon audit: the CCIA, the FCIA, the ALCA and the harness lanes. |
 | Part 3 (Power and Lifespan Law) | Active Bidirectional | Cultivation realm determines defensive threshold against weapons; Rule 33.4.1 expands Part 8 Rule 15.8.4; Part 3 Area 20 spatial footprint governs aura-vs-WS comparisons |
 | Part 5 (Combat and Fight Law) | Joint Authority — Combat | All weapon deployment is simultaneously a Part 5 combat event; weapon WS maps to Part 5 escalation tiers; weapon discharge triggers force legitimacy assessment |
 | Part 6 (Move Taxonomy Law) | Active | Weapon-enhanced cultivation techniques classified by Part 6; Part 33 governs the weapon object within the technique |
@@ -808,17 +809,19 @@ When Restricted or Absolute Prohibition weapons appear in prose, they carry narr
 | Part 21 (Civilization Law) | Joint (WS-VI+, Absolute Authorization) | Civilization tier determines weapon tier ceiling; WS-VI+ requires Part 21 authorization; Absolute Prohibition enforcement is Part 21 collective security |
 | Part 22 (Faction Law) | Joint (WM-II, faction weapons) | Faction weapon arsenals governed at faction level; arms trade between factions is Part 22 economic/political event; T-PSI deployment authorization; AT-4 weapons require Part 22 faction governance |
 | Part 24 (Information and Secrecy Law) | Active | Weapon inventory as classified faction assets; deception doctrines around weapon capabilities; CRY configuration weapons under Part 24 |
-| Part 25 (Culture and Social Law) | Active | Weapon culture, prestige, dueling traditions, weapon gifting governed by Part 25; weapon prestige scale is joint |
+| Part 25 (Culture and Social Law) | Active | Weapon culture, prestige, dueling traditions, weapon gifting governed by Part 25; Part 33 holds the weapon prestige scale and Part 25 holds what each tier means socially |
 | Part 26 (Psychological Law) | Active | Weapon operator psychology — remote lethality dissociation for high-WS operators, collateral impact moral injury accumulation, weapon system dependency psychology — are Part 26 domains arising from Part 33 weapon mechanics; Part 33 governs what weapons do; Part 26 governs what operating them does to the character |
 | Part 27 (Consequence Law) | Active | All weapon deployment consequences governed by Part 27; WS-class consequence table (CSS-1 to CSS-10) aligned with WS-I through WS-VII scale; Rule 33.12.1 autonomous weapon accountability is a Part 27 consequence governance matter |
 | Part 28 (Novel Creative Flexibility Law) | Part 33 ↔ Part 28 — Bidirectional | Weapon tier architecture, WS class framework (WS-I through WS-VII), weapon type taxonomy (7 types, 58 named sub-types), Paradigm Bands (TW through CW), and Absolute Prohibition weapons list are Part 28 Locked Canon; weapon model names, Named Weapon designations, weapon cultural names, and tactical weapon-use choices within the governed tier are Part 28 Negotiable Canon; WS-VII Existential Class weapons and Absolute Prohibition weapons require Part 28 Tier 2 Authorization before narrative deployment — their appearance requires narrative foreshadowing, structural grounding, and consequence preparation per Part 28 Area 9.2; Part 28's No Local Decisioning mandate (P28-7) requires Part 33 consultation for any creative act involving a weapon — tier, WS class, configuration code, and Paradigm Band must all be confirmed before the weapon appears in prose; Named Weapon announcements are simultaneously Part 6 (Named Move taxonomy), Part 29 (voice and register), and Part 28 (Negotiable Canon name) governance events |
-| Part 31 (Cultivation-Technology Synergy Law) | Joint (T-SYN weapons) | T-SYN weapons require Integrated Practitioners; Part 31 governs synergy output; Part 33 governs weapon object; Part 31 Area 21.11 (weapon TS%) and Part 11 Area 13.3-13.4 (grades) set a weapon's grade |
+| Part 31 (Cultivation-Technology Synergy Law) | Joint (T-SYN weapons) | T-SYN weapons require an operator at the Integration Model the sub-type names (an Integrated Practitioner at Model C or D); Part 31 governs synergy output; Part 33 governs weapon object; Part 31 Area 21.11 (weapon TS%) and Part 11 Area 13.3-13.4 (grades) set a weapon's grade |
 | Part 32 (Technology Vehicle Law) | Joint (VHM weapons, CHV weapons) | Vehicle-hardpoint weapons governed jointly; CHV formation weapons governed jointly; vehicle configuration code determines weapon mounting capacity |
 | Part 16 (Character — What is a Character Law) | Active | WU class (WU-I through WU-VI) from Part 33 Area 3 governs technology military rank requirements in Part 16 Area 4 — a character's weapon user classification determines their minimum military rank eligibility in technology civilizations; weapon specialist character types (Weapon Systems Commander, Combat Soldier (Tech)) in Part 16 Area 3 are defined against Part 33's WU-class system; Part 33 governs the weapon capability side; Part 16 governs the character classification side |
 | Part 18 (Character — Villain Law) | Active | Villain weapons are tracked in Villain Ledger Section 8 per Part 33 WU-class and weapon type taxonomy; Rule 33.11.1 (weapon discharge = CR-3 hostile act) applies to villains as it does to heroes — no villain exception exists; villain WS-class deployment ceiling is their WU-class ceiling plus civilization context ceiling — a villain operating from a CTD-8 civilization cannot deploy WS-VI class weapons under normal governance; villain weapon deployment escalation (crossing WS thresholds at critical arc confrontation points) is a Villain Ledger update trigger; villain signature weapon identity (villain's characteristic weapon type) is Part 33 WU-class data that is a core Villain Ledger Section 1 identity element; villain use of AT-3/AT-4 autonomous weapons requires Part 33 Area 12 autonomous weapon governance plus Part 18 villain power accountability |
 | Part 19 (Character — Side Character Law) | Active | Tier A side character weapons tracked in Side Character Profile Section 8; side character weapon capabilities are Part 33 WU-class data that determines their tactical value and CSS consequence weight if lost; ally side characters who are weapon specialists provide tactical functions the hero cannot; rival side characters who carry weapons above the hero's WU-class create specific tactical disadvantages operationalizing Part 19 Rival Credibility Law; the bequest of a significant weapon by a dying Tier A character (Side Character Profile update trigger) to the hero is simultaneously a Part 33 weapon transfer event and a Part 19/Part 17 joint governance milestone |
 | Part 17 (Character — Main Character / Hero Law) | Active | Hero weapons are tracked in Hero Ledger Section 8 per Part 33 WU-class and weapon type taxonomy; weapon tier advancement and acquisition of significant weapons are mandatory Hero Ledger update triggers; Rule 33.11.1 (weapon discharge = CR-3 hostile act) applies to heroes and feeds Hero Ledger Section 10 Canon Events Log; a hero's primary weapon is part of their combat identity (Part 17 Rule 17.10.3.1) and its WS-class and WU-class profile are governance-critical Hero Ledger data |
 | Part 29 (Dialogue and Social Interaction Law) | Active | Weapon discharge as CR-3 hostile act (Rule 33.11.1) is a combat initiation dialogue event per Part 29 Area 7; Named Move announcements (cultivation weapons) are formal dialogue events governed by Part 29 Area 7 Rule 29.7.1.4; WS-class weapon tier vocabulary is register-appropriate in dialogue — low-tier characters cannot credibly employ WS-V+ weapon terminology; weapon acquisition/loss may trigger Revelation or Consequence dialogue registers. |
+| Part 30 (Novel Macro Story Law) | Active | The current Phase's technology ceiling in Part 30 Area 1 (Phase 1: Tier 3 operational, Tier 6 at most under the Firmament Lock) sets which weapon tiers can appear in the story at a given time (Area 3.3), whatever authorization a tier needs |
+| Part 42 (Manual and Weapon Style Law) | Active | A weapon type is a style discipline taught by manuals; the Part 33 class of each missile, powder and siege type is read from Part 42 Area 9; the Tier 3 Handling Sheet (Area 2.9) binds the Part 42 styles of the Musket, Rifle, Cannon (Field gun) and Grenade; no style moves a weapon beyond Tier 3 in Phase 1 |
 
 ---
 

@@ -4,11 +4,11 @@ description: Governs whether a whole engagement (a skirmish, ambush, siege, batt
 user-invocable: false
 ---
 
-# Cultivation Battle Plausibility Law
+# Battle Plausibility Law
 
 **Authority Tier:** 1 (Domain Authority, Cultivation; see `.claude/guardrails/authority/guardrail-authority-tier-system.md`). Part 44 reads Part 3 and Part 5 and does not override either: Part 3 owns the Relative Power Table, the minor step, the 3-Level Rule, the Categorical Impossibility Law and the damage thresholds; Part 5 owns who may begin, escalate and end a fight. Part 44 owns the question neither asks: whether a whole engagement, with both sides, their numbers, ground and weapons, makes sense at the levels written.
 **Domain:** Cultivation, Battle Plausibility: Foundational Principles, Reading the Two Sides, the Lawful Offsets, Registered Gifted Fighters, the Plausibility Checklist and the Engagement Ledger, Scales of Engagement, People on the Field, How a Lower Power Wins, Where the Law Runs and Gate 1 Check #23, a Worked Example, and the Cross-Part Dependency Table
-**Governing Canon Parts Cross-Reference:** Parts 3, 5, 6, 8, 12, 16, 17, 19, 22, 24, 27, 29, 31, 33, 37, 38, 40
+**Governing Canon Parts Cross-Reference:** Parts 3, 4, 5, 6, 8, 12, 16, 17, 18, 19, 21, 22, 23, 24, 26, 27, 29, 30, 31, 32, 33, 37, 38, 40, 42
 **Added:** 2026-10-17 (author directive; Part 44 is the next free Part number, Parts 2 to 43 existing and unchanged)
 
 ---
@@ -207,12 +207,12 @@ In an Open pairing any reach is lawful. In a Shut pairing a lower fighter cannot
 
 **Rule 44.5.2.3: The Table.** One row for each fighter or group of equal level (a group may be one row, with its size in plain words).
 
-| Side | Fighter or group | Realm and Level | Role | Faces | Gap (steps or Barred) | Band | Offset used (a to e, or none) | Expected outcome |
+| Side | Fighter or group | Realm and Level | Role | Faces | Gap (steps or Barred) | Band | Offset used (a to f, or none) | Expected outcome |
 |---|---|---|---|---|---|---|---|---|
 
 Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome is one of win, hold, delay, lose, wounded, killed, flees.
 
-**Rule 44.5.2.4: The Closing Lines.** After the table: **Price paid** (who pays what); **Level made known** (how the reader learns each level, or the earlier Chapter or Area where it was last shown when the table says Not mentioned, Part 29 Rule 29.12.1.3 as amended 2026-10-31); **Registered gifted fighters** (name, steps, ledger reference); **Strain notes for the author**; **Outcome of the engagement** (the end class, Part 5 Area 12).
+**Rule 44.5.2.4: The Closing Lines.** After the table: **Price paid** (who pays what); **Level made known** (how the reader learns each level, or the earlier Chapter or Area where it was last shown when the table says Not mentioned, Part 29 Rule 29.12.1.3 as amended 2026-10-31); **Registered gifted fighters** (name, steps, ledger reference); **Limit breaks** (only where one is planned: fighter, tier, planned cost; Rule 44.3.4.2; Canon Amendment 2026-12-12); **Strain notes for the author**; **Outcome of the engagement** (the end class, Part 5 Area 12).
 
 **Rule 44.5.2.5: Where It Lives.** In the Fight line of the Area block of the Chapter Spec, and in the build plan of a whole-built Chapter. A battle that runs over several Areas has one ledger for each Area. At Gate 1 the checker builds a ledger from the draft and the ledgers and compares it with the spec's.
 
@@ -342,7 +342,7 @@ Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome
 
 ### 9.4: Scope in Time
 
-**Rule 44.9.4.1.** Part 44 is not retroactive. Chapters 1 and 2 hold no fight and are not touched. A written Area with a fight is not re-audited unless it is revised, and then Check #23 runs on the revision.
+**Rule 44.9.4.1.** Check #23 applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included, by author ruling of 2026-12-11 (Canon Amendment 2026-12-12). A written Area with a fight is not re-audited unless it is revised, and then Check #23 runs on the revision.
 
 ---
 
@@ -361,7 +361,7 @@ Anchors are Rask and Tregear. Every Senior is Shut to every raider, and Tregear 
 
 **Rule 44.10.1.2: The Lawful Correction.** The patrol delays; it does not hold. It reaches the narrow first (b), forms a locked file (a), loses ground pair by pair, and buys minutes for the caravan to scatter. Tregear beats the two low raiders she is Open to (the one pairing the levels allow), and the eight Seniors go to ground under Rask's stroke. The price is wounded and dead. Outcome: delay, the caravan breaks apart and the head wagons are lost.
 
-**Rule 44.10.1.3: If the Story Needs the Patrol to Hold.** The plan, not the scene, changes, through the Chapter Spec: Rask absent from that stretch of road, the line raiders no higher than the patrol's best, a prepared position with a weapon the raiders must respect, or a registered gifted fighter. A gifted lift alone does not rescue it: Tregear lifted by 3 steps stands at position 10, still 6 steps below a Warrior 5 Low raider and 25 below Rask, so the lift tides but does not win. A limit break does not rescue it either: even a burst of 6 steps for an ordinary person (Tier 2, injury or fainting afterwards) leaves her 22 below Rask and 3 below the Warrior 5 Low raider, still Shut, and she pays for it. On the page none of this is counted: Tregear's knees ache, the raiders' line does not give, and Rask's stroke buckles the shields.
+**Rule 44.10.1.3: If the Story Needs the Patrol to Hold.** The plan, not the scene, changes, through the Chapter Spec: Rask absent from that stretch of road, the line raiders no higher than the patrol's best, a prepared position with a weapon the raiders must respect, or a registered gifted fighter. A gifted lift alone does not rescue it: Tregear lifted by 3 steps stands at position 10, still 6 steps below a Warrior 5 Low raider and 25 below Rask, so the lift tides but does not win. A limit break does not rescue it either: even a burst of 6 steps for an ordinary person (Tier 2 for a person whose affinity reach is 6, injury or fainting afterwards; Tier 3 for a lower reach) leaves her 22 below Rask and 3 below the Warrior 5 Low raider, still Shut, and she pays for it. On the page none of this is counted: Tregear's knees ache, the raiders' line does not give, and Rask's stroke buckles the shields.
 
 ---
 
@@ -393,7 +393,7 @@ The following table applies to every Area of Part 44. It is stated once here.
 1. Part 3 Area 7.2: a pointer sentence to Part 44 after the Hero Combat Level Advantage paragraph.
 2. Part 5 Area 5.1: a pointer sentence to Part 44 after the Critical Principle paragraph, and a row in Appendix A.
 3. Part 38 Rule 2.4.10, the Fight line: the Engagement Ledger of Part 44 Area 5.
-4. Guardrails, agents, commands, manifest and docs: the Gate 1 count becomes 23 and Check #23 is wired in (see the session log of 2026-10-17).
+4. Guardrails, agents, commands, manifest and docs: the Gate 1 count became 23 on 2026-10-17 (it is 24 since Part 45 added Check #24 on 2026-10-19) and Check #23 is wired in (see the session log of 2026-10-17).
 5. Second round, 2026-10-17: story and spec kept apart (Rule 44.5.3, Check #23 element 23-7) and offset (f), limit break and striving, defined in Part 3 Area 7.5 (Rule 44.3.4 keeps only the plausibility checks). Pointers in Part 4 Area 1.2, Part 5 Area 7.8 (the combat rules) and Part 6 Area 1.3. No rule of Part 3, Part 4 or Part 29 is weakened.
 6. Canon Amendment 2026-10-31 (Level-Once Rule): Part 29 Rule 29.12.1.3 now shows a level once and restates it only on change or where the Chapter Spec's level table says Mention (Part 38 Rule 2.4.13); the wording "a level string once for each person in a Chapter" (Rules 44.5.3.2, Do-list) is replaced. Engagement Ledger and gap arithmetic unchanged; no other rule weakened.
 

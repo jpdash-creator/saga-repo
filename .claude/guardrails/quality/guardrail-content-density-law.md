@@ -21,7 +21,7 @@ Section aggregate against a Phase 1 Section×Category target table (Low–Anchor
   never a pass or a fail) — this is not an end-of-Section-only report.
 - **The Area is the scored unit.** The Area score is computed and displayed once, when the Area is
   written (`narration-content-density-law` §4.1a), and recorded in the Section tracker; it is
-  record-and-display and never a pass or a fail. The content floor (CDL2-P9) and the Named-Move
+  record-and-display and never a pass or a fail. For a Chapter built whole by `/create-chapter` there are no Area files and no per-Area scores: the Chapter is scored once, as one Chapter-level block that carries the Chapter reference `P.S.N.CCC` (`narration-content-density-law` §4.1a, Amended 2026-10-07). The content floor (CDL2-P9) and the Named-Move
   runs (CDL2-L6, CDL2-L7) count Areas, and are information only.
 - **The Section tracker.** The tracker is
   `.claude/story-memory/cdl2-density-tracking/phase-N/section-M-aggregate.md` (N the Phase,
@@ -36,7 +36,7 @@ Section aggregate against a Phase 1 Section×Category target table (Low–Anchor
 - CDL-2 is the only density framework; never reference CDL-1 category names or thresholds.
 - A category running persistently low against its target is reported plainly in the running
   Section aggregate, not smoothed over or excused by strong performance elsewhere.
-- The Voice and Variety block (Part 36) is reported beside the CDL-2 score, for each Area. It has six rows, named in the Area Scorer's charter; it
+- The Voice and Variety block (Part 36) is reported beside the CDL-2 score, for each Area. It has seven rows, named in the Area Scorer's charter; it
   is shown in chat only and is not stored. It adds no category, target or status to this
   rubric and is never scored into a category (`narration-content-density-law` §4.4).
 - **The date line is not scored** (Part 41,

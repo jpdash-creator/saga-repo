@@ -1,6 +1,6 @@
 ---
 name: character-evolution-law
-description: Governs how every recorded character changes over the story in the Starward Saga, the evolution layer on top of Part 39 and the character Parts. A person can change in everything a person can change (behaviour, fighting style, speech and prosody, morality and ideology, psychology and coping, relationships, routines), so nothing recorded about a character is permanently locked. Eight Areas cover the foundational principles; who rules (the author for heroes and for Tier A side characters, villains and monsters; the Gate 1 continuity-checker for Tier B, C and D, with a recorded reason; the author always for an immutable; Gate 2 presents every evolution); what can evolve (the 36 Behavioral Layers and 12 Signatures of Part 39 and the properties bound from Parts 16 to 20, 26, 27, 29 and 40); the dated Evolution Entry (ADD, CHANGE or RETIRE) and the rule that the current profile is the base profile plus the entries in order; detection inside the existing Gate 1 Check #21, Gate 2 and the send-back through /revise-area, with no new command; reset to a date the author names; the rule that a ruled evolution is not drift; a worked example (Varys, Area 1.1.1.001.04, medium sentences added, rolling default kept); and the cross-Part dependency table. Reach for this whenever a character's behaviour, voice, morals, fighting style or relationships are shown to have changed, a Check #21 question about a profile is raised or ruled, an evolution entry is written to a ledger, or the author asks to reset a character to an earlier date. This is canon Part 43, domain character, the single consolidated authority for the whole Part.
+description: Governs how every recorded character changes over the story in the Starward Saga, the evolution layer on top of Part 39 and the character Parts. A person can change in everything a person can change (behaviour, fighting style, speech and prosody, morality and ideology, psychology and coping, relationships, routines), so nothing recorded about a character is permanently locked. Eight Areas cover the foundational principles; who rules (the author for heroes and for Tier A and Tier B side characters, villains and monsters; the Gate 1 continuity-checker for Tier C and D, with a recorded reason; the author always for an immutable; Gate 2 presents every evolution); what can evolve (the 36 Behavioral Layers and 12 Signatures of Part 39 and the properties bound from Parts 16 to 20, 26, 27, 29 and 40); the dated Evolution Entry (ADD, CHANGE or RETIRE) and the rule that the current profile is the base profile plus the entries in order; detection inside the existing Gate 1 Check #21, Gate 2 and the send-back through /revise-area, with no new command; reset to a date the author names; the rule that a ruled evolution is not drift; a worked example (Varys, Area 1.1.1.001.04, medium sentences added, rolling default kept); and the cross-Part dependency table. Reach for this whenever a character's behaviour, voice, morals, fighting style or relationships are shown to have changed, a Check #21 question about a profile is raised or ruled, an evolution entry is written to a ledger, or the author asks to reset a character to an earlier date. This is canon Part 43, domain character, the single consolidated authority for the whole Part.
 user-invocable: false
 ---
 
@@ -50,17 +50,19 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 | Character | Who rules an evolution | How |
 |---|---|---|
 | Hero (Part 17) | The author, always | The Gate 1 continuity-checker detects it and asks with `AskUserQuestion` (Part 39 Area 44.4); nothing changes in a ledger until the author rules `[EVOLVE]` |
-| Tier A side character (Part 19), Tier A villain (Part 18), Tier A monster (Part 40) | The author | The same question and the same hold |
-| Tier B, Tier C and Tier D side character, villain or monster | The Gate 1 continuity-checker | It decides at Gate 1 and records its decision and its reasons. No question is asked |
+| Tier A and Tier B side character (Part 19), Tier A and Tier B villain (Part 18), Tier A and Tier B monster (Part 40) | The author | The same question and the same hold |
+| A villain whose tier reads UNMAPPED (Part 18 Rule 18.6.3.3) | The author | The same question and the same hold |
+| Tier C and Tier D side character, villain or monster | The Gate 1 continuity-checker | It decides at Gate 1 and records its decision and its reasons. No question is asked (Canon Amendment 2026-12-12) |
 | Any immutable, any tier | The author, always | See Rule 43.2.1.2 |
+| A departure from a speaker's own recorded voice (Part 29 Rule 29.4.4.2), any tier | The author, always | It comes to the author for every tier and the checker decides it for no tier; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under this Part, or a slip, in which case the line is revised (Canon Amendment 2026-12-12) |
 
-**Rule 43.2.1.2 — Immutables Can Evolve, But Only the Author Rules It.** A trait registered as immutable (an `L31-IMMUTABLE` Signature, for example Varya's counting or Valia's held silence) can evolve. A change to an immutable needs the author's explicit ruling and a recorded reason, for every tier. An agent never changes an immutable on its own, even for a Tier B, C or D character; it asks.
+**Rule 43.2.1.2 — Immutables Can Evolve, But Only the Author Rules It.** A trait registered as immutable (an `L31-IMMUTABLE` Signature, for example Varya's counting or Valia's held silence) can evolve. A change to an immutable needs the author's explicit ruling and a recorded reason, for every tier. An agent never changes an immutable on its own, even for a Tier C or D character; it asks. (Canon Amendment 2026-12-12)
 
-**Rule 43.2.1.3 — Gate 2 Presents Every Evolution.** Whoever ruled, Gate 2 presents every evolution of the Area (all tiers) with its recorded information: what changed, the layer or dimension, the Area, who ruled, and the reason. The author sees what the checker ruled on Tier B, C and D characters and may send any of it back through `/revise-area` or ask for a reset (Area 6).
+**Rule 43.2.1.3 — Gate 2 Presents Every Evolution.** Whoever ruled, Gate 2 presents every evolution of the Area (all tiers) with its recorded information: what changed, the layer or dimension, the Area, who ruled, and the reason. The author sees what the checker ruled on Tier C and D characters and may send any of it back through `/revise-area` or ask for a reset (Area 6). (Canon Amendment 2026-12-12)
 
-**Rule 43.2.1.4 — The Checker's Own Rulings Are Written Down.** Where the checker rules for a Tier B, C or D character, it writes the ruling as an Evolution Entry with `Ruled by: agent` and the reason. A ruling without a recorded reason is not valid and Gate 2 returns it.
+**Rule 43.2.1.4 — The Checker's Own Rulings Are Written Down.** Where the checker rules for a Tier C or D character, it writes the ruling as an Evolution Entry (in the place Rule 43.4.1.1 gives) with `Ruled by: agent` and the reason. (Canon Amendment 2026-12-12) A ruling without a recorded reason is not valid and Gate 2 returns it.
 
-**Rule 43.2.1.5 — Tier B to D Never Reaches an Immutable Silently.** If a Tier B, C or D change touches an immutable or a Signature the checker is unsure of, the checker treats it as an immutable and asks the author. A Tier D person holds no Layer register (Part 39 Area 4); an evolution of a Tier D code is a one-line replacement of the picked code, ruled by the checker, and the entry is still written.
+**Rule 43.2.1.5 — Tier C and D Never Reach an Immutable Silently (Canon Amendment 2026-12-12).** If a Tier C or D change touches an immutable or a Signature the checker is unsure of, the checker treats it as an immutable and asks the author. A Tier D person holds no Layer register (Part 39 Area 4); an evolution of a Tier D code is a one-line replacement of the picked code, ruled by the checker (except a departure from the person's own recorded voice, the `F` and `PSM` tokens of the code, which the author rules under Rule 43.2.1.1), and the entry is still written, in the place Rule 43.4.1.1 gives, with the old code kept in it.
 
 ---
 
@@ -91,23 +93,23 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 
 ### 4.1 — The Entry
 
-**Rule 43.4.1.1 — The Fields of an Entry.** Every evolution is one dated entry in Section 14, Evolution Entries, of the character's ledger (Part 37 Area 2.1). An entry carries: the entry number (Evolution Entry 1, 2, and so on, per character, never reused); the date (the story date of the Area and the date it was ruled); the layer, dimension or code that changes; what it was; what it becomes; the kind of change (ADD, CHANGE or RETIRE); the Area (reference code) where the story shows it; who ruled (author or agent); and the reason.
+**Rule 43.4.1.1 — The Fields of an Entry.** Every evolution is one dated entry in Section 14, Evolution Entries, of the character's ledger (Part 37 Area 2.1). An entry carries: the entry number (Evolution Entry 1, 2, and so on, per character, never reused); the date (the story date of the Area and the date it was ruled); the layer, dimension or code that changes; what it was; what it becomes; the kind of change (ADD, CHANGE or RETIRE); the Area (reference code) where the story shows it; who ruled (author or agent); and the reason. A character whose whole ledger record is a registry entry or row (a Tier D side character, villain or monster, or a Tier C character with no ledger file; Part 37 Area 2.11) has no Section 14: its entry is written as the named annotation keyed to its Entity Name beneath the registry table that holds the row (Part 37 Area 2.11, Mandated fields with no other home), with the same fields. (Canon Amendment 2026-12-12)
 
 **Rule 43.4.1.2 — The Three Kinds.** **ADD** puts a new element beside the existing one, which stays. **CHANGE** replaces the value of an element with a new one; the old value stays in the entry. **RETIRE** ends an element without replacing it; the old value stays in the entry.
 
-**Rule 43.4.1.3 — Entries Are Append-Only.** An entry is never edited or deleted. A correction is a new entry that supersedes the earlier one and says so. A reset (Area 6) is the only act that removes entries.
+**Rule 43.4.1.3 — Entries Are Append-Only.** An entry is never edited or deleted. The one exception is the Area reference of an entry that was registered before its Area is written: that cell is a placeholder, Gate 2 completes it in place when the Area is written, and nothing else in an entry is ever edited. (Canon Amendment 2026-12-12) A correction is a new entry that supersedes the earlier one and says so. A reset (Area 6) is the only act that removes entries.
 
 ### 4.2 — The Current Profile
 
 **Rule 43.4.2.1 — Current Equals Base Plus Entries.** The current profile of a character is the base profile (Sections 1 to 9 and 11 as registered) plus the Evolution Entries in order. When an agent reads a character's current profile, it reads the base and applies the entries. Where the base and an entry disagree, the later entry governs the current profile and the base stays as the record.
 
-**Rule 43.4.2.2 — Sections 11 and 12 Stay Honest.** Part 39 Section 11 (the registered profile) is the base for Layers and Signatures and is not edited by a Part 43 evolution; Section 12 stays the log of Part 39 drift events. Where a Check #21 `[EVOLVE]` ruling once edited Section 11 and moved the prior value to the Section 12 superseded table (Rule 39.44.4.2), a Part 43 ruling writes an Evolution Entry instead, which keeps the base whole. A Section 12 note may point to the entry.
+**Rule 43.4.2.2 — Sections 11 and 12 Stay Honest.** Part 39 Section 11 (the registered profile) is the base for Layers and Signatures and is not edited by a Part 43 evolution; Section 12 stays the log of Part 39 drift events. Where a Check #21 `[EVOLVE]` ruling once edited Section 11 and moved the prior value to the Section 12 superseded table, a Part 43 ruling writes an Evolution Entry instead, which keeps the base whole, except a mapped change that an always-ask trigger sent to Check #21, which executes as mapped under Part 39 Rule 39.42.5.1. A Section 12 note may point to the entry.
 
 **Rule 43.4.2.3 — Section Pointers.** The ledger line the evolution touches (for example the working speech register in Section 1) may carry a short pointer, "see Evolution Entry n", so a reader of that line finds the change. The pointer does not replace the line.
 
 ### 4.3 — The Hero Ledger Edit Lift
 
-**Rule 43.4.3.1 — Evolution Entries May Be Written Into Hero Ledgers.** The earlier restriction on editing hero ledgers does not apply to Evolution Entries. The ledger update may write them into hero ledgers, and into every character ledger, once the author (or, for Tier B, C and D, the checker) has ruled. Every other hero-ledger protection stays: locked canon blocks, the survival rule, the Section 9 End-State blocks and the rest are unchanged, and an Evolution Entry may not rewrite them.
+**Rule 43.4.3.1 — Evolution Entries May Be Written Into Hero Ledgers.** The earlier restriction on editing hero ledgers does not apply to Evolution Entries. The ledger update may write them into hero ledgers, and into every character ledger, once the author (or, for Tier C and D, the checker) has ruled. (Canon Amendment 2026-12-12) Every other hero-ledger protection stays: locked canon blocks, the survival rule, the Section 9 End-State blocks and the rest are unchanged, and an Evolution Entry may not rewrite them.
 
 ---
 
@@ -117,9 +119,9 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 
 **Rule 43.5.1.1 — Check #21 Is Widened, Not Replaced.** Gate 1 Check #21 (Behavioral Change Detection, Part 39 Area 44) detects evolution for every character, not only for those with a full Layer register. Its four detection classes and its five response options stay (Part 39 Area 44.3, 44.4). Part 43 adds what a ruling does (Rule 43.5.2.1) and who rules (Area 2).
 
-**Rule 43.5.1.2 — Heroes and Tier A.** For a hero or a Tier A character, the checker raises the question with `AskUserQuestion`, with its proposed ruling and the reason (Rule 39.44.4.1), opens with one plain sentence on what the Area did and what the profile says, and holds Gate 2 until the author rules.
+**Rule 43.5.1.2 — Heroes, Tier A and Tier B (Canon Amendment 2026-12-12).** For a hero, a Tier A or Tier B character, or a villain whose tier reads UNMAPPED, the checker raises the question with `AskUserQuestion`, with its proposed ruling and the reason (Rule 39.44.4.1), opens with one plain sentence on what the Area did and what the profile says, and holds Gate 2 until the author rules.
 
-**Rule 43.5.1.3 — Tier B, C and D.** For a Tier B, C or D character, the checker decides at Gate 1 whether the change is an evolution, records the decision and the reason, and passes it on to Gate 2. No question is asked, except under Rule 43.2.1.2.
+**Rule 43.5.1.3 — Tier C and D (Canon Amendment 2026-12-12).** For a Tier C or D character, the checker decides at Gate 1 whether the change is an evolution, records the decision and the reason, and passes it on to Gate 2. No question is asked, except under Rule 43.2.1.2 and for a departure from a speaker's own recorded voice, which comes to the author (Rule 43.2.1.1).
 
 ### 5.2 — What Each Ruling Does
 
@@ -127,7 +129,7 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 
 | Token | Effect under Part 43 |
 |---|---|
-| `[EVOLVE]` | An Evolution Entry is written at Gate 2 after `[CONFIRM WRITE]`. The base is not overwritten. A related Check #20 FAIL on the same line is cleared. The Conditional Drift Map is updated where a trigger was unmapped (Rule 39.44.4.2) |
+| `[EVOLVE]` | An Evolution Entry is written at Gate 2 after `[CONFIRM WRITE]`. The base is not overwritten, except a mapped change that an always-ask trigger sent to Check #21, which executes as mapped under Part 39 Rule 39.42.5.1. A related Check #20 FAIL on the same line is cleared. The Conditional Drift Map is updated where a trigger was unmapped (Rule 39.44.4.2) |
 | `[KEEP PROFILE]` | No entry. The prose is corrected to the current profile |
 | `[REVISE AREA]` | The Area goes back through `/revise-area`. Nothing in the ledger changes until the revised Area is confirmed (Rule 43.5.3.1) |
 | `[PROVISIONAL]` | A Part 39 Section 12 entry at Provisional grade with a reversion condition. No Evolution Entry, because the change is temporary |
@@ -153,7 +155,7 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 
 ### 6.2 — Evolution Is Not Drift
 
-**Rule 43.6.2.1 — A Ruled Evolution Does Not Count as Drift.** An author-ruled evolution (and a checker-ruled one for Tier B, C and D) does not count against a character's Drift Count (Part 39 Rule 39.35.1.3) and does not trip the drift guardrails. It is recorded as an evolution, in Section 14.
+**Rule 43.6.2.1 — A Ruled Evolution Does Not Count as Drift.** An author-ruled evolution (and a checker-ruled one for Tier C and D) does not count against a character's Drift Count (Part 39 Rule 39.35.1.3) and does not trip the drift guardrails. (Canon Amendment 2026-12-12) It is recorded as an evolution, in Section 14.
 
 **Rule 43.6.2.2 — Unruled Drift Stays Drift.** A change with no ruling, no reason and no Area is unruled drift. The existing drift rules of Part 39 (Check #20 element 20-2, the Drift Count, the Conditional Drift Map) apply to it unchanged.
 
@@ -163,11 +165,11 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 
 ### 7.1 — Varys, Area 1.1.1.001.04
 
-**The case.** Varys's registered working speech (Section 1, element 1, the default register, "the working, aloud") is longer, rolling sentences with the verdict arriving last. At Area 1.1.1.001.04, the first Area in which he gives a finding aloud, his one speech ran in medium-length sentences, the reasoning first and the verdict near the end. Check #21 raised the held enquiry.
+**The case.** Varys's registered working speech (Section 1, element 1, the default register, "the working, aloud") is longer, rolling sentences with the verdict arriving last. At Area 1.1.1.001.04, the first Area in which he gives a finding aloud (planned in the Chapter Spec, not yet written), his one speech is planned in medium-length sentences, the reasoning first and the verdict near the end. Check #21 raised the held enquiry on that plan.
 
 **The ruling.** On 2026-10-06 the author ruled `[EVOLVE]`: **ADD** medium sentences to his working speech, the rolling default kept intact. Ruled by the author, as Part 17 requires for a hero. No Section 11 value was replaced and no drift was counted (Rule 43.6.2.1).
 
-**The entry.** The Gate 2 agent recorded this ruling in `.claude/story-memory/ledger-character-hero/varys.md` (Section 1, element 1, the ruling bullet, the Section 11.6 note on author-ruled evolutions, and the Section 12 note). Part 43 adopts it as **Varys, Evolution Entry 1**: date 2026-10-06; dimension, Section 1 element 1, the working speech (Part 29 prosody, with Part 39 `B39-L10-TURN-10` and `B39-L15-ANNOUNCE-99` unchanged); kind ADD; from "longer, rolling sentences, verdict last" to "longer, rolling sentences stay the default, and medium sentences are also part of the register"; Area 1.1.1.001.04; ruled by the author; reason, the speech showed the same chain of reasoning and verdict in medium sentences and the author ruled it a real part of the register. The existing ledger text is not edited by Part 43; when `varys.md` is next touched at Gate 2, Section 14 points to that text as Evolution Entry 1 (a pointer, no text lost).
+**The entry.** The Gate 2 agent recorded this ruling in `.claude/story-memory/ledger-character-hero/varys.md` (Section 1, element 1, the ruling bullet, the Section 11.6 note on author-ruled evolutions, and the Section 12 note). Part 43 adopts it as **Varys, Evolution Entry 1**: date 2026-10-06; dimension, Section 1 element 1, the working speech (Part 29 prosody, with Part 39 `B39-L10-TURN-10` and `B39-L15-ANNOUNCE-99` unchanged); kind ADD; from "longer, rolling sentences, verdict last" to "longer, rolling sentences stay the default, and medium sentences are also part of the register"; Area Ref `not yet shown` (the Chapter Spec plans Area 1.1.1.001.04); ruled by the author; reason, the planned speech has the same chain of reasoning and verdict in medium sentences and the author ruled it a real part of the register. The existing ledger text is not edited by Part 43; `varys.md` Section 14 holds Evolution Entry 1 as a pointer to that text (a pointer, no text lost).
 
 **Reading the current profile.** Base (rolling default) plus Evolution Entry 1 (medium sentences also lawful). A reset to a date before 2026-10-06 returns him to the rolling default alone.
 
@@ -200,7 +202,7 @@ The following table applies to every Area of Part 43. It is stated once here.
 | `character-behavioral-synthesis-law` §Areas 4, 41, 42, 44 | HARD | Part 39: registration, Sections 11 and 12, the Drift Map, Check #21 |
 | `character-hero-law` §Areas 1, 2 | HARD | Part 17: heroes, growth and the protections that stay |
 | `character-villain-law` §Area 6 | HARD | Part 18: villain depth tiers |
-| `character-side-character-law` §Area 2 | HARD | Part 19: the Depth Spectrum, Tier A to D |
+| `character-side-character-law` §Area 1.2 | HARD | Part 19: the Depth Spectrum, Tier A to D |
 | `character-monster-law` §Area 6 | HARD | Part 40: monster depth tiers |
 | `character-ideology-law`, `character-psychological-law`, `character-consequence-law` | SOFT | Parts 20, 26, 27: the dimensions that can evolve |
 | `ledger-schema-law` §Area 2.1 | HARD | Part 37: Section 14, Evolution Entries |

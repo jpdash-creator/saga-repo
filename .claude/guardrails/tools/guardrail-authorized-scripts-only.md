@@ -1,7 +1,7 @@
 # Guardrail: Authorized Scripts Only
 
 **Source:** this guardrail (the tools layer has no skill file) · Canon v10.0
-**Applies to:** all 4 agents; anyone authoring or modifying `.claude/commands/*.md`
+**Applies to:** all 5 agents; anyone authoring or modifying `.claude/commands/*.md`
 
 ## The rule
 
@@ -18,9 +18,9 @@ Exactly six scripts are canon-authorized, and they live at `.claude/tools/` (the
 5. `manual_ledger_query.py` — the sole authorized Manual Ledger lookup and validation tool (Part 42). It is
    **read-only**: it reads the CSV files under `.claude/story-memory/ledger-manuals/` and prints a manual, its moves, a
    character's kit or a Usable/Latent report by ID, and it validates the CSVs (unique IDs, unique move names, move
-   counts against the Part 42 composition table, pointer integrity). It reads no move-name length or situation: the
-   Move-Naming Law of Part 42 Rule 42.12.2.3 (Canon Amendment 2026-10-08) is read by the agents, not by the script,
-   and the script is unchanged by that amendment. It never writes, edits, moves or deletes any
+   counts against the Part 42 composition table, pointer integrity). It reads no situation. It reads move-name length on the cultivation axis only: its check C-30 counts the words of each name there (four or more words FAIL, and the share of three-word names is capped). The
+   weapon-axis names, and the rest of the Move-Naming Law of Part 42 Rule 42.12.2.3 (Canon Amendment 2026-10-08), are read by the agents, not by the script.
+   It also finds a name by closeness (`find-name`, alias `name`, which also reads the retired-name list `names.json` so that a retired name is never used again, Part 42 Rule 42.10.11.2) (Canon Amendment 2026-12-12), counts what exists (`stats`) and reports the counts of a discipline (`affinity`), on the axis that `--axis` names. It never writes, edits, moves or deletes any
    story, ledger, spec or Area file, and it is never called to produce Area text. Any change that would make it write is
    a Tier 0 Critical Violation.
 
@@ -28,8 +28,8 @@ Exactly six scripts are canon-authorized, and they live at `.claude/tools/` (the
    `--mode whole`, alongside `/chapter-builder`'s condensed mode. It reads the Chapter Spec (read-only) for the Area
    blocks' size targets, `Budget stretch:` and Area block numbers, measures words per Area block, per band and for
    the Chapter total, checks the hidden `<!-- AREA NN -->` markers, and writes the `.md` with the markers and the
-   `.docx` without. It refuses an out-of-band count, a missing or duplicated marker, a Chapter that has Area files
-   and an existing file without `--overwrite`. No new script is added; the count stays six.)
+   `.docx` without. It refuses an out-of-band count (unless the command passes `--accept-out-of-band`, which it does only after the author's explicit confirmation of the figures; the size exception is then recorded in the Chapter Spec, as for an out-of-range Area), a missing or duplicated marker, a Chapter that has Area files
+   and an existing file without `--overwrite`. Its subcommands are `measure` (it reports the figures and writes nothing), `write` and `check`. `check` is read-only: it reads a written Chapter pair back and prints PASS or FAIL for the Chapter Header Block in both files, the opening date line after it, the `---` scene breaks agreeing between the `.md` and the `.docx`, one hidden marker for each Area block in the `.md` in order and none in the `.docx` (a condensed Chapter has none in either), and no `Area N` title line; `check --deps` only confirms that python-docx imports and prints the install line if it does not. The commands call these two and run no inline Python for either (Canon Amendment 2026-12-12). No new script is added; the count stays six.)
    `chapter_builder.py` — writes one condensed Chapter as a coupled pair, `Chapter NNN - <Chapter Name>.md` and `.docx`, into the
    Novel-Part folder (`phase-N/section-N/part-N/`), used only by `/chapter-builder` after the author has confirmed the staged
    text. It writes no prose: it measures the text it is handed against the Chapter's Area files (50% to 60% of their characters,

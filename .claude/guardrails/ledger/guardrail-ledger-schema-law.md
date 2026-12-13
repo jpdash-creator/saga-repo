@@ -88,10 +88,10 @@ describes a ledger schema differently, **Part 37 governs**.
   Hero Ledger is never created by an agent on its own initiative at all (Threshold C-3):
   C-38 emits only the Hero-candidate flag and waits for explicit user instruction — it does
   not open an `AskUserQuestion` to propose the promotion.
-- **Character ledgers are thirteen-section** (Section 13 is described in the next bullet). Section 11 (Behavioral Signature) and
+- **Character ledgers are fourteen-section** (Section 13 is described in the next bullet; Section 14 holds the Evolution Entries of Part 43). Section 11 (Behavioral Signature) and
   Section 12 (Behavioral Evolution Log) carry the Part 39 registration. Any reference
   anywhere in the system to the "10-Section Character Ledger Template" is read as the
-  thirteen-section template. Section 11 is populated **in full** at registration — a
+  fourteen-section template. Section 11 is populated **in full** at registration — a
   partial Section 11 is a registration in progress, not a compliant ledger, and the character
   may not be drafted into an acting appearance until it is complete.
 - **Character ledgers also carry Section 13, Current Condition**: the
@@ -117,7 +117,7 @@ describes a ledger schema differently, **Part 37 governs**.
   the entity (`audit/guardrail-alca.md`). `/update-ledger` is the command that carries it out.
 - **The Tier D registry is one standard table** (Part 37 Area 2.11, Tier D template): the six standard
   columns plus One-Line Descriptor, Code (Baseline), Pair-Senior and Current Condition (Living). The Code cell is written once, at
-  Gate 2, from the code validated at Gate 1, and changes only by Canon Amendment on the author's word.
+  Gate 2, from the code validated at Gate 1, and changes only by Canon Amendment on the author's word, or when the Gate 1 checker replaces the picked code in ruling a Tier D evolution, on its recorded decision and reason, but a departure from a speaker's own recorded voice comes to the author: the checker writes the replacement at Gate 2 only on the author's ruling that it is an evolution, and no Canon Amendment is needed (Part 43 Rule 43.2.1.5; Canon Amendment 2026-12-12).
   Part 19 Rules 19.1.2.3 to 19.1.2.7 are the single source of the Tier D rules.
 - **Reference form (Amended 2026-10-07).** A ledger reference to written prose is the Area reference `P.S.N.CCC.AA`
   for an Area-built Chapter and the Chapter reference `P.S.N.CCC` alone for a Chapter built whole by
@@ -128,7 +128,7 @@ describes a ledger schema differently, **Part 37 governs**.
   (`guardrail-ledger-update-law.md`).
 - **A field the template gains.** A field the template defines and the file lacks is added when the
   entity is next touched at Gate 2, written `OPEN-AREA` (`OPEN-AUTHOR` where only the author sets
-  it), never an invented fact (Part 37 Area 5).
+  it), never an invented fact (Part 37 Area 5). The eight heroes, the side-character files, every location file and every kingdom-state file are backfilled by the author's ruling of 2026-12-12; every other file gains the field when the entity is next touched at Gate 2 (Canon Amendment 2026-12-12).
 
 ## Hard rules
 
@@ -145,8 +145,8 @@ describes a ledger schema differently, **Part 37 governs**.
   `/rewind-to`, `/redraft-area`, `/redraft-chapter`, `/reset-chapter` or `/reset-phase`
   archives or deletes the Area that caused a drift, the reconciliation pass undoes that drift:
   the Section 12 entry is marked `rolled back` and is not deleted, and a Permanent drift's
-  prior value returns to Section 11 from the superseded-behaviors table. `/hard-reset` and
-  `/reset-story` clear Section 12 after the same restore (Rule 39.41.6.2). Nothing else may
+  prior value returns to Section 11 from the superseded-behaviors table. `/hard-reset`,
+  `/reset-story` and `/clean-slate` (C-44) clear Section 12 after the same restore (Rule 39.41.6.2; Canon Amendment 2026-12-12). Nothing else may
   delete or edit a Section 12 entry.
 - **Character Role Migration** (villain ↔ side character) is AI-executable; **Hero
   characters cannot be migrated without explicit user instruction** — the Hero Ledger's

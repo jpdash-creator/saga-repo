@@ -11,7 +11,7 @@ own dimensions and rules; this guardrail adds only the harness lanes, the covera
 ## Coverage inventory
 
 Before launching any lane, the orchestrating command lists every file under `.claude/` and assigns each to
-exactly one row below. A file that fits no row is a **Major** finding in the category it sits closest to.
+exactly one row below. A file that fits no row is a **Major** finding in the category it sits closest to. Each lane is split across continuity-checker instances by disjoint file groups, as many as it takes for every file of the lane to be read in full: each file goes to exactly one instance, no file goes to two, and a file that no instance read is reported as not read (Canon Amendment 2026-12-12).
 
 | # | Category | Files | Lane | Weight |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ The report says the folder was checked this way.
 
 ## The harness lanes
 
-Both are read-only continuity-checker instances. Neither edits an audited file (each writes only its own session log).
+Both lanes are read-only, in every instance that runs them. No instance edits an audited file (each writes only its own session log).
 
 **Commands.** Every `commands/*.md` file is checked for: a path, script, agent, skill or command it names that
 does not exist; a step that contradicts a guardrail or a skill; a missing confirmation where
@@ -59,7 +59,7 @@ does not exist; a step that contradicts a guardrail or a skill; a missing confir
 |---|---|---|
 | Critical | 25 | Canon or a safeguard is broken: two authorities that cannot both be followed, a Tier 0 breach, an unauthorized script, forbidden realm vocabulary, a route to losing story or ledger data |
 | Major | 10 | Work will likely go wrong: a broken reference, a command or agent that disagrees with its guardrail, ledger schema drift, a stale count or status that steers behaviour, a MISSED calibration passage |
-| Minor | 3 | Untidy but harmless to output: stale wording, a docs mismatch that steers nothing, a stray file |
+| Minor | 3 (at most 30 in one category) | Untidy but harmless to output: stale wording, a docs mismatch that steers nothing, a stray file |
 | Info | 0 | An observation |
 
 One root cause is one finding, however many files show it, and it is charged to one category, the one that
@@ -68,7 +68,7 @@ scored.
 
 ## Scoring
 
-- **Category score** = 100 minus its deductions, never below 0.
+- **Category score** = 100 minus its deductions, never below 0. The Minor deductions of one category total at most 30 points, however many Minor findings it holds; Critical and Major deductions are not capped (Canon Amendment 2026-12-12).
 - **N/A**: a category with nothing to check (no written Areas, for one) is marked N/A and left out.
 - **PARTIAL**: a lane that could not read all of its files says which. Its categories carry the word PARTIAL,
   and so does the overall score. An unread file is never counted as clean.

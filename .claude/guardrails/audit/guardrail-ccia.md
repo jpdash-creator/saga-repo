@@ -20,10 +20,10 @@ content (that's FCIA) and not ledger operational correctness (that's ALCA).
   Checker makes this check, in the CCIA lane of `/run-canon-audit`. The page is maintained by hand and no script keeps it current, so a mismatch is a finding like any other.
 - **Steps.** A CCIA cycle evaluates each of the seven dimensions and makes the docs page
   check, logs its findings (Hard rules below), reports any finding that implies a
-  structural fix instead of applying it (Escalation below), and ends by updating
+  structural fix instead of applying it (Escalation below), and, when it runs after a structural change the author has approved, ends by updating
   `.claude/canon-manifest/`.
-  That last step is **mandatory** — a CCIA pass that doesn't end by reconciling the
-  manifest hasn't actually finished.
+  That last step is **mandatory** after such a change: a CCIA pass that follows one and does not end by reconciling the
+  manifest has not actually finished. Inside `/run-canon-audit` the CCIA lane is read-only (Canon Amendment 2026-12-12): it reports manifest drift as findings, updates nothing, and the author decides whether and how to reconcile it.
 
 ## Hard rules
 

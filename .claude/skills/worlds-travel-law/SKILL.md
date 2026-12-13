@@ -115,7 +115,7 @@ Cultivation travel is the intrinsic movement capability that arises from advance
 1. **Body Movement Enhancement** — the raw physical speed and capability improvement that every cultivation realm provides
 2. **Qi-Assisted Movement** — using qi externally to enhance running, jumping, and brief aerial movement at lower realms
 3. **Cultivation Flight** — sustained aerial travel under qi or divine energy power, beginning at Mortal Tier 2 upper realms
-4. **Spatial Stepping** — exploiting spatial folds or dimensional shortcuts to cover extraordinary distances instantaneously
+4. **Spatial Stepping** — exploiting spatial folds or dimensional shortcuts to cover extraordinary distances near-instantaneously (Rule 6.3.1 gives the time of a Heaven Treading fold)
 5. **Existence Transit** — at the highest Divine Realm stages, travel that ceases to resemble movement and becomes manifestation
 
 ### 2.2 — Cultivation Travel: Environmental Conditions
@@ -147,7 +147,7 @@ Cultivation travel is the intrinsic movement capability that arises from advance
 | Core Solidification | Interplanetary travel in hours to days; beginning of stellar-system-scale travel capability |
 | Divine Transformation | Stellar system navigation feasible; inner system traversal in hours |
 | Sea Formation | Interstellar distances become approachable; pre-spatial-fold speeds approaching light fraction |
-| Heaven Treading | **Spatial folding unlocked** — instantaneous or near-instantaneous traversal of astronomical distances; practical interstellar travel |
+| Heaven Treading | **Spatial folding unlocked** — near-instantaneous traversal of astronomical distances (seconds to minutes, Rule 6.3.1); practical interstellar travel |
 | Divine Ascension | Spatial folding at multi-star-system scale; galactic region traversal feasible |
 | Divine Sea Realm | Galactic-scale spatial traversal; in-universe travel without effective limits below multiverse scale |
 
@@ -328,7 +328,7 @@ Heaven Treading's spatial fold operates within a single universe. Multi-universe
 
 **Divine Sea Realm Travel:**
 - The Divine Sea Realm does not travel in a spatial sense — the cultivator manifests where their divine sea extends. Existence precedes location.
-- In practical terms: a Divine Sea Realm cultivator can "appear" anywhere within their divine sea's extension radius. They can extend this radius at will up to planetary scales (as governed by Part 14 Area 4.1's soul sense table: ~0.001–0.01 AU for divine sea spatial extension).
+- In practical terms: a Divine Sea Realm cultivator can "appear" anywhere within their divine sea's extension radius. They can extend this radius at will up to planetary scales (as governed by Part 14 Area 4.1's soul sense table: the full planet surface at the Divine Sea Realm's active range).
 - For traversal beyond divine sea radius: the cultivator performs fold-chains of unlimited range within the same universe.
 - **Effective galactic crossing time:** minutes to hours.
 - **Cross-universe scope:** Divine Sea Realm is the cultivation threshold at which multi-verse transit becomes theoretically possible — but this is deferred scope per Area 18.
@@ -608,6 +608,7 @@ At Tier 11, a civilization's travel infrastructure spans a full galaxy. FTL spee
 | Tier 12 | Local Group (10 Mly) | Cross-galactic FTL lanes + intergalactic gate chains | Months on established routes; years on new routes |
 | Tier 13 | Multi-Galactic / Galaxy Cluster (2–20 Mly) | Multi-galactic gate networks; wormhole infrastructure | Weeks to months via established gate infrastructure |
 | Tier 14 | Galaxy Supercluster (100–1,000 Mly) | Supercluster-spanning transit architecture | Months to years via gate chains; years via raw FTL |
+| Tier 15 to 20 | Universe scale and beyond | OPEN-AUTHOR: no travel mode or transit time is set above Tier 14 | A story that needs one requires an author amendment or Part 28 authorization, as Part 14 Area 5.1 says for sensor ranges above Tier 13; beyond the universe see Area 18 (Canon Amendment 2026-12-12) |
 
 **Wormhole Technology (Tier 13):**
 Tier 13 technology achieves stable wormhole construction — permanent spatial tunnels that are self-maintaining and do not require paired activation. Unlike star gates (which require both ends to be active simultaneously), wormholes are always-open once established. Wormholes become the standard infrastructure for inter-galactic-cluster travel at Tier 13+.
@@ -638,7 +639,7 @@ Gate malfunction (power failure, deliberate sabotage, physical damage) strands t
 Cultivation civilizations develop an analog to the technology star gate system through formation arrays: **Formation Teleportation Arrays** (FTAs). These are fixed spatial architecture structures that create a spatial fold bridge between two array nodes. Part 15 governs the FTA as a travel object, as set out below; Part 12 Area 7 supplies only the general formation array rules that an FTA is built under.
 
 **Formation Teleportation Array Properties:**
-- **Origin:** Core Formation-realm inscriptors or above can construct functional FTAs; Divine Realm inscriptors are required for multi-light-year range arrays
+- **Origin:** Core Formation-realm inscriptors or above can construct functional FTAs; Divine Realm inscriptors are required for arrays of more than about 10 light-years' range (Canon Amendment 2026-12-12)
 - **Range by inscriptor realm:**
   - Core Formation inscriptor: ~1 Mm to ~1 AU range
   - Core Assimilation: ~1 AU to ~1 light-hour range
@@ -747,7 +748,7 @@ Formation arrays (Part 12) can be inscribed into vessels to serve as drive or na
 | Long-Range Formation Gate (Ship-Mounted) | Heaven Treading+ | Tier 9–11 vessel | Ship carries a portable gate anchor; can establish a temporary gate from any position |
 
 **Category 3 — Integrated Traveler:**
-An individual who is both a cultivator and trained in technology piloting (an Integrated Practitioner per Part 31, Area 12) has travel capabilities combining both tracks:
+An individual who is both a cultivator and trained in technology piloting (at Model C or D an Integrated Practitioner, Part 31 Area 12.1) has travel capabilities combining both tracks:
 
 | Integration Level | Cultivation Realm | Technology Tier | Combined Travel Capability |
 |---|---|---|---|
@@ -818,7 +819,7 @@ Civilizations sharing transit infrastructure must establish treaties, tolls, or 
 |---|---|---|
 | Normal walking/running | None | Biological movement; no qi required |
 | Qi-assisted sprint (Mortal T2) | Low (5–15% reserve/hour at max speed) | Sustainable for hours |
-| Mortal Tier 2 flight (Ruler/Monarch) | High (20–40% reserve/hour) | Combat-speed flight; requires rest or recovery |
+| Mortal Tier 2 flight (Ruler/Monarch) | High (20–40% reserve/hour) | Slower travel flight; combat-speed flight empties the reserve in minutes (Rule 3.3.3); requires rest or recovery (Canon Amendment 2026-12-12) |
 | Xiantian sustained flight | Very Low (1–5% reserve/hour) | Qi field is efficient at this level |
 | Xiantian spatial shortcut | Moderate per use (~10–30% reserve per shortcut) | Larger shortcuts cost more |
 | Core Realm propulsion | Negligible per hour | Core regenerates continuously. From Core Formation upward, sustained propulsion is free; fatigue applies to burst speed, spatial-shortcut chains and carrying passengers or vessels |
@@ -914,7 +915,7 @@ How a character travels — and what it costs them — reveals character. A Xian
 | Canon-Part 4 | Part 15 → Part 4 | Affinity types (Part 4) can modify how cultivator flight and movement expresses environmentally — fire-affinity cultivators leave heat disturbance trails, lightning-affinity cultivators leave electromagnetic effects; Part 4 governs the affinity character; Part 15 governs whether the travel mode creates an environmental signature at all |
 | Canon-Part 5 | Part 15 → Part 5 | Travel speeds and capabilities defined in Part 15 are the data inputs for Part 5's pursuit, interception, and travel-phase engagement rules (Part 5, Area 9); minimum interception windows are calculated from Part 15's speed tables; a Heaven Treading cultivator cannot be intercepted by a Mortal Tier 2 civilization — this categorical assertion is grounded in Part 15's speed comparison across realms |
 | Canon-Part 8 | Part 15 ↔ Part 8 | Part 8 Type 9 (Transportation Technology) domain levels are the canonical foundation for all technology travel tiers in Part 15 Areas 9–12; Part 15 expands Type 9 with full travel mechanics, transit time tables, and infrastructure rules; Part 8's Technology Ceiling law (P8-2) applies to infrastructure — a CCT-5 civilization cannot deploy Tier 11 gate infrastructure; Part 15 relies on Part 8 for the energy technology prerequisites that power gate networks and FTL drives (Part 8 Type 7 Energy Technology); the Technology Force Category table (Part 8, Area 8) applies to vehicles in combat (Part 5) |
-| Canon-Part 9 | Part 15 → Part 9 | Part 15's interstellar travel milestones (first FTL, first gate, first galactic transit) correspond to the civilization-scale advancement milestones in Part 9 Area 2 (distance milestone table); Part 9 governs HOW civilizations reach those milestones; Part 15 governs WHAT travel capabilities those milestones imply; the Part 9 regression mechanics govern how a civilization can LOSE its transit infrastructure |
+| Canon-Part 9 | Part 15 → Part 9 | Part 15's interstellar travel milestones (first FTL, first gate, first galactic transit) correspond to the civilization-scale advancement milestones in Part 9 Area 16 (the Part 15 row of its cross-Part table); Part 9 governs HOW civilizations reach those milestones; Part 15 governs WHAT travel capabilities those milestones imply; the Part 9 regression mechanics govern how a civilization can LOSE its transit infrastructure |
 | Canon-Part 10 | Part 15 ← Part 10 | Part 10 (Technology Science Law, Area 5 — FTL Physics Framework) is the upstream scientific authority for all FTL-capable travel; the FTL Prototype Floor rule (Part 10 Area 5.3 item 4) constrains how fast FTL research can proceed even with maximum investment; Part 10 governs the scientific prerequisite that makes Part 15's FTL travel mechanics achievable; Part 15 governs what FTL achieves when those prerequisites are met |
 | Canon-Part 12 | Part 15 ↔ Part 12 | Part 15 governs Formation Teleportation Arrays (FTAs) as travel objects: the inscriptor realm that can build one, and the range, cost, throughput, and failure conditions of FTA transit (Part 15, Area 13.2); Part 12 (Area 7 — Formation Arrays as spatial architecture) supplies only the general formation array rules an FTA is built under; both Parts are required to fully render a formation gate travel scene |
 | Canon-Part 13 | Part 15 ← Part 13 | Part 13 (Location Law) defines the cosmological hierarchy (Village through The Primordium / Absolute Chaos) that Part 15's cross-scale travel governance is calibrated against; the cosmological distance thresholds (Part 14 Area 3) give Part 15 the canonical distance thresholds that define when interstellar, galactic, and cosmological travel becomes relevant; Part 13's Sacred Ground governance (Area 9) creates travel destinations with cultivation amplification effects that are a context for formation gate destinations |
@@ -933,6 +934,7 @@ How a character travels — and what it costs them — reveals character. A Xian
 | Canon-Part 19 | Part 15 informs Part 19 | Side character travel capabilities and geographic accessibility directly shape their narrative function; mentor side characters who provide the hero with FTA access (gate keys, formation teleportation knowledge) are performing the Ally function (Part 19) with a Part 15 infrastructure dimension — this is one of the most practically transformative things an ally can do; rival side characters who have achieved FTL personal travel (Heaven Treading) while the hero has not creates a specific power gap and tactical disadvantage that is Part 15 / Part 19 joint governance; travel time constraints govern whether side characters can reach heroes in distress — the tragedy of a side character who dies before the hero can travel to their location is a Part 15 + Part 14 + Part 26 joint narrative event |
 | Canon-Part 24 | Part 24 governs information security of travel intelligence and courier systems | ITC-3 Courier transmission channels (Part 24 Area 3.3) depend on Part 15's travel law for courier speed benchmarks — Cultivator Courier speed follows Part 15 cultivation travel tables (Core Solidification courier = ~0.33c; FTL-capable courier = spatial fold speed per Part 15 Area 14); Beast Carrier speed follows Part 15 Tier 1–5 paradigm speeds; Physical Package transport speed is the slowest ITC-3 subtype and follows civilian surface/space travel paradigm speeds. Cross-Gate Message Protocol (Part 24 Area 3.2 ITC-2 subtype CGMP) are ITC-2 transmissions that specifically route through Formation Teleportation Array networks (Part 15 Area 13) — gate network availability determines whether CGMP is accessible in a given region; gate destruction or control (a Part 15 infrastructure event) constitutes a communications interdiction event in Part 24 terms. The five Part 15 technology travel paradigm bands directly determine what ITC-4 technology communication infrastructure exists: a Surface-paradigm civilization (Tiers 1–5) has no faster-than-courier technology communication at interstellar scale; a civilization with star gate networks (Tier 10) has Cross-Gate Message Protocol available as an ITC-2 channel. FTA network carrier capacity (Part 15 Area 13.2, Throughput) is the limiting factor for intelligence distribution when using Part 24's Cross-Gate Message Protocol for wide dissemination campaigns |
 | Canon-Part 29 | Part 15 → Part 29 | Travel context shapes dialogue register — long-distance travel parties develop speech intimacy (F4); vehicle/vessel crew hierarchies produce authority speech patterns per Part 29 Area 5; travel danger triggers combat/high-stakes dialogue per Part 29 Area 7. |
+| Canon-Part 41 | Part 15 ↔ Part 41 | On Saha a day of travel is a Saha day of 26 standard hours, and the days of a journey are counted on the calendar of Part 41 (Calendar Law, Area 2, Epoch, year and months, and Area 5, The date line), so that a journey's first and last day each carry a date (Area 1.2 pointer). Travel days on foot, by road and by airship are Saha days, and no travel time or figure of this Part changes (Part 41 Area 10.3). |
 
 ---
 

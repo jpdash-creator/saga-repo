@@ -1,7 +1,7 @@
 # Guardrail: Forced-Read Discipline (Never Recall the Canon Manifest From Memory)
 
 **Source:** this guardrail (the manifest has no skill file) · Canon v10.0
-**Applies to:** all 4 agents, but binds the Continuity Checker most directly
+**Applies to:** all 5 agents, but binds the Continuity Checker most directly
 
 ## The rule
 
@@ -20,7 +20,7 @@ from what a prior turn's summary said, at three fixed checkpoints:
 re-read from disk, never from memory:
 
 - `dependency-graph.json`, `domain-map.json` and `ledger-architecture-map.json` are read in
-  full (about 2,200 lines together).
+  full (about 2,700 lines together; the figure changes when the manifest is rebuilt, and the read is in full whatever the size).
 - `skill-index.json` is read only for the Part and Area rows the Area touches, found by
   searching the file in that turn.
 - Only this index file is read selectively. Every Part skill and every ledger is still read

@@ -22,7 +22,7 @@ The canon says which moves exist, which a person may use and what they cost. It 
 - **Menu, not ladder.** The spec's Situation line lists the moves a fight may use as a menu with the situation each fits, and never as a sequence. A fight is not built as Basic, Intermediate, Advanced in step. A fight does not name a move every sentence.
 - **Named Moves unchanged.** A move used in prose is named bold-italic at every mention, with its picture, from the Manual Ledger by exact name (Part 42 Rule 42.13.1.1); the Move-Naming Law stands; no gap arithmetic, band name or percentage on the page (Part 44 Rule 44.5.3; Check #23 element 23-7); plain words (Check #22).
 - **Author's word rules.** Where the author names a move or a type (Elite, Signature), that is used within the Access Table and the Seal; where the author wants options, the planner offers two or three with their reading.
-- **Not retroactive.** Applies to future writing only, starting with Chapter 006 (author ruling, 2026-10-19). Chapters 001 to 005 are left as written.
+- **Applies to every Chapter written from now on.** The rewritten Chapters 001 to 005 are included (author ruling, 2026-12-11; Canon Amendment 2026-12-12).
 
 ## Gate 1 Check #24: Situational Combat Selection
 
@@ -43,7 +43,7 @@ Gate 1 runs **24 checks**. Check #24 sits after Check #23. It runs on every Area
 - **Information is not a FAIL.** A 24-8 item is listed with the move, why it is a poor fit and the better options; the author rules at `[CONFIRM WRITE]`.
 - **Builds on, repeats nothing.** Check #23 reads whether the engagement is plausible by level; Check #17(b) the Move-Naming Law; Check #12 the bold-italic form; Check #8 element 8-V the level made known once and not restated (Level-Once rule, Canon Amendment 2026-10-31). Check #24 reads the fit of move to moment.
 - **Plan and text.** The checker compares the moves and the Situation of the draft with the Situation line of the Chapter Spec's Fight line. A difference is listed at Check #18; a break of this law is a Check #24 FAIL.
-- **Not retroactive.** Chapters 001 to 005 are not checked against #24, are not redrafted or revised because of it, and a written Area is re-checked only if the author orders its revision.
+- **Re-check.** A written Area is re-checked against #24 only if the author orders its revision.
 - **Hand edits only.** No script writes this check's findings or any ledger line for it.
 
 ## Escalation

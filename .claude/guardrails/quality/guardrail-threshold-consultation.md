@@ -1,7 +1,7 @@
 # Guardrail: Threshold Consultation
 
 **Source:** this guardrail · Canon v10.0 · governing principle: Parts 28, 29, and 36 (Authority Tier 0)
-**Applies to:** all four pipeline agents (Area Maker, Outline Planner, Continuity Checker, Area Scorer) and every command that computes a value against a stated line
+**Applies to:** all five pipeline agents (Area Maker, Chapter Editor, Outline Planner, Continuity Checker, Area Scorer) and every command that computes a value against a stated line
 
 ## The rule
 
@@ -44,10 +44,10 @@ satisfying its own arithmetic. That goal outranks every number below it.
   author must rule on (a number crossing a line is only reported, never a question) reports it
   to the orchestrating command, which asks the author. An agent must never treat its inability
   to ask as licence to decide.
-- **No word-count code.** `word_count` is declared in both authorized writer scripts, passed
-  through, and never read, and no counting code is added. The size of an Area is read by the
+- **No word-count code in the Area writers.** `word_count` is declared in both authorized Area writer scripts, passed
+  through, and never read, and no counting code is added to them. The size of an Area is read by the
   auditor against the Area size range of Part 2 (1,280 to 2,400 words), and the date line is not
-  counted (Part 41 Area 5). The size range is the one structural limit: a count outside 1,280 to 2,400 words is a blocking finding: the write waits for the author to confirm the Area or send it back.
+  counted (Part 41 Area 5). The one script that counts words is `chapter_builder.py` (`measure` and `write`): for a Chapter built whole it reads the word band (each Area block at 55 to 60 percent of its size target, up to 72 percent where its Budget stretch names it, and the Chapter total from 0.55 T to 0.72 T; Part 38 Rules 2.3.10 and 6.1.5) and refuses an out-of-band text unless the author has confirmed the exception. The Area size range and, for a Chapter built whole, its word band are the structural limits: a count outside either is a blocking finding: the write waits for the author to confirm the Area or the Chapter or send it back.
 
 ## The author's remedies
 

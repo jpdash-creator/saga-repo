@@ -1,7 +1,7 @@
 # Guardrail: The Session Log Is Never a Decision Input
 
 **Source:** this guardrail (files-only decision governance) · Canon v10.0
-**Applies to:** all 4 agents, always — this is the single most important epistemic rule in the whole system
+**Applies to:** all 5 agents, always — this is the single most important epistemic rule in the whole system
 
 ## The rule
 

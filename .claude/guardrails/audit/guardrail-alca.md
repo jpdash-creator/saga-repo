@@ -33,14 +33,14 @@ governance structure (CCIA). It runs in two modes:
 | AL-9 | Canon-Manifest (`.claude/canon-manifest/skill-index.json`) Accuracy |
 | AL-10 | Lore Completeness, per Part 28 Area 17 |
 
-These are the ids the Parts' closing audit notes and the ledgers' Audit Hook lines cite.
+These are the ids the Parts' Gate audit rows and the ledgers' Audit Hook lines cite.
 
 ## Hard rules
 
 - A forbidden-vocabulary hit anywhere (prose, dialogue, ledger entry, or governance text
   itself) is an ALCA Mode A failure — correct it immediately, do not wait for session end.
   Naming the terms inside a prohibition list (Part 28 Area 12.2, the prohibited-acts guardrail,
-  a ledger's required "Forbidden Realm Vocabulary" statement) is not a hit.
+  a ledger's "Forbidden Realm Vocabulary" statement where a file carries one) is not a hit. Nor is a forbidden realm term that a character or the narration names in an explicit in-prose correction (Part 28 Area 12.2) (Canon Amendment 2026-12-12).
 - Ledger Format Compliance (AL-4) means every `.claude/story-memory/ledger-*/` file is checked
   against its Part 37 schema — drift (e.g. a missing Lore Section block) is *flagged*, not
   silently normalized; fixing schema drift is the Continuity Checker's ongoing job, done
@@ -55,9 +55,9 @@ These are the ids the Parts' closing audit notes and the ledgers' Audit Hook lin
   the first line of the text of each written Area file, agrees with the Area row that
   records that Area, and a recorded date has a written Area behind it; each Chapter, Novel-Part, Section and
   Phase row equals the rollup of the rows beneath it, and the Current Position block names the latest written
-  Area and its date. A difference is flagged, never silently normalized. A ledger row that disagrees with a
+  Area and its date. A Chapter built whole has no Area file: the date lines of its Chapter file (the first line of the text and each date line after a scene break) are read against that Chapter's calendar rows, one row for each date segment (`guardrail-ledger-update-law.md`). A difference is flagged, never silently normalized. A ledger row that disagrees with a
   written line is rebuilt from the file (`/force-ledger-audit`), and a wrong line in a written file is
-  corrected only through `/revise-area` or a redraft (Part 2 Rule 5.3.2a).
+  corrected only through `/revise-area` (`/revise-chapter` for a Chapter built whole) or a redraft (Part 2 Rule 5.3.2a).
 
 ## Escalation
 

@@ -236,7 +236,7 @@ Each end is a whole date and is checked on its own (Rule 41.6.1.4). The weekday 
 
 ### 5.2 — Place
 
-**Rule 41.5.2.1 (D-2) — The Top of Every Area.** The date line is the first line of the Area text, directly under the Area Title Block (Part 2 sets its place in the file). Every Area file carries the Area Title Block, and the line is the first paragraph under it. It is one paragraph of the one text file that is handed to both writers, and it is not part of the Area Title Block, the Reference Code line or any heading. It is the one lawful mark at the top of an Area, by the scoped allowances of Area 10.2, so in a chapter export it shows at the top of each Area. Gate 1 prints the Area in full and the line is its first line under the title block.
+**Rule 41.5.2.1 (D-2) — The Top of Every Area.** The date line is the first line of the Area text, directly under the Area Title Block (Part 2 sets its place in the file). Every Area file carries the Area Title Block, and the line is the first paragraph under it. It is one paragraph of the one text file that is handed to both writers, and it is not part of the Area Title Block, the Reference Code line or any heading. It is the one lawful mark at the top of an Area, by the scoped allowances of Area 10.2. Gate 1 prints the Area in full and the line is its first line under the title block. A Chapter file, whether condensed by `/chapter-builder` (Command C-24) or built whole by `/create-chapter` (Command C-42), carries no Area Title Block: its date line is printed once, at the top after the Chapter Header Block, and a scene whose date differs from the scene before it gets its own date line directly after its break, while a scene with the same date repeats none (Part 2 Rules 6.3.4, 6.3.4a and 10.5.1). A Chapter built whole has no Area files, so the part of it under one date line is a date segment, and each date segment is dated and checked as an Area's line is (Areas 6 and 9). (Canon Amendment 2026-12-12)
 
 ### 5.3 — The Moment, Continuation and Between Areas
 
@@ -259,7 +259,7 @@ Each end is a whole date and is checked on its own (Rule 41.6.1.4). The weekday 
 **Rule 41.5.6.1 (D-11) — The Line Is Not Narration.** The date line is not narration for any count or reading, and no check or score reads it as narration:
 - It is not part of the Area size or of any word count (Part 2's Area size rule).
 - It is not the Area's opening paragraph. The opening hook, the first-sentence and the first-paragraph readings read the first paragraph of narration under it, and are unchanged.
-- It is not the last paragraph, and not the first, for the closer and scene-final readings: Check #19, and Part 29 Rules 29.4.4.2 to 29.4.4.4.
+- It is not the last paragraph, and not the first, for the closer and scene-final readings of Check #19 (Part 36 Area 17.5), and Part 29 Rules 29.4.4.2 to 29.4.4.4, which Check #19 audits, do not count it.
 - It is not scored by CDL-2 (Part 35), the Voice and Variety reading (16-K of Check #16) or Check #22, and the sameness of identical lines in consecutive Areas of one scene is no finding (Rule 41.5.3.2).
 - It is not a structure label. A date is not a Phase, Section, Novel-Part, Chapter or Area label, so it does not break the rule that such labels never appear in the prose body (Part 2 Principle P2-4 and Rule 6.2.5).
 
@@ -291,13 +291,13 @@ Dates never run backward without a lawful cause. The check has six readings, R1 
 
 ### 6.2 — How the Check Is Read
 
-**Rule 41.6.2.1 — Where It Runs, and Nothing Added.** Gate 1 reads R1 to R6 under Check #11 element 11-2 (date and age), and under Check #12 the italic form of the line and the roman form of a month or weekday name in text (Rule 41.5.7.1). No check is added: the Gate 1 count stays 22, and the six elements of Check #11 stay six.
+**Rule 41.6.2.1 — Where It Runs, and Nothing Added.** Gate 1 reads R1 to R6 under Check #11 element 11-2 (date and age), and under Check #12 the italic form of the line and the roman form of a month or weekday name in text (Rule 41.5.7.1). No check is added: the Gate 1 count stays 24, and the six elements of Check #11 stay six.
 
 **Rule 41.6.2.2 — Failure and Information.** A failure of R1 to R6 is a Gate 1 FAIL, as element 11-2 already is for a contradicted date. A step back at a `cut to another thread` Area (R2) is information, not a failure. A dating finding is cleared by revising the Area or by the author's word, and never by editing the ledger or the line to fit.
 
 **Rule 41.6.2.3 — One Clock Across Threads.** The threads of a braided Chapter share one story clock (Rule 41.1.1.2). The calendar ledger's Current Position block holds the clock's present (Rule 41.9.4.3). A date steps back only at a flashback or at a planned `cut to another thread` Area, and the step is reported as information.
 
-**Rule 41.6.2.4 — A Written Area Is Re-Checked, Not Re-Dated Silently.** A dating finding in an Area that is already written is cleared by `/revise-area`, and `/force-ledger-audit` rebuilds and checks the calendar rows from the first line of each written `.md` file. No agent edits a written line to cure a finding.
+**Rule 41.6.2.4 — A Written Area Is Re-Checked, Not Re-Dated Silently.** A dating finding in an Area that is already written is cleared by `/revise-area`, and `/force-ledger-audit` rebuilds and checks the calendar rows from the first line of each written `.md` file. A dating finding in a Chapter built whole is cleared by `/revise-chapter`, and `/force-ledger-audit` rebuilds and checks its calendar rows, one for each date segment, from each date line of the written Chapter `.md` file. No agent edits a written line to cure a finding. (Canon Amendment 2026-12-12)
 
 ---
 
@@ -324,7 +324,7 @@ The table is derived by Rule 41.3.2.1 and re-derived whenever it is used.
 
 ### 7.2 — The Four Quarter-Days
 
-**Rule 41.7.2.1 — Named, Not Fixed.** The four quarter-days are the first days of the four seasons: Ilovany, Day 1 (Phase Day 1), Arvelle, Day 1 (Phase Day 93), Mivoran, Day 1 (Phase Day 184) and Nuvenor, Day 1 (Phase Day 275) in Year 1247, each repeating by 365 days a Year. They are named here only, and nothing is fixed to them. The capital cohort rite ("quarterly") and the coastal pay window ("every quarter") are not placed on them: each stays OPEN-AREA (Part 25, Part 30).
+**Rule 41.7.2.1 — Named, Not Fixed.** The four quarter-days are the first days of the four seasons: Ilovany, Day 1 (Phase Day 1), Arvelle, Day 1 (Phase Day 93), Mivoran, Day 1 (Phase Day 184) and Nuvenor, Day 1 (Phase Day 275) in Year 1247, each repeating by 365 days a Year. They are named here only, and nothing is fixed to them. The capital cohort rite ("quarterly") and the coastal pay window ("every quarter") are not placed on them: each stays OPEN-AREA (Part 30 names the cohort rite as quarterly, and what an observance is stays with Part 25).
 
 ### 7.3 — Nothing Else Is Fixed
 
@@ -379,7 +379,7 @@ The birth years are recorded in the calendar ledger only. The hero ledgers are f
 
 ### 9.2 — What It Records
 
-**Rule 41.9.2.1 — Every Level, Down to the Area.** The ledger records the time of every Phase, Section, Novel-Part, Chapter and Area. The Area is the lowest level and carries the date printed on its date line. ALCA reads the date line in each Area file and the ledger in both directions, and the rollups must equal their rows.
+**Rule 41.9.2.1 — Every Level, Down to the Area.** The ledger records the time of every Phase, Section, Novel-Part, Chapter and Area. The Area is the lowest level and carries the date printed on its date line. ALCA reads the date line in each Area file and the ledger in both directions, and the rollups must equal their rows. In a Chapter built whole, which has no Area files, the lowest level is the date segment, which carries the date printed on its date line. (Canon Amendment 2026-12-12)
 
 **Rule 41.9.2.2 — The Recorded Tables.** Each recorded table sits under its own heading that contains the words "Events Log", so that the existing reset script empties it (Rule 41.9.5.1). Dates are written `Y.M.D / PD N`, for example `1247.3.27 / PD 86`, so that a check compares them as numbers without looking up a month name. The weekday is not stored (Rule 41.1.3.2). The fewest columns that work:
 
@@ -389,11 +389,11 @@ The birth years are recorded in the calendar ledger only. The hero ledgers are f
 | Section | Ref, First, Latest, Status (`OPEN` or `CLOSED`) |
 | Novel-Part | Ref, First, Latest |
 | Chapter | Ref, First, Latest |
-| Area | Ref (the full Area reference), First, Latest, Kind (`present` or `flashback`) |
+| Area | Ref (the full Area reference; for a Chapter built whole, the Chapter reference keyed by date segment), First, Latest, Kind (`present` or `flashback`) (Canon Amendment 2026-12-12) |
 
 A Section's Status is `OPEN` from its first written Area and becomes `CLOSED` when Gate 2 confirms the Section's closing Area. `section-spec complete` only completes the Section Spec and never sets `CLOSED`.
 
-**Rule 41.9.2.3 — One Row per Area.** An Area stands as one date or one run of days, and its row carries that date as First and Latest. A scene continued across consecutive Areas gives each Area its own row. Because no time passes at the join between continuing Areas and a ⁂ skip moves hours only (Rule 41.5.3.2), the ledger holds one row per written Area and stays small.
+**Rule 41.9.2.3 — One Row per Area.** An Area stands as one date or one run of days, and its row carries that date as First and Latest. A scene continued across consecutive Areas gives each Area its own row. Because no time passes at the join between continuing Areas and a ⁂ skip moves hours only (Rule 41.5.3.2), the ledger holds one row per written Area and stays small. A Chapter built whole has no Area files and so no Area rows: the Area table holds one row for each date segment of the Chapter (each date line it prints, Rule 41.5.2.1), keyed `(date segment N)` and citing the Chapter reference `P.S.N.CCC` only, each with its own First, Latest and Kind, and the Chapter row and the rollups are written from those rows as for any Chapter. (Canon Amendment 2026-12-12)
 
 ### 9.3 — Planned Windows
 
@@ -411,7 +411,7 @@ A Section's Status is `OPEN` from its first written Area and becomes `CLOSED` wh
 
 ### 9.5 — Resets, Rewinds and Housekeeping
 
-**Rule 41.9.5.1 — Resets.** Each recorded table sits under an "Events Log" heading (Rule 41.9.2.2), so `/reset-story`, `/reset-ledgers` and `/hard-reset` empty it through the existing reset script, which empties every table under such a heading and drops a table row whose first cell is a full Area reference. The Baseline blocks and the Planned windows table hold no Area reference and survive a reset unchanged (the Planned windows table carries no Status column, Rule 41.9.3.1). The Current Position block is returned to its story-start reading (Rule 41.9.4.3), and a reset returns the Total Entries line of the header to 0.
+**Rule 41.9.5.1 — Resets.** Each recorded table sits under an "Events Log" heading (Rule 41.9.2.2), so `/reset-story`, `/reset-ledgers`, `/hard-reset` and `/clean-slate` empty it through the existing reset script, which empties every table under such a heading and drops a table row whose first cell is a full Area reference. The Baseline blocks and the Planned windows table hold no Area reference and survive a reset unchanged (the Planned windows table carries no Status column, Rule 41.9.3.1). The Current Position block is returned to its story-start reading (Rule 41.9.4.3), and a reset returns the Total Entries line of the header to 0.
 
 **Rule 41.9.5.2 — Rollback.** When a written Area is archived or deleted by `/rewind-to`, `/redraft-area`, `/redraft-chapter`, `/restore-archive`, `/reset-chapter` or `/reset-phase`, or is revised by `/revise-area`, the continuity-checker ledger pass rolls back the calendar rows that Area caused: the Area row, the rollups and the Current Position block are recomputed from the Areas that survive.
 
@@ -441,7 +441,7 @@ A Section's Status is `OPEN` from its first written Area and becomes `CLOSED` wh
 
 | Dependency Row | Relationship | Governance Rule |
 |----------------|--------------|-----------------|
-| Gate audit (FCIA/ALCA) | Audit governance | The audit law in guardrails/audit/guardrail-audit-gate-law.md (FCIA in guardrail-fcia.md, ALCA in guardrail-alca.md) governs Area content produced under this Part. Gate 1 reads the dating check under Check #11 element 11-2 and Check #12, ALCA reads each Area file's line and the ledger in both directions and the rollups against their rows, and the Gate 1 count of 22 and the six elements of Check #11 are unchanged (Area 6). |
+| Gate audit (FCIA/ALCA) | Audit governance | The audit law in guardrails/audit/guardrail-audit-gate-law.md (FCIA in guardrail-fcia.md, ALCA in guardrail-alca.md) governs Area content produced under this Part. Gate 1 reads the dating check under Check #11 element 11-2 and Check #12, ALCA reads each Area file's line and the ledger in both directions and the rollups against their rows, and the Gate 1 count of 24 and the six elements of Check #11 are unchanged (Area 6). |
 | Canon-Part 2 | Part 41 ↔ Part 2 | The Area file structure, the Area Title Block, the Area-to-Area carry-over rule and the Area size stay Part 2's. The date line is the one lawful mark at the top of an Area and is not narration (Areas 5 and 10.2). |
 | Canon-Part 13 | Part 41 ↔ Part 13 | Saha's 26-hour day, the climate, weather, in-world season names and daylight stay Part 13's, OPEN-AREA where unset. The year, months and weeks are this Part's (Rule 41.2.4.2). |
 | Canon-Part 14 | Part 41 → Part 14 | Part 14's note that weeks, months and their names differ from planet to planet is answered for Saha here. A day of a journey is a Saha day (Rule 41.2.4.3). |

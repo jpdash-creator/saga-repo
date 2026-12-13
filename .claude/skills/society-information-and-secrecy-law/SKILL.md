@@ -53,7 +53,7 @@ Information does not exist in a vacuum — it is encoded in a substrate. Differe
 What a civilization remembers is what it knows to transmit. The mechanisms of cross-generational knowledge preservation — institutional archives, oral traditions, cultivation lineage transmission, formation jade vaults, technology databases, and the biological memory of long-lived cultivators — determine what truths survive and which are lost to institutional amnesia. This is the primary mechanism by which civilizations forget their origins, by which Ghost Branches lose knowledge of their parent factions, and by which ancient techniques resurface after millennia. Area 11 governs this in full.
 
 **P24-9 — Information Weaponization Has Defined Forms.**
-The use of information as a weapon takes specific canonical forms: disinformation (false information presented as true), selective disclosure (true information timed to maximize damage), leverage (holding information that threatens exposure to compel behavior), assassination preparation (intelligence collection preceding targeted killing), and propaganda (mass-scale narrative control). Each form has distinct mechanics and consequences governed in Area 17.
+The use of information as a weapon takes specific canonical forms: disinformation (false information presented as true), selective disclosure (true information timed to maximize damage), leverage (holding information that threatens exposure to compel behavior), assassination preparation (intelligence collection preceding targeted killing), and propaganda (mass-scale narrative control). Each form has distinct mechanics and consequences governed in Area 17, except assassination preparation, which is governed in Area 14.2.
 
 **P24-10 — The Information State of Every Character Is a Governance Reality.**
 At any given moment in the narrative, every character operates within a specific information state — what they know, what they believe (which may be false), what they suspect, what they are deceived about, and what they cannot know because it is beyond their access or capability to observe. This information state is not optional narration color; it is a governance reality that constrains character decisions, dialogue authenticity, and plot mechanics. Part 29 executes this governance in dialogue; Part 24 defines the information state itself.
@@ -245,7 +245,7 @@ See Area 2.1 for the full classification table. The detailed governance rules fo
 
 ### 5.1 — The Substrate Hierarchy
 
-Information must be stored in a substrate. The substrate determines durability, fidelity, access protocol, copy resistance, and vulnerability to destruction. Substrates are ordered from most durable to most volatile:
+Information must be stored in a substrate. The substrate determines durability, fidelity, access protocol, copy resistance, and vulnerability to destruction. Substrates are listed by their fixed codes, ISS-1 to ISS-10; the order is a catalog order and not a ranking by durability, and each row's Durability column states how long the substrate lasts:
 
 | Substrate Code | Substrate Name | Durability | Fidelity | Access Requirements | Destruction Vulnerability |
 |---------------|---------------|------------|----------|--------------------|-----------------------|
@@ -394,7 +394,7 @@ Active soul scanning is the deliberate, focused application of soul sense to ext
 | Deep | **Memory Trawl** | Specific memories selected by the scanner; conscious knowledge of specific facts | Heaven Soul rung (Part 4 Area 2.2) | Acutely aware; painful; may resist |
 | Total | **Consciousness Penetration** | Near-complete access to all accessible memories and knowledge | Heaven Soul High+ | Profoundly traumatic; causes soul injury |
 
-**Governance Rule P24-SS-2 — Willing vs. Unwilling Target:** Soul scanning of a willing target is governed only by the cultivation requirements above. Soul scanning of an unwilling target at Moderate depth or above requires overpowering the target's soul resistance — a cultivation contest governed by the power gap between scanner and target (Part 3 Three-Level Rule contextually applies to soul force relative strength). An unwilling target of equal or greater soul cultivation cannot be deeply scanned.
+**Governance Rule P24-SS-2 — Willing vs. Unwilling Target:** Soul scanning of a willing target is governed only by the cultivation requirements above. Soul scanning of an unwilling target at Moderate depth or above requires overpowering the target's soul resistance, a soul contest that Part 4 Area 2.9 compares on the soul ladder and not on the Heavenly Scale. A scanner two or more soul rungs above an unwilling target overpowers its resistance, and an unwilling target two or more rungs above the scanner cannot be deeply scanned. At a gap of zero or one rung the rung alone does not decide: the result turns on the Soul Type, the Cultivation Heart, and the skill and preparation of each side (Part 4 Area 2.9). (Canon Amendment 2026-12-12)
 
 **Governance Rule P24-SS-3 — Permanent Marking:** Active scanning at Deep or Total depth leaves a temporary soul imprint trace in the target's soul architecture. A skilled soul cultivator examining the target within the next 1–10 days (scaling with scan depth) can detect that a scan occurred, approximately when, and at what depth.
 
@@ -420,7 +420,7 @@ Memory extraction is the forced or coerced removal of specific memories from a t
 Against the threat of soul scanning, cultivators and factions develop specific counter-techniques:
 
 - **Jade Mind Wall:** A technique that projects a false surface impression layer over the soul's true surface, feeding a scanner false emotional data. Detectable by sufficiently advanced scanners as an anomaly (the false layer has different texture from genuine emotion). Available to Core Formation+ soul cultivators.
-- **Soul Compartment Lock:** Cultivation technique that partitions specific memories and knowledge into locked soul-compartments that cannot be accessed without the holder's deliberate activation. A standard security practice for all cultivators carrying Tier I intelligence. Each compartment requires qi maintenance; high-tier Sovereign Heart (Part 4) makes the partition near-impenetrable.
+- **Soul Compartment Lock:** Cultivation technique that partitions specific memories and knowledge into locked soul-compartments that cannot be accessed without the holder's deliberate activation. It is the same lock as Cultivation Compartmentalization (Area 6.1), so it needs the Soul Form rung or above, and it is a standard security practice for every cultivator carrying Tier I intelligence who holds that rung (Canon Amendment 2026-12-12). Each compartment requires qi maintenance; high-tier Sovereign Heart (Part 4) makes the partition near-impenetrable.
 - **Cultivation Scar Disguise:** Techniques that conceal cultivation injuries, breakthrough scars, and technique lineage signatures from passive scanning. Important for deep-cover cultivators whose true cultivation identity must be concealed.
 - **Anti-Imprint Cleansing:** Post-scan, a cultivator can use cultivation techniques to cleanse the soul imprint trace left by a scan (P24-SS-3), eliminating evidence that they were scanned. This must be done within the detection window.
 
@@ -452,8 +452,8 @@ Information moves at human walking/riding speed. A message crossing a 500 km ter
 **Communication Tier 2 (Early Industrial, CCT-3):**
 Electronic communication (telegraph, radio) allows near-instantaneous planetary communication. This changes governance fundamentally: central authorities can know of and respond to events on the far side of a planet within hours. The first encryption systems emerge; signals intelligence becomes a distinct military function.
 
-**Communication Tier 3 (Advanced Technology, CCT-4 to CCT-6):**
-Planetary and inner-system communication networks. Encryption follows the Area 3.5 ladder. Information saturation begins — so much data is transmitted that analysis becomes a bottleneck. AI-assisted analysis emerges. A formation-technology relay (Area 13.2) works from CCT-6 and gives functionally faster-than-light relay inside its formation coverage (Part 10 Area 5.4); technology-only FTL communication starts at Tier 4.
+**Communication Tier 3 (Advanced Technology, CCT-4 to CCT-7):**
+Planetary and inner-system communication networks. Encryption follows the Area 3.5 ladder. Information saturation begins — so much data is transmitted that analysis becomes a bottleneck. AI-assisted analysis emerges. A formation-technology relay (Area 13.2) works from CCT-6 and gives functionally faster-than-light relay inside its formation coverage (Part 10 Area 5.4); technology-only FTL communication starts at Tier 4. A CCT-7 civilization stays at Tier 3 until its technology reaches the FTL communication threshold (Part 10 Area 5.4; Part 14 Area 5.2) and from then on communicates at Tier 4 (Canon Amendment 2026-12-12).
 
 **Communication Tier 4 (FTL Communication, CCT-8 to CCT-10):**
 The threshold at which interstellar governance becomes possible. FTL communication requires the Part 10 FTL physics framework; it does not come for free with FTL travel. Once achieved, civilizations can maintain coherent governance across multiple star systems in real time. Pre-FTL communication civilizations governing multiple systems operate in a perpetual command lag environment.
@@ -1030,7 +1030,7 @@ Any information object or transmission system operating at these scales must be 
 | Canon-Part 21 | Part 24 depends on Part 21 | CCT tier determines information infrastructure capability; civilization type (Part 21 Area 6) determines information ecology and secrecy doctrine alignment; CCT-9+ requires FTL communication architecture for coherent governance |
 | Canon-Part 22 | Part 24 depends on Part 22 | IEF factions (Part 22 Area 13) are primary institutional intelligence actors; AHF factions (Part 22 Area 14) use assassination information chain (Area 14.2); Hidden Factions (Part 22 Area 19.2) maintained through Doctrine Beta (Area 6.2); faction-type-specific information governance in Area 21 |
 | Canon-Part 23 | Part 24 depends on Part 23 | Secret alliance communication channels are Part 24 governance events (Area 19.1); double agent architecture in affiliated relationships is jointly governed; covert affiliation maintenance requires counter-intelligence doctrine (Area 6.2 Doctrine Gamma) |
-| Canon-Part 25 | Bidirectional — Active | Part 24 governs information mechanics; Part 25 governs cultural expression of secrecy and disclosure norms. The five Secrecy Culture Types are named in Part 25 Area 15.1; their mapping to the information ecologies is held once in Area 12.1 of this Part. ISS-10 Oral Tradition custodians are I-Class social actors governed by Part 25; Part 25 cultural information ecology IEC-1 through IEC-5 is the civilizational-level starting condition for Part 24 faction/individual information governance |
+| Canon-Part 25 | Bidirectional — Active | Part 24 governs information mechanics; Part 25 governs cultural expression of secrecy and disclosure norms. The five Secrecy Culture Types are named in Part 25 Area 15.1; their mapping to the information ecologies is held once in Area 12.1 of this Part. ISS-10 Oral Tradition custodians are I-Class social actors governed by Part 25; the information ecology types IEC-1 through IEC-5, defined in Area 12.1 of this Part, are the civilizational-level starting condition for Part 24 faction/individual information governance |
 | Canon-Part 26 | Part 24 feeds Part 26 | Psychological burden of secrets, deep cover identity fracture, and revelation crisis are Part 26 domains; Part 24 governs the information mechanics that create those psychological conditions |
 | Canon-Part 27 | Part 24 feeds Part 27 | All Tier I information breaches, intelligence failures, and secret revelations at faction scale are Part 27 consequence events; assassination information chain failure (Area 14.2) is a Part 27 event |
 | Canon-Part 28 | Part 28 governs apex cases | Apex civilization information systems (CCT-15+); primordial knowledge objects; universal memory access; dimensional information layers require Part 28 authorization |
@@ -1045,7 +1045,7 @@ Any information object or transmission system operating at these scales must be 
 
 ## Appendix A — Cross-References
 
-The cross-references and the governing authority apply to every Area. The Part-to-Part dependency edges (with HARD and SOFT strength) are held once in `canon-manifest/dependency-graph.json`; the per-Part rows above state how each dependency works.
+The cross-references and the governing authority apply to every Area. The dependency graph in `canon-manifest/dependency-graph.json` holds the HARD and SOFT strength of the Part-to-Part edges it records; the per-Part rows above state every dependency of this Part and how each works.
 
 ## Appendix B — Governing Authority
 

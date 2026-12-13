@@ -1,7 +1,7 @@
 # Guardrail: Domain Ownership Rule
 
 **Source:** this guardrail · Canon v10.0
-**Applies to:** all 4 agents, always
+**Applies to:** all 5 agents, always
 
 ## The rule
 

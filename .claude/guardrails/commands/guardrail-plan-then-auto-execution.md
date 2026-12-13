@@ -4,14 +4,14 @@
 **Applies to:** the 19 orchestrator commands (the 17 below plus `create-chapter` and `revise-chapter`; `next-area`, `start-story`,
 `force-ledger-audit`, `run-canon-audit`, `load-canon`, `section-spec`, `part-spec`, `chapter-spec`,
 `next-chapter`, `next-part`, `next-section`, `redraft-area`, `redraft-chapter`,
-`revise-area`, `update-ledger`, `character-behavior`, `new-character`) and the 4 pipeline
-agents (Area Maker, Outline Planner, Continuity
+`revise-area`, `update-ledger`, `character-behavior`, `new-character`) and the 5 pipeline
+agents (Area Maker, Chapter Editor, Outline Planner, Continuity
 Checker, Area Scorer). Read-only/reporting commands (`status`, `review-ledger`,
 `character-sheet`, `canon-check`, `area-history`, `preview-chapter`, `chapter-summary`,
 `find`, `timeline`, `threads`, `compile-*`, `ideology-audit`,
 `consequence-audit`, `create-image-*`, and `pause`, which is an interrupt outside the
 pipeline rather than a report) and the
-`disable-model-invocation: true` human-invocation-only commands (`hard-reset`, `reset-*`,
+`disable-model-invocation: true` human-invocation-only commands (`hard-reset`, `reset-*`, `clean-slate`,
 `rewind-to`, `restore-archive`, `next-phase`) are out of scope — the former run no multi-agent pipeline
 needing consultation or progress-polling, the latter are human-triggered only. `chapter-builder` is likewise
 outside the 17 (it is a Chapter-level command that writes no Area), but it is not read-only: it writes the Chapter
@@ -58,7 +58,7 @@ its own initiative that a Phase advance is warranted, not because it erases anyt
   Chapter's batched ledger update, the CDL-2 score) run together. Drafting (one `area-maker`) and editing (one
   `chapter-editor`) are single and sequential, because the edit consumes the draft. The Tier D, monster and Check
   #21 questions are legitimate mid-Auto-Mode stops, asked with the staged Chapter text printed first.
-- **Default model and effort.** All 4 pipeline agents run at `model: claude-sonnet-5-5`
+- **Default model and effort.** All 5 pipeline agents run at `model: claude-sonnet-5-5`
   (Claude Sonnet 5.5) and `effort: max` by default, pinned in each agent's frontmatter.
   **Author override persistence:** if the author
   explicitly names a different model or effort for a task in conversation, that instruction
@@ -82,10 +82,10 @@ its own initiative that a Phase advance is warranted, not because it erases anyt
   concurrent agents rather than in sequence. The only legitimate reason for step B to begin
   after step A is that B consumes A's output.
 - **Milestone progress reporting.** While doing substantive work (drafting, auditing,
-  scoring, planning), each of the 4 agents reports to `"main"` via `SendMessage` **on
+  scoring, planning), each of the 5 agents reports to `"main"` via `SendMessage` **on
   completing a real unit of work** — a drafted beat, a completed check, a scored category, a
   resolved planning branch. A report is a short factual line appropriate to that agent's task
-  (e.g. "beat 4 of 8 drafted, ~1,300 of ~1,800 target words" for Area Maker; "check 11 of 22
+  (e.g. "beat 4 of 8 drafted, ~1,300 of ~1,800 target words" for Area Maker; "check 11 of 24
   complete, 0 FAIL so far" for Continuity Checker). The orchestrating command relays each one
   to the author as it arrives, rather than staying silent until the agent's final result.
   Reporting is **event-driven, never clock-driven**: no agent pauses, interrupts, or paces its work in order

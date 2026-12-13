@@ -1,14 +1,14 @@
 ---
 name: society-civilization-law
-description: Governs what a civilization structurally is — collective capability, not political claim — under foundational principles P21-1 through P21-10. Inventories the Five Civilization Axes (Cultivation CA, Technology TA, Energy EA, Location LA, Synergy SA), the Composite Civilization Tier and its twenty Civilization Tier Designations from CCT-1 Subsistence to CCT-20 Absolute with the CS%/TS% band table and the Nascent/Established/Apex phase system, the CCT Synthesis Formula and Axis Minimum Rule, CTD minimum axis thresholds, CTD-by-CTD civilizational profiles, the six-type Civilization Type taxonomy (CS-Type, TS-Type, BP-Type, ES-Type, LS-Type, CP-Type), the special classifications Apex, Remnant, Nascent, Fractured and Transcendent, CCT advancement mechanics, the Three-Tier Gap Rule and first-contact governance, regression and recovery law, narration standards N21-1 through N21-5, and interfaces to Parts 31, 9, 3, 13/14, 11/12 and 22 including the Sacred Ground milestone and the LA-8 FTL gate. Reach for this whenever you tier a world, empire or polity, judge whether its technology or cultivation level is plausible, stage first contact or a tier-gap confrontation, depict collapse or recovery, or decide where civilization ends and faction begins. This is canon Part 21, domain society, the single consolidated authority for the whole Part.
+description: Governs what a civilization structurally is — collective capability, not political claim — under foundational principles P21-1 through P21-10. Inventories the Five Civilization Axes (Cultivation CA, Technology TA, Energy EA, Location LA, Synergy SA), the Composite Civilization Tier and its twenty Civilization Tier Designations from CCT-1 Subsistence to CCT-20 Absolute with the CS%/TS% band table and the Nascent/Established/Apex phase system, the CCT Synthesis Formula and Axis Minimum Rule, CTD minimum axis thresholds, CTD-by-CTD civilizational profiles, the six-type Civilization Type taxonomy (CS-Type, TS-Type, BP-Type, ES-Type, LS-Type, CP-Type), the special classifications Apex, Remnant, Nascent, Fractured and Transcendent, CCT advancement mechanics, the Three-Tier Gap Rule and first-contact governance, the Absolute Authorization Protocol for WS-VI and WS-VII weapons, regression and recovery law, narration standards N21-1 through N21-5, and interfaces to Parts 31, 9, 3, 13/14, 11/12 and 22 including the Sacred Ground milestone and the LA-8 FTL gate. Reach for this whenever you tier a world, empire or polity, judge whether its technology or cultivation level is plausible, stage first contact or a tier-gap confrontation, depict collapse or recovery, or decide where civilization ends and faction begins. This is canon Part 21, domain society, the single consolidated authority for the whole Part.
 user-invocable: false
 ---
 
 # Civilization Law
 
 **Authority Tier:** 1 (Domain Authority — Society)
-**Domain:** Society — Civilization Classification and Governance: the Foundational Principles (P21-1 through P21-10), the Five Civilization Axes (Cultivation Axis CA, Technology Axis TA, Energy Axis EA, Location Axis LA, Synergy Axis SA), the Composite Civilization Tier and the twenty Civilization Tier Designations (CCT-1 Subsistence through CCT-20 Absolute) with the CS%/TS% band table and the Nascent/Established/Apex phase system, the CCT Synthesis Formula and Axis Minimum Rule, CTD Minimum Axis Thresholds, the Civilization Type Taxonomy (CS-Type, TS-Type, BP-Type, ES-Type, LS-Type, CP-Type), Special Classifications (Apex, Remnant, Nascent, Fractured, Transcendent), CTD-by-CTD Civilizational Profiles, Civilization Advancement Mechanics, Civilization Interaction Laws (the Three-Tier Gap Rule and First Contact Governance), the Civilization-Cultivation Interface, the Civilization-Technology Interface, Civilization Regression and Recovery, Civilization Narration Standards (N21-1 through N21-5), the Part 31 Synergy Interface, the Part 9 Technology Growth Interface, the Part 3 Cultivation Power Interface, the Parts 13/14 Location and Distance Interface, the Parts 11/12 Energy Resources Interface, the Part 22 Faction Boundary, the Author Quick Reference, and Cross-Part Dependencies
-**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 41
+**Domain:** Society — Civilization Classification and Governance: the Foundational Principles (P21-1 through P21-10), the Five Civilization Axes (Cultivation Axis CA, Technology Axis TA, Energy Axis EA, Location Axis LA, Synergy Axis SA), the Composite Civilization Tier and the twenty Civilization Tier Designations (CCT-1 Subsistence through CCT-20 Absolute) with the CS%/TS% band table and the Nascent/Established/Apex phase system, the CCT Synthesis Formula and Axis Minimum Rule, CTD Minimum Axis Thresholds, the Civilization Type Taxonomy (CS-Type, TS-Type, BP-Type, ES-Type, LS-Type, CP-Type), Special Classifications (Apex, Remnant, Nascent, Fractured, Transcendent), CTD-by-CTD Civilizational Profiles, Civilization Advancement Mechanics, Civilization Interaction Laws (the Three-Tier Gap Rule, First Contact Governance and the Absolute Authorization Protocol), the Civilization-Cultivation Interface, the Civilization-Technology Interface, Civilization Regression and Recovery, Civilization Narration Standards (N21-1 through N21-5), the Part 31 Synergy Interface, the Part 9 Technology Growth Interface, the Part 3 Cultivation Power Interface, the Parts 13/14 Location and Distance Interface, the Parts 11/12 Energy Resources Interface, the Part 22 Faction Boundary, the Author Quick Reference, and Cross-Part Dependencies
+**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 41
 
 ---
 
@@ -18,7 +18,7 @@ Part 21 is the Starward Saga Canon's Civilization Law — the governing domain f
 
 Ten foundational principles (Area 1) establish that a civilization is the structural expression of collective capability, not political claim; that five measurable axes — Cultivation, Technology, Energy, Location, and Synergy — define civilizational reality; that the Composite Civilization Tier is a structural synthesis rather than an average; that axis asymmetry is narratively significant; that Civilization Tier Designations are the canonical prose vocabulary while axis profiles remain governance references; that the Civilization Type taxonomy crosses all tiers; that civilization boundaries are defined by structural control rather than political claims; that advancement requires all five axes; that regression is governed law; and that the twenty Civilization Tier Designations are in-world terms.
 
-From these foundations, Part 21 builds outward across 22 Areas: the five axes with their full level tables and the Part 21 vs. Part 25 axis-naming disambiguation (Area 2); the twenty Civilization Tier Designations, the CTD × CS%/TS% quick-reference band table, and the Nascent/Established/Apex phase system (Area 3); the CCT Synthesis Formula with its Axis Minimum Rule, worked example profiles, and assessment cadence (Area 4); the CTD minimum axis thresholds (Area 5); the six-type Civilization Type taxonomy (Area 6); the special classifications — Apex Civilizations, Remnant Civilizations, Nascent Civilizations, Fractured Civilizations, and Transcendent Entities (Area 7); the CTD-by-CTD civilizational profiles from Subsistence through the deep tiers (Area 8); axis advancement mechanisms, CCT advancement events, acceleration events, and regression events (Area 9); civilization interaction laws, including the Three-Tier Gap Rule, first-contact governance, and territorial contest (Area 10); cultivation as civilizational infrastructure and the Sacred Ground milestone (Area 11); the technology interface and the 7-of-14 rule (Area 12); regression classification, recovery trajectories, and irreversible regression conditions (Area 13); the five civilization narration standards N21-1 through N21-5 (Area 14); the Part 31 synergy interface and Part 31 Rule 2.1.3 deference to the CTDs (Area 15); the Part 9 technology growth interface (Area 16); the Part 3 cultivation power interface (Area 17); the Parts 13/14 location and distance interface with the LA-8 FTL gate (Area 18); the Parts 11/12 energy resources interface (Area 19); the civilization-versus-faction boundary with Part 22 (Area 20); the Author Quick Reference (Area 21); and the full cross-Part dependency table (Area 22).
+From these foundations, Part 21 builds outward across 22 Areas: the five axes with their full level tables and the Part 21 vs. Part 25 axis-naming disambiguation (Area 2); the twenty Civilization Tier Designations, the CTD × CS%/TS% quick-reference band table, and the Nascent/Established/Apex phase system (Area 3); the CCT Synthesis Formula with its Axis Minimum Rule, worked example profiles, and assessment cadence (Area 4); the CTD minimum axis thresholds (Area 5); the six-type Civilization Type taxonomy (Area 6); the special classifications — Apex Civilizations, Remnant Civilizations, Nascent Civilizations, Fractured Civilizations, and Transcendent Entities (Area 7); the CTD-by-CTD civilizational profiles from Subsistence through the deep tiers (Area 8); axis advancement mechanisms, CCT advancement events, acceleration events, and regression events (Area 9); civilization interaction laws, including the Three-Tier Gap Rule, first-contact governance, territorial contest, and the Absolute Authorization Protocol (Area 10); cultivation as civilizational infrastructure and the Sacred Ground milestone (Area 11); the technology interface and the 7-of-14 rule (Area 12); regression classification, recovery trajectories, and irreversible regression conditions (Area 13); the five civilization narration standards N21-1 through N21-5 (Area 14); the Part 31 synergy interface and Part 31 Rule 2.1.3 deference to the CTDs (Area 15); the Part 9 technology growth interface (Area 16); the Part 3 cultivation power interface (Area 17); the Parts 13/14 location and distance interface with the LA-8 FTL gate (Area 18); the Parts 11/12 energy resources interface (Area 19); the civilization-versus-faction boundary with Part 22 (Area 20); the Author Quick Reference (Area 21); and the full cross-Part dependency table (Area 22).
 
 This file is the single authority for the whole of Part 21; there is no layer beneath it. The cross-references and the governing authority apply to every Area (Appendix A and Appendix B).
 
@@ -118,7 +118,7 @@ The Cultivation Axis measures the depth and population-level distribution of cul
 | CA-8 | Early Divine Realm individuals present | 50–65% actively cultivating; high social prestige for cultivation | Extensive cultivation infrastructure; Divine Realm pathway documented |
 | CA-9 | Divine Realm (early stages) accessible | 60–70% cultivation-capable; cultivation as societal organizing principle | Multi-world cultivation academies; Divine Realm reached by regular practitioners |
 | CA-10 | Divine Realm broadly reached across elite | 70–80% cultivating at some level; civilization built around cultivation | Cluster-scale cultivation institutions; advanced Divine Realm techniques taught |
-| CA-11 | High Divine Realm (Formation and above) | 75–85%; cultivation infrastructure embedded in all societal layers | Galaxy-scale cultivation academies; formation-level practitioners common |
+| CA-11 | High Divine Realm (Sea Formation and above) | 75–85%; cultivation infrastructure embedded in all societal layers | Galaxy-scale cultivation academies; Sea Formation-level practitioners common (Canon Amendment 2026-12-12) |
 | CA-12 | Sea Formation / Divine Sea Realm present | 80–88%; cultivation as fundamental civilizational resource | Divine Sea cultivation infrastructure; celestial-grade techniques |
 | CA-13 | Divine Sea Realm represented in leadership | 82–90%; multi-world cultivation networks spanning cluster to quadrant | Sacred Ground formation capability; cultivation inheritance across star systems |
 | CA-14 | Individuals beyond the Divine Sea Realm (not defined) known | 85–92%; civilization with a functional presence at that level | Quadrant-scale cultivation networks; institutions open to that level |
@@ -190,16 +190,18 @@ The Energy Axis measures a civilization's command over energy resources across b
 | EA-8 | Shard CPM accessible (Grades 1–3) | Full stellar energy capture (Dyson-complete) | Stellar energy at civilization scale |
 | EA-9 | Shard reliable faction-wide (Grades 3–6) | Multi-star energy collection networks | Multi-stellar energy budget |
 | EA-10 | Shard civilization-wide (Grades 6–9) | Cluster-scale energy collection | Cluster energy dominance |
-| EA-11 | Core CPM accessible (Grades 1–2) | Galactic-scale energy infrastructure | Galactic energy command |
+| EA-11 | Core CPM accessible (Grades 1–2); Divine Liquid access begins (limited) | Galactic-scale energy infrastructure | Galactic energy command |
 | EA-12 | Core faction-wide (Grades 2–3) | Multi-galactic energy systems | Local Group energy scale |
 | EA-13 | Core civilization-wide (Grades 3–5) | Galaxy cluster energy systems | Galaxy cluster energy command |
-| EA-14 | Divine Liquid access (limited) | Supercluster energy systems | Supercluster energy scale |
+| EA-14 | Divine Liquid access (limited; begun at EA-11) | Supercluster energy systems | Supercluster energy scale |
 | EA-15 | Divine Liquid faction-accessible | Near-universal energy systems | Near-universal energy budget |
 | EA-16 | Divine Liquid civilization-accessible | Universal energy infrastructure | Universal energy command |
 | EA-17 | Divine Liquid abundantly available | Trans-universal energy channels | Trans-universal energy budget |
 | EA-18 | Divine Liquid as standard substance | Multi-universal energy systems | Multi-universal energy scale |
-| EA-19 | CPM beyond Divine Liquid (theoretical) | Dimensional energy manipulation | Dimensional energy governance |
+| EA-19 | Energy beyond the five CPM states (theoretical) | Dimensional energy manipulation | Dimensional energy governance |
 | EA-20 | Absolute energy access | Absolute energy command | Energy and existence unified |
+
+**Notes to the Area 2.3 table (Canon Amendment 2026-12-12):** Divine Liquid is available from EA-11 and from CCT-11. No civilization below CCT-11 reaches it, whatever its EA. EA-19 names no CPM state above Divine Liquid, because Part 11 Area 2.0 holds five states only.
 
 ---
 
@@ -244,7 +246,7 @@ The Synergy Axis measures the degree to which a civilization has deliberately in
 - Existence and scale of integration institutions (academies, laboratories, guilds, government bodies).
 - Cross-domain synergy outputs at civilization scale.
 
-**Note:** SA-0 is valid — civilizations with zero cultivation or zero technology are SA-0 by definition. Pure-cultivation and pure-technology civilizations are not disadvantaged in CCT by SA-0; SA-0 is offset by higher CA or TA values in the synthesis formula.
+**Note:** SA-0 is valid — civilizations with zero cultivation or zero technology are SA-0 by definition. Pure-cultivation and pure-technology civilizations bear no penalty for SA-0 beyond SA counting as zero in the synthesis formula (Area 4.2); higher CA or TA values offset that zero.
 
 | SA Level | Integration Depth | Part 31 Model Equivalent | Civilizational Expression |
 |---|---|---|---|
@@ -257,7 +259,7 @@ The Synergy Axis measures the degree to which a civilization has deliberately in
 | SA-6 | Operational Model B | Model B fully operational | Shard CPM interface; soul-sense research at planetary scale; formation array + technology hybrid infrastructure |
 | SA-7 | Model B–C transition | Model B–C | Emerging symbiotic standard; Relic Class 3 prototypes; stellar-scale integration networks |
 | SA-8 | Operational Model C | Model C fully operational | High-fidelity Core CPM interface; cross-realm cultivation architecture; stellar-scale technology-enhanced Sacred Ground approximation |
-| SA-9 | Model C–D transition | Model C–D | Advanced symbiotic standard; CPM conversion 80–88%; early unified galaxy-scale systems |
+| SA-9 | Model C–D transition | Model C–D | Advanced symbiotic standard; CPM conversion at the efficiency of the CPM state in reach (Part 31 Area 9.1); early unified galaxy-scale systems |
 | SA-10 | Operational Model D | Model D fully operational | Full unified cultivation-technology civilization; galactic-scale ambient qi enrichment achievable; near-theoretical CPM efficiency |
 
 ---
@@ -514,7 +516,7 @@ Types are named using the structure: **[Dominant Axis]-[Character]**.
 **Strengths:**
 - Exceptional cultivation power density; peak cultivators may significantly outclass equivalently-tiered technology civilizations
 - Sacred Ground formation capability at comparatively lower CCT levels
-- CPM resource access; natural Divine Liquid sites often within territory
+- CPM resource access; from CCT-11, natural Divine Liquid sites often within territory
 - Soul-sense observation, memory, and knowledge preservation advantages
 
 **Vulnerabilities:**
@@ -542,7 +544,7 @@ Types are named using the structure: **[Dominant Axis]-[Character]**.
 **Vulnerabilities:**
 - Zero or minimal CI Technology — SA-0 or SA-1 by definition; locked out of synergy categories
 - Cannot access CPM-based energy, soul-sense research advantages, or Sacred Ground environments
-- Absolute upper CCT limit of CCT-14 (SA-0 cap rule, Area 4.1.3) unless cultivation is adopted
+- Absolute upper CCT limit of CCT-14 when SA is 0 (SA-0 cap rule, Area 4.1.3) unless cultivation is adopted (Canon Amendment 2026-12-12)
 - Vulnerable to soul-sense intelligence and perception advantages of CS-Type civilizations at equivalent tier
 
 **Characteristic Tiers:** TS-Type appears across all CCT levels. Many civilizations that have never encountered cultivation remain TS-Type indefinitely. Some TS-Type civilizations transition to Balanced-Path once they achieve first contact with cultivation knowledge.
@@ -572,7 +574,7 @@ Types are named using the structure: **[Dominant Axis]-[Character]**.
 
 **Strengths:**
 - Energy exports as the primary diplomatic and economic lever
-- Formation Zone territories of exceptional density; Divine Liquid formation at comparatively low CA
+- Formation Zone territories of exceptional density; from CCT-11, Divine Liquid formation at comparatively low CA
 - Technology development in Energy domain (Part 8 Domain 7) at peak levels; energy technology exports
 
 **Vulnerabilities:**
@@ -735,7 +737,7 @@ Each Civilization Tier Designation has a detailed civilizational profile — the
 
 **Narrative Texture:** Space is a texture of daily life — not a frontier. Sacred Grounds are being approximated (technology-enhanced conditions, Part 31 Area 10.2) and competed over across the inner system. Technology-relic hybrid devices are standard equipment for elite practitioners and high-tier military units.
 
-**Cultivation Character:** Divine Realm practitioners represent an accessible elite. Divine Sea Realm known but rare. Formation-level techniques being pioneered.
+**Cultivation Character:** Divine Realm practitioners represent an accessible elite. Divine Sea Realm known but rare. Sea Formation-level techniques being pioneered.
 
 **Technology Character:** Inner solar system complete mastery (Tier 6–7). Megastructures beginning. Partial stellar energy capture.
 
@@ -749,7 +751,7 @@ Each Civilization Tier Designation has a detailed civilizational profile — the
 
 **Narrative Texture:** The sun is an owned thing — captured, managed, optimally output. The outer reaches of the stellar system are mapped and governed. Sacred Grounds are approximated on multiple worlds and orbital platforms; natural ones are rare.
 
-**Cultivation Character:** Divine Realm broadly accessible to cultivation-focused practitioners. Early Divine Sea Realm practitioners known. Formation-level cultivation taught at major academies.
+**Cultivation Character:** Divine Realm broadly accessible to cultivation-focused practitioners. Early Divine Sea Realm practitioners known. Sea Formation-level cultivation taught at major academies.
 
 **Technology Character:** Full stellar system mastery; Dyson-scale energy capture (Tier 7–8). Megastructures operational.
 
@@ -781,7 +783,7 @@ Each Civilization Tier Designation has a detailed civilizational profile — the
 
 **Technology Character:** Multi-stellar transportation networks (Tier 9–10). Advanced FTL logistics.
 
-**Energy Character:** Core CPM civilization-wide; limited Divine Liquid access at exceptional Sacred Grounds.
+**Energy Character:** Core CPM civilization-wide.
 
 ---
 
@@ -795,7 +797,7 @@ Each Civilization Tier Designation has a detailed civilizational profile — the
 
 **Technology Character:** Cluster-scale infrastructure (Tier 10–11). First galactic technology beginning.
 
-**Energy Character:** Core CPM civilization-wide; Divine Liquid accessible at exceptional locations.
+**Energy Character:** Core CPM civilization-wide.
 
 ---
 
@@ -849,7 +851,7 @@ Each axis advances through distinct mechanisms:
 **EA Advancement (Energy Axis):**
 - Discovery and extraction of higher-grade CPM deposits (Part 11)
 - Advancement of Energy Technology domain (Part 8, Domain 7) per Part 9
-- Sacred Ground formation within territory (Part 13) — drives EA upward by providing Divine Liquid formation zones
+- Sacred Ground formation within territory (Part 13) — drives EA upward; from CCT-11 it also provides Divine Liquid formation zones
 - CPM-technology conversion efficiency improvements (Part 31 Area 9)
 
 **LA Advancement (Location Axis):**
@@ -916,7 +918,7 @@ CCT regression follows axis decline:
 
 > **Governance architecture note:** Part 22's inter-faction framework is the mechanics engine for civilization-to-civilization political relationships when the CCT gap is below 5. Part 23 (Affiliation Law) does NOT directly govern civilization-to-civilization relationships — it governs the faction-layer cascade effects when civilization-level political events force internal factions to make affiliation choices (Part 23 Area 20). The three-layer governance sequence is: (1) Part 21 Area 10 governs the civilization-level strategic dynamic; (2) Part 22 provides the interaction mechanics framework; (3) Part 23 Area 20 governs how internal factions must respond to those civilization-level events. Writers should not apply Part 23's AFF-1 through AFF-14 spectrum directly to civilization relationships — these codes apply at the faction layer. Civilization-level political postures are expressed using Part 21's CCT dynamics and Part 22's interaction framework.
 
-**Rule 10.2.3 — Contact Above Five-Tier Gap:** When the CCT gap is 5 or more, the higher-tier civilization's interaction with the lower-tier civilization is governed as a civilization-environment event rather than a diplomatic event. The lower-tier civilization cannot meaningfully negotiate with the higher-tier entity as a peer.
+**Rule 10.2.3 — Contact at or Above Five-Tier Gap:** When the CCT gap is 5 or more, the higher-tier civilization's interaction with the lower-tier civilization is governed as a civilization-environment event rather than a diplomatic event. The lower-tier civilization cannot meaningfully negotiate with the higher-tier entity as a peer.
 
 ### 10.3 — Territorial Contest Between Civilizations
 
@@ -930,7 +932,7 @@ CCT regression follows axis decline:
 
 **Rule 10.4.1 — When the Protocol Applies:** Deploying a weapon of Weapon Scale Class WS-VI (Planetary Class) or WS-VII (Existential Class) (Part 33 Area 1.2) needs the Absolute Authorization Protocol. A faction cannot run it: Part 33 Area 10.1 stops a faction at WS-V with civilian authority. The Protocol belongs to the civilization that fields the weapon.
 
-**Rule 10.4.2 — The Council:** The Protocol is run by the civilization's Authorization Council. This is the body that holds the power over war and peace for the whole civilization under its own constitution (one of the governance archetypes of Part 22 Area 22.1: a single sovereign, a council oligarchy, a federated council, or the like). The Protocol creates no new body. Where the civilization governs on more than one track (Area 6), both tracks hold seats in it. The Council's in-world name, its seats and its place of meeting are OPEN-AREA for each civilization.
+**Rule 10.4.2 — The Council:** The Protocol is run by the civilization's Authorization Council. This is the body that holds the power over war and peace for the whole civilization under its own constitution (one of the governance archetypes of Part 22 Area 22.1: a single sovereign, a council oligarchy, a federated council, or the like). The Protocol creates no new body. Where the civilization governs cultivation and technology through separate institutions (the two tracks of Area 6.4), both tracks hold seats in it (Canon Amendment 2026-12-12). The Council's in-world name, its seats and its place of meeting are OPEN-AREA for each civilization.
 
 **Rule 10.4.3 — Quorum and Decision:** The Council is in quorum only when every seat is present in person, with no proxy, and it decides by the consent of every seat. One seat that withholds consent stops the deployment. A civilization whose constitution puts the power over war in one person has a Council of one; the Protocol then adds the declaration and the consequence below, not a second voice. The decision is declared aloud before the weapon is armed for release, in the F1 Ceremonial register (Part 29 Area 6.2), naming the weapon, the target and the seats that consented. A WS-VI release is legitimate only in an E6 or E7 conflict and a WS-VII release only in an E7 conflict (Part 33 Area 11.2; Part 5 Area 5).
 
@@ -955,7 +957,7 @@ Cultivation is not merely individual power in the Starward Saga — it is civili
 Sacred Ground formation (Part 13 Area 9) within a civilization's territory is one of the most significant CA and EA advancement events possible. It:
 
 - Drives CA upward by providing ambient energy Class 7 cultivation environments that accelerate practitioner advancement.
-- Drives EA upward by potentially providing Divine Liquid formation zones at S-Grade 5+.
+- Drives EA upward and, from CCT-11, potentially provides Divine Liquid formation zones at S-Grade 5+.
 - Drives SA upward by creating the ideal environment for technology-cultivation synergy experiments (Part 31 Area 10).
 - Increases the civilization's status and attractiveness as a destination, driving population and practitioner immigration.
 
@@ -1080,7 +1082,8 @@ The CCT (CCT-1 through CCT-20) is the tier reference of Part 31's Civilization T
 | Expansionary (CCT-9) | Expanded Model C |
 | Clusteral (CCT-10) | Model C–D transition |
 | Galactic (CCT-11) | Model D fully operational |
-| Intergalactic (CCT-12) and above | Model D extended to civilization scale |
+| Intergalactic to Superclusteral (CCT-12 to CCT-14) | Model D extended to civilization scale |
+| Liminal-Universal (CCT-15) and above | Transcendent: synergy beyond model classification, Part 28 authorization required (Canon Amendment 2026-12-12) |
 
 ### 15.2 — SA Axis and Part 31
 
@@ -1120,7 +1123,7 @@ The CA axis value is determined by the cultivation realm distribution described 
 
 ### 17.2 — Civilization Cultivation Tier vs. Individual Realm
 
-A CA-12 civilization (Divine Sea Realm present in leadership) does not mean all citizens are Divine Sea Realm. CA describes the peak and distribution; individual realm is governed by Part 3.
+A CA-13 civilization (Divine Sea Realm represented in leadership) does not mean all citizens are Divine Sea Realm. CA describes the peak and distribution; individual realm is governed by Part 3.
 
 ---
 
@@ -1143,7 +1146,7 @@ The LA axis is calibrated against Part 13's cosmological hierarchy and Part 14's
 
 Part 14's FTL distance governance (P14-FTL-1 through P14-FTL-4) constrains how quickly LA can be expanded. The early interstellar threshold at TA-8 corresponds to first interstellar reach (LA-8); before it is achieved, LA cannot advance beyond LA-7 (full Star System) regardless of other axis values.
 
-**Rule 18.2.1 — LA-8 Requires Interstellar Reach:** LA-8 or above requires early interstellar capability (Part 8 Space Technology Level 8: near-lightspeed travel or a first FTL prototype; Part 10 FTL Physics Framework prerequisite satisfied). This creates a hard gate — TA minimum 8 is required for LA-8.
+**Rule 18.2.1 — LA-8 Requires Interstellar Reach:** LA-8 or above requires early interstellar capability (Part 8 Type 9 Transportation and Travel Technology, Level 8: near-lightspeed travel or a first FTL prototype; Part 10 FTL Physics Framework prerequisite satisfied). This creates a hard gate — TA minimum 8 is required for LA-8.
 
 ---
 
@@ -1175,7 +1178,7 @@ Part 21 governs civilizations. Part 22 governs factions. The distinction:
 
 ### 20.2 — Factions Operating at Civilization Scale
 
-When a faction controls territory, population, and institutions at the scale of a full civilization and operates independently of any larger civilization governance structure, Part 22 refers to Part 21 for its CCT classification. The boundary between "powerful faction" and "independent civilization" is governed by Part 22.
+When a faction controls territory, population, and institutions at the scale of a full civilization and operates independently of any larger civilization governance structure, Part 22 refers to Part 21 for its CCT classification. The boundary between "powerful faction" and "independent civilization" is jointly governed: Part 22 Area 29 holds the four criteria and the FPT-to-CCT test, and this Part assigns the CCT once a faction is reclassified.
 
 ---
 
@@ -1253,12 +1256,12 @@ In prose the kingdom is "a Formative-tier kingdom" (N21-1); Type and phase words
 | Gate audit (FCIA/ALCA) | Audit governance | The audit law in guardrails/audit/guardrail-audit-gate-law.md (FCIA in guardrail-fcia.md, ALCA in guardrail-alca.md) governs Area content produced under this Part — primary FCIA dimensions: FC-5, FC-13; primary ALCA dimension: AL-7, secondary: AL-2. |
 | Canon-Part 2 | Part 21 informs Part 2 | Civilization narration standards (Area 14) must satisfy Part 2 Area 4 (Deep POV) and Part 28 Area 4 (Prose Depth and Immersion); CTD introduction sequences and civilization-scale scene construction must comply with Part 2 |
 | Canon-Part 3 | Part 21 receives CA from Part 3 — Active | Part 3 governs all cultivation laws that determine a civilization's CA axis value: realm ladder (Part 3 Area 1), breakthrough requirements (Part 3 Area 4), spatial footprint (Part 3 Area 20), lifespan table (Part 3 Area 2). Part 3's Categorical Impossibility Law (Area 17.3) applies regardless of CA; CA does not override Part 3 for individuals. Part 3 breakthrough mechanics govern CA advancement rates at civilizational scale (Part 3 Area 4 defines how quickly cultivation populations advance). Part 21 does not govern Part 3; Part 21 receives CA as a synthesis input |
-| Canon-Part 4 | Part 21 receives affinity-typed CA data from Part 4 | Part 4's 40+ affinity types (Part 4, Area 1.3) contribute to CA axis qualitative differentiation — a civilization with predominantly Void-affinity cultivators has different civilizational strengths than one with predominantly Life-affinity cultivators; affinity distribution is a CA qualitative layer; Part 4 governs affinity mechanics; Part 21 uses affinity composition as context |
+| Canon-Part 4 | Part 21 receives affinity-typed CA data from Part 4 | Part 4's 50 affinity types (Part 4, Area 1.3) contribute to CA axis qualitative differentiation — a civilization with predominantly Void-affinity cultivators has different civilizational strengths than one with predominantly Life-affinity cultivators; affinity distribution is a CA qualitative layer; Part 4 governs affinity mechanics; Part 21 uses affinity composition as context |
 | Canon-Part 5 | Part 5 operates within Part 21 context | Tier gap between civilizations determines whether conflict is war (Rule 10.3.1), subjugation (Rule 10.1.1), or extinction event; Part 5 governs combat mechanics; Part 21 governs the civilizational context |
 | Canon-Part 8 | Part 21 receives TA from Part 8 — Active | Part 8 governs all technology tier definitions, the 20-tier scale, the 7-of-14 majority domain rule (Part 8, Area 5.3), and the Technology Ceiling. Part 8 Area 5 (Civilization Classification System) is a downstream feed to Part 21 — Part 8 provides TA axis values; Part 21 synthesizes them into CCT. Part 8 Area 5 uses Part 21's CTDs as its civilization tier names. Rule 5.1.3 in Part 8 ("Part 8 Area 5 provides the technology-axis input to Part 21's multi-axis classification") is the link |
 | Canon-Part 9 | Bidirectional — Active | Part 9 governs TA advancement mechanics; Part 21 receives TA updates from Part 9 advancement outcomes. Part 21 CCT influences Part 9 growth timelines — CCT level determines available institutional research base. Part 21's CCT designation triggers assessment events that may include TA re-evaluation per Part 9 advancement events (Rule 4.4.1) |
 | Canon-Part 10 | Part 10 informs Part 21 indirectly | Part 10's scientific prerequisites (Four-Layer Knowledge Stack) are embedded within TA advancement; Part 10 governs the WHAT of scientific knowledge that enables TA advancement; that TA value feeds Part 21. Part 10's FTL Physics Framework (Area 5) creates the hard constraint on LA-8 minimum TA requirement (Rule 18.2.1) |
-| Canon-Part 11 | Part 21 receives EA (CPM component) from Part 11 | Part 11 governs CPM substance grades, formation conditions, and civilizational CPM access. EA axis CPM component is calibrated to Part 11 substance states (Area 2.3 table). Part 11's Realm Ceiling Constraint (P11-6) applies to individuals regardless of civilization EA. Sacred Ground Divine Liquid formation (Part 11 Area 2.5) is a major EA advancement trigger |
+| Canon-Part 11 | Part 21 receives EA (CPM component) from Part 11 | Part 11 governs CPM substance grades, formation conditions, and civilizational CPM access. EA axis CPM component is calibrated to Part 11 substance states (Area 2.3 table). Part 11's Realm Ceiling Constraint (P11-6) applies to individuals regardless of civilization EA. From CCT-11, Sacred Ground Divine Liquid formation (Part 11 Area 2.5) is a major EA advancement trigger |
 | Canon-Part 12 | Part 12 informs Part 21 EA and SA | Part 12 Formation Arrays of Tier 4 contribute to civilization EA by creating Sacred Ground-approximation ambient energy environments; Part 12 Technology-Relic Hybrid Classes are SA advancement infrastructure; Part 12 governs the objects; Part 21 uses the civilizational infrastructure they constitute as EA and SA inputs |
 | Canon-Part 13 | Part 21 receives LA from Part 13 — Active | Part 13 cosmological hierarchy (Village through The Primordium / Absolute Chaos) and classification tables are the reference frame for LA axis values. Part 13 World Type Taxonomy (Area 15) contributes to civilizational type context. Sacred Ground governance (Part 13 Area 9) drives CA and EA advancement. Part 21 LA axis table (Area 2.4) directly references Part 13 location classifications: Village, Town, City, Capital, Kingdom, Empire, World, Star System, Star Cluster, Star Quadrant, Galaxy, Galaxy Cluster, Galaxy Supercluster, Universe, Multiverse, The Primordium / Absolute Chaos |
 | Canon-Part 14 | Part 21 receives distance-scale from Part 14 — Active | Part 14's Cosmic Measurement Scale (CMS) provides the canonical distance vocabulary for LA axis descriptions. FTL distance governance (Part 14 P14-FTL-1 through P14-FTL-4) creates the hard LA-8 gate (Rule 18.2.1). Communication lag governance (Part 14 Area 5.2) shapes LA administrative reality — CCT-9+ civilizations must design governance around FTL communication latency. CMS units referenced: meter (m), kilometer (km), Megameter (Mm), Gigameter (Gm), Astronomical Unit (AU), light-second, light-minute, light-hour, light-day, light-week, light-year (ly), kilolight-year (kly), megalight-year (Mly), gigalight-year (Gly), trans-universal / Primordial scale |
@@ -1278,13 +1281,14 @@ In prose the kingdom is "a Formative-tier kingdom" (N21-1); Type and phase words
 | Canon-Part 30 | Part 30 informs Part 21 | Part 30 (Novel Macro Story Law) provides story rhythm guidance on civilizational scale escalation; Part 21 governs the in-world structural reality of civilization tiers; Part 30 guides when CCT-level revelations are narratively appropriate |
 | Canon-Part 31 | Bidirectional — Active | Part 31's civilization tier synergy access table (Area 8) uses Part 21 CTDs as primary reference (Area 15, Part 31 Rule 2.1.3). SA axis (Area 2.5) is calibrated to Part 31 integration models. Part 21 CCT is Part 31's primary civilization tier input for synergy category gating. Part 31 governs what integration produces; Part 21 governs what tier the civilization has achieved |
 | Canon-Part 32 | Part 32 ↔ Part 21 — Active | Part 32 (Technology — Vehicle Law) connects to Part 21 through the TA (Technology Axis) relationship: CCT tier determines vehicle production capacity ceiling per the Technology Ceiling law (Part 8, P8-2). A civilization's vehicle fleet tier distribution (the proportion of ST-Band, OS-Band, IS-Band, GT-Band, and CT-Band vehicles in its total fleet) is a downstream expression of its TA axis — an IS-Band (Tier 8+) fleet is only achievable by a civilization with TA axis at Tier 8+ (CCT-8 Interstellar). Part 21 SA (Synergy Axis) is calibrated to Part 31 integration models; CHV vehicle class availability (CHV-A through CHV-E) is an observable indicator of SA axis level — the appearance of CHV-D Synergy-Class vehicles in a fleet indicates Model C/D synergy infrastructure, which corresponds to Part 21's SA-8 to SA-10 range. Vehicle fleet quality as a civilization metric is a Part 21 TA-axis reading instrument: a civilization whose most advanced vehicles are OS-Band (Tier 5–7) is at CCT-6/7 Solarian/Stellar range on the TA axis; a civilization with GT-Band vehicles (Tier 11–14) is at CCT-11/12 Galactic/Intergalactic range. Three-Tier Gap Rule in Part 21 (Rule 10.1.1) applies to vehicle fleet asymmetries: a CCT-11 civilization's GT-Band fleet against a CCT-7 civilization's IS-Band fleet creates a vehicle technology asymmetry that Part 21 frames as a Three-Tier gap with all its inter-civilization interaction consequences |
+| Canon-Part 33 | Part 21 ↔ Part 33, joint for WS-VI and above | Part 33 (Weapon Law) classes a weapon by Weapon Scale Class (Part 33 Area 1.2) and sends deployment of a WS-VI (Planetary Class) or WS-VII (Existential Class) weapon to the Absolute Authorization Protocol. This Part holds the Protocol (Area 10.4): it belongs to the civilization that fields the weapon and a faction cannot run it (Rule 10.4.1); the Authorization Council, its quorum and decision, and the consequence are Rules 10.4.2 to 10.4.4. Part 33 Area 11.2 and Part 5 Area 5 hold the escalation level at which a release is legitimate (Rule 10.4.3) |
 | Canon-Part 41 | Part 41 ↔ Part 21 | A civilization's "Calendar System" entry points to Part 41 Areas 1 and 2 for the Nine Suns calendar; a people's own reckoning, where one is recorded, is that civilization's entry (Part 41 Rule 41.10.1.1). |
 
 ---
 
 ## Appendix A — Cross-References
 
-The cross-references and the governing authority apply to every Area. The Part-to-Part dependency edges (with HARD and SOFT strength) are held once in `canon-manifest/dependency-graph.json`; the per-Part rows above state how each dependency works.
+The cross-references and the governing authority apply to every Area. The dependency graph in `canon-manifest/dependency-graph.json` holds the HARD and SOFT strength of the Part-to-Part edges it records; the per-Part rows above state every dependency of this Part and how each works.
 
 ## Appendix B — Governing Authority
 

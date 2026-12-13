@@ -38,7 +38,7 @@ happens, but may never skip Gate 1, skip the Inter-Gate Confirmation, or skip Ga
   path (Part 2 Rule 5.3.2a).
 - **Decision Consultation Gate (Exhaustive Clarity Mandate)** — every
   Area-producing command runs the Decision Consultation Gate (`narration-novel-creative-flexibility-law`
-  §Area 19; `/revise-area` in its short form) before drafting, asking as many rounds of `AskUserQuestion` as it takes to reach no
+  §Area 19; `/revise-area` and `/revise-chapter` in their short form) before drafting, asking as many rounds of `AskUserQuestion` as it takes to reach no
   remaining open branch point — bounded by completeness, not by a fixed round count. Pacing is not asked at
   the Gate: the Chapter Spec decides the pacing of every Area, and the Gate carries that value. `[SKIP]` remains always available per-question except
   on canon-compliance questions, which must be resolved, not skipped. The per-Area
@@ -86,16 +86,16 @@ happens, but may never skip Gate 1, skip the Inter-Gate Confirmation, or skip Ga
   the bare token `[REVISE AREA]` rejects them (it is a confirmation token at a gate, never the command `[REVISE AREA: ref]` of Command C-28, which revises an already-written Area); `[SKIP WRITE]` discards the draft and everything with it —
   nothing is written or updated.
 - **Destructive-command confirmation**: the commands that clear,
-  delete, archive, roll back or restore story data (`hard-reset`, `reset-story`, `reset-ledgers`,
+  delete, archive, roll back or restore story data (`hard-reset`, `reset-story`, `reset-ledgers`, `clean-slate`,
   `reset-chapter`, `reset-phase`, `rewind-to`, `redraft-area`, `redraft-chapter`, `restore-archive`) and the Step 5 preview of `force-ledger-audit`
   confirm through `AskUserQuestion`, never through an open-ended "yes". The question has a
   **Cancel** option, and the confirming answer names the scope in words (for example
   "Reset Chapter 12, 5 Areas, 2 archived pairs"), so a mistyped scope (a Phase for a Chapter)
   cannot be confirmed by accident. Cancel, or any answer that is not the confirming one, ends
-  the command with nothing changed. The four commands that delete Area files (`hard-reset`,
-  `reset-story`, `reset-chapter`, `reset-phase`) first ask the author, through
-  `AskUserQuestion` with a Cancel option, to commit or copy `projects/` and `story-memory/`,
-  and go on only when the author says that is done.
+  the command with nothing changed. The five commands that delete Area files (`hard-reset`,
+  `reset-story`, `clean-slate`, `reset-chapter`, `reset-phase`) first ask the author, through
+  `AskUserQuestion` with a Cancel option, to commit or copy `projects/` and `story-memory/` (and `.claude/agent-memory/` for `hard-reset`, which wipes it) (Canon Amendment 2026-12-12),
+  and go on only when the author says that is done. Every question named in this bullet is asked each time: an answer the author gave earlier in the request never stands in for one (Canon Amendment 2026-12-12).
 
 ## Hard rules
 
@@ -111,7 +111,7 @@ happens, but may never skip Gate 1, skip the Inter-Gate Confirmation, or skip Ga
   `area-maker` (to condense the Chapter's finished Areas) and the `continuity-checker` (to audit the condensed text), and
   the authorized script `.claude/tools/chapter_builder.py`, which alone writes the Chapter `.md` and `.docx`. It writes only
   after the author's explicit confirmation. It replaces the retired `/export-chapter` (author ruling 2026-10-07).
-  `/compile-phase`, `/compile-phase-md`, `/compile-novel` and `/compile-novel-md` only join the Chapter files it writes.
+  `/compile-phase`, `/compile-phase-md`, `/compile-novel` and `/compile-novel-md` only join the Chapter files, whichever of `/chapter-builder`, `/create-chapter` and `/revise-chapter` wrote them.
 - Any command whose frontmatter carries `disable-model-invocation: true` — currently
   `hard-reset`, `reset-ledgers`, `reset-story`, `clean-slate`, `reset-chapter`, `reset-phase`, `rewind-to`,
   `redraft-area`, `redraft-chapter`, `restore-archive` and `next-phase` (`/redraft-chapter` on a Chapter built whole archives it and runs `/create-chapter` again; `/rewind-to` on such a Chapter rewinds to the Chapter) — may be triggered only by an explicit

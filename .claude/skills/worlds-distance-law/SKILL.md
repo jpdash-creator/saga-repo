@@ -104,7 +104,7 @@ All CMS units are directly usable in prose. Characters in the Starward Saga univ
 **Unit:** Kilometer (km)
 **Reference:** 1 km = 1,000 m
 **Sub-scale:** 500 m (half-kilometer), 100 m (stadium scale)
-**Context:** Battlefield distances, settlement-to-settlement separation at local scale, soul sense range for senior Mortal Tier 2 cultivators, small formation array effect radius.
+**Context:** Battlefield distances, settlement-to-settlement separation at local scale, soul sense range for advanced Mortal Tier 2 cultivators, small formation array effect radius.
 **Scale Description:** The tier of a battlefield — where armies line up, where cultivators watch each other across a valley floor, where the sound of war arrives seconds after its light.
 **Example prose:** "The battle lines stretched across three kilometers of valley floor — more ground than any cultivator below the Void God level could hold alone, and the enemy had six."
 
@@ -307,7 +307,7 @@ This Area establishes the canonical distance ranges within and between each leve
 
 ### 3.2 — Settlement Scale Distances (Village, Town, City, Capital)
 
-A settlement's size is set by the Kingdom it stands in, not by the settlement's own class. The class band of the Kingdom (the three bands of Area 3.3: Km-1 to Km-5, Km-6 to Km-8, Km-9 to Km-10) gives the range, and the Kingdom's own territory diameter (Area 3.3) is the cap: no settlement is wider than the Kingdom or Empire that holds it. The figures below are the **built-up diameter**, the widest continuous extent of the inhabited and defended ground, from outermost wall or building to outermost wall or building, including the part of the settlement's formation array that covers it. They leave out the farmland and the lesser settlements a Town, City or Capital governs; that reach is its Administrative Scope in Part 13 Areas 4 to 6.
+A settlement's size is set by the Kingdom it stands in, not by the settlement's own class. The class band of the Kingdom (the three bands of Area 3.3: Km-1 to Km-5, Km-6 to Km-8, Km-9 to Km-10) gives the range, and the Kingdom's own Territory Extent (Area 3.3) is the cap: no settlement is wider than the Kingdom or Empire that holds it. The figures below are the **built-up diameter**, the widest continuous extent of the inhabited and defended ground, from outermost wall or building to outermost wall or building, including the part of the settlement's formation array that covers it. They leave out the farmland and the lesser settlements a Town, City or Capital governs; that reach is its Administrative Scope in Part 13 Areas 4 to 6.
 
 Every size and separation figure in this table is a SKETCH value: a guide that does not bind a scene until the author or a scene fixes it.
 
@@ -319,13 +319,15 @@ Every size and separation figure in this table is a SKETCH value: a guide that d
 | Lesser Capital (K-1 to K-4) | 1–30 km | 2–80 km | 5–250 km | 50 km to 1 Mm | Seat of a district, county, region or province inside a Kingdom (Part 13 Area 6). Sized between a Town and a City. |
 | Capital (K-5 to K-10) | 10–120 km | 30–600 km | 100 km to 10 Mm | One per Kingdom; the nearest other Capital lies in the next Kingdom | Seat of a Kingdom, a major Kingdom, an Empire, a continent, a World or a multi-World polity. At the top of the last column a Capital can be a city the size of a World (about 10 Mm). |
 
-**Reading the table.** The top figure in each column is smaller than the smallest Kingdom of that column (500 km, 5 Mm, 30 Mm), so the Area 3.3 cap holds for every Kingdom in the band. A Capital of an Empire (K-7 and above) uses the column that matches the Empire's span, E-1 to E-3 in the Km-6 to Km-8 column and E-4 and above in the Km-9 to Km-10 column, and the Empire's diameter in Area 3.3 is its cap. Two settlements of the same type never overlap, so their separation is at least the sum of their radii, and for two settlements of one Kingdom the separation never exceeds the Kingdom's diameter. A settlement outside the Kingdom column it belongs to is recorded with its reason in its ledger entry. A settlement that belongs to no Kingdom takes the column of the Kingdom or Empire whose territory holds it, or the column its ledger entry names.
+**Reading the table.** The top figure in each column is smaller than the smallest Kingdom of that column (500 km, 5 Mm, 30 Mm), so the Area 3.3 cap holds for every Kingdom in the band. A Capital of an Empire (K-7 and above) uses the column that matches the Empire's span, E-1 to E-3 in the Km-6 to Km-8 column and E-4 and above in the Km-9 to Km-10 column, and the Empire's Territory Extent in Area 3.3 is its cap. Two settlements of the same type never overlap, so their separation is at least the sum of their radii, and for two settlements of one Kingdom the separation never exceeds the Kingdom's Territory Extent. A settlement outside the Kingdom column it belongs to is recorded with its reason in its ledger entry. A settlement that belongs to no Kingdom takes the column of the Kingdom or Empire whose territory holds it, or the column its ledger entry names.
 
 ---
 
 ### 3.3 — Polity Scale Distances (Kingdom, Empire, World)
 
-| Location Tier | Territory Diameter | Notes |
+Territory Extent is the longest reach of a territory, measured along the surface where the territory lies on a World, so on a World about 40,000 km around (the World row below) it can run up to the full circumference. (Canon Amendment 2026-12-12)
+
+| Location Tier | Territory Extent | Notes |
 |---|---|---|
 | Kingdom (Km-1 to Km-5) | 500 km – 5 Mm | Governs a continent segment of a planet |
 | Kingdom (Km-6 to Km-8) | 5–30 Mm | Full continent, several continents, or World-spanning; spans most of a planet |
@@ -352,7 +354,7 @@ Every size and separation figure in this table is a SKETCH value: a guide that d
 | Star to outer planetary system | 5–30 AU | Gas giants, ice giants |
 | Star to system edge (heliopause equivalent) | 100–200 AU | Beyond which is interstellar void |
 | Intra-system fastest transit (Tier 8+) | 1 AU: hours | FTL-capable; depends on Part 15 |
-| Intra-system subluminal transit (Tier 5–7) | 1 AU: weeks to months | High-thrust subluminal |
+| Intra-system subluminal transit (Tier 5–7) | 1 AU: hours to weeks, by drive (Part 15 Area 10 gives each mode) | High-thrust subluminal (Canon Amendment 2026-12-12) |
 
 ---
 
@@ -464,7 +466,7 @@ Cultivation techniques project their effects at distances governed by the techni
 
 **Special Technique Classes:**
 - **Soul Attacks (Part 4):** Range equals the attacker's soul sense active range — soul attacks travel the soul dimension and are range-gated by perception, not by physical projection
-- **Formation Attacks (Part 12 arrays):** Range governed by the array's Tier; Tier 1 = km scale; Tier 2 = hundreds of km; Tier 3 = thousands of km; Tier 4 = planetary/orbital scale
+- **Formation Attacks (Part 12 arrays):** Range governed by the array's Tier, as the effect radius table of Area 6.1 sets it (Canon Amendment 2026-12-12)
 - **Space-Folding and Spatial Techniques:** Not subject to standard range — governed by Part 15 (Travel Law) for fold mechanics; Part 14 governs the canonical distance the fold bridges
 
 ---
@@ -579,7 +581,7 @@ For the Starward Saga world-building to remain internally consistent, the follow
 
 ### 7.2 — Distance Within Classification-Class Ranges
 
-Part 13 establishes ten classification classes for each location type, and two different classes do two different jobs. The class of the **Kingdom** a settlement stands in sets the band for the settlement's size (Area 3.2), and the Kingdom's own territory diameter (Area 3.3) caps it. The settlement's **own** class does not predict its size inside the band: a Village of class V-9 may be smaller in physical diameter than a Village of class V-3 while being classified far higher, because a settlement's own class measures capability ceiling, cultivation density and ambient energy, not physical dimensions. Authors must not assume higher classification-class means larger physical area.
+Part 13 establishes ten classification classes for each location type, and two different classes do two different jobs. The class of the **Kingdom** a settlement stands in sets the band for the settlement's size (Area 3.2), and the Kingdom's own Territory Extent (Area 3.3) caps it. The settlement's **own** class does not predict its size inside the band: a Village of class V-9 may be smaller in physical diameter than a Village of class V-3 while being classified far higher, because a settlement's own class measures capability ceiling, cultivation density and ambient energy, not physical dimensions. Authors must not assume higher classification-class means larger physical area.
 
 ---
 
@@ -629,7 +631,7 @@ When writing a sequel or parallel book set at the same location or scale:
 1. Use the same CMS units for the same locations
 2. Check Part 14 Area 7.3 for Sacred Ground influence zones if the scene is near a previously established Sacred Ground
 3. Check Part 5 battlefield spatial constraint tables for any combat scene
-4. Check Part 3 Area 20 for soul sense footprint consistency with the cultivator's established realm
+4. Check Part 3 Area 20 for spatial footprint consistency and Part 14 Area 4.1 for soul sense range consistency with the cultivator's established realm
 5. Check Part 8 technology tier for sensor and weapon range consistency
 
 ---
@@ -804,7 +806,7 @@ Part 5 (Area 9 — Battlefield Spatial Constraints) uses Part 14's canonical dis
 | What is the FTL physics framework? | Part 10, Area 5 |
 | What travel distances are possible at each tier? | Part 15 (Travel Law) using Part 14 distance definitions |
 | What weapon effective range is achievable? | Part 14, Area 5.3 |
-| What technology-tier megastructure is possible at what scale? | Part 8, Areas 15.1–15.2; Part 14 provides the spatial scale context |
+| What technology-tier megastructure is possible at what scale? | Part 8, Rule 15.1.2 (Area 15.1); Part 14 provides the spatial scale context |
 
 ---
 
@@ -969,6 +971,7 @@ Before staging any scene involving distance-dependent interactions:
 | Canon-Part 29 | Part 14 → Part 29 — Active | Dialogue about distance and travel uses Part 14 CMS units — characters speak of distance in CMS vocabulary appropriate to their civilization tier (a Mortal Tier 1 character does not reference light-year distances in ordinary speech; a Tier 11 technology operator does not describe local distances in meters when discussing galactic operations); the specific CMS unit chosen in dialogue reflects both the speaker's civilization tier and the scale of what they are discussing; Part 29 Rule 29.12.1.1 (Cultivation Vocabulary Is World-Specific) applies equally to distance vocabulary — the language of space and scale is a natural register for the civilization level of the speaker |
 | Canon-Part 31 | Part 14 governs Sacred Ground synergy zone distance | Part 31 Area 10 (Sacred Ground Synergy Step-Up) requires proximity to the Sacred Ground; the spatial extent of "within the Sacred Ground's influence" is governed by Part 13 Area 9.2 (restated in Part 14 Area 7.3); Part 14 Area 15.3 establishes the synergy-active zone |
 | Canon-Part 33 | Part 14 → Part 33 — Authoritative Range Source | Part 14 Area 5.3 (Technology Weapon Range Table, Tiers 1–13) is the **authoritative source for all weapon range governance** — Part 33 (Technology — Weapon Law) cross-references Part 14 Area 5.3 as the canonical weapon range table and explicitly does NOT duplicate it. All weapon range specifications within Part 33 narration use CMS units per Part 14 N14-1. The weapon range tiers in Part 14 Area 5.3 (Tier 1–3 = meters to continental; Tier 4 = planetary; Tier 5 = ~0.5 AU; Tier 7–8 = light-day to light-year; Tier 10 = star cluster; Tier 11 = galactic) are the final governance authority for maximum effective weapon range — Part 33 governs what the weapon is and what damage it inflicts; Part 14 governs how far it reaches. Authors must consult both Parts simultaneously for any weapon deployment scene: Part 33 determines the weapon's WS class and damage vectors; Part 14 Area 5.3 determines whether the weapon can reach its target at the scene's stated distance |
+| Canon-Part 41 | Bidirectional | Part 14 Area 2.4 notes that weeks, months and their names differ from planet to planet and are recorded in that planet's location ledger; for Saha the year, the months, the week and their names are set in Part 41 (Calendar Law, Area 2, Epoch, year and months, and Area 3, Weeks and weekdays) and recorded in `ledger-worlds-calendar`, and a day on Saha is a Saha day of 26 standard hours. The rule of Area 2.4 for every other planet is unchanged. A day of a journey is a Saha day (Part 41 Rule 41.2.4.3). |
 
 ---
 

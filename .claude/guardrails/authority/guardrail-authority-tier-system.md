@@ -1,7 +1,7 @@
 # Guardrail: Authority Tier System
 
 **Source:** this guardrail · Canon v10.0
-**Applies to:** all 4 agents, always
+**Applies to:** all 5 agents, always
 
 ## The rule
 
@@ -37,10 +37,11 @@ canon" than Tier 0, it simply has no authority outside its own domain.
   and 39, its Tier 0 is **craft-layer scope**: it governs *which words* a sentence is built from
   and cannot excuse a technical requirement of another Part. Enforced at blocking Gate 1 Check #22.
   (plain vocabulary, 2026-10-06) The layer also covers clarity and one meaning per word. Check #22
-  elements 22-3, 22-6 and the new 22-8 to 22-11 block; 22-1, 22-2, 22-4, 22-5 and 22-7 inform.
+  elements 22-3, 22-6 and the new 22-8 to 22-11 block, and element 22-D (Directness, 2026-11-01) sends each instance back for a fix and blocks at three or more in one Area block; 22-1, 22-2, 22-4, 22-5 and 22-7 inform.
+- **Tier 0: Laws P30-L8 and P30-L9 of Part 30.** The Phase 1 Forbidden Entity Law and the Phase 1 Sentient-Monster Law sit at Tier 0 by the author's ruling of 2026-12-12 (Canon Amendment 2026-12-12). Part 30 as a whole stays Tier 1, and each Law keeps its own override, a formal `[CANON AMENDMENT]` (Part 30).
 - **Tier 1 — Domain Authority: Parts 2–27, 30–33, 35, 37–38 and 40 to 45** (Part 40 is Monster Law; Part 41 is Calendar Law, a Tier 1 domain authority like Parts 13 to 15; Part 42 is Manual and Weapon Style Law, a Tier 1 domain authority in the cultivation group beside Part 6; Part 43 is Character Evolution Law; Part 44 is Battle Plausibility Law, a Tier 1 domain authority in the cultivation group beside Parts 3 and 5, enforced at Gate 1 Check #23; Part 45 is Situational Combat Mechanics Law, a Tier 1 domain authority in the cultivation group beside Parts 3, 5 and 6, enforced at Gate 1 Check #24). Each owns exactly one registered domain
   (see `.claude/guardrails/authority/guardrail-domain-ownership.md`). No Tier 1 Part may validate itself, and no Tier 1
-  Part outranks another Tier 1 Part.
+  Part outranks another Tier 1 Part. The reference skill `reference-military-organization-and-rank` is not a Part and holds no tier; its standing is set in `.claude/guardrails/authority/guardrail-consolidated-skill-reading.md`.
 
 ## Hard rules
 
@@ -56,7 +57,7 @@ canon" than Tier 0, it simply has no authority outside its own domain.
   Part 30 (Novel Macro Story Law) prevail over every counter, floor,
   ceiling, budget, count and threshold in the Canon. At Gate 1 and Gate 2 such a figure is
   information: it is shown in the report and it never forces content, never fails an Area,
-  never blocks a scene and never puts a question to the author on its own. This changes no
+  never blocks a scene and never puts a question to the author on its own. The one exception is size: a count outside the Area size range, or for a Chapter built whole outside its word band, is structural and blocks (`.claude/guardrails/quality/guardrail-threshold-consultation.md`). This changes no
   tier and moves no Part: Part 30 and Part 38 stay Tier 1 domain authorities, Part 28 stays
   the Tier 0 narration-craft layer. Locked
   Canon facts, ledger facts, content limits and the style bans (the em-dash, contractions in

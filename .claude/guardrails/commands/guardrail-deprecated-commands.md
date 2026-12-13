@@ -42,7 +42,7 @@ The Canon v10.0 commands are exactly those in the table of `.claude/guardrails/c
 `/compile-phase-md`, `/compile-novel`, `/compile-novel-md`, `/revise-area`, `/redraft-area`,
 `/redraft-chapter`, `/preview-chapter`, `/chapter-summary`, `/area-history`, `/pause`,
 `/load-canon`, `/create-image-phase`, `/create-image-section`, `/force-ledger-audit`,
-`/chapter-spec`, `/section-spec`, `/part-spec`, `/create-chapter`, `/revise-chapter`, `/new-character`, `/character-behavior`,
+`/chapter-spec`, `/section-spec`, `/part-spec`, `/create-chapter`, `/revise-chapter`, `/clean-slate`, `/new-character`, `/character-behavior`,
 `/find`, `/timeline`, `/threads` and `/restore-archive`.
 
 `/export-chapter` is deprecated (2026-10-07) and replaced by `/chapter-builder` (Command C-24); it is not a command and is

@@ -9,9 +9,10 @@ FCIA audits **narrative prose content** — the actual written Areas and Chapter
 against 16 content dimensions (FC-1–FC-16), and runs on **every accepted Area and
 every session end**, not on a sample.
 
-The 16 dimensions: Cultivation, Technology, Synergy, Character Arc, World/Location,
-Information/Secrecy, Affiliation/Social, Ideology/Psychology, Consequence, Combat, Ledger
-State Consistency, NSA (knowledge-graph) Propagation, Cross-Event Continuity, End-of-Session
+The 16 dimensions, numbered in this order: FC-1 Cultivation, FC-2 Technology, FC-3 Synergy,
+FC-4 Character Arc, FC-5 World/Location, FC-6 Information/Secrecy, FC-7 Affiliation/Social,
+FC-8 Ideology/Psychology, FC-9 Consequence, FC-10 Combat, FC-11 Ledger State Consistency,
+FC-12 NSA (knowledge-graph) Propagation, FC-13 Cross-Event Continuity, FC-14 End-of-Session
 state, **FC-15 Contextual Earning Audit** (Part 28 Area 15's Three-Beat Test — has this
 moment been narratively earned, not just stated), and **FC-16 Novel Thematic Compliance**
 (Part 36's Check #16 — see `.claude/guardrails/quality/guardrail-tier0-narrative-quality.md`).
@@ -31,7 +32,7 @@ moment been narratively earned, not just stated), and **FC-16 Novel Thematic Com
   never skip straight to "done" without this chain.
 - **Scope.** Each accepted Area gets FCIA in full through Gate 1. The session-end pass covers
   the Areas written in the session (the Areas of the closing Section) plus any earlier Area they cite. The
-  FCIA lane of `/run-canon-audit` covers the Chapter or Section the author names.
+  FCIA lane of `/run-canon-audit` covers the Chapter or Section the author names (the current Section when none is named).
 - **Reader-Reveal Timing Law (RRTL)** is audited as part of FCIA: villain motivation must
   surface by the hero's Arc Phase 4, the hero's core wound by Phase 3, faction agendas one
   Section before climax, and consequences are never concealed indefinitely.

@@ -2,7 +2,7 @@
 
 **Source:** Canon v10.0 · Canon Amendment 2026-11-01 (the Directness Rule, below) · **Last Updated:** 2026-11-01 · cross-referenced into
 `narration-novel-creative-flexibility-law` Area 13 and `narration-novel-thematic-law`
-**Applies to:** all 4 agents, and every command that puts a question or report to the author.
+**Applies to:** all 5 agents, and every command that puts a question or report to the author.
 Area Maker writes to it; Continuity Checker measures it at **Gate 1 Check #22**.
 **Authority Tier:** 0 — a **fifth Tier 0 layer**, a craft layer alongside Parts 28, 29, 36 and 39.
 

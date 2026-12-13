@@ -8,7 +8,7 @@ user-invocable: false
 
 **Authority Tier:** 1 (Domain Authority — Cultivation)
 **Domain:** Cultivation — Fusion Law: the Fusion Classification System (the five Fusion Domains and the five-stage Fusion Spectrum from Parallel through Deep Fusion), Affinity Fusion (compatibility categories, the canonical pairing table, fusion stages, multi-affinity fusion, power output, the Fusion Origin Convergence, and failure modes), Cultivation Path Fusion (the True Body Path, the Soul-Qi Unity Path, the Sovereign Body Path, and the Grand Convergence), Cultivation-Relic Integration (Levels 0–4), Technology-Relic Fusion (the Energy Interface Problem and Hybrid Classes 1–3), Cultivation-Technology Integration (Models A–D and the cultivation-side threshold table), Fusion Power Expressions, Fusion Stability and Risk (entropy, stability classes, and Failure Categories I–IV), Fusion Resources and Support Infrastructure, the Fusion Cultivation Path (the Fusion Specialist, the Fusion Heart, and Natural Fusion Affinity), Fusion in Combat, Fusion Narration Standards, Domain Ownership and Disambiguation, and Cross-Part Dependencies
-**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 24, 25, 27, 28, 29, 30, 31
+**Governing Canon Parts Cross-Reference:** Parts 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 17, 18, 19, 21, 24, 25, 26, 27, 28, 29, 30, 31
 
 ---
 
@@ -162,7 +162,7 @@ The Contact stage cannot be rushed through safely. Attempting to force progressi
 One or more primary meridian channels now carry merged affinity energy. The cultivator can produce Partial Fusion expressions — typically limited in type and stability. Their pure single-affinity output has begun to diminish as the architectures merge. The cultivator can begin developing Fusion Moves (Part 6 Type 6) from this stage, though success rates are at the lower end of the Type 6 spectrum.
 
 **Stage 4 — Stable Fusion:**
-The primary meridian structure now carries the fused architecture throughout. Pure-affinity output remains possible but is definitively below a single-affinity specialist's ceiling. Fusion expressions are the cultivator's primary power mode. Success rates for Fusion Moves follow Rule 11.2.1, which covers affinity fusion as it covers every other fusion domain in this Part; the Type 6 parameters of Part 6, Area 2.2 are the baseline that Rule 11.2.1 raises. The fused expression has developed characteristic named forms — the cultivator begins to produce consistently recognizable fused technique patterns.
+The primary meridian structure now carries the fused architecture throughout. Pure-affinity output remains possible but is definitively below a single-affinity specialist's ceiling. Fusion expressions are the cultivator's primary power mode. Success rates for Fusion Moves follow Rule 11.2.1, which covers affinity fusion as it covers every other fusion domain in this Part; the coexistence row of Rule 11.2.1 is the baseline that its Stage 4 and Stage 5 rows raise. The fused expression has developed characteristic named forms — the cultivator begins to produce consistently recognizable fused technique patterns.
 
 **Stage 5 — Deep Fusion:**
 The fusion has penetrated to the Core/Dantian and the soul architecture. The Integration Principle is lived experience, not just cultivated understanding. The fused expression is so integrated that it operates faster, more efficiently, and with less energy cost than at Stage 4. Deep Fusion cultivators operate at the upper ceiling of what fusion allows — their fused output approaches the highest end of their realm's expression capacity.
@@ -181,7 +181,7 @@ Stage 5 has no next Stage: Deep Fusion is held and deepened for the rest of the 
 
 A cultivator pursuing Affinity Fusion who already has multiple affinities (Part 4, Area 1.4 — Affinity Depth 2 or more) faces additional complexity:
 
-**Rule 2.5.1 — Sequential Fusion:** A multi-affinity cultivator must achieve stable fusion between a primary pairing before attempting to incorporate a third affinity. Attempting to fuse three affinities simultaneously without having first stabilized a two-affinity fusion produces Triple Contact — an extremely dangerous state that typically produces Fusion Collapse (Area 8.4).
+**Rule 2.5.1 — Sequential Fusion:** A multi-affinity cultivator must achieve stable fusion between a primary pairing before attempting to incorporate a third affinity. Attempting to fuse three affinities simultaneously without having first stabilized a two-affinity fusion produces Triple Contact — an extremely dangerous state that typically produces a Fusion Collapse Catastrophe (Area 8.4).
 
 **Rule 2.5.2 — Triple Affinity Fusion:** Three-affinity fusion is theoretically possible only when: (a) two of the three are already at Stage 4, (b) the third affinity's Integration Principle with the existing fused pair has been found, and (c) the cultivator is at Core Realm minimum. Three-affinity fusion is extraordinarily rare and narratively significant.
 
@@ -228,7 +228,7 @@ When affinity fusion attempts fail at the architectural level (not at the techni
 
 **Fusion Reversal (Category II, Area 8.3):** The two systems partially merge and then violently reject each other. This produces meridian damage proportional to the affinity pairing category (Category A — minor; Category B — significant; Category C — potentially severe). The cultivator drops to the previous Stage and must stabilize before reattempting. Recovery follows Part 3, Area 13 meridian damage rules.
 
-**Fusion Collapse:** The most catastrophic failure. Governed in Area 8.4. Full architectural failure that produces severe system-wide damage.
+**Fusion Collapse Catastrophe (Category IV):** The most catastrophic failure. Governed in Area 8.4. Full architectural failure that produces severe system-wide damage.
 
 ---
 
@@ -746,11 +746,11 @@ A fusion cultivator in combat operates their architecture differently than in cu
 
 All fusion technique execution occurs within Part 6's framework (Area 10 — Fusion Move Protocol). The path-level fusion governed by this Part produces the *architecture* from which Part 6's technique-level fusion *expressions* emerge. The two are not competing rules — they are the same phenomenon at different levels of analysis.
 
-**Rule 11.2.1 — Fusion Stage Elevates Technique Success Rates:** A cultivator with Stage 4 or Stage 5 architectural-level fusion in any domain achieves better technique-level fusion success rates than the Part 6 baseline for Type 6 moves. The baseline in Part 6 (20% base, 50% max) assumes a cultivator attempting fusion from coexistence. A cultivator with established architectural-level fusion treats their fusion architecture as the default state — their technique-level fusion emerges from an already-integrated architecture rather than an attempted merge.
+**Rule 11.2.1 — Fusion Stage Elevates Technique Success Rates:** A cultivator with Stage 4 or Stage 5 architectural-level fusion in any domain achieves better technique-level fusion success rates than the baseline for Type 6 moves. The baseline (20% base, 50% max, the first row of the table below; Part 6 Type 6 points to this Rule for these figures) assumes a cultivator attempting fusion from coexistence. A cultivator with established architectural-level fusion treats their fusion architecture as the default state — their technique-level fusion emerges from an already-integrated architecture rather than an attempted merge.
 
 | Fusion Stage | Adjusted Fusion Move Base Success Rate | Adjusted Maximum Rate |
 |---|---|---|
-| Coexistence (no architectural fusion; the Part 6 baseline) | 20% | 50%; 55–60% for a cultivator of exceptional affinity for both elements fused (a Fire + Lightning dual-affinity cultivator, for example) |
+| Coexistence (no architectural fusion; the baseline) | 20% | 50%; 55–60% for a cultivator of exceptional affinity for both elements fused (a Fire + Lightning dual-affinity cultivator, for example) |
 | Stage 3 (Partial) | 20% (standard baseline) | 50% (standard baseline; Stage 3 does not raise it) |
 | Stage 4 (Stable Fusion) | 25–30% | 50–55% |
 | Stage 5 (Deep Fusion) | 30–35% | 60–65% |
@@ -818,7 +818,7 @@ When a fusion expression — a technique that could not exist without fusion —
 **The First Appearance Standard:** When a fusion expression appears for the first time in the novel, the narration provides sufficient context for the reader to understand both what it is and that it is fusion (not merely a strong technique). This typically includes:
 - A brief sensory signature that is qualitatively distinct from either component
 - A character's recognition (either the cultivator's internal awareness or an observer's recognition) that this is fusion in expression
-- The Named Move in bold per Part 2 and Part 6 standards
+- The Named Move in bold-italic per Part 2 and Part 6 standards
 
 ### 12.4 — Fusion Failure Narration
 
@@ -932,7 +932,7 @@ The same phenomenon — fusion — is governed at two different levels:
 | Dependency | Direction | Nature |
 |-----------|-----------|--------|
 | Gate audit | The gate audit validates Part 7 | All fusion power claims in narrative output are audited against this Part under `guardrails/audit/guardrail-audit-gate-law.md`; the Grand Convergence (Area 3.7) and all Transcendent Fusion expressions are audited together with every other applicable Part. Fusion Stage is Living Information (L) tracked in Hero Ledger Section 2 (Classification) — Stage transitions and Grand Convergence events trigger mandatory Post-Write Ledger Update (`guardrails/ledger/guardrail-ledger-update-law.md`). Fusion Stage at time of any relevant Area is read from Ledger Section 2 during the Pre-Write Ledger Check (same guardrail). Stage transition events are identity-level IE events — [IDEOLOGY AUDIT] (C-17) is triggered when a fusion transition alters a character's identity-layer beliefs. |
-| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md` governs all Area content produced under this Part — primary FCIA dimensions: FC-1, FC-3, FC-10; primary ALCA dimension: AL-6, secondary: AL-2. [RUN CANON AUDIT] (C-10) manually invokes the FCIA. |
+| Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md` governs all Area content produced under this Part — primary FCIA dimensions: FC-1, FC-3, FC-10; primary ALCA dimension: AL-6, secondary: AL-2. [RUN CANON AUDIT] (C-10) runs the full canon audit: the CCIA, the FCIA, the ALCA and the harness lanes. |
 | Canon-Part 2 | Part 7 informs Part 2 | Fusion narration standards (Area 12) are an extension of Part 2's deep-POV immersion mandate and combat prose requirements; the Two-Voice Technique (Area 12.1) and the Novelty Mandate (Area 12.3) must simultaneously satisfy Part 2's prose standards |
 | Canon-Part 3 | Bidirectional | Part 3 governs Part 7: the cultivation ladder (Part 3, Area 1) establishes the minimum realm thresholds for each fusion domain (Part 7, Area 1.3); the realm ceiling (Part 3, Area 6.3) is the absolute output cap for all fusion expressions as a physical cultivation law; the 3-Level Rule (Part 3, Area 7.2) applies to all fusion cultivators and is not overridden by fusion (Part 7, Area 7.4); the meridian system (Part 3, Area 13) and Core/Dantian architecture (Part 3, Area 12) are the physical substrate within which all path fusion occurs; damage and recovery rules (Part 3, Area 8) govern the physical injury events produced by Fusion Collapse; the Categorical Impossibility Law (Part 3, Area 17.3) applies to fusion cultivators — fusion does not exempt them from cross-Major-Realm absolute limits. Part 7 informs Part 3: Qi + Body path fusion (Area 3.4) affects the formation and properties of the Core at Core Realm; Qi + Soul path fusion (Area 3.5) produces the Soul Anchor effect that modifies aura suppression effectiveness (Part 3, Area 17.4); Soul-Qi Unity fusion (Rule 3.5.1) tightens Part 3's soul rung proximity rule to one step |
 | Canon-Part 4 | Bidirectional | Part 4 governs Part 7: the 50 affinity types (Part 4, Area 1.3) define all canonical affinity pairing categories (Part 7, Area 2.3); affinity levels and development stages (Part 4, Area 1) establish the minimum affinity cultivation thresholds for fusion eligibility — Part 4, Area 1.6's reference that fusion techniques require Level 4 (Resonance) in both affinities is the Part 4 baseline that Part 7's threshold table (Area 1.3) builds on; the soul cultivation ladder (Part 4, Area 2) governs the soul-rung requirements for Soul Bond (Part 12) and Soul Architecture Integration (Part 7, Area 4); the Cultivation Heart state (Part 4, Area 3) affects fusion stability management under pressure — a Sovereign Heart reduces fusion entropy buildup rate in combat conditions. Part 7 informs Part 4: the Fusion Heart (Part 7, Area 10.2) is a specific expression of Part 4's Heart system in fusion-specialist cultivators; affinity fusion at Stage 5 may trigger the Fusion Origin Convergence (Part 7, Area 2.7) which interacts with Part 3's Origin Root (Meridian Root, Area 5) |
