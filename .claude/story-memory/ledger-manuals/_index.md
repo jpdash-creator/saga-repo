@@ -127,7 +127,7 @@ The rename pass that ruling 13 provided for was carried out on 2026-10-08, and m
 
 - `_rename-map/` holds 401 files: `<GRD>-<WPN>.csv`, one for each grade and weapon type (for example `_rename-map/BAS-SHS.csv`), and `PER-<CHR>.csv` for the personal manuals (`PER-VRS`, `PER-AER`, `PER-BSN`, `PER-HRC`, `PER-HRC-HAL`, `PER-HRC-SAB`). Header `move_id,old_name,new_name,form,naming_level,tier`, one row for each move a pass renamed. One row keeps its name and reads `FROZEN` in the `form` column: `PER-VRS-01-01` in `_rename-map/PER-VRS.csv`, whose old and new name are both `Lustrous Foible`.
 - `cultivation/_rename-map/` holds 310 files, `<GRD>-<AFF>.csv` (for example `cultivation/_rename-map/SIG-STR.csv`). 276 of them carry the header above, and 34 carry `move_id,old_name,new_name,function`.
-- `names.json` holds the retired stock names.
+- `names.json` holds the retired stock names and the old titles and names of the renames of 2026-12-13. It does not hold every name the passes retired: about 1,976 old names of the rename records (about 924 on the weapon axis and about 1,052 on the cultivation axis) stand in `_rename-map/` and `cultivation/_rename-map/` only, so `find-name` does not report those as retired. The author left the list as it is (open item; author, 2026-12-13).
 
 These records say what was replaced. The rule for replacing a name stays Part 42 Rule 42.12.2.3(g).
 
