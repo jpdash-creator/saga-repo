@@ -72,8 +72,8 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Location | Faction Control |
 |---|---|---|---|---|---|---|---|
-| Alder Bridge | Bridge with a toll collector | Not yet established | alder-bridge.md | Operational | 2026-12-11 | Greenhollow Cross (`ledger-worlds-location/greenhollow-cross.md`, §5.8) | Not established (the toll collector is Pasco Cobb; whom he answers to, the toll and who receives it are open) |
-| Gullrock | Relay post of the *Hourline* (a waypoint on the wire, once the wire reaches it) | Not yet established | gullrock.md | Under construction (the *Hourline* is still being built at story start and has not reached the hut) | 2026-12-12 | The Gale side of the Lyraen crossing, "on the last rise above the river", at the roadside before the bridge (`ledger-worlds-location/lyraen-river.md`, §5.2) | Not established (the keeper keeps the post; no kingdom, crown or office is established as its owner; Collective Behavior Code: None, by the author's ruling of 2026-10-31) |
+| Alder Bridge | Bridge with a toll collector | Not yet established | alder-bridge.md | Operational | 2026-12-13 | Greenhollow Cross (`ledger-worlds-location/greenhollow-cross.md`, §5.8) | Not established (the toll collector is Pasco Cobb; whom he answers to, the toll and who receives it are open) |
+| Gullrock | Relay post of the *Hourline* (a waypoint on the wire, once the wire reaches it) | Not yet established | gullrock.md | Under construction (the *Hourline* is still being built at story start and has not reached the hut) | 2026-12-13 | The Gale side of the Lyraen crossing, "on the last rise above the river", at the roadside before the bridge (`ledger-worlds-location/lyraen-river.md`, §5.2) | Not established (the keeper keeps the post; no kingdom, crown or office is established as its owner; Collective Behavior Code: None, by the author's ruling of 2026-10-31) |
 
 *Two entries so far. Further files are created as named infrastructure is introduced in prose.*
 

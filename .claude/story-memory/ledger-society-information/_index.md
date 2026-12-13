@@ -39,7 +39,7 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Kind (B) |
 |---|---|---|---|---|---|---|
-| World and Star System Names | OPEN-AUTHOR | Not yet established | world-and-star-system-names.md | Active: a secret in force. The world is Saha and its star system the Sol Star System; no hero, character or reader knows either name, and neither is stated in narration or dialogue until the author rules the reveal (author, 2026-12-12). | 2026-12-12 | Intelligence Asset |
+| World and Star System Names | OPEN-AUTHOR | Not yet established | world-and-star-system-names.md | Active: a secret in force. The world is Saha and its star system the Sol Star System; no hero, character or reader knows either name, and neither is stated in narration or dialogue until the author rules the reveal (author, 2026-12-12). | 2026-12-13 | Intelligence Asset |
 
 ---
 

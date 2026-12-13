@@ -48,7 +48,7 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Parties | Established |
 |---|---|---|---|---|---|---|---|
-| The Northern Accord | AFF-3 Strategic Partnership | Not yet established | northern-accord.md | Active | 2026-12-11 | Azure Sky Kingdom + Gale Kingdom + the Three Moon Sects (Fallen, Full, Dark) as a bloc of observers (contested, P30-L8) | Pre-story |
+| The Northern Accord | AFF-3 Strategic Partnership | Not yet established | northern-accord.md | Active | 2026-12-13 | Azure Sky Kingdom + Gale Kingdom + the Three Moon Sects (Fallen, Full, Dark) as a bloc of observers (contested, P30-L8) | Pre-story |
 | The Lyraen River Compact | AFF-5 Cooperation Compact (multi-party, not preferential) | Not yet established | lyraen-river-compact.md | Active | 2026-09-29 | Azure Sky + Gale + Southern March kingdoms (Saltmere + Ironshore identified as candidate signatories via kingdom-lore cross-reference; full party list partially established) | Pre-story |
 | Southern March Framework | AFF-6 Non-Aggression Pact (estimated) | Not yet established | — | Active | — | Azure Sky + Border Kingdoms of Southern March + southern neighbors | Pre-story |
 | Second Bilateral Infrastructure Accord | Not yet established | Not yet established | — | Historical (pre-story); present force not established | — | Azure Sky + Gale | Pre-story |
@@ -71,7 +71,7 @@
 
 | File (L) | Activity Name (B) | Kind (B) | Contributing Nations (B) | Contributing Forces (B) | Command Arrangement (B) | Status (L) | Governing Agreement (B) | First Area Appearance (B) | Last Updated (L) |
 |---|---|---|---|---|---|---|---|---|---|
-| `ledger-people-society-faction/northern-accord-expeditionary-wing.md` (faction ledger; no second file) | The Northern Accord Expeditionary Wing, patrolling the Windward Range passes | Combined Station | Azure Sky Kingdom + Gale Kingdom | One standing company, both kingdoms counted together: 144 at establishment; **112 now** | Paired command (two posts, held for the duty by Corin Vale and Gunnar Stavik by the author's ruling of 2026-10-22, otherwise empty; as first entered, both not yet established) | Active | The Northern Accord, Provision 1 and the Windward Protocol | Not yet established | 2026-12-11 |
+| `ledger-people-society-faction/northern-accord-expeditionary-wing.md` (faction ledger; no second file) | The Northern Accord Expeditionary Wing, patrolling the Windward Range passes | Combined Station | Azure Sky Kingdom + Gale Kingdom | One standing company, both kingdoms counted together: 144 at establishment; **112 now** | Paired command (two posts, held for the duty by Corin Vale and Gunnar Stavik by the author's ruling of 2026-10-22, otherwise empty; as first entered, both not yet established) | Active | The Northern Accord, Provision 1 and the Windward Protocol | Not yet established | 2026-12-13 |
 
 *A combined-force file is created only for a combined operation, exercise or station. An activity whose record already lives in a faction ledger is listed here by cross-reference and is not copied.*
 

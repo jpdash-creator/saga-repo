@@ -5,7 +5,7 @@
 **Entry Type:** Kind
 **Status:** Kind registered on the author's rulings of 2026-10-19. The location mirror is made, no Named Move (none) and no Individual exists. Lines marked `[DRAFT-SOURCED]` below are the Chapter Spec's plan values that the author accepted with the Kind's name.
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0
 **Source:** the author's rulings of 2026-10-19 (the six Kinds, their names, Tier C, Warrior level, return at Section scale, Skyvein Forest, non-sentient) `[ASKED]`; class, band, count, body and six-trait lines from section 5.0b of Chapter Spec 1.1.1.006, CONFIRMED v1.0 (a plan, not canon) `[DRAFT-SOURCED]`; other lines `[DERIVED]` with the evidence named, or OPEN-AREA.
 
@@ -152,7 +152,7 @@ Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = section 5.0b of Chapter Spe
 
 ## Section 13 — Current Condition (L)
 
-**Kind level:** Active. No wound or mark is recorded for the Kind. Psychological and soul lines: N/A — non-sentient.
+**Kind level:** Active. No wound or mark is recorded for the Kind. Psychological, soul and Debts and limits lines: N/A — non-sentient.
 **Last changed:** none recorded at story start
 
 ---
