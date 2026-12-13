@@ -5,9 +5,7 @@
 **First Area Appearance:** Not yet established — to be defined in prose
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Also On-Page (continued):** Not yet established — to be defined in prose
-**Also On-Page (continued):** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -19,10 +17,12 @@
 **Age at Story Start:** 8 years old
 **Age at Phase 1 End-State (Part 30, Section 1.3.1a — Locked Canon):** see Section 9 (PHASE 1 END-STATE AGE block)
 **Birthday:** Arvelle, Day 6 (Phase Day 98 in Year 1247, the day she turns nine; born in Year 1238, so she is eight until then and Age at Story Start above stands) `[ASKED]` *(the author's word: "Varya birthday is in month of Arvelle day 6 [...] Record in Section and their ledgers"; one added line, no other value in this file is changed; the date is owned by `ledger-worlds-calendar/_index.md` (Birth Years table) and Part 41 Area 8)*
+**Lifespan Stage (the realm's lifespan bracket, Part 3):** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Gender:** Female
 **Species:** Human
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description (key identifiers):** Hands and scale only: small hands, with a callus at the root of the thumb and, at her work, a smear of oil along a forefinger; small enough that the long cloak she drags from its peg is much too long for her. Her face, hair, build, height and how old she looks are not established (OPEN-AREA).
+**Presence (the cultivation or technology signature others sense):** OPEN-AREA
 **Voice Register (per Part 29):** An eight-year-old at the absolute floor of the cultivation ladder, in a court that runs on paired formality, who worked out early and by herself that adults do not lie outright but stop early, and who has been going at the stopping point ever since. The eight identity-content determinants of §4.2 land on her as follows: **cultivation realm and technology tier** are Mortal Tier 1 Unawakened and no tier at all, so nothing in her speech is borrowed from power, and the confidence in it comes from a perceptual faculty instead (`B39-L02-DEFORM-07`, reads everything as flow, blockage, root and balance) rather than from standing; **cultural origin** gives her Azure Sky's dual-track paired formality, cultivation and technology held at equal weight in every room, and it also supplies the exact court form she reaches for when she is ashamed, learned before she understood it (`B39-L03-MASK-04`, origin class `L34-CLASS-08`); **ideology** is registered at §4 as embryonic and explicitly undefined, and what stands in its place is one private childhood conclusion about how adults deceive, which decides every question she asks (`B39-L06-INFO-01`, origin class `L34-CLASS-09`); **psychology** gives her one concealment that costs continuous effort (`B39-L09-CONCEAL-09`, `B39-L36-COST-09`), which is the single place her sentences are shaped around an absence; **social position** is a princess with no command authority who does not hold a room and does not try (`B39-L15-ROOM-08`), so rank enters her speech only as a suppression (`B39-L19-RANKMOD-07`); **relationship context** gives her one person in front of whom a humor register opens that is closed to everyone else (`B39-L11-WITH-04`) and one in front of whom the suppression simply fails (§11.4a, Valia); **emotional state** modulates sentence length rather than heat, and is the trigger for the one marked register she has; **information state** is a child hunting the exact point at which a speaker stopped, while holding one thing back herself. The register that results is **the question aimed at the word that was escaping** — fast, unqualified, entirely unpolished, and eight years old in the same breath in which it is formidable. (author-set)
 
 > ### THIS FIELD SITS ON TOP OF AN EXISTING CANONICAL PROFILE. READ §14.5 FIRST.
@@ -128,12 +128,11 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 
 **(iv) THE SECOND GOVERNED VOICE-CHANGE EVENT, WHICH IS SEPARATE FROM AGE AND IS NOT WRITTEN HERE.** Her **First Awakening is a registered pending event**: `B39-L01-BREATH-01` carries `[OPENS: First Awakening]`, §11.6 carries two drift rows at that trigger, and Part 30 §1.3.2a fixes it at the **Section 1 to Section 2 boundary, approximately age 9, Locked Canon.** **§14.3's Modifier Category 1 makes CSM-0 expressly the Unawakened value**, so the Awakening moves her off it — to CSM-1 in the first confirmed year and to CSM-2 thereafter, per that table. **Its consequences for her register are deliberately NOT written in this field**, because it is a **second and separate governed voice-change event** requiring its own author ruling. Two facts are recorded so that nothing is assumed in the meantime: the **CSM Domain-First Rule** uplifts **cultivation-topic speech only**, which is a different subject matter from governance law, so the CSM and the KDM/PM will apply to **different domains of her speech and must not be merged**; and the CSM-2 social and emotional partial uplift is registered there as observable **in cultivation-context scenes only**, never in personal or domestic ones. Everything beyond those two citations is `[AUTHOR-PENDING]`.
 
-**(v) BAND-SYSTEM BOUNDARY, BECAUSE TWO DIFFERENT BAND REGISTRIES BEAR ON HER AND THEY DO NOT MOVE TOGETHER.** The **MHDAI Base Register band** is fixed by **biological age alone** (§14.1, Step 1). The **Part 16 young-character band** registered at `B39-L30-BAND-01` (YC-1) moves on a different rule: `B39-L30-CROSS-07` registers her band crossing as **driven by a cultivation event rather than by age.** **These are two separate registries governing two separate things, and neither statement contradicts the other.** The practical rule: **a drafting agent may never hold her Base Register band back because the Part 16 crossing has not happened, nor advance it early because it has.** Her MHDAI band moves on her birthday; her Part 39 age-band moves on her Awakening. `[DERIVED]`
+**(v) BAND-SYSTEM BOUNDARY, BECAUSE TWO DIFFERENT BAND REGISTRIES BEAR ON HER AND THEY DO NOT MOVE TOGETHER.** The **MHDAI Base Register band** is fixed by **biological age alone** (§14.1, Step 1). The **Part 16 young-character band** registered at `B39-L30-BAND-01` (YC-1) moves on a different rule: Part 16 Rule 16.16.1.1 fixes the YC-1 to YC-2 crossing at age 12, and Rule 16.16.1.2 says cultivation power does not override developmental governance. `B39-L30-CROSS-07` registers the conduct of her band transition as **driven by a cultivation event rather than by age** (Part 3 interface); it is conduct and moves neither band. **These are two separate registries governing two separate things, and neither statement contradicts the other.** The practical rule: **a drafting agent may never hold her Base Register band back because the Part 16 crossing has not happened, nor advance it early because it has.** Her MHDAI band moves on her birthday; her Part 16 band crosses at age 12 (author-permitted correction, 2026-12-12). `[DERIVED]`
 
 **(vi) `[AUTHOR-PENDING]` — recorded openly rather than filled in.** (1) **The per-band Scene Speech Profiles and ER codes beyond story-start**: §14.5 is expressly *at story-start* and supplies five rows for BR-LC only; **no BR-PA, BR-AD or BR-AU profile exists for her and none is invented here.** (2) **The terminal band of the Child-Anchor Requirement.** (3) **The expression of element 4's default at each later band**, beyond the §14.2 band text itself. (4) **The register consequences of the First Awakening**, per (iv). (5) **Which of her four registered child-anchors is retained permanently into adulthood** — `B39-L30-RETAIN-01` already reserves this for author ruling at the crossing, and **whether the retained anchor has a speech face is likewise unruled.**
 
 > ### THE CONTRACTION PROHIBITION, STATED HERE BECAUSE THIS IS THE FILE WHERE A DRAFTING AGENT WILL BREAK IT.
-> *[Canon Amendment 2026-10-08: SUPERSEDED FOR DIALOGUE. Contractions are now lawful in Varya's dialogue (Part 29 Rule 29.2.1.1c as amended) and stay barred in narration; the em-dash prohibition below is unchanged. Read this block as the narration rule and as the record of the earlier ruling. Her registered traits (short sentences, plain words, a conclusion that arrives before its setup, a question that will not let go) are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7); the Friction Floor still never counts a contraction as a beat.]*
 > **Rule 29.2.1.1c is categorical: no contractions, in dialogue or in prose, for any speaker, at any age.** **Rule 29.4.4.4(a) closes the only door anyone would try**: the Friction Floor is **NEVER** satisfied by contractions, the prohibition is untouched by the vitality standards of Part 28, and it admits **no vitality exception.**
 > **A child's speech is exactly where the reach happens.** *Do not* will present itself as one word; so will *it is*, *I am not*, *cannot* and *did not*. **Every one of those is a canon violation regardless of how young the speaker is or how stiff the full form looks on a first reading**, and no amount of authenticity argument reopens it.
 > **The rules already supply the entire alternative, and this register is built out of it: syntax, rhythm, diction, interruption, and error.** Her youth is written with **short sentences, plain words, a conclusion that arrives before its setup, a question that will not let go, a wrong guess, a pun she knows is bad, and a Child-Anchor Event.** It is never written with an apostrophe.
@@ -152,7 +151,7 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 
 - **Rule 29.4.4.2 — cross-character distinctness.** Prosodic overlap between characters is permitted and **no distinctness check is run at derivation time**. Restated, **no cross-character comparison appears anywhere in this register, and none may be added to it.** Varys and Valia are named only where the CAT-1 address material requires it; **no conduct is registered for either of them here, no comparison is drawn, and no complementarity with any other register is claimed or implied.**
 
-> **NARRATIVE NOTE — THE MAIN PROTAGONIST:** Varya is designated THE MAIN primary protagonist of the entire Starward Saga series. Her journey is the central spine of the saga. All major events, world revelations, and saga-scale consequences ultimately orbit her arc. She begins the story at 8 years old, Mortal Tier 1 — Unawakened (the lowest possible power state for a cultivator-in-becoming) — making her arc one of the most extreme ascension journeys in the saga's scope. Her 70% CA and 75% TA mark her as a dual-track prodigy in embryo. Per Part 30 §1.3.2 / §1.3.2a, she crosses the **First Awakening** at the Section 1 → Section 2 boundary (approximately age 9, Locked Canon), traverses the full Mortal Tier 1 arc across Sections 2-5, undergoes the **Second Awakening** (Mortal Tier 2 entry under World Tree influence) in Section 6, and advances into Senior Level 6 High by Phase 1 close.
+> **NARRATIVE NOTE — CO-EQUAL PROTAGONIST:** Varya is one of the eight Co-Equal protagonists of the first Starward Saga series (Part 17 Rule 17.1.6.6) (author-permitted correction, 2026-12-12). She begins the story at 8 years old, Mortal Tier 1 — Unawakened (the lowest possible power state for a cultivator-in-becoming) — making her arc one of the most extreme ascension journeys in the saga's scope. Her 70% CA and 75% TA mark her as a dual-track prodigy in embryo. Per Part 30 §1.3.2 / §1.3.2a, she crosses the **First Awakening** at the Section 1 → Section 2 boundary (approximately age 9, Locked Canon), traverses the full Mortal Tier 1 arc across Sections 2-5, undergoes the **Second Awakening** (Mortal Tier 2 entry under World Tree influence) in Section 6, and advances into Senior Level 6 High by Phase 1 close.
 
 ---
 
@@ -164,12 +163,13 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 > *At 8 years old, Varya has not yet undergone the First Awakening; this is canonical and age-appropriate per Part 30 §1.3.2a (First Awakening occurs at the Section 1 → Section 2 boundary, approximately age 9, Locked Canon)*
 > **Phase 1 End-State Target (Part 30, Section 1.3.1 — Locked Canon):** see Section 9 (PHASE 1 END-STATE POWER LEVEL block)
 
+**Realm History (each previous realm and when it was advanced):** OPEN-AREA (author-permitted correction, 2026-12-12)
 **CC-Class (Part 16):** Mortal Tier 1 — Unawakened; no CC-Class cultivation stratum applicable yet; will be assigned CC-Class upon First Awakening
 **Cultivation Specialization Types (Part 16 Area 2):** Not yet established — not applicable at Unawakened stage
 **Technology Tier (Part 8):** Not yet applicable — Varya is 8 years old and unawakened; technology tier classification pending first formal technology education or certification event
 **Integration Type (Part 31, if applicable):** Not yet applicable — no cultivation or technology tier achieved yet
 **Soul Rung (Part 4):** Not yet established — to be defined in prose upon First Awakening
-**Meridian Root (Part 4):** Void Root (latent; to manifest on First Awakening) — upper tier of the Refined Spectrum; supports Level 8 Sovereignty affinity at foundation comfort; carries latent capacity for future affinity development and tier progression as Varya matures across later Phases (Meridian Root improvable through saga-scale cultivation per Part 4); aligns with her status as THE MAIN protagonist and her destined saga-scale arc without foreclosing later growth
+**Meridian Root (Part 4):** Void Root (latent; to manifest on First Awakening) — upper tier of the Refined Spectrum; supports Level 8 Sovereignty affinity at foundation comfort; carries latent capacity for future affinity development and tier progression as Varya matures across later Phases (Meridian Root improvable through saga-scale cultivation per Part 4); aligns with her status as one of the eight Co-Equal protagonists and her destined saga-scale arc without foreclosing later growth (author-permitted correction, 2026-12-12)
 **Affinity Type(s) (Part 4):** Sovereignty (ceiling Level 8, open to change later; the current level follows the Part 4 Area 1.4 realm milestones) — to be revealed and activated in prose through her First Awakening and subsequent cultivation arc; Varya possesses one Sovereignty affinity at Phase 1 start (latent until First Awakening):
   1. **Sovereignty — Creation** (the cultivator commands and governs the force of Creation at the highest authority tier; generative, foundational, reality-shaping force as instrument of sovereign power; ceiling Level 8)
   > *Creation is Varya's Phase 1 affinity; other affinities (including Tao) reserved for later Phases per formal Canon amendment — organic emergence through Phase-scale arc design. Her First Awakening at the Section 1 → Section 2 boundary reveals the Sovereignty — Creation affinity; her Second Awakening in Section 6 (Mortal Tier 2 entry under World Tree influence) deepens and tempers that affinity into its Senior-realm expression.*
@@ -178,6 +178,7 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Soul Talent (Part 4):** Profound (Soul Talent Grade 4 of 5) — Varya possesses Profound-grade soul talent at story start; exceptional natural aptitude; this is the talent classification known at canon establishment and governs her extraordinary growth rate through Phase 1; her latent Void Root Meridian Root and Sovereignty — Creation affinity together with Profound talent define her as an exceptional prodigy destined for saga-scale cultivation growth across later Phases
 **Combat Level Advantage (Part 3/5):** +3 minor steps above current cultivation level — when Varya begins combat training and reaches a cultivation realm where Part 3 variance applies, she will be able to effectively engage cultivators at 3 minor steps above her own level; one minor step is one move along Low, Mid, High, Peak, then the next Level's Low (one row of the Part 3 Area 1.6 Relative Power Table); talent-based governance fact; this will first manifest in practical terms after her First Awakening and training arc (not applicable at Unawakened stage)
 **Primary Weapon Classification (Part 33):** Swords (primary, mostly) — Varya's primary weapon type, mirroring her parents Varys and Valia in weapon class; specific sword style expected to be distinct from her parents given her Sovereignty — Creation affinity signature; other weapon forms may emerge in later arcs as her affinity portfolio expands in later Phases
+**WU Class (Part 33, if applicable):** OPEN-AREA
 **Technology Interest Level:** Extremely keen — Varya has the highest technology interest among the child protagonists, matching Valia's extreme level; her 75% TA (highest child TA) reflects an innate fascination with technology systems, engineering, research, and science; technology is a co-equal passion alongside cultivation in her identity, not merely a tool
 **Military Rank (Part 16 Area 4/5, if applicable):** None — 8 years old; princess but not a military figure at story start
 **Sect Position (Part 16 Area 6, if applicable):** None — not a sect member at story start
@@ -212,6 +213,12 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Effective Combat Range (Part 14 Area 4.3):** Mortal Tier 1 Unawakened — no meaningful combat range; no energy output
 **Soul Sense Range (Part 14 Area 4.1, if applicable):** Not yet applicable — Unawakened
 **Known Techniques Outside Named Move System:** None — not yet applicable
+**Combat Power Estimate (the Heavenly Scale Grade equivalent or the technology force category):** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Primary Combat Style:** OPEN-AREA
+**Fusion Moves (Part 6, Part 7, if any):** OPEN-AREA
+**Notable Techniques (Named Moves of particular narrative significance):** OPEN-AREA
+**Combat Weaknesses:** OPEN-AREA
+**Peak Performance Conditions:** OPEN-AREA
 
 *[L — Updated at every significant power change, relic acquisition/loss, Named Move advancement, or resource change]*
 
@@ -247,6 +254,12 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Coping Mechanisms (adaptive/maladaptive):** Not yet established — to be defined in prose
 **Psychological Archetype (Part 18 — villains only):** N/A — Hero classification
 **Psychological History Summary:** Not yet established — 8 years old at story start; her psychological foundation is being laid by her upbringing in the Azure Sky royal family
+**Psychological Baseline Health (the reference state at story entry):** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Resolved Wounds (each with the pathway used):** OPEN-AREA
+**Heart Status (the Heart level and any damage or suppression):** OPEN-AREA
+**PIS Event History (every PIS-3+ event in order):** OPEN-AREA
+**Current Psychological State (Healthy, Managing, Stressed, Crisis or Collapsed):** OPEN-AREA
+**Psychological Combat Modifier (the current percentage):** OPEN-AREA
 
 *[L — Updated at every PIS-3+ change, new wound, healing event, or Heart state change]*
 
@@ -259,6 +272,9 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Accumulated Consequence Weight:** Baseline — no Area written yet
 **Resolved Consequence Events:** None
 **Pending Consequence Cascades:** None established
+**Consequence History (every significant consequence triggered, met ones included):** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Outstanding Debts (actions whose consequences have not yet landed):** OPEN-AREA
+**Relational Consequence Map (the characters and factions the hero's consequence-generating actions affect):** OPEN-AREA
 
 *[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
 
@@ -269,37 +285,44 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Faction Affiliation (Part 22):**
 - Azure Sky Kingdom (Ruling State) — Princess / Heir (cross-ref: azure-sky-kingdom-state.md)
 
+**Faction Rank or Position (Part 16 Area 4):** OPEN-AREA (author-permitted correction, 2026-12-12)
+
 **Affiliation Bonds (Part 23):**
 - Parental bond to Varys — father (cross-ref: varys.md)
 - Parental bond to Valia — mother (cross-ref: valia.md)
 - Best friend bond to Aegon — described as best friends (cross-ref: aegon.md)
 
 **Mentor(s):** Not yet formally established — Varys and Valia are her primary formative influences; formal mentors to be defined in prose
-**Tutors / Instructors (Tier B/C side-characters, cross-ref: ledger-character-side/_index.md):** her teachers include Hesta Cardew (older teacher of the unawakened) and Ben Morris (younger teacher of the breath), both Tier D rows; formal mentors are not yet established. *Author ruling, 2026-10-20 (the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 007), Settled): the form of address is "Teacher". At Sapphire Ascent Academy she says "Teacher" to an instructor, as the pupils do (an instructor and not an elder; `nine-halls.md` §6.1b). This sets a form of address only: the forms for the Head Elder and the other elders stay open (`nine-halls.md` §6.5 item 14).*
+**Tutors / Instructors (Tier D side-characters, cross-ref: ledger-character-side/_index.md):** her teachers include Hesta Cardew (older teacher of the unawakened) and Ben Morris (younger teacher of the breath), both Tier D rows in `ledger-character-side/_tier-d.md`; formal mentors are not yet established. *Author ruling, 2026-10-20 (the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 007), Settled): the form of address is "Teacher". At Sapphire Ascent Academy she says "Teacher" to an instructor, as the pupils do (an instructor and not an elder; `nine-halls.md` §6.1b). This sets a form of address only: the forms for the Head Elder and the other elders stay open (`nine-halls.md` §6.5 item 14).*
 **Rivals:** Not yet established — to be defined in prose
 **Allies:**
-- Varys — father (cross-ref: varys.md)
-- Valia — mother (cross-ref: valia.md)
-- Aegon — best friend; son of Aeries and Aalia (cross-ref: aegon.md)
+- Varys — father (cross-ref: varys.md); Trust Capital: OPEN-AREA (author-permitted correction, 2026-12-12)
+- Valia — mother (cross-ref: valia.md); Trust Capital: OPEN-AREA
+- Aegon — best friend; son of Aeries and Aalia (cross-ref: aegon.md); Trust Capital: OPEN-AREA
+
+**Allies in two groups (Tier 1, the closest; Tier 2, those who fight alongside):** OPEN-AREA
 
 **Romantic Bonds:** None — 8 years old at story start
 **Antagonists:** Not yet established — to be defined in prose
+**Enemies:** OPEN-AREA
+**Significant Others:** OPEN-AREA
+**Relationship History:** OPEN-AREA
 **Notable NPCs in Relational Web:** Not yet established — to be defined in prose
-**Schoolmates:** at Sapphire Ascent Academy she is in the unawakened intake with Aegon; her classmates include Petroc Curnow, Brea Lawry, Ned Bolitho, Tamar Hendra, Mabyn Tippett and Silas Uren (Tier D rows in `ledger-character-side/_index.md`).
+**Schoolmates:** at Sapphire Ascent Academy she is in the unawakened intake with Aegon; her classmates include Petroc Curnow, Brea Lawry, Ned Bolitho, Tamar Hendra, Mabyn Tippett and Silas Uren (Tier D rows in `ledger-character-side/_tier-d.md`).
 **Address (author rulings, 2026-10-17 and 2026-10-20).** In the ward of Aster House the healers give her the title "Princess Varya" and she calls them "Healer Norcott" and "Healer Thaxter"; she says "Mother" to Valia to her face, "Father" of Varys, and "Aunt Aalia" of Aalia. On the floor and in the Academy everyone is addressed by name with no title (2026-10-17), and the pupils' form for an instructor is "Teacher" (2026-10-20); the "Healer" and name forms belong to the ward. The address items of this Section stay open as routed items (including the form for the Head Elder and the other elders).
 
 ---
 
-### Parental and Cross-Family Address Standards (Part 29 Area 13 — Locked Canon)
+### Parental and Cross-Family Address Standards (Part 29 Area 16 — Locked Canon)
 
-> **Governing Law:** Part 29 Area 13 (Relational Address and Respect Law). Entries below are Locked Canon per Part 28 Establishment Threshold: these address forms are immutable once established in prose and govern all future Areas featuring Varya.
+> **Governing Law:** Part 29 Area 16 (Relational Address and Respect Law). Entries below are Locked Canon per Part 28 Establishment Threshold: these address forms are immutable once established in prose and govern all future Areas featuring Varya.
 
 **Varya → Own Parents (Private / Intimate / Interior Thought):**
 - Varys (father): **Father** — direct address and reference; "my father" in third-person narration; never Varys's personal name in any register
 - Valia (mother): **Mother** — direct address and reference; "my mother" in third-person narration; never Valia's personal name in any register
 
 **Varya → Own Parents (Public / Formal Court Setting):**
-- Kingdom-specific formal title — **Negotiable Canon; to be established in prose when first public-court scene requires it.** The RULE (that Azure Sky Kingdom has kingdom-specific formal parent-titles distinct from the private register) is Locked Canon; the specific title words are Negotiable Canon.
+- **"Your Majesty"**, the plain sovereign form, for either parent; the slot is filled by author ruling 1 (see the Part 29 Area 16 block below). The RULE (that Azure Sky Kingdom has kingdom-specific formal parent-titles distinct from the private register) is Locked Canon; the specific title words are Negotiable Canon.
 
 **Varya → Cross-Family Adults (Fictive Kinship) — Private Setting:**
 - Aeries (King of Gale Kingdom; father of Varya's best friend Aegon): **Uncle Aeries**
@@ -311,13 +334,13 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 
 **Rule P29-13.3.1 Application (Varya):** Varya NEVER uses the personal names Varys, Valia, Aeries, or Aalia in dialogue or interior thought when referring to them in their relational roles. Personal-name use would mark a severe psychological rupture or ideological estrangement event of CSS-7+ magnitude, written only as a deliberate, flagged narrative moment (Part 29 P29-13.3).
 
-*[B — Address standards are Base Information; governed by Part 29 Area 13]*
+*[B — Address standards are Base Information; governed by Part 29 Area 16]*
 
 ---
 
 ### Relational Address Standards (Part 29 Area 16) — registered
 
-> **Governing law, and where it lives.** **Part 29 Area 16 — Relational Address and Respect Law** (subsections cited inline as **§13.x**; the same subsection numbering the Locked block above cites as *"Area 13"*), instantiated for this kingdom by the **Relational Address System (Part 29 Area 16)** block at `ledger-people-society-faction/azure-sky-kingdom-state.md`, cited below as **A16.x**. **Rule P29-13.1 governs everything under this heading: address is relational FACT and not style choice**, audited in every Area by **FCIA dimensions FC-4 and FC-8** (§13.14).
+> **Governing law, and where it lives.** **Part 29 Area 16 — Relational Address and Respect Law** (subsections cited inline as **§13.x**, the internal numbering of Area 16), instantiated for this kingdom by the **Relational Address System (Part 29 Area 16)** block at `ledger-people-society-faction/azure-sky-kingdom-state.md`, cited below as **A16.x**. **Rule P29-13.1 governs everything under this heading: address is relational FACT and not style choice**, audited in every Area by **FCIA dimensions FC-4 and FC-8** (§13.14).
 >
 > **⚠️ THE LOCKED BLOCK ABOVE IS NOT RE-AUTHORED, AND THIS BLOCK IS BUILT AROUND IT.** Her existing **Parental and Cross-Family Address Standards** entries stand **exactly as Locked**. **ONE SLOT THEY CARRY AS UNFILLED IS FILLED BY AUTHOR RULING:** the public-court parent title they carry as *"Negotiable Canon; to be established in prose"* is **fixed by ruling 1 as "Your Majesty."**
 >
@@ -468,8 +491,9 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Named Vehicles (Part 32):** None yet established — not applicable at story start
 **CPM Holdings (Part 11):** None personal — indirectly accessible through royal household
 **Debts and Obligations (money):** OPEN-AREA
-**Territory / Controlled Locations:** None personal — Azure Sky Kingdom territory is her family's domain. She has a small workroom of her own on the household side of the palace, the Peg Room (cross-ref: ledger-worlds-location/peg-room.md), which the first Area shows as plainly hers. Who arranged it for her and whether she may be there are not established (OPEN-AREA), and the Area states no rule.
-**Objects shown in her workroom:** A long cloak on the peg nearest the door, much too long for her, which she takes against the cold; tools hung from the other pegs at the same low height; a table and a stool; a rag and a jar of oil with a feather in it; and an unfinished mechanism of small parts of metal and pale wood lying in pieces on the table, unnamed and with no purpose shown (the author keeps it unnamed). Which of these is hers alone is not established, and none is established as the one object of no practical use that `B39-L23-OWN-03` and `B39-L22-PACK-03` reserve for prose (OPEN-AREA).
+**Treasury and Wealth (the W-Class social axis):** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Territory / Controlled Locations:** None personal — Azure Sky Kingdom territory is her family's domain. She has a small workroom of her own on the household side of the palace, the Peg Room (cross-ref: ledger-worlds-location/peg-room.md), which the Chapter Spec (Phase 1, Section 1, Part 1, Chapter 001) plans as plainly hers. Who arranged it for her and whether she may be there are not established (OPEN-AREA), and the plan states no rule.
+**Objects in her workroom:** A long cloak on the peg nearest the door, much too long for her, which she takes against the cold; tools hung from the other pegs at the same low height; a table and a stool; a rag and a jar of oil with a feather in it; and an unfinished mechanism of small parts of metal and pale wood lying in pieces on the table, unnamed and with no purpose shown (the author keeps it unnamed). Which of these is hers alone is not established, and none is established as the one object of no practical use that `B39-L23-OWN-03` and `B39-L22-PACK-03` reserve for prose (OPEN-AREA).
 **Faction Resources Accessible:** Azure Sky Kingdom resources as princess
 **Information Assets (Part 24):** None yet established — to be defined in prose
 
@@ -493,11 +517,14 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 
 *Motive Seed provenance: the five lines above were settled by the author on 2026-10-05 (Round 6 of the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 001), the Recommended option applied to the rest, which is the author's blanket answer).*
 
+**Current Stakes:** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Surviving Catalyst Events (the events that have permanently altered the hero's trajectory):** OPEN-AREA
+
 **Open Questions / Scene-Seeds (Part 28 Area 17 supplementation):**
 - Her workroom, the Peg Room: who arranged it for her and whether she may be there are not established (OPEN-AREA). Her seam `B39-L19-SEAM-07` still has no target.
 - The mechanism she works at, in pieces on her table: the author keeps it unnamed, and its purpose is not named. It is carried as texture, with no payoff planned.
 
-> **ARC NOTE:** Varya's arc begins from the absolute narrative floor — Mortal Unawakened, age 8 — and is the central arc of the entire Starward Saga. Her arc is expected to be among the most extended and transformative in the saga. The Firmament Lock's ceiling (Core Assimilation Level 3 Mid) is a narrative constraint that defines the maximum power ceiling for the early arcs of her journey within the Sol Star System.
+> **ARC NOTE:** Varya's arc begins from the absolute narrative floor — Mortal Unawakened, age 8 — and is one of the eight Co-Equal arcs of the first Starward Saga series (Part 17 Rule 17.1.6.6). Her arc is expected to be among the most extended and transformative in the saga (author-permitted correction, 2026-12-12). The Firmament Lock's ceiling (Core Assimilation Level 3 Mid) is a narrative constraint that defines the maximum power ceiling for the early arcs of her journey within the Sol Star System.
 
 > **PHASE 1 END-STATE POWER LEVEL (Part 30, Section 1.3.1 — Locked Canon):**
 > - **Start Level:** Mortal Tier 1 — Unawakened (Part 3 §1.2.1 Stage 1 of 8)
@@ -550,7 +577,8 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 **Registration Date:** 2026-08-23
 **Tier Guide (Part 39 Area 4.1):** Hero — 36 Layers, 12 Signatures, 2 contradiction pairs, 1 costly behavior (counts are guides)
 **Cross-character comparison:** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
-**Signature Spread (Rule 39.3.3.5):** 12 Signatures across 9 distinct Layers (L01×3, L02, L03, L06, L07, L08, L13, L24×2, L29) — compliant: ≥6 Layers, ≤3 per Layer**Age-Band Note:** Varya is 8 at story start — Part 16 YC-1. Layer L17 is age-gated closed. Several dimensions are registered as *opening* at the First Awakening (Section 1 → Section 2 boundary, approximately age 9, Locked Canon per Part 30 §1.3.2a) and are marked `[OPENS: First Awakening]`.
+**Signature Spread (Rule 39.3.3.5):** 12 Signatures across 9 distinct Layers (L01×3, L02, L03, L06, L07, L08, L13, L24×2, L29) — compliant: ≥6 Layers, ≤3 per Layer
+**Age-Band Note:** Varya is 8 at story start — Part 16 YC-1. Layer L17 is age-gated closed. Several dimensions are registered as *opening* at the First Awakening (Section 1 → Section 2 boundary, approximately age 9, Locked Canon per Part 30 §1.3.2a) and are marked `[OPENS: First Awakening]`.
 
 ---
 
@@ -862,7 +890,7 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 - `B39-L30-ANCHOR-10` — **needing an adult's physical proximity at a moment she would deny needing it** `[ASKED]`
 - `B39-L30-PRECOC-10` — ahead in performance and exactly on band in private, which nobody has noticed `[DERIVED]` *(from: §2 70% CA / 75% TA latent prodigy; and from the four registered child-anchors above, which is where the "exactly on band in private" lives)*
 - `B39-L30-BEHIND-07` — behind in understanding of danger; has never been genuinely at risk `[DERIVED]` *(§1 sheltered royal upbringing; §6 no CSS events at story start)*
-- `B39-L30-CROSS-07` — driven by a cultivation event rather than by age `[DERIVED]` *(Part 30 §1.3.2a: her band crossings track her Awakenings, not her birthdays)*
+- `B39-L30-CROSS-07` — driven by a cultivation event rather than by age `[DERIVED]` *(Part 30 §1.3.2a fixes her First Awakening and her Second Awakening as cultivation events; this line registers conduct and moves neither band)*
 - `B39-L30-RETAIN-01` — one child-anchor is retained permanently into adulthood `[ASKED]` *(which one is `[ASK]` — reserved; see 11.6 note)*
 
 - `B39-L31-IMMUTABLE` — eight Signatures registered immutable; see the table at 11.2 `[ASKED]` *(L01-HANDS-06, L01-BREATH-01, L01-PROX-08, L02-DEFORM-07, L07-MODE-04, L06-INFO-01, L08-REFLEX-08, L24-SESSION-04)*
@@ -886,11 +914,10 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 - `B39-L33-BYRANK-04` — subordinates read her accurately; nobody else does `[DERIVED]` *(from: L08-POWERLESS-05; L12-SUBORD-01; the court reads a princess, the household reads Varya)*
 - `B39-L33-INTIMATE-04` — they know the specific tell and read the state before she does — **Aegon knows the counting stops** `[DERIVED]` *(from: L09-TELL-08; L31-SEEN-03; §7)*
 - `B39-L33-REP-05` — reputation is inherited from her family and does not fit `[DERIVED]` *(§1 daughter of Varys and Valia, princess of Azure Sky; age 8 has no reputation of her own)*
-- **Last revised:** 2026-08-23 (registration)
 
 - `B39-L34-CLASS` — registered per Signature in the table at 11.2 `[ASKED]` *(all twelve Signatures carry a named origin class)*
 - `B39-L34-STATUS` — registered per Signature in the table at 11.2 `[ASKED]` *(canon status of each origin: prose-established, ledger-established, author-supplied, or deliberately reserved)*
-- `B39-L34-KNOWN` — registered per Signature in the table at 11.2 `[ASKED]` *(six of her twelve origins are unknown to her, which is itself characteristic)*
+- `B39-L34-KNOWN` — registered per Signature in the table at 11.2 `[ASKED]` *(seven of her twelve origins are unknown to her, which is itself characteristic)*
 - `B39-L34-END` — registered per Signature in the table at 11.2 `[ASKED]` *(eight are `L34-END-01` nothing; immutable)*
 
 - `B39-L35-PAIR` — [N-A] Layer L35 is retired (Part 39 Area 39)
@@ -951,12 +978,12 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 
 *[One line per beat a rule owes this character, in the form rule · code · shown in Area NN or OPEN. Opened with the registration and written at Gate 2 by the Post-Write Ledger Update (Part 39 Rule 39.41.5.2).]*
 
-| Rule | Code | Not yet established in prose |
+| Rule | Code | Shown in Area |
 |---|---|---|
 | Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-08` | OPEN |
 | Rule 39.17.1.1, the mask shown both sides | `B39-L13-MASK-04` | OPEN |
 | Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-05` | OPEN |
-| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-09` | Not yet established in prose |
+| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-09` | OPEN |
 
 *Her other registrations owe no line: her humor is `B39-L11-MECH-05` and not `B39-L11-MECH-10`, and her seam is `B39-L19-SEAM-07` and not `B39-L19-SEAM-01`. Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it.*
 
@@ -977,13 +1004,13 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 
 ### 11.4a — Relational Behavior Matrix (Layer L14)
 
-**Varya → Varys (father).** `L14-DELTA-02` physical register changes: the counting is suppressed in his presence in formal court and resumes in private. `L14-TRIGGER-01` rank or office held — he is her father and her sovereign and she has never separated the two. `L14-PHYSICAL` she stands where she can see his hands. `L14-FORBIDDEN` the dream; and any question about whether he is ever frightened. `L14-STABILITY-01` stable. `L14-WITNESS-02` the delta disappears entirely in private. *(Address per §7: **Father**, never his personal name, in any register — Part 29 Area 13, Locked Canon.)*
+**Varya → Varys (father).** `L14-DELTA-02` physical register changes: the counting is suppressed in his presence in formal court and resumes in private. `L14-TRIGGER-01` rank or office held — he is her father and her sovereign and she has never separated the two. `L14-PHYSICAL` she stands where she can see his hands. `L14-FORBIDDEN` the dream; and any question about whether he is ever frightened. `L14-STABILITY-01` stable. `L14-WITNESS-02` the delta disappears entirely in private. *(Address per §7: **Father**, never his personal name, in any register — Part 29 Area 16, Locked Canon.)*
 
 **Varya → Valia (mother).** `L14-DELTA-04` emotional expression opens beyond its usual latency — Valia is the one person in front of whom the suppression fails. `L14-TRIGGER-02` shared history: her truth reflex was absorbed from Valia unnoticed (`L34-CLASS-03`), so honesty with her mother is not a decision. `L14-PHYSICAL` `L30-ANCHOR-10` fires here more than anywhere: she stands closer than she would admit to needing. `L14-FORBIDDEN` the dream — **and this is the load-bearing fact of her whole profile: the one person she cannot lie to is the one person she has not told.** `L14-STABILITY-05` contingent on a fact one party does not know. `L14-WITNESS-01` unchanged by company. *(Address per §7: **Mother**.)*
 
 **Varya → Aegon (best friend, co-equal protagonist).** `L14-DELTA-07` humor register opens that is closed to everyone else (`L11-WITH-04`). `L14-TRIGGER-10` nothing identifiable; the delta is temperamental and neither of them understands it. `L14-PHYSICAL` she does not modulate her proximity for him at all, which she does for everyone. `L14-FORBIDDEN` the dream — she has come closest with him and has never finished the sentence. `L14-STABILITY-03` deepening. `L14-WITNESS-03` the delta appears more strongly in company, not less: she is more herself with him in a crowded room than alone in a quiet one. **He is the one person who has noticed that the counting stops (`L33-INTIMATE-04`), and he has not said so.**
 
-**Varya → Aeries and Aalia (fictive kin, Gale Kingdom).** `L14-DELTA-01` no delta from her baseline courtesy, which is itself the registration: she treats a foreign king and queen exactly as she treats her own court, and Azure Sky notices. `L14-TRIGGER-03` debt — they are Aegon's parents. `L14-STABILITY-01` stable. *(Address per §7: **Uncle Aeries** / **Aunt Aalia** in private; **King Aeries** / **Queen Aalia** in public — Part 29 Area 13, Locked Canon.)*
+**Varya → Aeries and Aalia (fictive kin, Gale Kingdom).** `L14-DELTA-01` no delta from her baseline courtesy, which is itself the registration: she treats a foreign king and queen exactly as she treats her own court, and Azure Sky notices. `L14-TRIGGER-03` debt — they are Aegon's parents. `L14-STABILITY-01` stable. *(Address per §7: **Uncle Aeries** / **Aunt Aalia** in private; **King Aeries** / **Queen Aalia** in public — Part 29 Area 16, Locked Canon.)*
 
 **Varya → future mentor.** Entry reserved; see the drift entry at 11.6. `L14-STABILITY-04` not yet formed.
 
@@ -991,11 +1018,11 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** **Azure Sky Kingdom ruling state — BOUND, LIVE CODE.** The Part 37 Area 2.6 Collective Behavior Code block is registered at **`ledger-people-society-faction/azure-sky-kingdom-state.md`** from four author-locked elements and a fifth, and Princess Varya is one of its bound members (the code's per-member table carries her conformance, her seam and her rank modulation in her own registered words). The code's shared conduct is **THE READINESS** (drilled earnestly against three generations of nothing; a slack rehearsal is a real failure, not a small one; nobody makes the joke), **THE KIT THAT IS NEVER USED** (a member is known by how they keep the thing they have never had to use — carried at readiness rather than stowed, the kindly-looking maintenance refused, proved on a calendar rather than on demand), **THE BALANCE** (cultivation and technology held at equal weight in every room, the deference handoff performed visibly as a point of honour, a single-track ruling simply void), **THE BALANCE, second half** (disputes go to a physical reference and never to rank; the finding binds the senior exactly as hard as the junior), and — **THE FORMS ARE KEPT**, the crown's bearing provision: the required forms an audience must contain, observed every time and waived for nothing, and the register they are expected to be run at. Its one rank-blind act is the question ***"and if it came tomorrow"***, asked by anybody to anybody at the end of any plan or report, never rhetorical, and the single thing rank does not gate. Also bound: the **Azure Sky royal household**. **Location codes:** the Azure Sky Palace's block was registered on 2026-10-06 (`ledger-worlds-location/azure-sky-palace.md`, one block for the whole palace complex) and supplies her seam no target — see the seam-target note below; the Signet Court's own block is not yet registered.
+**Active collective codes:** **Azure Sky Kingdom ruling state — BOUND, LIVE CODE.** The Part 37 Area 2.6 Collective Behavior Code block is registered at **`ledger-people-society-faction/azure-sky-kingdom-state.md`** from four author-locked elements and a fifth, and Princess Varya is one of its bound members (the code's per-member table carries her conformance, her seam and her rank modulation in her own registered words). The code's shared conduct is **THE READINESS** (drilled earnestly against three generations of nothing; a slack rehearsal is a real failure, not a small one; nobody makes the joke), **THE KIT THAT IS NEVER USED** (a member is known by how they keep the thing they have never had to use — carried at readiness rather than stowed, the kindly-looking maintenance refused, proved on a calendar rather than on demand), **THE BALANCE** (cultivation and technology held at equal weight in every room, the deference handoff performed visibly as a point of honour, a single-track ruling simply void), **THE BALANCE, second half** (disputes go to a physical reference and never to rank; the finding binds the senior exactly as hard as the junior), and — **THE FORMS ARE KEPT**, the crown's bearing provision: the required forms an audience must contain, observed every time and waived for nothing, and the register they are expected to be run at. Its one rank-blind act is the question ***"and if it came tomorrow"***, asked by anybody to anybody at the end of any plan or report, never rhetorical, and the single thing rank does not gate. Also bound: the **Azure Sky royal household**. **Location codes:** the Azure Sky Palace's block was registered on 2026-10-06 (`ledger-worlds-location/azure-sky-palace.md`, one block for the whole palace complex) and supplies her seam no target — see the seam-target note below; the Signet Court is a hall of that complex and takes no block of its own (`ledger-worlds-location/signet-court.md`, Code Status registered 2026-10-06 by inheritance, pointed there 2026-10-08).
 **Conformance — `L19-CONFORM-05`:** reluctant. She conforms under observation and resents each instance.
 **Deviation seam — `L19-SEAM-07`:** she retains a conduct her class has trained out of everyone around her — **she goes where a princess does not go.** Workshops, undercrofts, scaffolds, the working half of the palace. This is the social half of her concealment: the same instinct that will not say what it sees also will not stay where it is put.
 **Rank modulation — `L19-RANKMOD-07`:** stops a habitual behavior for the duration — the counting is suppressed in a superior's presence in formal court, and resumes the instant the room does.
-> **`L19-SEAM-07` TARGET — STILL PENDING; THE PALACE LOCATION BLOCK SUPPLIES NONE.** What this seam departs from is **court and class decorum** — where a princess may go, and what a princess may be seen doing — and **that is still not written down anywhere.** It is not a provision of the kingdom's Collective Behavior Code: **THE FORMS ARE KEPT** governs the forms an audience must contain and the register they are carried at, and says nothing whatever about where a member of the house may walk. The Azure Sky Palace location block was registered on 2026-10-06; it lists court and class decorum as not established and not written there, and it cites her seam with no target. **The seam therefore stands registered with its target still pending**, the Signet Court's location block not yet being registered, and court and class decorum will sit in a location block if it is written anywhere. The first Area to show her in a working place states no rule on whether she may be there. **Nothing is invented here to fill that gap**, and no substitute target is assigned.
+> **`L19-SEAM-07` TARGET — STILL PENDING; THE PALACE LOCATION BLOCK SUPPLIES NONE.** What this seam departs from is **court and class decorum** — where a princess may go, and what a princess may be seen doing — and **that is still not written down anywhere.** It is not a provision of the kingdom's Collective Behavior Code: **THE FORMS ARE KEPT** governs the forms an audience must contain and the register they are carried at, and says nothing whatever about where a member of the house may walk. The Azure Sky Palace location block was registered on 2026-10-06; it lists court and class decorum as not established and not written there, and it cites her seam with no target. **The seam therefore stands registered with its target still pending**, the Signet Court taking no block of its own, and court and class decorum will sit in a location block if it is written anywhere. The first Area planned to show her in a working place (Chapter Spec, Phase 1, Section 1, Part 1, Chapter 001) states no rule on whether she may be there. **Nothing is invented here to fill that gap**, and no substitute target is assigned.
 
 ---
 
@@ -1014,6 +1041,8 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 | **Age-band crossing YC-1 → YC-2** | T-8 | `L30-ANCHOR-04`; `L25-HURT-02`; `L23-ROUTINE-07` | Child-band values | The naive unanswerable question retires; injury stops being immediately legible; routine stops collapsing under stress and begins tightening instead. **One anchor is retained permanently** (`L30-RETAIN-01`) — which one is reserved for author ruling at the crossing | Permanent | none |
 | **Loss of a future mentor** | T-2 | `L24-SESSION-04` meaning | A discipline she keeps for herself | **She keeps the hour and it becomes an observance for someone.** The Signature is immutable and cannot break; what changes is who it is for. Nothing about the practice looks different from outside, and everything about it has changed | Permanent | none |
 | **Age-band crossing into the band Part 16 permits** | T-8 | `L17-STAGE-01` | Age-gated, Layer closed | **Layer L17 opens.** All eight L17 dimensions become registrable; a re-interview is authorized under Rule 39.45.4.1 for this Layer only | Permanent | none |
+| **Second Awakening** (Section 6, under the World Tree: Locked Canon, parallel to Aegon; author-permitted correction, 2026-12-12) | T-4 | OPEN-AUTHOR | OPEN-AUTHOR | OPEN-AUTHOR | OPEN-AUTHOR | OPEN-AUTHOR |
+| **Loss of the most significant registered relationship** (which relationship: OPEN-AUTHOR) | T-2 | OPEN-AUTHOR | OPEN-AUTHOR | OPEN-AUTHOR | OPEN-AUTHOR | OPEN-AUTHOR |
 
 **Unmapped-trigger handling:** any T-1 through T-12 trigger not listed above fires Gate 1 Check #21 detection class D-2 and is ruled by the author, then written back into this map (Rule 39.42.5.2).
 **Drift count:** the First Awakening moves two rows at one trigger. Both are the same event and show as two dimensions moved in Section 2 (information only; Rule 39.35.1.3).
@@ -1067,6 +1096,7 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -1083,11 +1113,13 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 
 *[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
 
+**Reset note:** none
+
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Author ruling context; ruled on 2026-10-21 | `B39-L01-BREATH-01` (Layer L01, breath; a registered immutable Signature, `[OPENS: First Awakening]`), read with `B39-L07-COUNT-02`, `B39-L01-HANDS-06` and the origin `L34-CLASS-01` | Registered and dormant: she breathes on a cultivator's count in all circumstances and the count does not break for grief or fright; an Unawakened child has no cultivation practice (Part 3 Area 1), so the dimension does not fire before the First Awakening (Section 11.1 and 11.2, row 2). | The registered Signature, its origin cell and its mark stay as they were. Beside them: an early echo, before the First Awakening. She breathes on a slow count, "in and hold and out", which she copied as a child from her mother's count at a bedside; it steadies her when she must stand and ask a hard question, and it is an even count another child can hold on to. It is a child's counted breath and no cultivation practice: no qi, no qi-breathing and no awakening is implied, and the First Awakening still opens the dimension as registered (Section 11.6, First Awakening row). | ADD | not yet shown | author | Author ruling 2026-10-21 (`[EVOLVE]`): the early echo is added to her profile, with the text above. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

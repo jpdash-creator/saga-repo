@@ -1,11 +1,11 @@
 # AERIES — Hero Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 30, 31, 37 (Area 2.3 — thirteen-section template), 39 (Behavioral Synthesis Law)
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** Not yet established — to be defined in prose
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -27,6 +27,8 @@
 - **Hands:** a callus at the base of the fingers where the grip sits, and a stain of ink at the second joint
 - **Quality of presence:** Dragon-Human — the sense that the form occupying the space is not the entire form; something larger choosing, for the moment, to be contained within it
 - *Dragon-human hybrid form and full dragon form: not yet established in prose*
+**Lifespan Stage (Part 3):** OPEN-AREA
+**Presence:** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Voice Register (per Part 29):** A Ruler-realm apex sovereign of a cultivation-dominant kingdom with no walls and no waiting room, speaking as the wind's bearing vessel, with the weighed word as the grammar underneath every sentence he builds. The eight identity-content determinants of §4.2 land on him as follows: **realm and affinity** (Ruler Level 2 Mid; Sovereignty — Wind) give him the surveyor's frame of a mind that meets a problem from altitude and has to translate it downward to say it at all (`B39-L07-MODE-99`), and the tempo of a creature that keeps its patience in seasons (`B39-L29-TOLER-01`); **cultural origin** gives him Gale's spoken-word law, in which nothing binding is written, a promise is made standing and outdoors before named witnesses, and a silence left where an answer was owed is the kingdom's own word for a broken thing; **ideology and social position** give him flat certainty and no habit of deference, because no superior exists and the only things above him are the wind, the sworn oath and the Stone Tribunal's law (`B39-L13-UP-99`, `B39-L19-RANKMOD-99`); **psychology** gives him a containment performed hourly, which reaches the outside of his speech at exactly one place and is otherwise wholly inaudible; **relationship context** gives him one person in front of whom the single silence of his life does not occur; **emotional state** modulates volume, warmth and heat rather than sentence shape (`B39-L27-RAGE-05`, `B39-L03-MASK-05`); **information state** is a man holding total recall who has taught himself to sound like a man without it (`B39-L06-MEM-99`). The register that results is **the unhurried, unqualified sentence** — warm, complete, entirely unhedged, given at the length the person in front of him is worth, with one silence in it that the whole kingdom has learned how to time. (author-set)
 
 **Prosodic Signatures (Rule 29.4.4.1):** Six determinants from the Prosodic Signature Menu — **items 1, 2, 5, 6, 7 and 8** — plus one registered contextual register break and one §4.2 information-state element that is deliberately **not** claimed as a menu determinant. Rule 29.4.4.1 sets a floor of two; the surplus is deliberate and author-locked. Each element below is anchored to a registered Part 39 dimension, cited and not altered. **Element 3 carries the principle in full: the cast-wide item 7 rule is a default and his author-locked trigger overrides it.**
@@ -112,7 +114,7 @@ He promises her things **instantly**. The one silence in his life does not occur
 
 - **What does NOT change in this room, stated because a drafting agent will be tempted.** **Fragment tolerance does not rise here.** `B39-L13-MASK-99` registers that the public man and the private man differ by **exactly one thing, the holding**, and that the warmth is identical in both. The syntactic release of element 2 is registered as belonging to the humor and to nothing else, and the humor is already ungated by rank or room (`B39-L11-WITH-99`), so it occurs behind that door as it occurs everywhere else and grants no additional licence there. Long sentences, no hedging, zero epigram: unchanged. `[DERIVED]`
 - **Reconciliation with `B39-L18-REFUSE-06`, checked and holding.** He refuses anything sworn **under time pressure**, on principle. That is an externally imposed clock, and it is not what element 7 removes: with her there is no clock, and no pressure is being applied to a question that has a standing answer. `[DERIVED]`
-- **Supporting registrations, cited not altered:** `B39-L31-REVERT-03` (older, unheld selves surface only in the room where the containment stands down), `B39-L09-HOLD-07` and `B39-L09-DISCLOSE-09` (she receives the whole truth, including the flights), `B39-L17-BOND-07` (she is the reason he can come back down), `B39-L15-DISSENT-01` (she is the one standing exception to dissent being closed after a decision, and §11.4a registers that she tells him no plainly, privately and occasionally before the Storm-Counsel).
+- **Supporting registrations, cited not altered:** `B39-L31-REVERT-03` (older, unheld selves surface only in the room where the containment stands down), `B39-L09-HOLD-07` and `B39-L09-DISCLOSE-09` (she receives the whole truth, including the flights), `B39-L17-BOND-07` (she is the reason he can come back down), `B39-L15-DISSENT-01` (she is the one standing exception to dissent being closed after a decision, and §11.4a registers that she tells him no plainly, privately and occasionally before the Wind-Council) (author-permitted correction, 2026-12-12).
 - **No complementarity is registered, claimed or implied.** This element registers **his** conduct in one room and nothing about anyone else's speech. No cross-character comparison appears in this register and none may be added. `[DERIVED]`
 
 **Menu item 4, question habit — DELIBERATELY LEFT UNREGISTERED.** `[ASKED]`
@@ -123,7 +125,7 @@ Recorded as **unregistered by choice, not as an omission.** Rule 29.4.4.1 sets a
 - **THE INTERRUPTION FINDING — L10 conduct, already registered, cited and NOT re-registered here. This is Check #20 material, not a Check #19 determinant.** The author also settled that **he never interrupts anyone, ever, and that people can see it happening** — the king absorbing an interruption of himself without a flicker, which is part of why he is trusted. **The §4.4 Part 39 boundary paragraph places turn-taking and interruption tolerance in Part 39 Layer L10, expressly NOT in Part 29**, so this is **conduct, not prosody**, and it is not registered as a prosodic signature. It **is already registered**, at `B39-L10-INTERRUPT-01`: *never interrupts and never permits interruption; will restart his sentence from the beginning — a sentence is a unit of wind and is finished*, supported by `B39-L10-TURN-01` (waits for a full stop and a beat beyond it before beginning; the beat is where a word is weighed). **The author confirmed this conduct**, and it is cited here as context material for the register and nothing more. **Audited at Gate 1 Check #20 as Layer L10 conduct; not audited at Check #19, which owns the nine prosodic determinants only.** Neither registry substitutes for the other.
   - **One nuance recorded for the author rather than written in.** The registered line carries *never interrupts and never permits interruption* and the restart mechanism. The author's wording adds a visible manner to it — **absorbed without a flicker, and legible to the room as part of why he is trusted** — which is consistent with `B39-L01-STILL-01`, `B39-L03-MASK-05` and `B39-L33-FIRST-07` but is not literally in the `L10-INTERRUPT-01` register line. This is raised as a possible Part 39 refinement for the author's sign-off, not applied.
 - **Rule 29.4.4.4 — Friction Floor source.** Aeries's per-character friction material draws from his **Part 39 Layer L10** and **Layer L29**, per the §4.4 boundary paragraph. The richest registered sources: `B39-L10-INTERRUPT-01` (the sentence restarted from the beginning — his registered **self-correction**, and the cleanest Friction Floor beat in the file), `B39-L10-FILLER-08` (something offered instead of a sentence: a seat, a drink, a hand, an object — the Friction Floor's *answer that answers the wrong question*, arriving as hospitality), `B39-L10-SILENCE-99` (a silence closed with an act where no word serves), `B39-L10-TURN-01` (the beat beyond the full stop), `B39-L02-BEAUTY-04` (the utterance abandoned for the sky, rendered per the element 2 drafting rule), `B39-L29-WAIT-04` and `B39-L29-HANDS-06` (the waiting held, the idle state that is the holding), `B39-L29-SILENCE-09` (the room studied), and under pressure `B39-L01-STARTLE-01` (rigid, silent, one breath to come back) and `B39-L27-PIS5-99`. **The humor fragments of element 2 are also Friction Floor material and are the register's own countable imperfection.** The Friction Floor is satisfied from those registers; the two prohibitions below are absolute against it.
-- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited**. *[Canon Amendment 2026-10-08: contractions are now lawful in this character's dialogue (Part 29 Rule 29.2.1.1c as amended) and stay barred in narration; the em-dash prohibition is unchanged, so a later agent's example line obeys the em-dash ban and may use contractions; the traits registered here are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* Neither the pause of element 1, nor the fragments of element 2, nor the abandoned sentence of `B39-L02-BEAUTY-04`, nor the register break of element 7 is ever rendered with an em-dash or an elision: the pause is rendered as a finished sentence followed by narration, by an act, or by another speaker; the humor fragments are built from broken-off and unbegun constructions, syntax and rhythm; the abandoned sentence is rendered as speech ceasing and attention going elsewhere. **Sample lines of speech are allowed in this register**; the traits registered above define the speech and the voice, and any example a later agent writes must obey both prohibitions.
+- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited**. (author-permitted correction, 2026-12-12) Neither the pause of element 1, nor the fragments of element 2, nor the abandoned sentence of `B39-L02-BEAUTY-04`, nor the register break of element 7 is ever rendered with an em-dash or an elision: the pause is rendered as a finished sentence followed by narration, by an act, or by another speaker; the humor fragments are built from broken-off and unbegun constructions, syntax and rhythm; the abandoned sentence is rendered as speech ceasing and attention going elsewhere. **Sample lines of speech are allowed in this register**; the traits registered above define the speech and the voice, and any example a later agent writes must obey both prohibitions.
 - **Rule 39.36.1.1 — the species set, and what this register does not touch.** Five of his fourteen Signatures are species registrations, and two of them are cited above as anchors (`B39-L02-LEAD-99` at element 3, `B39-L06-MEM-99` at element 4). **Section 1 records his dragon-human hybrid form and his full dragon form as "not yet established in prose", and this registration invents no form specifics of any kind** — no voice of another form, no altered speech in another form, no sound, no register carried across the ladder. Where the register touches species material it touches only what is already registered in words, in human form, in Section 11.
 - **Rule 39.2.3.1 / the Part 29 boundary paragraph in §4.4.** These two fields are the Part 29 side only. Every dimension code above is **cited as an anchor**. The register stands at **291 dimensions, 14 Signatures, 2 immutable**. Conduct is audited at Check #20, prosody here at Check #19, and neither substitutes for the other.
 - **Rule 29.4.4.2 — cross-character distinctness.** Prosodic overlap between characters is permitted and **no distinctness check is run at derivation time**. Restated, **no cross-character comparison appears anywhere in this register**, and none may be added to it. No complementarity with any other register, including the Queen's, is registered or implied.
@@ -156,9 +158,11 @@ Recorded as **unregistered by choice, not as an omission.** Rule 29.4.4.1 sets a
 **Military Rank (Part 16 Area 4/5, if applicable):** King / Supreme Commander of Gale Kingdom military
 **Sect Position (Part 16 Area 6, if applicable):** None — Aeries is a king, not a sect member at story start
 **Cultivation Affinity % (CA):** 75% — high cultivation affinity; Aeries is the most cultivation-oriented of the two kings; tied with Aalia at 75% CA
-**Technology Affinity % (TA):** 35% — the lowest technology affinity among the adult primary protagonists; Aeries is primarily a cultivation figure; technology is secondary
+**Technology Affinity % (TA):** 35% — the lowest technology affinity among the adult Co-Equal heroes (Aeries is one of the eight Co-Equal heroes); Aeries is primarily a cultivation figure; technology is secondary (author-permitted correction, 2026-12-12)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 75% — high cultivation synergy; Aeries's Dragon-Human nature amplifies cultivation presence; his CS% reflects both personal cultivation depth and the Dragon-Human species trait of cultivation dominance
 **Technology Synergy % (TS%) (Part 31 Area 21):** 35% — limited technology synergy; Aeries operates with technology at a practical but non-dominant level; this is the lowest TS% among the adult protagonist group
+**Realm History:** OPEN-AREA
+**WU Class (Part 33, if applicable):** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 **Special Classification — Tri-Form Capability:**
 Aeries can shift between three forms:
@@ -180,7 +184,7 @@ Aeries can shift between three forms:
 **Innate Moves (Part 6 Area 12):**
 - (none registered — schema-open pending prose establishment or explicit Canon Amendment) — Aeries's Section 1 species classification is **Dragon-Human Hybrid (tri-form capable)**. This classification qualifies Aeries under Part 16 Area 17 (Hybrid Sentient Character Governance Law), making him **species-innate-move-capable** per Part 6 Area 12.3.1 (Anatomical-Derivation Test): his Dragon anatomy (scales, claws, wings, breath apparatus, dragon-neck musculature) and Dragon form's full-species anatomy both provide non-baseline substrate for potential S-3 moves. However, per the E5 structural-only compliance mandate, **no specific S-3 moves are fabricated**. The subsection is declared schema-open: it exists as a populated-placeholder slot, awaiting future prose establishment or explicit user Canon Amendment that specifies named innate moves with full Part 6 Area 12.3.5 field set (Substrate Category; Anatomical Derivation; Firmament-Lock Interaction; Power-Level Availability Profile keyed to SADS position per Part 16 Area 18.5; Species-Cultural Naming Gloss). Classification-at-schema-open: Dragon-Human Hybrid per Part 16 Area 17 — Classification Axis and Formation Modality to be recorded when first innate move is registered.
 
-**Manual Kit (Part 42):** PER-AER-01;MAN-SIG-GRS-007;MAN-SIG-GRS-009;MAN-SIG-GRS-010. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit AER`. **Practice-time ruling:** the author ruled one practice hour at dusk on the open edge, in place of the registered late-night session (`B39-L24-SESSION-05`) (the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 005), Settled, 2026-10-18); the outdoor place (`B39-L24-PLACE-03`) is kept.
+**Manual Kit (Part 42):** PER-AER-01;MAN-SIG-GRS-007;MAN-SIG-GRS-009;MAN-SIG-GRS-010. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit AER`. **Practice-time ruling:** the author ruled one practice hour at dusk on the open edge, in place of the registered late-night session (`B39-L24-SESSION-05`) (Chapter Spec 1.1.1.005, Settled, 2026-10-18); the outdoor place (`B39-L24-PLACE-03`) is kept.
 
 **Known Weapon Systems (Part 33, if applicable):** Primary weapon class: Blades (canonical); specific blade type(s), names, grade, and stats to be defined in prose; specific weapon type `[DERIVED]` from the Manual Kit (Part 42, author may override): Greatsword (GRS), carried on his back
 **Vehicle/Transport Access (Part 32, if applicable):** Not yet established — Dragon form may itself serve as a transport vehicle in some contexts
@@ -190,6 +194,12 @@ Aeries can shift between three forms:
 **CPM Resources (Part 11):** Not yet established — king of a cultivation-dominant kingdom; significant CPM resources expected; to be defined in prose
 **Effective Combat Range (Part 14 Area 4.3):** Ruler-realm range in humanoid forms; Dragon form spatial footprint significantly expanded — full Dragon form combat range to be governed by species law when authored; estimated significantly greater than humanoid Ruler-realm baseline
 **Soul Sense Range (Part 14 Area 4.1, if applicable):** Not yet established — to be defined in prose
+**Combat Power Estimate:** OPEN-AREA
+**Primary Combat Style:** OPEN-AREA
+**Fusion Moves (Part 6, Part 7, if any):** OPEN-AREA
+**Notable Techniques:** OPEN-AREA
+**Combat Weaknesses:** OPEN-AREA
+**Peak Performance Conditions:** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Known Techniques Outside Named Move System:** Not yet established — to be defined in prose; Dragon-form physical capabilities (breath weapons, wing-based maneuvers, etc.) may constitute technique-adjacent combat expressions
 
 *[L — Updated at every significant power change, relic acquisition/loss, Named Move advancement, or resource change]*
@@ -226,6 +236,12 @@ Aeries can shift between three forms:
 **Coping Mechanisms (adaptive/maladaptive):** Not yet established — to be defined in prose
 **Psychological Archetype (Part 18 — villains only):** N/A — Hero classification
 **Psychological History Summary:** Not yet established — to be defined in prose
+**Psychological Baseline Health:** OPEN-AREA
+**Resolved Wounds:** OPEN-AREA
+**Heart Status:** OPEN-AREA
+**PIS Event History:** OPEN-AREA
+**Current Psychological State:** OPEN-AREA
+**Psychological Combat Modifier:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 *[L — Updated at every PIS-3+ change, new wound, healing event, or Heart state change]*
 
@@ -238,6 +254,9 @@ Aeries can shift between three forms:
 **Accumulated Consequence Weight:** Baseline — no Area written yet
 **Resolved Consequence Events:** None
 **Pending Consequence Cascades:** None established
+**Consequence History:** OPEN-AREA
+**Outstanding Debts:** OPEN-AREA
+**Relational Consequence Map:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 *[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
 
@@ -256,15 +275,21 @@ Aeries can shift between three forms:
 **Mentor(s):** Not yet established — to be defined in prose
 **Rivals:** Not yet established — to be defined in prose
 **Allies:**
-- Aalia — wife and queen (cross-ref: aalia.md)
-- Varys — king of neighboring Azure Sky Kingdom; good friend (cross-ref: varys.md)
-- Valia — queen of Azure Sky Kingdom; ally by extension (cross-ref: valia.md)
+- Aalia — wife and queen (cross-ref: aalia.md); Trust Capital: OPEN-AREA
+- Varys — king of neighboring Azure Sky Kingdom; good friend (cross-ref: varys.md); Trust Capital: OPEN-AREA
+- Valia — queen of Azure Sky Kingdom; ally by extension (cross-ref: valia.md); Trust Capital: OPEN-AREA
 
 **Romantic Bonds:** Married to Aalia (cross-ref: aalia.md)
 **Antagonists:** Not yet established — to be defined in prose
-**Notable NPCs in Relational Web:** Not yet established — to be defined in prose
+**Faction Rank or Position (Part 16 Area 4):** OPEN-AREA
+**Enemies:** OPEN-AREA
+**Significant Others:** OPEN-AREA
+**Relationship History:** OPEN-AREA
+**Allies, Tier 1 (closest):** OPEN-AREA
+**Allies, Tier 2 (those who fight alongside):** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Notable NPCs in Relational Web:** The Court he keeps, named below (Tier D rows of `ledger-character-side/_tier-d.md`)
 **Aegon's lodging, and his voice:** Varys knows his voice well, from having sat across a table from it often. His son lodges in Azorion for the school term as a guest of Varys's house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1).
-**Address ruling (author, 2026-10-18; the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 005), Settled):** "Sire" and "Madam" in a private setting, "Your Majesty" in a public setting, birth names, bare rank nouns, no wind-names. It supersedes the lines of this Section 7 that use the acknowledgment, "Wind-Crown" and "Storm-Counsel", and error row 1 of the error list below, which makes "Your Majesty" from an official a CRITICAL error. Those lines are not yet rewritten; until they are, the author's ruling governs where it differs from them.
+**Address ruling (author, 2026-10-18; Chapter Spec 1.1.1.005, Settled):** "Sire" and "Madam" in a private setting, "Your Majesty" in a public setting, birth names, bare rank nouns, no wind-names. The acknowledgment and the error row that made "Your Majesty" from an official a CRITICAL error are set aside. The address blocks of this Section 7 below are written to the ruling (author-permitted correction, 2026-12-12).
 **The Court he keeps:** Ranulf Skeld, steward; the Stone Vigil's watch at the Landing Stone, Gudrun Nyland and Leif Bakke among them; and Lieutenant Dagmar Sund of the Windward Host's Ridgewatch detachment. The Court is held in the open at the Stone Ring, the Court's stones; nothing is written and the record is the people who heard.
 
 ---
@@ -283,7 +308,7 @@ Aeries can shift between three forms:
 **Varys → Aeries (formal bilateral session opening):** "King Aeries" — transitions to first name for working session
 **Aalia → Aeries (spouse, private):** First name — "Aeries"
 
-**Lower-rank court, palace staff, Gale Kingdom retinue → Aeries:** **The spoken acknowledgment**, at the depth the speaker's standing requires — the **Rules P29-13.7.1 / P29-13.7.2** lower-to-sovereign address vocabulary, set by the author ruling; see the Part 29 Area 16 block below
+**Lower-rank court, palace staff, Gale Kingdom retinue → Aeries:** **"Sire"** in a private setting and **"Your Majesty"** in a public setting (author ruling of 2026-10-18); the **Rules P29-13.7.1 / P29-13.7.2** lower-to-sovereign address vocabulary, set by the author ruling; see the Part 29 Area 16 block below (author-permitted correction, 2026-12-12)
 
 *[B — Address standards; governed by Part 29 Area 13]*
 
@@ -293,13 +318,15 @@ Aeries can shift between three forms:
 
 *(**Governing authority: Part 29 Area 16 — Relational Address and Respect Law**, and the kingdom's own filling of its slots at `ledger-people-society-faction/gale-kingdom-state.md` → **Relational Address System (Part 29 Area 16)**, §G16.1–§G16.10. **This block applies that system to one man and creates no term of its own.** Provenance is marked field by field: `[ASKED]` is author-locked, `[DERIVED]` reaches the Part 28 Establishment Threshold at first Area use, `[AUTHOR-PENDING]` is deliberately unsettled and routed. **Rule 39.2.3.1 boundary held: address TERMS only.** Naming HABIT is Part 39 Layer L10 and is already registered in Section 11 — `B39-L10-NAME-99` registers the **condition** under which he shifts to a wind-name and reserves every term to Part 29; **this block supplies the two terms that condition switches between.** **No wind-name is coined for him or for anyone** (Part 28 Area 20). **No Gale military rank form or service address is written** (§G16.5). **No address form here encodes, grades or reveals degree of dragon-lineage; the purity question is unresolved and untouched.** **Part 30 Law P30-L8 observed — Rule P29-13.9.2 is not activated.**)*
 
-> ### THE SPOKEN WIND-NAME IS REQUIRED ONLY IN AN OFFICIAL COURT RULING OR AT THE THREE NAMED RITES. `[ASKED]`
+> ### THE ADDRESS OF GALE PEOPLE: THE AUTHOR'S RULING OF 2026-10-18, APPLIED TO AERIES. `[ASKED]`
 >
-> **The rule.** Outside an official court ruling or the three named rites the wind-name is available and never required, and a sworn matter binds by the act: he stands, in the open, in his own voice, with the hearers named aloud. So the name he uses when he completes an acknowledgment does not set the weight of the matter, and the wind-name is required of him only in an official court ruling (before the Stone Tribunal as a party, or when he rules in formal court on a petition or dispute) or at the three named rites. Where he chooses the wind-name outside a ruling or a named rite it is still a public act, not a warmth.
+> **The rule.** Gale people say "Sire" to the king in a private setting and "Your Majesty" in a public setting (author, 2026-10-18). A setting is public when the Court sits in the open or a stranger or the people stand by, and private when the king or the queen is with their own household or alone with one person. Gale people are called by birth name, and a soldier is called by the bare rank noun ("Captain", "Lieutenant") and nothing else, as `gale-kingdom-military.md` §6.11 holds. The Gale spoken acknowledgment and its completions (the name given back, the word "Speak") are not used, and a wind-name is never spoken as a form of address (author, 2026-12-12). The forms are Negotiable Canon (Rule P29-13.7.2), so no Part 29 amendment is made. The controlling text is the author ruling at the head of the Relational Address System block of `gale-kingdom-state.md`.
 >
-> **What stays.** `B39-L10-NAME-99` (shifts to a person's wind-name only when the matter carries sworn weight; the register shift itself is the warning) is Part 39 conduct, is untouched, and stays true as a condition of his shift. HOLDING is unchanged: a hearer who is to count at a sworn or binding matter holds a wind-name, a child may witness only an ordinary everyday word (kingdom §G16.1.8), and the wind witnesses at two rites only. No wind-name is coined.
+> **What stays.** CAT-1 in the prince's mouth ("Father" privately, no diminutive, and "Father" in interior thought; "Your Majesty" in a public setting), the closed heir-honorific slot (the rank title plus the name), CAT-4 and CAT-7, the zone-head office-nouns and "Warden", which are role titles of other persons, birth names and the bare rank noun all stand. The Collective Behavior Code (SPOKEN INTO THE WIND; FEW RULES, ABSOLUTE) is untouched. `B39-L10-NAME-99` is Part 39 conduct and is untouched here (Rule 39.2.3.1): it registers a condition of shift, this block supplies no wind-name as a form of address, and how the registered line reads against the ruling that a wind-name is never spoken as a form of address is for the author. Wind-names keep their rites and the holding rule: a Gale person receives a wind-name at fourteen, at the Wind-Naming Rite, and must hold one for a sworn or binding matter, to enter a hearing and for anything in court. A hearer who is to count at a sworn or binding matter holds a wind-name, a child may witness only an ordinary everyday word (kingdom §G16.1.8), and the wind witnesses at two rites only. No wind-name is coined.
+>
+> **Still open.** What a soldier or a petitioner says on entering a hearing, in place of the acknowledgment, is `OPEN-AUTHOR` (author, 2026-12-12): the first Chapter Spec that plans a Gale hearing asks it, and no line for it is written before the answer. What he is called before the Stone Tribunal is `OPEN-AUTHOR` for the same reason, as is what a party is called in the sovereign's formal court (author, 2026-12-13). His wind-name is unset and uncoined (Part 28 Area 20). (author-permitted correction, 2026-12-12)
 
-**HIS STRUCTURAL POSITION IN THIS SYSTEM, STATED FIRST BECAUSE IT GOVERNS EVERYTHING BELOW.** `[DERIVED]` Gale's CAT-5 form is **not a title attached to him**. It is **an utterance a speaker makes about themselves**, whose function is to put the speaker on the record, because in this kingdom **the record is the hearing** (§G16.2.1). It **does not scale with his rank; it scales with how much of the speaker is not yet on the record.** He is therefore, in the ordinary run of Gale address, **the addressee and not the speaker** — and the block below is mostly about **what reaches him and how he closes it.**
+**HIS POSITION IN THIS SYSTEM.** `[DERIVED]` He is, in the ordinary run of Gale address, **the addressee and not the speaker**. What reaches him from a Gale person is "Sire" in a private setting and "Your Majesty" in a public setting, and nothing else. How he names others is registered conduct (`B39-L10-NAME-99`, Section 11), and this block adds nothing to it.
 
 ---
 
@@ -307,86 +334,76 @@ Aeries can shift between three forms:
 
 | Speaker | Register | Term | Provenance |
 |---|---|---|---|
-| Any Gale subject, addressing him **in office** | Public / formal | **"Wind-Crown"** — the office-noun, **unmodified**: no honorific, no possessive, no *"His Wind-Crown"* (§G16.4.1) | `[DERIVED]` |
-| A Gale official, palace staff member or petitioner **entering hearing** | Public / formal | **The spoken acknowledgment**, at that speaker's depth — *"Wind-Crown, I stand in hearing…"* (§G16.2.2, §G16.2.4). **It is an ENTRY ACT, made once**, not a per-line honorific | `[DERIVED]` |
+| Any Gale person, addressing him | Private setting | **"Sire"** | `[ASKED]` |
+| Any Gale person, addressing him | Public setting | **"Your Majesty"** | `[ASKED]` |
+| A Gale official, palace staff member, petitioner or soldier **entering a hearing** | Public | **`OPEN-AUTHOR`**: what is said on entering is not ruled, and the first Chapter Spec that plans a Gale hearing asks the author. The acknowledgment is not used, and no line is written for this row before the answer | `[AUTHOR-PENDING]` |
 | **Aegon — his son** | Private / interior thought | **Father** / *my father*; **never** the personal name (Rule P29-13.3.1, absolute) | `[ASKED]` |
-| **Aegon — his son** | Public / formal court | **"Your Majesty"** — the plain sovereign form, the **royal child's** ruled form. **An official saying it is a CRITICAL error** | `[ASKED]` |
+| **Aegon — his son** | Public / formal court | **"Your Majesty"**, the plain sovereign form (Rule P29-13.3.3). Gale people say the same form in a public setting | `[ASKED]` |
 | **Varya** — fictive kin | Private / public | **Uncle Aeries** / **King Aeries** (Rules P29-13.4.1, P29-13.4.2) | `[ASKED]` |
 | **Varys, Valia** — peer sovereigns | Private and working | **"Aeries"** — first name, unconditional (Rule P29-13.6.1) | `[ASKED]` |
 | **Varys, Valia** — peer sovereigns | Formal session opening; open public gathering; **any third party present** | **"King Aeries"** (Rules P29-13.6.2, P29-13.6.3, P29-13.6.4, P29-13.12.3) | `[ASKED]` |
 | **Aalia** — spouse | Private | **"Aeries"** — first name | `[ASKED]` |
-| Any party, **before the Stone Tribunal** | Sworn | **His wind-name** — not the office, not the plain sovereign form. Before the Tribunal everyone speaks in the sworn register **without exception of rank, the sovereign included** (§G16.4.7); the Tribunal's proceedings are an official court ruling (kingdom §G16.1.7), where the wind-name is REQUIRED, and kingdom open item 2 is CONFIRMED | `[DERIVED]` — kingdom open item 2, flagged |
-| Any speaker, **ordinary matter** | Ordinary | **His birth name** — the ordinary-register term (§G16.1.1) | `[DERIVED]` |
+| Any party, **before the Stone Tribunal** | Sworn | He holds a wind-name, as every party to a hearing must (the holding rule), and it is not spoken as a form of address. What he is called before the Tribunal is **`OPEN-AUTHOR`**, asked with the entry words of a Gale hearing (author, 2026-12-12) | `[AUTHOR-PENDING]` |
 
-**Indirect reference:** *"the Wind-Crown."* `[DERIVED]`
+**Indirect reference:** *"the King."* `[DERIVED]` The queen's office is the counter-sign office for military-force matters, plus the Wind-Council (§G16.4.2). The forms of address to him are "Sire" in a private setting and "Your Majesty" in a public setting (author ruling of 2026-10-18). `[DERIVED]`
 
 ---
 
-#### 2 — How He Completes an Acknowledgment — His Entire Discretionary Instrument
+#### 2 — Entering a Hearing
 
-`[DERIVED]` **The acknowledgment is completed by the addressee, and there are exactly two completions (§G16.2.8). This binary is the whole of the discretionary power the system gives him over address, and it executes Rule P29-13.8.4.**
-
-| Completion | Words | What it does | When |
-|---|---|---|---|
-| **Naming the speaker back** | The speaker's name | **It ENTERS them.** In an official court ruling the wind-name is used; otherwise the name the speaker used, and the wind-name only if he chooses it, which moves the matter to sworn weight in front of everyone in the hall (Rule P29-13.8.3) | The personal completion; the name-back completion is needed to ENTER the speaker; it is not needed to rely on a matter sworn by the act |
-| **Answering without a name** | ***"Speak."*** | **It HEARS them without entering them.** It is **not a rebuke and carries no heat** — it is a decision about the record, taken in public, in one word, and everyone present understands what has been decided | The impersonal completion Rule P29-13.8.4 calls *"dignified and impersonal unless the petitioner is known"* |
-
-**Two properties of the instrument a drafting agent must hold.** `[DERIVED]` **(i)** It is exercised **in public and in one word** — there is no private version of it and no softened version of it. **(ii)** **Leaving the act unclosed is itself a beat** and must be written as deliberate, never as an oversight (§G16.7 question 4).
+The Gale spoken acknowledgment and its completions (the name given back, the word "Speak") are not used (author ruling of 2026-10-18), so he has no completion to make. What a soldier or a petitioner says on entering a hearing, in place of the acknowledgment, is `OPEN-AUTHOR` (author, 2026-12-12): the first Chapter Spec that plans a Gale hearing asks it, and no line for it is written before the answer.
 
 ---
 
 #### 3 — What He Calls, By Register
 
-| Addressee | Ordinary register | Sworn register | Public / formal | Interior thought |
-|---|---|---|---|---|
-| **Aalia** | **"Aalia"** `[ASKED]` | — | **"Queen Aalia"** in an open public gathering `[DERIVED]` | **"Aalia"** `[ASKED]` |
-| **Aegon** | **"Aegon"** `[ASKED]` | **None exists.** He is eight, has no wind-name, and **no sworn register exists for him in either direction** (§G16.1.4) | **"Prince Aegon"** in a formal public setting (Rule P29-13.8.2) `[ASKED]` | **"Aegon"** `[ASKED]` |
-| **Varya** | **"Varya"** — first name; **no affectionate modifier is established and none is coined** (Rule P29-13.8.1) `[ASKED]` | **None exists** — she is under fourteen `[DERIVED]` | **"Princess Varya"** (Rule P29-13.8.2) `[ASKED]` | **"Varya"** `[ASKED]` |
-| **Varys, Valia** | **First names**, unconditional in private and in the working phase of a session (Rule P29-13.6.1) `[ASKED]` | — | **"King Varys" / "Queen Valia"** at a formal opening, in an open public gathering, and **for the whole duration of any third party's presence** (Rules P29-13.6.2–13.6.4, P29-13.12.1–13.12.3) `[ASKED]` | **First name** `[ASKED]` |
-| **A Gale official or staff member** | **Birth name**, or the **office-noun** by context (Rule P29-13.8.3) `[DERIVED]` | **Wind-name** — **and using it is a public act, not a warmth**: it moves the matter to sworn weight in front of the room `[DERIVED]` **The wind-name is by his choice, and REQUIRED of him only in an official court ruling or at the three named rites.** Using it outside a ruling or a named rite is still a public act, not a warmth; a birth name or an office-noun on a sworn matter is right | Office-noun | Name or office-noun `[DERIVED]` |
-| **A petitioner** | — | — | **The completion** at §2 above `[DERIVED]` | Name or role |
-| **The Storm-Counsel, in office** | — | — | **"Storm-Counsel"** — the counter-sign office for military-force matters, plus the Wind-Council (§G16.4.2) `[DERIVED]` | Office-noun |
-| **The Wind-Council; the Stone Tribunal** | — | — | **"Wind-Council" / "Stone Tribunal"**, unmodified `[DERIVED]` | Office-noun |
-| **The three zone Governors** | — | — | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** `[DERIVED]` | Zone-title |
-| **The Long Coast Warden** | — | — | **"Long Coast Warden"**, short form **"Warden"** — ⚠️ **NEVER "Governor"**, a MAJOR error class; canon states expressly that this is a non-governor title (§G16.4.4) `[DERIVED]` | **Warden** |
-| **Wind-academy and Dragon-lineage elders** | — | — | **"Elder [wind-name]"** — **deliberately the same term for both constituencies**, because a distinct form would encode lineage standing (§G16.4.3) `[IMMUTABLE]` | Elder [wind-name] |
-| **Long Coast harbor-lords** | — | — | **"Harbor-Lord"** / **"Harbor-Lord [wind-name]"** `[DERIVED]` | Harbor-Lord |
-| **An Oath-Voice** | — | — | **"Oath-Voice"** / **"Oath-Voice [wind-name]"** for the transmission chain; **"Master [wind-name]"** where cultivation instruction is what the interaction is about (§G16.4.6, Rule P29-13.9.1) `[DERIVED]` | Oath-Voice |
-| **Any Gale military speaker or addressee** | **NOT ESTABLISHED** | **NOT ESTABLISHED** | **NOT ESTABLISHED — §G16.5.** Cross-reference target: `ledger-people-society-faction/gale-kingdom-military.md`. **No rank form, service address or command vocative is written or inferable here** | **NOT ESTABLISHED** |
+| Addressee | Private / working | Public / formal | Interior thought |
+|---|---|---|---|
+| **Aalia** | **"Aalia"** `[ASKED]` | **"Queen Aalia"** in an open public gathering `[DERIVED]` | **"Aalia"** `[ASKED]` |
+| **Aegon** | **"Aegon"** `[ASKED]` | **"Prince Aegon"** in a formal public setting (Rule P29-13.8.2) `[ASKED]` | **"Aegon"** `[ASKED]` |
+| **Varya** | **"Varya"**, first name; **no affectionate modifier is established and none is coined** (Rule P29-13.8.1) `[ASKED]` | **"Princess Varya"** (Rule P29-13.8.2) `[ASKED]` | **"Varya"** `[ASKED]` |
+| **Varys, Valia** | **First names**, unconditional in private and in the working phase of a session (Rule P29-13.6.1) `[ASKED]` | **"King Varys" / "Queen Valia"** at a formal opening, in an open public gathering, and **for the whole duration of any third party's presence** (Rules P29-13.6.2–13.6.4, P29-13.12.1–13.12.3) `[ASKED]` | **First name** `[ASKED]` |
+| **A Gale official or staff member** | **Birth name**, or the **office-noun** by context (Rule P29-13.8.3) `[DERIVED]` | Office-noun | Name or office-noun `[DERIVED]` |
+| **A petitioner** | - | What a petitioner is called in the formal court is `OPEN-AUTHOR` (author, 2026-12-13); what the petitioner says on entering a hearing is `OPEN-AUTHOR` (§2 above) | Name or role |
+| **The Wind-Council; the Stone Tribunal** | - | **"Wind-Council" / "Stone Tribunal"**, unmodified `[DERIVED]` | Office-noun |
+| **The three zone Governors** | - | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** `[DERIVED]` | Zone-title |
+| **The Long Coast Warden** | - | **"Long Coast Warden"**, short form **"Warden"**, ⚠️ **NEVER "Governor"**, a MAJOR error class; canon states expressly that this is a non-governor title (§G16.4.4) `[DERIVED]` | **Warden** |
+| **Wind-academy and Dragon-lineage elders** | - | **"Elder [birth name]"**, **deliberately the same term for both constituencies**, because a distinct form would encode lineage standing (§G16.4.3) `[IMMUTABLE]` | Elder [birth name] |
+| **Long Coast harbor-lords** | - | **"Harbor-Lord"** / **"Harbor-Lord [birth name]"** `[DERIVED]` | Harbor-Lord |
+| **An Oath-Voice** | - | **"Oath-Voice"** / **"Oath-Voice [birth name]"** for the transmission chain; **"Master [birth name]"** where cultivation instruction is what the interaction is about (§G16.4.6, Rule P29-13.9.1) `[DERIVED]` | Oath-Voice |
+| **Any Gale military speaker or addressee** | **NOT ESTABLISHED** | **NOT ESTABLISHED, §G16.5.** Cross-reference target: `ledger-people-society-faction/gale-kingdom-military.md`. **No rank form, service address or command vocative is written or inferable here** | **NOT ESTABLISHED** |
 
 ---
 
-#### 4 — His Depth, and When the Sworn Register Is Live For Him
+#### 4 — Wind-Names, the Rites and the Holding Rule
 
-**Depth — constituent count: ZERO. He makes no acknowledgment.** `[DERIVED]` **Rule P29-13.7.3**'s three floors are floors for **lower-rank speakers entering hearing**, and the Gale form's depths are constituent counts of what such a speaker says about themselves (§G16.2.4). **No Gale office stands above the Wind-Crown**, so the CAT-5 form has no upward direction available to him and he speaks none of its three constituents. **He is the addressee; his act is the completion at §2.**
+**No acknowledgment.** `[DERIVED]` The Gale spoken acknowledgment is not used (author ruling of 2026-10-18), so there is no depth to count for him and no entry act for him to make or to receive.
 
-**The one place his own name-term is the operative address.** `[DERIVED]` **Before the Stone Tribunal he speaks in the sworn register like every other party — by wind-name, not by office and not by the plain sovereign form** — because the Tribunal's business is precisely the register the wind-name belongs to (§G16.4.7). **Kingdom open item 2, confirmed: the consequence is large — it puts a sovereign before the Tribunal under a name rather than an office.** **CONFIRMED for the Stone Tribunal's proceedings and rulings (kingdom §G16.1.7): wind-names for every party. A ruling the sovereign gives in formal court on a petition or dispute is an official court ruling too**
+**Before the Stone Tribunal.** `[DERIVED]` He holds a wind-name, as every party to a hearing must (the holding rule). The wind-name is not spoken as a form of address, and what he is called before the Tribunal is `OPEN-AUTHOR` (author, 2026-12-12). In the King's or the Queen's formal court (a ruling on a petition or a dispute) a person must hold a wind-name, it is not spoken as a form of address, and what a party is called there is `OPEN-AUTHOR` (author, 2026-12-13). (author-permitted correction, 2026-12-12)
 
-**When the sworn register is live for him.** `[DERIVED]` At the **Sovereign Ascension Oath** and the **Wind Crossing** (§7.5); in any **Stone Tribunal** proceeding; at **wind-sworn muster**; at the naming of witnesses aloud; and **at any moment he intends to be bound or moves a matter from ordinary to sworn weight** — at which point the change of name-term is itself the whole signal, and everyone in the room knows it in the same instant (§G16.1.2). **If he does not choose the wind-name, the standing, the open air and the hearers named aloud are the signal.** **Misuse in either direction is legible and never neutral:** a wind-name on a matter carrying no sworn weight **is a claim that it does**; in an official court ruling, a birth name where the wind-name is required is a refusal to be bound; elsewhere it is the ordinary default (§G16.1.3).
+**Where the wind-name is used.** `[DERIVED]` A wind-name is held, and it is not spoken as a form of address. It is spoken at the three wind-name rites (the Wind-Naming Rite Oath, the Sovereign Ascension Oath and the war declaration at the Wind Crossing, kingdom §G16.1.7), and it must be held for a sworn or binding matter, to enter a hearing and for anything in court (author, 2026-12-12). A matter is sworn by the act: he stands, in the open, in his own voice, with the hearers named aloud (kingdom §G16.1.6(iii)).
 
-**⚠️ THE WIND IS NOT A RECORD-KEEPER, AND THIS BINDS HIM AS IT BINDS EVERYONE.** `[ASKED]` Author ruling, closing kingdom open item 1: the palace-wind witnesses **at the Sovereign Ascension Oath and the Wind Crossing because those rites say so, and nowhere else.** It **does not extend by analogy. A speaker alone under the open sky has made no record** (§G16.2.10). An acknowledgment made to him and heard by **nobody who counts** leaves the exchange perfectly able to proceed — he may answer, business may be done — but **nothing said in it can afterwards be relied on**, and the Stone Tribunal will not adjudicate on it (§G16.2.6 Case B).
+**⚠️ THE WIND IS NOT A RECORD-KEEPER, AND THIS BINDS HIM AS IT BINDS EVERYONE.** `[ASKED]` Author ruling, closing kingdom open item 1: the palace-wind witnesses **at the Sovereign Ascension Oath and the Wind Crossing because those rites say so, and nowhere else.** It **does not extend by analogy. A speaker alone under the open sky has made no record** (§G16.2.10). A sworn or binding word said to him and heard by **nobody who counts** leaves the exchange perfectly able to proceed — he may answer, business may be done — but **nothing said in it can afterwards be relied on**, and the Stone Tribunal will not adjudicate on it (§G16.2.6 Case B).
 
 ---
 
-#### 5 — Error List — The Three Mistakes Most Likely When Drafting Him
+#### 5 — Error List — The Mistakes Most Likely When Drafting Him
 
 | # | Error | Severity | Rule / Section |
 |---|---|---|---|
-| 1 | **A Gale court official, staff member or petitioner addresses him as *"Your Majesty."*** The plain sovereign form is the **royal child's** ruled form; **an official speaks the acknowledgment.** A court in which the prince says *"Your Majesty"* and the seated officials say *"Wind-Crown, I stand in hearing"* is **the system working exactly as ruled** | **CRITICAL** | §G16.3 CAT-1; §G16.2; author ruling |
+| 1 | **A Gale court official, staff member or petitioner says "Your Majesty" or "Sire" to him** | *Superseded: no longer an error* | Author ruling, 2026-10-18 (Chapter Spec 1.1.1.005, Settled): Gale people say "Your Majesty" in a public setting and "Sire" in a private one. The row formerly graded "Your Majesty" from an official CRITICAL under §G16.3 CAT-1 and is kept as history |
 | 2 | **Words spoken to him treated as binding when no wind-named person who can afterwards be produced heard them** — or a solitary speaker's words treated as binding because the wind heard them, outside the two named rites | **CRITICAL** | §G16.2.5 condition 1; §G16.2.10; §G16.2.6 Case B |
-| 3 | **The acknowledgment written as a recurring per-line honorific to him.** It is an **entry act**, made once, re-made only on re-entering hearing or when the matter turns sworn. This is the commonest way to get the system wrong | **MINOR** | §G16.2.7 |
-| 4 | An honorific or possessive attached to his office-noun — *"His Wind-Crown," "my lord Wind-Crown."* The office-noun **points; it does not elevate** | **MINOR** | §G16.4.1 |
-| 5 | *"Governor"* written for the Long Coast Warden in his mouth | **MAJOR** | §G16.4.4 |
+| 3 | **A form the ruling sets aside written for him**: the spoken acknowledgment or its completion, or a wind-name as a form of address. Gale people say "Sire" in a private setting and "Your Majesty" in a public one | **MINOR** | Author ruling of 2026-10-18; author, 2026-12-12 |
+| 4 | *"Governor"* written for the Long Coast Warden in his mouth | **MAJOR** | §G16.4.4 |
 
 ---
 
 **Open and routed — nothing below is filled here.** `[AUTHOR-PENDING]`
 
-- **His wind-name is unset and uncoined**, as is every wind-name in the kingdom (Part 28 Area 20; kingdom open item 12). Every *[wind-name]* above is a **slot**, never a name. **Outside an official court ruling or the three named rites, read as [name].**
-- **Whether the office-noun vocative *"Wind-Crown"* is available to a peer sovereign or a foreign envoy, or is a Gale subject's form only** — kingdom open item 16, unset. **CAT-4's forms above are Area 16's and are unchanged by the question.**
-- **Whether the Stone Tribunal's proceedings run wholly in the sworn register, the sovereign included** — kingdom open item 2, `[DERIVED]`; **CONFIRMED (kingdom §G16.1.7).**
-- **Whether any figure of his court holds a Rule P29-13.7.4 long-service dispensation from the entry act** — kingdom open item 5; **no person holds one and none is invented.**
-- **All Gale military address** — registered at `gale-kingdom-military.md` §6.11 (§G16.5; kingdom open item 14, recorded there as resolved); **not this block's to supply.**
+- **What a soldier or a petitioner says on entering a hearing**, in place of the acknowledgment: `OPEN-AUTHOR`, asked by the first Chapter Spec that plans a Gale hearing (author, 2026-12-12). **What he is called before the Stone Tribunal** is `OPEN-AUTHOR` for the same reason, as is what a party is called in the sovereign's formal court (author, 2026-12-13).
+- **His wind-name is unset and uncoined**, as is every wind-name in the kingdom (Part 28 Area 20; kingdom open item 12).
+- **All Gale military address**: registered at `gale-kingdom-military.md` §6.11 (§G16.5; kingdom open item 14, recorded there as resolved); **not this block's to supply.**
+- ✅ **CLOSED by the address ruling of 2026-10-18 and the author's answers of 2026-12-12:** the office-noun vocative for a peer sovereign or envoy (kingdom open item 16); whether the Stone Tribunal's proceedings run wholly in the sworn register (kingdom open item 2); and whether any figure of his court holds a Rule P29-13.7.4 long-service dispensation from the entry act (kingdom open item 5), because the entry act is not used. (author-permitted correction, 2026-12-12)
 
 *[B — Address terms; governed by Part 29 Area 16 and by the Gale Relational Address System block on `gale-kingdom-state.md`; registered. Naming habit is Part 39 Layer L10 and lives in Section 11.]*
 
@@ -403,8 +420,9 @@ Aeries can shift between three forms:
 **Named Vehicles (Part 32):** None yet established; Dragon form may serve transport functions
 **CPM Holdings (Part 11):** Not yet established — kingdom-level CPM resources expected; to be defined in prose
 **Debts and Obligations (money):** OPEN-AREA
+**Treasury and Wealth (the W-Class social axis):** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Territory / Controlled Locations:**
-- Gale Kingdom sovereign territory (cross-ref: gale-kingdom.md)
+- Gale Kingdom sovereign territory (cross-ref: `ledger-worlds-location/gale-kingdom.md`)
 
 **Faction Resources Accessible:** All Gale Kingdom state resources; alliance access to Azure Sky Kingdom resources (informal)
 **Information Assets (Part 24):** Not yet established — to be defined in prose
@@ -426,8 +444,10 @@ Aeries can shift between three forms:
 **Belief That Blocks the Need:** "What is held must never be set down where people can see." `[ASKED]`
 **Part 30 Section 1.5 Arc Vector:** Part 30 §1.5, the Aeries arc vector ("The Dragon-King and the Weight of Blood"), as written and cited by name, read through the Section 1 slice. `[ASKED]`
 **Struggle Tiers Faced (1-6):** none recorded
+**Current Stakes:** OPEN-AREA
+**Surviving Catalyst Events:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
-*Motive Seed provenance: the five lines above were settled by the author on 2026-10-18 (the Settled note "Protagonist Thread Map, Aeries's five arc cells" of the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 005)). The wording is the Chapter Spec's Settled note, with nothing added; the slice that the arc-vector cell reads through is not spelled out there and none is invented here.*
+*Motive Seed provenance: the five lines above were settled by the author on 2026-10-18 (the Settled note "Protagonist Thread Map, Aeries's five arc cells" of Chapter Spec 1.1.1.005). The wording is the Chapter Spec's Settled note, with nothing added; the slice that the arc-vector cell reads through is not spelled out there and none is invented here.*
 
 **Open Questions / Scene-Seeds (Part 28 Area 17 supplementation):**
 - The author deferred how the two raids were found to Novel-Part 3 (settled). OPEN-AREA.
@@ -478,7 +498,7 @@ Aeries can shift between three forms:
 
 > **REGISTERED CONCEPT (author-locked) — THE HELD STORM + THE ONE WHO FLIES + APPROACHABLE, BOUND BY HIS WORD: three engines fused.** He is the wind's human-bearing vessel and takes it literally from inside: containment is his devotion, performed hourly, never finished — the dragon is not his secret, it is his liturgy, the thing he gives up each morning by putting on the man. Simultaneously, wind means FREEDOM first, and he is the least free person in his kingdom: the sky is where the whole of him exists at once. And he is genuinely warm and reachable — while absolutely bound by any word he gives.
 
-> **CANON DECISIONS (author-locked), binding on this register:** (1) **THE NIGHT FLIGHTS** — the annual ceremonial circuit is the only SANCTIONED flight; he goes up privately at night, far more often than anyone but Aalia knows, because a year is far too long. Small, harmless, and badly embarrassing to the crown if known: the wind's vessel sneaking out to be the wind. Immutable. (2) **THE PAUSE BEFORE THE PROMISE** — generous, warm and quick with everything EXCEPT a commitment; before any real promise, a deliberate, sometimes uncomfortably long pause while he checks whether he can carry it for thirty years. Past that pause it is permanent and never reopened. A fast yes means it was easy; a slow one means it is now forever. Immutable. (3) **THE ROOM WHERE HE SETS IT DOWN** — with Aalia the containment stands down; she alone has seen him not holding it; the re-sealing at their door each morning is a small daily loss both notice and never mention; she keeps the flights' secret because she is the reason he can come back down. And **SHE IS THE ONE WHO TELLS HIM NO** — in a kingdom that treats him as semi-sacred she contradicts him plainly, privately and occasionally before the Storm-Counsel; the single most valuable thing in his life, and he has said so exactly once. (4) **The warmth is a four-mode SYSTEM** (11.1 Group IV block). (5) **The fathering is a four-mode SYSTEM**, subject Aegon age 8 (11.1 Group IV block). (6) **The fight is a SYSTEM** — the offered way out, the contained fight, the answered ladder (11.1 Group VI block). (7) **Five species registrations** discharge Rule 39.36.1.1, spread across Layers (header list above). (8) **First kill was NOT decided at the interview** — the slot is registered at the derivation's best-supported reading and flagged for author ruling at Check #21; no kill history is invented (`L25-KILL-01`, 11.6 row 1). (9) **The Varya warmth is registered conduct** (`L08-GAP-04`, L14 cell): fictive-kin warmth toward Varya; NO contradiction pair is built on it (only the two locked pairs are registered).
+> **CANON DECISIONS (author-locked), binding on this register:** (1) **THE NIGHT FLIGHTS** — the annual ceremonial circuit is the only SANCTIONED flight; he goes up privately at night, far more often than anyone but Aalia knows, because a year is far too long. Small, harmless, and badly embarrassing to the crown if known: the wind's vessel sneaking out to be the wind. Immutable. (2) **THE PAUSE BEFORE THE PROMISE** — generous, warm and quick with everything EXCEPT a commitment; before any real promise, a deliberate, sometimes uncomfortably long pause while he checks whether he can carry it for thirty years. Past that pause it is permanent and never reopened. A fast yes means it was easy; a slow one means it is now forever. Immutable. (3) **THE ROOM WHERE HE SETS IT DOWN** — with Aalia the containment stands down; she alone has seen him not holding it; the re-sealing at their door each morning is a small daily loss both notice and never mention; she keeps the flights' secret because she is the reason he can come back down. And **SHE IS THE ONE WHO TELLS HIM NO** — in a kingdom that treats him as semi-sacred she contradicts him plainly, privately and occasionally before the Wind-Council (author-permitted correction, 2026-12-12); the single most valuable thing in his life, and he has said so exactly once. (4) **The warmth is a four-mode SYSTEM** (11.1 Group IV block). (5) **The fathering is a four-mode SYSTEM**, subject Aegon age 8 (11.1 Group IV block). (6) **The fight is a SYSTEM** — the offered way out, the contained fight, the answered ladder (11.1 Group VI block). (7) **Five species registrations** discharge Rule 39.36.1.1, spread across Layers (header list above). (8) **First kill was NOT decided at the interview** — the slot is registered at the derivation's best-supported reading and flagged for author ruling at Check #21; no kill history is invented (`L25-KILL-01`, 11.6 row 1). (9) **The Varya warmth is registered conduct** (`L08-GAP-04`, L14 cell): fictive-kin warmth toward Varya; NO contradiction pair is built on it (only the two locked pairs are registered).
 
 ---
 
@@ -494,7 +514,7 @@ Aeries can shift between three forms:
 - `B39-L01-PROX-06` — keeps a body's width of clear ground behind him and drifts to get it — wing-room; a tri-form body's proxemics carried into human form `[DERIVED]` *(§1 species; he closes distance toward others by his own act — `L13-DOWN-99` — and keeps the space behind himself)*
 - `B39-L01-TOUCH-08` — handles the injured and the young with a competence the rest of his conduct never shows; otherwise he touches almost nothing living `[DERIVED]` *(strength calibrated permanently downward; the extra beat of care from the locked hands, applied to persons)*
 - `B39-L01-OBJ-01` — sets everything down two-handed and level, as though every object were full `[DERIVED]` *(§1 species terms: the hands could crush, so nothing is ever handled casually)*
-- `B39-L01-ENTRY-06` — takes a fixed kind of position in any room: near the wind-aperture in a Gale hall, near open air in a foreign one `[DERIVED]` *(`gale-kingdom.md` §5.12 architecture; §2 wind affinity)*
+- `B39-L01-ENTRY-06` — takes a fixed kind of position in any room: near the wind-aperture in a Gale hall, near open air in a foreign one `[DERIVED]` *(`ledger-worlds-location/gale-kingdom.md` §5.12 architecture; §2 wind affinity)*
 - `B39-L01-EXIT-02` — completes a small closing act before going — and the act is the settling of his own hands as he rises `[DERIVED]` *(the locked settling motion given its exit form)*
 - `B39-L01-STARTLE-01` — goes rigid and utterly silent, and takes a full breath to come back; surprise is answered by holding harder `[DERIVED]` *(§1 containment logic)*
 - `B39-L01-BREATH-02` — one deliberate audible breath before anything that matters `[DERIVED]` *(the pause's somatic anchor)*
@@ -516,11 +536,11 @@ Aeries can shift between three forms:
 - `B39-L03-LEAK-99` — **HIS EYES CHANGE: under real emotion the grey goes deeper, the pupil wrong, weather moving in; it lasts a second and cannot be controlled; family read it instantly — strangers only register that they looked away** `[ASKED]` *(author-locked species registration 4 of 5; Rule 39.36.1.1; §1 eye-canon given its species mechanism)*
 - `B39-L03-UNFAKE-09` — fear: he cannot feign it even when feigning it would serve — the body of an apex form does not produce the display; the daily performance of fragility (`L04-ILLNESS-99`) is built around this gap `[DERIVED]` *(species terms)*
 - `B39-L03-JOY-10` — joy shows only in the absence of a habitual tension: the effort leaves the hands — the day his hands rest easy of themselves is a good day `[DERIVED]` *(pairs with the locked `L01-HANDS-07`)*
-- `B39-L03-ANGER-99` — anger goes aloft: it is spent on the sky, at night, and he returns emptied; the household reads only the absence `[DERIVED]` *(the locked night flights as the registered valve; no form specifics invented — the fact of flight is canon via the Gale Ascent, `gale-kingdom.md` §5.4)*
+- `B39-L03-ANGER-99` — anger goes aloft: it is spent on the sky, at night, and he returns emptied; the household reads only the absence `[DERIVED]` *(the locked night flights as the registered valve; no form specifics invented — the fact of flight is canon via the Gale Ascent, `ledger-worlds-location/gale-kingdom.md` §5.4)*
 
 - `B39-L04-CHRONIC-99` — runs dragon-hot; species-normal, not a condition — managed and unremarkable in company, unmanaged in exactly one room `[DERIVED]` *(§1 species; confirmed by the locked Room — "heat unmanaged" with Aalia — and the locked PIS-5 "heat rises")*
 - `B39-L04-OLDWOUND-01` — none registered `[N-A]` *(no canon wound exists; none invented)*
-- `B39-L04-WEATHER-99` — the wind settles him; still air is what unsettles, and he will move to where air moves `[DERIVED]` *(confirmed by the locked HE READS THE AIR; §2 affinity; `gale-kingdom.md` §5.12 wind-aperture architecture)*
+- `B39-L04-WEATHER-99` — the wind settles him; still air is what unsettles, and he will move to where air moves `[DERIVED]` *(confirmed by the locked HE READS THE AIR; §2 affinity; `ledger-worlds-location/gale-kingdom.md` §5.12 wind-aperture architecture)*
 - `B39-L04-ILLNESS-99` — **THE PERFORMED FRAGILITY (domestic face): he accepts bandages he does not need, lets healers treat him, convalesces on a man's schedule — a daily performance of human fragility nobody knows he is giving** `[ASKED]` `[SIGNATURE]` *(author-locked species registration 5 of 5, with `L25-HURT-99`; Rule 39.36.1.1)*
 - `B39-L04-AGING-99` — not yet visible; the Dragon-Human lifespan question is unbroached and he does not raise it `[DERIVED]` *(flagged to Part 3; no lifespan claim made here)*
 - `B39-L04-AUGMENT-01` — none; carries no augmentation `[N-A]` *(§2 TA 35%, cultivation-dominant; no Part 8 augmentation established)*
@@ -539,12 +559,12 @@ Aeries can shift between three forms:
 - `B39-L06-SPEED-99` — quick and generous with everything except a commitment; before anything binding, the interval — no exceptions, no apologies to the waiting room `[ASKED]` *(the locked PAUSE's decision-speed face)*
 - `B39-L06-INFO-99` — wants it said aloud; will not act on a written account until a voice stands behind it `[DERIVED]` *(`gale-kingdom-state.md` §7.1 the founding oath is deliberately unwritten; §7.7 word-is-wind — the oral-record culture as personal epistemology)*
 - `B39-L06-RISK-05` — risks freely with his own stake and never with another person's `[DERIVED]` *(§7.2 Honored Restraint as temperament)*
-- `B39-L06-HORIZON-03` — generational; plans past his own death and speaks of it plainly `[DERIVED]` *(six-reign stewardship, `gale-kingdom.md` §5.2; the thirty-year check inside the locked pause is this horizon applied to his own word)*
+- `B39-L06-HORIZON-03` — generational; plans past his own death and speaks of it plainly `[DERIVED]` *(six-reign stewardship, `ledger-worlds-location/gale-kingdom.md` §5.2; the thirty-year check inside the locked pause is this horizon applied to his own word)*
 - `B39-L06-ERROR-06` — traces the error to its process and fixes the process `[DERIVED]`
 - `B39-L06-ATTN-06` — attends to people over problems, always, even when the problem is urgent `[DERIVED]` *(confirmed by the locked warmth system; also the engine of the locked reachability cost, 11.3)*
 - `B39-L06-MEM-99` — **HE REMEMBERS EVERYTHING: total recall of conversations, faces, exact wording, the arrangement of a room decades ago — a formidable negotiator and a slightly frightening father; he has learned to pretend to forget, as a courtesy. THE REMEMBERED LIFE (warmth mode 4): he knows circumstances, asks by name years later, accurately** `[ASKED]` `[SIGNATURE]` *(author-locked species registration 3 of 5; Rule 39.36.1.1; the species base and its warm application registered on one line)*
 - `B39-L06-RULE-07` — holds himself to a stricter standard than the rule requires `[DERIVED]` *(§7.7 the word-is-wind reputation is serviced personally)*
-- `B39-L06-TIME-06` — keeps time by winds and season-marks rather than a clock; Gale's year runs on the first great wind and the storm-kite season `[DERIVED]` *(`gale-kingdom.md` §5.4)*
+- `B39-L06-TIME-06` — keeps time by winds and season-marks rather than a clock; Gale's year runs on the first great wind and the storm-kite season `[DERIVED]` *(`ledger-worlds-location/gale-kingdom.md` §5.4)*
 - `B39-L06-DILEM-04` — applies a fixed personal tiebreaker used for years: the institution outlives the person — and the cost of that choice is paid in public `[DERIVED]` *(coheres with `L18-COLLIDE-08`; cross-ref honored: `aegon.md` records "his father chooses the institution every time")*
 
 - `B39-L07-MODE-99` — aerial: thinks from above — problems arrive as ground seen from altitude, in wholes and approaches and weather-over-terrain, and must be translated downward to be said at all `[DERIVED]` *(§1 tri-form; §2 aerial capability)*
@@ -570,7 +590,7 @@ Aeries can shift between three forms:
 - `B39-L09-MECH-06` — under-detail: an answer so brief it forecloses follow-up `[DERIVED]` *(omission's operating arm; the performed flinch lives at `L04-ILLNESS-99`/`L25-HURT-99`, not here)*
 - `B39-L09-TELL-99` — the settling motion vanishes: hands still WITHOUT the small settling beat are the tell — effortless stillness means performance `[DERIVED]` *(inversion of the locked `L01-HANDS-07`; legible to exactly the people who know the settling motion exists)*
 - `B39-L09-CONCEAL-01` — his real capability: what the body shrugs off, and what the full form is and can do — concealed as standing policy `[ASKED]` *(the locked HARD TO HURT AND HIDES IT, plus §1 "not the entire form"; the daily performance is its instrument)*
-- `B39-L09-HOLD-07` — tells exactly one person and considers that within the terms: Aalia `[DERIVED]` *(§7.2 the storm-keeper counter-sign made personal)*
+- `B39-L09-HOLD-07` — tells exactly one person and considers that within the terms: Aalia `[DERIVED]` *(§7.2 the Queen's counter-sign made personal)*
 - `B39-L09-CAUGHT-01` — concedes immediately and completely `[DERIVED]` *(a caught omission is treated as a debt come due; the account is settled on the spot)*
 - `B39-L09-DISCLOSE-09` — discloses to a fixed named confidant regardless of relevance: the Queen `[DERIVED]` *(§7 marriage bond; `L17-BOND-07`)*
 - `B39-L09-OTHERS-07` — tells the subject that he knows, immediately, as a courtesy `[DERIVED]` *(kingly plainness; spoken-word epistemology)*
@@ -603,7 +623,7 @@ Aeries can shift between three forms:
 - `B39-L12-CONCEDE-05` — concedes on substance and holds absolutely on form; the form is the oath-carrier, the substance is negotiable weather `[DERIVED]`
 - `B39-L12-NOTRADE-01` — people; will not include a person as a term of any agreement `[DERIVED]`
 - `B39-L12-WEAK-01` — names the weakness aloud and negotiates from it openly `[DERIVED]` *(the plain register at the table)*
-- `B39-L12-GIFT-08` — gives a specific customary gift on a fixed occasion and nothing at other times: the festival's inscribed storm-kite `[DERIVED]` *(`gale-kingdom.md` §5.4)*
+- `B39-L12-GIFT-08` — gives a specific customary gift on a fixed occasion and nothing at other times: the festival's inscribed storm-kite `[DERIVED]` *(`ledger-worlds-location/gale-kingdom.md` §5.4)*
 - `B39-L12-SUBORD-04` — protects the other side's subordinates from their own principal's displeasure, visibly `[DERIVED]`
 - `B39-L12-CLOSE-02` — takes a spoken word and a hand; the paper follows for the ally's comfort, the word already bound `[DERIVED]` *(§7.5 oral-record culture — and the locked pause precedes every such closing)*
 - `B39-L12-AFTER-04` — never mentions the agreement again and is offended when others do — a kept word needs no discussion `[DERIVED]` *(confirmed by the locked "never reopened")*
@@ -640,12 +660,12 @@ Aeries can shift between three forms:
 - `B39-L15-ORDER-07` — gives the order and states what will happen if it fails; an order is a weighed word with its cost attached `[DERIVED]`
 - `B39-L15-DELEG-99` — delegates the machinery completely and does not check until the deadline — and then handles personally anything that arrives as a person rather than a paper, including what should have been delegated `[DERIVED]` *(confirmed by the locked sub-optimality: the person in front of him is real and the schedule is not — 11.3)*
 - `B39-L15-DISSENT-01` — invites it explicitly before deciding and closes it absolutely after `[DERIVED]` *(§7.2 Singular Legitimacy; §7.3 the Wind-Council exists to be heard; cross-ref honored — `aegon.md` cites this exact code; the one standing exception to "closed after" is registered in the Aalia cell: she tells him no, and he has institutionalized it)*
-- `B39-L15-BLAME-05` — takes credit as the office's due and does not consider it personal `[DERIVED]` *(§7.2 vessel doctrine: the deed is the Wind-Crown's)*
+- `B39-L15-BLAME-05` — takes credit as the office's due and does not consider it personal `[DERIVED]` *(§7.2 vessel doctrine: the deed belongs to the King's office; author-permitted correction, 2026-12-12)*
 - `B39-L15-ROOM-99` — holds the room by displacement: the air reorganizes around where he is, and the seating follows `[DERIVED]` *(§1)*
 - `B39-L15-RECV-10` — thanks the reporter by name, the one courtesy never omitted `[DERIVED]` *(the remembered life in command form)*
-- `B39-L15-ANNOUNCE-07` — announces the decision as the institution's rather than his own `[DERIVED]` *(§7.2 edicts issue from the Wind-Crown)*
+- `B39-L15-ANNOUNCE-07` — announces the decision as the institution's rather than his own `[DERIVED]` *(§7.2 edicts issue from the King's office; author-permitted correction, 2026-12-12)*
 - `B39-L15-FAIL-01` — corrects immediately and privately, then never refers to it again `[DERIVED]`
-- `B39-L15-DEGRADE-05` — becomes ceremonial: falls back on protocol as the last available structure; under loss, the Silent Vigil's grammar becomes his command style `[DERIVED]` *(`gale-kingdom.md` §5.4)*
+- `B39-L15-DEGRADE-05` — becomes ceremonial: falls back on protocol as the last available structure; under loss, the Silent Vigil's grammar becomes his command style `[DERIVED]` *(`ledger-worlds-location/gale-kingdom.md` §5.4)*
 
 - `B39-L16-CORRECT-99` — **HE ANSWERS EVERYTHING TRUTHFULLY (father mode 2): real answers at full weight, unsoftened — on power, the throne, the doctrine, the cost; the boy's questions are treated as entitled to the truth** `[ASKED]` *(author-locked; the full system block follows)*
 
@@ -673,7 +693,7 @@ Aeries can shift between three forms:
 - `B39-L17-END-01` — not applicable; no ended bond registered `[N-A]`
 
 - `B39-L18-WEIGHT-99` — **THE PAUSE BEFORE THE PROMISE: generous, warm and quick with everything EXCEPT a commitment; before any real promise, a deliberate, sometimes uncomfortably long pause while he checks whether he can carry it for thirty years; past that pause it is permanent and never reopened — a fast yes means it was easy; a slow one means it is now forever** `[ASKED]` `[SIGNATURE]` `[IMMUTABLE]` *(author-locked; word-is-wind concentrated into one man; sworn words are stone, unsworn words are weather — cross-refs to the sharp word-grading honored: `aegon.md`/`varys.md` park this dimension-family as Aeries-side values)*
-- `B39-L18-FORM-04` — a physical act: an object exchanged, a mark made, a hand on something — the hand on Aerion's Landing Stone, where the kingdom itself was sworn `[DERIVED]` *(cross-ref honored: `aegon.md` records this exact code imitated exactly; `gale-kingdom.md` §5.2/§5.3)*
+- `B39-L18-FORM-04` — a physical act: an object exchanged, a mark made, a hand on something — the hand on Aerion's Landing Stone, where the kingdom itself was sworn `[DERIVED]` *(cross-ref honored: `aegon.md` records this exact code imitated exactly; `ledger-worlds-location/gale-kingdom.md` §5.2/§5.3)*
 - `B39-L18-COLLIDE-08` — chooses the institution over the person, every time, at visible cost `[DERIVED]` *(§7.2 the vessel doctrine decides collisions; the cost clause is what keeps it tragic rather than cold)*
 - `B39-L18-COST-02` — pays and names the cost precisely, so the beneficiary knows `[DERIVED]` *(a king who hides the price teaches his court that oaths are free)*
 - `B39-L18-BREAKER-03` — reports it formally, whatever the personal relationship — breach belongs to the Stone Tribunal, not to the king's temper `[DERIVED]` *(§7.3)*
@@ -682,7 +702,7 @@ Aeries can shift between three forms:
 
 **Group V — World (L19–L23)**
 
-- `B39-L19-CONFORM-01` — exemplary; holds the code more exactly than the code requires — he is the code's living referent `[DERIVED]` *(§7.2 the wind-bearer IS the doctrine's body; the seam below registers no departure)*
+- `B39-L19-CONFORM-01` — exemplary; holds the code more exactly than the code requires — he is the code's living referent `[DERIVED]` *(§7.2 the King IS the doctrine's body; the seam below registers no departure)*
 - `B39-L19-SEAM-01` — no departure from the code; conformance shown costly (the cost `L19-CONFORM-01` already carries) `[DERIVED]` *(Rule 39.23.1.2: a member who conforms perfectly registers `B39-L19-SEAM-01`; the cost is carried at `B39-L19-CONFORM-01`; matches the member entry in `gale-kingdom-state.md`, Collective Behavior Code)*
 - `B39-L19-INGROUP-09` — the physical register opens in-group: contact, proximity and shared space that never occur outside — family is the company in which the body is allowed `[DERIVED]`
 - `B39-L19-OUTGROUP-99` — the same reachable courtesy across the border; the warmth does not stop at the frontier — what stops is disclosure `[DERIVED]` *(the locked warmth system extended to outsiders; the ambassador gets the unhurried hearing too)*
@@ -690,21 +710,21 @@ Aeries can shift between three forms:
 - `B39-L19-GUEST-06` — accepts hospitality fully as a matter of trust, whatever the risk `[DERIVED]` *(§7 the alliance's living substrate; refusal would be a statement)*
 - `B39-L19-FRICTION-01` — names the friction openly and proposes a working arrangement `[DERIVED]` *(§7.5 the session-format machinery is this conduct fossilized into treaty)*
 - `B39-L19-CRIT-04` — asks for the specific instance and will not engage with generalities `[DERIVED]`
-- `B39-L19-PLACE-02` — one named place produces a specific behavior found nowhere else: Aerion's Landing Stone and its precinct — there he stands unbraced, the one place on the ground where the containment is allowed to rest a degree `[DERIVED]` *(`gale-kingdom.md` §5.2/§5.3; the founder flew into the last storm, and the sixth reign stands at the landing place without holding)*
+- `B39-L19-PLACE-02` — one named place produces a specific behavior found nowhere else: Aerion's Landing Stone and its precinct — there he stands unbraced, the one place on the ground where the containment is allowed to rest a degree `[DERIVED]` *(`ledger-worlds-location/gale-kingdom.md` §5.2/§5.3; the founder flew into the last storm, and the sixth reign stands at the landing place without holding)*
 
 - `B39-L20-HANDS-01` — held in the prescribed position exactly, for the whole duration, without strain — ceremony is the one place the stillness costs nothing, because the rite holds the hands for him `[DERIVED]` *(inversion of the locked `L01-HANDS-07`)*
 - `B39-L20-PREC-99` — precedence assembles around him; he stands where he stands and the order is wherever he is `[DERIVED]` *(apex sovereign; §1)*
 - `B39-L20-SEAL-01` — reads the document fully before signing, however long the room waits — a nightly sequence with a pause between reading and sealing: the pause is where a word becomes stone `[DERIVED]` *(cross-ref honored: `aegon.md` records this exact code "observed nightly and imperfectly reproduced" — "performs his father's seal without the pauses"; the locked pause's clerical form)*
 - `B39-L20-DEVIATE-01` — nowhere; violation genuinely distresses him `[DERIVED]` *(the rite is load-bearing to the vessel)*
 - `B39-L20-URGENT-07` — completes the form faster rather than skipping any of it — you do not skip masonry `[DERIVED]`
-- `B39-L20-DEAD-01` — full cultural observance, exactly, whoever the dead person was `[DERIVED]` *(the Silent Vigil kept whole, `gale-kingdom.md` §5.4)*
+- `B39-L20-DEAD-01` — full cultural observance, exactly, whoever the dead person was `[DERIVED]` *(the Silent Vigil kept whole, `ledger-worlds-location/gale-kingdom.md` §5.4)*
 - `B39-L20-FAITH-01` — full and sincere observance; the wind is real to the vessel `[DERIVED]` *(§7.2 held from inside)*
 - `B39-L20-PRIVATE-06` — a physical circuit: the same route, the same checks, the same order — the nightly walk of the ward-perimeter of a palace that has no walls `[DERIVED]` *(`aerie-palace.md`; the king checks the wind that is the wall; pairs with `L20-SEAL-01` as the night office's two ground-bound halves — the third half is not on the ground)*
 
 - `B39-L21-ASSEMBLY-07` — speaks briefly on principle, whatever the occasion warrants — every public word is expensive because his words bind `[DERIVED]`
 - `B39-L21-STREET-02` — stops constantly; knows the traders and is known `[DERIVED]` *(THE KING WHO COMES TO YOU in the street; the remembered life keeps the names)*
 - `B39-L21-KNOWN-08` — asks the recognizer's name and uses it `[DERIVED]`
-- `B39-L21-UNKNOWN-99` — has never once been unrecognized inside his own kingdom; abroad, anonymity is a costume he wears badly `[DERIVED]` *(§1 scale; `gale-kingdom.md` §5.10 rarity of full-blooded Dragon-Humans)*
+- `B39-L21-UNKNOWN-99` — has never once been unrecognized inside his own kingdom; abroad, anonymity is a costume he wears badly `[DERIVED]` *(§1 scale; `ledger-worlds-location/gale-kingdom.md` §5.10 rarity of full-blooded Dragon-Humans)*
 - `B39-L21-CROWD-08` — conspicuous in it by build and bearing, and used to being so; the crowd parts the way air does `[DERIVED]`
 - `B39-L21-PANIC-04` — holds position and becomes a fixed point others gather to `[DERIVED]` *(§1 the anchor conduct)*
 - `B39-L21-AFTER-99` — seeks altitude after the public self: the high terrace, the open air; the household leaves it empty after audiences `[DERIVED]` *(the ground-level face of the valve; the flights themselves stay secret at `L23-OFFDUTY-99`)*
@@ -724,7 +744,7 @@ Aeries can shift between three forms:
 - `B39-L23-OWN-01` — owns almost nothing by choice `[DERIVED]` *(the vessel travels light; what he keeps is stones and kites)*
 - `B39-L23-SPACE-01` — bare and ordered, and open to the air; nothing decorative `[DERIVED]` *(the wind is the room's one ornament)*
 - `B39-L23-ROUTINE-04` — routine at the end of the day only, as a closing — the night office: seal, circuit, sky `[DERIVED]` *(`L20-SEAL-01` + `L20-PRIVATE-06` + `L23-OFFDUTY-99` assembled into the day's shape)*
-- `B39-L23-OFFDUTY-99` — **THE NIGHT FLIGHTS: the annual ceremonial circuit is the only SANCTIONED flight — and he goes up privately at night, far more often than anyone but Aalia knows, because a year is far too long; small, harmless, and badly embarrassing to the crown if known: the wind's vessel sneaking out to be the wind** `[ASKED]` `[SIGNATURE]` `[IMMUTABLE]` *(author-locked, canon decision 1; the sky is where the whole of him exists at once; no form specifics invented — the fact of sovereign flight is canon via the Gale Ascent, `gale-kingdom.md` §5.4)*
+- `B39-L23-OFFDUTY-99` — **THE NIGHT FLIGHTS: the annual ceremonial circuit is the only SANCTIONED flight — and he goes up privately at night, far more often than anyone but Aalia knows, because a year is far too long; small, harmless, and badly embarrassing to the crown if known: the wind's vessel sneaking out to be the wind** `[ASKED]` `[SIGNATURE]` `[IMMUTABLE]` *(author-locked, canon decision 1; the sky is where the whole of him exists at once; no form specifics invented — the fact of sovereign flight is canon via the Gale Ascent, `ledger-worlds-location/gale-kingdom.md` §5.4)*
 - `B39-L23-ANIMAL-99` — **ANIMALS WILL NOT SETTLE NEAR HIM: horses shy, dogs will not lie down, birds leave the colonnade; lifelong, unfixable, arranged around so smoothly nobody comments — but he notices every time, and it reliably saddens him** `[ASKED]` `[SIGNATURE]` *(author-locked species registration 2 of 5; Rule 39.36.1.1; cross-ref honored: `aegon.md` registers the pointed household contrast — the son is the one they come to)*
 - `B39-L23-CHILD-01` — addresses them exactly as adults, and children generally like it `[DERIVED]` *(and children notice the stillness before adults do — the locked `L01-STILL-01` clause; the two facts meet in every nursery the king visits)*
 - `B39-L23-SUPER-02` — one specific observance kept privately and denied publicly: for the Returning Wing, he leaves the sky-door open — while the crown, in his own standing words, neither affirms nor refutes `[DERIVED]` *(`gale-kingdom-state.md` §7.7; a flying king keeps his own counsel about who else might be circling)*
@@ -732,7 +752,7 @@ Aeries can shift between three forms:
 
 **Group VI — Practice and Power (L24–L26)**
 
-- `B39-L24-SESSION-05` — late at night, when the day's obligations are discharged — practice is the last act of the night office `[DERIVED]` *(the wind over the plateau at night, `gale-kingdom.md` §5.7)*
+- `B39-L24-SESSION-05` — late at night, when the day's obligations are discharged — practice is the last act of the night office `[DERIVED]` *(the wind over the plateau at night, `ledger-worlds-location/gale-kingdom.md` §5.7)*
 - `B39-L24-PLACE-03` — outdoors only, in all weathers — wind cultivation happens in wind `[DERIVED]` *(§2 Sovereignty—Wind; Class 4–5 ambient; the unwalled palace makes outdoors the palace's own condition)*
 - `B39-L24-BREAK-04` — requires a specific person present: Aalia `[DERIVED]` *(a breakthrough is an unheld moment, and there is one licensed witness of the unheld — the locked Room's practice consequence)*
 - `B39-L24-POST-03` — tells one specific person before anyone else `[DERIVED]` *(`L17-BOND-07`)*
@@ -900,7 +920,7 @@ The warmth system (`B39-L13-DOWN-99`, `B39-L10-LISTEN-99`, `B39-L11-CONCEAL-01`,
 His refusal to be hurried is genuinely expensive: windows close, allies commit elsewhere, situations deteriorate while the King takes the pause; Gale is known as the kingdom you cannot get a fast answer from (`L18-REFUSE-06`, `L06-SPEED-99`, `L22-PACE-10` are its instruments; `L33-REP-07` carries its reputation face). **Costs him:** outcomes — materially worse ones, accepted knowingly; and eventually lives, when a window that closed was somebody's. **Paid on the page at:** not yet — first payment due in the Area where the reader watches a window close during the pause and no one blames him aloud.
 
 **Costly Behavior 2 — HE SPENDS HIMSELF ON REACHABILITY.** `[ASKED]`
-The walks, workshops, unhurried hearings and remembered names consume the sovereign's hours at a rate his officers consider indefensible; he is chronically stretched (`L13-DOWN-99`, `L10-LISTEN-99`, `L21-STREET-02`, `L15-DELEG-99` are its instruments). **Costs him:** the hours — and the margin; the kingdom's most contained man runs his days with no slack at all. **Paid on the page at:** not yet. *(The Chapter Spec (Phase 1, Section 1, Part 1, Chapter 005) planned a first payment, and the author deferred it at the build.)*
+The walks, workshops, unhurried hearings and remembered names consume the sovereign's hours at a rate his officers consider indefensible; he is chronically stretched (`L13-DOWN-99`, `L10-LISTEN-99`, `L21-STREET-02`, `L15-DELEG-99` are its instruments). **Costs him:** the hours — and the margin; the kingdom's most contained man runs his days with no slack at all. **Paid on the page at:** not yet. *(Chapter Spec 1.1.1.005 planned a first payment, and the author deferred it at the build.)*
 
 **Sub-Optimal Tendency — `B39-L36-SUBOPT-99`:** he accepts a materially worse outcome rather than commit before he is certain he can carry it thirty years; and he handles personally what should be delegated, because the person in front of him is real and the schedule is not. `[ASKED]`
 **Off-Register Allowance — `B39-L36-OFFREG-07`:** occurs after victory, not after defeat, which nobody expects. Used this Section: no.
@@ -911,12 +931,12 @@ The walks, workshops, unhurried hearings and remembered names consume the sovere
 
 *[One line per beat a rule owes this character, in the form rule · code · shown in Area NN or OPEN. Opened with the registration and written at Gate 2 by the Post-Write Ledger Update (Part 39 Rule 39.41.5.2).]*
 
-| Rule | Code | Not yet established in prose |
+| Rule | Code | Shown in Area |
 |---|---|---|
-| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-06` | Not yet established in prose |
-| Rule 39.17.1.1, the mask shown both sides (his public-private divergence is `B39-L13-MASK-99`, the holding) | `B39-L13-MASK-99` | Not yet established in prose |
+| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-06` | OPEN |
+| Rule 39.17.1.1, the mask shown both sides (his public-private divergence is `B39-L13-MASK-99`, the holding) | `B39-L13-MASK-99` | OPEN |
 | Rule 39.22.1.1, the oath rendered at its cost (his registered oath-conduct is `B39-L18-WEIGHT-99`, immutable) | `B39-L18-WEIGHT-99` | OPEN |
-| Rule 39.23.1.2, the `B39-L19-SEAM-01` clause: perfect conformance shown as costly (the cost is carried at `B39-L19-CONFORM-01`) | `B39-L19-SEAM-01` | Not yet established in prose |
+| Rule 39.23.1.2, the `B39-L19-SEAM-01` clause: perfect conformance shown as costly (the cost is carried at `B39-L19-CONFORM-01`) | `B39-L19-SEAM-01` | OPEN |
 | Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
 
 *No line is owed for Rule 39.15.1.1 (no `B39-L11-MECH-10`). Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it.*
@@ -940,23 +960,23 @@ The walks, workshops, unhurried hearings and remembered names consume the sovere
 
 ### 11.4a — Relational Behavior Matrix (Layer L14)
 
-**Aeries → Aalia (wife, queen, storm-keeper; the most significant registered relationship).** `L14-DELTA-99` THE ROOM WHERE HE SETS IT DOWN: with her the containment stands down — the hands move, the stillness breaks, the heat goes unmanaged; she alone has seen him not holding it (`L17-AFFECT-99`, author-locked). And SHE IS THE ONE WHO TELLS HIM NO: in a kingdom that treats him as semi-sacred she contradicts him plainly, privately and occasionally before the Storm-Counsel — the single most valuable thing in his life, and he has said so exactly once (the one standing exception to `L15-DISSENT-01`'s "closed after"). `L14-TRIGGER-06` she is the reason he can come back down — the landing that makes the sky survivable. `L14-PHYSICAL` the re-sealing at their door each morning: a small daily loss both notice and never mention; and the flights' secret, kept by her hand. `L14-FORBIDDEN` the morning loss, in words — neither has ever named it; and the question of what the containment costs her to watch. `L14-STABILITY-01` stable — nine settled pre-story years. `L14-WITNESS-02` the delta disappears in company and returns behind their door. *(Address per §7: first name, private.)*
+**Aeries → Aalia (wife, queen; the most significant registered relationship).** `L14-DELTA-99` THE ROOM WHERE HE SETS IT DOWN: with her the containment stands down — the hands move, the stillness breaks, the heat goes unmanaged; she alone has seen him not holding it (`L17-AFFECT-99`, author-locked). And SHE IS THE ONE WHO TELLS HIM NO: in a kingdom that treats him as semi-sacred she contradicts him plainly, privately and occasionally before the Wind-Council (author-permitted correction, 2026-12-12) — the single most valuable thing in his life, and he has said so exactly once (the one standing exception to `L15-DISSENT-01`'s "closed after"). `L14-TRIGGER-06` she is the reason he can come back down — the landing that makes the sky survivable. `L14-PHYSICAL` the re-sealing at their door each morning: a small daily loss both notice and never mention; and the flights' secret, kept by her hand. `L14-FORBIDDEN` the morning loss, in words — neither has ever named it; and the question of what the containment costs her to watch. `L14-STABILITY-01` stable — nine settled pre-story years. `L14-WITNESS-02` the delta disappears in company and returns behind their door. *(Address per §7: first name, private.)*
 
 **Aeries → Aegon (son and heir, age 8).** `L14-DELTA-99` THE FATHER SYSTEM governs (11.1 Group IV block): flies with him (on his visits home and in the holidays, since he lodges in Azorion for the school term) — the one thing entirely outside the crown, quietly the most important instruction he will ever give, that the sky is not a duty (Aalia knows; nobody else); answers everything truthfully at full weight; lets him lose nothing yet — the childhood defended from the throne, his most calculated act, misread by the court as indulgence; teaches by doing it beside him. `L14-TRIGGER-06` responsibility — he knows exactly what age the containment starts, and is buying every year he can. `L14-PHYSICAL` the shared night sky; on the ground, present and rarely touching — the strength never rests on the child. `L14-FORBIDDEN` no statecraft yet; no expectations voiced; and the containment's coming cost, never described to the boy. `L14-STABILITY-01` stable. `L14-WITNESS-04` the flights exist only unwitnessed; on the ground the father-register runs in company without apology. ***L34-KNOWN discovery seam (`aegon.md` §11.2 row 9):* he is the character who knows the origin of the boy's oath-conduct that the boy does not — the word-grading transmitted whole, `L16-UNMEANT-99`; the knowing side of a planned discovery scene.** *(Address per §7: "Father", every register.)*
 
-**Aeries → Varys (peer sovereign, friend; the Accord's living substrate).** `L14-DELTA-07` the humor register opens fully — the plain humor at eye level, given and returned; `L14-DELTA-03` the exchange register loosens with it. `L14-TRIGGER-05` the one adult equal whose competence he can admire without weighing it. `L14-PHYSICAL` reserved. `L14-FORBIDDEN` reserved — the two kings' unspoken subjects carry treaty weight and are the author's. `L14-STABILITY-01` stable — the friendship is canonically the Accord's reinforcing substrate (`gale-kingdom.md` §5.9). `L14-WITNESS-04` changes by who is present: the §7 Locked address transition (formal opening → first names for the working session) is the visible half of this cell. *(Pointer, Part 43 Rule 43.4.2.3: see Evolution Entry 1, Section 14. By the author's ruling of 2026-11-03 a banter and play register with Varys is added beside this cell; the cell stays as written.)*
+**Aeries → Varys (peer sovereign, friend; the Accord's living substrate).** `L14-DELTA-07` the humor register opens fully — the plain humor at eye level, given and returned; `L14-DELTA-03` the exchange register loosens with it. `L14-TRIGGER-05` the one adult equal whose competence he can admire without weighing it. `L14-PHYSICAL` reserved. `L14-FORBIDDEN` reserved — the two kings' unspoken subjects carry treaty weight and are the author's. `L14-STABILITY-01` stable — the friendship is canonically the Accord's reinforcing substrate (`ledger-worlds-location/gale-kingdom.md` §5.9). `L14-WITNESS-04` changes by who is present: the §7 Locked address transition (formal opening → first names for the working session) is the visible half of this cell. *(Pointer, Part 43 Rule 43.4.2.3: see Evolution Entry 1, Section 14. By the author's ruling of 2026-11-03 a banter and play register with Varys is added beside this cell; the cell stays as written.)*
 
 **Aeries → Varya (fictive niece).** `L14-DELTA-04` the expression opens past its usual latency: the warmth arrives unweighed — fictive-kin warmth toward Varya (`L08-GAP-04`). `L14-TRIGGER-99` her bond to Aegon, and the child herself — the smallest person near the storm, held for most carefully. `L14-PHYSICAL` reserved. `L14-FORBIDDEN` reserved. `L14-STABILITY-01` stable. `L14-WITNESS-01` unchanged by company. *(Address per §7: "Uncle Aeries" private, "King Aeries" public — her side registered in her registered file: no delta from her baseline courtesy.)*
 
 **Aeries → Valia (ally by extension).** `L14-DELTA-01` minimal delta: the standard reachable courtesy, warmly and without special register. `L14-TRIGGER-01` office and alliance. `L14-PHYSICAL` reserved. `L14-FORBIDDEN` reserved. `L14-STABILITY-01` stable. `L14-WITNESS-01` unchanged.
 
-**Aeries → mentors / rivals / named court personnel:** `[N-A]` — none established in canon (§7 "not yet established"); entries reserved, not invented.
+**Aeries → mentors / rivals:** `[N-A]` — none established in canon (§7 "not yet established"); entries reserved, not invented. The court persons named in §7 are Tier D rows of `ledger-character-side/_tier-d.md` and carry no entry here.
 
 ---
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** **Gale Kingdom ruling state — BOUND, LIVE CODE.** The Part 37 Area 2.6 Collective Behavior Code block was registered at `ledger-people-society-faction/gale-kingdom-state.md` from two author-locked elements, and King Aeries is the first of its **five bound members**. The code's shared conduct is **FEW RULES, ABSOLUTE** (the wall-less palace as a whole culture; wards, not walls; very few regulations and none of them bendable by anyone for any reason; members do not ask permission for most things because there is no permission apparatus, and members never test the few lines, not even jokingly) and **SPOKEN INTO THE WIND** (nothing binding is written; a promise is made standing, outdoors, before witnesses, with the witnesses named aloud; the trail of an agreement is the people who heard it; a paper promise is distrusted on its face; being asked to put it in writing is a small insult). The code resolves the §7.3/§7.4 counter-sign from those two elements: **a Gale counter-sign is not a second mark, it is a second voice** — the storm-keeper standing and speaking the order too, outdoors, before named witnesses — and an order for military force the storm-keeper has not spoken is not a weak order, it is not an order. Also bound: the **Wind-Crown** itself — the executive office whose doctrine (Oath-Under-Wind, Singular Legitimacy, Honored Restraint) he is the living referent of; and the **Stormwing Order** as his standing guard context. **Aerie Palace precinct, location code now REGISTERED** *(Author ruling, 2026-10-18; it was pending until then)*: the location-form code THE OPEN EDGE is registered in `aerie-palace.md`, Collective Behavior Code block, Registered 2026-10-18 (two provisions, NO WALL AND NO WAITING ROOM and SAID STANDING, IN THE OPEN); it binds anyone standing in the palace, member or not, and it adds, alters or implies no Part 39 dimension line of his and registers no `L19-PLACE` line. The faction block's note that it declines to author the palace's own code stands: the palace's code is the location file's.
+**Active collective codes:** **Gale Kingdom ruling state — BOUND, LIVE CODE.** The Part 37 Area 2.6 Collective Behavior Code block was registered at `ledger-people-society-faction/gale-kingdom-state.md` from two author-locked elements, and King Aeries is the first of its **five bound members**. The code's shared conduct is **FEW RULES, ABSOLUTE** (the wall-less palace as a whole culture; wards, not walls; very few regulations and none of them bendable by anyone for any reason; members do not ask permission for most things because there is no permission apparatus, and members never test the few lines, not even jokingly) and **SPOKEN INTO THE WIND** (nothing binding is written; a promise is made standing, outdoors, before witnesses, with the witnesses named aloud; the trail of an agreement is the people who heard it; a paper promise is distrusted on its face; being asked to put it in writing is a small insult). The code resolves the §7.3/§7.4 counter-sign from those two elements: **a Gale counter-sign is not a second mark, it is a second voice** — the Queen standing and speaking the order too, outdoors, before named witnesses — and an order for military force the Queen has not spoken is not a weak order, it is not an order. Also bound: the King's office itself — the executive office whose doctrine (Oath-Under-Wind, Singular Legitimacy, Honored Restraint) he is the living referent of; and the **Stormwing Order** as his standing guard context (author-permitted correction, 2026-12-12). **Aerie Palace precinct, location code now REGISTERED** *(Author ruling, 2026-10-18; it was pending until then)*: the location-form code THE OPEN EDGE is registered in `aerie-palace.md`, Collective Behavior Code block, Registered 2026-10-18 (two provisions, NO WALL AND NO WAITING ROOM and SAID STANDING, IN THE OPEN); it binds anyone standing in the palace, member or not, and it adds, alters or implies no Part 39 dimension line of his and registers no `L19-PLACE` line. The faction block's note that it declines to author the palace's own code stands: the palace's code is the location file's.
 **Conformance — `L19-CONFORM-01`:** exemplary — holds the code more exactly than the code requires; he is the code's body. Per Rule 39.23.1.2 the cost is shown: the exemplar cannot be seen to rest, which is one more thing the containment carries.
 **Deviation seam — `L19-SEAM-01`:** no departure from the code; conformance shown costly (the cost `L19-CONFORM-01` already carries).
 **Rank modulation — `L19-RANKMOD-99`:** none available upward — no superior exists; registered as the reciprocal: he notices exactly what stops in a room when he enters it, and pretends he does not.
@@ -1018,7 +1038,7 @@ The walks, workshops, unhurried hearings and remembered names consume the sovere
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -1032,6 +1052,7 @@ The walks, workshops, unhurried hearings and remembered names consume the sovere
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -1048,12 +1069,14 @@ The walks, workshops, unhurried hearings and remembered names consume the sovere
 
 *[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
 
+**Reset note:** none (author-permitted correction, 2026-12-12)
+
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Author ruling context; ruled on 2026-11-03 | Section 11.4a, the Aeries → Varys cell (`B39-L14-DELTA-07`, the humor register opens fully, the plain humor at eye level, given and returned; `B39-L14-DELTA-03`, the exchange register loosens with it), read with `B39-L11-WITH-99`, `B39-L11-TEASE-01`, `B39-L11-PLAY-01`, `B39-L11-MECH-08` and `B39-L11-CONCEAL-01` (THE PLAIN HUMOR). No Signature or immutable is changed. | With Varys the humor register opens fully: the plain humor at eye level, given and returned, and the exchange register loosens with it; the physical cell is reserved. | The cell and the lines above stay as written. Beside them, by the author's ruling: a banter and play register with Varys. This entry sets no sentence of his speech, no form of the banter and no firing condition beyond the author's words; the immutables (`L18-WEIGHT-99`, `L23-OFFDUTY-99`) stand. | ADD | not yet shown | author | Author ruling 2026-11-03. Varys's side is Varys, Evolution Entry 7. It is additive, and it is not drift (Part 43 Rule 43.6.2.1): the Drift Count stays 0. |
 | 2 | Author ruling context; ruled on 2026-11-03 | `B39-L01-STILL-01` (Layer L01, THE UNNATURAL STILLNESS; an author-locked Signature, not immutable), read with `B39-L01-HANDS-07` (THE QUIETED HANDS). | He does not fidget, shift, pace or gesture, ever; movement is a decision and reads as one; the stillness is visibly held, not restful. | The line stays the base. Beside it, by the author's ruling: he may make a deliberate gesture. It is an exception to the "does not ... gesture, ever" of the line; this entry sets no fidget, shift or pace and no other gesture, and the quiet hands of `B39-L01-HANDS-07` stand. | ADD | not yet shown | author | Author ruling 2026-11-03 (`[EVOLVE]`): he may make a deliberate gesture, as an exception to `B39-L01-STILL-01`. Ruled by the author, as Part 17 requires for a hero. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

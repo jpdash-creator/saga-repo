@@ -1,11 +1,11 @@
 # VALIA — Hero Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, 30, 31, 37 (Area 2.3 — thirteen-section template), 39 (Behavioral Synthesis Law)
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** Not yet established — to be defined in prose
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -20,6 +20,8 @@
 **Species:** Human
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description (key identifiers):** Dress and bearing only: her sleeves pushed above the elbow, a walk the king knows before he knows anything else about her, a palm laid warm and flat on a man's shoulder, a worn leather case she carries, and a steady pace. Her face, hair, build, height and how old she looks are not established (OPEN-AREA); flagged deliberately open rather than invented (same pattern as ledger-character-side/maren-cole.md §1), recorded transparently as a deliberate open field, not an omission.
+**Lifespan Stage (the realm's lifespan bracket, Part 3):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Presence (the cultivation or technology signature others sense):** OPEN-AREA
 **Voice Register (per Part 29):** **REGISTERED (author-set).** A Ruler-realm co-sovereign of a dual-track kingdom who is also the best physician alive in it, speaking from a working table rather than a dais, with the bedside as the grammar underneath every sentence she builds. The eight identity-content determinants of §4.2 land on her as follows: **realm and affinity** (Ruler Level 1 Mid; Sovereignty — Healing Level 8) give her the consultation as a native sentence-shape, a body read before it is addressed, and the physician's ordering instinct of history, findings, instruction; **cultural origin** gives her Azure Sky's dual-track formality and a code whose disputes go to a physical reference and never to rank, which suits a speaker who lays out what she saw and lets it stand; **ideology and social position** give her a register that rank does not modulate at all, because the wounded outrank the crowned (`B39-L19-RANKMOD-99`) and the same sentence is built for a king and for the family at a door; **psychology** gives her the queued heart (`B39-L03-ONSET-05`), so there is warmth in the register and never heat, feeling having been deferred behind the last patient; **relationship context** gives her exactly one person in front of whom the engineering comes off; **emotional state** modulates tempo and degrees of warmth rather than sentence shape (`B39-L03-ANGER-99`, `B39-L27-RAGE-99`); **information state** is a woman who always knows more than she says and who controls **when** the truth arrives, never **whether** (`B39-L09-CAPACITY-99`). The register that results is **the hospitable clause** — the hard thing delivered inside the shape of kindness, and the cut arriving an hour later because that is where in the sentence it was put.
 
 **Prosodic Signatures (Rule 29.4.4.1):** **REGISTERED.** Seven determinants from the Prosodic Signature Menu — **items 1, 2, 3, 4, 6, 7 and 9** — plus one registered contextual register break. Rule 29.4.4.1 sets a floor of two; the surplus is deliberate and author-locked. Each element below is anchored to a registered Part 39 dimension, cited and not altered.
@@ -136,7 +138,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 
 > **Rule 29.4.1.2 handling, stated so no auditor reads it as a consistency failure.** This is a **registered contextual register**, not an arbitrary scene-to-scene shift. Rule 29.4.1.2 prohibits voice that moves without governance; it does not prohibit a register that is written down in advance, bound to one named person, given a stated firing condition and a stated boundary, and reciprocally recorded on the Part 39 side at `B39-L14-DELTA-99` and `B39-L14-WITNESS-02`. The break fires in exactly one context, reverts at a stated moment (the door, and the presence of any third person), and no governed voice-change event under Rules 29.4.1.2 or 29.4.1.3 has occurred or is claimed. An auditor finding this on the page has found the register working.
 
-**MENU ITEMS UNREGISTERED BY CHOICE, EACH FENCED.** `[DERIVED]` *(flagged for author confirmation at Check #21)*
+**MENU ITEMS UNREGISTERED BY CHOICE, EACH FENCED.** `[DERIVED]` *(flagged for author confirmation at Check #21; deferred by the author on 2026-10-17, as recorded in Chapter Spec 1.1.1.003, Audit and Settlement Notes)*
 **Recorded as unregistered BY CHOICE and not by omission.** Rule 29.4.4.1 sets a floor of two prosodic signatures and this register carries **seven**, so the floor is discharged many times over and **the two slots below are simply not taken (author-set).** **Unregistered means unregistered: no value may be assumed, no default may be read in, and no later pass may fill either slot without an author ruling.** Each is fenced against the nearest Section 11 line and the nearest registered element a later pass would otherwise mine for a value.
 
 - **Item 5 (hedging versus bluntness) — NOT RULED, and the trap is element 5, which looks exactly like a hedging value and is not one.** `[DERIVED]`
@@ -150,7 +152,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 
 **Registration notes (Part 29 Area 4 compliance).**
 - **Rule 29.4.4.4 — Friction Floor source.** Valia's per-character friction material draws from her **Part 39 Layer L10** and **Layer L29**, per the §4.4 Part 39 boundary paragraph. The richest registered sources: `B39-L10-INTERRUPT-99` (she interrupts only for the body — pain, faintness, a cough with the wrong sound in it; a real interruption of another speaker, sourced and countable), `B39-L10-FILLER-99` (a question about the family cutting across the business, which is the Friction Floor's own *answer that answers the wrong question* arriving as hospitality), `B39-L10-SILENCE-99` and `B39-L29-SILENCE-99` (the present, furnished silence), `B39-L10-TURN-99` (the floor handed around the table like a course), `B39-L29-WAIT-99` and `B39-L29-HANDS-99` (waiting hosted, idle hands rolling bandages), and under pressure `B39-L27-PIS5-99` (the greeting dying unfinished). The Friction Floor is satisfied from those registers; the two prohibitions below are absolute against it.
-- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited**. *[Canon Amendment 2026-10-08: contractions are now lawful in this character's dialogue (Part 29 Rule 29.2.1.1c as amended) and stay barred in narration; the em-dash prohibition is unchanged, so a later agent's example line obeys the em-dash ban and may use contractions; the traits registered here are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* Neither the buried clause of element 1 nor the withheld verdict of element 5 nor the register break of element 7 is ever rendered with an em-dash or an elision: subordination is built with full clause construction, commas, colons, semicolons and parentheses, the withheld verdict is rendered as a finished sentence followed by narration or by another speaker, and the fragment cases of the note above are rendered as broken-off or unbegun sentences without dashes. **One illustrative line of speech is recorded in this register** — *"I would not eat from it."*, stated at element 2 and cited again at THE THREE-SLOT RULE — and it is author-supplied, not agent-composed. It obeys both prohibitions. **Nothing further about the content of Valia's speech is established here**; any example a later agent writes must obey both rules.
+- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited**. *(author-permitted correction, 2026-12-12)* Neither the buried clause of element 1 nor the withheld verdict of element 5 nor the register break of element 7 is ever rendered with an em-dash or an elision: subordination is built with full clause construction, commas, colons, semicolons and parentheses, the withheld verdict is rendered as a finished sentence followed by narration or by another speaker, and the fragment cases of the note above are rendered as broken-off or unbegun sentences without dashes. **One illustrative line of speech is recorded in this register** — *"I would not eat from it."*, stated at element 2 and cited again at THE THREE-SLOT RULE — and it is author-supplied, not agent-composed. It obeys both prohibitions. **Nothing further about the content of Valia's speech is established here**; any example a later agent writes must obey both rules.
 - **Canon decision 5 — THE GREAT WORK IS SEALED, and this register does not touch it.** No element above supplies vocabulary, cadence, subject-marker or tell for the sealed project, and none may be added. Element 2 is in fact the seal's own protection: because nothing technical leaves her mouth, the work has **no spoken lexicon at all**, and a drafting agent has no register-level handle with which to hint at it. The content remains an author-held card that no agent may invent, name, or foreshadow.
 - **Rule 39.2.3.1 / the Part 29 boundary paragraph in §4.4.** These two fields are the Part 29 side only. Every dimension code above is **cited as an anchor** and its conduct text is untouched. The register stands at **36/36 Layers, 291 dimensions, 12 Signatures, 2 immutable.** Conduct is audited at Check #20, prosody here at Check #19, and neither substitutes for the other. **Turn-taking, silence, listening conduct, interruption tolerance, refusal form, apology form, praise and criticism delivery, naming habit, oath style and what she does when she has nothing to say are Layer L10** and are cited throughout as conduct rather than re-registered in prosodic language; the same is true of every L01, L02, L03, L04, L05, L06, L07, L08, L09, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L23, L24, L25, L26, L27, L28, L29, L33 and L36 value quoted above.
 - **Rule 29.4.4.1 floor.** The floor of two is discharged by **seven** registered determinants — items 1, 2, 3, 4, 6, 7 and 9 — of which six rest on author-locked interview decisions and only item 2 is `[DERIVED]`, so **the floor rests on no derived field.** **The two remaining slots — items 5 (hedging versus bluntness) and 8 (pause and trail-off profile) — are recorded as unregistered by choice and individually fenced above**, and the surplus over the floor is what makes leaving them empty a lawful outcome rather than a completeness failure.
@@ -167,9 +169,10 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 > *Level 1 Mid = lower tier of the Ruler realm; two full realm levels below Varys's Ruler Level 3 Mid*
 > **Phase 1 End-State Target (Part 30, Section 1.3.1 — Locked Canon):** see Section 9 (PHASE 1 END-STATE POWER LEVEL block)
 
+**Realm History (each previous realm and when it was advanced):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
 **CC-Class (Part 16):** CC-Class Stratum — Ruler realm (Mortal Tier 2 upper-mid); exact stratum to cross-reference against Part 16 Area 2 full table
 **Cultivation Specialization Types (Part 16 Area 2):** Not yet established — to be defined in prose
-**Technology Tier (Part 8):** Not yet formally established — to be defined in prose; Valia's 92% technology affinity (the highest among the primary protagonists) strongly suggests a high technology tier relative to other characters; estimated Tier 3+ pending prose confirmation
+**Technology Tier (Part 8):** Not yet formally established — to be defined in prose; Valia's 92% technology affinity (the highest among the eight Co-Equal heroes) *(author-permitted correction, 2026-12-12)* strongly suggests a high technology tier relative to other characters; estimated Tier 3+ pending prose confirmation
 **Integration Type (Part 31, if applicable):** Not yet established — to be defined in prose
 **Soul Rung (Part 4):** Not yet established — to be defined in prose
 **Meridian Root (Part 4):** Void Root — upper tier of the Refined Spectrum; supports Level 8 Sovereignty affinity at foundation comfort; carries latent capacity for future affinity development and tier progression as Valia's cultivation matures across later Phases (Meridian Root improvable through saga-scale cultivation per Part 4)
@@ -181,11 +184,12 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Soul Talent (Part 4):** Transcendent (Soul Talent Grade 5 of 5) — Valia possesses the rarest and highest soul talent classification; Transcendent-grade talent indicates absolute natural aptitude — a once-in-an-era or once-in-an-age cultivator; this is the highest talent classification in the system and supports her extraordinary Sovereignty — Healing affinity mastery at Ruler realm despite being 2 levels below Varys
 **Combat Level Advantage (Part 3/5):** +3 minor steps above current cultivation level — Valia can effectively engage and defeat cultivators at 3 minor steps above her own level; one minor step is one move along Low, Mid, High, Peak, then the next Level's Low (one row of the Part 3 Area 1.6 Relative Power Table); talent-based governance fact, not a realm-cap waiver; governed by Part 3 variance rules and Part 5 combat law
 **Primary Weapon Classification (Part 33):** Swords — Valia's primary and canonical weapon type; she is a sword user like Varys; specific sword style likely distinct from Varys's given her different affinity signature (Sovereignty — Healing)
+**WU Class (Part 33, if applicable):** OPEN-AREA
 **Technology Interest Level:** Extreme — Valia has the highest technology interest among all protagonists; her 92% TA reflects a defining character identity as a technology innovator, scientist, and visionary; technology is not merely a tool but a passion and primary intellectual domain
 **Military Rank (Part 16 Area 4/5, if applicable):** Queen of Azure Sky Kingdom — formal military/command role title to be established in prose
 **Sect Position (Part 16 Area 6, if applicable):** None — Valia is a queen, not a sect member at story start
 **Cultivation Affinity % (CA):** 65% — solid cultivation integration, well above baseline
-**Technology Affinity % (TA):** 92% — the highest technology affinity among all named primary protagonists at story start; Valia is the most technology-integrated of the royal group; her technology paradigm mastery is a defining character trait
+**Technology Affinity % (TA):** 92% — the highest technology affinity among the eight Co-Equal heroes at story start *(author-permitted correction, 2026-12-12)*; Valia is the most technology-integrated of the royal group; her technology paradigm mastery is a defining character trait
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 65% — Valia is a genuine cultivator at Ruler level; her CS% reflects real cultivation investment but is moderated by her dominant technology paradigm orientation
 **Technology Synergy % (TS%) (Part 31 Area 21):** 92% — Valia's 92% TA is the direct expression of her extraordinary technology synergy; she is deeply, systemically integrated with the technology paradigm at a level that makes her governance of technology within the Azure Sky Kingdom uniquely authoritative
 
@@ -215,6 +219,12 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Effective Combat Range (Part 14 Area 4.3):** Ruler-realm range — governed by Part 3 spatial footprint table for Ruler Level 1 Mid
 **Soul Sense Range (Part 14 Area 4.1, if applicable):** Five hundred paces at Ruler Level 1 Mid, "without being asked"; she keeps her own qi in close. Part 14 Area 4.1 gives the Ruler realm about 500 m of active soul sense; the author's sensing ruling of 2026-10-17 applies.
 **Known Techniques Outside Named Move System:** Not yet established — to be defined in prose; Valia's extreme TA may translate into unique technology-based techniques
+**Combat Power Estimate (the Heavenly Scale Grade equivalent or the technology force category):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Primary Combat Style:** OPEN-AREA
+**Fusion Moves (Part 6, Part 7, if any):** OPEN-AREA
+**Notable Techniques (Named Moves of particular narrative significance):** OPEN-AREA
+**Combat Weaknesses:** OPEN-AREA
+**Peak Performance Conditions:** OPEN-AREA
 
 *[L — Updated at every significant power change, relic acquisition/loss, Named Move advancement, or resource change]*
 
@@ -247,7 +257,13 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 
 **PIS Level (Part 26):** Not yet established — to be defined in prose
 **Active Psychological Wounds:** Not yet established — to be defined in prose
+**Psychological Baseline Health (the reference state at story entry):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
 **Coping Mechanisms (adaptive/maladaptive):** Not yet established — to be defined in prose
+**Resolved Wounds (each with the pathway used):** OPEN-AREA
+**Heart Status (the Heart level and any damage or suppression):** OPEN-AREA
+**PIS Event History (every PIS-3+ event in order):** OPEN-AREA
+**Current Psychological State (Healthy, Managing, Stressed, Crisis or Collapsed):** OPEN-AREA
+**Psychological Combat Modifier (the current percentage):** OPEN-AREA
 **Psychological Archetype (Part 18 — villains only):** N/A — Hero classification
 **Psychological History Summary:** Not yet established — to be defined in prose
 
@@ -262,6 +278,9 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Accumulated Consequence Weight:** Baseline — no events yet
 **Resolved Consequence Events:** None
 **Pending Consequence Cascades:** None established
+**Consequence History (every significant consequence triggered, met ones included):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Outstanding Debts (actions whose consequences have not yet landed):** OPEN-AREA
+**Relational Consequence Map (the characters and factions the hero's consequence-generating actions affect):** OPEN-AREA
 
 *[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
 
@@ -273,6 +292,8 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 - Azure Sky Kingdom (Ruling State) — Queen; co-governing authority (cross-ref: azure-sky-kingdom-state.md)
 - Aster House, the kingdom's hospital — **Healer Prime of Azorion**; she leads the house directly and it has no separate leader (*Author ruling, 2026-10-17*; the title and the office are the author's). The healers greet her as "Healer Prime of Azorion" and "Madam", and her primary healer, at the late Champion realm, reports to her in the house's form. Cross-ref: ledger-people-society-faction/aster-house.md
 
+**Faction Rank or Position (Part 16 Area 4):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+
 **Affiliation Bonds (Part 23):**
 - Marriage bond to Varys (cross-ref: varys.md)
 - Parental bond to Varya (cross-ref: varya.md)
@@ -281,14 +302,19 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Mentor(s):** Not yet established — to be defined in prose
 **Rivals:** Not yet established — to be defined in prose
 **Allies:**
-- Varys — husband and king (cross-ref: varys.md)
-- Aalia — queen of Gale Kingdom; very good friend (cross-ref: aalia.md)
-- Aeries — king of Gale Kingdom; ally by extension of Varys-Aeries friendship (cross-ref: aeries.md)
+- Varys — husband and king, Trust Capital: OPEN-AREA (cross-ref: varys.md)
+- Aalia — queen of Gale Kingdom; very good friend, Trust Capital: OPEN-AREA (cross-ref: aalia.md)
+- Aeries — king of Gale Kingdom; ally by extension of Varys-Aeries friendship, Trust Capital: OPEN-AREA (cross-ref: aeries.md)
+
+**Allies, Tier 2 (those who fight alongside):** OPEN-AREA
 
 **Working relationships at the Signet Court:** Vice Chancellor **Edran Voss** (cross-ref: edran-voss.md); Marshal-Lieutenant **Isolde Farrow** (cross-ref: isolde-farrow.md); Clerk of Record **Tamsin Holt** (cross-ref: tamsin-holt.md); Vice Artificer **Selene Marrow** (cross-ref: selene-marrow.md). Individual relationship content: Not yet established — to be defined in prose.
 
 **Romantic Bonds:** Married to Varys (cross-ref: varys.md)
 **Antagonists:** Not yet established — to be defined in prose
+**Enemies:** OPEN-AREA
+**Significant Others:** OPEN-AREA
+**Relationship History:** OPEN-AREA
 **Notable NPCs in Relational Web:** Not yet established — to be defined in prose
 **Address use (author rulings, 2026-10-17).** In the ward of Aster House the healers say "Madam" and "Healer Prime" to her (the title is the author's); the children say "Mother" (Varya) and "Aunt Valia" (Aegon) to her, never "Madam". She calls her primary healer **"Berta"**, the young healer **"Ida Norcott"** (in an order) and her patients by given name. Section 7 open items 1 to 3 (a clinical register, the function word reaching a treatment, a downward reciprocal) stay open as routed items. The address entry for the title Healer Prime of Azorion in `azure-sky-kingdom-state.md` waits for the author.
 
@@ -330,7 +356,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 | Context | What she says | Governing rule |
 |---|---|---|
 | **Private, and every working context** | **"Varys"** — the first name, **unconditionally** | **Rule P29-13.6.1** — private first-name use between peer sovereigns *"requires no qualifier and applies in all working contexts regardless of the formal setting's name"*; §13.6.1's own third bullet is **the co-regent case in Area 16's own words.** Kingdom-side: A16.2 CAT-4, internal half `[ASKED]` on the rule, `[DERIVED]` on nothing |
-| **Open court; before subjects, foreign observers or formal witnesses** | **"King Varys"** — **sovereign title plus name, NOT the honorific** | **Rule P29-13.6.3**; kingdom A16.2 CAT-4 `[DERIVED]`, flagged there. **⚠️ "Your Majesty" is the CAT-5 form, spoken UPWARD across a rank gap, and there is no rank gap inside the Crown-in-Twin** — §7.3 makes it one authority acting jointly and §7.10 counts her seal *a signature entire*. **She never says it to him** |
+| **Open court; before subjects, foreign observers or formal witnesses** | **"King Varys"** — **sovereign title plus name, NOT the honorific** | **Rule P29-13.6.3**; kingdom A16.2 CAT-4 `[DERIVED]`, flagged there. **⚠️ "Your Majesty" is the CAT-5 form, spoken UPWARD across a rank gap, and there is no rank gap inside the joint rule of the King and the Queen** — §7.3 makes them one authority acting jointly and §7.10 counts her seal *a signature entire*. **She never says it to him** |
 | **A third party present in an otherwise private room** — a court official, a scribe, a formal witness | **"King Varys"** — the formal title, **for the whole of that party's presence** | **Rule P29-13.6.4**, reinforced by **Rule P29-13.12.3**. **The reversion is triggered by the third party, not by the room** `[DERIVED]` |
 | **Interior thought, every context** | **"Varys"** | §13.13 matrix, *Peer sovereign → peer sovereign (established relationship)* row |
 
@@ -472,7 +498,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 
 | # | The mistake | Severity | Why it is wrong |
 |---|---|---|---|
-| **1** | **She says *"Your Majesty"* to King Varys** | **MAJOR** | The honorific is the **CAT-5 upward form and there is no rank gap inside the Crown-in-Twin** (§7.3, §7.10). The public co-sovereign form is **"King Varys"** — title and name (**Rule P29-13.6.3**; kingdom A16.2 CAT-4) |
+| **1** | **She says *"Your Majesty"* to King Varys** | **MAJOR** | The honorific is the **CAT-5 upward form and there is no rank gap inside the joint rule of the King and the Queen** (§7.3, §7.10). The public co-sovereign form is **"King Varys"** — title and name (**Rule P29-13.6.3**; kingdom A16.2 CAT-4) |
 | **2** | **First names with Queen Aalia or King Aeries in front of an audience, or with a third party in the room** | **MAJOR** | **Rule P29-13.6.3** maintains formal titles throughout a public gathering, and **Rules P29-13.6.4 / P29-13.12.3** revert to them for a third party's whole presence **even in an otherwise private setting.** Area 16's own §13.14 table already classes *"private first-name form between sovereigns in public assembly"* as MAJOR |
 | **3** | **Anything beyond *"Princess Varya"* in public — an honorific, a coined heir form, or a public endearment** | **MAJOR** | **A16.2a `[IMMUTABLE]`: the rank title plus the name is the WHOLE form and NO HEIR HONORIFIC EXISTS.** Coining one **overturns an author ruling rather than filling a gap** — *the honorific belongs to the throne, not to the blood* |
 | **4** | **A mirrored kinship word to Prince Aegon, or any military form to Marshal-Lieutenant Farrow** | **CRITICAL** / **MAJOR** | **CAT-2 runs child-to-adult only** and no reciprocal exists — her forms are **Rule P29-13.8.1 / P29-13.8.2**'s, and **Rule P29-13.4.4** makes relational-mapping the Area's most common critical error. **Every military form is `azure-sky-military.md`'s** by **A16.5**, and a form invented here to reach around that routing is a duplication failure as well as an invention |
@@ -508,6 +534,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Named Vehicles (Part 32):** None yet established — cross-reference to ledger-technology-vehicle when established
 **CPM Holdings (Part 11):** Not yet established — kingdom-level CPM resources expected; to be defined in prose
 **Debts and Obligations (money):** OPEN-AREA
+**Treasury and Wealth (the W-Class social axis):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
 **Territory / Controlled Locations:**
 - Azure Sky Kingdom sovereign territory (co-governed with Varys) (cross-ref: ledger-worlds-location/azure-sky-kingdom.md)
 
@@ -518,13 +545,17 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 
 ---
 
-## Section 9 — Arc Status (B/L)
+## Section 9 — Narrative Role and Arc Status (B/L)
 
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Not yet established — to be defined in prose
+**Narrative Function:** OPEN-AREA
+**Arc Trajectory:** OPEN-AREA
 **Current Narrative Struggle Tier (Part 17):** Not yet established — to be defined in prose
 **Active Crucible Events:** None established at story start
 **Survival Status:** Active
+**Current Stakes:** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Surviving Catalyst Events (the events that have permanently altered the hero's trajectory):** OPEN-AREA
 **Stated Want:** The queue seen to, worst first, and the kingdom's tools made better by hand. `[ASKED]`
 **Underlying Need:** To be received instead of hosting: one room where the pourer sits and is poured for. `[ASKED]`
 **Deepest Fear:** The triage question with Varya in it, never allowed to finish. `[ASKED]`
@@ -532,7 +563,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Part 30 Section 1.5 Arc Vector:** Part 30 §1.5, the Valia arc vector ("The Queen Who Sees Further"), as written and cited by name, read through the Section 1 slice: the kingdom's tools visibly better by her deeds, nothing announced. `[ASKED]`
 **Struggle Tiers Faced (1-6):** none recorded
 
-*Motive Seed provenance: the five lines above were settled by the author on 2026-10-05 (Round 6 of the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 001), the Recommended option applied to the rest, which is the author's blanket answer).*
+*Motive Seed provenance: the five lines above were settled by the author on 2026-10-05 (Round 6 of Chapter Spec 1.1.1.001, the Recommended option applied to the rest, which is the author's blanket answer).*
 
 **Open Questions / Scene-Seeds (Part 28 Area 17 supplementation):**
 - none recorded at story start
@@ -714,7 +745,7 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 **Group IV — People (L13–L18)**
 
 - `B39-L13-STRANGER-99` — every stranger is received as a guest — seated, poured for, asked after — and read head to toe before the first word `[DERIVED]` *(the hearth lock and the hand that reads, in one motion)*
-- `B39-L13-UP-05` — no superior exists; toward the co-sovereign in his own domain, disagreement happens only in private, without exception `[DERIVED]` *(registered against the nearest analogue per Area 17 applicability; the Crown-in-Twin never argues in front of the kingdom)* *Pointer (Part 43 Rule 43.4.2.3): by the author's ruling of 2026-10-21 "private" had included the Twin Courts Bridge span at dusk (Section 14, Evolution Entry 3); Evolution Entry 7 (2026-12-11) replaced that part, so "private" is as registered and does not include the span. The registration above stands as written.*
+- `B39-L13-UP-05` — no superior exists; toward the co-sovereign in his own domain, disagreement happens only in private, without exception `[DERIVED]` *(registered against the nearest analogue per Area 17 applicability; the King and the Queen never argue in front of the kingdom)* *Pointer (Part 43 Rule 43.4.2.3): by the author's ruling of 2026-10-21 "private" had included the Twin Courts Bridge span at dusk (Section 14, Evolution Entry 3); Evolution Entry 7 (2026-12-11) replaced that part, so "private" is as registered and does not include the span. The registration above stands as written.*
 - `B39-L13-DOWN-05` — knows their circumstances — families, injuries, debts — and acts on them `[DERIVED]`
 - `B39-L13-TRUST-10` — trusts, and separately prepares for the trust to fail, without contradiction `[DERIVED]` *(the far-date planner's trust: warm in the present, provisioned for the decade)*
 - `B39-L13-CONFLICT-99` — conflict is treated at the table: the opponent is fed first, the disagreement worked at conversational distance until it closes; nobody leaves mid-wound `[DERIVED]`
@@ -1030,11 +1061,11 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 
 *[One line per beat a rule owes this character, in the form rule · code · shown in Area NN or OPEN. Opened with the registration and written at Gate 2 by the Post-Write Ledger Update (Part 39 Rule 39.41.5.2).]*
 
-| Rule | Code | Not yet established in prose |
+| Rule | Code | Shown in Area |
 |---|---|---|
 | Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | OPEN |
 | Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-99` | OPEN |
-| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | Not yet established in prose |
+| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
 
 *Her other registrations owe no line: `B39-L13-MASK-99` registers no public-private divergence (the sameness is the concealment), her humor is `B39-L11-MECH-99` and not `B39-L11-MECH-10`, and her seam is `B39-L19-SEAM-99` and not `B39-L19-SEAM-01`. Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it. No line is marked shown unless the Chapter Spec plans the beat for the Area.*
 
@@ -1075,7 +1106,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** **Azure Sky Kingdom ruling state — BOUND, LIVE CODE.** The Part 37 Area 2.6 Collective Behavior Code block was registered at `ledger-people-society-faction/azure-sky-kingdom-state.md` from four author-locked elements, and Queen Valia is one of its **twelve bound members**. The code's shared conduct is **THE READINESS** (drilled earnestly against three generations of nothing; a slack rehearsal is a real failure; nobody makes the joke), **THE KIT THAT IS NEVER USED** (a member is known by how they keep the thing they have never had to use), **THE BALANCE** (cultivation and technology held equal in every room, the deference handoff performed visibly, a single-track ruling simply void), and **THE BALANCE, second half** (disputes go to a physical reference and never to rank; the finding binds the senior exactly as hard as the junior). **Added by author ruling — THE FORMS ARE KEPT**, the crown's bearing provision: how the crown carries itself, covering ceremony, distance, the forms of audience, and what a ruling is supposed to look like. It has **two separable halves.** First, the **required forms** an audience must contain — the paired acknowledgement at the opening, cultivation side and signet side both; the petition heard in full and in the petitioner's own words before the finding is given; the finding given aloud and given plainly, so the petitioner leaves knowing what was decided and what happens under it; the **dual signature**, without which the matter is not closed; and the record made where the record is kept — every one of them observed every time, waived for nothing. Second, the **register** those forms are expected to be run at: the crown's temperature rather than the ruler's own. The provision **fixes which forms are present and expressly does not fix furniture, elevation, physical distance or warmth** — a working table is a court setting, a dais is a court setting, and **ceremonial distance is not a requirement of this code.** It binds **required** forms only; forms the court makes available without requiring are not caught by it. Its one rank-blind act is the question ***"and if it came tomorrow"***, asked by anybody to anybody at the end of any plan or report, never rhetorical, and the single thing rank does not gate. Also bound: the **Crown-in-Twin** itself — a two-person constitutional code she is half of (Paired Legitimacy, dual signature, Non-Aggression Default); and the **Azure Sky royal household**. **Location codes:** the Azure Sky Palace's block was registered on 2026-10-06 (`azure-sky-palace.md`, one block for the whole palace complex; it registers no place line for her and writes no court and class decorum), and the Signet Court's own block is not yet registered (cross-ref `signet-court.md`).
+**Active collective codes:** **Azure Sky Kingdom ruling state — BOUND, LIVE CODE.** The Part 37 Area 2.6 Collective Behavior Code block was registered at `ledger-people-society-faction/azure-sky-kingdom-state.md` from four author-locked elements, and Queen Valia is one of its **thirteen bound members**. The code's shared conduct is **THE READINESS** (drilled earnestly against three generations of nothing; a slack rehearsal is a real failure; nobody makes the joke), **THE KIT THAT IS NEVER USED** (a member is known by how they keep the thing they have never had to use), **THE BALANCE** (cultivation and technology held equal in every room, the deference handoff performed visibly, a single-track ruling simply void), and **THE BALANCE, second half** (disputes go to a physical reference and never to rank; the finding binds the senior exactly as hard as the junior). **Added by author ruling — THE FORMS ARE KEPT**, the crown's bearing provision: how the crown carries itself, covering ceremony, distance, the forms of audience, and what a ruling is supposed to look like. It has **two separable halves.** First, the **required forms** an audience must contain — the paired acknowledgement at the opening, cultivation side and signet side both; the petition heard in full and in the petitioner's own words before the finding is given; the finding given aloud and given plainly, so the petitioner leaves knowing what was decided and what happens under it; the **dual signature**, without which the matter is not closed; and the record made where the record is kept — every one of them observed every time, waived for nothing. Second, the **register** those forms are expected to be run at: the crown's temperature rather than the ruler's own. The provision **fixes which forms are present and expressly does not fix furniture, elevation, physical distance or warmth** — a working table is a court setting, a dais is a court setting, and **ceremonial distance is not a requirement of this code.** It binds **required** forms only; forms the court makes available without requiring are not caught by it. Its one rank-blind act is the question ***"and if it came tomorrow"***, asked by anybody to anybody at the end of any plan or report, never rhetorical, and the single thing rank does not gate. Also bound: the **joint rule of the King and the Queen** itself — a two-person constitutional code she is half of (Paired Legitimacy, dual signature, Non-Aggression Default); and the **Azure Sky royal household**. **Location codes:** the Azure Sky Palace's block was registered on 2026-10-06 (`azure-sky-palace.md`, one block for the whole palace complex; it registers no place line for her and writes no court and class decorum), and the Signet Court, a hall of that complex, takes no block of its own and inherits that one (cross-ref `signet-court.md`, Code Status, pointed to the palace block on 2026-10-08).
 **Conformance — `L19-CONFORM-99`:** conforms as author — the code is kept because she helped set it; where she departs, the departure is a draft revision being field-tested. Per Rule 39.23.1.2 the cost is shown: authorship means every one of the code's failures is partly her signature, and she knows it.
 **Deviation seam — `L19-SEAM-99`:** the queen's table itself — the court's formality is her own code and she rules from outside it daily: the dais unused for years, petitions heard at hospitality's register; the court's shame-form is a form she personally never wears.
 **Rank modulation — `L19-RANKMOD-99`:** none by station; conduct modulates by the state of the person in front of her — the wounded outrank the crowned.
@@ -1089,7 +1120,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 > 4. **The shame-form she never wears is an *available* form, not a *required* one.** The provision binds required forms only and expressly does not require the use of available ones, so declining it is not a departure from this code and is not registered as one here.
 > 5. **`L19-CONFORM-99`, `L19-RANKMOD-99` and `L13-BOUND-06` are unaffected** by the widening. The new provision touches none of them: it says nothing about station-based modulation and nothing about the bench-room.
 >
-> **Still open.** The Azure Sky Palace location block was registered on 2026-10-06 and the Signet Court's remains unregistered. **Court and class decorum — as distinct from the forms of audience — is still unwritten** (the palace block lists it as not established), and nothing of it is written here.
+> **Still open.** The Azure Sky Palace location block was registered on 2026-10-06 and the Signet Court, a hall of that complex, takes no block of its own and inherits it (`signet-court.md`, Code Status). **Court and class decorum — as distinct from the forms of audience — is still unwritten** (the palace block lists it as not established), and nothing of it is written here.
 >
 > **Second binding — the Aster House code (2026-10-18).** The code ("the healers give no verdict on a patient's outcome until they hold one"; `ledger-people-society-faction/aster-house.md`, Registered 2026-10-17) binds her as the head of the house, the Healer Prime of Azorion. Her `L19-CONFORM`, `L19-SEAM` and `L19-RANKMOD` for this binding stay `OPEN-AUTHOR`: no seam is planned or shown and none is guessed (open item 1 of that file's code block). Where she stands in a scene with members bound to another code, each renders the code they are actually bound to.
 
@@ -1150,7 +1181,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -1164,6 +1195,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA *(author-permitted correction, 2026-12-12)*
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -1180,6 +1212,8 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 
 *[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
 
+**Reset note:** none *(author-permitted correction, 2026-12-12)*
+
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Author ruling context; ruled on 2026-10-17 | `B39-L25-MOVE-01` (Layer L25, Named Move deployment doctrine), read with `B39-L24-AFFIN-99` (THE RATIONED MIRACLE), `B39-L36-COST-99` (THE UNBILLED HOURS) and `B39-L25-ESCAL-01` (the dose) | Not applicable; no Named Moves registered `[N-A]` (§3; the deployment doctrine is registered when Part 6 grants a move). | The existing line stays as it was. Beside it: her first Named Move, ***Practised Hand*** (manual-borne; the Manual Ledger's `CMV-ADV-HEA-006-02`, Basic type, Support:Heal), with one deployment line: a heal given in passing, quiet, and dosed to the hurt and no more. The quiet is `B39-L24-AFFIN-99` (the application is a hand and a stillness, with no spectacle), the cost is `B39-L36-COST-99` (she cannot not treat, and the hours are what it costs) and the dose is `B39-L25-ESCAL-01` (exactly as much as needed and not one fiber more). The move is a heal and not an attack, and the entry adds no fight doctrine. | ADD | not yet shown | author | Author ruling 2026-10-17 (`[EVOLVE]`): the move is added to her profile as her first Named Move, with the deployment line above. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
@@ -1190,7 +1224,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 | 6 | Author ruling context; ruled on 2026-11-03 | `B39-L27-FEAR-99` (Layer L27, fear as procedure), read with `B39-L03-ONSET-05` (THE QUEUED HEART: feeling arrives only when the responsibility ends) and `B39-L13-MASK-99` (immutable; unchanged). | Fear runs as procedure: doses, exits, contingencies enumerated while the voice keeps its warmth. Recovery: when the threat resolves; the hands are steady throughout. | The line stays the base. Beside it, by the author's ruling: her hands may shake after a hard hour. It is an exception to "the hands are steady throughout" for the hour after a hard day's work; the base stays for every other occasion, and this entry sets no other sign. | ADD | not yet shown | author | Author ruling 2026-11-03 (`[EVOLVE]`): her hands may shake after a hard hour, as an exception to `B39-L27-FEAR-99`. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 | 7 | Author ruling context; ruled on 2026-12-11 | Evolution Entry 3 (the confinement of the register break with Varys: Section 1, element 7 (the engineering comes off); Section 11.4a, the Valia → Varys cell (`B39-L14-DELTA-99` THE HELD SILENCE'S ROOM, `B39-L14-PHYSICAL`, `B39-L14-WITNESS-02`); `B39-L13-UP-05`; read with `B39-L13-MASK-99` (immutable, unchanged)) | Entry 3 (2026-10-21): the same unwrapped register runs behind their door and, by the author ruling of 2026-10-21, on the Twin Courts Bridge span at dusk, with Varys and with nobody else within hearing; "Private" in `B39-L13-UP-05` includes that span; no disagreement is voiced there. | The span part of Entry 3 is superseded. The unwrapped register (the engineering comes off; hard things plainly and first) runs behind their door only, with Varys alone, as the base registers: the delta vanishes in company and returns behind their door (`B39-L14-WITNESS-02` as registered), and "private" in `B39-L13-UP-05` does not include the span. On the Twin Courts Bridge span, a working crossing and not their door, she keeps the day's registers (her worst first, said aloud, with warmth around it), as Chapter Spec 1.1.1.007, Area 06, plans it. What stands down is still the craft and never the warmth, so `B39-L13-MASK-99` fires as registered, and fragment tolerance stays near zero. Entry 4 is not replaced and is read behind their door. Entry 3 stays above as it stood, a recorded entry. | CHANGE | not yet shown | author | Author answer 2026-12-11, a correction by a new entry (Part 43 Rule 43.4.1.3), given on Chapter Spec 1.1.1.007, Area 06: "The plan as written". It replaces the ruling of 2026-10-21, "Fully unguarded on the span". It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

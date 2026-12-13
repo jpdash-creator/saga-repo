@@ -1,11 +1,11 @@
 # AALIA — Hero Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 30, 31, 37 (Area 2.3 — thirteen-section template), 39 (Behavioral Synthesis Law)
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** Not yet established — to be defined in prose
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -22,6 +22,8 @@
 
 **Cultural Origin (CPT per Part 25):** Gale Kingdom, Nine Suns Continent, Saha, Sol Star System — cultivation-dominant culture with secondary technology integration; Dragon-Human species identity
 **Physical Description (key identifiers):** Not yet established — to be defined in prose; tri-form: human form, dragon-human hybrid form, and full dragon form each have distinct appearances
+**Lifespan Stage (Part 3):** OPEN-AREA
+**Presence:** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Voice Register (per Part 29):** **REGISTERED (author-set).** A Ruler-realm co-sovereign of a cultivation-dominant, wind-sworn kingdom, speaking from inside a room she has already arranged, with position as the grammar underneath every sentence she builds. The eight identity-content determinants of §4.2 land on her as follows: **realm and affinity** (Ruler Level 1 Mid; Sovereignty — Space, Level 8) give her a conclusion that arrives whole, as perception rather than as argument, with nothing in language standing behind it to be unpacked (`B39-L07-MODE-99`, `B39-L07-COUNT-99`, `B39-L07-SELF-99`); **cultural origin** gives her Gale's spoken-word law, in which nothing binding is written and the word is spent like treasure (`B39-L10-OATH-99`, `B39-L18-WEIGHT-99`), inside a kingdom whose element is not her own (`B39-L19-SEAM-99`); **ideology and social position** give her flat certainty and no habit of deference, because no human superior exists and nothing above her modifies her but the wind at rites (`B39-L19-RANKMOD-99`), and a register that does not scale with rank at all, because only distance does (`B39-L13-DOWN-99`); **psychology** gives her no second self and therefore no second register, so what conceals her is placement rather than performance (`B39-L03-MASK-99`, `B39-L08-UNSEEN-99`, `B39-L13-MASK-99`); **relationship context** modulates her proximity rather than her syntax, favor and verdict being written in the interval rather than in the sentence (`B39-L01-PROX-99`, `B39-L10-PRAISE-99`); **emotional state** moves her nearer or farther and leaves the shape of the sentence untouched (`B39-L03-JOY-99`, `B39-L03-ANGER-99`, `B39-L26-INSULT-99`); **information state** is a woman who answers exactly what is asked, plainly and completely, volunteers almost nothing, and is concealing nothing at all while she does it (`B39-L09-DISCLOSE-99`, `B39-L09-CAPACITY-99`). The register that results is **the unexplained verdict, plainly given** — brief, unqualified, complete as an answer and structurally missing its reasoning, because the reasoning was never in words, landing inside a court that has learned to build the rest of the sentence around it.
 
 **Prosodic Signatures (Rule 29.4.4.1):** **REGISTERED; ITEM 7 ADDED BY AUTHOR RULING.** Five determinants from the Prosodic Signature Menu — **items 9, 1, 5, 6 and 7** — plus three §4.2 identity-content elements that are deliberately **not** claimed as menu determinants, and four menu items recorded as unregistered by choice. Rule 29.4.4.1 sets a floor of two; the surplus is deliberate. **Items 9, 1, 5 and 6 are author-locked. Item 7 carries an author-ruled cast-wide trigger `` `[ASKED]` `` and a `` `[DERIVED]` `` drop-depth that is a proposal flagged for author confirmation at Check #21**, and it does not bear on the floor. Each element below is anchored to a registered Part 39 dimension, cited and not altered.
@@ -95,7 +97,7 @@ She coins nothing, and **she structurally cannot.** A maxim is a sentence built 
 - **Part 29 Area 12 and Part 30 Law P30-L8, checked and reported as the brief requires.** `[DERIVED]` **This registration licenses no cultivation or technology vocabulary of any kind.** Nothing here lifts Part 29 Area 12's governance of cultivation and technology diction, nothing here admits realm vocabulary beyond what §2 already permits, and **no Phase 1 Forbidden Entity is named, implied or made reachable by it** — the Empire of Gods and the Three Moon Sects remain barred from prose, dialogue and interior monologue under **P30-L8**, and the ON state above supplies no route to any of them.
 
 **Menu items 2, 3, 4 and 8 — DELIBERATELY LEFT UNREGISTERED.** `[ASKED]`
-Recorded as **unregistered by choice, not as omissions.** Rule 29.4.4.1 sets a floor of two prosodic signatures and she carries **five**; the floor is discharged twice over, and the author elected at the interview not to take values for **fragment tolerance (item 2), subordination depth (item 3), question habit (item 4) or pause and trail-off profile (item 8)**. **Technical-register default (item 7) was in this list until and is no longer**: the author ruled it on that date and it is registered at element 7 above, which is exactly the author ruling this block always required before the slot could be filled. **No default is implied for the four that remain, no value may be inferred from her §11 register, and no later pass may fill any of them without an author ruling.** Two of them are specifically fenced because §11 material sits near them and could be misread as licence: **item 8 is not filled by `B39-L10-SILENCE-99`** (Layer L10 use of silence, Check #20 — see the reconciliation at element 5), and **item 3 is not filled by element 3 of this register**, which governs the presence of surplus rather than the depth of subordination and is registered under §4.2 Information State.
+Recorded as **unregistered by choice, not as omissions.** Rule 29.4.4.1 sets a floor of two prosodic signatures and she carries **five**; the floor is discharged twice over, and the author elected at the interview not to take values for **fragment tolerance (item 2), subordination depth (item 3), question habit (item 4) or pause and trail-off profile (item 8)**. **Technical-register default (item 7) was in this list and is no longer**: the author ruled it and it is registered at element 7 above, which is exactly the author ruling this block always required before the slot could be filled. **No default is implied for the four that remain, no value may be inferred from her §11 register, and no later pass may fill any of them without an author ruling.** Two of them are specifically fenced because §11 material sits near them and could be misread as licence: **item 8 is not filled by `B39-L10-SILENCE-99`** (Layer L10 use of silence, Check #20 — see the reconciliation at element 5), and **item 3 is not filled by element 3 of this register**, which governs the presence of surplus rather than the depth of subordination and is registered under §4.2 Information State.
 
 **NO CONTEXTUAL REGISTER BREAK IS REGISTERED.** `[ASKED]` *(Pointer, Part 43 Rule 43.4.2.3: see Evolution Entry 1, Section 14. By the author's ruling of 2026-11-03 a banter and play register with Valia, and in private with the two queens as a pair, is added beside this block; the block and everything in it stay as written.)*
 No second register, bound to a named person or a named room, was taken at this interview, and **none may be invented by a later pass.** This is consistent with the file as registered rather than an accident of it: `B39-L03-MASK-99`, `B39-L13-MASK-99`, `B39-L08-UNSEEN-99` and `B39-L21-AFTER-99` all register that **she has no second self to mask and no measurable cost to being observed**, and §11.4's *Under observation* row states that nothing changes because there is no second self to switch to. **The register above is therefore the whole of her speech in every room in the file.** Three §11 rows sit near a break without being one, and are recorded here so that a later pass neither invents from them nor overlooks them: §11.4a *THE UNMANAGED ROOM* with Aeries (the arranger stops arranging — registered as **arrangement conduct**, Layer L17 and Layer L14, not as syntax), `B39-L19-INGROUP-99` (*with only family, the forms drop entirely* — **forms**, meaning protocol, Layer L19 and Layer L20, not sentence shape), and `B39-L36-OFFREG-99` (the peer laugh with Valia — the registered **off-register allowance**, Layer L11 humor). **A drafting agent may not convert any of the three into a prosodic register break.** An author ruling is required before one is registered.
@@ -104,7 +106,7 @@ No second register, bound to a named person or a named room, was taken at this i
 
 - **THE RENDERING CONSTRAINT, restated as binding on this field.** The author instruction — *"All 4 combined but not explicitly mentioned in the story as active, but in action performed. We do not need spatial arithmetic."* — governs every element above, and the block at the head of this field states how each element reinforces it. **Nothing in this register supplies a drafting agent with a vocabulary for narrating her faculty as process**, and no element may be extended into one. Violation is a Check #20 finding under the §11 and §11.7 constraint, and is a Check #19 report against this register in the same line.
 - **Rule 29.4.4.4 — Friction Floor source.** Aalia's per-character friction material draws from her **Part 39 Layer L10** and **Layer L29**, per the §4.4 boundary paragraph. The richest registered sources: **element 4's axis substitution**, which is the Friction Floor's own *answer that answers the wrong question* arriving sourced and uncorrected and is the cleanest beat in the file; `B39-L10-FILLER-99` (the interval filled by the hands — an act supplied where a sentence is expected); `B39-L10-SILENCE-99` (the measured interval with a width the room can feel); `B39-L10-TURN-99` (speaks rarely mid-flow, decisively at joints); `B39-L10-INTERRUPT-99` (never interrupts, and it is noticed); `B39-L10-APOL-99` (apology by repair: acts, not sentences); `B39-L29-WAIT-99`, `B39-L29-HANDS-01` and `B39-L29-SILENCE-99` (the waiting tended, the idle hands putting other people's things right); `B39-L36-TEXTURE-99` (chronically, serenely late; and she straightens things that are not hers); and under pressure `B39-L27-PIS3-99` (over-placement) and `B39-L27-PIS5-99` (the deliberate crooked thing). The Friction Floor is satisfied from those registers; the two prohibitions below are absolute against it.
-- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited**. *[Canon Amendment 2026-10-08: contractions are now lawful in this character's dialogue (Part 29 Rule 29.2.1.1c as amended) and stay barred in narration; the em-dash prohibition is unchanged, so a later agent's example line obeys the em-dash ban and may use contractions; the traits registered here are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* No element above is ever rendered with an em-dash or an elision: the absent second half of element 1 is rendered as a finished sentence followed by narration, by an act, or by another speaker, never as a dash or a trailing mark; the short unqualified sentences of element 5 are complete grammar; the wrong-axis answer of element 4 is a whole sentence answering a whole question. **Sample lines of speech are allowed in this register**; the traits registered above define the speech and the voice, and any example a later agent writes must obey both prohibitions.
+- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited**. (author-permitted correction, 2026-12-12) No element above is ever rendered with an em-dash or an elision: the absent second half of element 1 is rendered as a finished sentence followed by narration, by an act, or by another speaker, never as a dash or a trailing mark; the short unqualified sentences of element 5 are complete grammar; the wrong-axis answer of element 4 is a whole sentence answering a whole question. **Sample lines of speech are allowed in this register**; the traits registered above define the speech and the voice, and any example a later agent writes must obey both prohibitions.
 - **Canon decision 4 and Rule 39.36.1.1 — no form specifics, and none invented.** Section 1 records her tri-form capability and her flight as canon, and her physical description and form appearances as not yet established in prose. **This registration invents no form specifics of any kind** — no voice of another form, no altered speech in another form, no sound, and no register carried across the ladder. Where the register touches species material it touches only what is already registered in words, in human form, in Section 11 (`B39-L32-KINESIC-99`, `B39-L32-TOWARD-99`, `B39-L32-SOCIAL-99`), and it adds nothing to any of them. **`B39-L32-TOWARD-99` is specifically fenced:** §11 permits the word *calculation* at that one dimension and states that even there it is never rendered as arithmetic, only as care. **Her speech never contains the calculation either**, and no element above may be used to put it there.
 - **Canon decision 1 — the pre-story kills, and what is deliberately NOT built on them.** She has killed, multiple times, before the story, defending Gale Kingdom (`B39-L25-KILL-99`, `B39-L08-LINE-99`). **The fact is old and settled, and no speech fact in this register rests on it.** Nothing above registers a subject she avoids, a word she cannot say, a silence that dates from it, or a hesitation that carries it. **The register would read exactly as it reads if the fact were absent**, which is the correct treatment of a settled thing: the first-kill drift slot is retired as already past (§11.6 row 1), and turning it into a wound through her voice would reopen a decision the author closed.
 - **Rule 39.2.3.1 / the Part 29 boundary paragraph in §4.4.** These two fields are the Part 29 side only. **Nothing in Section 11 or Section 12 was added, altered or re-registered by this registration**; every dimension code above is **cited as an anchor** and its conduct text is untouched. The register stands at **291 dimensions, 18 Signatures, 2 immutable**, exactly as at the Part 39 registration. **A parallel pass of the same date owns §11.5 and the Gale Kingdom Collective Behavior Code binding; this pass did not write to §11 or §12 at any point**, and nothing above depends on the outcome of the `L19-SEAM-99` target question flagged there. Conduct is audited at Check #20, prosody here at Check #19, and neither substitutes for the other.
@@ -142,6 +144,8 @@ No second register, bound to a named person or a named room, was taken at this i
 **Technology Affinity % (TA):** 45% — moderate technology affinity; Aalia occupies the middle ground of the protagonist group in technology integration
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 75% — high cultivation synergy matching Aeries; her Dragon-Human nature reinforces cultivation paradigm integration
 **Technology Synergy % (TS%) (Part 31 Area 21):** 45% — moderate technology synergy; Aalia uses technology more actively than Aeries but is not technology-dominant; she represents the cultivation-dominant-with-meaningful-tech-integration profile
+**Realm History:** OPEN-AREA
+**WU Class (Part 33, if applicable):** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 **Special Classification — Tri-Form Capability:**
 Aalia can shift between three forms:
@@ -173,6 +177,12 @@ Aalia can shift between three forms:
 **CPM Resources (Part 11):** Not yet established — queen of a cultivation-dominant kingdom; to be defined in prose
 **Effective Combat Range (Part 14 Area 4.3):** Ruler-realm range in humanoid forms; Dragon form expands this significantly — to be governed by species law when authored
 **Soul Sense Range (Part 14 Area 4.1, if applicable):** Not yet established — to be defined in prose
+**Combat Power Estimate:** OPEN-AREA
+**Primary Combat Style:** OPEN-AREA
+**Fusion Moves (Part 6, Part 7, if any):** OPEN-AREA
+**Notable Techniques:** OPEN-AREA
+**Combat Weaknesses:** OPEN-AREA
+**Peak Performance Conditions:** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Known Techniques Outside Named Move System:** Not yet established — to be defined in prose
 
 *[L — Updated at every significant power change, relic acquisition/loss, Named Move advancement, or resource change]*
@@ -209,6 +219,12 @@ Aalia can shift between three forms:
 **Coping Mechanisms (adaptive/maladaptive):** Not yet established — to be defined in prose
 **Psychological Archetype (Part 18 — villains only):** N/A — Hero classification
 **Psychological History Summary:** Not yet established — to be defined in prose
+**Psychological Baseline Health:** OPEN-AREA
+**Resolved Wounds:** OPEN-AREA
+**Heart Status:** OPEN-AREA
+**PIS Event History:** OPEN-AREA
+**Current Psychological State:** OPEN-AREA
+**Psychological Combat Modifier:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 *[L — Updated at every PIS-3+ change, new wound, healing event, or Heart state change]*
 
@@ -221,6 +237,9 @@ Aalia can shift between three forms:
 **Accumulated Consequence Weight:** Baseline — no events yet
 **Resolved Consequence Events:** None
 **Pending Consequence Cascades:** None established
+**Consequence History:** OPEN-AREA
+**Outstanding Debts:** OPEN-AREA
+**Relational Consequence Map:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 *[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
 
@@ -239,14 +258,20 @@ Aalia can shift between three forms:
 **Mentor(s):** Not yet established — to be defined in prose
 **Rivals:** Not yet established — to be defined in prose
 **Allies:**
-- Aeries — husband and king (cross-ref: aeries.md)
-- Valia — queen of Azure Sky Kingdom; very good friend (cross-ref: valia.md)
-- Varys — king of Azure Sky Kingdom; ally by extension (cross-ref: varys.md)
+- Aeries — husband and king (cross-ref: aeries.md); Trust Capital: OPEN-AREA
+- Valia — queen of Azure Sky Kingdom; very good friend (cross-ref: valia.md); Trust Capital: OPEN-AREA
+- Varys — king of Azure Sky Kingdom; ally by extension (cross-ref: varys.md); Trust Capital: OPEN-AREA
 
 **Romantic Bonds:** Married to Aeries (cross-ref: aeries.md)
 **Antagonists:** Not yet established — to be defined in prose
-**Notable NPCs in Relational Web:** Ragna Holm, the keeper of the third station of the ward-line (Tier D, `ledger-character-side/_index.md`), who calls her "Madam" in private on the ward-line. Other persons of the Court (Tier D rows of the same index): Ranulf Skeld, Dagmar Sund, Sverre Vik, Gudrun Nyland, Leif Bakke, Ottar Haug and Knut Dahl.
-**Address ruling (author, 2026-10-18; the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 005), Settled).** It supersedes the lines of this Section 7 that use the acknowledgment, wind-names and "Storm-Counsel". Those lines are not yet rewritten; until they are, the author's ruling governs where it differs from them.
+**Faction Rank or Position (Part 16 Area 4):** OPEN-AREA
+**Enemies:** OPEN-AREA
+**Significant Others:** OPEN-AREA
+**Relationship History:** OPEN-AREA
+**Allies, Tier 1 (closest):** OPEN-AREA
+**Allies, Tier 2 (those who fight alongside):** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Notable NPCs in Relational Web:** Ragna Holm, the keeper of the third station of the ward-line (Tier D, `ledger-character-side/_tier-d.md`), who calls her "Madam" in private on the ward-line. Other persons of the Court (Tier D rows of the same index): Ranulf Skeld, Dagmar Sund, Sverre Vik, Gudrun Nyland, Leif Bakke, Ottar Haug and Knut Dahl.
+**Address ruling (author, 2026-10-18; Chapter Spec 1.1.1.005, Settled).** Gale people say "Madam" to the queen in a private setting and "Your Majesty" in a public setting, are called by birth name, and a soldier is called by the bare rank noun. The acknowledgment and wind-names as a form of address are not used. The address blocks of this Section 7 below are written to the ruling (author-permitted correction, 2026-12-12).
 
 ---
 
@@ -264,7 +289,7 @@ Aalia can shift between three forms:
 **Valia → Aalia (formal bilateral session opening):** "Queen Aalia" — transitions to first name for working session
 **Aeries → Aalia (spouse, private):** First name — "Aalia"
 
-**Lower-rank court, palace staff, Gale Kingdom retinue → Aalia:** **The spoken acknowledgment**, at the depth the speaker's standing requires — the **Rules P29-13.7.1 / P29-13.7.2** slot is **FILLED** by the author ruling and this line is **discharged**; see the Part 29 Area 16 block below
+**Lower-rank court, palace staff, Gale Kingdom retinue → Aalia:** **"Madam"** in a private setting and **"Your Majesty"** in a public setting (author ruling of 2026-10-18); the **Rules P29-13.7.1 / P29-13.7.2** slot is **FILLED** by the author ruling and this line is **discharged**; see the Part 29 Area 16 block below (author-permitted correction, 2026-12-12)
 
 *[B — Address standards; governed by Part 29 Area 13; established; the two "to be established in prose" slots above discharged by the block below]*
 
@@ -274,15 +299,15 @@ Aalia can shift between three forms:
 
 *(**Governing authority: Part 29 Area 16 — Relational Address and Respect Law**, and the kingdom's own filling of its slots at `ledger-people-society-faction/gale-kingdom-state.md` → **Relational Address System (Part 29 Area 16)**, §G16.1–§G16.10. **This block applies that system to one woman and creates no term of its own.** Provenance is marked field by field: `[ASKED]` is author-locked, `[DERIVED]` reaches the Part 28 Establishment Threshold at first use in an Area, `[AUTHOR-PENDING]` is deliberately unsettled and routed. **Rule 39.2.3.1 boundary held: address TERMS only.** Naming HABIT is Part 39 Layer L10 and is already registered in Section 11; **this block adds, alters, restates, re-registers and extends nothing there.** **No Section 1 Voice Register or Prosodic Signature content was read, written or implied.** **No wind-name is coined for her or for anyone** (Part 28 Area 20). **No Gale military rank form or service address is written** (§G16.5). **No address form here encodes, grades or reveals degree of dragon-lineage; the purity question is unresolved and untouched.** **Part 30 Law P30-L8 observed — Rule P29-13.9.2 is not activated.**)*
 
-> ### THE SPOKEN WIND-NAME IS REQUIRED ONLY IN AN OFFICIAL COURT RULING OR AT THE THREE NAMED RITES; HER PERIMETER IRREGULARITY STAYS NOTICED AND HAS NO LEGAL BITE. `[ASKED]`
+> ### THE ADDRESS OF GALE PEOPLE: THE AUTHOR'S RULING OF 2026-10-18, APPLIED TO AALIA. `[ASKED]`
 >
-> **The rule.** The kingdom's controlling text is `gale-kingdom-state.md` §G16.1.6 to §G16.1.8. Outside an official court ruling or the three named rites the wind-name is available and never required, and a sworn matter binds by the act: she stands, in the open, in her own voice, with the hearers named aloud. So the name she uses when she completes an acknowledgment does not set the weight of the matter, and the wind-name is required of her only in an official court ruling or at the three named rites. Inside her perimeter she still uses first names even on a sworn matter, and the room still notices: a sovereign who keeps even a sworn word in the household voice is remarked on. **But it is a thing noticed and not a thing that costs the person named anything in law: a sworn matter inside her perimeter binds by the act like any other.**
+> **The rule.** Gale people say "Madam" to the queen in a private setting and "Your Majesty" in a public setting (author, 2026-10-18). A setting is public when the Court sits in the open or a stranger or the people stand by, and private when the king or the queen is with their own household or alone with one person. Gale people are called by birth name, and a soldier is called by the bare rank noun ("Captain", "Lieutenant") and nothing else, as `gale-kingdom-military.md` §6.11 holds. The Gale spoken acknowledgment and its completions (the name given back, the word "Speak") are not used, and a wind-name is never spoken as a form of address (author, 2026-12-12). The forms are Negotiable Canon (Rule P29-13.7.2), so no Part 29 amendment is made. The controlling text is the author ruling at the head of the Relational Address System block of `gale-kingdom-state.md`.
 >
-> **What stays.** `B39-L10-NAME-99` and the perimeter (`B39-L21-STREET-99`) are untouched. The first-naming stays on the page and stays remarked, never neutral; it is still not a rebuke, not a coldness, not the "Speak" completion and not a verdict; her awareness of it is still not established. HOLDING is unchanged: a hearer who is to count at a sworn or binding matter holds a wind-name, a child may witness only an ordinary everyday word (kingdom §G16.1.8), and the wind witnesses at two rites only. In an official court ruling the wind-name is required of every party, and where she is a party before the Stone Tribunal it is her wind-name. No wind-name is coined.
+> **What stays.** CAT-1 in the prince's mouth ("Mother" privately, no diminutive, and "Mother" in interior thought; "Your Majesty" in a public setting), the closed heir-honorific slot (the rank title plus the name), CAT-4 and CAT-7, the zone-head office-nouns and "Warden", which are role titles of other persons, birth names and the bare rank noun all stand. The Collective Behavior Code (SPOKEN INTO THE WIND; FEW RULES, ABSOLUTE), `B39-L10-NAME-99` and the perimeter (`B39-L21-STREET-99`) are untouched. Wind-names keep their rites and the holding rule: a Gale person receives a wind-name at fourteen, at the Wind-Naming Rite, and must hold one for a sworn or binding matter, to enter a hearing and for anything in court. A hearer who is to count at a sworn or binding matter holds a wind-name, a child may witness only an ordinary everyday word (kingdom §G16.1.8), and the wind witnesses at two rites only. No wind-name is coined.
 >
-> **Settled and still open.** (1) SETTLED: a sworn matter that she completed inside her perimeter by first name CAN be carried to the Stone Tribunal, because wind-names are spoken at the hearing itself (kingdom open item 22, settled); the hearers must still be producible. (2) Still open: which officials stand inside her perimeter (open, unchanged). (3) OPEN, DEFERRED BY THE AUTHOR TO THE FIRST TRIBUNAL SCENE: whether her perimeter first-naming survives inside an official court ruling, where the wind-name is required of every party; and whether any part of the consequence in 3A (d) and (e) survives there.
+> **Still open.** What a soldier or a petitioner says on entering a hearing, in place of the acknowledgment, is `OPEN-AUTHOR` (author, 2026-12-12): the first Chapter Spec that plans a Gale hearing asks it, and no line for it is written before the answer. What she is called before the Stone Tribunal is `OPEN-AUTHOR` for the same reason, as is what a party is called in the sovereign's formal court (author, 2026-12-13). Which officials stand inside her perimeter is open and unchanged. Her wind-name is unset and uncoined (Part 28 Area 20). (author-permitted correction, 2026-12-12)
 
-**HER STRUCTURAL POSITION IN THIS SYSTEM, STATED FIRST BECAUSE IT GOVERNS EVERYTHING BELOW.** `[DERIVED]` Gale's CAT-5 form is **not a title attached to her**. It is **an utterance a speaker makes about themselves**, whose function is to put the speaker on the record, because in this kingdom **the record is the hearing** (§G16.2.1). It **does not scale with her rank; it scales with how much of the speaker is not yet on the record.** She is therefore, in the ordinary run of Gale address, **the addressee and not the speaker** — and the block below is mostly about **what reaches her and how she closes it.**
+**HER POSITION IN THIS SYSTEM.** `[DERIVED]` She is, in the ordinary run of Gale address, **the addressee and not the speaker**. What reaches her from a Gale person is "Madam" in a private setting and "Your Majesty" in a public setting, and nothing else. How she names others is registered conduct (`B39-L10-NAME-99`, Section 11), and this block adds nothing to it.
 
 ---
 
@@ -290,31 +315,24 @@ Aalia can shift between three forms:
 
 | Speaker | Register | Term | Provenance |
 |---|---|---|---|
-| Any Gale subject, addressing her **in office** | Public / formal | **"Storm-Counsel"** — the office-noun, **unmodified**: no honorific, no possessive (§G16.4.1, §G16.4.2). The office is the **counter-sign authority for military-force matters, plus the Wind-Council** | `[DERIVED]` |
-| A Gale official, palace staff member or petitioner **entering hearing** | Public / formal | **The spoken acknowledgment**, at that speaker's depth — *"Storm-Counsel, I stand in hearing…"* (§G16.2.2, §G16.2.4, §G16.6). **It is an ENTRY ACT, made once**, not a per-line honorific | `[DERIVED]` |
+| Any Gale person, addressing her | Private setting | **"Madam"** | `[ASKED]` |
+| Any Gale person, addressing her | Public setting | **"Your Majesty"** | `[ASKED]` |
+| A Gale official, palace staff member, petitioner or soldier **entering a hearing** | Public | **`OPEN-AUTHOR`**: what is said on entering is not ruled, and the first Chapter Spec that plans a Gale hearing asks the author. The acknowledgment is not used, and no line is written for this row before the answer | `[AUTHOR-PENDING]` |
 | **Aegon — her son** | Private / interior thought | **Mother** / *my mother*; **never** the personal name (Rule P29-13.3.1, absolute) | `[ASKED]` |
-| **Aegon — her son** | Public / formal court | **"Your Majesty"** — the plain sovereign form, the **royal child's** ruled form. **An official saying it is a CRITICAL error** | `[ASKED]` |
+| **Aegon — her son** | Public / formal court | **"Your Majesty"**, the plain sovereign form (Rule P29-13.3.3). Gale people say the same form in a public setting | `[ASKED]` |
 | **Varya** — fictive kin | Private / public | **Aunt Aalia** / **Queen Aalia** (Rules P29-13.4.1, P29-13.4.2) | `[ASKED]` |
 | **Valia, Varys** — peer sovereigns | Private and working | **"Aalia"** — first name, unconditional (Rule P29-13.6.1) | `[ASKED]` |
 | **Valia, Varys** — peer sovereigns | Formal session opening; open public gathering; **any third party present** | **"Queen Aalia"** (Rules P29-13.6.2, P29-13.6.3, P29-13.6.4, P29-13.12.3) | `[ASKED]` |
 | **Aeries** — spouse | Private | **"Aalia"** — first name | `[ASKED]` |
-| Any party, **before the Stone Tribunal** | Sworn | **Her wind-name** — not the office, not the plain sovereign form. Before the Tribunal everyone speaks in the sworn register **without exception of rank, the sovereign included** (§G16.4.7) (an official court ruling, kingdom §G16.1.7: here the wind-name is REQUIRED, and kingdom open item 2 is CONFIRMED) | `[DERIVED]` — kingdom open item 2, flagged |
-| Any speaker, **ordinary matter** | Ordinary | **Her birth name** — the ordinary-register term (§G16.1.1) | `[DERIVED]` |
+| Any party, **before the Stone Tribunal** | Sworn | She holds a wind-name, as every party to a hearing must (the holding rule), and it is not spoken as a form of address. What she is called before the Tribunal is **`OPEN-AUTHOR`**, asked with the entry words of a Gale hearing (author, 2026-12-12) | `[AUTHOR-PENDING]` |
 
-**Indirect reference:** *"the Storm-Counsel."* `[DERIVED]` **The executive office-noun "Wind-Crown" is not her vocative** and is not interchangeable with hers; each office-noun locates one hearer (§G16.4.2). `[DERIVED]`
+**Indirect reference:** *"the Queen."* `[DERIVED]` Her office is the counter-sign authority for military-force matters, plus the Wind-Council (§G16.4.2). The forms of address to her are "Madam" in a private setting and "Your Majesty" in a public setting (author ruling of 2026-10-18). `[DERIVED]`
 
 ---
 
-#### 2 — How She Completes an Acknowledgment — Her Entire Discretionary Instrument
+#### 2 — Entering a Hearing
 
-`[DERIVED]` **The acknowledgment is completed by the addressee, and there are exactly two completions (§G16.2.8). This binary is the whole of the discretionary power the system gives her over address, and it executes Rule P29-13.8.4.**
-
-| Completion | Words | What it does | When |
-|---|---|---|---|
-| **Naming the speaker back** | The speaker's name | **It ENTERS them.** In an official court ruling the wind-name is used; otherwise the name the speaker used, and the wind-name only if she chooses it, which moves the matter to sworn weight in front of everyone in the hall (Rule P29-13.8.3) | The personal completion: the name-back completion is needed to ENTER the speaker; it is not needed to rely on a matter sworn by the act |
-| **Answering without a name** | ***"Speak."*** | **It HEARS them without entering them.** It is **not a rebuke and carries no heat** — it is a decision about the record, taken in public, in one word, and everyone present understands what has been decided | The impersonal completion Rule P29-13.8.4 calls *"dignified and impersonal unless the petitioner is known"* |
-
-**Two properties of the instrument a drafting agent must hold.** `[DERIVED]` **(i)** It is exercised **in public and in one word** — there is no private version of it and no softened version of it. **(ii)** **Leaving the act unclosed is itself a beat** and must be written as deliberate, never as an oversight (§G16.7 question 4). **(iii) ⚠️ INSIDE HER PERIMETER THE CHOICE OF NAME IS ALREADY MADE, AND IT IS MADE THE SAME WAY ON A SWORN MATTER AS ON AN ORDINARY ONE** — author ruling, **worked out in full at §3A, where the consequence for the person she named is stated and not softened.** The choice of name is made the same way inside the perimeter, and the matter binds by the act like any other (§3A).
+The Gale spoken acknowledgment and its completions (the name given back, the word "Speak") are not used (author ruling of 2026-10-18), so she has no completion to make. What a soldier or a petitioner says on entering a hearing, in place of the acknowledgment, is `OPEN-AUTHOR` (author, 2026-12-12): the first Chapter Spec that plans a Gale hearing asks it, and no line for it is written before the answer.
 
 **⚠️ THE COUNTER-SIGN IS NOT AN ADDRESS FORM AND IS NOT WRITTEN HERE.** `[DERIVED]` The counter-sign for military-force matters is **a second voice, not a second mark** — the Collective Behavior Code block on `gale-kingdom-state.md` owns it in full and it is **cited, not restated, not extended and not converted into a vocative.** Her Section 11 separately registers that **a crisis form exists — three words, witnessed, done**; **those words belong to the office, are not established, and are not coined here** `[AUTHOR-PENDING]`. **Nothing in this block supplies them, shapes them, or narrows what they may be.**
 
@@ -322,29 +340,28 @@ Aalia can shift between three forms:
 
 #### 3 — What She Calls, By Register
 
-| Addressee | Ordinary register | Sworn register | Public / formal | Interior thought |
-|---|---|---|---|---|
-| **Aeries** | **"Aeries"** `[ASKED]` | — | **"King Aeries"** in an open public gathering `[DERIVED]` | **"Aeries"** `[ASKED]` |
-| **Aegon** | **"Aegon"** `[ASKED]` | **None exists.** He is eight, has no wind-name, and **no sworn register exists for him in either direction** (§G16.1.4) | **"Prince Aegon"** in a formal public setting (Rule P29-13.8.2) `[ASKED]` | **"Aegon"** `[ASKED]` |
-| **Varya** | **"Varya"** — first name; **no affectionate modifier is established and none is coined** (Rule P29-13.8.1) `[ASKED]` | **None exists** — she is under fourteen `[DERIVED]` | **"Princess Varya"** (Rule P29-13.8.2) `[ASKED]` | **"Varya"** `[ASKED]` |
-| **Valia, Varys** | **First names**, unconditional in private and in the working phase of a session (Rule P29-13.6.1) `[ASKED]` | — | **"Queen Valia" / "King Varys"** at a formal opening, in an open public gathering, and **for the whole duration of any third party's presence** (Rules P29-13.6.2–13.6.4, P29-13.12.1–13.12.3) `[ASKED]` | **First name** `[ASKED]` |
-| **A Gale official or staff member** | **Birth name**, or the **office-noun** by context (Rule P29-13.8.3) `[DERIVED]` | **Wind-name** — **and using it is a public act, not a warmth**: it moves the matter to sworn weight in front of the room `[DERIVED]` **The wind-name is by her choice, and REQUIRED of her only in an official court ruling or at the three named rites. Using it outside a ruling or a named rite is a public act, not a warmth; a birth name or an office-noun on a sworn matter is right.** | Office-noun | Name or office-noun `[DERIVED]` |
-| **⚠️ A Gale official or staff member INSIDE HER PERIMETER** | **First name** `[ASKED]` | **⚠️ STILL THE FIRST NAME — the perimeter governs and the sworn matter does not change it.** The exchange binds by the act like any other: a noticed irregularity with no legal bite (§3A). Author ruling; **worked out in full at §3A, and it is a real irregularity** | Office-noun | Name or office-noun |
-| **A petitioner** | — | — | **The completion** at §2 above `[DERIVED]` | Name or role |
-| **The Wind-Crown, in office** | — | — | **"Wind-Crown"** — the executive office-noun, unmodified (§G16.4.2) `[DERIVED]` | Office-noun |
-| **The Wind-Council; the Stone Tribunal** | — | — | **"Wind-Council" / "Stone Tribunal"**, unmodified `[DERIVED]` | Office-noun |
-| **The three zone Governors** | — | — | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** `[DERIVED]` | Zone-title |
-| **The Long Coast Warden** | — | — | **"Long Coast Warden"**, short form **"Warden"** — ⚠️ **NEVER "Governor"**, a MAJOR error class; canon states expressly that this is a non-governor title (§G16.4.4) `[DERIVED]` | **Warden** |
-| **Wind-academy and Dragon-lineage elders** | — | — | **"Elder [wind-name]"** — **deliberately the same term for both constituencies**, because a distinct form would encode lineage standing (§G16.4.3) `[IMMUTABLE]` | Elder [wind-name] |
-| **Long Coast harbor-lords** | — | — | **"Harbor-Lord"** / **"Harbor-Lord [wind-name]"** `[DERIVED]` | Harbor-Lord |
-| **An Oath-Voice** | — | — | **"Oath-Voice"** / **"Oath-Voice [wind-name]"** for the transmission chain; **"Master [wind-name]"** where cultivation instruction is what the interaction is about (§G16.4.6, Rule P29-13.9.1) `[DERIVED]` | Oath-Voice |
-| **Any Gale military speaker or addressee** | **NOT ESTABLISHED** | **NOT ESTABLISHED** | **NOT ESTABLISHED — §G16.5.** Cross-reference target: `ledger-people-society-faction/gale-kingdom-military.md`. **No rank form, service address or command vocative is written or inferable here — and the counter-sign authority for military-force matters does not create one** | **NOT ESTABLISHED** |
+| Addressee | Private / working | Public / formal | Interior thought |
+|---|---|---|---|
+| **Aeries** | **"Aeries"** `[ASKED]` | **"King Aeries"** in an open public gathering `[DERIVED]` | **"Aeries"** `[ASKED]` |
+| **Aegon** | **"Aegon"** `[ASKED]` | **"Prince Aegon"** in a formal public setting (Rule P29-13.8.2) `[ASKED]` | **"Aegon"** `[ASKED]` |
+| **Varya** | **"Varya"**, first name; **no affectionate modifier is established and none is coined** (Rule P29-13.8.1) `[ASKED]` | **"Princess Varya"** (Rule P29-13.8.2) `[ASKED]` | **"Varya"** `[ASKED]` |
+| **Valia, Varys** | **First names**, unconditional in private and in the working phase of a session (Rule P29-13.6.1) `[ASKED]` | **"Queen Valia" / "King Varys"** at a formal opening, in an open public gathering, and **for the whole duration of any third party's presence** (Rules P29-13.6.2–13.6.4, P29-13.12.1–13.12.3) `[ASKED]` | **First name** `[ASKED]` |
+| **A Gale official or staff member** | **Birth name**, or the **office-noun** by context (Rule P29-13.8.3) `[DERIVED]` | Office-noun | Name or office-noun `[DERIVED]` |
+| **A Gale official or staff member INSIDE HER PERIMETER** | **First name** `[ASKED]` | Office-noun | Name or office-noun |
+| **A petitioner** | - | What a petitioner is called in the formal court is `OPEN-AUTHOR` (author, 2026-12-13); what the petitioner says on entering a hearing is `OPEN-AUTHOR` (§2 above) | Name or role |
+| **The Wind-Council; the Stone Tribunal** | - | **"Wind-Council" / "Stone Tribunal"**, unmodified `[DERIVED]` | Office-noun |
+| **The three zone Governors** | - | **"Lyraen Frontier Governor" / "Aerie Plateau Governor" / "Tempest Valleys Governor"**; in-zone short form **"Governor"** `[DERIVED]` | Zone-title |
+| **The Long Coast Warden** | - | **"Long Coast Warden"**, short form **"Warden"**, ⚠️ **NEVER "Governor"**, a MAJOR error class; canon states expressly that this is a non-governor title (§G16.4.4) `[DERIVED]` | **Warden** |
+| **Wind-academy and Dragon-lineage elders** | - | **"Elder [birth name]"**, **deliberately the same term for both constituencies**, because a distinct form would encode lineage standing (§G16.4.3) `[IMMUTABLE]` | Elder [birth name] |
+| **Long Coast harbor-lords** | - | **"Harbor-Lord"** / **"Harbor-Lord [birth name]"** `[DERIVED]` | Harbor-Lord |
+| **An Oath-Voice** | - | **"Oath-Voice"** / **"Oath-Voice [birth name]"** for the transmission chain; **"Master [birth name]"** where cultivation instruction is what the interaction is about (§G16.4.6, Rule P29-13.9.1) `[DERIVED]` | Oath-Voice |
+| **Any Gale military speaker or addressee** | **NOT ESTABLISHED** | **NOT ESTABLISHED, §G16.5.** Cross-reference target: `ledger-people-society-faction/gale-kingdom-military.md`. **No rank form, service address or command vocative is written or inferable here, and the counter-sign authority for military-force matters does not create one** | **NOT ESTABLISHED** |
 
 ---
 
-#### 3A — ⚠️ THE PERIMETER STILL GOVERNS — AND WHAT THAT COSTS THE PERSON INSIDE IT
+#### 3A — THE PERIMETER STILL GOVERNS
 
-**The collision, stated before the ruling that settles it.** Section 11 registers, as a Locked address standard, that she uses **first names inside her perimeter and titles beyond it** (`B39-L10-NAME-99`). Gale makes the **wind-name** the address-term of the sworn register (§G16.1.1), and the wind-name is **neither a first name nor a title** — it is a third term, and her registered rule has no slot for it. A sovereign addressing an official on a **sworn** matter therefore reaches a fork the registration does not cover. **The author ruled it.**
+**The earlier collision, and why it no longer arises.** Section 11 registers, as a Locked address standard, that she uses **first names inside her perimeter and titles beyond it** (`B39-L10-NAME-99`). Before the address ruling of 2026-10-18 the wind-name was the address term of the sworn register, a third term that her registered rule had no slot for, and the author ruled the fork quoted below. Under the ruling a wind-name is never spoken as a form of address (author, 2026-12-12), so there is no sworn name for her to use or to withhold, and the fork does not arise.
 
 > **Author ruling, verbatim:** `[ASKED]` *"The perimeter still governs."*
 > *"Inside her perimeter she uses first names even on sworn matters, and that is a real irregularity people notice — a sovereign declining to put a matter fully on the record by how she names someone."*
@@ -355,55 +372,27 @@ Aalia can shift between three forms:
 
 | Where | What she uses | Effect on the register |
 |---|---|---|
-| **Inside her perimeter** | **First name — the birth name**, and **it does not change when the matter is sworn** | A sworn matter binds by the act like any other. The wind-name — the term that makes what is said carry wind-sworn weight and makes the hearing constitute a record (§G16.1.1) — **is not spoken** |
-| **Beyond her perimeter** | **Title**, per the same registration | `[AUTHOR-PENDING]` A title is **not a name-term** and §G16.1 gives no register to it. **Whether a title-only completion enters a speaker at all — the kingdom's binary being the name back or *"Speak"* (§G16.2.8) — is NOT ESTABLISHED, and no answer is invented here** |
-| **Where Area 16 fixes the form** | **Area 16's form** | CAT-1, CAT-2 and CAT-4 are fixed by Rules P29-13.3, P29-13.4 and P29-13.6 and are **not the perimeter's to set** — the first names she uses with a peer sovereign come from **Rule P29-13.6.1**, not from the perimeter. **Before the Stone Tribunal the proceeding's own rule governs — wind-names throughout, without exception of rank** (§G16.4.7). `[AUTHOR-PENDING]` **Whether her perimeter rule survives inside a Tribunal proceeding is NOT ESTABLISHED**, and §G16.4.7 is itself kingdom open item 2, `[DERIVED]` and flagged; DEFERRED by the author to the first Tribunal scene, kingdom open item 2 being CONFIRMED |
+| **Inside her perimeter** | **First name, the birth name**, and **it does not change when the matter is sworn** | A sworn matter binds by the act like any other. No wind-name is spoken as a form of address, here or anywhere |
+| **Beyond her perimeter** | **Title**, per the same registration | A title is **not a name-term**. No completion is spoken, because the acknowledgment and its completions are not used |
+| **Where Area 16 fixes the form** | **Area 16's form** | CAT-1, CAT-2 and CAT-4 are fixed by Rules P29-13.3, P29-13.4 and P29-13.6 and are **not the perimeter's to set**: the first names she uses with a peer sovereign come from **Rule P29-13.6.1**, not from the perimeter |
 
 **The perimeter is a set of PEOPLE and not a place.** `[DERIVED]` Section 11 registers it as travelling with her rather than sitting somewhere (`B39-L21-STREET-99`) and registers access to it as the thing she gives (`B39-L13-LOYAL-99`); **both are cited and neither is restated or extended.** **Section 11 enumerates nobody, and this block enumerates nobody either.** `[AUTHOR-PENDING]` **Which officials stand inside her perimeter is NOT ESTABLISHED anywhere**, and **no person is placed inside or outside it here** — a drafting writer staging a named official's scene must have that settled before they can know which term she reaches for.
 
 ---
 
-**⚠️ THE CONSEQUENCE, AND IT IS NOT SMOOTHED. THE RULING CALLS IT AN IRREGULARITY AND IT IS ONE.** Outside an official court ruling or the three named rites a matter is sworn by the act, so the irregularity stays NOTICED and has no LEGAL BITE; whether any of the consequence below survives inside an official court ruling is question (3) in the block at the head of this address section.
-
-**(a) What the room sees, every time.** `[DERIVED]` In this kingdom **the change of name-term is itself the whole signal**, and everyone present knows it in the same instant — it needs no scaffolding to be legible (§G16.1.2). Outside an official court ruling or the three named rites the first name is the ordinary default and is not a refusal to be bound (kingdom §G16.1.3). The room notices a sovereign who keeps even a sworn word in the household voice, because the wind-name was open to her, and it remarks it; nothing is lost in law by it.** **This is why the ruling says people notice: they cannot fail to. The shift is legible by law, and so is its absence.**
-
-**(b) Why it bites HERE and would not bite in a kingdom that wrote things down.** `[DERIVED]` The address system is not decorative in Gale. **The record IS the hearing** (§G16.2.1) — nothing binding is written, there is no register kept somewhere else, and **the kingdom has no somewhere else.** A state that kept paper could let the naming be a courtesy and let the instrument be the document. **Gale's naming IS the instrument.** So the ruling's phrase is exact and must be read literally rather than as a figure: **she is declining to put a matter fully on the record BY HOW SHE NAMES SOMEONE**, and there is no second mechanism standing behind the first to catch what the naming lets through. (b) applies as written only to an official court ruling. Outside one, the instrument is the act (kingdom §G16.1.6(iii)), so how she names someone does not decide whether a matter is on the record; the room still remarks it.
-
-**(c) Her completion is where it lands.** `[DERIVED]` §2 above records that the completion is **the whole of the discretionary power the system gives her over address**, and that the name she chooses **sets the register in front of the entire hall.** Inside the perimeter that choice is already made — **by a rule about closeness, applied to a question about the record.** The two are not the same question, and **the system cannot see which one she was answering. It sees the name.** Outside an official court ruling or the three named rites the system does not read the record off the name; (c) applies as written to an official court ruling.
-
-**(d) ⚠️ WHAT AN OFFICIAL IN THAT ROOM CAN AND CANNOT AFTERWARDS RELY ON.** `[DERIVED]` **This is the part a drafting writer will need and it is stated flatly.**
-
-| | |
-|---|---|
-| **CAN rely on: their own entry.** Their acknowledgment was **theirs** — spoken in their own voice, on their feet, in the open, heard by wind-named persons who can afterwards be produced (§G16.2.5). **They put themselves on the record and nothing she does undoes it.** | **CAN rely on: the matter binding.** A sworn matter inside her perimeter binds by the act like any other, so the official CAN rely on the matter binding. She did not use the wind-name, and the room noticed. |
-| **CAN rely on: the exchange being attestable.** Producible hearers exist and can say what was said. This is **not** §G16.2.6 Case B — it was heard, and by people who count. | **CAN rely on: the Stone Tribunal.** The official CAN rely on the Stone Tribunal. A matter sworn by the act without a spoken wind-name, hers or anyone's, can be carried to the Stone Tribunal, because wind-names are spoken at the hearing itself (the Tribunal requires them of every party and hearer from entry to the ruling); the hearers must still be producible. Her sworn matters are treated like any other sworn matter in this respect (kingdom open item 22, settled). |
-| **CAN rely on: having been ENTERED.** She named them back, which is the **entering** completion and not *"Speak"* (§G16.2.8). They were not held off. | **CAN rely on: what she undertook.** What she undertakes in a sworn matter binds her by the act like any other. |
-| **CAN rely on: raising their OWN side.** The wind-name is the correct term **at any moment a speaker intends to be bound** (§G16.1.1), and §G16.2.7 lets them re-acknowledge at sworn depth when a matter turns sworn. **They can put themselves on the sworn record.** The wind-name is available, not required. | **The completion is still hers alone**, and the name she chooses is still her act, but the matter binds by the act whether or not she follows with the wind-name. |
-
-**⚠️ WHETHER AN OFFICIAL'S OWN SWORN-REGISTER SPEECH MAKES THE MATTER SWORN — SETTLED.** For matters outside an official court ruling or the three named rites, a matter is sworn by the act (the speaker's own standing, the open air, their own voice, the hearers named aloud), whatever name the sovereign's completion uses (kingdom §G16.1.6(iii)). Inside an official court ruling it is the deferred question (3) in the block at the head of this address section.
-
-**(e) ⚠️ THE PRICE, WRITTEN PLAINLY.** `[DERIVED]` Section 11 registers what she gives as nearness, given permanently and unconditionally (`B39-L13-LOYAL-99`, cited only). Admission to her perimeter does not cost the admitted person the sworn register or their recourse: a sworn matter inside her perimeter binds by the act like any other. The first-naming stays remarked.
-
-**(f) ⚠️ WHAT THIS IS NOT — four collapses a drafting writer must not make.** `[DERIVED]`
-
-1. **It is not neutral, and writing it as neutral is a MAJOR error** (§G16.1.3). The naming is the load-bearing detail of the beat and must be on the page. It holds as "noticed, never neutral": the naming is on the page and remarked. Its basis in §G16.1.3 is narrower, since a refusal to be bound is a court-ruling idea only.
-2. **It is not a rebuke, a coldness or a judgement on the person named.** **It is not an opinion about them.** It is the same rule she applies to everyone inside the ward. Outside an official court ruling or the three named rites the first name is no refusal in law, and the room only reads it as a remarked irregularity.
-3. **It is not the *"Speak"* completion, and the two must never be collapsed.** Being first-named inside the perimeter is **being entered warmly.** A sworn matter inside her perimeter binds by the act like any other. Being told *"Speak"* is **being heard without being entered at all.** Two different acts, two different meanings, neither one the other.
-4. **It is not §G16.2.6 Case A, B or C.** The acknowledgment was heard; it was heard by people who count; nothing was withheld. Nothing is missing, because the matter binds by the act.
-
-**(g) ⚠️ WHAT IS DELIBERATELY NOT ASSERTED.** `[AUTHOR-PENDING]` **Whether she is AWARE of what the naming does — whether the irregularity is a choice she is making or a habit doing something she has never audited — is NOT ESTABLISHED, and this block asserts nothing about it in either direction.** It is an inner-state question and belongs to the author (Rule 39.2.3.2; Parts 20 and 26 untouched). **The effect on the record is identical either way**, which is precisely why the effect can be written and the intent cannot: **a drafting writer writes what the register did, and does not write why.**
+**What the address ruling of 2026-10-18 does to this subsection.** `[DERIVED]` The consequences once written here (the room remarking a sovereign who keeps even a sworn word in the household voice, and what an official in that room could rely on) rested on the wind-name as the address term of the sworn register and on the completion of the acknowledgment. Both are set aside, so none of those consequences is written on the page. A sworn matter inside her perimeter binds by the act like any other, and the author's words quoted above stay as the record of the earlier ruling. (author-permitted correction, 2026-12-12)
 
 ---
 
-#### 4 — Her Depth, and When the Sworn Register Is Live For Her
+#### 4 — Wind-Names, the Rites and the Holding Rule
 
-**Depth — constituent count: ZERO. She makes no acknowledgment.** `[DERIVED]` **Rule P29-13.7.3**'s three floors are floors for **lower-rank speakers entering hearing**, and the Gale form's depths are constituent counts of what such a speaker says about themselves (§G16.2.4). **No Gale office stands above the Storm-Counsel that the form has an upward direction toward**, so she speaks none of its three constituents. **She is the addressee; her act is the completion at §2.**
+**No acknowledgment.** `[DERIVED]` The Gale spoken acknowledgment is not used (author ruling of 2026-10-18), so there is no depth to count for her and no entry act for her to make or to receive.
 
-**The one place her own name-term is the operative address.** `[DERIVED]` **Before the Stone Tribunal she speaks in the sworn register like every other party — by wind-name, not by office and not by the plain sovereign form** — because the Tribunal's business is precisely the register the wind-name belongs to (§G16.4.7). **This is kingdom open item 2, CONFIRMED for the Stone Tribunal's proceedings and rulings (kingdom §G16.1.7): wind-names for every party. The consequence is large: it puts a sovereign before the Tribunal under a name rather than an office. A ruling the sovereign gives in formal court on a petition or dispute is an official court ruling too.**
+**Before the Stone Tribunal.** `[DERIVED]` She holds a wind-name, as every party to a hearing must (the holding rule). The wind-name is not spoken as a form of address, and what she is called before the Tribunal is `OPEN-AUTHOR` (author, 2026-12-12). In the King's or the Queen's formal court (a ruling on a petition or a dispute) a person must hold a wind-name, it is not spoken as a form of address, and what a party is called there is `OPEN-AUTHOR` (author, 2026-12-13). (author-permitted correction, 2026-12-12)
 
-**When the sworn register is live for her.** `[DERIVED]` At the **Sovereign Ascension Oath** and the **Wind Crossing** (§7.5); in any **Stone Tribunal** proceeding; at **wind-sworn muster**; at the naming of witnesses aloud; and **at any moment she intends to be bound or moves a matter from ordinary to sworn weight** — at which point the change of name-term is itself the whole signal, and everyone in the room knows it in the same instant (§G16.1.2). If she chooses the wind-name, the change of name-term is the signal; if she does not, the standing, the open air and the hearers named aloud are the signal. **Misuse in either direction is legible and never neutral:** a wind-name on a matter carrying no sworn weight **is a claim that it does**; in an official court ruling, a birth name where the wind-name is required **is a refusal to be bound**; elsewhere it is the ordinary default (§G16.1.3).
+**Where the wind-name is used.** `[DERIVED]` A wind-name is held, and it is not spoken as a form of address. It is spoken at the three wind-name rites (the Wind-Naming Rite Oath, the Sovereign Ascension Oath and the war declaration at the Wind Crossing, kingdom §G16.1.7), and it must be held for a sworn or binding matter, to enter a hearing and for anything in court (author, 2026-12-12). A matter is sworn by the act: she stands, in the open, in her own voice, with the hearers named aloud (kingdom §G16.1.6(iii)).
 
-**⚠️ THE WIND IS NOT A RECORD-KEEPER, AND THIS BINDS HER AS IT BINDS EVERYONE.** `[ASKED]` Author ruling, closing kingdom open item 1: the palace-wind witnesses **at the Sovereign Ascension Oath and the Wind Crossing because those rites say so, and nowhere else.** It **does not extend by analogy. A speaker alone under the open sky has made no record** (§G16.2.10). An acknowledgment made to her and heard by **nobody who counts** leaves the exchange perfectly able to proceed — she may answer, business may be done — but **nothing said in it can afterwards be relied on**, and the Stone Tribunal will not adjudicate on it (§G16.2.6 Case B).
+**⚠️ THE WIND IS NOT A RECORD-KEEPER, AND THIS BINDS HER AS IT BINDS EVERYONE.** `[ASKED]` Author ruling, closing kingdom open item 1: the palace-wind witnesses **at the Sovereign Ascension Oath and the Wind Crossing because those rites say so, and nowhere else.** It **does not extend by analogy. A speaker alone under the open sky has made no record** (§G16.2.10). A sworn or binding word said to her and heard by **nobody who counts** leaves the exchange perfectly able to proceed — she may answer, business may be done — but **nothing said in it can afterwards be relied on**, and the Stone Tribunal will not adjudicate on it (§G16.2.6 Case B).
 
 ---
 
@@ -411,32 +400,21 @@ Aalia can shift between three forms:
 
 | # | Error | Severity | Rule / Section |
 |---|---|---|---|
-| 1 | **A Gale court official, staff member or petitioner addresses her as *"Your Majesty."*** The plain sovereign form is the **royal child's** ruled form; **an official speaks the acknowledgment.** A court in which the prince says *"Your Majesty"* and the seated officials say *"Storm-Counsel, I stand in hearing"* is **the system working exactly as ruled** | **CRITICAL** | §G16.3 CAT-1; §G16.2; author ruling |
+| 1 | **A Gale court official, staff member or petitioner says "Your Majesty" or "Madam" to her** | *Superseded: no longer an error* | Author ruling, 2026-10-18 (Chapter Spec 1.1.1.005, Settled): Gale people say "Your Majesty" in a public setting and "Madam" in a private one. The row formerly graded "Your Majesty" from an official CRITICAL under §G16.3 CAT-1 and is kept as history |
 | 2 | **The counter-sign written as an address form, an honorific, a vocative or a mark** — or its unestablished crisis words supplied. It is **a second voice**, it belongs to the Collective Behavior Code block, and **its words are not established** | **MAJOR** | §G16.4.2; Part 28 Area 20 |
 | 3 | **Any Gale military rank form or service address written into her military-force jurisdiction.** Holding the counter-sign authority for military-force matters **supplies no military vocabulary whatever** | **MAJOR** | §G16.5 |
-| 4 | **The acknowledgment written as a recurring per-line honorific to her.** It is an **entry act**, made once, re-made only on re-entering hearing or when the matter turns sworn | **MINOR** | §G16.2.7 |
-| 5 | An honorific or possessive attached to her office-noun — *"Her Storm-Counsel," "my lady Storm-Counsel."* The office-noun **points; it does not elevate** | **MINOR** | §G16.4.1 |
-| 6 | **Her first-naming inside the perimeter on a sworn matter written as NEUTRAL** — the naming unremarked, the room not registering it, the register treated as if it had moved | **MAJOR** | §3A(a), §3A(f)(1); §G16.1.3 — **a birth name where sworn weight is present is legible and never neutral** (noticed, never neutral; the basis in §G16.1.3 is narrower, since a refusal to be bound is a court-ruling idea only) |
-| 7 | **An official's first-name-completed sworn matter written as carried to the Stone Tribunal with no producible hearers, or as barred from it.** Holding her to it, and carrying it to the Tribunal, are not errors (kingdom open item 22, settled) | **MAJOR** | §3A(d); kingdom open item 22, settled |
-| 8 | **The perimeter first-naming written as a rebuke, a coldness or a verdict on the person named** — or **collapsed with the *"Speak"* completion**, which hears without entering and is a different act entirely | **MAJOR** | §3A(f)(2), §3A(f)(3) |
-| 9 | **Her AWARENESS of the irregularity asserted in either direction** — written as a deliberate withholding, or written as something she would obviously never do | **MAJOR** | §3A(g) — **not established; it is an inner-state question and it is the author's** |
-| 10 | **A rescue invented for the official** — no rescue is needed, because a sworn matter inside her perimeter binds by the act. The route to the Tribunal is settled (kingdom open item 22): it exists, wind-names being spoken at the hearing | **MAJOR** | §3A(d); kingdom open item 22 |
+| 4 | **A form the ruling sets aside written for her**: the spoken acknowledgment or its completion, or a wind-name as a form of address. Gale people say "Madam" in a private setting and "Your Majesty" in a public one | **MINOR** | Author ruling of 2026-10-18; author, 2026-12-12 |
 
 ---
 
 **Open and routed — nothing below is filled here.** `[AUTHOR-PENDING]`
 
-- **Her wind-name is unset and uncoined**, as is every wind-name in the kingdom (Part 28 Area 20; kingdom open item 12). Every *[wind-name]* above is a **slot**, never a name. Outside an official court ruling or the three named rites, read it as [name].
+- **What a soldier or a petitioner says on entering a hearing**, in place of the acknowledgment: `OPEN-AUTHOR`, asked by the first Chapter Spec that plans a Gale hearing (author, 2026-12-12). **What she is called before the Stone Tribunal** is `OPEN-AUTHOR` for the same reason, as is what a party is called in the sovereign's formal court (author, 2026-12-13).
+- **Her wind-name is unset and uncoined**, as is every wind-name in the kingdom (Part 28 Area 20; kingdom open item 12).
 - **The three words of the registered crisis form belong to the office and are not established.** None is coined, shaped or narrowed here.
-- **Whether the office-noun vocative "Storm-Counsel" is available to a peer sovereign or a foreign envoy, or is a Gale subject's form only** — kingdom open item 16, unset. **CAT-4's forms above are Area 16's and are unchanged by the question.**
-- **Whether the Stone Tribunal's proceedings run wholly in the sworn register, the sovereign included** — kingdom open item 2, `[DERIVED]` and flagged. CONFIRMED (kingdom §G16.1.7).
-- **All Gale military address** — registered at `gale-kingdom-military.md` §6.11 (§G16.5; kingdom open item 14, recorded there as resolved); **not this block's to supply.**
-- ✅ **CLOSED — which rule governs when the perimeter and the sworn register collide.** **Author ruling: THE PERIMETER STILL GOVERNS**, first names inside it even on sworn matters (§3A). **`B39-L10-NAME-99` is untouched and un-re-registered.** **Outside an official court ruling or the three named rites the irregularity stays noticed and has no legal bite (see the block at the head of this address section).**
-- ✅ **SETTLED — whether an official's own sworn-register speech makes the MATTER sworn when her completion sits in the first name** — §3A(d). For matters outside an official court ruling or the three named rites a matter is sworn by the act; inside an official court ruling it is the deferred question (3) in the block at the head of this address section.
-- **⚠️ Which officials stand inside her perimeter** — §3A. **Not established, not enumerated anywhere, and nobody is placed inside or outside it here.** A drafting writer staging a named official's scene needs this settled before they can know which term she reaches for.
-- **Whether she is AWARE of what the naming does to the record** — §3A(g). **Not established, asserted in neither direction; an inner-state question and the author's** (Rule 39.2.3.2).
-- **Whether a title-only completion enters a speaker at all**, the kingdom's binary being the name back or *"Speak"* — §3A. **Not established; no answer invented.**
-- **Whether her perimeter rule survives inside a Stone Tribunal proceeding**, where §G16.4.7 puts every party in the sworn register without exception of rank — **not established**, and §G16.4.7 is itself kingdom open item 2, `[DERIVED]` and flagged; DEFERRED by the author to the first Tribunal scene, kingdom open item 2 being CONFIRMED.
+- **All Gale military address**: registered at `gale-kingdom-military.md` §6.11 (§G16.5; kingdom open item 14, recorded there as resolved); **not this block's to supply.**
+- **⚠️ Which officials stand inside her perimeter** (§3A). **Not established, not enumerated anywhere, and nobody is placed inside or outside it here.** A drafting writer staging a named official's scene needs this settled before they can know which term she reaches for.
+- ✅ **CLOSED by the address ruling of 2026-10-18 and the author's answers of 2026-12-12:** the perimeter and the sworn register no longer collide, because no wind-name is spoken as a form of address (§3A, with the author's earlier ruling kept as the record); the office-noun vocative for a peer sovereign or envoy (kingdom open item 16); whether the Stone Tribunal's proceedings run wholly in the sworn register (kingdom open item 2); whether an official's own sworn-register speech makes the matter sworn; whether a title-only completion enters a speaker; whether her perimeter rule survives inside a Tribunal proceeding; and whether she is aware of what her naming does to the record. (author-permitted correction, 2026-12-12)
 
 *[B — Address terms; governed by Part 29 Area 16 and by the Gale Relational Address System block on `gale-kingdom-state.md`; registered. Naming habit is Part 39 Layer L10 and lives in Section 11, which this block did not touch.]*
 
@@ -453,8 +431,9 @@ Aalia can shift between three forms:
 **Named Vehicles (Part 32):** None yet established
 **CPM Holdings (Part 11):** Not yet established — kingdom-level CPM resources expected
 **Debts and Obligations (money):** OPEN-AREA
+**Treasury and Wealth (the W-Class social axis):** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Territory / Controlled Locations:**
-- Gale Kingdom sovereign territory (co-governed with Aeries) (cross-ref: gale-kingdom.md)
+- Gale Kingdom sovereign territory (co-governed with Aeries) (cross-ref: `ledger-worlds-location/gale-kingdom.md`)
 
 **Faction Resources Accessible:** All Gale Kingdom state resources; alliance access to Azure Sky Kingdom resources (informal)
 **Information Assets (Part 24):** Not yet established — to be defined in prose
@@ -476,8 +455,10 @@ Aalia can shift between three forms:
 **Belief That Blocks the Need:** "What I cannot explain I cannot share." `[ASKED]`
 **Part 30 Section 1.5 Arc Vector:** Part 30 §1.5, the Aalia arc vector ("The Dragon-Queen and the Heart of the Alliance"), as written and cited by name, read through the Section 1 slice. `[ASKED]`
 **Struggle Tiers Faced (1-6):** none recorded
+**Current Stakes:** OPEN-AREA
+**Surviving Catalyst Events:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
-*Motive Seed provenance: the five lines above were settled by the author on 2026-10-18 (the Settled note "Protagonist Thread Map, Aalia's five arc cells" of the retained Chapter Spec (Phase 1, Section 1, Part 1, Chapter 005)). The wording is the Chapter Spec's Settled note, with nothing added; the slice that the arc-vector cell reads through is not spelled out there and none is invented here.*
+*Motive Seed provenance: the five lines above were settled by the author on 2026-10-18 (the Settled note "Protagonist Thread Map, Aalia's five arc cells" of Chapter Spec 1.1.1.005). The wording is the Chapter Spec's Settled note, with nothing added; the slice that the arc-vector cell reads through is not spelled out there and none is invented here.*
 
 **Open Questions / Scene-Seeds (Part 28 Area 17 supplementation):**
 - none recorded at story start
@@ -572,7 +553,7 @@ Aalia can shift between three forms:
 
 - `B39-L04-CHRONIC-99` — none; a draconic constitution, remarkable health, worn without comment `[DERIVED]` *(species bracket, §1–§2)*
 - `B39-L04-OLDWOUND-01` — none registered `[N-A]` *(no injury exists in canon; none invented)*
-- `B39-L04-WEATHER-99` — weather is route data, not mood: a storm reads as re-mapped airspace and re-timed roads `[DERIVED]` *(the storm-keeper's professional register)*
+- `B39-L04-WEATHER-99` — weather is route data, not mood: a storm reads as re-mapped airspace and re-timed roads `[DERIVED]` *(the Queen's professional register)*
 - `B39-L04-ILLNESS-99` — almost never ill; her incapacity alarms the household more than the illness would `[DERIVED]`
 - `B39-L04-AGING-99` — none visible yet; Ruler-realm physiology slows visible aging (Part 3), 33→42 on-page across Phase 1 — registered as the conditional `[DERIVED]` *(canon bracket)*
 - `B39-L04-AUGMENT-99` — uses instruments freely and keeps them off her body `[DERIVED]` *(45% TA bracket — the strongest tech affinity in the royal family, worn as tools, not as flesh)*
@@ -615,7 +596,7 @@ Aalia can shift between three forms:
 - `B39-L08-POWERLESS-99` — the leverage-less are placed: seated, sheltered, moved inside the perimeter first and questioned second `[DERIVED]` *(access-grammar applied downward)*
 - `B39-L08-ADVANT-99` — takes windfalls for the kingdom, never for herself `[DERIVED]`
 - `B39-L08-GUILT-99` — guilt re-walks the ground: she returns, literally, to where the wrong was done, and puts right what can still be moved `[DERIVED]`
-- `B39-L08-COST-99` — pays personally — body, treasure, standing — before the militia pays `[DERIVED]` *(the storm-keeper's own bill first)*
+- `B39-L08-COST-99` — pays personally — body, treasure, standing — before the militia pays `[DERIVED]` *(the Queen's own bill first)*
 - `B39-L08-GAP-99` — no measurable gap; the stated ethic is the performed one, and the consistency is part of why nothing can be found `[DERIVED]` *(canon decision 5)*
 
 - `B39-L09-CAPACITY-99` — rarely needs the lie: answers plainly what other courts encrypt, and what she will not answer is simply never where you are standing `[DERIVED]` *(gracious-and-unknowable lock, operationalized)*
@@ -681,8 +662,8 @@ Aalia can shift between three forms:
 - `B39-L14-WITNESS` — registered per relationship at 11.4a `[ASKED]`
 
 - `B39-L15-ORDER-99` — orders are placements: who goes where, with what reach; the "why" rarely survives translation out of the shape, and her officers stopped asking for it `[ASKED]` *(MOVES THE PIECES, command clause: "her officers trust the answer and stopped asking for reasoning")*
-- `B39-L15-DELEG-99` — delegates everything except force-consent; the counter-sign is not delegable `[DERIVED]` *(office bracket: storm-keeper counter-sign, `gale-kingdom-state.md` §7.2–7.4)*
-- `B39-L15-DISSENT-99` — requires it: no counter-sign without a spoken counter-case `[DERIVED]` *(Pointer, Part 43 Rule 43.4.2.3: see Evolution Entry 2, Section 14. By the author's ruling of 2026-11-03 the counter-sign no longer needs a prior spoken counter-case on every occasion, from the planned oath at the Wind Crossing onward (Chapter Spec, Phase 1, Section 1, Part 2, Chapter 001); this line stays as the base.)*
+- `B39-L15-DELEG-99` — delegates everything except force-consent; the counter-sign is not delegable `[DERIVED]` *(office bracket: the Queen's counter-sign, `gale-kingdom-state.md` §7.2–7.4)*
+- `B39-L15-DISSENT-99` — requires it: no counter-sign without a spoken counter-case `[DERIVED]` *(Pointer, Part 43 Rule 43.4.2.3: see Evolution Entry 2, Section 14. By the author's ruling of 2026-11-03 the counter-sign no longer needs a prior spoken counter-case on every occasion, from the planned oath at the Wind Crossing onward (Chapter Spec 1.1.2.001); this line stays as the base.)*
 - `B39-L15-BLAME-99` — takes blame structurally: her signature, her fault, downward-shielding `[DERIVED]`
 - `B39-L15-ROOM-99` — holds a room by stillness; attention pools toward her `[DERIVED]`
 - `B39-L15-RECV-99` — receives reports moving: they travel with her, along routes only she can explain — and doesn't `[DERIVED]` *(the different-paths habit at work)*
@@ -776,7 +757,7 @@ Aalia can shift between three forms:
 - `B39-L24-AFFIN-99` — the relationship is MASTERY (§2, cited: "reigns over the force from above as its master"); the conduct expression: she wears it so lightly it looks native — **which is the register's rendering law: the affinity is never shown as a tool being used, only as a life being lived** `[DERIVED]` *(demonstrated-never-named, practice face)*
 - `B39-L24-HEART-99` — Heart level unset (Rule 39.2.3.2 — not set here); conduct only: discipline shows as unhurried certainty `[DERIVED]`
 - `B39-L24-SENSE-99` — **SHE KNOWS WHERE EVERYONE IS: at any hour she can place her husband, her son, and everyone she cares about, and be right; not surveillance, simply how her attention holds people** `[ASKED]` `[SIGNATURE]` *(spatial-sense system, element 4 of 4; soul rung unset — this is registered as attention-conduct fused with the lived affinity, not as a soul-sense classification; rendering constraint applies)*
-- `B39-L24-TECH-99` — reads the perimeter monitoring-station data herself; the storm-keeper audits the instruments personally `[DERIVED]` *(45% TA bracket, canon-resonant)*
+- `B39-L24-TECH-99` — reads the perimeter monitoring-station data herself; the Queen audits the instruments personally `[DERIVED]` *(45% TA bracket, canon-resonant)*
 - `B39-L24-LEARN-99` — watches whole, then performs complete `[DERIVED]` *(the survey as pedagogy)*
 - `B39-L24-RESOURCE-99` — austere personally, lavish institutionally `[DERIVED]`
 
@@ -911,7 +892,7 @@ Aalia can shift between three forms:
 **Immutable count (Rule 39.35.1.1):** exactly 2 of 18 — author-locked (ACCESS IS HER LOYALTY and SHE DOES NOT STRIKE FIRST; "everything else is free to move").
 **Renderability check (Rule 39.3.3.3):** all eighteen can be shown in a single beat without narrator explanation — and for the spatial four, MUST be: the rendering constraint forbids narrator explanation outright.
 **Signature provenance note:** all eighteen are the author's locked interview decisions (`[ASKED]`); wording is author-approved. No pool-completion Signatures were needed.
-**Origin compliance (Rule 39.38.1.1):** every Signature names an L34 origin from her design canon — the lived Space affinity, the Dragon-Human species fact, the wall-less palace, the storm-keeper office's cost-knowledge (the pre-story kills, canon decision 1), the marriage, the motherhood, the court grammar.
+**Origin compliance (Rule 39.38.1.1):** every Signature names an L34 origin from her design canon — the lived Space affinity, the Dragon-Human species fact, the wall-less palace, the cost-knowledge of the Queen's office (the pre-story kills, canon decision 1), the marriage, the motherhood, the court grammar.
 **Cross-character note (author-ruled):** no collision axes, uniqueness tests, or swap tests are recorded for this registration. Overlaps with other registers are permitted as they stand; distinctions, where the story needs them, are the author's to decide case by case via AskUserQuestion.
 
 ---
@@ -940,10 +921,10 @@ Aalia can shift between three forms:
 
 *[One line per beat a rule owes this character, in the form rule · code · shown in Area NN or OPEN. Opened with the registration and written at Gate 2 by the Post-Write Ledger Update (Part 39 Rule 39.41.5.2).]*
 
-| Rule | Code | Not yet established in prose |
+| Rule | Code | Shown in Area |
 |---|---|---|
-| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | Not yet established in prose |
-| Rule 39.22.1.1, the oath rendered at its cost (her registered oath-conduct is `B39-L18-WEIGHT-99`: absolute, and rarely given) | `B39-L18-WEIGHT-99` | Not yet established in prose |
+| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | OPEN |
+| Rule 39.22.1.1, the oath rendered at its cost (her registered oath-conduct is `B39-L18-WEIGHT-99`: absolute, and rarely given) | `B39-L18-WEIGHT-99` | OPEN |
 | Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
 
 *No line is owed for Rule 39.15.1.1 (no `B39-L11-MECH-10`), for Rule 39.17.1.1 (`B39-L13-MASK-99` registers no public-private divergence: she has no second self to mask) or for the `B39-L19-SEAM-01` clause of Rule 39.23.1.2 (her seam is `B39-L19-SEAM-99`). Each line stays OPEN until an Area shows it; no beat is added to a scene to clear it.*
@@ -976,7 +957,7 @@ Aalia can shift between three forms:
 
 **Aalia → Varya (fictive niece).** `L14-DELTA-99` the aunt register: the whole-room warmth at one remove — permitted nearly everything, held in the map like family. `L14-TRIGGER-02` shared history: eight years of "Aunt Aalia" (§7 Locked address). `L14-PHYSICAL` reserved — not invented here. `L14-FORBIDDEN` reserved. `L14-STABILITY-01` stable. `L14-WITNESS-01` unchanged by company. *(Address per §7: "Aunt Aalia" private, "Queen Aalia" public. Her side only; `varya.md` is registered and untouched.)*
 
-**Aalia → the Gale court and household (class entry).** `L14-DELTA-99` the open palace register: warm, present, physically easy — and steered; the household is arranged more often than it is instructed (`L36-SUBOPT-99` lives here). `L14-TRIGGER-01` office and home in one wall-less house. `L14-PHYSICAL` the straightened table, the read route, the shadow calendar her officers keep for her clock. `L14-FORBIDDEN` her interior — not by refusal but by depth: the court adores her and could not tell you one true thing about it. `L14-STABILITY-01` stable as a class. `L14-WITNESS-01` unchanged — there is no second self to switch to. *(Individual court NPCs are §7 "not yet established"; no persons invented.)*
+**Aalia → the Gale court and household (class entry).** `L14-DELTA-99` the open palace register: warm, present, physically easy — and steered; the household is arranged more often than it is instructed (`L36-SUBOPT-99` lives here). `L14-TRIGGER-01` office and home in one wall-less house. `L14-PHYSICAL` the straightened table, the read route, the shadow calendar her officers keep for her clock. `L14-FORBIDDEN` her interior — not by refusal but by depth: the court adores her and could not tell you one true thing about it. `L14-STABILITY-01` stable as a class. `L14-WITNESS-01` unchanged — there is no second self to switch to. *(The court persons named in §7 are Tier D rows of `ledger-character-side/_tier-d.md`; no persons are invented here.)*
 
 **Aalia → parents / former mentor / registered rival:** `[N-A]` — none exists in canon (§7 "not yet established"); entries reserved, not invented.
 
@@ -984,7 +965,7 @@ Aalia can shift between three forms:
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** **Gale Kingdom ruling state — BOUND, LIVE CODE. The BLOCK IS DISCHARGED.** The Part 37 Area 2.6 Collective Behavior Code block was registered at `ledger-people-society-faction/gale-kingdom-state.md` from two author-locked elements, and Queen Aalia is one of its **five bound members**. The code's shared conduct is **FEW RULES, ABSOLUTE** (the wall-less palace as a whole culture; wards, not walls; very few regulations and none of them bendable by anyone for any reason; members do not ask permission for most things because there is no permission apparatus, and members never test the few lines, not even jokingly) and **SPOKEN INTO THE WIND** (nothing binding is written; a promise is made standing, outdoors, before witnesses, with the witnesses named aloud; the trail of an agreement is the people who heard it; a paper promise is distrusted on its face; being asked to put it in writing is a small insult). The code resolves the §7.3/§7.4 counter-sign from those two elements: **a Gale counter-sign is not a second mark, it is a second voice** — the storm-keeper standing and speaking the order too, outdoors, before named witnesses — and it cannot be given by messenger, seal, token or delegate, because none of those is a voice. Also bound: the **Wind-Crown** and the Gale royal household as her sovereign context. **Location codes** *(Author ruling, 2026-10-18; this clause read "still pending" until then)*: the Aerie Palace's location code is registered (THE OPEN EDGE, 2026-10-18; cross-ref `aerie-palace.md`, Collective Behavior Code block); the Aerie court stays unregistered as a code of its own.
+**Active collective codes:** **Gale Kingdom ruling state — BOUND, LIVE CODE. The BLOCK IS DISCHARGED.** The Part 37 Area 2.6 Collective Behavior Code block was registered at `ledger-people-society-faction/gale-kingdom-state.md` from two author-locked elements, and Queen Aalia is one of its **five bound members**. The code's shared conduct is **FEW RULES, ABSOLUTE** (the wall-less palace as a whole culture; wards, not walls; very few regulations and none of them bendable by anyone for any reason; members do not ask permission for most things because there is no permission apparatus, and members never test the few lines, not even jokingly) and **SPOKEN INTO THE WIND** (nothing binding is written; a promise is made standing, outdoors, before witnesses, with the witnesses named aloud; the trail of an agreement is the people who heard it; a paper promise is distrusted on its face; being asked to put it in writing is a small insult). The code resolves the §7.3/§7.4 counter-sign from those two elements: **a Gale counter-sign is not a second mark, it is a second voice** — the Queen standing and speaking the order too, outdoors, before named witnesses — and it cannot be given by messenger, seal, token or delegate, because none of those is a voice. Also bound: the King and the Gale royal household as her sovereign context (author-permitted correction, 2026-12-12). **Location codes** *(Author ruling, 2026-10-18; this clause read "still pending" until then)*: the Aerie Palace's location code is registered (THE OPEN EDGE, 2026-10-18; cross-ref `aerie-palace.md`, Collective Behavior Code block); the Aerie court stays unregistered as a code of its own.
 **Open dependency — CLOSED.** The missing Part 37 prerequisite recorded (verified absent by grep at derivation A.0) has been satisfied. The code block's own Code Status line names this file as one of the three registrations whose BLOCKED prerequisite it discharges. `L19-CONFORM-99` no longer stands against a pending code; it stands against a registered one, with its conduct value unchanged.
 **Conformance — `L19-CONFORM-99` (now against the registered code):** as co-sovereign she is the code's co-author — conformance total, because the code was written around her; her one lived seam is doctrinal, not procedural.
 **Deviation seam — `L19-SEAM-99`:** a SPACE sovereign inside a wind-sworn kingdom — the kingdom's element is Wind, its doctrine prefers single-affinity depth, and its queen's deepest resonance is Space; canon nowhere reconciles this, and the register carries it as her named seam rather than resolving it.
@@ -1053,9 +1034,14 @@ Aalia can shift between three forms:
 | # | Area Ref | Character | Detection class | Evidence | Deferral | Date |
 |---|---|---|---|---|---|---|
 
-**Superseded behaviors available for reversion (Part 39 P39-10):** none — no pre-registration behavioral history exists in canon (never in prose; no withdrawn material; the pre-story kills are a fact of record, not a superseded register).
+**Superseded behaviors available for reversion (Part 39 P39-10):**
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+| Code | Superseded value | Reverts under | Last seen |
+|---|---|---|---|
+
+*None: no pre-registration behavioral history exists in canon (never in prose; no withdrawn material; the pre-story kills are a fact of record, not a superseded register).*
+
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -1069,6 +1055,7 @@ Aalia can shift between three forms:
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -1085,11 +1072,13 @@ Aalia can shift between three forms:
 
 *[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
 
+**Reset note:** none (author-permitted correction, 2026-12-12)
+
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Author ruling context; ruled on 2026-11-03 | Section 1, the block `NO CONTEXTUAL REGISTER BREAK IS REGISTERED` (Part 29 Rule 29.4.1.2), read with `B39-L11-WITH-99`, `B39-L11-MECH-99`, `B39-L11-PLAY-99`, `B39-L36-OFFREG-99` and Section 11.4a, the Aalia → Valia cell (`L14-DELTA-99`, the peer laugh, her half). No Signature or immutable is changed. | No second register, bound to a named person or a named room, is registered for her (the block: "none may be invented by a later pass"; "An author ruling is required before one is registered"). With Valia the registered thing is the peer laugh: the one adult she jokes back at as at a girl, and the off-register allowance of Layer L11 humor, which is not a prosodic register break. | The block and the lines above stay as written. Beside them, by the author's ruling: a banter and play register with Valia, and in private with the two queens as a pair. The author's words for it: "serious when serious, banter when banter". It is a registered contextual register for that pair and for no other person or room. This entry sets no sentence of her speech, no form of the banter and no firing condition beyond the author's words; the immutables (`L13-LOYAL-99`, `L25-OPEN-99`) stand. | ADD | not yet shown | author | Author ruling 2026-11-03. Valia's side is Valia, Evolution Entry 5. It is additive, and it is not drift (Part 43 Rule 43.6.2.1): the Drift Count stays 0. |
 | 2 | Author ruling context; ruled on 2026-11-03 | `B39-L15-DISSENT-99` (Layer L15, leadership conduct; `[DERIVED]`), read with Section 11.4 (the row "With a subordinate": dissent required before any counter-sign) and Section 1, element 1 (the reconciliation with `B39-L15-DISSENT-99`); `B39-L20-URGENT-99` (the crisis form of the counter-sign) and `B39-L18-WEIGHT-99` are read with it and stand. | She requires dissent: no counter-sign without a spoken counter-case. | Relaxed by the author's ruling: her counter-sign (the second voice) no longer needs a prior spoken counter-case on every occasion. The ruling names the oath at the Wind Crossing of Phase 1, Section 1, Part 2, Chapter 001 and onward: from that oath a spoken counter-case is no longer a precondition of the second voice on every occasion. The old value stays in this entry, and the base line stays as the record. This entry sets no further rule about when she still asks for a counter-case. | CHANGE | not yet shown | author | Author ruling 2026-11-03 (`[EVOLVE]`): the line is relaxed for the oath at the Wind Crossing and onward. Ruled by the author, as Part 17 requires for a hero. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 | 3 | Author ruling context; ruled on 2026-11-03 | `B39-L01-OBJ-99` (Layer L01, the Signature SHE SETS THINGS RIGHT; not immutable), read with Section 11.2 row 1 ("the day she leaves something crooked, something is very wrong") and drift map row 3 (P3, SHE LEAVES SOMETHING CROOKED, the first PIS-5 event; PLANNED). | Hands straighten, align and correct whatever is before her, without her noticing; the day she leaves something crooked, something is very wrong. | The baseline stays her baseline. Beside it, by the author's ruling: she may leave something crooked at the oath. It is an exception to `B39-L01-OBJ-99`; it is not drift row 3, which stays PLANNED and unexecuted. | ADD | not yet shown | author | Author ruling 2026-11-03 (`[EVOLVE]`): she may leave something crooked at the oath, as an exception to `B39-L01-OBJ-99`, which stays her baseline. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 

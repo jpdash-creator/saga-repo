@@ -1,11 +1,11 @@
 # HERCULES — Hero Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, 30, 31, 37 (Area 2.3 — thirteen-section template), 39 (Behavioral Synthesis Law)
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** Not yet established — to be defined in prose
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -20,6 +20,8 @@
 **Species:** Human
 **Cultural Origin (CPT per Part 25):** Formerly Olympus / Empire of Gods; currently lost in Sol Star System near the border village between Azure Sky Kingdom and neighboring kingdoms, Nine Suns Continent, Saha
 **Physical Description (key identifiers):** Face, hair, exact height and weight and age-look not yet established — to be defined in prose (OPEN-AREA); son of Zeus implies exceptional physical presence. Carriage and work: he is a heavy man who gives every rope and load what a strong man gives. He draws a well rope hand over hand, six pulls and a pause before the seventh. In a crowd he goes slowly, shoulders a little turned, as a man wades among children. He runs "as hard as a heavy man runs and no harder". With a heavy sack on his shoulder his shoulders loosen as another man's might in a chair. Through the day he keeps his breath at "a strong man's share"; unwatched, it opens out.
+**Lifespan Stage (the realm's lifespan bracket, Part 3):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Presence (the cultivation or technology signature others sense):** OPEN-AREA
 **Voice Register (per Part 29):** **REGISTERED (author-set).** A banished Demigod living as a village laborer under a personal suppression, who does not argue and does not ask, and whose whole speech register is built out of what he has decided not to spend. The eight identity-content determinants of §4.2 land on him as follows: **realm and affinity** (Demigod Level 1 Mid actual; Champion Level 8 High effective under the **Olympus Suppression Seal**, the operative personal cap per the item B closure; Sovereignty — Strength, Level 8, registered as BEARING rather than striking, `B39-L24-AFFIN-99`) give him a body that finishes a matter without a sentence, and an entire tier of realm vocabulary that is his by right and is spent in one room only (§2, **Permitted External Realm References**); **cultural origin** gives him a court's precedence instinct calibrated to the wrong civilization (`B39-L20-PREC-99`), forms and oath-forms left behind with the titles (`B39-L18-FORM-99`, `B39-L05-RITUAL-99`), and one small lexicon of ordinary words with nowhere to go but one hour a day; **ideology and social position** give him no rank in this world at all, a permanent guest on everyone's ground (11.5, `B39-L19-GUEST-99`), a man who obeys persons and never institutions (`B39-L06-RULE-99`, `B39-L13-TRUST-99`), and the cover's deference performed exactly over a standard he has never named (`B39-L13-UP-99`); **psychology** gives him feeling that arrives after the task is done and then goes into labor rather than into words (`B39-L03-ONSET-99`, `B39-L03-CHANNEL-99`), and one thought he will not let run to its end (`B39-L07-FORBID-99`); **relationship context** gives him exactly one room in which the counting stops, and one subject that stays walled even there (11.4a, `B39-L23-ROUTINE-99`, `B39-L14-FORBIDDEN-99`); **emotional state** does not reach the sentence at all, because every emotion presents as the same calm usefulness and the true reading is in the hands and their rate (`B39-L03-MASK-99`, `B39-L03-LEAK-99`); **information state** is a man whose year here is built entirely out of true sentences, who lies only by omission and knows it (`B39-L09-CAPACITY-99`, `B39-L09-MECH-99`). The register that results is **the sentence that will not move** — one plain statement, said again unchanged if it is pushed, and past that a silence with a man standing in it.
 
 **Prosodic Signatures (Rule 29.4.4.1):** Four determinants from the Prosodic Signature Menu are registered — **item 4** (question habit, author-locked), **item 1** (sentence-length distribution, author-locked), **item 5** (hedging versus bluntness, `[DERIVED]` and flagged for author confirmation) and **item 7** (technical-register default, **ruled by the author**: the cast-wide trigger is `` `[ASKED]` `` and the drop-depth is `` `[DERIVED]` `` and flagged as a proposal for author confirmation at Check #21) — plus **item 6** (epigram appetite) **RULED NOT EPIGRAMMATIC AT ZERO by explicit author ruling** `[ASKED]`, one §4.2 identity-content element deliberately **not** claimed as a menu determinant, and one registered contextual register break. Menu items 2, 3, 8 and 9 are recorded as unregistered by choice. **Rule 29.4.4.1's floor of two is discharged by element 2 (item 4) and element 4 (item 1), both author-locked; element 5's ruled zero and element 6's derived status therefore do not bear on the floor.** Each element below is anchored to a registered Part 39 dimension, cited and not altered.
@@ -186,7 +188,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **Registration notes (Part 29 Area 4 compliance).**
 
 - **Rule 29.4.4.4 — Friction Floor source, and the one place this register needs care.** Hercules's per-character friction material draws from his **Part 39 Layer L10** and **Layer L29**, per the §4.4 boundary paragraph. **The difficulty is stated plainly: three of the commonest Friction Floor beats are unavailable from him.** Element 1(a) removes self-correction and rephrasing from inside his sentences; element 6 removes hedging and trailing qualification; element 4's default removes the length a trail-off needs. **It is not thereby exempted.** The floor is satisfied from the registers that are available, and they are unusually rich: **`B39-L09-TELL-99` is the best source in the file** — *a question that comes too close gets answered with work* is **an answer that answers the wrong question**, which Rule 29.4.4.4 names explicitly, and it is sourced, characterological and the opposite of a stumble inserted to pass; `B39-L36-TEXTURE-99` (**the one-demonstration lag — at anything new he is half a beat behind the room**, and the pause before his feet set) supplies the mistimed beat; `B39-L10-INTERRUPT-99` (his body interrupts before his mouth does) supplies the interruption beat with his side of it registered; `B39-L10-FILLER-99` and `B39-L29-HANDS-99` supply **the plain unpolished beat arriving as work rather than as a sentence**; `B39-L10-TURN-99` (yields turns; speaks last, if at all), `B39-L10-APOL-99` (the repair arrives before the words), `B39-L11-RECV-99` (takes being laughed at easily — laughter at his size and his errors), `B39-L01-STARTLE-99` (a human-sized startle half a beat late), and under pressure `B39-L27-RAGE-99` and `B39-L09-CAUGHT-99`. **The Friction Floor is satisfied from those registers; the two prohibitions below are absolute against it.**
-- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited.** *[Canon Amendment 2026-10-08: contractions are now lawful in this character's dialogue (Part 29 Rule 29.2.1.1c as amended) and stay barred in narration; the em-dash prohibition is unchanged, so a later agent's example line obeys the em-dash ban and may use contractions; the traits registered here are delivered in natural, flowing speech and are not sentence formulas (Rule 29.2.1.7).]* No element above is ever rendered with an em-dash or an elision: element 4's short default is complete grammar, element 3's opened length is complete grammar at greater length, element 1(a)'s repeated sentence is a finished sentence delivered twice, and element 1(b)'s question is one finished interrogative. **Sample lines of speech are allowed in this register**; the traits registered above define the speech and the voice, and the few quoted fragments at elements 1(b) and 2 are **permitted-content specimens**. **Any example a later agent writes must obey both prohibitions.**
+- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body**, and **contractions are categorically prohibited.** *(author-permitted correction, 2026-12-12)* No element above is ever rendered with an em-dash or an elision: element 4's short default is complete grammar, element 3's opened length is complete grammar at greater length, element 1(a)'s repeated sentence is a finished sentence delivered twice, and element 1(b)'s question is one finished interrogative. **Sample lines of speech are allowed in this register**; the traits registered above define the speech and the voice, and the few quoted fragments at elements 1(b) and 2 are **permitted-content specimens**. **Any example a later agent writes must obey both prohibitions.**
 - **The concealment law and the P30-L8 rail, restated as binding on this field.** §2's **Permitted External Realm References** block is Locked Canon and governs every vocabulary choice on the page; the boxed note at the head of this field states where it and the P30-L8 rail meet, and element 3's rail guard states the practical consequence for the one room where the permission is live. **Canon decisions 1 and 7 are P30-L8-fenced and nothing in this register supplies a verbal route to them**: the proceeding, the false charges, the failure to protect and the father have no permitted referent under the referent test, no question class that could reach them (the NEVER class covers his own account and `B39-L19-CRIT-99` registers that criticism of the divine reaches him in a code he can never answer — he goes still and picks up work, and nothing here changes it), and no attribution device of any kind. **Nothing in this register supplies a drafting agent with a route around either rail.**
 - **Item B — closed, used and not reopened.** The **Olympus Suppression Seal** is the operative personal cap and this field uses that vocabulary; the **Firmament Lock** is the outer system ceiling and is not what he presses on. **Neither is reopened, restated at length, or reasoned about here** — `sol-star-system.md` §2 owns the Layered Suppression Model. **The Seal is named in this field as ledger vocabulary; in prose it may be named in speech and thought under the P30-L8 exception.**
 - **Rule 39.2.3.1 / the Part 29 boundary paragraph in §4.4.** These two fields are the **Part 29 side only.** Every dimension code above is **cited as an anchor** and its conduct text is untouched. Turn-taking, silence, listening, interruption, refusal form, apology form, praise and criticism delivery, naming habit and oath conduct are **Layer L10** and are cited above as conduct rather than re-registered in prosodic language. **Conduct is audited at Check #20, prosody here at Check #19, and neither substitutes for the other.**
@@ -194,7 +196,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 - **Rule 39.2.3.2 — no psychological or cultivation value is set here.** No PIS level is set, implied or revised by this field. `B39-L27-PIS5-99` and `B39-L27-PIS7-99` register states and not registers; **no prosodic value is derived from either**, and PIS-driven alteration of speech at draft time is Part 29 Area 10's, applied from the registered state rather than pre-set here. `B39-L31-REVERT-99` is cited and not extended: under a charge-adjacent trigger the register goes to its floor — the short default, no question of any class, and the exit (`B39-L01-EXIT-99`, `B39-L09-CAUGHT-99`) — which is that dimension expressed in speech and is not a new value.
 - **Drafting status.** **Hercules now carries a registered Part 29 speech register and prose may be drafted for him as a speaking character.** A scene pairing him with a character whose own register is still unwritten is blocked by **that** character's file, not by his. **The one open canon item — the missing old vocabulary at element 3 — constrains a single rendering choice inside one registered context and does not block his appearance.**
 
-> **NARRATIVE NOTE — MAIN PROTAGONIST & POWER SUPPRESSION:** Hercules is a MAIN primary protagonist. He is a true Demigod — Demigod Level 1 Mid by actual cultivation — but his power is suppressed by the **Olympus Suppression Seal** — a relic-based binding imposed upon him at the betrayal of Mount Olympus — to an effective cap of **Champion Level 8 High**. This creates a profound narrative dynamic: a being of divine-level power trapped within a mortal-tier expression. His actual cultivation is in the Xiantian Realm (Demigod); his effective expression within the Sol Star System is Mortal Tier 2 Champion Level 8 High. He was banished from Olympus on false charges and is currently lost, with no factional affiliation.
+> **NARRATIVE NOTE — CO-EQUAL PROTAGONIST & POWER SUPPRESSION:** Hercules is one of the eight Co-Equal heroes. *(author-permitted correction, 2026-12-12)* He is a true Demigod — Demigod Level 1 Mid by actual cultivation — but his power is suppressed by the **Olympus Suppression Seal** — a relic-based binding imposed upon him at the betrayal of Mount Olympus — to an effective cap of **Champion Level 8 High**. This creates a profound narrative dynamic: a being of divine-level power trapped within a mortal-tier expression. His actual cultivation is in the Xiantian Realm (Demigod); his effective expression within the Sol Star System is Mortal Tier 2 Champion Level 8 High. He was banished from Olympus on false charges and is currently lost, with no factional affiliation.
 
 ---
 
@@ -226,10 +228,12 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **Soul Talent (Part 4):** Profound (Soul Talent Grade 4 of 5) — Hercules possesses Profound-grade soul talent; exceptional natural aptitude consistent with his Demigod-level cultivation and Sovereignty — Strength affinity; Profound talent is the foundation of his combat level advantage of +3 minor steps; his talent is expressed at the full Demigod level internally but suppressed in external expression by the Olympus Suppression Seal
 **Combat Level Advantage (Part 3/5):** +3 minor steps above current cultivation level (effective) — Hercules can effectively engage cultivators at 3 minor steps above his suppressed effective level (Champion Level 8 High); one minor step is one move along Low, Mid, High, Peak, then the next Level's Low (one row of the Part 3 Area 1.6 Relative Power Table); his true Demigod-level combat is suppressed by the Olympus Suppression Seal, but his talent-based combat advantage operates within the suppressed effective range; talent-based governance fact, not a realm-cap waiver
 **Primary Weapon Classification (Part 33):** Bare Hands (unarmed / body-weapon) — Hercules's hands are his weapon; his Sovereignty — Strength affinity is channeled through unarmed combat; his body itself is the instrument of sovereign Strength expression; this is Hercules's canonical and sole Phase 1 weapon class
-  > *Additional weapon forms (Spear, Scythe, Halberd) reserved for later Phases per formal Canon amendment — to be introduced alongside later affinity emergences*
+  > *Additional weapon forms (Spear, Saber, Halberd) reserved for later Phases per formal Canon amendment — to be introduced alongside later affinity emergences*
 **Technology Interest Level:** Somewhat interested — Hercules has moderate technology awareness; his 50% TA reflects balanced engagement; technology is practically useful but not a passion; cultivation and physical combat are his dominant identity axes
 **Military Rank (Part 16 Area 4/5, if applicable):** None current — formerly held rank/position within the Empire of Gods; stripped upon banishment; no current rank within Sol Star System
 **Sect Position (Part 16 Area 6, if applicable):** None current — formerly affiliated with Olympus; no current sect affiliation; lost and without faction at story start
+**Realm History (each previous realm and when it was advanced):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**WU Class (Part 33, if applicable):** OPEN-AREA
 **Cultivation Affinity % (CA):** 85% — high cultivation affinity; consistent with his Demigod-level actual cultivation
 **Technology Affinity % (TA):** 50% — moderate technology affinity; balanced between cultivation and technology relative to other protagonists
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 70% — reflects Hercules's actual cultivation integration at Demigod level; the Olympus Suppression Seal suppresses his expression but not his internal synergy state
@@ -253,7 +257,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 >
 > **Narrative Conditions for Reference:**
 > - Internal thought or memory of Olympus (admissible; the word Olympus, the Seal, the reasons for the banishment and the promise to clear his name may be spoken or thought in Phase 1 prose under the P30-L8 exception); the Empire of Gods and every other name for the origin are ledger reference only, barred from Phase 1 prose by P30-L8, interior thought included
-> - Self-identity statement (e.g., "I am Demigod Level 1 Mid" — always admissible; part of his MAIN protagonist identity)
+> - Self-identity statement (e.g., "I am Demigod Level 1 Mid" — always admissible; part of his identity as one of the eight Co-Equal heroes) *(author-permitted correction, 2026-12-12)*
 > - Dialogue with Bison or other external-exposure characters (admissible)
 > - Dialogue with in-system characters: admissible as a narrative reveal under Part 3 Rule 1.7 exception (c) when Hercules explicitly discloses his external origin; otherwise, Hercules conceals this vocabulary from in-system interlocutors and the narration follows his concealment
 >
@@ -277,7 +281,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 
 **Manual Kit (Part 42):** PER-HRC-01;PER-HRC-02;PER-HRC-03;PER-HRC-04. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit HRC`.
 
-**Cultivation Manual Kit (Part 42 Area 16):** CMAN-BAS-BDY-001;CMAN-BAS-STR-001;CMAN-BAS-STR-003;CMAN-BAS-STR-004;CMAN-INT-STR-007;CMAN-ADV-STR-001 `[DERIVED]`: the six Common manuals (anyone may learn them, Part 42 Rule 42.7.5.2) whose kit rows are in `ledger-manuals/character-kits.csv` at mastery Expert (the author's ruling of 2026-10-20), source and `learned_via` `OPEN-AUTHOR`, with Advanced the Seal ceiling (Part 42 Rule 42.3.4.2); the Manual Ledger owns every value, so no move block is written here (Part 42 Rule 42.12.4.3).
+**Cultivation Manual Kit (Part 42 Area 16):** CMAN-BAS-BDY-001;CMAN-BAS-STR-001;CMAN-BAS-STR-003;CMAN-BAS-STR-004;CMAN-INT-STR-007;CMAN-ADV-STR-001 `[DERIVED]`: the six Common manuals (anyone may learn them, Part 42 Rule 42.7.5.2) whose kit rows are in `ledger-manuals/cultivation/kits.csv` at mastery Expert (the author's ruling of 2026-10-20), source and `learned_via` `OPEN-AUTHOR`, with Advanced the Seal ceiling (Part 42 Rule 42.3.4.2); the Manual Ledger owns every value, so no move block is written here (Part 42 Rule 42.12.4.3).
 
 **Known Weapon Systems (Part 33, if applicable):** Bare Hands (unarmed / body-weapon) — Hercules's sole Phase 1 weapon class, aligned with Sovereignty — Strength affinity; no external-weapon Sol Star System establishment at story start; additional weapon-affinity bindings reserved for later Phases per formal Canon amendment; the Manual Kit (Part 42) also holds styles of Spear (SPR), Saber (SAB) and Halberd (HAL) `[DERIVED]`, available but sealed (author ruling 2026-10-05): he can use Spear, Saber (blade) and Halberd, and under the Olympus Suppression Seal every Signature and Catastrophic move is blocked and every Elite move is Latent, while Basic, Intermediate and Advanced moves stay Usable
 **Vehicle/Transport Access (Part 32, if applicable):** Not yet established — currently lost; no personal vehicle established
@@ -288,6 +292,12 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **Effective Combat Range (Part 14 Area 4.3):** Champion Level 8 High range (effective, suppressed); Demigod-level range is his true range — to be expressed if the Olympus Suppression Seal is overcome
 **Soul Sense Range (Part 14 Area 4.1, if applicable):** Demigod-level soul sense internally; effective expression within the Sol Star System is suppressed. His sense reads a person's breath, warmth and qi, or the lack of it, at close range, and it can take a whole mill yard or a lane in one sweep. It finds a shown rank and names it in his mind, and it finds absence as plainly as presence. Beneath Bison's shown rank it feels something that pushes, steady and unread, which it can feel and cannot measure. Turned on forest beasts, it reads a Kind as a worded range. No distance figure is given and none is invented (OPEN-AREA).
 **Known Techniques Outside Named Move System:** Not yet established — to be defined in prose; divine-origin techniques from Olympus training are implied
+**Combat Power Estimate (the Heavenly Scale Grade equivalent or the technology force category):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Primary Combat Style:** OPEN-AREA
+**Fusion Moves (Part 6, Part 7, if any):** OPEN-AREA
+**Notable Techniques (Named Moves of particular narrative significance):** OPEN-AREA
+**Combat Weaknesses:** OPEN-AREA
+**Peak Performance Conditions:** OPEN-AREA
 **His own sense of his strength:** in his mind he keeps the sizes of himself in order: the strong man's share, the only size the village has met; the most he can let out, ***Champion Level 8 High***; and, beneath that second size, something that pushes, steady and without a name he can give it, with a weight lying over it that holds it down. *Author rulings for Chapter 002 (2026-10-17): the Seal stays unnamed, the word Demigod stays out of the prose, and the clause of Part 29 Rule 29.12.1.3 that asks for both levels of a sealed character is waived for that Chapter.*
 
 *[L — Updated at every significant power change, relic acquisition/loss, Named Move advancement, or resource change]*
@@ -326,6 +336,12 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 - Loss of divine identity and status — psychological consequence of going from Olympus Demigod to lost wanderer
 **Coping Mechanisms (adaptive/maladaptive):** Not yet established — to be defined in prose
 **Psychological Archetype (Part 18 — villains only):** N/A — Hero classification
+**Psychological Baseline Health (the reference state at story entry):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Resolved Wounds (each with the pathway used):** OPEN-AREA
+**Heart Status (the Heart level and any damage or suppression):** OPEN-AREA
+**PIS Event History (every PIS-3+ event in order):** OPEN-AREA
+**Current Psychological State (Healthy, Managing, Stressed, Crisis or Collapsed):** OPEN-AREA
+**Psychological Combat Modifier (the current percentage):** OPEN-AREA
 **Psychological History Summary:**
 - Raised as son of Zeus in Olympus / Empire of Gods
 - Achieved Demigod Level 1 Mid cultivation within the Empire of Gods
@@ -346,10 +362,13 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **CSS Debt Summary:** High — the false-charges banishment is a major unresolved consequence arc; Hercules must ultimately confront Olympus, Zeus, and the truth of his banishment
 **Accumulated Consequence Weight:** High (pre-story wound); baseline for Sol Star System events
 **Resolved Consequence Events:** None
+**Consequence History (every significant consequence triggered, met ones included):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Outstanding Debts (actions whose consequences have not yet landed):** OPEN-AREA
+**Relational Consequence Map (the characters and factions the hero's consequence-generating actions affect):** OPEN-AREA
 **Pending Consequence Cascades:**
-- Resolution of banishment (false charges must eventually be addressed)
-- Fate of connection to Zeus and Olympus
-- Whether Hercules returns to Olympus, reclaims his identity, or forges a new identity within the Sol Star System
+- Resolution of banishment (false charges must eventually be addressed) · earliest: OPEN-AREA · latest: OPEN-AREA *(author-permitted correction, 2026-12-12)*
+- Fate of connection to Zeus and Olympus · earliest: OPEN-AREA · latest: OPEN-AREA
+- Whether Hercules returns to Olympus, reclaims his identity, or forges a new identity within the Sol Star System · earliest: OPEN-AREA · latest: OPEN-AREA
 
 *[L — Updated after every CSS-3+ event, resolution, or new consequence arc opening]*
 
@@ -367,8 +386,14 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **Mentor(s):** Not yet established for Sol Star System arc — to be defined in prose; formerly trained within Empire of Gods / Olympus
 **Rivals:** Not yet established
 **Allies:**
-- Bison — best friend; fellow banished Olympus native (cross-ref: bison.md)
+- Bison — best friend; fellow banished Olympus native; Trust Capital: OPEN-AREA (cross-ref: bison.md) *(author-permitted correction, 2026-12-12)*
 
+**Faction Rank or Position (Part 16 Area 4):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Allies, Tier 1 (closest):** OPEN-AREA
+**Allies, Tier 2 (those who fight alongside):** OPEN-AREA
+**Enemies:** OPEN-AREA
+**Significant Others:** OPEN-AREA
+**Relationship History:** OPEN-AREA
 **Romantic Bonds:** Not yet established — to be defined in prose
 **Antagonists:** The unknown entities responsible for the false charges against him within Olympus — not yet named; to be established in prose *(Author ruling, 2026-10-21: in the Chapter 8 hour Hercules says he suspects his own uncle arranged the false evidence, with no proof; see the uncle entry below. The entities stay unproven and unnamed.)*
 **Notable NPCs in Relational Web:**
@@ -476,10 +501,11 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 ## Section 8 — Resources and Possessions (B/L)
 
 **Named Relics (Part 12):** None yet established in Sol Star System — may retain divine relics from Olympus; to be defined in prose
-**Named Weapons (Part 33):** None yet established — may retain divine weapons from Olympus; to be defined in prose
+**Named Weapons (Part 33):** None yet established — the weapons were lost at the exile (author ruling, Canon Amendment 2026-10-19, recorded at Section 3); to be defined in prose *(author-permitted correction, 2026-12-12)*
 **Named Vehicles (Part 32):** None — currently lost in a small village
 **CPM Holdings (Part 11):** Minimal / uncertain — lost and unaffiliated; personal CPM holdings not established
 **Debts and Obligations (money):** OPEN-AREA
+**Treasury and Wealth (the W-Class social axis):** OPEN-AREA *(author-permitted correction, 2026-12-12)*
 **Territory / Controlled Locations:** None — currently lost
 **Faction Resources Accessible:** None currently; formerly had full access to Empire of Gods / Olympus resources
 **Information Assets (Part 24):** Not yet established — to be defined in prose; possesses knowledge of Olympus and the Empire of Gods
@@ -488,13 +514,17 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 
 ---
 
-## Section 9 — Arc Status (B/L)
+## Section 9 — Narrative Role and Arc Status (B/L)
 
 **Hero Arc Phase (Part 17):** Initial State — Displaced (a hero who has been cast out of their former world and must build a new one)
 **Arc Driving Question (Part 17 Area 6.2):** Not yet established — to be defined in prose; "The Fallen God" or "The Banished Champion" archetype implied by background
+**Narrative Function:** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Arc Trajectory:** OPEN-AREA
 **Current Narrative Struggle Tier (Part 17):** Not yet established — to be defined in prose; begins from a position of suppressed power and displaced identity
 **Active Crucible Events:** Ongoing — the banishment itself is a sustained Crucible; Hercules is in a continuous state of power suppression and identity displacement
 **Survival Status:** Active — alive but lost and suppressed
+**Current Stakes:** OPEN-AREA *(author-permitted correction, 2026-12-12)*
+**Surviving Catalyst Events (the events that have permanently altered the hero's trajectory):** OPEN-AREA
 **Stated Want:** To clear his name and go home. `[ASKED]`
 **Underlying Need:** To forgive himself for the banishment. `[ASKED]`
 **Deepest Fear:** That his strength hurts the people near him. `[ASKED]`
@@ -527,6 +557,8 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 > - Row 2 The Olympus Suppression Seal: planted in Section 1, paid in Sections 5 to 7, with the one Section 8 Catastrophic-type use that the Seal punishes. Status: open.
 > - Row 3 A cause of their own: planted in Sections 1 to 3, paid in Sections 7 and 8. Status: open.
 > - Row 10 The Phase Transition event: planted in Sections 7 and 8, paid in Section 8. Status: open.
+> - Row 11 Raids and skirmishes on the borders: planted in the second half of Section 1, paid in Section 4 (the border crisis) and Section 6 (the World Tree wars); where the wider conflict lands in later Sections is OPEN-AUTHOR. Status: open. *(author-permitted correction, 2026-12-12)*
+> - Row 12 The village's protection becomes known: planted in Section 1, paid in Section 4. Status: open.
 > - **Authority:** index of Part 30 text; adds no canon fact. Status moves from open to planted, carried and paid at each Post-Write Ledger Update, with the Area reference code.
 
 **Open Questions / Scene-Seeds (Part 28 Area 17):**
@@ -992,12 +1024,12 @@ He shoulders burdens nobody asked him to — others' work, blame, danger — and
 
 *[One line per beat a rule owes this character, in the form rule · code · shown in Area NN or OPEN. Opened with the registration and written at Gate 2 by the Post-Write Ledger Update (Part 39 Rule 39.41.5.2).]*
 
-| Rule | Code | Not yet established in prose |
+| Rule | Code | Shown in Area |
 |---|---|---|
-| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | Not yet established in prose |
-| Rule 39.17.1.1, the mask shown both sides | `B39-L13-MASK-99` | Not yet established in prose |
-| Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-99` | Not yet established in prose |
-| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | Not yet established in prose |
+| Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | OPEN |
+| Rule 39.17.1.1, the mask shown both sides | `B39-L13-MASK-99` | OPEN |
+| Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-99` | OPEN |
+| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
 
 *The two other beat rules owe him nothing: his humour line is `B39-L11-MECH-99`, not the `B39-L11-MECH-10` of Rule 39.15.1.1, and `B39-L19-SEAM-01` is not applicable while no code binds him (Section 11.5). Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it.* *Author ruling, 2026-10-22: the promise the two make on the road out, held at a named cost with no oath said, is accepted for Rule 39.22.1.1 (to match Bison's `B39-L18-WEIGHT-05`).*
 
@@ -1137,7 +1169,7 @@ He shoulders burdens nobody asked him to — others' work, blame, danger — and
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
 
-*[L — updated at every executed drift event, pre-registered or Check #21-ruled. PLANNED rows P1–P6 execute per the 11.6 map; execution appends a new row and never edits these.]*
+*[L — updated at every executed drift event, pre-registered or Check #21-ruled.]*
 
 ---
 
@@ -1151,6 +1183,7 @@ He shoulders burdens nobody asked him to — others' work, blame, danger — and
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA *(author-permitted correction, 2026-12-12)*
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -1167,6 +1200,8 @@ He shoulders burdens nobody asked him to — others' work, blame, danger — and
 
 *[Governed by Part 43 (Character Evolution Law), added 2026-10-06 and appended after Section 13; no earlier section is renumbered. Present in every hero, villain, side-character and monster ledger (Kind and Individual). Append-only: an entry is never edited or deleted, and a correction is a new entry that supersedes the earlier one and says so. The only act that removes entries is a reset to a date the author names (Part 43 Rule 43.6.1.1). The base profile in Sections 1 to 9 and 11 is never overwritten by an entry; the current profile is the base plus the entries in order (Part 43 Rule 43.4.2.1).]*
 
+**Reset note:** none *(author-permitted correction, 2026-12-12)*
+
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Author ruling context; ruled on 2026-10-07 | `B39-L11-TEASE-99` (Layer L11, humour), read with `B39-L11-WITH-99` (fullest with Bison, the only unguarded audience) | Teases rarely and only about himself; the village teases him and he permits it, and permitting is his participation. | The existing line stays as it was. Beside it: a dry tease of Bison, one flat, short remark that hands back to him what he has just said, lawful because Bison is the one unguarded audience (`B39-L11-WITH-99`). | ADD | not yet shown | author | Author ruling 2026-10-07 (`[EVOLVE]`): a new kind of dry teasing is added to his profile, aimed at the one person he is unguarded with. An author-ruled evolution is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
@@ -1182,7 +1217,7 @@ He shoulders burdens nobody asked him to — others' work, blame, danger — and
 | 11 | Author ruling context; ruled on 2026-10-22 (as Entry 9) | `B39-L31-AWARE-99` (aware of the performance, less aware of the belonging) and `B39-L14-TRIGGER-99` of the village row of 11.4a ("what began as disguise has begun to be affection, and he has not noticed the seam move"), read with Contradiction Pair CP-2 (LEARNING vs BELONGING) and `B39-L13-MASK-99` | `B39-L31-AWARE-99`: he can name everything he does for the cover and almost nothing the village has actually changed in him. Village row, `L14-TRIGGER-99`: the cover, grown warm: what began as disguise has begun to be affection, and he has not noticed the seam move (CP-2). | The existing lines stand as the base. Added beside them, for the Chapter 8 hour and to Bison only: he may name the village's hold on the two of them aloud and where it stops (what the year costs, that the village grows on them, and that leaving would cost the village too), and the awareness stays partial. The daily cover is unchanged: nothing of it is said or shown outside the hour, and `B39-L13-MASK-99` stands. | ADD | not yet shown | author | Author ruling 2026-10-22 (`[EVOLVE]`, ADD), scoped to the Chapter 8 hour and to Bison only. Neither immutable moves. Not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 | 12 | Author ruling context; ruled on 2026-10-22 (as Entry 9) | `B39-L03-CHANNEL-99` (INTO WORK, a Signature, not immutable), read with `B39-L29-TOLER-99` (converts empty time to work within minutes), `B39-L03-ONSET-99` (feeling arrives late) and `B39-L29-SILENCE-99` (true idleness exists only inside the hour) | `B39-L03-CHANNEL-99`: INTO WORK: feeling converts immediately to labor: grief splits wood, fear repairs a fence, joy takes the heaviest end; he spends emotion rather than processing it, and his state is read entirely by what his hands are doing and how hard. `B39-L29-TOLER-99`: tolerance for his own inactivity is low in the hands: he converts empty time to work within minutes, unless skilled work is happening. | The existing lines stand as the base, and the daily conversion into labor stands. Added beside them, for the Chapter 8 hour only: at the end of the hour, with no skilled work under his eye, he may reach for no task, and a feeling that comes late, after the work is done, is let stand with nothing to carry it; it does not break him, and it is not named. No return to labor is owed inside the hour. | ADD | not yet shown | author | Author ruling 2026-10-22 (`[EVOLVE]`, ADD), the base context-modulated for the unwatched hour. Not an immutable. Not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 
