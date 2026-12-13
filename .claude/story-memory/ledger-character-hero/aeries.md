@@ -431,11 +431,13 @@ The Gale spoken acknowledgment and its completions (the name given back, the wor
 
 ---
 
-## Section 9 — Arc Status (B/L)
+## Section 9 — Narrative Role and Arc Status (B/L)
 
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Not yet established — to be defined in prose
 **Current Narrative Struggle Tier (Part 17):** Not yet established — to be defined in prose
+**Narrative Function:** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Arc Trajectory:** OPEN-AREA
 **Active Crucible Events:** None established at story start
 **Survival Status:** Active
 **Stated Want:** That his son has a childhood in which the sky is not a duty. `[ASKED]`

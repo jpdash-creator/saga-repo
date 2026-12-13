@@ -516,11 +516,13 @@ Aegon inherits the Dragon-Human tri-form capability from his parents Aeries and 
 
 ---
 
-## Section 9 — Arc Status (B/L)
+## Section 9 — Narrative Role and Arc Status (B/L)
 
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Initial State — Arc Archetype TBD (to be defined in prose)
 **Current Narrative Struggle Tier (Part 17):** Not yet established
+**Narrative Function:** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Arc Trajectory:** OPEN-AREA
 **Active Crucible Events:** None established at story start
 **Survival Status:** Active
 **Stated Want:** To be on the floor with a sword in his hand, and not at its edge. `[ASKED]`

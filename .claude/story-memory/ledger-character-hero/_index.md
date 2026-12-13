@@ -101,7 +101,7 @@ Ledger items marked "flagged for author confirmation" that the author has not ye
 |---|---|---|---|---|---|
 | Varys | 36 / 12 | **36 / 36** (291/291 dimensions) | **12 / 12** (2 immutable, 10 Layers) | **6 / 6** (2 rows [N-A] with reason) | **REGISTERED** |
 | Valia | 36 / 12 | **36 / 36** (291/291 dimensions) | **12 / 12** (2 immutable, 11 Layers) | **6 / 6** (2 rows [N-A] with reason) | **REGISTERED** |
-| Varya | 36 / 12 | **36 / 36** (291/291 dimensions; 294 register lines) | **12 / 12** (8 immutable, 9 Layers) | **9 / 6** | **REGISTERED** |
+| Varya | 36 / 12 | **36 / 36** (291/291 dimensions; 294 register lines) | **12 / 12** (8 immutable, 9 Layers) | **11 / 6** (author-permitted correction, 2026-12-12) | **REGISTERED** |
 | Aeries | 36 / 12 | **36 / 36** (291/291 dimensions) | **14 / 12** (2 immutable, 11 Layers) | **6 / 6** (1 row [N-A] with reason; row 1 first-kill change deferred to author ruling at Check #21) | **REGISTERED** |
 | Aalia | 36 / 12 | **36 / 36** (291/291 dimensions) | **18 / 12** (2 immutable, 10 Layers) | **6 / 6** (2 rows [N-A] with reason: row 1 first-kill retired as past — pre-story kills canon; row 5 no age-band crossing in Phase 1) | **REGISTERED** |
 | Aegon | 36 / 12 | **36 / 36** (291/291 dimensions; 300 register lines) | **14 / 12** (7 immutable, 7 Layers) | **9 / 6** | **REGISTERED** |

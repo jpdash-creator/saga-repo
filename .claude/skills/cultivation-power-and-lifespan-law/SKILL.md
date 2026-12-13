@@ -610,7 +610,7 @@ A qualifying cultivation level designation that appears in the text of an Area w
 
 Lifespan in the Starward Saga is not biological age in the conventional sense. It is a measure of **structural entropy resistance** — the cultivator's body's ability to resist the natural breakdown of matter and energy over time. As cultivation advances, the body becomes increasingly resistant to this breakdown. Cells do not simply divide and age; they are sustained by qi, divine energy, or the Core's stabilizing field. Death from old age is, for a sufficiently advanced cultivator, not a natural process — it is the failure of their cultivation to maintain structural integrity.
 
-Lifespans are therefore **consequences of structural stability, not rewards for achievement.** A cultivator who stagnates at a given level will eventually die at the upper end of that level's lifespan window. A cultivator who advances continues to live.
+Lifespans are therefore **consequences of structural stability, not rewards for achievement.** A cultivator who stagnates at a given level will eventually die at the upper end of that Realm's (or stage's) lifespan window. A cultivator who advances continues to live.
 
 ### 2.2 — Lifespan Reference Table
 
@@ -960,7 +960,7 @@ The Heavenly Scale operates on **Grades 0 to 17** (Grade 0 is unmeasured mortali
 
 **Rule 3.4.2 — Perception by Level.** How a character perceives another's Heavenly Scale depends on the perceiver's own level:
 - A character more than 3 Grades below cannot accurately assess the target's Grade. They experience only overwhelming pressure, fear, or incomprehension.
-- A character within 3 Grades can assess the target's Grade with reasonable precision.
+- A character at the target's Grade, or up to 3 Grades below it, can assess the target's Grade with reasonable precision (Canon Amendment 2026-12-12).
 - A character at a higher Grade than the target can assess the target with perfect precision.
 
 **Rule 3.4.3 — Aura Suppression.** Advanced cultivators can suppress their Heavenly Scale signature. Suppression hides the aura and the pressure other people feel, down to any Grade: a Grade 10 cultivator presenting as Grade 2 is possible through active aura suppression. It hides the person, not the place. From Grade 8 the environmental signature (Rule 3.4.4) still shows, so a hidden high-Grade cultivator is exposed by the surroundings, not by their own presence. This creates narrative tension around concealed power.
@@ -1405,7 +1405,7 @@ Senior Level 1 Low is the first rung with qi of its own, reached by the Second A
 
 **Rule 7.5.5: Hard Caps, Realm and Duration.** An ordinary person never lifts more than 10 minor steps and a hero never more than 20. A lift past the affinity reach of Rule 7.5.3 is Tier 3. The lift never carries a cultivator across a Major Realm (Area 17.3). It is a burst of a few exchanges or one move, not a standing level: after it the cultivator is back at their own level and the cost lands, and the realm, Level and sub-level in the ledger do not change. A Tier 2 or Tier 3 burst is not repeated in the same fight.
 
-**Rule 7.5.6: With the 3-Level Rule (Area 7.2).** For the burst the lift is added to the cultivator's effective level before the comparison, the way a hero's Combat Level Advantage is, and the 3-Level Rule then reads the remaining gap. The rule is not waived: a pairing still more than 3 minor steps apart after the lift is still closed to the lower side, and a Major Realm barrier is never lifted. The lift does not simply add to a registered gifted fighter's lift (Part 44 Area 4) or to a hero's Combat Level Advantage: that is the standing lift, the burst sits on top of it, and the two together never pass the hard cap of Rule 7.5.5. Skill and environment (Area 7.2) are counted after. Open to the author.
+**Rule 7.5.6: With the 3-Level Rule (Area 7.2).** For the burst the lift is added to the cultivator's effective level before the comparison, the way a hero's Combat Level Advantage is, and the 3-Level Rule then reads the remaining gap. The rule is not waived: a pairing still 3 or more minor steps apart (Canon Amendment 2026-12-12) after the lift is still closed to the lower side, and a Major Realm barrier is never lifted. The lift does not simply add to a registered gifted fighter's lift (Part 44 Area 4) or to a hero's Combat Level Advantage: that is the standing lift, the burst sits on top of it, and the two together never pass the hard cap of Rule 7.5.5. Skill and environment (Area 7.2) are counted after. Open to the author.
 
 **Rule 7.5.7: With the Rest of This Part, So That Nothing Counts Twice.**
 - *Lethal threshold and Damage Tolerance (Area 8).* The burst raises the cultivator's output, not their body. A strike from the lifted cultivator is read at the effective level against the target's lethal threshold (Area 8.2). The lifted cultivator's own body keeps its own tolerance and recovery, so a blow lands on them as it would on their real level.
@@ -1918,7 +1918,7 @@ Attempting to circulate energy types with opposing affinity signatures through t
 Absorbing ambient energy from a hostile or corrupted environment (Area 14.4) without active filtering. The corrupted energy carries irregular circulation signatures that disrupt the cultivator's established flow patterns.
 
 **Cause C7 — Soul Conflict (Part 4 Interface):**
-In cases where soul cultivation is at a significantly higher rung than physical cultivation (more than two rungs above physical rung), the soul's energy field can bleed into the physical meridian system, creating circulation interference. Governed in full by Canon-Part 4, Area 2; Part 3 establishes that the physical consequence is Qi Deviation.
+In cases where soul cultivation is at a significantly higher rung than physical cultivation (more than two rungs above physical rung, which arises only when the body regresses or is crippled; Canon Amendment 2026-12-12), the soul's energy field can bleed into the physical meridian system, creating circulation interference. Governed in full by Canon-Part 4, Area 2; Part 3 establishes that the physical consequence is Qi Deviation.
 
 **Cause C8 — External Interference:**
 An enemy cultivator forcing hostile qi into the meridian system — a technique designed specifically to trigger Qi Deviation as an attack. This is a specialized offensive application and represents one of the most feared attacks in cultivation combat. Governing rules for this technique type: Part 6, Area 3.6.3 (Contaminate function: hostile energy introduced into the meridians).
@@ -2050,7 +2050,7 @@ The same Named Move executed at different Heavenly Scale Grades produces categor
 **Key Rules:**
 - A Basic move by a Monarch (Grade 5) is not comparable to the same Basic move by a Senior (Grade 1). The named move is the same; the output reflects the cultivator's Grade.
 - Move Type (Basic through Mythic) classifies the complexity and structure of the technique. Power output within that type scales with the executor's Heavenly Scale Grade.
-- Collision outcomes between Named Moves (Part 6 Area 8 — Overwhelm, Neutralization, Deflection, Resonance, Disruption) are determined by comparing the executors' effective power levels (applying the 3-Level Rule from Area 7.2), not by comparing move types in isolation. A Basic from a Grade 12 cultivator Overwhelms a Catastrophic from a Grade 8 cultivator if the executors are a Major Realm apart (17.3) or more than 3 levels (3 minor steps) apart inside one Realm (7.2).
+- Collision outcomes between Named Moves (Part 6 Area 8 — Overwhelm, Neutralization, Deflection, Resonance, Disruption) are determined by comparing the executors' effective power levels (applying the 3-Level Rule from Area 7.2), not by comparing move types in isolation. A Basic from a Grade 12 cultivator Overwhelms a Catastrophic from a Grade 8 cultivator if the executors are a Major Realm apart (17.3) or 3 levels (3 minor steps) or more apart (Canon Amendment 2026-12-12) inside one Realm (7.2).
 
 **Narrative Implication:** The executor's Heavenly Scale Grade must already be known to the reader by the time a Named Move activates (shown at introduction or at a change, never as a number, Rule 3.4.1), because without that context the reader cannot understand what the move actually does to the world. Once shown, it is not restated or re-hinted at each activation (Level Once, `guardrails/quality/guardrail-level-once.md`, Canon Amendment 2026-10-31). (Canon Amendment 2026-12-12)
 
@@ -2094,7 +2094,7 @@ When a cultivator achieves a breakthrough (Area 4) during combat — specificall
 **Breakthrough Amplification:**
 During the Breakthrough State (Area 4.5), accumulated qi releases into the environment before restructuring. In the seconds immediately before this release, the cultivator achieves a transient output spike. This spike allows:
 - Execution of a technique one Type above their normal ceiling (e.g., a Warrior achieving breakthrough can execute an Advanced technique once, in the breakthrough moment)
-- Collision Outcome benefit: the breakthrough energy surge acts as a temporary Grade boost of +2 Levels (a Level is four minor steps; Area 7.1, Unit note) for collision resolution during the transient window. The surge is counted only within the 3-Level Rule: it can raise the cultivator up to a 3-minor-step gap below the opponent and never across it, and a gap above 3 minor steps is not closed by the surge (Area 7.1 Step 2)
+- Collision Outcome benefit: the breakthrough energy surge acts as a temporary Grade boost of +2 Levels (a Level is four minor steps; Area 7.1, Unit note) for collision resolution during the transient window. The surge is counted only within the 3-Level Rule: it can raise the cultivator up to a 3-minor-step gap below the opponent and never across it, and a gap of 3 or more minor steps is not closed by the surge (Canon Amendment 2026-12-12) (Area 7.1 Step 2)
 - All breakthrough amplifications are single-use, brief (seconds), and followed by the cultivator's extreme vulnerability during the full Breakthrough State
 
 **Breakthrough as Narrative Move:**
@@ -2335,6 +2335,10 @@ The Core's processing capacity vastly exceeds the dantian's. CPM absorption at t
 | What is the 3-Level Rule? | Part 3, Area 7.2 |
 | How are cross-Major-Realm comparisons made? | Part 3, Area 7.3 |
 | How are Mortal Tier 1 fighters compared? | Part 3, Area 7.4 |
+| Which realm names may prose use in a place or a Phase? | Part 3, Area 1.7 |
+| How do the Mortal Tier 1 stages and the Awakenings advance? | Part 3, Area 4.8 |
+| How is a breakthrough narrated? | Part 3, Area 4.9 |
+| How do limit break and striving work? | Part 3, Area 7.5 |
 | How much damage can a cultivator take? | Part 3, Area 8 |
 | What happens to their body after injury? | Part 3, Area 8.2 |
 | What types of damage exist? | Part 3, Area 8.3 |

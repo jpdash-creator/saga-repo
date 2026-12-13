@@ -501,11 +501,13 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 
 ---
 
-## Section 9 — Arc Status (B/L)
+## Section 9 — Narrative Role and Arc Status (B/L)
 
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Initial State — Arc Archetype TBD (to be defined in prose)
 **Current Narrative Struggle Tier (Part 17):** Not yet established — to be defined in prose; begins at the most fundamental level (Unawakened child)
+**Narrative Function:** OPEN-AREA (author-permitted correction, 2026-12-12)
+**Arc Trajectory:** OPEN-AREA
 **Active Crucible Events:** None established at story start
 **Survival Status:** Active
 **Stated Want:** An exact answer: to find the point where a grown-up stopped talking. `[ASKED]`
@@ -1028,7 +1030,7 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 
 ### 11.6 — Conditional Drift Map (B)
 
-*Six usual entries (Part 39 Rule 39.42.4.1) plus three arc-specific. Trigger classes per Part 39 Area 42.2.*
+*Eleven rows: the six usual entries of Part 39 Rule 39.42.4.1, some held in more than one row, and the arc-specific rows (author-permitted correction, 2026-12-12). Trigger classes per Part 39 Area 42.2.*
 
 | Trigger | Class | Dimension(s) | From | To | Permanence | Reversion condition |
 |---|---|---|---|---|---|---|

@@ -685,7 +685,7 @@ Soul cultivation potential is governed by **Soul Talent** — a three-dimensiona
 | 5 — Transcendent | The cultivator lives equally in the physical and metaphysical layers; soul cultivation feels as natural as breathing. |
 
 **Dimension 2 — Soul Depth (Maximum Soul Rung Potential):**
-Soul Depth is influenced by Meridian Root quality but is not identical to it. A Raw Root cultivator with Transcendent (5) Soul Sensitivity might still achieve Soul Shade (Rung 2), ahead of the body — their soul talent far exceeds their physical talent. A Golden Root cultivator with Absent (0) Soul Sensitivity might never develop soul cultivation at all.
+Soul Depth is influenced by Meridian Root quality but is not identical to it. A Golden Root cultivator with Absent (0) Soul Sensitivity might never develop soul cultivation at all.
 
 **Dimension 3 — Soul-Physical Coherence:**
 How naturally soul cultivation aligns with physical cultivation. High coherence means soul advances happen naturally alongside physical advances. Low coherence means soul and physical cultivation develop independently, sometimes at odds, requiring deliberate management.
