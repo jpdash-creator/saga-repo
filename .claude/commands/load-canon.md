@@ -8,6 +8,10 @@ user-invocable: true
 Corresponds to canon command `[LOAD CANON]` (C-35). Read-only session init; makes no
 changes. Useful at the start of a session, or any time you want a full-state refresh rather
 than trusting conversational memory (`.claude/guardrails/ledger/guardrail-session-log-not-canon.md`).
+For routine drafting, start with the writing command's scoped read set instead.
+Resolve the governing rules from targeted entries in the skill index and the
+authoritative passages they identify. The writing command still controls any
+full-document reads it requires.
 See also `.claude/guardrails/commands/guardrail-plan-then-auto-execution.md` for this
 command's Plan Mode → Auto Mode execution shape and mandatory parallelism.
 

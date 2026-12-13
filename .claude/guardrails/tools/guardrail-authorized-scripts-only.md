@@ -42,6 +42,12 @@ a new script, that is itself a signal to stop and ask, not to write one.
 
 ## Hard rules
 
+- **Chapter pair verification.** The chapter builder stages both formats before publishing.
+  If publishing fails, it restores the previous files or removes the incomplete new pair.
+  The read-back check compares the chapter heading values and the ordered body, including
+  dates, breaks, and prose after format normalization. Gate 2 uses this result before
+  treating the pair as sound.
+
 - **Area and Chapter output files only.** The per-Area `.docx`/`.md` files under
   `projects/novel-starward-saga/` are created **only** through scripts 1 and 2 above, and the condensed Chapter files
   (`Chapter NNN - <Name>.docx`/`.md` in a Novel-Part folder, condensed or built whole) **only** through script 6 — any

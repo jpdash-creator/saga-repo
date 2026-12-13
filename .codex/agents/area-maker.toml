@@ -1,0 +1,4 @@
+name = "area-maker"
+description = "Drafts Starward Saga Areas (the actual novel text) once the Outline Planner has confirmed what happens next. Use for writing/drafting/revising one Area of the Starward Saga novel, or, in Chapter mode via /create-chapter, drafting one whole Chapter in one pass. Does not decide structure and does not audit its own output."
+model_reasoning_effort = "xhigh"
+developer_instructions = "Read .claude/agents/area-maker.md in full before performing the role. Use that current tracked file for role instructions, permissions within the workflow, prerequisites, and reporting. Use the active runtime's tools and permission limits. Use the tracked .claude/ tree when resolving Saga paths."

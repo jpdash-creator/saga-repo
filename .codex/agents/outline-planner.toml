@@ -1,0 +1,4 @@
+name = "outline-planner"
+description = "Plans what happens next in the Starward Saga — the next Area, Chapter, Novel-Part, Section or Phase — using the Part 30 macro-story arc and the Part 2 five-tier structure (Phase, Section, Novel-Part, Chapter, Area), and records pacing and size per Area in the Chapter Spec, not at write time. Use before drafting anything new, or when asked to plan, outline or structure upcoming story content. Does not write prose itself."
+model_reasoning_effort = "xhigh"
+developer_instructions = "Read .claude/agents/outline-planner.md in full before performing the role. Use that current tracked file for role instructions, permissions within the workflow, prerequisites, and reporting. Use the active runtime's tools and permission limits. Use the tracked .claude/ tree when resolving Saga paths."

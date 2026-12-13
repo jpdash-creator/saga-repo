@@ -1,0 +1,4 @@
+name = "area-scorer"
+description = "Scores Starward Saga Areas against the CDL-2 Content Density Law rubric (11 categories, Anchor Floors, the CDL-2 score per Area or per whole-built Chapter, Section running aggregate). Use after an Area is drafted or written, whenever a density/quality score is needed, or to check Section-level category trends."
+model_reasoning_effort = "xhigh"
+developer_instructions = "Read .claude/agents/area-scorer.md in full before performing the role. Use that current tracked file for role instructions, permissions within the workflow, prerequisites, and reporting. Use the active runtime's tools and permission limits. Use the tracked .claude/ tree when resolving Saga paths."

@@ -80,7 +80,9 @@
 import argparse
 import os
 import re
+import shutil
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -306,6 +308,47 @@ def build_md(paras, phase, section, part, chapter, phase_name, section_name, nov
 
 
 # ─── PRIMARY ENTRY POINT ──────────────────────────────────────────────────
+def _save_chapter_pair(doc, md: str, md_path: str, docx_path: str, overwrite: bool) -> None:
+    """Stage both files and restore the previous pair if publication fails."""
+    folder = os.path.dirname(docx_path)
+    os.makedirs(folder, exist_ok=True)
+    staging = tempfile.mkdtemp(prefix=".chapter-write-", dir=folder)
+    files = (("chapter.docx", docx_path), ("chapter.md", md_path))
+    published = []
+    keep_staging = False
+    try:
+        doc.save(os.path.join(staging, "chapter.docx"))
+        with open(os.path.join(staging, "chapter.md"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(md)
+        for name, target in files:
+            if overwrite and os.path.isfile(target):
+                shutil.copy2(target, os.path.join(staging, name + ".previous"))
+        for name, target in files:
+            source = os.path.join(staging, name)
+            if not overwrite:
+                with open(target, "xb"):
+                    pass
+                published.append((name, target))
+            os.replace(source, target)
+            if overwrite:
+                published.append((name, target))
+    except BaseException:
+        try:
+            for name, target in reversed(published):
+                backup = os.path.join(staging, name + ".previous")
+                if os.path.isfile(backup):
+                    os.replace(backup, target)
+                else:
+                    os.unlink(target)
+        except OSError as error:
+            keep_staging = True
+            raise OSError(f"Chapter write and rollback failed. Recovery files are in {staging}") from error
+        raise
+    finally:
+        if not keep_staging:
+            shutil.rmtree(staging)
+
+
 def write_chapter(phase: int, section: int, part: int, chapter: int, text: str, chapter_name: str,
                   phase_name: str = "", section_name: str = "", novel_part_name: str = "",
                   first_of_phase: bool = False, first_of_section: bool = False,
@@ -339,10 +382,7 @@ def write_chapter(phase: int, section: int, part: int, chapter: int, text: str, 
                      output_root)
     md = build_md(paras, phase, section, part, chapter, phase_name, section_name, novel_part_name,
                   chapter_name, first_of_phase, first_of_section, phase_epigraph, section_epigraph)
-    os.makedirs(os.path.dirname(docx_path), exist_ok=True)
-    dx._save_joined(doc, docx_path)                     # the .docx is written whole or not at all
-    with open(md_path, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(md)
+    _save_chapter_pair(doc, md, md_path, docx_path, overwrite)
     return md_path, docx_path
 
 
@@ -542,10 +582,7 @@ def write_chapter_whole(phase: int, section: int, part: int, chapter: int, text:
                      output_root)
     md = build_md(md_paras, phase, section, part, chapter, phase_name, section_name, novel_part_name,
                   chapter_name, first_of_phase, first_of_section, phase_epigraph, section_epigraph)
-    os.makedirs(os.path.dirname(docx_path), exist_ok=True)
-    dx._save_joined(doc, docx_path)
-    with open(md_path, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(md)
+    _save_chapter_pair(doc, md, md_path, docx_path, overwrite)
     return md_path, docx_path
 
 
@@ -610,13 +647,47 @@ def _docx_split(texts: list) -> tuple:
     return False, texts, "no STARWARD SAGA / PHASE / SECTION / PART / Chapter NNN paragraphs in that order"
 
 
+def _header_labels(lines):
+    labels = []
+    for line in lines:
+        clean = re.sub(r"^#+\s*|\s*<!--.*?-->\s*$", "", line).strip()
+        match = re.fullmatch(r"(Phase|Section|Part|Chapter)\s+(\d+)(?:\s+[-–—]\s+(.*))?",
+                             clean, re.IGNORECASE)
+        if match:
+            level, number, title = match.groups()
+            labels.append((level.casefold(), int(number), (title or "").casefold()))
+    return labels
+
+
+def _body_entries(paragraphs, markdown):
+    entries = []
+    for text in paragraphs:
+        text = text.strip()
+        if not text:
+            continue
+        if text == (SCENE_BREAK if markdown else SCENE_BREAK_DOCX):
+            entries.append(("scene break", ""))
+        elif (text in dx.TIME_SKIP_MARKERS if markdown else text == dx.ORNAMENT):
+            entries.append(("time skip", ""))
+        else:
+            date = dx._date_line_text(text if markdown else f"*{text}*")
+            if date is not None:
+                entries.append(("date", " ".join(date.split())))
+            else:
+                if markdown:
+                    text = "".join(segment[0] for segment in dx._parse_inline_formatting(text))
+                entries.append(("prose", " ".join(text.split())))
+    return entries
+
+
 def check_chapter(md_path: str, docx_path: str, mode: str = "condensed", spec_text: str = "") -> list:
     """
-    Read the written pair back and return [(name, ok, detail)], five checks. Writes nothing.
+    Read the written pair back and return [(name, ok, detail)]. Writes nothing.
     mode whole: the .md must hold one <!-- AREA NN --> marker per Area block, in order (against the Chapter Spec's
     block numbers when spec_text is given), and the .docx none. mode condensed: neither file holds a marker.
     """
-    md_ok, md_body, md_note = _md_split(dx._read_utf8(md_path))
+    markdown = dx._read_utf8(md_path)
+    md_ok, md_body, md_note = _md_split(markdown)
     texts = [p.text for p in Document(docx_path).paragraphs]
     dx_ok, dx_body, dx_note = _docx_split(texts)
     out = []
@@ -674,6 +745,21 @@ def check_chapter(md_path: str, docx_path: str, mode: str = "condensed", spec_te
     out.append(("no 'Area N' title line", not md_titles and not dx_titles,
                 f"md {len(md_titles)}, docx {len(dx_titles)}" + (": " + (md_titles + dx_titles)[0][:60]
                                                                 if md_titles or dx_titles else "")))
+    if md_ok and dx_ok:
+        md_lines = markdown.split("\n")
+        md_front = [line for line in md_lines[:len(md_lines) - len(md_body)] if line.strip()]
+        dx_front = [line for line in texts[:len(texts) - len(dx_body)] if line.strip()]
+        headers_match = _header_labels(md_front[-6:-1]) == _header_labels(dx_front[-5:])
+        out.append(("chapter header values agree", headers_match, "phase, section, part and chapter"))
+        md_entries = _body_entries((v for k, v in _tokens("\n".join(md_body)) if k == "para"), True)
+        dx_entries = _body_entries(dx_body, False)
+        mismatch = next((i for i, pair in enumerate(zip(md_entries, dx_entries), 1)
+                         if pair[0] != pair[1]), None)
+        if mismatch is not None:
+            detail = f"first difference at body entry {mismatch} ({md_entries[mismatch - 1][0]} in Markdown, {dx_entries[mismatch - 1][0]} in DOCX)"
+        else:
+            detail = f"Markdown {len(md_entries)} entries, DOCX {len(dx_entries)} entries"
+        out.append(("body text and structure agree", md_entries == dx_entries, detail))
     return out
 
 
@@ -853,7 +939,7 @@ def _self_test() -> None:
 
 
 def _self_test_whole() -> None:
-    import tempfile
+    from unittest.mock import patch
     spec = ("# Chapter\n**Chapter size target (words):** 1,000\n**Build mode:** whole\n\n"
             "### Area 01 — A\n**Pacing (planned):** Slow\n- **Size target:** 400 words\n- **Budget stretch:** none\n\n"
             "### Area 02 — B\n**Pacing (planned):** Fast\n- **Size target:** 400 words\n"
@@ -894,7 +980,33 @@ def _self_test_whole() -> None:
         ps = Document(docx_path).paragraphs
         i2 = texts.index("Year 1247, A, B, Day 2")
         checks = check_chapter(md_path, docx_path, "whole", spec)
-        check_ok = all(c[1] for c in checks) and len(checks) == 5
+        check_ok = all(c[1] for c in checks)
+        for changed in (md.replace("Day 1*", "Day 3*", 1),
+                        md.replace("word word", "different prose", 1),
+                        md.replace("The Whole", "Different Chapter", 1),
+                        md.replace(f"\n---\n\n{d2}", f"\n{d2}", 1) + "\n---\n"):
+            with open(md_path, "w", encoding="utf-8") as fh:
+                fh.write(changed)
+            check_ok = check_ok and not all(c[1] for c in check_chapter(md_path, docx_path, "whole", spec))
+        with open(md_path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(md)
+        with open(docx_path, "rb") as fh:
+            original_docx = fh.read()
+        replace = os.replace
+
+        def fail_md_publish(source, target):
+            if os.path.basename(source) == "chapter.md":
+                raise PermissionError("test failure between publishing the two files")
+            return replace(source, target)
+
+        try:
+            with patch.object(os, "replace", side_effect=fail_md_publish):
+                write_chapter_whole(1, 1, 1, 2, good.replace("word word", "new prose", 1),
+                                    spec, "The Whole", output_root=tmp, overwrite=True)
+            rollback_ok = False
+        except PermissionError:
+            with open(docx_path, "rb") as fh:
+                rollback_ok = fh.read() == original_docx and dx._read_utf8(md_path) == md
         staged_copy_ok = measure_whole(md, spec, 1, 1, 1, 2, tmp)["ok"]          # verbatim copy with its header block
         low = good.replace(words(120, "end"), words(40, "end"))
         flag_ok = (measure_whole(low, spec, 1, 1, 1, 2, tmp, True)["ok"]
@@ -909,7 +1021,7 @@ def _self_test_whole() -> None:
                             accept_out_of_band=True)
         ok = (res["ok"] and stretch_parsed and out_of_band and r_band and r_missing and r_dup and r_order
               and r_open and r_total and r_areas and r_exists
-              and check_ok and staged_copy_ok and flag_ok and flag_still_refuses
+              and check_ok and rollback_ok and staged_copy_ok and flag_ok and flag_still_refuses
               and all(f"<!-- AREA {n:02d} -->" in md for n in (1, 2, 3))
               and not any("AREA" in t for t in texts)
               and texts.count(SCENE_BREAK_DOCX) == 1

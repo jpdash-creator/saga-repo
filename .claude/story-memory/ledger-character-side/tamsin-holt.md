@@ -603,7 +603,7 @@
 
 **Group V — World (L19–L23)**
 
-**Collective code binding (structural):** Azure Sky Kingdom (ruling state); the **Signet Court** — her institution and daily place (§7): the warm-hall doctrine, the clerestory light, the docket rhythm (signet-court.md §5.1 structural portions); the counterpart-office doctrine with the sword side (azure-sky-kingdom-state.md §7.10); Twin Oath dual-track culture (§7.2). Full binding at 11.5.
+**Collective code binding (structural):** Azure Sky Kingdom (ruling state); the **Signet Court** — her institution and daily place (§7): the heat for ink, wax and paper, the high-window light, and the clerk's record desk (signet-court.md, section 5.2). Apply the palace location code through the inheritance in the Signet Court ledger; the counterpart-office doctrine with the sword side (azure-sky-kingdom-state.md §7.10); Twin Oath dual-track culture (§7.2). Full binding at 11.5.
 
 - `B39-L19-CONFORM-99` — **THE CONFORMANT SURFACE: perfect visible conformance to the hall's code, vast interior privacy — never out of form and never fully in view** `[DERIVED]` `[SIGNATURE]`
 - `B39-L19-SEAM-04` — the named deviation: a privacy the code has no category for `[DERIVED]`
@@ -765,7 +765,7 @@
 - `B39-L36-COST-99` — **SHE HOLDS TOO MUCH (cost): she is the involuntary keeper of things that are eating her, with nowhere to put them** `[ASKED]` *(author-locked, COST; see 11.3)*
 - `B39-L36-OFFREG-99` — off-register allowance: a rare evening of complete, uncharacteristic talkativeness — never about anything she keeps `[DERIVED]` *(at most one per Section per Rule 39.40.2.4)*
 - `B39-L36-SUBOPT-99` — **THE WITHHELD WARNING (sub-optimal tendency): she withholds when disclosure would have prevented harm, because release is not a thing she does** `[ASKED]` *(author-locked, SUBOPT; discharges the Rule 39.10.1.2 registered-error slot; `L18-COLLIDE-01` names the seam it overruns)*
-- `B39-L36-TEXTURE-01` — the slightly-too-light dress on a cold morning that marks the warm hall's people in any crowd `[DERIVED]` *(the hall Binding consequence at the smallest renderable scale; pairs `L23-DRESS-99`)*
+- `B39-L36-TEXTURE-01` — the slightly-too-light dress on a cold morning that marks the warm hall's people in any crowd `[DERIVED]` *(OPEN-AREA, proposed warm-hall texture; pairs `L23-DRESS-99`)*
 
 **Register coverage tally:** 291/291 dimensions on machine-checkable lines. `[ASKED]` 5 · `[DERIVED]` 230 · `[N-A]` 56 · `[AUTHOR-PENDING]` 0. Layer sums: L01 12 · L02 8 · L03 9 · L04 7 · L05 7 · L06 10 · L07 9 · L08 8 · L09 8 · L10 11 · L11 7 · L12 8 · L13 11 · L14 6 · L15 9 · L16 8 · L17 8 · L18 7 · L19 9 · L20 8 · L21 7 · L22 8 · L23 11 · L24 11 · L25 16 · L26 7 · L27 10 · L28 9 · L29 7 · L30 6 · L31 7 · L32 5 · L33 5 · L34 4 · L35 3 · L36 5 = 291.
 
@@ -852,7 +852,7 @@ She is the involuntary keeper of things that are eating her, with nowhere to put
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** **the Signet Court's working code** — her institution and daily place (§7): the warm-hall doctrine (the hall kept warm for the work — ink, oils, paper, wax), the shadowless clerestory light, the docket rhythm (signet-court.md §5.1 structural portions), inside **the Azure Sky Kingdom's** Twin Oath dual-track culture (azure-sky-kingdom-state.md §7.2). The counterpart-office doctrine (§7.10) binds the Fell relationship at 11.4a. The hall's one Binding staff consequence — within a season of service one learns to dress lighter than the weather outside asks (OPEN-AREA) — is carried at `L23-DRESS-99` and `L36-TEXTURE-01`. No species code binds her (baseline human, L32). Her record-keeping office is bound here **as institution only** — her job description, not her conduct; no keeping habit, entry procedure, or marking behavior is registered, per the ghost rule.
+**Active collective codes:** The Signet Court inherits the palace location code. Its heat for ink, paper and wax, high-window light and clerk's record desk are documented in signet-court.md, section 5.2. The Azure Sky Kingdom's Twin Oath dual-track culture and counterpart-office doctrine apply through azure-sky-kingdom-state.md, sections 7.2 and 7.10. The Fell relationship is bound at 11.4a. Lighter dress for the warm hall remains OPEN-AREA in L23-DRESS-99 and L36-TEXTURE-01. No species code binds her (baseline human, L32). Her record-keeping office is an institutional role. The ghost rule supplies no registered keeping habit, entry procedure or marking behavior.
 **Conformance — `L19-CONFORM-99` (Signature):** perfect visible conformance, vast interior privacy — the code kept flawlessly because form is the best cover a private interior ever had.
 **Deviation seam — `L19-SEAM-04`:** a privacy the code has no category for. The hall's code governs every visible thing about her and reaches none of the rest; the seam is named, permanent, and invisible by construction.
 **Rank modulation — `L19-RANKMOD-01`:** rank present, she recedes toward furniture, deliberately unremarkable.

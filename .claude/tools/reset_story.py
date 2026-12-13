@@ -708,7 +708,15 @@ def main():
     root = get_repo_root()
 
     print("=" * 68)
-    print("  STARWARD SAGA -- [HARD RESET]" + ("  (DRY RUN)" if DRY_RUN else ""))
+    if LEDGERS_ONLY:
+        scope = "LEDGERS ONLY"
+    elif KEEP_SPECS and KEEP_AGENT_MEMORY:
+        scope = "RESET STORY"
+    elif KEEP_SPECS or KEEP_AGENT_MEMORY:
+        scope = "CUSTOM RESET"
+    else:
+        scope = "HARD RESET"
+    print(f"  STARWARD SAGA -- [{scope}]" + ("  (DRY RUN)" if DRY_RUN else ""))
     print("  Repo root:    " + root)
     print("  Novel dir:    " + novel_dir(root))
     print("  Story memory: " + story_memory_dir(root))

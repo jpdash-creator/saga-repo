@@ -8,6 +8,8 @@ This file holds the Tier D registry of the side-character ledger (`ledger-charac
 
 **Finding a person and keeping this file usable:** find a Tier D person by Grep of the name; never read the registry table whole. The table passed about 100 rows and moved here from `ledger-character-side/_index.md` on 2026-12-12, and `_index.md` keeps a pointer to this file (Part 19 Rule 19.1.2.7).
 
+**Withdrawn working names (2026-12-13).** The historical rows for Petroc Curnow, Brea Lawry, Ned Bolitho, Tamar Hendra, Mabyn Tippett, Silas Uren and Colan Rundle preserve planning evidence. Part 1, Chapter 007 carries these pupils by role. The row names do not authorize using the withdrawn working names in any rewrite without a fresh ruling by name.
+
 **Registry**
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | One-Line Descriptor (B) | Code (B) | Pair-Senior (L) | Current Condition (L) |

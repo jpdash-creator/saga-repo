@@ -67,6 +67,11 @@ Steps 1 to 5 are standalone mode; Gate 2 mode follows them.
 1. Invoke **continuity-checker** to read every `.claude/story-memory/ledger-*/` folder and
    every written Area file and every Chapter file of a Chapter built whole under
    `projects/novel-starward-saga/` (never the `_archive` folder).
+   For a whole chapter, map the body to its as-built Chapter Spec using the ordered
+   `<!-- AREA NN -->` markers. Verify all dates within each block, including changes
+   inside a block. Carry the previous date into an undated block only when the spec
+   confirms that continuation. Flag missing, repeated or ambiguous mappings in
+   the preview and withhold ledger changes that depend on them.
 2. For each entity: verify Baseline (B) fields are unmodified and Living (L) fields reflect
    the latest accepted Area (`.claude/guardrails/ledger/guardrail-ledger-schema-law.md`). The
    `ledger-character-monster/` folder is one of the `ledger-*` folders read and verified here:
@@ -89,7 +94,12 @@ Steps 1 to 5 are standalone mode; Gate 2 mode follows them.
 4. If an Area introduced an entity type with no existing ledger folder, flag
    `NEW ENTITY TYPE — Part 37 schema not yet defined` and stop for explicit direction
    (`.claude/guardrails/ledger/guardrail-ledger-schema-law.md`) rather than inventing a folder.
-5. Preview all proposed changes and ask for confirmation through `AskUserQuestion` with a
+5. Preview all proposed changes, including source Area and Chapter references,
+   rebuilt calendar rollups and any index-only row proposed for amendment.
+   Keep deliberate unknowns and durable character evolution evidence unless a
+   specific finding warrants a change. Verify that the proposed result would
+   produce an empty diff from the same sources on a second pass.
+   Ask for confirmation through `AskUserQuestion` with a
    Cancel option before writing them; the confirming answer names the scope in words (for
    example "Write 14 ledger changes in 6 folders"), as
    `guardrails/commands/guardrail-command-law.md` requires. Cancel ends the pass with nothing

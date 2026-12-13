@@ -517,6 +517,12 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
      without guessing: anchors, Viewpoint, scene map, join states, level table, word budget, the
      places a conversation or a fight needs more than the block says).
 
+   When the spec relies on a hero's kit, verify the exact manual and move against
+   the kit and its eligibility, including any `LINK-PRIOR` requirement and
+   canon-supported exception. Report the affected Area, the missing prerequisite
+   and whether the planned move depends on it. Do not silently assign holdings or
+   mastery. Report unresolved voice registration when the Area needs that signature.
+
    The drafting outline-planner then revises. It fixes only what has one correct answer inside what
    the author has already settled. A finding that would change a settled answer, or that has more
    than one reasonable answer, is put to the author with `AskUserQuestion` (2 to 3 options plus
