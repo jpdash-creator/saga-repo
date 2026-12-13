@@ -326,7 +326,7 @@ presented before its Section Spec is confirmed.
    Chapter list, the audit summary, every SKIP and deferral, and, for a `revise`, the cascade
    report with the author's rulings. `[REVISE SPEC]` loops back through Steps 0 to 2
    (consultation scoped to what changed, then a new sweep and a new "nothing further" answer).
-4. **On `[CONFIRM SPEC]`:** this command (the orchestrator, never outline-planner) writes the
+4. **On `[CONFIRM SPEC]`:** outline-planner, at this command's direction, writes the
    spec file with ordinary Write/Edit at once (Part 38 Rule 9.4.4) — status `CONFIRMED`, the version, the
    confirmation date, the audit result and the built-against stamp, with the notes of the build
    written into block 12 at the end of the file — and updates the Section
@@ -336,7 +336,7 @@ presented before its Section Spec is confirmed.
    "planned" figures being the lists as they stand, read as information only; the Coverage cell
    is refreshed at this spec's own confirm, at any completion write step, a child's included, and
    at a reset or rewind rollback, and never at Gate 2; Part 38 Rules 1.2.2 and 10.1.2). For a `revise`
-   with children it also writes each ruling of the cascade report (below). **In a boundary
+   with children it also writes each ruling of the cascade report (below). The registry row and the session-log line are written by this command, not by outline-planner. **In a boundary
    chain** the completion writes for the outgoing specs (Chapter, then Novel-Part, then Section,
    bottom-up) are not made here: the boundary command makes them in one write step at the last
    confirm of the chain, the new Chapter Spec's (Rule 9.4.4).

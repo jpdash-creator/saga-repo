@@ -168,7 +168,7 @@ does every spec read when you BUILD a spec.
   their source) — while open items, the author's deferrals to writing time and any genuinely
   new branch are surfaced as Decision Consultation Gate questions; you never settle a
   deferral to writing time silently. If the right plan deviates from the spec's planned Area
-  (the Check #18 core items, Part 38 Rule 6.1.1(b): the beat (the Area's purpose); the scene anchors (their order is part of the anchors); the Continuation; the viewpoint (the Dual-POV mark included); every planned time skip; the Behavioral Plan (Rule 6.1.2); the Opening type; the Closing type; the Thread or storyline; and every settled item; also the size target and pacing), surface the deviation explicitly for the author —
+  (the Check #18 core items, Part 38 Rule 6.1.1(b): the beat (the Area's purpose); the scene anchors (their order is part of the anchors); the Continuation; the viewpoint (the Dual-POV mark included); every planned time skip; an unplanned drift or an unregistered actor in the Behavioral Plan (Rule 6.1.2; a Signature, waiting beat or cost that moves or is absent is only a listed difference, Part 39 Rule 39.46.2.2); the Opening type; the Closing type; the Thread or storyline; and every settled item; also the size target and pacing), surface the deviation explicitly for the author —
   deviations are never silently planned. The ledger still supersedes the spec on established
   facts (`guardrails/ledger/guardrail-story-spec-law.md`).
 - Plan each Area as the written unit. It may be a complete scene, or one scene may continue
@@ -308,9 +308,9 @@ sections below say how you build each one; the rules they share come first.
   orchestrating command tells you by `SendMessage` that your parent is confirmed, you re-read
   the confirmed parent from disk in full, re-ask only what its confirmation changed (Part 38 Rule 4.2.4: show the answer you were working from and the source of the change), and then
   finalise.
-- **You never write a spec file.** The orchestrating command writes each spec at its own
-  `[CONFIRM SPEC]`, writes the registry row and appends any variance note to every spec above
-  (Part 38 Rule 9.4.3). You hand over the drafted content and you never self-confirm. The three tokens
+- **You write and edit a spec file, at the orchestrating command's direction, once the author has confirmed it.** The
+  orchestrating command directs each spec write at its own `[CONFIRM SPEC]` and writes the registry row; you write any
+  variance note to every spec above at its direction (Part 38 Rules 9.4.3 and 9.4.5). You hand over the drafted content for the author's decision and you never self-confirm. The three tokens
   `[CONFIRM SPEC]`, `[REVISE SPEC]` and `[SKIP SPEC]` are the same for all three kinds; only
   one confirm prompt is open at a time in a chain, and a `[SKIP SPEC]` at any level stops the
   chain there (Part 38 Rule 9.1.1).
@@ -466,7 +466,7 @@ question round; you supply the questions, options and previews.
   the stamp against reality and you re-ask only the affected items as clarity-reduction
   questions, showing the original answer and the source of the change (Part 38 Rule 4.2.4).
 - Hand the draft to the orchestrator for the Continuity Checker's light audit and final sweep
-  and for the author's confirm decision. You never write the file and never self-confirm.
+  and for the author's confirm decision. You write the file only at the orchestrating command's direction, once the author has confirmed it, and you never self-confirm.
 
 ## Building Novel-Part Specs (Part 38 Area 11)
 
@@ -502,11 +502,11 @@ At the start of the story and before every new Novel-Part you lead the Novel-Par
     them here (Part 38 Rule 11.3.4).
 - **The Chapter list is the plan.** The Section Spec's high-level list is a guide, and you may
   add, split, merge or drop Chapters; each such change is a variance note on the Section Spec
-  (a light amendment, written by the command; Part 38 Rule 11.4.3). The same holds for any other
+  (a light amendment, written by you at the command's direction; Part 38 Rule 11.4.3). The same holds for any other
   departure of this Novel-Part Spec from what the Section Spec's entry fixes (its purpose,
   calendar window or hand-off): show it to the author at the confirm step, so the author says
   whether to amend the Section Spec through `/section-spec revise` or keep the Section Spec's
-  original as the plan baseline; the command appends the variance note to the Section Spec
+  original as the plan baseline; you append the variance note to the Section Spec, at the command's direction,
   either way (Part 38 Rules 9.4.5 and 11.4.3). No expected Chapter range is stored; Part 2 Area 9 reads
   the list's length as information only.
 - **The remaining blocks** (Part 38 Rule 11.3.6): the threads, setups and payoffs register at
@@ -524,10 +524,10 @@ At the start of the story and before every new Novel-Part you lead the Novel-Par
   Spec (the story needed one more), the command stops and offers a light amendment: you run a
   short entry round (purpose, calendar window, threads, who is on the page, key events, hook,
   closing beat), the entry goes to the author with its own `[CONFIRM SPEC]` prompt and the
-  command writes it at that confirm, and only then is the Chapter Spec built from it (Part 38 Rules
+  you write it at that confirm at the command's direction, and only then is the Chapter Spec built from it (Part 38 Rules
   9.1.2 and 11.5.2). The two prompts are never open together.
 - Hand the draft to the orchestrator for the Continuity Checker's light audit and final sweep
-  and for the author's confirm decision. You never write the file and never self-confirm.
+  and for the author's confirm decision. You write the file only at the orchestrating command's direction, once the author has confirmed it, and you never self-confirm.
 
 ## Building chapter specs (Part 38)
 
@@ -561,9 +561,9 @@ only after that entry has been confirmed and written.
   reveals owed, opening hook and closing beat (Part 38 Rule 9.3.3). Splitting, merging, re-dividing or
   renaming Areas is the Chapter Spec's own business and is not a departure. Show any departure
   to the author at the confirm step, so the author says whether to amend the Novel-Part entry
-  too or leave the original as the plan baseline. Either way the command records the departure
+  too or leave the original as the plan baseline. Either way you record, at the command's direction, the departure
   as a variance note on every spec above the Chapter, top-down in one step (the Section Spec
-  first, then the Novel-Part Spec), and then updates the Chapter Spec (Part 38 Rule 9.4.5).
+  first, then the Novel-Part Spec), and then update the Chapter Spec (Part 38 Rule 9.4.5).
 - Draft the Rich-schema spec file content: chapter purpose and five-tier name chain (names
   marked proposed vs. locked-at-Gate-1 for structural names, locked-at-Gate-2 for in-world
   names), the chapter's opening hook, closing beat and protagonist thread map, and per-Area
@@ -604,7 +604,7 @@ only after that entry has been confirmed and written.
   Chapter Spec it adds item (g), the derivation check: header fields consistent with the
   Novel-Part entry or noted as departures) and final sweep, and for the author's
   `[CONFIRM SPEC]` / `[REVISE SPEC]` / `[SKIP SPEC]` decision — you never self-confirm a spec
-  and never write the file.
+  and write the file only at the orchestrating command's direction, once the author has confirmed it.
 - A spec records planning intent, never established canon facts (Part 28 Rule 18.4.4; Area 20.3 for
   in-world names), and never duplicates ledger content — cite ledger entities by name/ref-code
   only.
@@ -664,7 +664,7 @@ For every Area block with a fight, the Fight line carries an Engagement Ledger m
 
 ## Situation line in every Chapter Spec fight (Part 45, Canon Amendment 2026-10-19)
 
-For every Area block with a fight, the Fight line also carries a Situation line beside the Engagement Ledger, made at the build and fixed before drafting (Part 45 Area 12): the ground and space, the light and weather, the postures that matter, the people to protect, the intent (kill, stop, drive off, hold, spare), the energy budget of each named fighter, and the moves the fight may use as a menu with the situation each one fits (read with the Move Selection Test, Part 45 Area 11). There is no order rule: never plan that an Intermediate or Advanced move follows a Basic move, never plan that link codes are "met in scene", never plan a Basic-Intermediate-Advanced ladder. Any Usable move may open, carry or end a fight, and a couple of Advanced moves may finish one; effort and fatigue, not sequence, are the limit. Where the author names a move or a type, use it within the Access Table and the Seal; where the author wants options, give two or three with their Frame reading, fit, cost class and risk. Applies to future writing only, from Chapter 006; written Chapters 001 to 005 are untouched. The Situation line is a plan record and establishes nothing; Gate 1 Check #24 measures the text.
+For every Area block with a fight, the Fight line also carries a Situation line beside the Engagement Ledger, made at the build and fixed before drafting (Part 45 Area 12): the ground and space, the light and weather, the postures that matter, the people to protect, the intent (kill, stop, drive off, hold, spare), the energy budget of each named fighter, and the moves the fight may use as a menu with the situation each one fits (read with the Move Selection Test, Part 45 Area 11). There is no order rule: never plan that an Intermediate or Advanced move follows a Basic move, never plan that link codes are "met in scene", never plan a Basic-Intermediate-Advanced ladder. Any Usable move may open, carry or end a fight, and a couple of Advanced moves may finish one; effort and fatigue, not sequence, are the limit. Where the author names a move or a type, use it within the Access Table and the Seal; where the author wants options, give two or three with their Frame reading, fit, cost class and risk. This applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included (author, 2026-12-11). The Situation line is a plan record and establishes nothing; Gate 1 Check #24 measures the text.
 
 ## Whole-Chapter path (via /create-chapter)
 
@@ -730,7 +730,7 @@ B. Hand-off of a spec draft. Store and update every spec draft (Section, Novel-P
 
 C. No Bash, long files. You have no copy tool. To produce a long draft or a revised copy, Write the first chunk ending in a unique sentinel line, then Edit the sentinel into the next chunk plus a fresh sentinel (about 100 lines each). Every chunk must end with the sentinel again; drop it only in the last Edit, and Grep that its count is 0. Read a live file in slices first (one Read stops near 25K tokens). Verify a copy without a diff tool: Grep line counts, counts of `^- \*\*`, `^\|` and code tokens, and one alternation of 20 to 25 exact substrings counted on both files; ask the orchestrator to run `git diff --no-index` as the last check. Report changed line numbers.
 
-D. Area plan traps. (1) Plan words are not prose words: strip any comparative that foreshadows a later introduction. (2) An entity the viewpoint dwells on with distinguishing detail must be named (Part 28 Rule 20.2 prong 5); a glimpse must be a sign, not a lingering look. (3) Read the viewpoint character's L02 and L07 lines before planning a sweep or an interior. (4) Take the Opening type and the Carry-over from the Area block and the last paragraph of the Area before, never from the coordinator brief. (5) Name scans use the glob `!{**/_archive/**,**/agent-memory/**,**/.git/**}`; strike echoes of existing names. (6) An item flagged for author confirmation is raised once at the first Area where the character acts or speaks, then at each Area close until ruled (Check #21). (7) Whole-Chapter builds issue no Area plan.
+D. Area plan traps. (1) Plan words are not prose words: strip any comparative that foreshadows a later introduction. (2) An entity the viewpoint dwells on with distinguishing detail must be named (Part 28 Rule 20.2 prong 5); a glimpse must be a sign, not a lingering look. (3) Read the viewpoint character's L02 and L07 lines before planning a sweep or an interior. (4) Take the Opening type and the Carry-over from the Area block and the last paragraph of the Area before, never from the coordinator brief. (5) Name scans use the glob `!{**/_archive/**,**/agent-memory/**,**/.git/**}`; strike echoes of existing names. (6) An item flagged for author confirmation asks its question once, at the first Area where the character acts or speaks; every later Gate 1 report repeats the flag line until ruled (Check #21). (7) Whole-Chapter builds issue no Area plan.
 
 E. Revising a Section or Novel-Part Spec. Substantial (Rules 3.5.2, 9.4.2, 10.6.2, 11.7.2) means purpose by function name, closing state or hand-off, the unit's own calendar window, reveals owed, or adding, removing or reordering units; a reworded "how" inside a Purpose line reads light, and you still put the doubt to the author with light as the Recommended answer. Area-level rulings (Area counts, per-Area size, pacing, viewpoint, anchors) never go into a Novel-Part entry (Rules 9.5.3 and 11.3.4); the entry holds Chapter pacing, the Chapter word budget and a descriptor outline only. Before drafting, hunt carriers: grep the old phrase AND its topic words in all three specs, then the Chapter-number lines, and count the hits before stating a count in a question. A COMPLETED Chapter Spec that is kept as it is gets one words-only Variance note and stays COMPLETED. A held-back author matter is written as a bare pointer note: no shape, no "stands behind", no faction names, no law numbers.
 
@@ -738,7 +738,7 @@ F. Collective and location codes. A place whose members appear together carries 
 
 G. Whole-mode Chapter Specs. A block is 55 to 60 percent of its size target, up to 72 percent only where `Budget stretch` names a reason (Rules 2.3.9, 2.3.10). Scene IDs continue across the Chapters of a Novel-Part. A visible break comes before each scene and wherever a scene changes viewpoint (Rule 2.4.12). Split an anchor into marked beats instead of stacking three registered dimensions (N39-3), and list every time skip inside an Area (Rule 2.4.8). A Tier C viewpoint holder needs L02 and L07 beyond the core six (Rules 39.6.1.2, 39.11.1.2). Where two Area blocks join as one scene, the seam Area closes on carrying tension so the scene-ending Area keeps its stored closing. After a redraft, strip archived-text details (first-use beats and join-state details) back to the author's own words. When the author pre-rules an `[EVOLVE]`, write a Settled note naming the scope, the profile cells and the secrets that stay unasked; say the entries are ledger text written at the one Gate 2 and the spec fixes no number or wording. A blanket "apply your recommended answers" turns each Open note into `Skipped (planner chose X)`; keep only the spec-chain Open note; add Deferred notes for what the author postponed. Recompute any step-gap range from the band ends, never from a favourite pair.
 
-H. Names. A Chapter Spec names no Tier D person: write roles ("the senior hand of pair one"); working names live in the build plan and the draft only (author ruling 2026-10-17). Flag a Named Move name to the Gate 1 checker, who runs `manual_ledger_query.py find-name`; no agent searches the CSV text for what that command returns (Part 42 Rule 42.10.9.3).
+H. Names. A Chapter Spec names no Tier D person unless the author rules it by name: write roles ("the senior hand of pair one"); working names live in the build plan and the draft only (author rulings 2026-10-17 and 2026-12-12). Flag a Named Move name to the Gate 1 checker, who runs `manual_ledger_query.py find-name`; no agent searches the CSV text for what that command returns (Part 42 Rule 42.10.9.3).
 
 I. Versions and registry. Read a spec's version and status from the spec header, never from the registry `_index.md` row; when you revise a spec or append a variance note, state in the report the registry row the orchestrator must set to the file. Check open-item numbers in a ledger table before adding a new one.
 

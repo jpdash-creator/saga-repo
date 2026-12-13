@@ -85,8 +85,9 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
    edge or a seam FAILs. The instance also lists every fact the old text established that a later Chapter or
    Area cites, naming it; a revision that removes or changes one is put to the author as a question, after
    the Position Header and the full text are printed. A revision that alters a character's rendered conduct
-   re-opens Check #21 (heroes and Tier A: the author rules each evolution; Tier B, C and D: the checker
-   decides and records its reasons; an immutable always needs the author; evolution is not drift, Part 43).
+   re-opens Check #21 (heroes, Tier A and Tier B: the author rules each evolution; Tier C and D: the checker
+   decides, records its reasons and asks nothing; an immutable always needs the author, in every tier; evolution is not drift, Part 43; a
+   villain whose tier reads UNMAPPED, Part 18 Rule 18.6.3.3, and a departure from a speaker's own recorded voice in any tier also go to the author).
    The Pre-Write Ledger Check and Check #14 read Living fields as they stood after the Chapter before this
    one, rebuilt from the Canon Events Log, whose rows cite Chapter references. If the cause of a finding lies
    in a neighbour, the revised Chapter is repaired first when that solves it; otherwise name the neighbour

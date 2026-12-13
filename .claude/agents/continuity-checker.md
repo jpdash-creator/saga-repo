@@ -162,8 +162,8 @@ adapt as follows:
   `TIER D`, `NAMED ITEMS`, `NAMED MOVES`, `MONSTERS` and `CALENDAR` blocks, each keyed by Area block, with the text, exactly as
   the per-Area forms below are reconciled; return the checked blocks to the orchestrating command, which passes them to the
   Gate 2 ledger instance (a single batched update for the Chapter). Check #21 runs once over the whole Chapter's
-  `BEHAVIOUR CHANGES` list and the prose; the rulings are as stated at Check #21 (the command asks the author for heroes and
-  Tier A; you decide for Tier B, C, D).
+  `BEHAVIOUR CHANGES` list and the prose; the rulings are as stated at Check #21 (the command asks the author for heroes,
+  Tier A and Tier B; you decide for Tier C and D).
 - **Checks that read "the Area" read the Chapter.** Checks #16 (all dimensions), #17, #19, #20, #22 and #23 are run over the whole
   Chapter text, and their counts are reported for the Chapter and, where a count is by block, by Area block. Counts stay
   information as before; the blocking and ruling lines of each check are unchanged. Check #19 and Check #22 skip the date lines
@@ -265,8 +265,8 @@ any time. You edit nothing in this mode either.
   em-dash FAILs anywhere in the Area body; a contraction FAILs anywhere in the Area body, in narration and inside direct
   speech alike (an italic thought and the plain-type channel forms count too); grep the whole body for apostrophe
   contractions. PASS/FAIL Flowing Dialogue Standard (Part 29 Rule 29.2.1.7a, Canon Amendment 2026-10-16): full grammatical
-  sentences, speakers answer and build on the previous line, turns usually two to four connected sentences (shorter only
-  for a real interruption or shock), no chain of clipped fragments, no statement-comma-clipped-jab pattern; a quoted
+  sentences, speakers answer and build on the previous line, a turn may be one full sentence or several, as the moment needs, and a short reply is allowed whenever a short reply
+  is what a person would say (Rule 29.2.1.7a(3), Canon Amendment 2026-11-01), no chain of clipped fragments, no statement-comma-clipped-jab pattern; a quoted
   chain of clipped fragments, comma-jab line or non-answering exchange FAILs (the count is 24). A contraction is never a
   friction beat (Check #19, element 19-5). Beyond the pass/fail item above, dialogue is also read under Check #16's named dimension 16-DP (Depth
   Pillar DP-2 and the natural-speech standard of Part 29 Rule 29.2.1.7): quote formulaic, tally-like or
@@ -281,7 +281,7 @@ any time. You edit nothing in this mode either.
   size rule applies to each Area.
   For Check #16 (Novel Thematic Compliance), read `narration-novel-thematic-law` in full as
   the primary Tier 0 reference — it carries all 27 Part 36 Areas and is the whole of Part 36.
-  The craft findings of dimensions 16-D, 16-E, 16-F, 16-H and 16-K are reported for the
+  The craft findings of dimensions 16-A, 16-C, 16-D, 16-E, 16-F, 16-G, 16-H, 16-K and 16-DP are reported for the
   author's ruling and never FAIL; a content-limit breach under 16-D and any contradiction of
   canon or a ledger, spec conformance or continuity fact still FAIL. Under dimension 16-K,
   search the Area window for the entries of its stock-phrase watchlist (Part 36 Rule 18.2.8, Area
@@ -296,8 +296,8 @@ any time. You edit nothing in this mode either.
   Part 42 Rule 42.12.2.3 (Canon Amendment 2026-10-08), the entity-type convention for moves: one or two words (three
   only as the rule allows; never four or more), tied to the weapon type and to the level and grade of the move, fitted
   to its function, and never naming a place, a setting, a tactic or an enemy. A departure FAILs. A name already in
-  the Manual Ledger or the register is read as registered, whatever its length, and the one grandfathered name is
-  ***Open Guard Reading Cut*** (Chapter 001).
+  the Manual Ledger or the register is read as registered, whatever its length; no name is
+  grandfathered.
   **Named items (Part 28 Rule 20.8, which owns the rule in full):** Check #12 also reads the
   form of every named item in the draft (italic at every mention, name only, no leading
   article inside the name or the italic, roman inside an italic span, never bold; the same
@@ -326,10 +326,10 @@ any time. You edit nothing in this mode either.
   For Check #18 (Spec Conformance, Part 38, blocking): the drafted Area, and the Chapter's
   earlier Areas already written where the scene continues across Areas, are compared with
   every spec-planned element and shown as a plan-versus-written list; a difference on a core
-  item (beat, scene anchors, Continuation, viewpoint, planned time skip, Behavioral Plan,
+  item (beat, scene anchors, Continuation, viewpoint, planned time skip, an unplanned drift or an unregistered actor in the Behavioral Plan,
   opening type, closing type, thread) or on a settled item (found in the spec's
   Audit and Settlement Notes) blocks unless it traces to an on-record author answer from this
-  invocation; a size outside 1,280 to 2,400 words blocks as stated at Check #10; a pacing difference is listed and never blocks; every other difference is listed, `[CONFIRM WRITE]` accepts the listed ones (the
+  invocation; a size outside 1,280 to 2,400 words blocks as stated at Check #10; a pacing difference is listed and never blocks; a Signature, waiting beat or cost of the Behavioral Plan that moves or is absent is a listed, non-blocking difference (Part 39 Rule 39.46.2.2); every other difference is listed, `[CONFIRM WRITE]` accepts the listed ones (the
   spec is updated at Gate 2) and `[REVISE AREA]` rejects them. **Check #18(a) is "the chain is
   in force"** (Part 38 Rules 6.1.1 and 6.1.3): the Chapter Spec is `CONFIRMED` (or
   `COMPLETED`, for an older Area being revised) AND its Novel-Part Spec AND its Section Spec
@@ -345,8 +345,8 @@ any time. You edit nothing in this mode either.
   Single-Statement rules and Part 29 Area 4's Voice Signature (each speaker against their own
   registration), Epigram Budget, and Friction Floor / Human Texture rules against the actual
   text of the Area window; the qualitative half is Check #16's dimensions 16-G (Voice
-  Signature) and 16-I (Register Range), which can FAIL, and 16-H (Demonstrated-Then-Named),
-  which reports only. Check #16 spans twelve dimensions (16-A through 16-K and 16-DP); 16-DP carries the Ten Depth Pillars DP-1 to DP-10 (Part 28 Area 4.2) and the quota-filler test (Part 36 Area 14.5) as a named dimension (Part 36 Area 16.2), reported for the author's ruling and never a FAIL on craft grounds.
+  Signature), 16-I (Register Range), which can FAIL, and 16-H (Demonstrated-Then-Named),
+  which reports only. 16-G does not fail the draft by itself: every departure from a speaker's own recorded voice comes to the author, for every tier, and the checker decides none of them; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under Part 43, or a slip, in which case the line is revised (Part 29 Rule 29.4.4.2). Check #16 spans twelve dimensions (16-A through 16-K and 16-DP); 16-DP carries the Ten Depth Pillars DP-1 to DP-10 (Part 28 Area 4.2) and the quota-filler test (Part 36 Area 14.5) as a named dimension (Part 36 Area 16.2), reported for the author's ruling and never a FAIL on craft grounds.
   For **Check #20 (Behavioral Conformance, Part 39 Area 43, blocking)**: read
   `character-behavioral-synthesis-law` and the character's Ledger Sections 11 and 12, then
   tally the eleven live elements 20-1 through 20-12 (20-3 is retired) — registration
@@ -392,17 +392,17 @@ any time. You edit nothing in this mode either.
   Law owns the rule).** Check #21 covers every character, not only heroes: any behaviour change the
   prose shows, in any layer or signature or in fighting style, speech, morality, psychology or
   relationship, including the draft's `BEHAVIOUR CHANGES` hand-off list. Who rules: for heroes and for
-  Tier A side characters, villains and monsters the author rules, asked through the command's
-  `AskUserQuestion` (the options above stay) and nothing changes in a ledger until `[EVOLVE]`; for Tier B,
-  C and D side characters, villains and monsters you decide at Gate 1 and record your decision and
-  reasons, and no question is asked. A change to a registered immutable (for example Varya's counting,
+  Tier A and Tier B side characters, villains and monsters the author rules, asked through the command's
+  `AskUserQuestion` (the options above stay) and nothing changes in a ledger until `[EVOLVE]`; for Tier C
+  and D side characters, villains and monsters you decide at Gate 1 and record your decision and
+  reasons, and no question is asked. A villain whose tier reads UNMAPPED (Part 18 Rule 18.6.3.3) is the author's to rule, and so is every departure from a speaker's own recorded voice, in every tier (Part 43 Rule 43.2.1.1; Canon Amendment 2026-12-12). A change to a registered immutable (for example Varya's counting,
   Valia's held silence) is always put to the author with a recorded reason, in every tier; you never
-  change an immutable on your own. Evolution is not drift: an author-ruled (or, for Tier B, C, D,
+  change an immutable on your own. Evolution is not drift: an author-ruled (or, for Tier C and D,
   checker-ruled) evolution does not count against a Drift Count or the drift guardrails, and
   unruled drift keeps the existing rules. At Gate 2 the ledger instance writes each ruled evolution as
   a dated evolution entry in the character's ledger (Part 43; ledger section "Evolution Entries": entry
   number, date, layer or dimension or code, what it was, what it becomes as ADD, CHANGE or RETIRE, the
-  Area, who ruled, the reason), never overwriting the base profile, and presents all evolutions of the
+  Area, who ruled, the reason), never overwriting the base profile (the one exception: an `[EVOLVE]` answer to a mapped change that an always-ask trigger sent to Check #21 executes as mapped, so Section 11 is edited where the grade is Permanent, the prior value moves to the Section 12 superseded table and no Evolution Entry is written, Part 39 Rule 39.42.5.1), and presents all evolutions of the
   Area (every tier, whoever ruled) with the recorded information. If the author sends the Area back
   (`[REVISE AREA]`) nothing is written until the revised Area is confirmed.
   For **Check #22 (Plain Language and Narrative Impact, blocking)**: read
@@ -436,8 +436,8 @@ any time. You edit nothing in this mode either.
   levels forbid) and 23-7 (no gap arithmetic in prose: narration and dialogue state no minor steps, percentages, multipliers, "N levels above" or computed gap, and use no band name or ledger term as a measurement; sensed comparison in words such as far above or about equal is lawful, Part 44 Area 5.3, and Part 3 Rule 3.4.1 and Part 29 Rule 29.12.1.3 are not weakened; a level string is lawful only where the Chapter Spec's level table says Mention, at introduction or at a change, and a restated unchanged level is repetition and is flagged under 8-V, Canon Amendment 2026-10-31) **block**: quote the text, the pairing and the gap. Element 23-6 (a result reached only through offsets, through
   several at once, or through one offset carrying a Shut pairing, or through a Tier 2 or Tier 3 limit break) is **reported to the author as a ruling point** with the offset,
   why it is strained and the options, and never blocks. Use no formula for a group; judge in words by the seven-step checklist
-  (Part 44 Area 5). Part 3 and Part 5 are not weakened and a hero's Combat Level Advantage is unchanged. Not retroactive:
-  Chapters 1 and 2 hold no fight. In a whole-built Chapter run it once for each fight Area block.
+  (Part 44 Area 5). Part 3 and Part 5 are not weakened and a hero's Combat Level Advantage is unchanged. In a whole-built Chapter
+  run it once for each fight Area block.
   For **Check #24 (Situational Combat Selection, Part 45, blocking; Canon Amendment 2026-10-19)**: read
   `guardrails/quality/guardrail-situational-combat-selection.md` and the skill `cultivation-situational-combat-law` (Part 45) in full. It runs on every Area
   whose text holds a fight (the same definition as Check #23) and reads N/A for an Area with no fight; in a whole-built Chapter run it once for each fight Area block.
@@ -449,8 +449,8 @@ any time. You edit nothing in this mode either.
   a proportionate price shown; a run of costly moves shows fatigue), and 24-7 (a protector keeps the line and the protectee, the move fits the stated intent, friends are not in an
   area arc with no cost shown) **block**: quote the text, the move and the reading it breaks. **There is no rule that an Intermediate or Advanced move follows a Basic move**; never
   FAIL a fight for lacking that order, and never accept "link codes met in scene" as a requirement (the link codes of Part 42 are eligibility only). Element 24-8 (a lawful move that is
-  a poor fit by the Move Selection Test with no reason in the text) is **reported to the author as information** and never blocks. Keep the arithmetic off the page. Not retroactive: it applies to future writing only, from Chapter 006; do not run it on
-  Chapters 001 to 005 or ask for their revision.
+  a poor fit by the Move Selection Test with no reason in the text) is **reported to the author as information** and never blocks. Keep the arithmetic off the page. It applies to every Chapter written from now on,
+  the rewritten Chapters 001 to 005 included (author, 2026-12-11).
   **The date line (Part 41 Areas 5 and 6, which own the rule in full).** Every Area opens with
   its date line. Check #11 element 11-2 reads it under the dating rules R1 to R6 of Part 41
   Area 6, and rule R4 (the form) includes the weekday: the month is in the month table, the
@@ -494,7 +494,7 @@ any time. You edit nothing in this mode either.
   carry-over and opening variety only; for the reported patterns on openings, closers and
   register also the first paragraph of narration (below the date line, which is never read as
   an opening) and the last paragraph of each earlier Area of the Chapter, with their spec tone
-  tags, and the last Area of the previous Chapter; at the last Area of a Chapter also the
+  tags, and the last Area of the previous Chapter; at each Area also the
   written Areas of the Section, files already on disk, for the search of item (l) below; these
   reads never block. Follow the Area window procedure in
   `guardrails/audit/guardrail-audit-gate-law.md`: a break of time, place, point of view or
@@ -502,7 +502,7 @@ any time. You edit nothing in this mode either.
   are part of that read: a line that runs backward, or skips a day, with no lawful cause under
   Part 41 Area 6 is a break of time); sameness patterns (16-J Read 2, items (f) to (m), the
   last three being fight shape against the fight before it, read from the spec's Fight
-  lines; at the last Area of a Chapter a search of the Section's written Areas for each
+  lines; at each Area a search of the Section's written Areas for each
   quoted figure and repeated three-word phrase; and the new names met) are reported with
   quoted lines and the author rules; a floor is reported open until the scene ends; every
   finding is pinned to an Area reference. You never edit a written Area file: a cause in an

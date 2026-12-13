@@ -303,7 +303,7 @@ precedes any file write; a Chapter Spec is never presented before its Novel-Part
    (Part 38 Rules 9.4.5 and 11.4.3; Step 4 says what is written and what the amend answer leads to).
    `[REVISE SPEC]` loops back through Steps 0 to 2 (consultation scoped to what changed, then a new
    sweep).
-4. **On `[CONFIRM SPEC]`:** this command (the orchestrator, never outline-planner) writes top-down in
+4. **On `[CONFIRM SPEC]`:** outline-planner, at this command's direction, writes top-down in
    one step (Rule 9.4.5), with ordinary Write/Edit and at once (Rule 9.4.4). First it **always appends
    to the Section Spec**, the only spec above this one, one variance note for each departure and each
    Chapter-list change on the two lists of Step 3, giving the author's answer for each (original left
@@ -315,7 +315,8 @@ precedes any file write; a Chapter Spec is never presented before its Novel-Part
    Ver / Last Updated / Coverage, which for this kind reads "Chapters completed / planned"; the
    coverage cell is refreshed at this spec's own confirm, at any completion write step, a child's
    included, and at a reset or rewind rollback, and never at Gate 2; Part 38 Rules 1.2.2 and 11.1.2). With no
-   departure and no Chapter-list change nothing is written to the Section Spec.
+   departure and no Chapter-list change nothing is written to the Section Spec. Each registry row and
+   the session-log line are written by this command, not by outline-planner.
    **Where at Step 3 the author chose, for any item, to amend the Section Spec to match,** the Section
    Spec's own entry or Chapter list changes only through `/section-spec revise` (Rule 9.4.2), and
    this command changes nothing else in the Section Spec: it offers to run `/section-spec revise`

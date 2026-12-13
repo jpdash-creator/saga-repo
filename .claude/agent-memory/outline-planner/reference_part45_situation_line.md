@@ -5,7 +5,7 @@ metadata:
   type: reference
 ---
 
-Part 45 (`cultivation-situational-combat-law`, guardrail `guardrail-situational-combat-selection.md`, Gate 1 Check #24) starts at Chapter 006; Chapters 001 to 005 are not touched.
+Part 45 (`cultivation-situational-combat-law`, guardrail `guardrail-situational-combat-selection.md`, Gate 1 Check #24) applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included (author, 2026-12-11).
 
 - **No order rule.** Never plan that an Intermediate or Advanced move follows a Basic move, never plan a Basic-Intermediate-Advanced ladder, never write that link codes are "met in the scene". Link codes (LINK-PRIOR, LINK-STEP, LINK-GUARD) are eligibility met by the kit rows' mastery (Practiced or better; the author ruled Expert for the Chapter 006 heroes). Any Usable move may open, carry or end a fight; a couple of Advanced moves may finish one; effort and fatigue are the limit.
 - **Seal ceiling.** Hercules and Bison fight at an effective Champion Level 8 High: Basic, Intermediate and Advanced types are Usable; Signature and Catastrophic are Seal-blocked; Elite, Fusion and Mythic are Latent (Rule 45.8.2.2). Cite the rule, do not write "the author confirmed" unless the coordinator relayed it as the author's word.
@@ -14,3 +14,5 @@ Part 45 (`cultivation-situational-combat-law`, guardrail `guardrail-situational-
 - **Caps are "sparingly", not a sequence.** The earlier cap (three each in Area 03, four in Area 04) stays as the reading of the author's "sparingly".
 - **Audit notes about a removed rule** say that a scene-ordering requirement existed and was removed; do not restate its wording, so a grep for the old phrases returns only denials.
 - Final greps for this kind of pass: inline tags, `[Ss]ection 7` before the section-7 heading, contractions, `ladder|rung|climb|in any order|follow a Basic|its own manual|link codes? (are )?met in`, unitalicised moves (`[^*](Move Name)|(Move Name)[^*]`), and a line count.
+
+Corrected 2026-12-13 (canon audit fix pass, after the Canon Amendment of 2026-12-12): Part 45 is no longer limited to Chapter 006 and later.

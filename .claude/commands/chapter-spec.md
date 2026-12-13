@@ -534,9 +534,9 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    its reference ("Chapter Spec 1.2.3.004"), and the `[CONFIRM SPEC]` is not accepted if a parent has gone
    out of force since the build began (Part 38 Rule 9.1.1). `[REVISE SPEC]` loops back
    through Steps 0–2 (consultation and the final sweep scoped to what changed).
-4. **On `[CONFIRM SPEC]`:** this command (the orchestrator, never outline-planner) writes with
+4. **On `[CONFIRM SPEC]`:** outline-planner, at this command's direction, writes with
    ordinary Write/Edit (the authorized-scripts law does not apply to spec files), top-down in one
-   write step. First, for each departure, one traced variance note is appended to the Section Spec,
+   write step; this command, not outline-planner, writes each registry row and the session-log line. First, for each departure, one traced variance note is appended to the Section Spec,
    then the same note to the Novel-Part Spec (a light, appended note that changes no plan content,
    Part 38 Rule 9.4.5; each gives the date, the trigger, what differs and the author's answer for that
    departure), with the registry row of each spec moved to the new Last Updated date. Then the Chapter

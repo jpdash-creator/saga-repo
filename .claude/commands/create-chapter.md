@@ -235,7 +235,7 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
      the counting method and waits for the author (Step 6).
    - **Check #18 (Spec Conformance, Part 38)** is run per Area block and against the Scene Map: every core
      item (beat, scene anchors in order, Continuation, viewpoint with the Dual-POV mark, every planned time
-     skip, the Behavioral Plan, Opening type, Closing type, thread, every settled item) is shown as a
+     skip, the Behavioral Plan where it is an unplanned drift or an unregistered actor (a Signature, waiting beat or cost that moves or is absent is a listed difference that `[CONFIRM WRITE]` accepts, Part 39 Rule 39.46.2.2), Opening type, Closing type, thread, every settled item) is shown as a
      plan-versus-written list per Area block, plus the scenes, POV sequences and visible breaks against the
      Scene Map; a core difference blocks unless it traces to an on-record author answer from this
      invocation; a pacing difference is listed only; `[CONFIRM WRITE]` accepts the other listed
@@ -248,11 +248,13 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    - **Check #8 element 8-V, Level-Once (Canon Amendment 2026-10-31, `guardrails/quality/guardrail-level-once.md`)** is read over the whole Chapter against the Chapter Spec's level table: a level is shown at a person's first appearance and at a change, and is not restated while unchanged unless the table's Mention column asks for it (a restated unchanged level is a repetition finding, listed; a never-shown level, a combatant unknown to the reader or a table Mention left out FAILs). The Area Maker and the chapter-editor add no restated level.
    - **Check #22 element 22-D Directness (Canon Amendment 2026-11-01, `guardrails/quality/guardrail-plain-language.md` Part "Directness")** is read over each Area block: a statement with an extra clause that restates what is clear, formal, stiff or unusual wording or word order, several gestures stacked onto one moment, an explained gesture, a wandering simile, restating and stiff dialogue are quoted; 3 or more through an Area block FAIL the check, fewer are a listed finding. The rule is clean, clear, plain English with no extra clauses; a gesture or simile alone is never a finding and sentence length is not counted. The Area Maker and the chapter-editor write and edit plainly.
    - **Check #23 (Battle Plausibility, Part 44)** runs once for each Area block that holds a fight, against the Engagement Ledger of the Chapter Spec's Fight line, as in `/next-area` Step 3 (an Area block with no fight reads N/A).
-   - **Check #24 (Situational Combat Selection, Part 45)** runs once for each Area block that holds a fight, against the Situation line of the Chapter Spec's Fight line, as in `/next-area` Step 3 (an Area block with no fight reads N/A). There is no order rule for moves: any Usable move may open, carry or end a fight, and the draft is not asked to show a Basic move before an Intermediate or Advanced one. Future writing only, from Chapter 006.
+   - **Check #24 (Situational Combat Selection, Part 45)** runs once for each Area block that holds a fight, against the Situation line of the Chapter Spec's Fight line, as in `/next-area` Step 3 (an Area block with no fight reads N/A). There is no order rule for moves: any Usable move may open, carry or end a fight, and the draft is not asked to show a Basic move before an Intermediate or Advanced one. It applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included.
    - **Checks #20, #21 and #22** run as in `/next-area` Step 3 (Behavioral Conformance blocks; Behavioral
      Change Detection blocks by asking, with the widened evolution rule of Part 43: the author rules for
-     heroes and Tier A side characters, villains and monsters, the checker decides and records its reasons
-     for Tiers B, C and D, an immutable always needs the author; Plain Language blocks on 22-3, 22-6 and the
+     heroes and Tier A and Tier B side characters, villains and monsters, the checker decides and records its reasons
+     for Tiers C and D, an immutable always needs the author; a villain whose tier reads UNMAPPED
+     (Part 18 Rule 18.6.3.3) and, in every tier, a departure from a speaker's own recorded voice (Check #16
+     dimension 16-G) also go to the author; Plain Language blocks on 22-3, 22-6 and the
      vocabulary elements). A numeric reading crossing a stated line is information, never a FAIL.
    - **The flow review** FAILs a break of time, place, point of view or character state at any Area seam or
      at the join with the previous text; sameness patterns are reported with quoted lines for the author's

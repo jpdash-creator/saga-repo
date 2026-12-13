@@ -17,7 +17,7 @@ instead) before running.
    file of the Phase newer than it, or files of the Phase moved to the archive since, makes
    it stale). Compile any Phase that has none, recompile any stale one first, and report which were regenerated. Compiling a Phase stops when a Chapter
    file is missing or stale; the remedy is the one `/compile-phase` names for each Chapter (`/chapter-builder`
-   for a Chapter built by Area, `/create-chapter` for one built whole), never a silent build here.
+   for a Chapter built by Area; for one built whole, `/create-chapter` while the Chapter is unbuilt, or `/restore-archive` when its file pair was archived), never a silent build here.
 2. Assemble the full novel with the join function of `.claude/tools/area_docx_creator.py`
    (`assemble_novel_docx`), run as `python .claude/tools/area_docx_creator.py assemble --scope novel`
    (add `--overwrite` only after the author has been asked and has confirmed replacing an existing

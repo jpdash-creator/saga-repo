@@ -37,7 +37,7 @@ exactly like every other ledger file.
 
 1. **Confirm before running anything**, as `guardrails/commands/guardrail-command-law.md`
    requires of a destructive command. First ask the author, through `AskUserQuestion` with a
-   Cancel option, to commit or copy `projects/` and `story-memory/`; go on only when the
+   Cancel option, to commit or copy `projects/`, `story-memory/` and `.claude/agent-memory/`; go on only when the
    author says that is done. Then run `.claude/tools/reset_story.py --dry-run`, which writes
    nothing and prints every file it would remove or clean (its lines still read `deleted:` and
    `cleaned:`), and show the author the counts it implies: Area files, archived pairs and
