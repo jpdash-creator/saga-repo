@@ -1,6 +1,6 @@
 # TAMSIN HOLT — Side Character Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 1 — Foundational Principles P29-1, P29-8 and P29-9; Area 4 — Character Voice Architecture, incl. §4.2 Voice Determinants, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 11 — Subtext and the Unsaid)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Behavioral Synthesis Law, Sections 11–12)
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 1 — Foundational Principles P29-1, P29-8 and P29-9; Area 4 — Character Voice Architecture, incl. §4.2 Voice Determinants, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law; Area 11 — Subtext and the Unsaid)**, 31, 37 (Area 2.1 — fourteen-section character template), 39 (Behavioral Synthesis Law, Sections 11–12)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
 **Last Updated:** 2026-12-13
@@ -18,7 +18,7 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description:** Her station is the record desk at the foot of the working table, and she dresses lighter than the weather outside would ask for (the hall's staff consequence, Section 11.5). Her face, hair, build, height and age are not given (OPEN-AREA); flagged deliberately open rather than invented.
-**Voice Register (per Part 29) (B/L):** **REGISTERED.** Schema: **Part 37 Area 2.1**, the thirteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.** She is **Tier A**, and §4.3.3 entitles a Tier A side character to a voice *"as distinct and governed as any hero or villain voice"* — this field is written to that depth and takes no economy of scope, for a reason particular to her: **speech is central to her.** Her entire registered concept is a discipline about what is and is not said, and the register below is that discipline written as syntax rather than asserted as a trait.
+**Voice Register (per Part 29) (B/L):** **REGISTERED.** Schema: **Part 37 Area 2.1**, the fourteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.** She is **Tier A**, and §4.3.3 entitles a Tier A side character to a voice *"as distinct and governed as any hero or villain voice"* — this field is written to that depth and takes no economy of scope, for a reason particular to her: **speech is central to her.** Her entire registered concept is a discipline about what is and is not said, and the register below is that discipline written as syntax rather than asserted as a trait.
 
 **THE REGISTER IN ONE LINE.** *She answers warmly, completely and truthfully; the answer is never the one that was asked for; and the asker leaves holding something more useful than what they came for and nothing whatever of what they came for.*
 
@@ -391,7 +391,7 @@
 
 ## Section 11 — Behavioral Signature (B/L)
 
-*[Governed by Part 39 (Character Behavioral Synthesis Law) Area 41.1. Schema: Part 37 Area 2.1 — thirteen-section character template.]*
+*[Governed by Part 39 (Character Behavioral Synthesis Law) Area 41.1. Schema: Part 37 Area 2.1 — fourteen-section character template.]*
 
 **Part 39 Registration Status:** Complete — 36/36 Layers addressed, 291/291 dimensions registered, 13 Signatures
 **Registration Date:** 2026-08-24 (from the author's locked decisions)
@@ -929,6 +929,7 @@ She is the involuntary keeper of things that are eating her, with nowhere to put
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -950,7 +951,7 @@ She is the involuntary keeper of things that are eating her, with nowhere to put
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

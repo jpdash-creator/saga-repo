@@ -2,8 +2,8 @@
 
 **Ledger Domain:** Character — Monster (tracked beasts: Kinds and Individuals; sentient monsters reserved)
 **Governed By:** the ledger update law (`guardrails/ledger/guardrail-ledger-update-law.md`), Part 37 (Ledger Schema Law), Part 40 (Monster Law), Part 3 (Cultivation Realm System: the one ladder), Part 6 Area 12 (Move Substrate Taxonomy) and Rule 6.5 (the Named-Move register), Part 11 (Beast Cores and Beast Attraction), Part 16 Areas 1.1, 12.2 and 17–19 (what a character is; the Cultivated Beast; hybrids, species and other sentient beings), Part 19 Area 1.2 (the Depth Spectrum reused as depth of record), Part 39 (behaviour codes reused by the twelve traits)
-**Template:** Part 37 Area 3.10 — Schema Template: Monster Ledger a thirteen-section file for a Tier A or Tier B Individual and for a Kind that needs governance detail; this index for the Kind Registry, the Tier C entries and the Tier D rows
-**Last Updated:** 2026-12-12
+**Template:** Part 37 Area 3.10 — Schema Template: Monster Ledger a fourteen-section file for a Tier A or Tier B Individual and for a Kind that needs governance detail; this index for the Kind Registry, the Tier C entries and the Tier D rows
+**Last Updated:** 2026-12-13
 **Index Version:** Canon v10.0
 **Total Entries:** 6 registered (Kinds: 6, all Tier C; Individuals — Tier A: 0, Tier B: 0, Tier C: 0, Tier D: 0; sentient monsters in the Reserved table: 0, plus one Reserved fact (the artifact-made king, Canon Amendment 2026-10-19, not a registered monster; its first planned allusion is the man's single line in Chapter Spec 1.1.1.006, never shown); migrated to the villain ledger: 0)
 

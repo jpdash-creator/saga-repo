@@ -1,9 +1,9 @@
 # EDRAN VOSS — Side Character Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39 (Behavioral Synthesis Law)
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 6 — Cultural Speech Norms and Formality Registers F1–F5; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — fourteen-section character template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -18,7 +18,7 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description:** Not yet established — to be defined in prose
-**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles him to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."* This field is therefore written to full depth and carries no economy of scope. Schema is **Part 37 Area 2.1**, the thirteen-section side-character template; Area 2.3 is the hero template and does not govern this file.
+**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles him to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."* This field is therefore written to full depth and carries no economy of scope. Schema is **Part 37 Area 2.1**, the fourteen-section side-character template; Area 2.3 is the hero template and does not govern this file.
 
 **A man who has exactly one conversational structure, applies it to everything including the things that are not transactions, and is never once caught at it.** The eight identity-content determinants of §4.2 land on him as follows. **Cultivation realm and technology tier** (§2, supplied by the author — **Ruler Level 1 Low**, Heavenly Scale Grade 4 Silver Peak, **CA 75% / TA 45%**; Technology Tier unset because Part 8 fixes no per-character value) give him the settled working confidence of a Mortal Tier 2 office-holder whose scope of reference is granaries, roads, registries and stores rather than anything above them — and give his speech **nothing else**. No sentence of his rests its weight on what he is; `B39-L26-IMAGE-99` registers that he sizes himself by what he came from and consistently undercounts what he holds, which is the opposite of a man who speaks from a rung. **No realm-relative or affinity-relative claim of any kind is made anywhere in this field, no lexical preference is derived from either supplied percentage, and none may be read out of them.** **Cultural origin** (Azure Sky, dual-track, §1) is doubled in him and the doubling is the whole register: the kingdom's court code learned from outside and held consciously (`B39-L19-CONFORM-99` — *nothing inherited*), sitting over a market vocabulary older than his literacy (`B39-L12-OPEN-99` `[SIGNATURE]`; 11.2 row 6 records that he learned to bargain before he learned to read). **Ideology** is unset at §4 and none is invented here; what reaches his sentences instead is the registered operative belief-in-conduct at `B39-L08-GAP-99` — he says the office is a machine and behaves as though it is rescue equipment — and `B39-L06-RULE-99`, rules defended from the bottom of the column rather than from the statute. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2); what reaches his speech is `B39-L03-MASK-99`, anger presenting as **more** courtesy rather than less, and `B39-L03-ANGER-99` `[SIGNATURE]`, which puts the first life into the stride and the shoulders while the manner holds flawless above it. **Social position** is the Chancellor's second running her office day-to-day (§1, §7, §9): `B39-L13-UP-99` gives a seamless public second, `B39-L15-ORDER-99` gives requests carrying the force of command, and `B39-L19-RANKMOD-99` records everything one notch more exact before the Chancellor and the sovereigns. **Relationship context** modulates warmth, place and tempo and never structure — `B39-L19-INGROUP-99` loosens the courtesy by one degree inside the office, `B39-L19-PLACE-99` registers the old quarter as the one place he is at ease, and 11.4a registers four working relationships and no intimates. **Emotional state** reaches the body first and the sentence last, which is element 5(b) below and is the single most invertible thing in this file. **Information state** is a man who conceals by default and invents badly: `B39-L09-CAPACITY-99` (withholds masterfully, near-zero appetite for outright falsehood), `B39-L09-MECH-99` (conceals by volunteering something true and adjacent, generously, at length), `B39-L09-TELL-99` (the tell is generosity), and `B39-L09-CONCEAL-99`, which seals the first life, the giving, and how much of his working day goes to people with no standing.
 
@@ -929,6 +929,7 @@ OPEN-AREA
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -950,7 +951,7 @@ OPEN-AREA
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 18 (Area 6 — The Villain Ledger; Rules 18.6.3.1 to 18.6.3.5), 20, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture and §4.4 Prosodic Voice Law), 31, 37 (Area 2.2 — Villain Ledger template), 38, 39 (Areas 3, 4, 41, 45), 42, 43
 **Ledger Type:** Villain — Tier A — arc type `OPEN-AUTHOR`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **Tier A villain; P39 PARTIAL (pre-draft core registered 2026-10-20 on the author's acceptance of the registration digest, with the author's answers AL1 to AL5; draft-blocking set for Chapter 006 written; the rest `OPEN-AUTHOR` until the interview before the second acting appearance)**
 
 > **REGISTERED BEFORE ANY PROSE SHOWS IT, 2026-10-20 (Part 39 Rules 39.4.3.1, 39.4.3.4 and 39.41.5.1).** The author named this character, set it at **Tier A**, and ruled on 2026-10-19 that the page shows it as descriptors only (a shape in haze, a voice). The continuity-checker's registration digest of 2026-10-20 was accepted by the author with these answers: **AL1** the 53 weak lines are held `OPEN-AUTHOR` and are not written as derived (option B); **AL2** the ruling of 2026-10-19 is recorded as an explicit Check #17(a) waiver (Section 1); **AL3** Layer L19 is `[N-A]` with a reopen clause (11.5); **AL4** no vocative form of address in either direction on the page (Section 7); **AL5** Voice Register PSM-6 never, no epigram, and PSM-2 complete sentences (Section 1). The four Signatures at slots 1, 7, 8 and 9 are the author's (`[ASKED]`). **"Plan" in this file means Chapter Spec 1.1.1.006 CONFIRMED v1.0, a plan and not canon (Part 38 Rule 1.3.2).** Every Chapter 006 fact below is **PLANNED, not established**: the plan settles what a registration holds and records no event. A drafting agent who needs a value marked `OPEN-AUTHOR` stops and says so, and the author rules. **Evidence regime:** the plan, the author's brief and the ledgers only; no scene chronicle is cited.
@@ -481,6 +481,7 @@
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** `OPEN-AREA`
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -504,7 +505,7 @@
 
 *none recorded*
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

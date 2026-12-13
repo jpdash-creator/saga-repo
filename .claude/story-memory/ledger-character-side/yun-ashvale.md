@@ -1,6 +1,6 @@
 # YUN ASHVALE — Side Character Ledger
 
-**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 21, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — thirteen-section character template), 39
+**Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 21, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — fourteen-section character template), 39
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
 **Last Updated:** 2026-12-13
@@ -17,7 +17,7 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description:** Unhurried: she stands with her hands folded and nowhere else to be, and a room settles to her pace without anyone deciding that it should. Her face, hair, build, height and age are not given (OPEN-AREA).
-**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles her to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."* Schema is **Part 37 Area 2.1**, the thirteen-section side-character template; Area 2.3 is the hero template and does not govern this file.
+**Voice Register (per Part 29) (B/L):** A **Tier A side character**, and Part 29 §4.3.3 is explicit about what that entitles her to: a Tier A side character has a voice *"as distinct and governed as any hero or villain voice."* Schema is **Part 37 Area 2.1**, the fourteen-section side-character template; Area 2.3 is the hero template and does not govern this file.
 
 The head of a cultivation institution who **has no vocabulary of forbidding**, speaking to people she has already read, in a **grammatical mood that is itself the character.** The eight identity-content determinants of §4.2 land on her as follows. **Cultivation realm** (Ruler Level 2 Low, author-supplied, §2) gives her the working lexicon of a Mortal Tier 2 practitioner — foundations, thresholds, sub-levels, the seasons a foundation takes to set (Part 3 canon) — and gives her speech **nothing else**: no sentence of hers rests its weight on what she is, and `B39-L33-MISREAD-99` states the register's own governing correction, that her authority *is not permission; it is accuracy.* **No claim of standing, realm-relative or otherwise, is made anywhere in this field, and none may be read out of it.** **Cultural origin** (Azure Sky, dual-track, §1) gives her seasonal time-reckoning rather than calendar time (`B39-L06-TIME-99` — precise about dawn, vague about dates), the halls' civic rhythms bent into rites of her own keeping (`B39-L05-RITUAL-99`), and a genuine second lexicon on the technology side held as curiosity and never as command (`B39-L23-OFFDUTY-99`, `B39-L24-TECH-99`). **Ideology** is the author-given office belief of §4 — cultivation as both a craft to be taught and a danger to be governed — worn down to the two-word interior touchstone at `B39-L07-FORM-99`, over the absolute premise that **cultivation cannot be controlled**; what she treats as self-evident is the premise, and what she therefore never says is any sentence that would controvert it. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2); what reaches her sentences is `B39-L03-MASK-99`, worry presenting as **more** exactness rather than less, and `B39-L03-UNFAKE-99`, encouragement that contradicts her reading simply will not leave her. **Social position** is a Great Officer with two superiors and no peers in her portfolio (§1, §7): `B39-L13-UP-99` gives deference that is exact with candor inside it total, and `B39-L19-RANKMOD-99` records that her pace does not change before the sovereigns, which is noticed. **Relationship context** modulates warmth and width and never certainty — `B39-L19-INGROUP-99` softens the register by exactly one degree inside her own walls, the students receive it at full width (11.4a), and 11.4a row 4 registers the single context in which one of her readings is deliberately left unfinished. **Emotional state** modulates tempo and exactness only. **Information state** is a woman who already knows: every student by name, history, temperament and sticking point (`B39-L06-MEM-99`), every person read as a trajectory (`B39-L02-PEOPLE-99`), decades of other people's secrets held as ease rather than strain (`B39-L09-HOLD-99`), her own arrangements concealed by default (`B39-L09-CONCEAL-99`) — and one absolute exception written into `B39-L09-MECH-99`: **what she sees coming for you is never timed, shaded, or withheld.**
 
@@ -391,7 +391,7 @@ Recorded as **unregistered by choice, not as omissions.** The usual two signatur
 
 ## Section 11 — Behavioral Signature (B/L)
 
-*[Governed by Part 39 (Character Behavioral Synthesis Law) Area 41.1. Schema: Part 37 Area 2.1 (Side Character — thirteen-section template).]*
+*[Governed by Part 39 (Character Behavioral Synthesis Law) Area 41.1. Schema: Part 37 Area 2.1 (Side Character — fourteen-section template).]*
 
 **Part 39 Registration Status:** Complete — 36/36 Layers addressed, 291/291 dimensions registered, 13 Signatures
 **Registration Date:** 2026-08-23
@@ -969,6 +969,7 @@ Because she guides rather than forbids, she has stood by and watched people she 
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** OPEN-AREA
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -990,5 +991,5 @@ Because she guides rather than forbids, she has stood by and watched people she 
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always); the Gate 1 continuity-checker, with its reason recorded, for Tier B, C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 18 (Area 6 — The Villain Ledger; Rule 18.6.3.3), 20, 21, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law), 29, 31, 37 (Area 2.2 — Villain Ledger template; Threshold C-2), 39, 43
 **Ledger Type:** Villain — tier unmapped (Part 18 Rule 18.6.3.3) — arc type `OPEN-AUTHOR`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **LIGHTER FILE (author ruling of 2026-10-08)**
 
 > **LIGHTER FILE, BY THE AUTHOR'S RULING (2026-10-08).** King Osgar Brack is classified a villain by the author's explicit designation (Part 37 Threshold C-2; Part 18), so no classification question is owed. His file holds **only what the plan gives of him,** and no more: he is the king of Brackenhold, crowned three years ago, ambitious and expansionist, **spoken of by the raiders and never shown** (Chapter Spec 1.1.1.003, Settled). He is off the page as a person. **A spec is a planning input and not canon (Part 38 Rule 1.3.2): nothing in this file says that any scene has been written.**
@@ -238,6 +238,7 @@ Entries arise from the story (Part 39 Rule 39.18.1.2); none exists.
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** `OPEN-AREA`
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -261,7 +262,7 @@ Entries arise from the story (Part 39 Rule 39.18.1.2); none exists.
 
 *none recorded*
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always). Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

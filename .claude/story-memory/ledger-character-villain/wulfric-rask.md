@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 18 (Area 6 — The Villain Ledger; Rules 18.6.3.1 to 18.6.3.5), 19 (Area 1.2 — the Tier B depth of record), 20, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law), 31, 37 (Area 2.2 — Villain Ledger template; Thresholds C-1 and C-2), 39, 42 (Manual and Weapon Style Law), 43
 **Ledger Type:** Villain — Tier B (Part 18 Area 6.3; mapped by the author on 2026-10-18) — arc type `OPEN-AUTHOR`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v2.1 — **Tier B villain; P39 PARTIAL (Tier B interview held 2026-10-18; Manual Ledger rows written and `B39-L36-SUBOPT-08` set open by the author's word, the same day)**
 
 > **FILED AS A TIER B VILLAIN, MOVED AND REGISTERED, 2026-10-18 (the author's rulings, relayed by the orchestrating command from the author's chat; Part 18 Rule 18.6.3.3; Part 37 Threshold C-2; Part 39 Rule 39.45.1.4).** The author mapped Wulfric Rask a **Tier B villain** of Brackenhold: he leads the whole Redhaft Vanguard and answers to King Osgar Brack directly, and no rank, rung or honorific of Brackenhold is set or coined (Part 28 Area 20). He is a **viewpoint holder from Chapter 005 Area 2.** This file stood as a Side Character Tier B file from 2026-10-08; it moved here with every value kept, and the side index keeps a pointer row and no second record (Part 37: one entity, one canonical file). The author held the **Tier B interview** the same day. The twelve Signatures with their Layer L34 origins, the immutable core, the two contradiction pairs (in his own words), the costly behavior and the kill state are his answers (`[ASKED]`), as are his age, soul talent, affinity, ideology, moral orientation, polarity, stability, PIS level and wounds and the replacement of the Voice Register scope. He reviewed the derived digest and accepted its recommended values for the other Layers (`[DERIVED]`, reviewed, and flagged only where a line says so). He left three things open: the Part 18 psychological archetype, the arc, and the narrative function (`OPEN-AUTHOR`). A later word of the same day set a fourth open, the Sub-Optimal Tendency `B39-L36-SUBOPT-08` (`OPEN-AUTHOR`; Section 11.3). **Standing bar:** no interior material about the king is registered or may be invented (no meeting, voice, order, doubt, memory or question of his); the king stays off the page as a person this Section; Section 4 holds Rask's stance toward the king's word and nothing more. A drafting agent who needs more stops and says so, and the author rules.
@@ -457,7 +457,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 ### 11.6 — Conditional Drift Map (B)
 
-*Six usual entries (Part 39 Rule 39.42.4.1), as the digest of the Tier B interview proposed them and the author accepted them on 2026-10-18: rows 2, 3 and 4 are mapped `[DERIVED]`; rows 1, 5 and 6 are `[N-A]` with their reasons. For a Tier B person the Gate 1 continuity-checker rules a firing that needs a ruling and records its reasons (Part 43); a PIS-7 event, a realm crossing and an age-band crossing always open Check #21 (Rule 39.42.5.1). **No change is invented** for a row the evidence does not support. Trigger classes per Part 39 Area 42.2; permanence grades per Area 42.3.*
+*Six usual entries (Part 39 Rule 39.42.4.1), as the digest of the Tier B interview proposed them and the author accepted them on 2026-10-18: rows 2, 3 and 4 are mapped `[DERIVED]`; rows 1, 5 and 6 are `[N-A]` with their reasons. For a Tier B person the author rules a firing that needs a ruling, and the reasons are recorded (Part 43); a PIS-7 event, a realm crossing and an age-band crossing always open Check #21 (Rule 39.42.5.1). **No change is invented** for a row the evidence does not support. Trigger classes per Part 39 Area 42.2; permanence grades per Area 42.3.*
 
 | Trigger | Class | Dimension(s) | From | To | Permanence | Reversion condition |
 |---|---|---|---|---|---|---|
@@ -529,6 +529,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** `OPEN-AREA`
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -552,7 +553,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 *none recorded*
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 

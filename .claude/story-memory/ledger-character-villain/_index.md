@@ -2,12 +2,12 @@
 
 **Ledger Domain:** Character — Villain / Antagonist (Tier A and B villains; side villains at Tier C and D)
 **Governed By:** the ledger update law (`guardrails/ledger/guardrail-ledger-update-law.md`), Part 37 Area 2.2 (Innate Moves subsection), Part 6 Area 12 (Move Substrate Taxonomy), Part 16 Areas 17–19 (Hybrid/Bipedal/Other Sentient Governance), Part 18 (Villain Law; Area 6.3, the Villain Depth Spectrum), Part 40 Area 12 (Monsters, Villains and Side Villains)
-**Template:** Part 37 Area 2.2 — 13-Section Character Ledger Template for a Tier A or Tier B villain (villain-specific content in Sections 5 and 9; Section 3 includes the required Innate Moves subsection; Sections 11–12 carry the Part 39 Behavioral Signature and Behavioral Evolution Log; Section 13 carries the Current Condition block); abbreviated entry in this index for a Tier C side villain and one row for a Tier D side villain (Part 37 Area 2.2 and Area 2.11)
-**Last Updated:** 2026-12-12
+**Template:** Part 37 Area 2.2 — 14-Section Character Ledger Template for a Tier A or Tier B villain (villain-specific content in Sections 5 and 9; Section 3 includes the required Innate Moves subsection; Sections 11–12 carry the Part 39 Behavioral Signature and Behavioral Evolution Log; Section 13 carries the Current Condition block); abbreviated entry in this index for a Tier C side villain and one row for a Tier D side villain (Part 37 Area 2.2 and Area 2.11)
+**Last Updated:** 2026-12-13
 **Index Version:** Canon v10.0
 **Total Entries:** 10 (Tier A: 1 (The Veiled Party, a Tier A villain; file `the-veiled-party.md`), Tier B: 2 (Wulfric Rask, mapped to Tier B by the author on 2026-10-18; his full file `wulfric-rask.md` moved here from `ledger-character-side/` the same day, and the side index keeps a pointer row; and "the man", mapped to Tier B by the author on 2026-10-19 and registered on 2026-10-20, file `the-man.md`), tier not yet mapped: 1 (Osgar Brack, a lighter file by the author's ruling of 2026-10-08; tier UNMAPPED), Tier C: 1 (Hadric Stoll, a side villain mapped to Tier C by the author on 2026-10-08; his whole record is his entry and behavioral line below), Tier D: 5 (Brenn Stannard, Venn Orrick, Alwin Lorne, Dunstan Calder and Leofwin Pellam, side villains of the Redhaft Vanguard mapped to Tier D by the author's Threshold C-2 ruling of 2026-10-17); moved from the monster ledger: 0)
 
-> **Purpose:** This folder tracks the villains and the side villains of the Starward Saga, arranged by the four tiers of depth of record that Part 19 Area 1.2 sets for side characters (Part 18 Area 6.3). A Tier A or Tier B villain is a primary villain/antagonist and has one ledger file on the thirteen-section Character Ledger Template defined in Part 37 Area 2.2. Section 5 (Psychological Profile) uses Part 18's five villain psychological archetypes (The Armored, The Consumed, The Calcified, The Fractured, The Hollow). Section 9 (Arc Status) records villain arc phase (Part 18), defeat type (Part 18), and survival status. A Tier C or Tier D villain is a side villain and has an entry or a row in this index.
+> **Purpose:** This folder tracks the villains and the side villains of the Starward Saga, arranged by the four tiers of depth of record that Part 19 Area 1.2 sets for side characters (Part 18 Area 6.3). A Tier A or Tier B villain is a primary villain/antagonist and has one ledger file on the fourteen-section Character Ledger Template defined in Part 37 Area 2.2. Section 5 (Psychological Profile) uses Part 18's five villain psychological archetypes (The Armored, The Consumed, The Calcified, The Fractured, The Hollow). Section 9 (Arc Status) records villain arc phase (Part 18), defeat type (Part 18), and survival status. A Tier C or Tier D villain is a side villain and has an entry or a row in this index.
 
 > **Tiers (Part 18 Area 6.3; the tiers are depth of record, not power, danger or arc type):**
 > - **Tier A and Tier B:** full Villain Ledger files. **Reserved until the author maps them from the macro story;** no agent creates one on its own initiative. **Three are mapped: Wulfric Rask, Tier B, by the author's ruling of 2026-10-18; "the man", Tier B, by the author's mapping of 2026-10-19 (relayed, Rule 18.6.3.3); and The Veiled Party, Tier A.** None of the three maps the villain Part 30 plans for Phase 1: that villain stays unmapped (below), and no link to it is recorded for any of them. The `Villain Narrative Tier` field (Arc, Series, Faction or Thematic Villain) is a different axis and stays.
@@ -112,7 +112,7 @@ Ledger items marked "flagged for author confirmation" that the author has not ye
 ## Part 39 — Behavioral Signature Registration
 
 **Governing Law:** Part 39 (`character-behavioral-synthesis-law`), Areas 3, 4, 41, 45.
-**Schema:** Part 37 Areas 2.1/2.2/2.3 — Character Ledger **Section 11** (Behavioral Signature, B/L) and **Section 12** (Behavioral Evolution Log, L). The character ledger template is **thirteen sections** (Section 13, Current Condition).
+**Schema:** Part 37 Areas 2.1/2.2/2.3 — Character Ledger **Section 11** (Behavioral Signature, B/L) and **Section 12** (Behavioral Evolution Log, L). The character ledger template is **fourteen sections** (Section 14, Evolution Entries).
 **Audit Hook:** Gate 1 **Check #20** (Behavioral Conformance, Part 39 Area 43) and **Check #21** (Behavioral Change Detection, Part 39 Area 44). Gate 1 runs **24** checks (Check #22, Plain Language and Narrative Impact).
 **Command:** `/character-behavior <name>` runs the registration interview and writes Sections 11 and 12.
 
@@ -148,7 +148,7 @@ Layer L35 is retired; no pair or comparison is recorded.
 
 **Governing Law:** Part 28 Area 17 (Lore Creation Law). **Audit Hook:** ALCA dimension AL-10 (Lore Completeness Alignment; `guardrails/audit/guardrail-alca.md`).
 
-**Cross-Reference Alignment:** Per Part 28 Area 17.2 (Character): "Villains (Part 18) require comprehensibility-sufficient depth." The thirteen-section Character Ledger Template (Part 37 Area 2.2) is the schema; Section 5 uses Part 18's five villain psychological archetypes.
+**Cross-Reference Alignment:** Per Part 28 Area 17.2 (Character): "Villains (Part 18) require comprehensibility-sufficient depth." The fourteen-section Character Ledger Template (Part 37 Area 2.2) is the schema; Section 5 uses Part 18's five villain psychological archetypes.
 
 **Mandate:** Every Tier A and Tier B villain ledger file must populate Sections 1–10 to at least **comprehensibility-sufficient depth** per Part 28 Area 17.3 and Part 18. The Depth Test for villains: "Can a reader, from the ledger alone, understand *why this villain does what they do* — not merely that they oppose the heroes?" If yes, depth is satisfied.
 

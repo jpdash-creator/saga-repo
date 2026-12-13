@@ -2,13 +2,13 @@
 
 **Ledger Domain:** Character — Side Character (Supporting Cast)
 **Governed By:** Part 37 (`ledger-schema-law`, Innate Moves subsection), Part 6 Area 12 (Move Substrate Taxonomy), Part 16 Areas 17–19 (Hybrid/Bipedal/Other Sentient Governance), Part 19 (Side Character Law)
-**Template:** Part 37 Area 2.1 (Tier A and Tier B — full thirteen-section ledger file with required Section 3 Innate Moves subsection, the Ledger Type reading Tier A or Tier B); abbreviated entry in this index — PERMITTED for Tier C, with Innate-Move summary field where applicable (Threshold C-1); **Tier D — no entity-file template and no ledger file at all**: a single **ten-column** row in `_tier-d.md` (the Part 37 Area 2.11 columns, the descriptor, the Code, the pair-senior and the Current Condition) is the entire registration — see the Tier D registry section below
-**Last Updated:** 2026-12-12
+**Template:** Part 37 Area 2.1 (Tier A and Tier B — full fourteen-section ledger file with required Section 3 Innate Moves subsection, the Ledger Type reading Tier A or Tier B); abbreviated entry in this index — PERMITTED for Tier C, with Innate-Move summary field where applicable (Threshold C-1); **Tier D — no entity-file template and no ledger file at all**: a single **ten-column** row in `_tier-d.md` (the Part 37 Area 2.11 columns, the descriptor, the Code, the pair-senior and the Current Condition) is the entire registration — see the Tier D registry section below
+**Last Updated:** 2026-12-13
 **Ledger Version:** v10.0
 **Index Version:** v10.0
 **Total Entries:** 128 (Tier A: 9 — all full ledger files; Tier B: 6 — all six carry their own full ledger files (Tier B route, Part 37 Threshold C-1): `corin-vale.md`, `bastion-crowe.md`, `kellan-rothe.md`, `max-pryce.md` (registered before drafting on 2026-10-17, the paragon of the Sapphire Ascent floor; Part 39 registration partial, with the Tier B interview held on 2026-10-17), `gunnar-stavik.md` and `magnus-dalsen.md` (registered before drafting on 2026-10-22 for Chapter Spec 1.1.1.009, the Windward Host Marshal), each with its abbreviated registry row retained here per Threshold C-1 and pointing at the file per Area 2.11 — see annotations; Tier C: 9 — Wenna Tarr, Halric Mear, Brya Tull, Brannic Ost and Vaneth (Brannic Ost and Vaneth moved from Tier B to Tier C by author ruling; they keep their own files, whose depth beyond Tier C is plan baseline, not required), and Ansel Roke and Elowen Tregear, registered before drafting on 2026-10-08 as Tier C viewpoint holders whose whole ledger record is their row (plan baseline; derived values accepted by the author 2026-10-08), and Kerra Tonkin and Bennet Kestle, registered before drafting on 2026-10-17 as Tier C persons whose whole ledger record is their row (plan baseline; derived values flagged for author confirmation), with two pointer rows, not counted here: one for Hadric Stoll, whom the author ruled a Tier C side villain on 2026-10-08 and whose whole ledger record is the Tier C entry in `ledger-character-villain/_index.md`, and one for Wulfric Rask (in the Tier B table below), whom the author mapped a Tier B villain on 2026-10-18 and whose file `wulfric-rask.md` moved to `ledger-character-villain/` that day; **Tier D: 104** — Denn Harrow, Tobin Orrel, Wick Culver, Harl Dunmore, Marek Penn, Odo Weft and Gell Hask, each pre-registered as plan baseline (confirmed or amended at Gate 2 when first shown), and the 97 further persons of the Tier D registry table in `_tier-d.md`; the total of 128 is the 24 entries of Tiers A to C plus these hundred and four, and the Tier D figure is updated each time a row is added)
 
-> **Purpose:** This folder contains ledger files for Tier A (deep) and Tier B side characters per Part 19's four-tier Depth Spectrum (A/B/C/D). Tier A and Tier B characters receive full individual ledger files using the thirteen-section Character Ledger Template, each with a registry row in this _index.md. Tier C characters are tracked as entries in this _index.md; each Tier D person is one registry row, held in `_tier-d.md`.
+> **Purpose:** This folder contains ledger files for Tier A (deep) and Tier B side characters per Part 19's four-tier Depth Spectrum (A/B/C/D). Tier A and Tier B characters receive full individual ledger files using the fourteen-section Character Ledger Template, each with a registry row in this _index.md. Tier C characters are tracked as entries in this _index.md; each Tier D person is one registry row, held in `_tier-d.md`.
 
 > **Tier Definitions (Per Part 19 Area 1.2):**
 > - **Tier A:** Deep-depth side characters with substantial independent arcs, explicit psychological profiles, and narrative functions that can generate CSS-5+ events. Require full ledger files.
@@ -220,7 +220,7 @@ Ledger items marked "flagged for author confirmation" that the author has not ye
 ## Part 39 — Behavioral Signature Registration
 
 **Governing Law:** Part 39 (`character-behavioral-synthesis-law`), Areas 3, 4, 41, 45.
-**Schema:** Part 37 Areas 2.1/2.2/2.3 — Character Ledger **Section 11** (Behavioral Signature, B/L) and **Section 12** (Behavioral Evolution Log, L). The character ledger template is **thirteen sections** (Section 13, Current Condition).
+**Schema:** Part 37 Areas 2.1/2.2/2.3 — Character Ledger **Section 11** (Behavioral Signature, B/L) and **Section 12** (Behavioral Evolution Log, L). The character ledger template is **fourteen sections** (Section 14, Evolution Entries).
 **Audit Hook:** Gate 1 **Check #20** (Behavioral Conformance, Part 39 Area 43) and **Check #21** (Behavioral Change Detection, Part 39 Area 44). Gate 1 runs **24** checks (Check #22, Plain Language and Narrative Impact).
 **Command:** `/character-behavior <name>` runs the registration interview and writes Sections 11 and 12.
 
@@ -290,8 +290,8 @@ Layer L35 is retired; no pair or comparison is recorded.
 
 **Per-Tier Axis Requirements:**
 
-**Tier A (full ledger file, thirteen-section template, Section 3 includes Innate Moves subsection):**
-- Sections 1–13 populated (Section 13 reads `none recorded at story start` until an Area changes it).
+**Tier A (full ledger file, fourteen-section template, Section 3 includes Innate Moves subsection):**
+- Sections 1–14 populated (Section 13 reads `none recorded at story start` until an Area changes it).
 - Depth Test: "Can a pacing-appropriate immersion scene be written from only this ledger?"
 - Additional: Narrative Function (what structural role this character plays — mentor / foil / catalyst / guardian / traitor-in-waiting) + Termination Plan (how and when this arc is expected to close, per Part 19 Rule 19.9.3.2).
 - **Section 3 Innate Moves subsection (Part 37 Area 2.1, Part 6 Area 12):** required in every Tier A and Tier B side character ledger file. Non-species-innate characters record "(none registered — character is non-species-innate type)". Hybrid sentient side characters (Part 16 Area 17), bipedal sentient species members (Part 16 Area 18), or other sentient beings (Part 16 Area 19) register S-3 and S-8-with-S-3 moves per Part 6 Area 12.3.5.

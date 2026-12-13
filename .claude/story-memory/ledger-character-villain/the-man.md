@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 6, 16 (Area 2.1), 18 (Area 6 — The Villain Ledger; Rules 18.6.3.1 to 18.6.3.5), 19 (Area 1.2 — the Tier B depth of record), 20, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law; Check #17(a) waiver below), 29 (Area 4 — Character Voice Architecture, §4.4 Prosodic Voice Law), 30 (Law P30-L9), 31, 37 (Area 2.2 — Villain Ledger template; Thresholds C-1 and C-2), 39, 42, 43
 **Ledger Type:** Villain — Tier B (Part 18 Area 6.3; mapped by the author on 2026-10-19, relayed to the recorder, Rule 18.6.3.3) — arc type `OPEN-AUTHOR`
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-13
 **Ledger Version:** v1.0 — **Tier B villain; P39 PARTIAL (registration held 2026-10-20 on the author's answers to the digest of the same day; the draft-blocking set for Chapter 1.1.1.006 is registered)**
 
 > **FILED AS A TIER B VILLAIN AND REGISTERED, 2026-10-20 (the author's rulings, relayed by the orchestrating command; Part 18 Rule 18.6.3.3; Part 37 Threshold C-2; Part 39 Rules 39.4.3.1 and 39.45.1.4).** The author mapped "the man" a **Tier B villain** on 2026-10-19. The registration digest was accepted on 2026-10-20 with the author's four answers: **Q1** `L31-IMMUTABLE-03` ("reads the room") is carried on Signature 8, and Signature 8's origin end becomes `L34-END-01`, so both immutables sit on Signatures; **Q2** Signature 2 (`L01-HANDS-09`) gains the exception that the hands stay in the sleeves except to work the pane of pale light, and return when it folds; **Q3** Pair 2's standing concealment is his real capability; **Q4** the Voice Register is `PSM-9` (figures first) plus `PSM-5` (bluntness), no contractions, no em dash, epigram budget none. **Every Chapter 006 fact in this file is PLANNED, not established:** the Chapter is a plan (Chapter Spec 1.1.1.006) (Part 38 Rule 1.3.2). The sightings of a man in a good coat that the Chapter Specs 1.1.1.003 and 1.1.1.005 plan are "taken to be him" by the author's coat ruling. Nothing else is invented: his real name, age, face, build, origin, culture, ideology, psychology, arc and fight are `OPEN-AUTHOR` or `OPEN-AREA`.
@@ -360,7 +360,7 @@ No other rule owes a beat: `L13-MASK` is untouched, and `L08-UNSEEN`, `L11-MECH-
 
 ### 11.6 — Conditional Drift Map (B)
 
-*Six usual entries (Part 39 Rule 39.42.4.1). For a Tier B person the Gate 1 continuity-checker rules a firing that needs a ruling and records its reasons (Part 43); a PIS-7 event, a realm crossing and an age-band crossing always open Check #21 (Rule 39.42.5.1). No change is invented for a row the evidence does not support.*
+*Six usual entries (Part 39 Rule 39.42.4.1). For a Tier B person the author rules a firing that needs a ruling, and the reasons are recorded (Part 43); a PIS-7 event, a realm crossing and an age-band crossing always open Check #21 (Rule 39.42.5.1). No change is invented for a row the evidence does not support.*
 
 | Trigger | Class | Dimension(s) | From | To | Permanence | Reversion condition |
 |---|---|---|---|---|---|---|
@@ -421,6 +421,7 @@ No other rule owes a beat: `L13-MASK` is untouched, and `L08-UNSEEN`, `L11-MECH-
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
+**Debts and limits:** `OPEN-AREA`
 
 **Wounds and lasting marks:**
 | Wound or mark | Kind (physical / mental / psychological / metaphysical / soul) | Caused by (who or what, with Area ref) | Since (story day) | How long it lasts (days / a stated time / permanent) | Now (active / healing / healed / permanent) |
@@ -446,7 +447,7 @@ No other rule owes a beat: `L13-MASK` is untouched, and `L08-UNSEEN`, `L11-MECH-
 
 *A possible future entry, not made now: a public-dress evolution (`B39-L23-DRESS-01`), when the page shows him in public dress; it is the author's to rule.*
 
-*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A character, villain or monster, and any immutable (always). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1).]*
+*[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
 
