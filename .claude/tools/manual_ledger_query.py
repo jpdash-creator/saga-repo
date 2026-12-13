@@ -14,7 +14,9 @@ Commands (Part 42 Rule 42.10.9.1 and the recommended sixth command, Rule 42.10.9
                      plus the informational eligibility test (Rule 42.11.6.1)
   validate           ledger checks C-1 to C-22 (weapon axis) and C-23 to C-31 (cultivation axis), FAIL lines and
                      INFO lines; exit code 1 on any FAIL
-  find-name TEXT     every move name and manual title equal or close to TEXT (comparison form of check C-13)
+  find-name TEXT     every move name and manual title equal or close to TEXT (comparison form of check C-13),
+                     and any retired name in names.json equal to TEXT (a retired name may never be reused;
+                     D70, Rule 42.10.11.2)
   stats              counts of what exists, what is expected, and what is not yet generated
   affinity CODE      a cultivation discipline (affinities.csv row or design class), expected and present counts by grade
 
@@ -37,6 +39,7 @@ import csv
 import datetime
 import difflib
 import io
+import json
 import re
 from pathlib import Path
 
@@ -2558,6 +2561,18 @@ def cmd_usable(root, code):
     return 0
 
 
+def load_retired_names(root):
+    """The retired move and manual names of the rename passes: a flat JSON list in <root>/names.json (read only)."""
+    p = root / "names.json"
+    if not p.is_file():
+        return []
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    return [s for s in data if isinstance(s, str)] if isinstance(data, list) else []
+
+
 def cmd_find_name(L, text, C=None, axis="both"):
     q = compare_form(text)
     if not q:
@@ -2596,9 +2611,14 @@ def cmd_find_name(L, text, C=None, axis="both"):
         f = compare_form(i)
         if f == q:
             hits.append((0, "EXACT", "institution", "-", i, None, 1.0))
+    # a retired name (names.json, Part 42 Rule 42.10.11.2) may never be used again
+    retired = load_retired_names(L.root)
+    for rn in retired:
+        if compare_form(rn) == q:
+            hits.append((0, "EXACT", "RETIRED name (retired in a rename pass, may not be reused)", "-", rn, None, 1.0))
     # exact hits first, then near hits by tier and falling similarity
     hits.sort(key=lambda h: (h[0], -h[6], h[3]))
-    scanned = f"{len(wmoves)} moves, {len(wmans)} manuals scanned"
+    scanned = f"{len(wmoves)} moves, {len(wmans)} manuals scanned; {len(retired)} retired names read"
     if C is not None and axis in ("cultivation", "both"):
         scanned += f"; cultivation axis: {len(cmoves)} moves, {len(cmans)} manuals scanned"
     print(f"find-name {text!r}  (comparison form {q!r}; {scanned})")
