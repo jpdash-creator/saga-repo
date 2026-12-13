@@ -5,7 +5,7 @@ metadata:
   type: reference
 ---
 
-**Manual Ledger scan.** `ledger-manuals/` holds CSVs, generated mid-session: re-read before citing. Move names are column 4 of `moves/**/*.csv`: Grep `^[^,"]+,[^,"]+,[^,"]+,[^,"]*STEM[^,"]*,` (mind head_limit). The planner has no Bash, so it cannot run `manual_ledger_query.py find-name` (flags exact, reordered words, difflib ratio at or above 0.85, 0.93 for short names, or one name holding all words of the other): compute the ratio by hand and ask the Gate 1 checker to run the tool.
+**Manual Ledger scan.** `ledger-manuals/` holds CSVs, generated mid-session: re-read before citing. Move names are column 4 of `moves/**/*.csv`: Grep `^[^,"]+,[^,"]+,[^,"]+,[^,"]*STEM[^,"]*,` (mind head_limit). The planner has no Bash, so it cannot run `manual_ledger_query.py find-name` (flags exact, reordered words, difflib ratio at or above 0.85, 0.93 for short names, or one name holding all words of the other): compute the ratio by hand. The Gate 1 checker has no shell either, so the orchestrating command runs the tool.
 - Routes for a hero's technique: (A) own move outside every manual (Rules 42.12.5.4, 42.4.2.1, 42.12.7.2), the Recommended one; (B) kit move by exact ledger name (Rules 42.12.5.1, 6.5.2).
 - Hard limits for an Area: N42-2, N42-3, N42-5, N42-7, N42-9.
 

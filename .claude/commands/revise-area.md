@@ -64,6 +64,10 @@ here (`guardrails/commands/guardrail-plan-then-auto-execution.md`).
    its first line (Part 41 Area 5); the line changes only if the requested change moves the
    scene in time, and then the new date must still meet the Area before it and the Area after it
    (Part 41 Area 6). Pass area-maker the calendar ledger's row of the Area with its neighbours.
+   **Name lookup (Part 42 Rule 42.12.6.1).** Before Gate 1 this command runs
+   `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each name the revision
+   adds or changes and passes the output to the 24-check instance for Check #17(b); after a Gate 2 write
+   to the Manual Ledger it runs the same tool with `validate` (Rule 42.10.9.3).
 2. Invoke **continuity-checker** for a fresh Gate 1 audit of the revision (not a diff-only
    check — the whole Area is re-audited through the full 24-check sequence, including Check #18
    (Spec Conformance, Part 38; stated below), the Prose Vitality Check #19, Behavioral Conformance

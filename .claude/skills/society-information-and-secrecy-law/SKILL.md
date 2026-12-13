@@ -370,7 +370,7 @@ Soul cultivation (Part 4) creates a category of information phenomena that have 
 Soul sense (Part 3, Part 4, Part 14) passively perceives information about all beings within its range without any deliberate act of the targets. This passive surveillance is a permanent feature of cultivation existence:
 
 **Information accessible via passive soul sense:**
-- Approximate cultivation realm (within one major realm)
+- Cultivation realm and Grade, read as far as Part 3 Rule 3.4.2 allows (Canon Amendment 2026-12-13)
 - Emotional state and current psychological disposition
 - Physical health status and acute injuries
 - Intent direction (what the person is focusing on, not the specific content)
@@ -388,8 +388,8 @@ Active soul scanning is the deliberate, focused application of soul sense to ext
 
 | Scan Depth | Designation | Information Accessible | Cultivation Requirement | Target Awareness |
 |-----------|------------|----------------------|------------------------|-----------------|
-| Surface | **Impression Scan** | Emotional state, basic intent, health, cultivation realm within one major realm | Mortal Tier 2+ soul sense (Part 14 Area 4.1) | Not aware (feels only as slight warmth) |
-| Shallow | **Identity Scan** | Exact cultivation realm, affinity type (Part 4), active techniques, faction cultivation signature | Core Formation+ soul cultivation | Dimly aware; mild discomfort |
+| Surface | **Impression Scan** | Emotional state, basic intent, health, cultivation realm and Grade as far as Part 3 Rule 3.4.2 allows (Canon Amendment 2026-12-13) | Mortal Tier 2+ soul sense (Part 14 Area 4.1) | Not aware (feels only as slight warmth) |
+| Shallow | **Identity Scan** | Exact cultivation realm (never past the limit of Part 3 Rule 3.4.2), affinity type (Part 4), active techniques, faction cultivation signature (Canon Amendment 2026-12-13) | Core Formation+ soul cultivation | Dimly aware; mild discomfort |
 | Moderate | **Profile Scan** | Personality structure, known fears, dominant motivations, recent high-emotion memories (last 1–3 days) | Divine Realm soul cultivation | Clearly aware; distressing sensation |
 | Deep | **Memory Trawl** | Specific memories selected by the scanner; conscious knowledge of specific facts | Heaven Soul rung (Part 4 Area 2.2) | Acutely aware; painful; may resist |
 | Total | **Consciousness Penetration** | Near-complete access to all accessible memories and knowledge | Heaven Soul High+ | Profoundly traumatic; causes soul injury |
@@ -602,6 +602,17 @@ The Five Secrecy Culture Types (Part 25 Area 15.1) map to these canonical inform
 | CCC | Commercial-Confidential | IEC-3 Faction-Siloed Flow | CPT-3 civilizations; information weaponized commercially between entities |
 | SSC | Sovereign-Secret | IEC-4 Institutional Controlled Flow | CPT-4 civilizations; sovereign institution controls all channels |
 | CVC | Covenant-Protected | IEC-4 Institutional Controlled Flow | CPT-6 civilizations; theocratic institution as control authority |
+
+**Civilization Type → Starting Information Ecology (Canon Amendment 2026-12-13):**
+
+| Civilization Type (Part 21 Area 6) | Starting IEC Type |
+|------------------------------------|-------------------|
+| Cultivation-Sovereign (CS) | IEC-2 Hierarchical Flow |
+| Technology-Sovereign (TS) | IEC-3 Faction-Siloed Flow |
+| Balanced-Path (BP) | IEC-3 Faction-Siloed Flow |
+| Energy-Sovereign (ES) | IEC-3 Faction-Siloed Flow |
+| Territorial-Sovereign (LS) | IEC-2 Hierarchical Flow |
+| Convergence-Path (CP) | IEC-3 Faction-Siloed Flow |
 
 CPT-7 (Anarchic-Sovereign) civilizations fluctuate between IEC-1 and IEC-5 depending on conflict level. IEC-5 Chaotic Flow is not a stable baseline ecology — it represents collapsed or war-zone conditions. Civilization type (Part 21 Area 6) determines the starting IEC type, and where it differs from the culture default in the table above (for example a Balanced-Path or Convergence-Path civilization, whose culture is CPT-5, begins at IEC-3), the civilization type governs the start; faction competition and political structure determine actual IEC type in practice.
 

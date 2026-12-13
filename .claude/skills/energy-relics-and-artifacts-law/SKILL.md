@@ -683,6 +683,8 @@ Single-use sealed pouches (Tier 1–2 make) hold low-grade Cores and Shards for 
 
 A Rare, Epic, Legendary, Ancient or Mythic specimen needs the requirement of the next row down the table, because its unique power presses on the vessel.
 
+**Fed arrays:** An array's own feed chamber counts as containment while it is feeding, so the substance the array draws on there asks no higher Tier of the array or of the chamber (the fuel column of Area 7.2.1). A reserve stock, and a substance left in a chamber that has stopped feeding, follow the tables of this Area. (Canon Amendment 2026-12-13)
+
 **Vault and Vessel Tier:** A vault, vessel or array that holds a substance needs the Part 12 Tier whose realm band contains the realm the highest grade stored is tuned to (Part 11, Rule 4.3.4). The state floors in the table above still apply; take the higher of the two.
 
 | Realm the highest grade stored is tuned to | Minimum Part 12 Tier for the vault or vessel |

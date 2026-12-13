@@ -226,6 +226,12 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    (which is asked, not absorbed), or the author has said to leave it, the out-of-band count stands as a
    blocking finding that waits for the author at Step 6, and the printed figures go to Gate 1 as they are.
    Hand the printed result to the Gate 1 instances.
+   **Name lookup (Part 42 Rule 42.12.6.1).** No agent has a shell, so this command also runs
+   `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each new name in the
+   draft and its hand-off blocks (a Named Move, a manual title or any other new entity) and passes the
+   output to the 24-check instance for Check #17(b). A name added or changed by a fix is looked up
+   before the re-audit. After a Gate 2 write to the Manual Ledger this command runs the same tool with
+   `validate` (Rule 42.10.9.3).
 5. **Gate 1: Post-Draft Audit** (`guardrails/audit/guardrail-audit-gate-law.md`, whole-Chapter section).
    Send the measured text to the two **continuity-checker** instances already grounded: the **24 checks** on
    the whole Chapter, and the **flow review** (Check #16 dimension 16-J) across the whole Chapter, every Area

@@ -14,7 +14,8 @@ Corresponds to canon command `[CONSEQUENCE AUDIT]` (C-18).
    (Consequence Severity Scale, Consequence Propagation Mechanics, Resolution Pathways).
 2. Read the character's ledger entry for its Consequence Arc section.
 3. Invoke **continuity-checker**, starting from the character's Canon Events Log rows (ledger
-   Section 10) and reading each cited Area under its Area window (not every written Area), to
+   Section 10) and reading each cited Area under its Area window (not every written Area), or,
+   where a row cites a Chapter built whole (`P.S.N.CCC`), its `Chapter NNN - <Name>.md` file, to
    verify every consequence event those rows establish has either an ongoing state or a
    canon-compliant resolution pathway shown on the page — never a silent disappearance (`.claude/guardrails/authority/guardrail-prohibited-creative-acts.md`,
    Consequence Evasion; Part 27 Standard N27-6 applies even to the protagonist).

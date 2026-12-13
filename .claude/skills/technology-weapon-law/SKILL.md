@@ -494,7 +494,7 @@ All weapons above Tier 2 require simultaneous satisfaction of multiple technolog
 | Tier 3–4 | Type 8 Level 3–4; Type 1 (Industrial) Level 3–4; Type 7 (Energy) Level 3–4 | Standard industrial weapons package |
 | Tier 5 | Type 8 Level 5; Type 7 Level 5; Type 1 Level 5; Type 14 (Materials) Level 5; Type 2 (Information) Level 5 | Five-domain minimum for Tier 5+ |
 | Tier 6–7 | Type 8 Level 6–7; Type 7 Level 6–7; Type 1 Level 6–7; Type 14 Level 6–7; Type 10 (Space) Level 6–7 | Orbital and vacuum operations prerequisite |
-| Tier 8 | Type 8 Level 8; Type 7 Level 8; Type 9 (Transportation) Level 8; Type 10 Level 8; Type 14 Level 8; Type 12 (CI Tech) Level 8 | FTL weapon delivery systems require Type 9 Level 8 (FTL Breakthrough) and Type 10 Level 8 specifically |
+| Tier 8 | Type 8 Level 8; Type 7 Level 8; Type 9 (Transportation) Level 8; Type 10 Level 8; Type 14 Level 8; Type 12 (CI Tech) Level 8 for cultivation integration weapons only | FTL weapon delivery systems require Type 9 Level 8 (FTL Breakthrough) and Type 10 Level 8 specifically. Type 12 applies only to T-FORM, T-SYN and CPM-fueled weapons; every other Tier 8 weapon needs none (Part 8, P8-6.1 and Rule 10.1.2) (Canon Amendment 2026-12-13) |
 | Tier 9–10 | Type 8 Level 9–10; Type 7 Level 9–10; Type 10 Level 9–10; Type 1 Level 9–10; Type 14 Level 9–10; Type 2 Level 9–10 | Multi-stellar weapon networks require Type 2 Level 9+ for targeting |
 | Tier 11+ | Full Type 8 Level 11+ plus Type 7, 1, 14, 10, 2 all at Level 11+; increasingly exotic domains at higher tiers | Galactic-scale weapons require Type 10 (Space and Cosmological) Level 11+ |
 

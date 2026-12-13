@@ -80,7 +80,7 @@ judged.
    - a recorded date, in the calendar ledger, that runs backward from the date before it with no lawful cause
      (Part 41 Area 6, rules R1 and R2), and a written Area that has no row in the calendar ledger or a
      written Area whose first line is not a date line (found by reading the first line of each written
-     `.md` of the Section, never `_archive`; `/force-ledger-audit` rebuilds the rows);
+     Area `.md` of the Section, and the date lines of each whole-built `Chapter NNN - <Name>.md`, never `_archive`; `/force-ledger-audit` rebuilds the rows);
    - a date or day range that lies outside the Chapter's Calendar Window;
    - a Chapter window that lies outside its Novel-Part window, a Novel-Part window that lies
      outside the Section window, and a Section window that lies outside the Part 30 anchor and its

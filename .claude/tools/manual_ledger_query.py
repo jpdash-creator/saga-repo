@@ -2466,14 +2466,14 @@ def eligibility(root, ch, man, kit, weapons, grade_hold):
 
 
 def link_prior(root, cid, man, held):
-    """LINK-PRIOR: the character holds a manual of the same weapon, next lower grade (any lower for FUS/CAT/MYT) at Practiced+."""
+    """LINK-PRIOR: the character holds a manual of the same weapon from any lower grade at Practiced+."""
     g = man["grade"]
     if g not in GRADE_CODES:
         return ("not evaluated", "unknown grade")
     gi = GRADE_CODES.index(g)
     if g in ("BAS",):
         return ("met", "Basic has no prior grade")
-    wanted = GRADE_CODES[gi - 1:gi] if g not in ("FUS", "CAT", "MYT") else GRADE_CODES[:gi]
+    wanted = GRADE_CODES[:gi]
     for hm, kitrow in held:
         if hm and hm["weapon_id"] == man["weapon_id"] and hm["grade"] in wanted and \
                 MASTERY.index(kitrow["mastery"]) >= 1 if hm and kitrow["mastery"] in MASTERY else False:

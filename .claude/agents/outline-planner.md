@@ -85,7 +85,10 @@ does every spec read when you BUILD a spec.
 3. Know the Area size rule you are planning into (Part 2): an Area is written to one of three
    targets, 1,600, 1,800 or 2,000 words, decided in the Chapter Spec for each Area; the
    passing range is 1,280 to 2,400 words (the three targets with 20 percent variation on both
-   sides). A count outside 1,280 to 2,400 words is a blocking finding: the write waits for the author to confirm the Area or send it back. Size is not tied to pacing. Pacing (Fast, Medium, Slow) is decided in the Chapter
+   sides). Those targets and that range are the `by-area` figures: a `whole` Chapter (the default
+   Build mode) takes the author's standing figure unless the author states another, 3,000 words for
+   each Area block with `Budget stretch: up to 0.72 of target` on every block (Part 38 Rule 2.3.9).
+   A count outside 1,280 to 2,400 words is a blocking finding: the write waits for the author to confirm the Area or send it back. Size is not tied to pacing. Pacing (Fast, Medium, Slow) is decided in the Chapter
    Spec for every Area, as spec vocabulary recording what the Area is, and is carried at write
    time, never asked again. A single Area cannot carry unlimited beats. Where one scene holds a
    wide establishing or world-building beat and a close character beat, the Chapter Spec may
@@ -123,7 +126,7 @@ does every spec read when you BUILD a spec.
      past.
    - **To plan an Area** you read the Chapter Spec in full: it carries the chapter's confirmed
      planning intent. Each Area's block is the bible that connects the story: its size target
-     (1,600, 1,800 or 2,000 words), its pacing (Fast, Medium or Slow), whether it is a complete
+     (1,600, 1,800 or 2,000 words; 3,000 in a `whole` Chapter unless the author stated another), its pacing (Fast, Medium or Slow), whether it is a complete
      scene or continues the scene of the Area before, want, obstacle and stake, opening and
      closing type, scene anchors, carry-over, thread, viewpoint changes, time skips, story link,
      setups and payoffs, emotional line, world/setting/people, novel elements, optional fight
@@ -220,7 +223,7 @@ Scene status:      [a complete scene, or continues the scene of the Area before]
 Ending, live tension: [where the Area ends; the tension that stays live if the scene continues]
 Carry-in line:     [the Area block's Carry-over, or the last paragraph of the Area before]
 POV:               [the viewpoint; any viewpoint change or time skip listed for this Area]
-Size target:       [1,600 / 1,800 / 2,000 words, from the Chapter Spec; passing range 1,280 to 2,400]
+Size target:       [1,600 / 1,800 / 2,000 words, from the Chapter Spec; passing range 1,280 to 2,400; in a `whole` Chapter the spec's figure, standing 3,000, read by the word band]
 Pacing:            [Fast / Medium / Slow, from the Chapter Spec]
 Entities, tiers:   [each named entity that appears, with its tier]
 Tier D newcomers:  [planned speakers: name and descriptor only; the Maker picks the code]
@@ -331,7 +334,7 @@ sections below say how you build each one; the rules they share come first.
   with the source of each pre-filled field recorded in its Audit and Settlement Notes, and
   every item the author settled above is carried down into those notes with its source named.
   An inherited item never loses its source by being copied. A settled item in a higher spec is
-  not re-asked in your build. The carve-outs (Part 38 Rule 9.5.3): pacing and size never apply above
+  not re-asked in your build. The carve-outs (Part 38 Rule 9.5.3): Area pacing and size never apply above
   the Chapter Spec, where each Area records them; tone, voice, sensory and content tags stay at
   Area; Part 36 Autonomous Matters are never fixed above Area; a genuinely new branch, and a
   clarity reduction (Part 38 Rule 4.2.4, with the stale higher answer shown), are asked at
@@ -457,8 +460,8 @@ question round; you supply the questions, options and previews.
   reveal timing, the Section close hand-off, and the Epigraph (every Section). The direction and
   theme questions are asked here, at this grain (themes at Section and Novel-Part, the opening
   beat at Chapter). A Chapter-grain or Area-grain question is not asked here.
-- **The Section Spec never holds** tone, voice, pacing, size or sensory tags (Part 36
-  Autonomous Matters; pacing and size are decided per Area in the Chapter Spec), any count or
+- **The Section Spec never holds** tone, voice, Area pacing, Area size or sensory tags (Part 36
+  Autonomous Matters; Area pacing and size are decided in the Chapter Spec), any count or
   range of Novel-Parts or Chapters, or any Establishment tag (Part 38 Rule 10.3.8).
 - **Ahead-built Section Specs.** If the author asks for a later Section's spec before its turn,
   the draft records a built-against stamp (the last completed Chapter or Section reference and
@@ -570,7 +573,8 @@ only after that entry has been confirmed and written.
   blocks (Part 38 section 2.4): working title, beat with its optional tags
   `[SENSORY ANCHOR REQUIRED]`, `[TONE: …]`, `[VOICE: …]` and `[CONTENT: …]`, scene anchors,
   whether it is a complete scene or continues the scene of the Area before, POV, the size
-  target (1,600, 1,800 or 2,000 words), the pacing (Fast, Medium or Slow), entities and debuts
+  target (1,600, 1,800 or 2,000 words; in a `whole` Chapter 3,000 with `Budget stretch: up to 0.72
+  of target`, unless the author states another, Rule 2.3.9), the pacing (Fast, Medium or Slow), entities and debuts
   with MAJOR-consult status, CDL-2 emphasis, `PLANNED`/`DRAFTED`/`WRITTEN`/`DROPPED` status,
   and the chapter's Tier Scope Bracket ranges; every settled item, open item, variance note and
   provenance in the final section, Audit and Settlement Notes.
@@ -580,7 +584,9 @@ only after that entry has been confirmed and written.
   there). The Area count is set by the story, never by a target number.
 - Record pacing and size per Area in the Chapter Spec, here, as part of the plan: pacing as
   Fast, Medium or Slow for what the Area is, and one of the three size targets (1,600, 1,800 or
-  2,000 words). The two are decided independently; size is not tied to pacing. Pacing is not
+  2,000 words; in a `whole` Chapter, unless the author states another figure, the standing 3,000
+  words per Area block with `Budget stretch: up to 0.72 of target` on every block, the standing
+  figure being its reason, Part 38 Rule 2.3.9). The two are decided independently; size is not tied to pacing. Pacing is not
   asked again at write time.
 - Plan the joins between Areas: an opening type and a closing type for every Area, set against
   its neighbours (no two consecutive Areas open the same way unless the spec says `repeat on
@@ -736,9 +742,9 @@ E. Revising a Section or Novel-Part Spec. Substantial (Rules 3.5.2, 9.4.2, 10.6.
 
 F. Collective and location codes. A place whose members appear together carries a Part 39 code on its own ledger (Rule 39.23.1.1). An unregistered code, a new formation or a new location block is a blocking item (Rule 39.23.1.5): raise it as an Open note, recommend a short code built only from facts the ledger already holds, and rule none for incidental crews. The commands register the code before the Area Maker drafts; you never write it.
 
-G. Whole-mode Chapter Specs. A block is 55 to 60 percent of its size target, up to 72 percent only where `Budget stretch` names a reason (Rules 2.3.9, 2.3.10). Scene IDs continue across the Chapters of a Novel-Part. A visible break comes before each scene and wherever a scene changes viewpoint (Rule 2.4.12). Split an anchor into marked beats instead of stacking three registered dimensions (N39-3), and list every time skip inside an Area (Rule 2.4.8). A Tier C viewpoint holder needs L02 and L07 beyond the core six (Rules 39.6.1.2, 39.11.1.2). Where two Area blocks join as one scene, the seam Area closes on carrying tension so the scene-ending Area keeps its stored closing. After a redraft, strip archived-text details (first-use beats and join-state details) back to the author's own words. When the author pre-rules an `[EVOLVE]`, write a Settled note naming the scope, the profile cells and the secrets that stay unasked; say the entries are ledger text written at the one Gate 2 and the spec fixes no number or wording. A blanket "apply your recommended answers" turns each Open note into `Skipped (planner chose X)`; keep only the spec-chain Open note; add Deferred notes for what the author postponed. Recompute any step-gap range from the band ends, never from a favourite pair.
+G. Whole-mode Chapter Specs. Unless the author states another figure, every block takes a 3,000-word target with `Budget stretch: up to 0.72 of target` (Rule 2.3.9). A block is 55 to 60 percent of its size target, up to 72 percent only where `Budget stretch` names a reason (Rules 2.3.9, 2.3.10). Scene IDs continue across the Chapters of a Novel-Part. A visible break comes before each scene and wherever a scene changes viewpoint (Rule 2.4.12). Split an anchor into marked beats instead of stacking three registered dimensions (N39-3), and list every time skip inside an Area (Rule 2.4.8). A Tier C viewpoint holder needs L02 and L07 beyond the core six (Rules 39.6.1.2, 39.11.1.2). Where two Area blocks join as one scene, the seam Area closes on carrying tension so the scene-ending Area keeps its stored closing. After a redraft, strip archived-text details (first-use beats and join-state details) back to the author's own words. When the author pre-rules an `[EVOLVE]`, write a Settled note naming the scope, the profile cells and the secrets that stay unasked; say the entries are ledger text written at the one Gate 2 and the spec fixes no number or wording. A blanket "apply your recommended answers" turns each Open note into `Skipped (planner chose X)`; keep only the spec-chain Open note; add Deferred notes for what the author postponed. Recompute any step-gap range from the band ends, never from a favourite pair.
 
-H. Names. A Chapter Spec names no Tier D person unless the author rules it by name: write roles ("the senior hand of pair one"); working names live in the build plan and the draft only (author rulings 2026-10-17 and 2026-12-12). Flag a Named Move name to the Gate 1 checker, who runs `manual_ledger_query.py find-name`; no agent searches the CSV text for what that command returns (Part 42 Rule 42.10.9.3).
+H. Names. A Chapter Spec names no Tier D person unless the author rules it by name: write roles ("the senior hand of pair one"); working names live in the build plan and the draft only (author rulings 2026-10-17 and 2026-12-12). List every Named Move name you propose for the orchestrating command, which runs `manual_ledger_query.py find-name` on each (no agent has a shell; Part 42 Rule 42.12.6.1); no agent searches the CSV text for what that command returns (Part 42 Rule 42.10.9.3).
 
 I. Versions and registry. Read a spec's version and status from the spec header, never from the registry `_index.md` row; when you revise a spec or append a variance note, state in the report the registry row the orchestrator must set to the file. Check open-item numbers in a ledger table before adding a new one.
 

@@ -88,7 +88,8 @@ never share one `AskUserQuestion` call.
    `/next-section` do), and the drafted summary, Reader now knows line, Chapter digest and
    New-named-things line; nothing is written yet). The Chapter Spec is normally `COMPLETED`
    already, set by the Gate 2 sync when its last Area row was written (Part 38 Rule 3.6.1 item 1);
-   the completion step sets it if it is not yet set and writes the completion pieces. The
+   the completion step sets it if it is not yet set and writes the completion pieces (for a
+   whole-built Chapter the Gate 2 sync has written the Completion Record, and the answers update it). The
    Chapter-Level CDL-2 Aggregate Block runs through **area-scorer**, as in Parallel orchestration.
 2. Build the new Chapter's spec via the `/chapter-spec` **build** flow — full consultation
    through `[CONFIRM SPEC]`, from its entry in the Novel-Part Spec (the entry pre-fills the
@@ -96,7 +97,7 @@ never share one `AskUserQuestion` call.
    and not re-asked; the author's deferrals to the writing are carried in and recorded in the
    spec's Audit and Settlement Notes section, as Part 38 sets out), establishing the Chapter's
    title, purpose, Area breakdown and each Area's block (Part 38 section 2.4: its size target
-   of 1,600, 1,800 or 2,000 words, its pacing, whether it is a complete scene or continues a scene
+   of 1,600, 1,800 or 2,000 words, or in a `whole` Chapter the standing 3,000 with its 0.72 stretch (Rule 2.3.9) unless the author states another, its pacing, whether it is a complete scene or continues a scene
    across Areas, opening and closing type, carry-over, thread and the other fields listed there)
    — BEFORE any Area is planned or drafted. A header line that departs from what the entry fixes
    is shown at the confirm step with the question whether to amend the plan too or leave the entry
@@ -131,7 +132,8 @@ never share one `AskUserQuestion` call.
    left to Plan Mode are those of the writer's own Step 0 (`/create-chapter` Step 0, or `/next-area`
    Step 0); pacing, size targets and stretch are carried from the Chapter Spec and are not asked again.
    After a whole-built Chapter, the Chapter Spec is already `COMPLETED` at Gate 2, so this command's
-   completion step (step 1) only checks it and writes the pieces still missing.
+   completion step (step 1) puts its questions, updates the Completion Record with the answers and
+   writes any piece still missing.
 
 ## Failure/abort
 

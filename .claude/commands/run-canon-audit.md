@@ -41,7 +41,8 @@ structural change is still reported for explicit decision, never auto-applied
      the CCIA docs-page check (`.claude/docs/index.html` against `commands/` and `agents/`) in
      the CCIA lane.
    - **FCIA** (`audit/guardrail-fcia.md`) — the written Areas of the Chapter or Section the
-     author names (the current Section when none is named), read in full from
+     author names (the current Section when none is named), and the Chapter file
+     (`Chapter NNN - <Name>.md`) of each of its Chapters built whole, read in full from
      `projects/novel-starward-saga/` (never the `_archive` folder).
    - **ALCA Mode B** (`audit/guardrail-alca.md`) — the full AL-1–AL-10 pass: its
      ledger-facing dimensions read `.claude/story-memory/ledger-*/`, its rule-facing

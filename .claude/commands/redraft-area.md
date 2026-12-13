@@ -74,7 +74,8 @@ guardrail.
    command. Re-cutting the Area and a different size target or pacing are the Chapter Spec's
    own business and no departure. The question is asked here and not again later.
 2. **Go back first, as a rewind to the end of the previous Area does**: move the Area's
-   written file pair (`area-NN.docx` and `area-NN.md`), never delete it, to
+   written file pair (`area-NN.docx` and `area-NN.md`), and the Chapter's `/chapter-builder` condensed
+   pair (`Chapter NNN - <Name>.docx` and `.md`) if one exists, never delete them, to
    `projects/novel-starward-saga/_archive/<date-time>/` keeping its path (Part 2 Rule 5.3.2a; the
    redraft archives first, so its fresh write needs no `--overwrite`, which only `/revise-area`
    passes); invoke **continuity-checker** to run

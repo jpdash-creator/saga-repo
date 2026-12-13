@@ -76,6 +76,10 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
    If the count cannot be brought into band without changing what happens on the page (which is asked,
    not absorbed), or the author has said to leave it, the out-of-band count stands as a blocking finding
    that waits for the author at Step 3, and the printed figures go to Gate 1 as they are.
+   **Name lookup (Part 42 Rule 42.12.6.1).** Before Gate 1 this command runs
+   `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each name the revision
+   adds or changes and passes the output to the 24-check instance for Check #17(b); after a Gate 2 write
+   to the Manual Ledger it runs the same tool with `validate` (Rule 42.10.9.3).
 2. **Gate 1 on the whole revised Chapter** (not a diff-only check). **continuity-checker** runs as two
    read-only instances in parallel: the full **24 checks** adapted to the whole Chapter as `/create-chapter`
    Step 5 sets out (word-band check in place of Check #10; Check #18 per Area block and against the Scene

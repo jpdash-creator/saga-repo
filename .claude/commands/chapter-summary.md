@@ -7,7 +7,7 @@ user-invocable: true
 # `/chapter-summary`
 
 Corresponds to canon command `[CHAPTER SUMMARY]` (C-32). Read-only summary drawn from the
-actual written Area files (never the `_archive` folder) and relevant `.claude/story-memory/ledger-*/` Events Log sections — not
+actual written Area files, or the Chapter file of a Chapter built whole (never the `_archive` folder), and relevant `.claude/story-memory/ledger-*/` Events Log sections — not
 from conversational memory (`.claude/guardrails/ledger/guardrail-session-log-not-canon.md`).
 
 ## Output

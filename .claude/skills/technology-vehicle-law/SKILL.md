@@ -643,7 +643,7 @@ Cultivation-Hybrid Vehicles require additional prerequisites beyond standard tec
 
 ### 10.3 — Vehicle Maintenance and Degradation
 
-**Rule 10.3.1 — Technology Ceiling and Vehicle Degradation:** Per Part 8, P8-2, technology above the civilization's Technology Ceiling degrades. A civilization that loses one tier of technology advancement cannot maintain its highest-tier vehicles — they begin to degrade within years and become non-functional within decades without the industrial infrastructure to service them (Part 9, Area 8.2).
+**Rule 10.3.1 — Technology Ceiling and Vehicle Degradation:** Per Part 8, P8-2, technology above the civilization's Technology Ceiling degrades. A civilization that loses one tier of technology advancement cannot fully maintain its highest-tier vehicles. Without the industrial infrastructure to service them they degrade and become non-functional in 5 to 10 generations if partially maintained, or 2 to 4 with no maintenance (Part 9, Area 8.2) (Canon Amendment 2026-12-13).
 
 **Rule 10.3.2 — Formation Component Degradation:** Formation array components in CHV vehicles degrade differently from technology components. Formation arrays that are not re-inscribed by a qualified practitioner at their maintenance interval lose effectiveness at 5–10% per year until they fall below functional threshold. This is the cultivation-technology hybrid maintenance burden: you need both a qualified engineer AND a qualified formation master for sustained CHV operation.
 

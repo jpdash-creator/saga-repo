@@ -445,7 +445,7 @@ The ladder runs NONE, QI-MIN, QI-LOW, QI-MOD, QI-HIGH, QI-VHI, QI-EXT, QI-REAL. 
 | Code | Meaning |
 |---|---|
 | DUAL-STREAM | the student can control two distinct power streams, with Adept mastery of a technique in each (Part 6 Rule 4.2.3 and Requirement F-1 of Area 10.2). A Fusion manual carries it |
-| LINK-PRIOR | the student holds a manual of the same weapon type of the next lower grade (for FUS, CAT and MYT, any lower grade of the same weapon), at mastery of Practiced or better as the kit records it (Area 11) |
+| LINK-PRIOR | the student holds an earlier manual of the same weapon type, from any lower grade, at mastery of Practiced or better as the kit records it (Area 11) (Canon Amendment 2026-12-13) |
 | LINK-STEP | the student holds a Mobility:Step Named Move of Basic type or higher, at Practiced or better |
 | LINK-GUARD | the student holds a Defense:Shield or Defense:Deflect Named Move of Basic type or higher, at Practiced or better |
 | LAW-INSIGHT | the student has a recorded deep enlightenment of the principle the Mythic move works on (Part 6 Type 8 and Area 2.2) |

@@ -70,7 +70,7 @@ Rich schema per Part 38: one **Area block** per Area — the plan of one written
 a complete scene, or one stretch of a scene that continues across consecutive Areas of the
 Chapter) and the bible that connects the chapter (want, obstacle and stake, opening and closing
 type, scene anchors, **Pacing** (decided here for the Area and carried at writing, never re-asked),
-**Area size** (1,600, 1,800 or 2,000 words; asked per Area, a separate field from pacing and not
+**Area size** (1,600, 1,800 or 2,000 words; in a `whole` Chapter the standing 3,000 words with a 0.72 stretch unless the author states another, Part 38 Rule 2.3.9; asked per Area, a separate field from pacing and not
 tied to it), carry-over from the previous Area, thread, planned time skips,
 story link and change, setups and payoffs (optional), consequences landing here (optional),
 emotional line, world/setting/people, novel elements carried, optional fight line, the chapter-level **level table** (Mention column and level last shown in, Level-Once rule, 2026-10-31), the optional sensory anchor,
@@ -311,7 +311,9 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    always the author's call because it depends on the story. The Chapter's value from the
    Novel-Part Spec entry (if set) is shown as the pre-filled `(Recommended)` option. (c) *Chapter word
    budget* — "How many words should the Chapter be written to?" The default offered is the sum of
-   the Area size targets (settled in the Area questions below), with a plain chance to **raise**
+   the Area size targets (settled in the Area questions below; for a `whole` Chapter the author's
+   standing figure of Rule 2.3.9, 3,000 words for each Area block, unless the author states another),
+   with a plain chance to **raise**
    it ("raise it" is always an option, the new figure typed under "Other", no reason asked); a
    raised figure is carried into the Area size targets, and the planner asks which Areas take the
    rise. The planner states once, in the question, what the figure means for a `whole` Chapter:
@@ -364,8 +366,11 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
       is the Area's Pacing, which is decided here and carried at writing time: no pacing question is
       asked when the Area is written. Fast, Medium and Slow are the vocabulary the spec records,
       not a rule that sets a size.
-   6. *Area size* — "How long should this Area run?" Options are 1,600, 1,800 or 2,000 words
-      (the planner marks its pick `(Recommended)` from the scene), with SKIP making four options.
+   6. *Area size* — "How long should this Area run?" In a `by-area` Chapter the options are 1,600,
+      1,800 or 2,000 words (the planner marks its pick `(Recommended)` from the scene), with SKIP
+      making four options. In a `whole` Chapter the author's standing figure applies (Part 38 Rule
+      2.3.9): the options are 3,000 words (`(Recommended)`), 2,000 or 1,800, with SKIP, which records
+      3,000; another figure is typed under "Other".
       The passing range at writing is 1,280 to 2,400 words (Part 2 Rule P2-Area-7), so the answer is the target the Area is
       written to. It is asked apart from pacing, and neither answer sets the other (Part 2; Part 38
       Rule 2.4.10). In a `whole` Chapter (Build mode, above) the author may instead name a
@@ -374,11 +379,13 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
       Questions 5 and 6 go in the next `AskUserQuestion` call after the first four,
       since the tool takes four questions to a call.
    7. *Budget stretch* (a `whole` Chapter only; Part 38 Rule 2.3.10, Amended 2026-10-07) — "May this
-      Area run longer than the usual band?" Options are `none` (`(Recommended)` unless the scene
-      plainly needs more room: the Area is written at 55 to 60 percent of its size target) and
-      `up to 0.72 of target` (the author gives a one-line reason, typed under "Other" or chosen
-      from the planner's proposed reason, for example a fight turn or a reveal that needs room),
-      plus SKIP, which records `none`. The planner states the effect in plain words: only an Area
+      Area run longer than the usual band?" Options are `up to 0.72 of target` and `none` (the Area
+      is written at 55 to 60 percent of its size target), plus SKIP. Where the Area takes the standing
+      figure, `up to 0.72 of target` is `(Recommended)` and SKIP records it (up to 2,160 words), with
+      the standing figure as its sufficient one-line reason (Part 38 Rule 2.3.9). Where the author
+      stated another figure for the Chapter, `none` is `(Recommended)` unless the scene plainly needs
+      more room, SKIP records `none`, and a stretch takes a one-line reason, typed under "Other" or
+      chosen from the planner's proposed reason (for example a fight turn or a reveal that needs room). The planner states the effect in plain words: only an Area
       that names a stretch may pass 60 percent of its target, never beyond 72 percent, and a
       stretch the spec does not name is refused at the audit. A `by-area` Chapter asks no stretch
       and records `none`. Question 7 goes in the call that carries questions 5 and 6.
@@ -492,14 +499,17 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    Audit and Settlement Notes (section 7). There is no Epigraph line: the title-page epigraph comes from
    the Section Spec, and for a Phase's first Area also from Part 30 (the Phase line, printed above
    Section 1's own; Part 38 Rule 10.3.1), and no agent ever writes epigraph text.
-2. **Light continuity-checker spec audit** — report-only, writes nothing: Locked-Canon
+2. **Light continuity-checker spec audit** — report-only, writes nothing. Before it, this command runs
+   `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each new Named Move
+   or manual name the draft spec proposes (Part 42 Rule 42.12.6.1; no agent has a shell) and passes the
+   output to the checker. It audits: Locked-Canon
    conflict scan; P30-L8 forbidden entities + P30-L9 (no sentient monster in Phase 1, save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9)) + no-Sapphire-Line; Entity Naming Law flags
    (`guardrails/quality/guardrail-entity-naming-law.md`); all seven template sections present, including the Standing Exclusions block and the P30-L5 row; the Behavioral Plan (an
    acting character without a tier-compliant registration is a blocking finding; a Tier D character planned to speak is not; one planned to act
    consequentially is flagged to the author, who rules: Part 38 Rule 38.2.2a.1 and Part 39 Rule 39.46.2.3); Part 30 Section-mandate
    coverage; established ledger state (threads in match the prior chapter's close; entities on
    the page exist or are debuts); schema conformance; Tier Scope Bracket range sanity; Area-block connection (Part 38 Rule 3.3.2(f):
-   required fields, scene anchors, pacing and size (1,600, 1,800 or 2,000, or the raised or custom figure of a `whole` Chapter) present; Build mode, Chapter pacing, Chapter size target (equal to the sum of the Area targets), every Budget stretch and a Scene Map that assigns every Area block to exactly one scene present (Amended 2026-10-07); every gap between Areas
+   required fields, scene anchors, pacing and size (1,600, 1,800 or 2,000; in a `whole` Chapter the standing 3,000 with its 0.72 stretch, Rule 2.3.9, or the figure the author stated) present; Build mode, Chapter pacing, Chapter size target (equal to the sum of the Area targets), every Budget stretch and a Scene Map that assigns every Area block to exactly one scene present (Amended 2026-10-07); every gap between Areas
    accounted for by an opening type; every Area that continues a scene carries the Area-to-Area
    carry-over (opens in motion from the exact state the previous Area left, and ends on live
    tension); no unmarked repeat of an opening type; cliffhangers and
@@ -590,7 +600,8 @@ written. On a yes, write the final variance summary (planned vs. as-written, per
 Reader now knows line (a short list, by reference code, of what the reader has been shown;
 it seeds the next spec's Carry-over) and the Chapter digest (the text `/chapter-summary` prints
 for the Chapter, Part 38 Rule 3.7.1) into the spec; complete the Chapter Header Block's New named
-things line; set the status to `COMPLETED` (the Gate 2 sync already sets it when the last Area block
+things line (for a `whole` Chapter the Gate 2 sync has already written the Completion Record, and the
+answers update it); set the status to `COMPLETED` (the Gate 2 sync already sets it when the last Area block
 is written, Part 38 Rule 3.6.1 item 1, so this step sets it only if it is not yet set) and update the
 registry row, then refresh the Coverage cells of its Novel-Part row and Section row, because a
 child's completion is a completion write step (Rule 1.2.2; never done at Gate 2); log to

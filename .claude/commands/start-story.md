@@ -86,7 +86,7 @@ it governs `/next-area`.
    - **(4c) Chapter Spec 1.1.1.001**: the `/chapter-spec` **build** flow for Chapter 1 (file
       `.../part-1/chapter-001-spec.md`). It reads the Section Spec and the Novel-Part Spec and is
       built from the Novel-Part Spec's entry for Chapter 1 (Part 38 Rule 9.3.1); its Area-block
-      consultation is included: the scene anchors, pacing, size target (1,600, 1,800 or 2,000 words)
+      consultation is included: the scene anchors, pacing, size target (1,600, 1,800 or 2,000 words; a `whole` Chapter takes the standing 3,000 with its 0.72 stretch, Part 38 Rule 2.3.9, unless the author states another)
       and opening and closing type of every Area of Chapter 1 are settled here, not at writing time.
 
    Every window in the chain is written as dates plus Phase Day, converted by Part 41 Area 4 (Phase Day

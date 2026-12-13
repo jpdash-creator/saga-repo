@@ -45,7 +45,7 @@ routine navigation step, hence explicit-invocation-only.
    questions come first, then the Novel-Part's, then "Has this Section finished?". Then build the incoming Chapter's spec via the
    `/chapter-spec` **build** flow — full consultation through `[CONFIRM SPEC]`,
    establishing the Chapter's title, purpose, Area breakdown and each Area's block
-   (Part 38 section 2.4: its size target of 1,600, 1,800 or 2,000 words, its pacing, whether it is
+   (Part 38 section 2.4: its size target of 1,600, 1,800 or 2,000 words (in a `whole` Chapter the standing 3,000 with its 0.72 stretch, Rule 2.3.9, unless the author states another), its pacing, whether it is
    a complete scene or continues a scene across Areas, opening and closing type, carry-over, thread
    and the other fields listed there) — BEFORE
    any Area is planned or drafted. On `[CONFIRM SPEC]`, write the outgoing Chapter's, Novel-Part's and

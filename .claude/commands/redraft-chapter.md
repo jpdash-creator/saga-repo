@@ -22,13 +22,25 @@ but scoped to the whole named Chapter (the current Chapter when none is named).
 
 ## Whole-built Chapters
 
+**What Step 2 archives, in every case.** Step 2 moves to `_archive` whatever files the Chapter has at that
+moment, whichever Build mode it had or now has: its `area-NN` files, and its Chapter file pair
+(`Chapter NNN - <Name>.md` and `.docx` in the Novel-Part folder), whether that pair was built whole or
+condensed by `/chapter-builder`. The reconciliation, the spec rollback and the CDL-2 removal cover whatever
+was archived, so a redraft that changes the Build mode in either direction leaves no old file in place. The
+scope confirmation names every file set to be archived. A whole-built Chapter whose Build mode becomes
+`by-area` follows the Area-built steps below, except that there are no Area files to move: Step 2 archives
+the file pair, the reconciliation treats every row and entity citing the Chapter reference `P.S.N.CCC` as
+non-canonical, its Area rows roll back from `WRITTEN(P.S.N.CCC)`, and **area-scorer** removes the Chapter's
+single CDL-2 block.
+
 If the Chapter's Build mode after Step 1 is `whole`, the redraft goes through `/create-chapter`, not `/next-area`.
 This holds whether the Chapter was built whole (Area rows `WRITTEN(P.S.N.CCC)`, no Area files) or was first written Area by
 Area and the author has changed it to `whole` (Amended 2026-10-07): then Step 2 archives the
-Chapter's per-Area files, not a file pair, as the Area-built steps below say, and Step 3 is one `/create-chapter` run. The steps below change as follows. Step 1 is
+Chapter's per-Area files, and its condensed file pair if `/chapter-builder` made one, as the Area-built steps below say,
+and Step 3 is one `/create-chapter` run. The steps below change as follows. Step 1 is
 unchanged (the `/chapter-spec` revise flow, which may re-cut the Area blocks and the Scene Map). Step 2
 archives the Chapter file pair (`Chapter NNN - <Name>.md` and `.docx` in the Novel-Part folder, a plain move
-to `projects/novel-starward-saga/_archive/<YYYY-MM-DD_HHMM>/` keeping its path; there are no Area files) and
+to `projects/novel-starward-saga/_archive/<YYYY-MM-DD_HHMM>/` keeping its path; a Chapter built whole has no Area files) and
 runs the same `/force-ledger-audit` reconciliation, in which every row and entity citing the Chapter
 reference `P.S.N.CCC` is treated as non-canonical, the Chapter's calendar rows are removed and recomputed,
 the Area rows of the Chapter Spec roll back to `PLANNED` with variance notes (a `COMPLETED` spec returns to
@@ -64,7 +76,7 @@ Chapter before); the earlier Area is read, never batched.
    through `[CONFIRM SPEC]`, with **outline-planner** re-confirming the Chapter's Area-by-Area
    plan inside that flow (the redraft may be happening precisely because the original spec
    didn't work). Each Area's block is re-opened with it (scene anchors, size target of 1,600,
-   1,800 or 2,000 words, pacing, opening and closing type, carry-over, thread), so Areas may be
+   1,800 or 2,000 words, or in a `whole` Chapter the standing 3,000 with its 0.72 stretch of Part 38 Rule 2.3.9 unless the author states another, pacing, opening and closing type, carry-over, thread), so Areas may be
    re-cut and the number of Areas may differ from the Chapter as first written. The revised
    spec is the redraft plan; its Area blocks are still `WRITTEN` while it is agreed, and Step
    2 rolls them back. A spec is a living record, so a `COMPLETED` Chapter Spec is revised like
@@ -91,7 +103,8 @@ Chapter before); the earlier Area is read, never batched.
    splitting, merging or renaming Areas, and a different number of Areas, are the Chapter
    Spec's own business and no departure. The question is asked here and not again later.
 2. **Go back first, as a rewind to the end of the previous Chapter does**: move the Chapter's
-   existing per-Area files (`chapter-NNN/area-NN.docx` and `area-NN.md`), never delete them, to
+   existing per-Area files (`chapter-NNN/area-NN.docx` and `area-NN.md`) and its Chapter file pair
+   (`Chapter NNN - <Name>.docx` and `.md`, built whole or condensed), whichever exist, never delete them, to
    `projects/novel-starward-saga/_archive/<date-time>/` keeping their path (Part 2 Rule 5.3.2a; the
    redraft archives first, so its fresh writes need no `--overwrite`, which only `/revise-area`
    passes); invoke **continuity-checker** to run

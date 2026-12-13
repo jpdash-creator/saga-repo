@@ -460,9 +460,13 @@ Cultivation techniques project their effects at distances governed by the techni
 | Xiantian: Demigod–Void God | ~5–30 km | ~1–5 km |
 | Xiantian: True–Absolute God | ~50–150 km | ~5–20 km |
 | Core Formation | ~100–1,000 km | ~100–500 km |
+| Core Assimilation | ~1,000–2,000 km | ~500–700 km |
+| Core Solidification | ~2,000–4,000 km | ~700–1,000 km |
 | Divine Transformation–Sea Formation | ~5,000 km – ~20,000 km | ~1,000–5,000 km |
 | Heaven Treading–Divine Ascension | ~30,000–80,000 km | ~10,000–30,000 km |
 | Divine Sea Realm | Full planet scale | ~50,000–100,000 km |
+
+The Core Assimilation and Core Solidification rows were added so that every realm of Area 4.1 has a range (Canon Amendment 2026-12-13).
 
 **Special Technique Classes:**
 - **Soul Attacks (Part 4):** Range equals the attacker's soul sense active range — soul attacks travel the soul dimension and are range-gated by perception, not by physical projection
@@ -498,11 +502,14 @@ Technology sensor capability scales with technology tier (Part 8 Area 3 defines 
 
 ### 5.2 — Technology Communication Range and Lag
 
-Communication range follows the same tiers as sensor range. Pre-FTL communication is limited by the speed of light, creating information-lag governance:
+Communication range follows the same tiers as sensor range, and the Tier 1 to 4 rows follow the reach Part 8 Area 3 gives each tier (Canon Amendment 2026-12-13). Pre-FTL communication is limited by the speed of light, creating information-lag governance:
 
 | Technology Tier | Communication Range | Lag Governance |
 |---|---|---|
-| Tier 1–4 | Planetary scale | Instant at planetary scale (light-lag under 1 second) |
+| Tier 1 | Village to settlement cluster (runners, signal fires, drums) | No electronic channel; a message beyond sight or earshot takes the carrier's travel time |
+| Tier 2 | City-state to early kingdom (messengers, couriers, signal relays) | A message takes the courier's or relay's travel time |
+| Tier 3 | National to continental (telegraph, telephony, early radio) | Near-instant where lines or radio reach; elsewhere the carrier's travel time |
+| Tier 4 | Planetary scale | Instant at planetary scale (light-lag under 1 second) |
 | Tier 5 | Inner system (~1 AU) | ~8 minutes lag at 1 AU (light-speed) |
 | Tier 6 | Star system (~5 AU) | ~40 minutes lag at outer system scale |
 | Tier 7 | System boundary (~50 AU) | ~6–7 hours lag at system edge |

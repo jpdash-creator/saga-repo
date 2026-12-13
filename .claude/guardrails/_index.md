@@ -22,7 +22,7 @@ schema authority, Part 38's spec-chain authority model, and the authorized-scrip
 
 - **Five tiers: Phase, Section, Novel-Part, Chapter, Area.** The Area is the written unit. It may be a
   complete scene, or a scene may continue across consecutive Areas of the Chapter. An Area is written to
-  one of three targets (1,600, 1,800 or 2,000 words; in a Chapter built whole the author may state a raised or custom target at spec time, Part 38 Rules 2.3.5e and 2.3.9) (Canon Amendment 2026-12-12), decided in the Chapter Spec, and passes between
+  one of three targets (1,600, 1,800 or 2,000 words; in a Chapter built whole the target is by default the author's standing 3,000 words and the author may state another at spec time, Part 38 Rules 2.3.5e and 2.3.9) (Canon Amendment 2026-12-13), decided in the Chapter Spec, and passes between
   1,280 and 2,400 words; a count outside that range is a blocking finding: the write waits for the author to confirm the Area or send it back.
   Every Area opens with one italic date line. Every Area is written by one full Gate 1 → confirm → Gate 2 cycle.
   (Amended 2026-10-07: the Area is the written unit of `/next-area`. A Chapter may also be built whole by

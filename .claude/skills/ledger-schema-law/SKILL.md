@@ -397,7 +397,12 @@ The Villain Ledger schema follows the identical fourteen-section structure as th
 - **Section 5 Psychological Archetype (Part 18):** Active field — must be populated from prose evidence with one of: Armored / Consumed / Calcified / Fractured / Hollow per Part 18
 - **Section 9:** Replaces "Side Character Tier" with `**Villain Depth Tier (Part 18 Area 6.3):**` [Tier A | Tier B], `**Villain Arc Type (Part 18):**` and `**Villain Narrative Tier:**` [Arc Villain / Series Villain / Faction Villain / Thematic Villain] (the depth tier and the narrative tier are different axes); adds `**Last On-Page Pressure:**` (Area reference and kind; report only, Part 18 Area 6.2) and `**Merged or Per-Wing Phases:**` (what was merged or run per wing, and why; Part 18 Area 5.2)
 - **All narrative summary paragraphs (3b):** AI-authored in full from prose evidence; no user instruction required
-- **Section 11 (Behavioral Signature):** present and required. Tier guide reads `Villain — 36 Layers, 12 Signatures` (Part 39 Area 4.1). The Part 18 psychological archetype recorded in Section 5 constrains, without determining, the character's Part 39 Layer L03, L08, L27 and L28 registrations (Part 39 Standard N39-12). Registration is completed before the villain's second acting appearance (Part 39 Rule 39.4.3.4)
+- **Villain fields of Part 18 (Area 6.2 and Rule 18.11.2.1) (Canon Amendment 2026-12-13):** each Section of Area 2.1 keeps its field names, and the villain file adds these. A field an existing villain file lacks is added when the villain is next touched at Gate 2, with `OPEN-AREA` where no Area has set it (Area 5).
+  - **Section 2:** Soul Rung (Part 4); Heart Level (Part 4, if applicable); Integration Model (A to D, Part 31, if applicable); Military Rank and Institutional Position (Part 16); WU Class (Part 33, if applicable).
+  - **Section 5:** Coping Mechanisms (adaptive or maladaptive, Part 26); Pre-Combat Psychological State Modifier (Part 26 Area 10.2).
+  - **Section 6:** the Immediacy Class (IC-1 to IC-6, Part 27) of each active consequence; Consequence Self-Awareness (Part 18 Area 9.2).
+  - **Section 7:** the loyalty type of each subordinate (Part 18 Rule 18.11.2.1).
+- **Section 11 (Behavioral Signature):** present and required. Tier guide reads `Villain — 36 Layers, 12 Signatures` (Part 39 Area 4.1). The Part 18 psychological archetype recorded in Section 5 constrains, without determining, the character's Part 39 Layer L03, L08, L27 and L28 registrations (Part 39 Standard N39-12). Registration is completed before the villain first acts or speaks in an Area (Part 39 Rule 39.4.3.1; the full set of a Tier A or Tier B villain is completed when the author directs, Rule 39.4.3.4) (Canon Amendment 2026-12-13)
 - **Section 12 (Behavioral Evolution Log):** present and required. A villain's arc-phase transitions (Part 18 Area 5) are registered as trigger class T-10 in the Conditional Drift Map
 - **Section 13 (Current Condition):** present and required, in the detailed form of Area 2.1
 - **Section 14 (Evolution Entries):** present and required (Part 43, 2026-10-06; appended, no renumbering), in the form of Area 2.1
@@ -981,6 +986,7 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 **File location:** `ledger-technology-weapon/[name].md`
 **Governing Canon Parts:** Parts 8, 31, 33
 **Creation threshold:** Threshold O-2 (Area 1.5)
+**Field source:** the classification fields are those of Part 33 (Canon Amendment 2026-12-13)
 
 ---
 
@@ -988,7 +994,7 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 # [NAME] — Technology Weapon Ledger
 
 **Governing Canon Parts:** [list]
-**Weapon Type:** [Sword / Ranged / Siege / Hybrid / other — Part 33]
+**Weapon Type:** [T-KIN / T-RAY / T-BURST / T-FORM / T-SYN / T-PSI / T-VEC — Part 33 Area 2.1]
 **First Area Appearance:** [Area NN — Title (Ref: P.S.N.CCC.AA)]
 **Last Updated:** [YYYY-MM-DD]
 **Ledger Version:** v1.0
@@ -999,7 +1005,7 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 
 **Full Name:** [canonical name]
 **Common Name / Aliases:** [or "not yet established"]
-**Weapon Type (Part 33):** [type]
+**Weapon Type (Part 33 Area 2.1):** [primary type code, with any secondary type modifier]
 **Physical Description:** [from prose — or "not yet established"]
 **Current Wielder / Location:** [from prose — or "not yet established"]
 **Technology Integration Level (Part 8):** [or "not yet established"]
@@ -1009,10 +1015,12 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 
 ## Section 2 — Classification (B/L)
 
-**Weapon Grade (Part 33):** [or "not yet established"]
+**Weapon Tier and Tier Band (Part 33 Area 1.4):** [or "not yet established"]
+**Weapon Scale Class (Part 33 Area 1.2):** [WS-I to WS-VII — or "not yet established"]
+**Configuration Code (Part 33 Area 1.3):** [or "not yet established"]
 **CS% (Part 31):** [or "not yet established"]
 **TS% (Part 31):** [or "not yet established"]
-**Authorization Level Required (Part 33 Area 11):** [or "not yet established"]
+**Authorization Level Required (Part 33 Area 10.1):** [or "not yet established"]
 
 *[L — Updated when weapon's state or classification changes]*
 
@@ -1052,6 +1060,7 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 **File location:** `ledger-technology-vehicle/[name].md`
 **Governing Canon Parts:** Parts 8, 14, 15, 31, 32
 **Creation threshold:** Threshold O-3 (Area 1.5)
+**Field source:** the classification fields are those of Part 32 (Canon Amendment 2026-12-13)
 
 ---
 
@@ -1059,7 +1068,7 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 # [NAME] — Technology Vehicle Ledger
 
 **Governing Canon Parts:** [list]
-**Vehicle Type:** [Aerial / Ground / Aquatic / Space / Hybrid — Part 32]
+**Vehicle Type:** [ST / OS / IS / GT / CT paradigm band and configuration code — Part 32 Areas 1.1 and 1.3]
 **First Area Appearance:** [Area NN — Title (Ref: P.S.N.CCC.AA)]
 **Last Updated:** [YYYY-MM-DD]
 **Ledger Version:** v1.0
@@ -1070,7 +1079,7 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 
 **Full Name:** [canonical name]
 **Common Name / Aliases:** [or "not yet established"]
-**Vehicle Type (Part 32):** [type]
+**Vehicle Notation (Part 32 Area 1.4):** [Band-Tier/Scale Class/Config Code — or "not yet established"]
 **Physical Description:** [from prose — or "not yet established"]
 **Current Operator / Location:** [from prose — or "not yet established"]
 **Technology Tier (Part 8):** [or "not yet established"]
@@ -1080,7 +1089,8 @@ The Hero Ledger schema follows the identical fourteen-section structure as the S
 
 ## Section 2 — Classification (B/L)
 
-**Vehicle Grade (Part 32):** [or "not yet established"]
+**Scale Class (Part 32 Area 1.2):** [SC-I to SC-VII — or "not yet established"]
+**CHV Class (Part 32 Area 7.2):** [CHV-A to CHV-E, or "none" — or "not yet established"]
 **CS% (Part 31):** [or "not yet established"]
 **TS% (Part 31):** [or "not yet established"]
 **Travel Range and Capacity (Part 14/15):** [or "not yet established"]
@@ -2337,8 +2347,8 @@ When new entity types are discovered in prose and their schemas are authored und
 | Part 29 → Part 37 | Voice Register field, prosodic signatures | HARD | Side character schema S1 |
 | Part 30 → Part 37 | Hero Phase 1 End-State fields (Locked Canon) | HARD | Hero schema S9 (S1 and S2 point to it) |
 | Part 31 → Part 37 | CS%/TS% fields across all schemas | HARD | All schemas S2 |
-| Part 32 → Part 37 | Vehicle grade, travel range fields | HARD | Vehicle schema |
-| Part 33 → Part 37 | Weapon grade, authorization level fields | HARD | Weapon schema |
+| Part 32 → Part 37 | Vehicle notation, Scale Class, CHV Class, travel range fields | HARD | Vehicle schema |
+| Part 33 → Part 37 | Weapon type, tier band, Scale Class, configuration code, authorization level fields | HARD | Weapon schema |
 | Ledger Architecture Map (`canon-manifest/ledger-architecture-map.json`) → Part 37 | The map reflects this Part | SOFT | Map accuracy |
 | Gate audit (FCIA/ALCA) | Audit governance | HARD | `guardrails/audit/guardrail-audit-gate-law.md` governs all Area content produced under this Part |
 | Part 38 → Part 37 | The chapter-spec folder lies outside Part 37; the ledger supersedes the spec | HARD | Scope boundary of the ledger folders |

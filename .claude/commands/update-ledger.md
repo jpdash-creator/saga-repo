@@ -30,7 +30,8 @@ for an explicit amendment decision every time, never silently proceeds
    being requested. Three further rules apply: a Section 12 entry is never edited (append a
    superseding entry); a change to Section 11.2, 11.3 or 11.6, which are Baseline, goes through a
    Check #21 ruling or a Canon Amendment; and if the new value differs from what a written Area
-   shows, name that Area and offer `/revise-area` for it (the ledger beats the Area on conflict,
+   or a whole-built Chapter file (`Chapter NNN - <Name>.md`) shows, name that Area and offer
+   `/revise-area` for it, or name that Chapter and offer `/revise-chapter` (the ledger beats the text on conflict,
    so it would otherwise win with no follow-up).
 3. Show each field changed as old to new, then apply the change and append the old value to the
    file's changelog line (`Updated <date>: <old> to <new>, <reason>`). Update `Last Updated` /

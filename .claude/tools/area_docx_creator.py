@@ -16,9 +16,9 @@
 # Title Page (Part 2 Rule 6.3.1b):
 #   When is_first_area_of_phase=True OR is_first_area_of_section=True,
 #   a full-page title page is prepended BEFORE the Chapter Header Block:
-#     1. Phase image (phase-icon.png, centered, 4.5 in wide)
+#     1. Phase image (phase-icon.png, centered, 3.0 in wide)
 #     2. Phase name heading
-#     3. Section image (section-icon.png, centered)
+#     3. Section image (section-icon.png, centered, 2.0 in wide)
 #     4. Section name heading
 #     5. Epigraph lines (italic, centered; each value is optional, empty or `unset` means none).
 #        Two values, both passed in by the calling command:
@@ -385,10 +385,10 @@ def _write_title_page(doc: Document,
     FileNotFoundError (there is no placeholder line).
 
     Structure:
-        [Phase image — centered, 4.5" wide]
+        [Phase image — centered, 3.0" wide]
         PHASE N — PHASE NAME  (bold, centered)
         [blank spacer]
-        [Section image — centered, 3.0" wide]
+        [Section image — centered, 2.0" wide]
         Section N — Section Name  (bold, centered)
         [blank spacer]
         [Phase epigraph — italic, centered, if non-empty; first Area of a Phase only]
@@ -402,10 +402,10 @@ def _write_title_page(doc: Document,
     if os.path.exists(phase_icon):
         img_para = doc.add_paragraph()
         img_para.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        img_para.paragraph_format.space_before = Pt(48)
-        img_para.paragraph_format.space_after  = Pt(18)
+        img_para.paragraph_format.space_before = Pt(0)
+        img_para.paragraph_format.space_after  = Pt(0)
         img_para.paragraph_format.first_line_indent = Inches(0)
-        img_para.add_run().add_picture(phase_icon, width=Inches(4.5))
+        img_para.add_run().add_picture(phase_icon, width=Inches(3.0))
     else:
         # No placeholder line: a Title Page without its Phase image is never written
         # (Part 2 Rule 6.3.1b). The page is built in memory, so no file exists yet.
@@ -420,16 +420,17 @@ def _write_title_page(doc: Document,
     _add_paragraph(doc, phase_label,
                    size=20, bold=True,
                    align=WD_ALIGN_PARAGRAPH.CENTER,
-                   first_indent=0, space_before=0, space_after=36)
+                   first_indent=0, space_before=0, space_after=6,
+                   line_spacing=1.0)
 
     # ── Section image ────────────────────────────────────────────────────
     if os.path.exists(section_icon):
         img_para2 = doc.add_paragraph()
         img_para2.alignment = WD_ALIGN_PARAGRAPH.CENTER
         img_para2.paragraph_format.space_before = Pt(0)
-        img_para2.paragraph_format.space_after  = Pt(18)
+        img_para2.paragraph_format.space_after  = Pt(0)
         img_para2.paragraph_format.first_line_indent = Inches(0)
-        img_para2.add_run().add_picture(section_icon, width=Inches(3.0))
+        img_para2.add_run().add_picture(section_icon, width=Inches(2.0))
     else:
         raise FileNotFoundError(
             f"The Title Page needs the Section image {section_icon}, which does not exist. "
@@ -442,7 +443,8 @@ def _write_title_page(doc: Document,
     _add_paragraph(doc, section_label,
                    size=16, bold=True,
                    align=WD_ALIGN_PARAGRAPH.CENTER,
-                   first_indent=0, space_before=0, space_after=36)
+                   first_indent=0, space_before=0, space_after=6,
+                   line_spacing=1.0)
 
     # ── Epigraph lines: the Phase line first, then the Section's own line ─────
     lines = [t.strip() for t in (phase_epigraph, section_epigraph) if t and t.strip()]
@@ -451,10 +453,13 @@ def _write_title_page(doc: Document,
                        size=11, italic=True,
                        align=WD_ALIGN_PARAGRAPH.CENTER,
                        first_indent=0, space_before=0,
-                       space_after=12 if n < len(lines) - 1 else 0)
+                       space_after=4 if n < len(lines) - 1 else 0,
+                       line_spacing=1.0)
 
     # ── Hard page break → Chapter Header Block starts on fresh page ───────
     _add_page_break(doc)
+    # A 1pt line, so the break paragraph does not spill onto a page of its own.
+    doc.paragraphs[-1].paragraph_format.line_spacing = Pt(1)
 
 
 # ─── CHAPTER HEADER BLOCK ─────────────────────────────────────────────────
@@ -925,9 +930,9 @@ def write_area_to_per_area_docx(
                            + Part 2 Rule 6.3.1b Title Page):
       0. Title Page (full-page) — ONLY if is_first_area_of_phase or
                                         is_first_area_of_section is True
-         a. Phase image (4.5" wide, centered)
+         a. Phase image (3.0" wide, centered)
          b. Phase N — PHASE NAME heading
-         c. Section image (3.0" wide, centered)
+         c. Section image (2.0" wide, centered)
          d. Section N — Section Name heading
          e. Phase epigraph (italic, centered) — the Part 30 Phase epigraph line, if set; the first Area of a Phase only
          f. Section epigraph (italic, centered) — the Section Spec's Epigraph line, if set (Part 2 Rule 6.3.1b;

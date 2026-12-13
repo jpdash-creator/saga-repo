@@ -416,6 +416,8 @@ She coins nothing: no maxims, no balanced antitheses, no polished closing lines,
 
 **THE RELATED PRINCIPLE, recorded because it governs how a habit and a matrix fit.** `[ASKED]` Author ruling of the same round: **where a character's author-locked naming habit meets the kingdom's address matrix, the matrix supplies the kingdom's DEFAULT and the locked habit is what that character does inside it — a personal habit is not a breach of the default.** **Nothing registered at §11.1 is re-registered, re-scoped or amended by that principle being recorded here.**
 
+**CAT-8, Lateral and Intimate Address (§13.9a).** Toward a friend, rival or fellow pupil she knows, the default is the given name (Rule P29-13.9a.1); the rows above for offices and positions do not bar it, and the parental, fictive-kin and public rank forms stand (13.9a.6, 13.9a.4). No new word is set. (author-permitted correction, 2026-12-13)
+
 #### WHAT SHE IS CALLED
 
 | Speaker | Private / working | Public / formal | Basis |

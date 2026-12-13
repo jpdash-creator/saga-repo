@@ -62,7 +62,7 @@ Area of the Chapter), and writes exactly that one Area per invocation.
   redirect does not apply.
 - Identify the **Area window** (the read set, defined once in Part 2 Rule P2-Area-1): the Area
   under audit, the previous Area of the Chapter as written on disk (the last Area of the previous
-  Chapter when this is the Chapter's first), and the earlier Areas of a scene that continues across
+  Chapter when this is the Chapter's first, or the close of its Chapter file when that Chapter was built whole), and the earlier Areas of a scene that continues across
   Areas, read in order; the Area's own block in the spec is read with them. An Area row that records no
   scene anchors, no beat or no pacing is a **stop condition**: direct the author to
   `/chapter-spec` (revise). Pass the window's references to outline-planner, area-maker and both
@@ -222,6 +222,12 @@ write or ledger update; exactly one Area per invocation throughout.
    the Areas of the same scene, in order); its reading order is fixed in its agent file. The text it
    drafts begins with the Area's date line (Part 41 Area 5, The date line), and it hands over the
    `CALENDAR (this Area)` block with the other hand-off blocks.
+   **Name lookup (Part 42 Rule 42.12.6.1).** No agent has a shell, so this command runs
+   `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each new name in the
+   draft and its hand-off blocks (a Named Move, a manual title or any other new entity) and passes the
+   output to the 24-check instance for Check #17(b). A name added or changed by a fix is looked up
+   before the re-audit. After a Gate 2 write to the Manual Ledger this command runs the same tool with
+   `validate` (Rule 42.10.9.3).
 3. Invoke **continuity-checker** to run the Gate 1 Post-Draft Audit as two read-only instances
    launched together: the **24** checks on the draft, and the Area flow review (Check #16 dimension
    16-J) over the Area window. The 24 checks include Part 36 Check #16, the Part 28 Area 20 Entity

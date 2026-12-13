@@ -13,8 +13,10 @@ changes nothing.
 
 ## What is searched
 
-- **Areas.** The `.md` file of every written Area under `projects/novel-starward-saga/`
-  (`phase-N/section-N/part-N/chapter-NNN/area-NN.md`). The `_archive` folder is never
+- **Areas and whole-built Chapters.** The `.md` file of every written Area under `projects/novel-starward-saga/`
+  (`phase-N/section-N/part-N/chapter-NNN/area-NN.md`), and the Chapter file of every Chapter built
+  whole (`phase-N/section-N/part-N/Chapter NNN - <Name>.md`; such a Chapter has no Area files). The
+  condensed Chapter file of an Area-built Chapter is not searched. The `_archive` folder is never
   read, listed, counted or searched (Part 2 Rule 5.3.2a).
 - **Ledgers.** Every file under `.claude/story-memory/ledger-*/`, the `_index.md` registries
   included. An `_archive` folder there is skipped too.
@@ -29,15 +31,17 @@ guardrails are not searched. A spec holds plans and never establishes a fact (Pa
 
 1. Take the text as typed: a phrase is matched as a phrase, and capitals are ignored. With no
    argument, ask what to find and stop.
-2. Search the Area files and the ledger files in one parallel batch, from disk and never from
-   memory.
+2. Search the Area files, the whole-built Chapter files and the ledger files in one parallel batch,
+   from disk and never from memory.
 3. Report:
    - **Area hits**, in story order. For each file: the Reference Code (`P.S.N.CCC.AA`, read
      from the file's path) and the line that holds the text. When one file holds many hits, show
-     the first few and say how many more it holds.
+     the first few and say how many more it holds. A whole-built Chapter file is listed in its story
+     position under the Chapter reference (`P.S.N.CCC`), with the `<!-- AREA NN -->` block the hit
+     sits in.
    - **Ledger hits**, grouped by ledger folder. For each file: the entity name, the section
      heading the hit sits under and the line that holds it.
-   - One closing line: how many Area files and how many ledger files hold the text. When nothing
+   - One closing line: how many Area files, whole-built Chapter files and ledger files hold the text. When nothing
      is found, say so, and add that a name found only in a spec (Section, Novel-Part or Chapter)
      is a proposal and is not established.
 

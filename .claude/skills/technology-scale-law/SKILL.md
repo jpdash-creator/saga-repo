@@ -1858,14 +1858,16 @@ This table provides the per-tier threat capability summary for use by authors wh
 
 | Level | Individual Threat Capability | Civilization Threat Capability | Key Weapon Class |
 |---|---|---|---|
-| Level 1–2 | Can threaten individual non-cultivators; no threat to Mortal Tier 1 cultivator in direct combat | Cannot threaten organized groups | Melee and simple ranged weapons |
-| Level 3 | Can kill Mortal Tier 1 cultivators through ambush or sustained engagement | Can destroy settlements | Firearms, artillery, explosives |
-| Level 4 | Can reliably threaten Mortal Tier 2 low-stage cultivators; ambush effective against Xiantian | Can devastate national infrastructure | Nuclear weapons, precision strikes |
-| Level 5 | Directed energy poses real threat to low Xiantian; exosuit operators challenge mid-Mortal | Orbital bombardment threatens planetary infrastructure | Directed energy, autonomous weapons |
-| Level 6 | Multi-world coordinated strike; no direct individual threat above Xiantian without mass deployment | Planetary destruction becomes achievable | Relativistic impactors |
-| Level 8 | Stellar detonation capability; single-star system annihilation | Single civilization annihilation | Stellar weapons, self-replicating platforms |
-| Level 11 | Galaxy-scale topology alteration | Galaxy-civilization annihilation possible | Galactic-scale weapons |
-| Level 16 | Physical law manipulation as weapon | Universe-scale threat | Spacetime weapons |
+| Level 1–2 | Equals Mortal Tier 1 force (Level 1, physical only) to Mortal Tier 1–2 (Level 2); can kill a Mortal Tier 1 cultivator in direct combat | Cannot threaten organized groups | Melee and simple ranged weapons |
+| Level 3 | Equals Mortal Tier 2 Senior to Warrior force; a direct threat to cultivators up to that range, with no ambush needed | Can destroy settlements | Firearms, artillery, explosives |
+| Level 4 | Equals Mortal Tier 2 Champion to Ruler force; a direct threat to cultivators up to that range | Can devastate national infrastructure | Nuclear weapons, precision strikes |
+| Level 5 | Equals force from Mortal Tier 2 Monarch to the Xiantian boundary; approaches early Xiantian force | Orbital bombardment threatens planetary infrastructure | Directed energy, autonomous weapons |
+| Level 6 | Equals low Xiantian force; multi-world coordinated strikes | Planetary destruction becomes achievable | Relativistic impactors |
+| Level 8 | Equals Xiantian–Core boundary force; stellar detonation capability | Single civilization annihilation | Stellar weapons, self-replicating platforms |
+| Level 11 | Equals Core–Divine boundary force; galaxy-scale topology alteration | Galaxy-civilization annihilation possible | Galactic-scale weapons |
+| Level 16 | Beyond the Divine Sea Realm; physical law manipulation as weapon | Universe-scale threat | Spacetime weapons |
+
+*The individual column follows the force categories of Table 8.2 (Area 8.2), which governs if the two differ (Canon Amendment 2026-12-13).*
 
 ---
 

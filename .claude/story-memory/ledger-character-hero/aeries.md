@@ -375,6 +375,8 @@ The Gale spoken acknowledgment and its completions (the name given back, the wor
 
 ---
 
+**CAT-8, Lateral and Intimate Address (§13.9a).** Toward his wife, and any friend or rival he knows, the default is the given name (Rule P29-13.9a.1); a formally structured public gathering restores titles (13.9a.4), and the parental and sovereign forms above stand (13.9a.6). No new word is set. (author-permitted correction, 2026-12-13)
+
 #### 4 — Wind-Names, the Rites and the Holding Rule
 
 **No acknowledgment.** `[DERIVED]` The Gale spoken acknowledgment is not used (author ruling of 2026-10-18), so there is no depth to count for him and no entry act for him to make or to receive.

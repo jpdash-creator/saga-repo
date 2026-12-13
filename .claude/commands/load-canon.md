@@ -37,7 +37,10 @@ to here.)
 ## Sequence
 
 1. Read `.claude/guardrails/_index.md` and every guardrail file beneath it.
-2. Read `.claude/canon-manifest/skill-index.json` (and the other manifest files) in full.
+2. Read the other manifest files in `.claude/canon-manifest/` in full. `skill-index.json` is too
+   large for a full read: read it by targeted lookup only (search it for the Part, Area or skill
+   the task needs and read that entry), as
+   `guardrails/quality/guardrail-forced-read-discipline.md` does at its checkpoints.
    Skill reads during this init are consolidated-first: each Part has exactly one skill,
    named `<group>-<title>`, and that is the read.
 3. Read every `.claude/story-memory/ledger-*/_index.md`. Read the story-spec registry
@@ -57,8 +60,10 @@ to here.)
    Spec; a `DROPPED` row is skipped). Under `projects/novel-starward-saga/` (the `_archive` folder is
    never read, listed or counted, Part 2 Rule 5.3.2a), read in full the Area window (the previous
    written Area and the earlier Areas of a scene that continues across Areas, defined once in Part 2
-   Rule P2-Area-1) and the Areas of the last completed Chapter. The active specs are read in step 3.
-   The other written Areas are listed by file name and not read.
+   Rule P2-Area-1) and the Areas of the last completed Chapter. A Chapter built whole has no Area
+   files: read its Chapter file (`Chapter NNN - <Name>.md` in the Novel-Part folder) where it is the
+   last completed Chapter, or where it holds the previous written text. The active specs are read in
+   step 3. The other written Areas and Chapter files are listed by file name and not read.
 5. Report a brief summary of current state — do not draft, audit, or plan anything as part
    of this command. The summary adds the chain: the Ref and status of the active Section Spec,
    Novel-Part Spec and Chapter Spec, and the first missing link, which is the first link, top-down,

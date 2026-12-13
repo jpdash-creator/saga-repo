@@ -14,10 +14,11 @@ Corresponds to canon command `[IDEOLOGY AUDIT]` (C-17).
    (Ideology Taxonomy, Ideology Ledger, Ideological Governance by Context).
 2. Read the character's ledger entry in `.claude/story-memory/ledger-character-{hero,side,villain}/`.
 3. Invoke **continuity-checker**, starting from the character's Canon Events Log rows (ledger
-   Section 10) and reading each cited Area under its Area window (not every written Area), to
+   Section 10) and reading each cited Area under its Area window (not every written Area), or,
+   where a row cites a Chapter built whole (`P.S.N.CCC`), its `Chapter NNN - <Name>.md` file, to
    verify the character's ideology arc is internally consistent (no unearned reversal — see
    `.claude/guardrails/authority/guardrail-prohibited-creative-acts.md`, Causally Unsupported
    Character Behavioral Reversals) and that the Ideology Ledger section is current.
    Never read, list or count files under `_archive`; read each window file by its exact
    path.
-4. Report findings; flag any gap between the written Areas and the ledger for a Post-Write Ledger Update.
+4. Report findings; flag any gap between the written Areas and Chapters and the ledger for a Post-Write Ledger Update.

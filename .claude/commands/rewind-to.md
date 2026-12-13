@@ -27,7 +27,9 @@ Corresponds to canon command `[REWIND TO: ref]` (C-16).
    them, never delete them, to `projects/novel-starward-saga/_archive/<date-time>/`, keeping
    their path below `projects/novel-starward-saga/` (Part 2 Rule 5.3.2a in
    `narration-novel-book-structure-law` Area 5; each Area is a coupled `area-NN.docx` and
-   `area-NN.md` pair). New text written forward creates fresh file pairs at those positions.
+   `area-NN.md` pair). The same move takes the `/chapter-builder` condensed pair (`Chapter NNN -
+   <Name>.md` and `.docx` in the Novel-Part folder) of every Area-built Chapter that loses any Area,
+   because that pair still tells the archived text. New text written forward creates fresh file pairs at those positions.
    `/restore-archive <date-time>` is the way back: it moves the pairs to their paths again and
    brings the ledgers, spec blocks and scores back in line.
 3. Invoke **continuity-checker** to run `/force-ledger-audit`, reconciling every ledger back

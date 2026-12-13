@@ -398,6 +398,8 @@ Aegon inherits the Dragon-Human tri-form capability from his parents Aeries and 
 
 ---
 
+**CAT-8, Lateral and Intimate Address (§13.9a).** Toward a friend or rival he knows, the default is the given name (Rule P29-13.9a.1); the peer-child rows above give the public rank title, and the parental and fictive-kin forms stand (13.9a.6). No new word is set. (author-permitted correction, 2026-12-13)
+
 #### 4 — ⚠️ HE HAS NO WIND-NAME, AND THE CONSEQUENCE IS HARD
 
 **The rule.** `[DERIVED]` The **Wind-Naming Rite** confers a personal wind-name at **age fourteen** and binds it to the citizen's civic identity; a wind-name is never spoken as a form of address, and holding one is required for a sworn or binding matter, to enter a hearing and for anything in court (author, 2026-12-12). **He is EIGHT. He has no wind-name.** What matters for him is that he HOLDS none (author-permitted correction, 2026-12-12).

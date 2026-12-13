@@ -292,7 +292,10 @@ any time. You edit nothing in this mode either.
   narrative-significance test is named in its Area; names comply with the Area 20.3
   register/convention/distinctiveness methodology; new names carry an Area 17 ledger-lore
   obligation flag; and major-entity names were author-consulted via the Decision
-  Consultation Gate or explicitly waived. A new Named Move's name is also read at 17(b) against the Move-Naming Law of
+  Consultation Gate or explicitly waived. You have no shell: for 17(b) the orchestrating command runs
+  `manual_ledger_query.py find-name` for each new name and passes you the output (Part 42 Rule
+  42.12.6.1); read it with the register scan, and when a new name arrives with no lookup output, ask
+  the command for it before you pass 17(b). A new Named Move's name is also read at 17(b) against the Move-Naming Law of
   Part 42 Rule 42.12.2.3 (Canon Amendment 2026-10-08), the entity-type convention for moves: one or two words (three
   only as the rule allows; never four or more), tied to the weapon type and to the level and grade of the move, fitted
   to its function, and never naming a place, a setting, a tactic or an enemy. A departure FAILs. A name already in
@@ -348,7 +351,7 @@ any time. You edit nothing in this mode either.
   Signature), 16-I (Register Range), which can FAIL, and 16-H (Demonstrated-Then-Named),
   which reports only. 16-G does not fail the draft by itself: every departure from a speaker's own recorded voice comes to the author, for every tier, and the checker decides none of them; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under Part 43, or a slip, in which case the line is revised (Part 29 Rule 29.4.4.2). Check #16 spans twelve dimensions (16-A through 16-K and 16-DP); 16-DP carries the Ten Depth Pillars DP-1 to DP-10 (Part 28 Area 4.2) and the quota-filler test (Part 36 Area 14.5) as a named dimension (Part 36 Area 16.2), reported for the author's ruling and never a FAIL on craft grounds.
   For **Check #20 (Behavioral Conformance, Part 39 Area 43, blocking)**: read
-  `character-behavioral-synthesis-law` and the character's Ledger Sections 11 and 12, then
+  `character-behavioral-synthesis-law` and the character's Ledger Sections 11, 12 and 14 (the Evolution Entries; for a person with no ledger file, the named annotation beneath the registry table), then
   tally the eleven live elements 20-1 through 20-12 (20-3 is retired) — registration
   completeness (no character acts or speaks without a tier-compliant registration, except a
   Tier C or Tier D person improvised in the prose, who is identified at Gate 1 and registered
@@ -490,12 +493,14 @@ any time. You edit nothing in this mode either.
   fresh; this flow-review instance checks no cross-Part edge and makes no manifest re-read).
   Read the Area draft, the spec's block for the Area, and the Chapter's earlier Areas from the
   written files (where a scene continues across Areas, that scene's Areas in order); for the
-  Chapter's first Area also the close of the last Area of the previous Chapter, for
+  Chapter's first Area also the close of the last Area of the previous Chapter (where that
+  Chapter was built whole, its `Chapter NNN - <Name>.md` file stands for its Areas in every
+  such read), for
   carry-over and opening variety only; for the reported patterns on openings, closers and
   register also the first paragraph of narration (below the date line, which is never read as
   an opening) and the last paragraph of each earlier Area of the Chapter, with their spec tone
   tags, and the last Area of the previous Chapter; at each Area also the
-  written Areas of the Section, files already on disk, for the search of item (l) below; these
+  written Areas and whole-built Chapter files of the Section, already on disk, for the search of item (l) below; these
   reads never block. Follow the Area window procedure in
   `guardrails/audit/guardrail-audit-gate-law.md`: a break of time, place, point of view or
   character state blocks unless the Area block plans it (the date lines of the Area window
@@ -516,7 +521,8 @@ any time. You edit nothing in this mode either.
   closing-state block): it never reads the Section Spec.
 - **Section close — POV report (informational).** At every Section close (`/next-section`
   asks for it), alongside Check #21's Section-close review, make the Section-close POV report
-  of Part 38 Rule 3.7.2: for each of the eight protagonists, the written Areas whose viewpoint
+  of Part 38 Rule 3.7.2: for each of the eight protagonists, the written Areas (and, from their
+  `Chapter NNN - <Name>.md` files, the Area blocks of whole-built Chapters) whose viewpoint
   was theirs, with the other viewpoints in one line, then the threads off the page longer than
   the stretch the author set (Part 36 Rule 26.4.4), every setup still open with its planting
   Area, and each Series Villain with no on-page pressure in the Section (Part 18 Area 6.2,
@@ -575,8 +581,9 @@ any time. You edit nothing in this mode either.
   `[CONFIRM WRITE]` accepted, the settlement notes, the Area's as-built in-story time, which
   mirrors the date line and the calendar ledger that owns it (Part 38 Rule 3.6.1 item 2; on a
   difference the ledger stands) — and sets the Chapter Spec's status to `COMPLETED` when the
-  last Area row goes `WRITTEN` (Part 38 Rule 3.6.1 item 1; the completion content is written
-  later, at `/next-chapter` or `/chapter-spec complete`, not by you). Every note you write goes
+  last Area row goes `WRITTEN` (Part 38 Rule 3.6.1 item 1; for a `by-area` Chapter the completion
+  content is written later, at `/next-chapter` or `/chapter-spec complete`, not by you; for a `whole`
+  Chapter you write the Completion Record in that sync, Rule 9.7.2). Every note you write goes
   into the spec's final section, **Audit and Settlement Notes**, pointing back to the Area or
   field it concerns; you never put an inline tag in the body of the spec. Its write set is the
   `ledger-*` files plus the active chapter spec file and its registry row
@@ -684,7 +691,9 @@ any time. You edit nothing in this mode either.
     Part 30 mandate coverage, established ledger state (threads in match the prior chapter's
     close; entities on the page exist or are debuts), schema conformance, Tier Scope Bracket
     range sanity, Area-block connection (Part 38 Rule 3.3.2(f)), that every Area carries its
-    size target (1,600, 1,800 or 2,000 words) and its pacing (Fast, Medium or Slow), and
+    size target (1,600, 1,800 or 2,000 words; in a `whole` Chapter the standing 3,000 with `Budget
+    stretch: up to 0.72 of target` on every block, or the figure the author stated, Part 38 Rule
+    2.3.9, and a spec on the standing figure is not a schema failure) and its pacing (Fast, Medium or Slow), and
     whether the Area is a complete scene or continues a scene across Areas, plus **(g)
     derivation**: the header fields are consistent with the Novel-Part Spec entry, or each
     difference is noted as a departure in the Audit and Settlement Notes (Part 38 Rule 9.3.3).

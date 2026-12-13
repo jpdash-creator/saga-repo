@@ -136,7 +136,7 @@ What the spec holds and does not hold:
   Establishment tag (`proposed` or `locked-at-Gate-1`) is stored in a Section Spec;
   establishment is recorded in the Chapter Spec header and in the delivered files (Part 38 Rules 10.3.3
   and 10.3.8).
-- **Never here:** tone, voice, pacing, sensory tags or content tags (pacing is decided for each
+- **Never here:** tone, voice, Area pacing, sensory tags or content tags (Area pacing is decided for each
   Area in the Chapter Spec; Part 36 Autonomous Matters are never fixed above Area); any number
   or range of Novel-Parts or Chapters; Area names, Area sizes or anything inside a scene.
 - **Authority.** The spec is intent. It never establishes a canon fact (Rule 1.3.2) and never
@@ -148,7 +148,7 @@ What the spec holds and does not hold:
 - **Settling power downward.** A confirmed Section Spec's Settled notes (block 12) are
   not asked again when a Novel-Part Spec or a Chapter Spec is built under it; they are carried
   into the lower spec's own Audit and Settlement Notes as Inherited notes naming the Section Spec, the answer and the date, pointing to the Chapter Spec item they bear on (Part 38 Rule 9.5.1), so the
-  Area-time gate reads only the Chapter Spec. The carve-outs stand (Rule 9.5.3): pacing is never
+  Area-time gate reads only the Chapter Spec. The carve-outs stand (Rule 9.5.3): Area pacing is never
   settled above Area; tone, voice, sensory and content tags stay with the Area;
   Part 36 Autonomous Matters are never fixed above Area; a genuinely new branch or a
   reduced-clarity item is asked again at any level with the old answer shown (Rule 4.2.4); and a

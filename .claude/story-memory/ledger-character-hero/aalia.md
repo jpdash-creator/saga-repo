@@ -359,6 +359,8 @@ The Gale spoken acknowledgment and its completions (the name given back, the wor
 
 ---
 
+**CAT-8, Lateral and Intimate Address (§13.9a).** Toward her husband, and any friend or rival she knows, the default is the given name (Rule P29-13.9a.1); a formally structured public gathering restores titles (13.9a.4), and the parental and sovereign forms above stand (13.9a.6). No new word is set. (author-permitted correction, 2026-12-13)
+
 #### 3A — THE PERIMETER STILL GOVERNS
 
 **The earlier collision, and why it no longer arises.** Section 11 registers, as a Locked address standard, that she uses **first names inside her perimeter and titles beyond it** (`B39-L10-NAME-99`). Before the address ruling of 2026-10-18 the wind-name was the address term of the sworn register, a third term that her registered rule had no slot for, and the author ruled the fork quoted below. Under the ruling a wind-name is never spoken as a form of address (author, 2026-12-12), so there is no sworn name for her to use or to withhold, and the fork does not arise.

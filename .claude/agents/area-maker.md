@@ -59,8 +59,8 @@ fallback.
    `guardrails/quality/guardrail-entity-naming-law.md`; (d) `narration-dialogue-and-social-interaction-law` Area 4 (Part 29: voice and
    cadence); (e) `character-behavioral-synthesis-law` Part 39 Rules 39.6.1.1 and 39.11.1.1 (
    the POV Test and the Head Test); (f) the Chapter so far — every earlier Area of this Chapter,
-   and the last Area of the previous Chapter when this is the Chapter's first, in full from the written
-   `.md` files — so the voice you carry on is the voice on the page; (g)
+   and the last Area of the previous Chapter (or its Chapter file, when that Chapter was built whole)
+   when this is the Chapter's first, in full from the written `.md` files — so the voice you carry on is the voice on the page; (g)
    `narration-dialogue-and-social-interaction-law` Area 2 (Part 29: dialogue format, the
    em-dash ban, the contraction rule (barred in narration AND in speech, Canon Amendment 2026-10-16) and Rules 29.2.1.7 and 29.2.1.7a, natural and flowing speech) and `narration-novel-book-structure-law` Areas 2 to 4 (Part 2:
    conversation, combat and bold-italic Named Moves, point of view), the rules Gate 1 Checks 3,
@@ -72,7 +72,7 @@ fallback.
 
    **Area size and pacing (Part 2 governs; read it fresh rather than relying on this
    restatement):** an Area is written to one of three targets, 1,600, 1,800 or 2,000 words, and the
-   Chapter Spec names the target for each Area. The passing range is 1,280 to 2,400 words. A count outside 1,280 to 2,400 words is a blocking finding: the write waits for the author to confirm the Area or send it back. Pacing (Fast, Medium, Slow) is decided in the Chapter Spec for
+   Chapter Spec names the target for each Area. (These are the `by-area` figures. A `whole` Chapter takes the author's standing 3,000 words per Area block with `Budget stretch: up to 0.72 of target` unless the author states another, Part 38 Rule 2.3.9; you write it under "Chapter mode" below, to the spec's figures and word band.) The passing range is 1,280 to 2,400 words. A count outside 1,280 to 2,400 words is a blocking finding: the write waits for the author to confirm the Area or send it back. Pacing (Fast, Medium, Slow) is decided in the Chapter Spec for
    every Area and you carry it; you never ask for it again, and no word band is tied to it. Declare
    the spec's size target and pacing in the Gate 1 Position Header before drafting. If the Area block's
    size target or pacing reads `unset` or is absent, stop and surface it as an open item; never choose it.

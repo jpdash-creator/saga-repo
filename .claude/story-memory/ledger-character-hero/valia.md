@@ -381,6 +381,8 @@ With him alone the gentle scalpel is **unwrapped**: no hospitable subordination,
 
 ---
 
+**CAT-8, Lateral and Intimate Address (§13.9a).** Toward her husband, and any friend or rival she knows, the default is the given name (Rule P29-13.9a.1); the CAT-4 public titles above restore in a formally structured gathering (13.9a.4). No new word is set. (author-permitted correction, 2026-12-13)
+
 #### 7.C — CAT-6 DOWNWARD: Princess Varya, her daughter
 
 | Register | What she says | Governing rule |

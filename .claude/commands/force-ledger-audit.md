@@ -72,8 +72,13 @@ Steps 1 to 5 are standalone mode; Gate 2 mode follows them.
    `ledger-character-monster/` folder is one of the `ledger-*` folders read and verified here:
    a Kind and its Individuals, Threat Role and Survival Status current, a Kind's habitat mirrored in the
    location's `Monster Kinds Present` line.
-3. Regenerate each folder's `_index.md` registry from its entity files. **The calendar ledger** (Part 41 Area 9, The calendar ledger) has no entity files: rebuild
-   `ledger-worlds-calendar/_index.md` from the first line of each written `.md` (never `_archive`): the Area
+3. Regenerate each folder's `_index.md` registry from its entity files. **Index-only rows are
+   kept:** a row or entry with no entity file of its own has nothing to be regenerated from, so it
+   stays unless step 2 found it wrong, and any change to it is shown in the preview. This covers every
+   row of an index-only folder (for example `ledger-named-items/` and `ledger-named-moves/`), the
+   Tier C entries of the character `_index.md` files, and the documentation in
+   `ledger-manuals/_index.md`. **The calendar ledger** (Part 41 Area 9, The calendar ledger) has no entity files: rebuild
+   `ledger-worlds-calendar/_index.md` from the first line of each written Area `.md` and the date lines of each whole-built Chapter `.md` (never `_archive`): the Area
    rows, the rollups (the Chapter, Novel-Part, Section and Phase rows) and the
    Current Position block, each date with its Phase Day. Check every line by the dating check of Part 41 Area 6,
    weekday included, and show these in the preview as findings, never as edits to an Area file: an Area with no
