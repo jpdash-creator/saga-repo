@@ -344,13 +344,13 @@ for p, ln, uid, s in units:
 rare = {u: {t for t in w if 2 <= df[t] <= 40} for u, (w, _) in toks.items()}
 post = collections.defaultdict(list)
 for u, r in rare.items():
-    for t in r:
+    for t in sorted(r):
         post[t].append(u)
 made = collections.Counter()
 for u, r in rare.items():
     if len(r) < 3:
         continue
-    share = collections.Counter(v for t in r for v in post[t] if v > u)
+    share = collections.Counter(v for t in sorted(r) for v in post[t] if v > u)
     for v, c in share.most_common(12):
         if c < 3 or made[u] >= 5:
             break
@@ -525,9 +525,9 @@ os.makedirs(OUT, exist_ok=True)
 with open(f'{OUT}/graph.json', 'w', encoding='utf-8') as fh:
     json.dump({'directed': False, 'multigraph': False, 'graph': {}, 'nodes': list(nodes.values()),
                'links': links, 'hyperedges': hyper}, fh, ensure_ascii=False, separators=(',', ':'))
-json.dump(report, open(f'{OUT}/report.json', 'w', encoding='utf-8'), indent=1)
+json.dump(report, open(f'{OUT}/report.json', 'w', encoding='utf-8', newline='\n'), indent=1)
 for name, rows_ in zip(('unresolved', 'history', 'expected'), sorted_refs):
-    with open(f'{OUT}/{name}.tsv', 'w', encoding='utf-8') as fh:
+    with open(f'{OUT}/{name}.tsv', 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('file\tline\treference\n')
         for (p, ln, r) in rows_:
             fh.write(f'{p}\t{ln}\t{r}\n')
