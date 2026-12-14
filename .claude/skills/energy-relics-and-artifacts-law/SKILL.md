@@ -92,7 +92,7 @@ All objects governed by this Part are classified into one of five Tiers based on
 
 *What Tier 1 objects can do:* Enhance physical attributes within Mortal Tier 2 parameters, produce technique-equivalent energy effects at Mortal Tier 2 output, provide basic protective energy fields, store small volumes of CPM, generate cultivation environments at Class 2–3 ambient energy density, and perform all standard quality-of-life functions (qi-fire, preservation, identification, minor sensing).
 
-*Examples:* A steel sword with qi-conducting inscriptions that increases the wielder's technique output by 15%. A storage ring that holds physical objects in a small spatial pocket. A cultivation chamber formation array that produces Class 3 ambient energy density. A diagnostic formation that identifies a person's Meridian Root class.
+*Examples:* A steel sword with qi-conducting inscriptions that increases the wielder's technique output by 15%. A storage ring that holds physical objects in a small spatial pocket. A room-sized formation array that produces Class 3 ambient energy density (cultivation chambers are Tier 2; Canon Amendment 2026-12-14). A diagnostic formation that identifies a person's Meridian Root class.
 
 ---
 
@@ -436,7 +436,7 @@ Objects that support, stabilize, or enhance the fusion cultivation processes gov
 
 ### 6.1 — Relic Use in the Part 5 Framework
 
-All combat use of relics occurs within Part 5's engagement and escalation framework (Part 5, Dependency Section). This means:
+All combat use of relics occurs within Part 5's engagement and escalation framework (Canon Amendment 2026-12-14). This means:
 
 **Rule 6.1.1 — Relic Use Does Not Bypass Force Legitimacy.**
 Deploying an offensive relic against a target who has not engaged in legitimate combat (Part 5, Area 4) is classified by Part 5's Force Category law — it is assault, assassination, or accident depending on intent and context, regardless of the relic being used. The relic is the instrument; Part 5 governs the legitimacy of using it.
@@ -501,10 +501,12 @@ Formation arrays that artificially elevate the ambient energy density within a b
 | Array Scale | Zone Size (Qualitative) | Part 14 Tier Equivalent | Achievable Ambient Class | CPM Fuel Requirement |
 |-------------|-----------|---|-------------------------|---------------------|
 | Personal | Room-sized (up to ~50 m radius) | Tier 1 | Class 2–3 | Power Crystal/Gem input |
-| Chamber | Building-sized (~50–200 m) | Tier 1 (upper) | Class 3 | Gem/Shard steady supply |
+| Building | Building-sized (~50–200 m) | Tier 1 (upper) | Class 3 | Gem/Shard steady supply |
 | Compound | Sect grounds (~200 m–5 km radius) | Tier 1–2 boundary | Class 4–5 sustained (Tier 2 array) | Shard/Core steady supply |
 | Regional | City-scale (~5–300 km radius) | Tier 2–3 | Class 6 | Core substance |
 | Grand | Territory-scale (~300 km–planetary) | Tier 3–4 | Class 6–7 | Core substance, with Divine Liquid at Tier 4 only (Canon Amendment 2026-12-12) |
+
+A cultivation chamber is not a Tier 1 row of this table: it is a Tier 2 array giving a Class 4–5 environment in a room-sized space (Part 3, Area 14.6) (Canon Amendment 2026-12-14).
 
 **7.2.2 — Defensive Arrays:**
 Formation arrays that produce protective fields — energy barriers, spatial distortion fields, suppression zones that impair intruders' cultivation output, or detection networks that alert controllers to intrusion. The primary defensive infrastructure of major sects and cultivation cities.
@@ -538,7 +540,7 @@ Formation arrays that stand between a cultivator and an energy substance and low
 The CPM fuel placed in the array's input nodes is consumed over time to sustain the output effect. The array's power output is proportional to the grade of CPM supplied. When the CPM supply runs out, the array collapses. Collapse is not always gradual — many arrays fail catastrophically when fuel drops below a minimum threshold, releasing stored energy in a burst. This collapse mode is what makes destroying formation fuel stores a viable military tactic.
 
 **Ambient-Harvesting Arrays:**
-Some formations are designed to harvest ambient energy from the environment rather than consuming stored CPM. These arrays cannot exceed the ambient energy class of their location — an ambient-harvesting array in a Class 2 environment can only produce Class 2 effects. However, ambient-harvesting arrays can run indefinitely given sufficient environmental energy. Over long operation in high-class environments, they may slightly deplete the local ambient energy (Part 3, Area 14.6 caveat).
+Some formations are designed to harvest ambient energy from the environment rather than consuming stored CPM. These arrays cannot exceed the ambient energy class of their location, except that a formation tapping local ambient energy raises the local energy class (Part 3, Area 14.6), up to what its Tier supports (Area 7.4) (Canon Amendment 2026-12-14). However, ambient-harvesting arrays can run indefinitely given sufficient environmental energy. Over long operation in high-class environments, they may slightly deplete the local ambient energy (Part 3, Area 14.6 caveat).
 
 **Cultivator-Input Arrays:**
 Arrays powered by direct qi input from one or more cultivators — channeling their personal reserve into the array's input layer. This method produces the highest output ceiling (limited only by the cultivators' own realm) but cannot be sustained indefinitely. Cultivator-input arrays are typically reserved for peak-combat activation or emergency defensive use.
@@ -575,10 +577,10 @@ Part 5 governs when formation arrays may be legitimately targeted in combat (Par
 | Large Tier 1 | Possible burst if fuel-loaded | Local CPM equivalent of Gem-grade release |
 | Any Tier 2 | Moderate burst | Shard-grade equivalent energy release over tens of meters |
 | Any Tier 3 | Major burst | Core substance equivalent energy release; geological-scale damage in the immediate area |
-| Any Tier 4 | Catastrophic | Divine Liquid equivalent energy release; effectively a battlefield-altering event; Part 5 classifies this as an E6–E7 scale event regardless of how the combat began |
+| Any Tier 4 | Catastrophic | Divine Liquid equivalent energy release; effectively a battlefield-altering event; may meet Part 5 Area 5 triggers for E6 or E7 (Canon Amendment 2026-12-14) |
 
 **Deliberate Formation Destruction:**
-Forcing a large Tier 3 or Tier 4 formation array into deliberate catastrophic collapse is one of the most powerful weapons available in cultivation warfare — and one of the most legally consequential (Part 27). A cultivator who deliberately collapses a major sect formation array has committed an act classifiable under Part 5's Annihilation Conflict tier regardless of the original escalation level.
+Forcing a large Tier 3 or Tier 4 formation array into deliberate catastrophic collapse is one of the most powerful weapons available in cultivation warfare — and one of the most legally consequential (Part 27). A cultivator who deliberately collapses a major sect formation array has committed an act that may meet Part 5 Area 5 triggers for Annihilation Conflict (E7) (Canon Amendment 2026-12-14).
 
 ---
 

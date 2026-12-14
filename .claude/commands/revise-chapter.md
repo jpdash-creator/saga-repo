@@ -57,8 +57,16 @@ discard and write the Chapter afresh, use `/redraft-chapter`. A Chapter built by
 The short check below, with the Chapter reference and the change request, is this command's **Plan Mode**,
 concluded before Step 1: it asks only about open branches the requested change creates (a new name, a change
 of scope), never pacing, size or stretch (the revised Chapter keeps the pacing, size targets and any named
-stretch recorded in the Chapter Spec). Steps 1 to 6 then run in **Auto Mode**; Step 3's token is the
-mandatory Gate 1 confirmation and is never waived.
+stretch recorded in the Chapter Spec). It ends with the **build-plan confirmation** below, before anything is
+staged or edited. Steps 1 to 6 then run in **Auto Mode**; Step 3's token is the
+mandatory Gate 1 confirmation. Neither stop is ever waived.
+
+**The build plan.** After the open branches are resolved, show the author a short build plan and ask,
+through `AskUserQuestion` with a Cancel option, whether to proceed: the Chapter's Reference Code and name, the
+change requested, the Area blocks touched, the scene changes (Scene ID, what changes, any seam disturbed) and
+the expected word change for each touched block and for the Chapter total, against their bands. The answer
+`Proceed` ends Plan Mode; a correction that changes the spec goes to `/chapter-spec` (revise); Cancel ends the
+command with nothing changed.
 
 Parallel orchestration (absolute binding): the Gate 1 grounding of the two **continuity-checker** instances
 runs in the background while the chapter-editor edits; Gate 1's two instances run in parallel on the edited
@@ -91,10 +99,10 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
    `python -X utf8 -B .claude/tools/manual_ledger_query.py find-name "<name>"` for each name the revision
    adds or changes and passes the output to the 24-check instance for Check #17(b); after a Gate 2 write
    to the Manual Ledger it runs the same tool with `validate` (Rule 42.10.9.3).
-2. **Gate 1 on the whole revised Chapter** (not a diff-only check). **continuity-checker** runs as two
+2. **Gate 1 on the whole revised Chapter** (not a diff-only check). Pass the 24-check instance the canon files changed since the Chapter Spec's `Confirmed` date (`guardrail-forced-read-discipline.md`, "Gate 1 source reads", expansion trigger 3). **continuity-checker** runs as two
    read-only instances in parallel: the full **24 checks** adapted to the whole Chapter as `/create-chapter`
    Step 5 sets out (word-band check in place of Check #10; Check #18 per Area block and against the Scene
-   Map; calendar by date segment; Checks #20, #21, #22 and, for each fight Area block, #23 and #24; Check #8 element 8-V reads the Level-Once rule of 2026-10-31 against the Chapter Spec level table: the chapter-editor adds no restated unchanged level; Check #22 element 22-D Directness, Canon Amendment 2026-11-01, quotes an extra clause that restates what is clear, formal, stiff or unusual wording or word order, stacked gestures, an explained gesture, a wandering simile, restating and stiff dialogue, and 3 or more in an Area block FAIL the check: the revision adds none and writes clean, clear, plain English), and the **flow review** (Check #16 dimension 16-J)
+   Map; calendar by date segment; Checks #20, #21, #22 and, for each fight Area block, #23 and #24; Check #8 element 8-V reads the Level-Once rule of 2026-10-31 against the Chapter Spec level table: the chapter-editor adds no restated unchanged level; Check #4 reads speech under Part 29 Rule 29.2.4 (contractions lawful in speech; three or more instances of one dialogue fault in an Area block FAIL); Check #22 element 22-D Directness, narration only, Canon Amendments 2026-11-01 and 2026-12-15, quotes an extra clause that restates what is clear, formal, stiff or unusual wording or word order, stacked gestures, an explained gesture, a wandering simile and restating, and 3 or more in an Area block FAIL the check: the revision adds none and writes clean, clear, plain English), and the **flow review** (Check #16 dimension 16-J)
    over the whole Chapter read with its two neighbours in order, so both edges are the **neighbour check**
    under the Area-to-Area carry-over rule. A break of time, place, point of view or character state at an
    edge or a seam FAILs. The instance also lists every fact the old text established that a later Chapter or

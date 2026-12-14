@@ -148,7 +148,7 @@ Technology-Based Transmission uses electronic, photonic, quantum, or FTL communi
 | Type 2 Level | Maximum Transmission Speed | Effective Range | Encryption Capability |
 |-------------|--------------------------|-----------------|----------------------|
 | Level 1–2 | Light-speed (signals/fire) | Line-of-sight to ~50 km | None |
-| Level 3 | Electronic signal (radio/laser) | Planetary | Basic encoding |
+| Level 3 | Electronic signal (radio/laser) | National to continental (Canon Amendment 2026-12-15) | Basic encoding |
 | Level 4–5 | Planetary to inner-system | ~1 AU | Strong encryption (unbreakable at same tier) |
 | Level 6–7 | Inner-system to system-wide | Full star system | Quantum encryption |
 | Level 8 | FTL communication (first threshold) | ~1–5 light-years | Advanced quantum; requires Part 10 FTL framework |
@@ -450,7 +450,7 @@ The canonical communication tiers and their information governance implications:
 Information moves at human walking/riding speed. A message crossing a 500 km territory takes 3–10 days. Decision-making loops are slow; military coordination is limited to visual range. This is the courier and herald paradigm. No encryption exists — all messages are subject to interception by anyone who captures the courier.
 
 **Communication Tier 2 (Early Industrial, CCT-3):**
-Electronic communication (telegraph, radio) allows near-instantaneous planetary communication. This changes governance fundamentally: central authorities can know of and respond to events on the far side of a planet within hours. The first encryption systems emerge; signals intelligence becomes a distinct military function.
+Electronic communication (telegraph, radio) allows near-instantaneous national to continental communication where lines or radio reach; elsewhere a message takes the carrier's travel time (Part 14 Area 5.2). This changes governance fundamentally: central authorities can know of and respond to events on the far side of a nation or continent within hours (Canon Amendment 2026-12-15). The first encryption systems emerge; signals intelligence becomes a distinct military function.
 
 **Communication Tier 3 (Advanced Technology, CCT-4 to CCT-7):**
 Planetary and inner-system communication networks. Encryption follows the Area 3.5 ladder. Information saturation begins — so much data is transmitted that analysis becomes a bottleneck. AI-assisted analysis emerges. A formation-technology relay (Area 13.2) works from CCT-6 and gives functionally faster-than-light relay inside its formation coverage (Part 10 Area 5.4); technology-only FTL communication starts at Tier 4. A CCT-7 civilization stays at Tier 3 until its technology reaches the FTL communication threshold (Part 10 Area 5.4; Part 14 Area 5.2) and from then on communicates at Tier 4 (Canon Amendment 2026-12-12).

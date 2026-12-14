@@ -24,8 +24,8 @@ instead) before running.
 
 1. Confirm every Phase to be included has an up-to-date compiled document from `/compile-phase`:
    test each existing `phase-N-complete.docx` by Part 2 Rule 5.3.5 (a per-Area file or Chapter
-   file of the Phase newer than it, or files of the Phase moved to the archive since, makes
-   it stale). Compile any Phase that has none, recompile any stale one first, and report which were regenerated. Compiling a Phase stops when a Chapter
+   file of the Phase newer than it, by file modification time only, makes
+   it stale) (Canon Amendment 2026-12-15). Compile any Phase that has none, recompile any stale one first, and report which were regenerated. Compiling a Phase stops when a Chapter
    file is missing or stale; the remedy is the one `/compile-phase` names for each Chapter (`/chapter-builder`
    for a Chapter built by Area; for one built whole, `/create-chapter` while the Chapter is unbuilt, or `/restore-archive` when its file pair was archived), never a silent build here.
 2. Assemble the full novel with the join function of `.claude/tools/area_docx_creator.py`

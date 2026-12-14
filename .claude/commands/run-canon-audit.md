@@ -42,7 +42,8 @@ structural change is still reported for explicit decision, never auto-applied
    (`python -X utf8 -B .claude/tools/manual_ledger_query.py validate`). Each lane is handed its file list, and
    the ALCA lane also gets the check output. It first runs
    `python -X utf8 canon-graph/scripts/refresh.py` and hands the CCIA lane `canon-graph/unresolved.tsv`: each
-   line is a broken reference to report.
+   line is a broken reference to report. Every lane instance is also handed
+   `.claude/guardrails/audit/accepted-findings-register.md`: a finding that matches an entry is not raised.
 1. Launch the **continuity-checker instances of every lane in parallel** (single message, one Agent
    call per instance); the lanes are independent and read-only. Each lane's file list (Step 0) is split
    across as many instances as its files need, by disjoint file groups (no file belongs to two

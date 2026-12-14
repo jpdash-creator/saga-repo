@@ -20,7 +20,7 @@
 **Founder:** Not yet established — to be defined in prose
 **Founding Oath / Charter:** Not yet established — to be defined in prose
 **Current Rulers:** Not yet established — to be defined in prose
-**Territorial Extent:** The Ember Reach's dominant polity; western volcanic coast of the Nine Suns Continent and its inland ridges. Lies west of the low volcanic ridge with the Boundary Towers, within the Ember Reach region (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `ledger-worlds-location/ember-reach.md` §5.1). Nothing more is established.
+**Territorial Extent:** The Ember Reach's dominant polity; far eastern volcanic coast of the Nine Suns Continent and its inland ridges. Lies east of the low volcanic ridge with the Boundary Towers, within the Ember Reach region (`[ASKED]` Author ruling 2026-12-15; `ledger-worlds-location/ember-reach.md` §5.1). Nothing more is established.
 **Capital / Seat of Power:** Not yet established — likely a volcanic industrial settlement on the Ember Reach; to be defined in prose
 
 ---
@@ -47,7 +47,7 @@
 **Cultivation Force Tier:** Not yet established — fire-affinity cultivation is core to the kingdom's identity
 **Technology Force Tier:** Not yet established — industrial thermal technology is deeply merged with cultivation; tier to be confirmed in prose
 **Active Conflicts:** None established at story start
-**Political Posture:** Not yet established — Ember Reach western frontier; relation to Azure Sky Ember Reach boundary not yet established in prose
+**Political Posture:** Not yet established — Ember Reach frontier, far east (Author ruling 2026-12-15); relation to Azure Sky Ember Reach boundary not yet established in prose
 **Who Holds Real Power (versus titled power):** OPEN-AREA
 **Standing Tensions (two lines):** OPEN-AREA
 
@@ -111,6 +111,6 @@
 **Depth Standard:** Part 28 Area 17.3 — Breadth-and-Depth (baseline — brief prose introduction; depth to be built as prose develops)
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
-**Geographic baseline.** Cindervast lies west of the Azure Sky Kingdom, on the volcanic coast, on the far side of the low ridge where the Boundary Towers stand.
+**Geographic baseline.** Cindervast lies far to the east of the Azure Sky Kingdom (Author ruling 2026-12-15), on the volcanic coast, on the far side of the low ridge where the Boundary Towers stand.
 
 [Lore subsections to be populated as prose evidence accumulates]

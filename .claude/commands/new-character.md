@@ -19,7 +19,7 @@ launch do the same. If anything in the repository was written, by you or an agen
 Builds the **baseline record** of a character who has no ledger yet: who they are, where they
 start, what they believe, what they carry and what they can do. The author is interviewed through
 `AskUserQuestion`. The command writes Character Ledger **Sections 1 to 10**, opens the Current
-Condition (Part 37 Section 13), its `Debts and limits` line included, as `none recorded at story start` (for a non-sentient monster the psychological, soul and `Debts and limits` lines read not applicable, non-sentient, in the words of the Part 37 monster template), and then points to
+Condition (Part 37 Section 13), its `Debts and limits` line included, as `none recorded at story start` (for a non-sentient monster the psychological, soul and `Debts and limits` lines read not applicable, non-sentient, in the words of the Part 37 monster template), opens Section 14 (Evolution Entries) as `none recorded`, with its line `**Reset note:** none`, and then points to
 `/character-behavior` for Sections 11 and 12.
 
 Governing authority, by role:
@@ -89,7 +89,7 @@ before any file is written. **Auto Mode** is the write and the verification.
 3. **Digest**: present the whole record in plain language, section by section, for override.
    Nothing is written until the digest is accepted.
 4. **Write**: Sections 1 to 10 in the Part 37 template, the Current Condition (its `Debts and limits` line included) as
-   `none recorded at story start` (a non-sentient monster's psychological, soul and `Debts and limits` lines read not applicable, non-sentient), and the folder's `_index.md` row. Sections 11 and 12 are not
+   `none recorded at story start` (a non-sentient monster's psychological, soul and `Debts and limits` lines read not applicable, non-sentient), Section 14 (Evolution Entries) as `none recorded`, with its line `**Reset note:** none` (Part 37 template), and the folder's `_index.md` row. Sections 11 and 12 are not
    written here.
 5. **Verify**: every section is present; every Baseline (B) field is an author answer, a canon
    value with its source cited, or marked `OPEN-AREA`; the `_index.md` row matches the file.

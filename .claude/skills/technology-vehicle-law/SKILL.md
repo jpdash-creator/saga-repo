@@ -148,7 +148,7 @@ The introduction of steam power at Tier 3 creates the first technology-driven (n
 
 **Category: Road-Bound Engine Vehicles (REV)**
 
-*REV-1 Personal Groundrunner:* Early internal combustion engine personal vehicle (equivalent to early automobile). SC-I. Speed: 40–80 km/h (Tier 3 early) to 120–200 km/h (Tier 3 advanced). Range: 300–800 km per fuel fill. The first personal mechanized transport — a status object in Tier 3 societies before becoming a commodity.
+*REV-1 Personal Groundrunner:* Early internal combustion engine personal vehicle (equivalent to early automobile). SC-I. Speed: 60–120 km/h (Part 15 Area 9.3) (Canon Amendment 2026-12-15). Range: 300–800 km per fuel fill. The first personal mechanized transport — a status object in Tier 3 societies before becoming a commodity.
 
 *REV-2 Cargo Hauler Truck:* Heavy combustion/diesel engine freight vehicle for road-based cargo transit. SC-II to SC-III. Cargo capacity: 5–50 tons. Speed: 60–120 km/h. Replaces the Merchant Hauler as the primary overland freight vehicle where rail is absent.
 
@@ -156,9 +156,9 @@ The introduction of steam power at Tier 3 creates the first technology-driven (n
 
 **Category: Sky-Bound Craft (SBC) — Early Atmosphere**
 
-*SBC-1 Light Airskimmer:* Early propeller or early jet aircraft, single to twin engine, limited range. SC-I to SC-II. Speed: 150–500 km/h. Range: 1,000–5,000 km. The first viable atmospheric transit beyond the ground. Used initially for reconnaissance and courier roles before civilian adoption.
+*SBC-1 Light Airskimmer:* Early propeller aircraft, single to twin engine, limited range. SC-I to SC-II. Speed: 150–400 km/h (Part 15 Area 9.3; jets are Tier 4, HWC-1, Area 2.5) (Canon Amendment 2026-12-15). Range: 1,000–5,000 km. The first viable atmospheric transit beyond the ground. Used initially for reconnaissance and courier roles before civilian adoption.
 
-*SBC-2 Transport Skycarrier:* Multi-engine atmospheric aircraft designed for passenger or cargo transit. SC-III. Speed: 400–900 km/h. Capacity: 20–200 passengers or 5–30 tons cargo. The first instrument of practical intercontinental transit without maritime infrastructure.
+*SBC-2 Transport Skycarrier:* Multi-engine propeller aircraft designed for passenger or cargo transit. SC-III. Speed: 150–400 km/h (Part 15 Area 9.3; jet airliners are Tier 4, HWC-2, Area 2.5) (Canon Amendment 2026-12-15). Capacity: 20–200 passengers or 5–30 tons cargo. The first practical long-range air transit without maritime infrastructure.
 
 *SBC-3 War-Wing:* Military-configured fixed-wing aircraft with weapons systems, from early fighters to early bombers. SC-I to SC-III depending on configuration. Part 5 combat: air warfare enters the E3–E4 range at Tier 3; formation-level War-Wing operations enter E5 at Tier 3 apex. Classified MIL.
 
@@ -590,11 +590,11 @@ Vehicle construction requires simultaneous satisfaction of prerequisites across 
 | Tier 4 vehicles | Type 9: Level 4 | Industrial: Level 4; Engineering: Level 3; Information (Type 2): Level 3 | Type 7: Level 3 | Type 14: Level 3 | Type 4: Level 2 |
 | Tier 5 vehicles | Type 9: Level 5 | Engineering: Level 4; Energy: Level 4; Medical (Type 5): Level 3 | Type 7: Level 4 | Type 14: Level 4 | Type 4: Level 3 |
 | Tier 6–7 vehicles | Type 9: Level 6–7 | Engineering: Level 5+; Space (Type 10): Level 5+ | Type 7: Level 5–6 | Type 14: Level 5 | Type 4: Level 4 |
-| Tier 8 vehicles | Type 9: Level 8 | All domains: Level 6+ average; Space: Level 7+ | Type 7: Level 7 | Type 14: Level 7 | Type 4: Level 6 |
-| Tier 9–10 vehicles | Type 9: Level 9–10 | All domains: Level 7–8+ | Type 7: Level 8+ | Type 14: Level 8+ | Type 4: Level 7+ |
-| Tier 11–14 vehicles | Type 9: Level 11–14 | All domains: Level 10–12+ | Type 7: Level 10+ | Type 14: Level 11+ | Type 4: Level 10+ |
+| Tier 8 vehicles | Type 9: Level 8 | Majority domains: Level 6+; Space: Level 7+ | Type 7: Level 7 | Type 14: Level 7 | Type 4: Level 6 |
+| Tier 9–10 vehicles | Type 9: Level 9–10 | Majority domains: Level 7–8+ | Type 7: Level 8+ | Type 14: Level 8+ | Type 4: Level 7+ |
+| Tier 11–14 vehicles | Type 9: Level 11–14 | Majority domains: Level 10–12+ | Type 7: Level 10+ | Type 14: Level 11+ | Type 4: Level 10+ |
 
-**Rule 9.1.1 — No Domain Short-Cutting:** A civilization with Type 9 Level 10 but Type 14 (Materials) Level 6 cannot construct Tier 10 FTL vessels. The materials science prerequisites for hull construction at that tier are not satisfied. All listed prerequisites must be simultaneously met.
+**Rule 9.1.1 — No Domain Short-Cutting:** A civilization with Type 9 Level 10 but Type 14 (Materials) Level 6 cannot construct Tier 10 FTL vessels. The materials science prerequisites for hull construction at that tier are not satisfied. All listed prerequisites must be simultaneously met. In the Tier 8 to 14 rows, "majority domains" means at least seven of the fourteen (Part 8, the 7-of-14 Rule), and Type 12 (CI Tech) is required only for CHV and CPM-fueled vessels (Part 8, P8-6.1 and Rule 10.1.2). (Canon Amendment 2026-12-15)
 
 **Rule 9.1.2 — Scale Class Construction Multiplier:** Higher Scale Class vehicles require proportionally higher domain levels. A SC-VII (Civilization Scale) vessel requires domain levels 2–3 tiers above the basic tier prerequisite shown in the table.
 

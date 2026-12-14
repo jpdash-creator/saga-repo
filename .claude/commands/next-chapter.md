@@ -127,8 +127,9 @@ never share one `AskUserQuestion` call.
    entry is made by `/part-spec revise`, not by this write step. A Chapter added at step 0(a) was
    written, and noted as variance on the Section Spec (Rule 11.4.3), at its own confirm. The
    outgoing spec's completion pieces are therefore never written without a confirmed successor.
-   **On `[SKIP SPEC]`** the new spec is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` where it is a
-   `revise` of an existing spec, as `/chapter-spec` saves it, Part 38 Rule 3.5.2), nothing is written to
+   **On `[SKIP SPEC]`** the new spec's draft stays only in
+   `.claude/temp/spec-review/` for pre-read, with no spec file or registry row written or changed
+   (Author ruling 2026-12-15), nothing is written to
    the Section Spec, the Novel-Part Spec or the outgoing Chapter Spec (its completion pieces are not
    written; an entry written at step 0(a) stays), the chain stops there, and `/next-chapter` is run again.
 4. **Proceed to the writer the Chapter Spec's Build mode names.** By default (Build mode `whole`, the
@@ -150,8 +151,8 @@ never share one `AskUserQuestion` call.
 Do not advance a Chapter with an Area that is not terminal, or with open/unresolved Area
 content — surface it instead. Never advance with the prior Chapter's spec not `COMPLETED`
 (or not completable: an Area row that is neither `WRITTEN` nor `DROPPED` with a variance note)
-or the new Chapter's spec unconfirmed (Part 38): `[SKIP SPEC]` at the build gate saves the
-drafted spec as `DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped `revise`, Part 38 Rule 3.5.2) and
+or the new Chapter's spec unconfirmed (Part 38): `[SKIP SPEC]` at the build gate leaves the
+draft only in `.claude/temp/spec-review/` (Author ruling 2026-12-15) and
 stops the advance there; the new Chapter stays blocked for `/create-chapter` and `/next-area` until
 `[CONFIRM SPEC]`. The outgoing spec's completion pieces are written only on
 that confirmation, so after a skip it is left as it was and `/next-chapter` is run again. A

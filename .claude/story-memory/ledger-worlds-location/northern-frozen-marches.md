@@ -29,7 +29,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Northernmost extent of Nine Suns Continent habitable zone; bounded by Windward Range (south), Northern Ice (north — frozen sea), Eastern Windward (east), Ember Reach (west extent uncertain)
+**Distance from Key Reference Points (Part 14 CMS):** Northernmost extent of Nine Suns Continent habitable zone; bounded by Northern Ice (north — frozen sea); its southern, eastern and western bounds are OPEN-AUTHOR (Author ruling 2026-12-15 moved the Windward Range to the south-west through north-west and the Ember Reach to the far east)
 **Travel Time from Key Points (Part 15):** Not yet established — extreme environment limits access; to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Class 2–4 (variable; sect-held valleys may reach Class 4–5; extreme cold suppresses ambient energy in non-sect zones; specific class not yet established)
 **Dominant Affinity Presence (Part 4):** Moon-affinity (sect-held valleys — Phase 1 forbidden reference; ledger note only); Ice/Cold affinity (environmental — to be established in prose)

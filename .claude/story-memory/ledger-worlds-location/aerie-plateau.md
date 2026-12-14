@@ -12,7 +12,7 @@
 
 **Full Name:** The Aerie Plateau
 **Common Name / Aliases:** Aerie Plateau; The Plateau
-**Location Tier (Part 13 Area 2.1):** Sub-World — highland plateau; the high central tableland of Gale Kingdom, east of the Windward Range foothills; within the Central Highlands region
+**Location Tier (Part 13 Area 2.1):** Sub-World — highland plateau; the high central tableland of Gale Kingdom, in the central mountain country of the Windward Range (Author ruling 2026-12-15); within the Central Highlands region
 **Cosmological Area (Part 13):** Sub-region of Central Highlands; sub-region of Gale Kingdom territory (cross-ref: central-highlands.md, nine-suns-continent.md)
 **Part 13 Character:** Wind-affinity highland; cultivation-dominant; the Aerie Plateau is the upland foundation of Gale Kingdom's wind-cultivation identity; Aerion the First-Winged ascended from here
 **Sacred Ground Status:** Potentially — the Gale Oath-Binding was sworn here (at Aerion's Landing Stone within the plateau precinct); formal sacred ground designation to be established in prose
@@ -22,14 +22,14 @@
 **Immediate Parent (file name):** central-highlands.md (the plateau lies in the Central Highlands region, §5.1; Gale Kingdom holds it, Section 3)
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** The high central tableland of the Gale Kingdom's territory (the kingdom's central heartland, `ledger-worlds-location/gale-kingdom.md` §5.1). The kingdom descends from this plateau eastward to the Long Coast. Aerion the First-Winged gathered the Aerie Plateau clans here at the Gale founding. The Aerie Palace is situated here. The plateau is cultivation-terraced (modest yield). Home to the Aerie Plateau Governor (a direct appointee of the King). Wind-academy monasteries and the Oath-Voices oral tradition are grounded here.
+**Physical Description:** The high central tableland of the Gale Kingdom's territory (the kingdom's central heartland, `ledger-worlds-location/gale-kingdom.md` §5.1). The kingdom descends from this plateau southward to the Long Coast (Author ruling 2026-12-15). Aerion the First-Winged gathered the Aerie Plateau clans here at the Gale founding. The Aerie Palace is situated here. The plateau is cultivation-terraced (modest yield). Home to the Aerie Plateau Governor (a direct appointee of the King). Wind-academy monasteries and the Oath-Voices oral tradition are grounded here.
 **Cultural Association (Part 25):** Wind-affinity cultivation; the sacred origin of Gale Kingdom; the Returning Wing belief (Aerion's wind-spirit still circles the Windward Range) is broadly held on the Aerie Plateau; Dragon-Human lineage culture
 
 ---
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Central heartland of Gale Kingdom, east of the Windward Range foothills; elevated above the lowlands; to the north, the Windward Range begins; to the east, descent toward the Long Coast
+**Distance from Key Reference Points (Part 14 CMS):** Central heartland of Gale Kingdom, west of Azure Sky, in the Windward Range country; elevated above the lowlands; descent southward toward the Long Coast (Author ruling 2026-12-15). Its position against the Range is OPEN-AUTHOR
 **Travel Time from Key Points (Part 15):** Not yet established — highland plateau; seasonal accessibility of the Windward Trail noted (nine-suns-continent.md §5.11)
 **Ambient Energy Class (Part 13 Area 2.3):** Class 4–5 (high ambient wind-energy; cultivation-terraced; the Aerie Plateau's elevated position and proximity to the Windward Range amplify wind-affinity ambient energy)
 **Dominant Affinity Presence (Part 4):** Wind (dominant — the founding affinity of Gale Kingdom; Aerion's lineage is concentrated here)
@@ -68,6 +68,8 @@
 ### 5.1 — Geography
 
 The Aerie Plateau is the high ground of the central Gale Kingdom: a broad, wind-scoured tableland that lifts out of the Stormbreak Foothills on its west and south, runs under the Windward Range along its north edge, and tips away to the east into the Tempest Valleys and so down to the Long Coast. It lies in the Central Highlands at an altitude that thins the air and keeps the nights cold, and its ambient wind-energy is Class 4 to 5. The ground is stone and short grass, worked into stepped terraces on the slopes where the plateau clans grow what will grow, a modest yield. The prevailing wind is easterly, coming up the Tempest Valleys, and every building on the plateau is low and set to ride it. The plateau holds the kingdom's people in their densest numbers: the clan holdings, the wind-academy monasteries, the markets, and the capital city, Highgale (named by the author's ruling of 2026-10-18, `[ASKED]`; cross-ref: highgale.md), beneath the royal seat. The Aerie Plateau Governor, a direct appointee of the King, governs it. The Windward Trail, the seasonal highland trail across the Range, is reached from its north edge; whether the Trail runs through the Windward Pass is OPEN-AUTHOR. The Trail opens to horses in the first days of spring; whether the Trail runs through Shalegate Pass is likewise OPEN-AUTHOR (`windward-range.md` §5.5). By the author's ruling of 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), the plateau is tucked under the Windward Range's eastern stretch (`windward-range.md` §5.1). The plateau is reached from the south-west by a road that comes up from the Stormbreak Foothills and ends the climb at the plateau's lip; the season stands a week further on up on the plateau than in the foothills below (§5.5).
+
+**Author ruling 2026-12-15 `[ASKED]`:** Gale is the central mountain country of the Windward Range, west of Azure Sky, with its sea on the south. The "tips away to the east" above now reads southward, and the "eastern stretch" no longer holds. **OPEN-AUTHOR:** where the Range stands against the plateau, the easterly wind out of the Tempest Valleys, and the south-west road up (a traveller from Azure Sky now comes from the east).
 
 ### 5.2 — Three Landmarks
 

@@ -90,7 +90,7 @@
      },
      {
       "part": 28,
-      "count": 8
+      "count": 9
      },
      {
       "part": 28,
@@ -122,7 +122,7 @@
      },
      {
       "part": 36,
-      "count": 4
+      "count": 6
      },
      {
       "part": 36,
@@ -220,7 +220,7 @@
      },
      {
       "part": 29,
-      "count": 17
+      "count": 18
      }
     ]
    },
@@ -301,6 +301,11 @@
      {
       "part": 6,
       "count": 7
+     },
+     {
+      "part": 6,
+      "area": 2,
+      "count": 1
      },
      {
       "part": 12,
@@ -474,7 +479,7 @@
     "area": 7,
     "title": "Book Creation Law: Area Markdown File (.md)",
     "anchor": "area-7-book-creation-law-area-markdown-file-md",
-    "line_count": 21,
+    "line_count": 219,
     "related": [
      {
       "consolidated": "cultivation-power-and-lifespan-law",
@@ -490,16 +495,32 @@
      }
     ],
     "start_line": 910,
-    "end_line": 930,
+    "end_line": 1128,
     "cites": [
      {
       "part": 28,
-      "count": 1
+      "count": 13
      },
      {
       "part": 28,
       "area": 18,
-      "count": 1
+      "count": 11
+     },
+     {
+      "part": 29,
+      "count": 4
+     },
+     {
+      "part": 30,
+      "count": 2
+     },
+     {
+      "part": 38,
+      "count": 2
+     },
+     {
+      "part": 41,
+      "count": 2
      }
     ]
    },
@@ -1268,12 +1289,12 @@
      },
      {
       "part": 44,
-      "count": 5
+      "count": 7
      },
      {
       "part": 44,
       "area": 4,
-      "count": 1
+      "count": 3
      }
     ]
    },
@@ -2904,7 +2925,7 @@
      },
      {
       "part": 14,
-      "count": 4
+      "count": 5
      },
      {
       "part": 14,
@@ -2914,16 +2935,16 @@
      {
       "part": 14,
       "area": 4,
-      "count": 4
+      "count": 5
      },
      {
       "part": 15,
-      "count": 6
+      "count": 7
      },
      {
       "part": 15,
       "area": 3,
-      "count": 2
+      "count": 3
      },
      {
       "part": 15,
@@ -6864,12 +6885,12 @@
      },
      {
       "part": 37,
-      "count": 5
+      "count": 4
      },
      {
       "part": 37,
       "area": 2,
-      "count": 4
+      "count": 3
      },
      {
       "part": 40,
@@ -11212,7 +11233,7 @@
     "area": 6,
     "title": "Technology-Cultivation Interface (Technology Side — Threshold Tables)",
     "anchor": "area-6-technology-cultivation-interface-technology-side-threshold-tables",
-    "line_count": 66,
+    "line_count": 68,
     "related": [
      {
       "consolidated": "cultivation-combat-and-fight-law",
@@ -11696,7 +11717,7 @@
      }
     ],
     "start_line": 920,
-    "end_line": 985,
+    "end_line": 987,
     "cites": [
      {
       "part": 7,
@@ -11727,7 +11748,7 @@
      },
      {
       "part": 31,
-      "count": 4
+      "count": 5
      },
      {
       "part": 31,
@@ -12223,8 +12244,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 986,
-    "end_line": 1005,
+    "start_line": 988,
+    "end_line": 1007,
     "cites": [
      {
       "part": 10,
@@ -12742,8 +12763,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1006,
-    "end_line": 1053,
+    "start_line": 1008,
+    "end_line": 1055,
     "cites": [
      {
       "part": 3,
@@ -13267,8 +13288,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1054,
-    "end_line": 1125,
+    "start_line": 1056,
+    "end_line": 1127,
     "cites": [
      {
       "part": 3,
@@ -13768,8 +13789,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1126,
-    "end_line": 1177,
+    "start_line": 1128,
+    "end_line": 1179,
     "cites": [
      {
       "part": 9,
@@ -14278,8 +14299,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1178,
-    "end_line": 1205,
+    "start_line": 1180,
+    "end_line": 1207,
     "cites": [
      {
       "part": 9,
@@ -14791,8 +14812,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1206,
-    "end_line": 1240,
+    "start_line": 1208,
+    "end_line": 1242,
     "cites": [
      {
       "part": 7,
@@ -15300,8 +15321,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1241,
-    "end_line": 1298,
+    "start_line": 1243,
+    "end_line": 1300,
     "cites": [
      {
       "part": 3,
@@ -15872,8 +15893,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1299,
-    "end_line": 1340,
+    "start_line": 1301,
+    "end_line": 1342,
     "cites": [
      {
       "part": 2,
@@ -16670,8 +16691,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1345,
-    "end_line": 1526,
+    "start_line": 1347,
+    "end_line": 1528,
     "cites": [
      {
       "part": 2,
@@ -16785,7 +16806,7 @@
      },
      {
       "part": 28,
-      "count": 3
+      "count": 2
      },
      {
       "part": 31,
@@ -17294,8 +17315,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1527,
-    "end_line": 1657,
+    "start_line": 1529,
+    "end_line": 1659,
     "cites": [
      {
       "part": 10,
@@ -17803,8 +17824,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1658,
-    "end_line": 1695,
+    "start_line": 1660,
+    "end_line": 1697,
     "cites": []
    },
    {
@@ -18294,8 +18315,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1696,
-    "end_line": 1715,
+    "start_line": 1698,
+    "end_line": 1717,
     "cites": [
      {
       "part": 31,
@@ -18805,8 +18826,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1716,
-    "end_line": 1751,
+    "start_line": 1718,
+    "end_line": 1753,
     "cites": [
      {
       "part": 5,
@@ -19305,8 +19326,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1752,
-    "end_line": 1794,
+    "start_line": 1754,
+    "end_line": 1796,
     "cites": [
      {
       "part": 9,
@@ -19805,12 +19826,12 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1795,
-    "end_line": 1916,
+    "start_line": 1797,
+    "end_line": 1918,
     "cites": [
      {
       "part": 31,
-      "count": 1
+      "count": 2
      },
      {
       "part": 31,
@@ -20315,8 +20336,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1917,
-    "end_line": 2008,
+    "start_line": 1919,
+    "end_line": 2010,
     "cites": [
      {
       "part": 25,
@@ -20824,8 +20845,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2009,
-    "end_line": 2023,
+    "start_line": 2011,
+    "end_line": 2025,
     "cites": [
      {
       "part": 13,
@@ -21339,8 +21360,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2024,
-    "end_line": 2055,
+    "start_line": 2026,
+    "end_line": 2057,
     "cites": [
      {
       "part": 3,
@@ -21878,8 +21899,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2056,
-    "end_line": 2093,
+    "start_line": 2058,
+    "end_line": 2095,
     "cites": [
      {
       "part": 22,
@@ -22387,8 +22408,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2094,
-    "end_line": 2139,
+    "start_line": 2096,
+    "end_line": 2141,
     "cites": [
      {
       "part": 7,
@@ -22900,8 +22921,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2140,
-    "end_line": 2195,
+    "start_line": 2142,
+    "end_line": 2197,
     "cites": [
      {
       "part": 3,
@@ -22918,7 +22939,7 @@
      },
      {
       "part": 28,
-      "count": 1
+      "count": 2
      },
      {
       "part": 31,
@@ -23418,8 +23439,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2196,
-    "end_line": 2252,
+    "start_line": 2198,
+    "end_line": 2254,
     "cites": [
      {
       "part": 5,
@@ -23922,8 +23943,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2253,
-    "end_line": 2280,
+    "start_line": 2255,
+    "end_line": 2282,
     "cites": []
    },
    {
@@ -24413,8 +24434,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2281,
-    "end_line": 2372,
+    "start_line": 2283,
+    "end_line": 2374,
     "cites": [
      {
       "part": 2,
@@ -24434,7 +24455,7 @@
      },
      {
       "part": 31,
-      "count": 2
+      "count": 3
      },
      {
       "part": 31,
@@ -24930,8 +24951,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2373,
-    "end_line": 2508,
+    "start_line": 2375,
+    "end_line": 2510,
     "cites": [
      {
       "part": 10,
@@ -25435,8 +25456,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2509,
-    "end_line": 2532,
+    "start_line": 2511,
+    "end_line": 2534,
     "cites": [
      {
       "part": 4,
@@ -25979,8 +26000,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2533,
-    "end_line": 2597,
+    "start_line": 2535,
+    "end_line": 2599,
     "cites": [
      {
       "part": 30,
@@ -26475,8 +26496,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2598,
-    "end_line": 2659,
+    "start_line": 2600,
+    "end_line": 2661,
     "cites": [
      {
       "part": 5,
@@ -26984,8 +27005,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2660,
-    "end_line": 2677,
+    "start_line": 2662,
+    "end_line": 2679,
     "cites": []
    },
    {
@@ -27475,8 +27496,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2678,
-    "end_line": 2707,
+    "start_line": 2680,
+    "end_line": 2709,
     "cites": [
      {
       "part": 7,
@@ -27989,8 +28010,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2708,
-    "end_line": 2733,
+    "start_line": 2710,
+    "end_line": 2735,
     "cites": []
    }
   ]
@@ -31192,6 +31213,15 @@
       "count": 1
      },
      {
+      "part": 14,
+      "count": 1
+     },
+     {
+      "part": 14,
+      "area": 4,
+      "count": 1
+     },
+     {
       "part": 31,
       "count": 1
      }
@@ -32964,19 +32994,6 @@
     "start_line": 102,
     "end_line": 354,
     "cites": [
-     {
-      "part": 6,
-      "count": 1
-     },
-     {
-      "part": 6,
-      "area": 10,
-      "count": 1
-     },
-     {
-      "part": 7,
-      "count": 1
-     },
      {
       "part": 12,
       "count": 3
@@ -35222,7 +35239,7 @@
     "area": 7,
     "title": "Formation Arrays",
     "anchor": "area-7-formation-arrays",
-    "line_count": 117,
+    "line_count": 119,
     "related": [
      {
       "consolidated": "cultivation-power-and-lifespan-law",
@@ -35304,20 +35321,25 @@
      }
     ],
     "start_line": 468,
-    "end_line": 584,
+    "end_line": 586,
     "cites": [
      {
       "part": 3,
-      "count": 5
+      "count": 7
      },
      {
       "part": 3,
       "area": 14,
-      "count": 4
+      "count": 6
      },
      {
       "part": 5,
       "count": 3
+     },
+     {
+      "part": 5,
+      "area": 5,
+      "count": 2
      },
      {
       "part": 5,
@@ -35442,8 +35464,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 585,
-    "end_line": 665,
+    "start_line": 587,
+    "end_line": 667,
     "cites": [
      {
       "part": 3,
@@ -35574,8 +35596,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 666,
-    "end_line": 732,
+    "start_line": 668,
+    "end_line": 734,
     "cites": [
      {
       "part": 11,
@@ -35681,8 +35703,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 733,
-    "end_line": 770,
+    "start_line": 735,
+    "end_line": 772,
     "cites": [
      {
       "part": 4,
@@ -35789,8 +35811,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 771,
-    "end_line": 837,
+    "start_line": 773,
+    "end_line": 839,
     "cites": [
      {
       "part": 4,
@@ -35896,8 +35918,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 838,
-    "end_line": 874,
+    "start_line": 840,
+    "end_line": 876,
     "cites": [
      {
       "part": 11,
@@ -35995,8 +36017,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 875,
-    "end_line": 907,
+    "start_line": 877,
+    "end_line": 909,
     "cites": [
      {
       "part": 7,
@@ -36108,8 +36130,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 908,
-    "end_line": 952,
+    "start_line": 910,
+    "end_line": 954,
     "cites": [
      {
       "part": 3,
@@ -36225,8 +36247,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 953,
-    "end_line": 1009,
+    "start_line": 955,
+    "end_line": 1011,
     "cites": [
      {
       "part": 3,
@@ -36442,8 +36464,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 1010,
-    "end_line": 1053,
+    "start_line": 1012,
+    "end_line": 1055,
     "cites": [
      {
       "part": 6,
@@ -36576,8 +36598,8 @@
       "source": "Relic materials, infusion and containment draw on the Part 11 substance states, grades and exchange values"
      }
     ],
-    "start_line": 1054,
-    "end_line": 1090,
+    "start_line": 1056,
+    "end_line": 1092,
     "cites": [
      {
       "part": 2,
@@ -39508,7 +39530,7 @@
     "cites": [
      {
       "part": 13,
-      "count": 4
+      "count": 5
      },
      {
       "part": 13,
@@ -39518,7 +39540,7 @@
      {
       "part": 13,
       "area": 6,
-      "count": 1
+      "count": 2
      },
      {
       "part": 13,
@@ -39806,6 +39828,15 @@
     "start_line": 544,
     "end_line": 568,
     "cites": [
+     {
+      "part": 3,
+      "count": 1
+     },
+     {
+      "part": 3,
+      "area": 14,
+      "count": 1
+     },
      {
       "part": 12,
       "count": 1
@@ -43140,6 +43171,11 @@
      {
       "part": 31,
       "count": 2
+     },
+     {
+      "part": 31,
+      "area": 12,
+      "count": 1
      }
     ]
    },
@@ -48300,6 +48336,11 @@
       "count": 1
      },
      {
+      "part": 4,
+      "area": 3,
+      "count": 1
+     },
+     {
       "part": 5,
       "count": 1
      },
@@ -48362,7 +48403,7 @@
      },
      {
       "part": 20,
-      "count": 1
+      "count": 2
      },
      {
       "part": 21,
@@ -48386,11 +48427,16 @@
      },
      {
       "part": 26,
-      "count": 1
+      "count": 2
      },
      {
       "part": 26,
       "area": 1,
+      "count": 1
+     },
+     {
+      "part": 26,
+      "area": 3,
       "count": 1
      },
      {
@@ -49357,6 +49403,10 @@
      },
      {
       "part": 38,
+      "count": 2
+     },
+     {
+      "part": 39,
       "count": 2
      }
     ]
@@ -67208,12 +67258,12 @@
      },
      {
       "part": 14,
-      "count": 2
+      "count": 3
      },
      {
       "part": 14,
       "area": 5,
-      "count": 1
+      "count": 2
      }
     ]
    },
@@ -73588,6 +73638,11 @@
      },
      {
       "part": 32,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 32,
       "area": 2,
       "count": 1
      },
@@ -78192,7 +78247,7 @@
     "cites": [
      {
       "part": 2,
-      "count": 5
+      "count": 7
      },
      {
       "part": 2,
@@ -78242,11 +78297,11 @@
      },
      {
       "part": 29,
-      "count": 4
+      "count": 9
      },
      {
       "part": 36,
-      "count": 9
+      "count": 11
      },
      {
       "part": 36,
@@ -78837,7 +78892,12 @@
      },
      {
       "part": 8,
-      "count": 3
+      "count": 4
+     },
+     {
+      "part": 8,
+      "area": 36,
+      "count": 1
      },
      {
       "part": 10,
@@ -79321,7 +79381,7 @@
      },
      {
       "part": 29,
-      "count": 10
+      "count": 12
      },
      {
       "part": 36,
@@ -79977,6 +80037,11 @@
       "count": 5
      },
      {
+      "part": 22,
+      "area": 22,
+      "count": 1
+     },
+     {
       "part": 23,
       "count": 4
      },
@@ -80176,6 +80241,10 @@
      {
       "part": 30,
       "count": 3
+     },
+     {
+      "part": 37,
+      "count": 1
      },
      {
       "part": 38,
@@ -80420,7 +80489,7 @@
      },
      {
       "part": 39,
-      "count": 1
+      "count": 3
      },
      {
       "part": 40,
@@ -80527,18 +80596,13 @@
     ],
     "start_line": 29,
     "end_line": 64,
-    "cites": [
-     {
-      "part": 2,
-      "count": 1
-     }
-    ]
+    "cites": []
    },
    {
     "area": 2,
     "title": "Dialogue Formatting and Structural Standards",
     "anchor": "area-2-dialogue-formatting-and-structural-standards",
-    "line_count": 54,
+    "line_count": 204,
     "related": [
      {
       "consolidated": "character-ideology-law",
@@ -80602,20 +80666,20 @@
      }
     ],
     "start_line": 65,
-    "end_line": 118,
+    "end_line": 268,
     "cites": [
      {
       "part": 2,
-      "count": 6
+      "count": 7
      },
      {
       "part": 2,
       "area": 3,
-      "count": 3
+      "count": 4
      },
      {
       "part": 6,
-      "count": 2
+      "count": 3
      },
      {
       "part": 6,
@@ -80624,16 +80688,11 @@
      },
      {
       "part": 28,
-      "count": 3
-     },
-     {
-      "part": 28,
-      "area": 4,
-      "count": 1
+      "count": 2
      },
      {
       "part": 39,
-      "count": 1
+      "count": 3
      }
     ]
    },
@@ -80641,7 +80700,7 @@
     "area": 3,
     "title": "Dialogue Content Law",
     "anchor": "area-3-dialogue-content-law",
-    "line_count": 42,
+    "line_count": 46,
     "related": [
      {
       "consolidated": "character-ideology-law",
@@ -80704,8 +80763,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 119,
-    "end_line": 160,
+    "start_line": 269,
+    "end_line": 314,
     "cites": [
      {
       "part": 16,
@@ -80729,7 +80788,7 @@
     "area": 4,
     "title": "Character Voice Architecture",
     "anchor": "area-4-character-voice-architecture",
-    "line_count": 118,
+    "line_count": 128,
     "related": [
      {
       "consolidated": "character-ideology-law",
@@ -80792,8 +80851,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 161,
-    "end_line": 278,
+    "start_line": 315,
+    "end_line": 442,
     "cites": [
      {
       "part": 2,
@@ -80861,11 +80920,11 @@
      },
      {
       "part": 39,
-      "count": 11
+      "count": 12
      },
      {
       "part": 43,
-      "count": 1
+      "count": 2
      }
     ]
    },
@@ -80936,8 +80995,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 279,
-    "end_line": 321,
+    "start_line": 443,
+    "end_line": 485,
     "cites": [
      {
       "part": 3,
@@ -80970,7 +81029,7 @@
     "area": 6,
     "title": "Cultural Speech Norms and Formality Registers",
     "anchor": "area-6-cultural-speech-norms-and-formality-registers",
-    "line_count": 32,
+    "line_count": 38,
     "related": [
      {
       "consolidated": "character-ideology-law",
@@ -81033,8 +81092,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 322,
-    "end_line": 353,
+    "start_line": 486,
+    "end_line": 523,
     "cites": [
      {
       "part": 25,
@@ -81046,7 +81105,7 @@
     "area": 7,
     "title": "Dialogue in Combat and High-Stakes Contexts",
     "anchor": "area-7-dialogue-in-combat-and-high-stakes-contexts",
-    "line_count": 54,
+    "line_count": 60,
     "related": [
      {
       "consolidated": "character-ideology-law",
@@ -81109,8 +81168,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 354,
-    "end_line": 407,
+    "start_line": 524,
+    "end_line": 583,
     "cites": [
      {
       "part": 6,
@@ -81231,8 +81290,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 408,
-    "end_line": 433,
+    "start_line": 584,
+    "end_line": 609,
     "cites": [
      {
       "part": 19,
@@ -81319,8 +81378,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 434,
-    "end_line": 451,
+    "start_line": 610,
+    "end_line": 627,
     "cites": [
      {
       "part": 20,
@@ -81405,8 +81464,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 452,
-    "end_line": 480,
+    "start_line": 628,
+    "end_line": 656,
     "cites": [
      {
       "part": 26,
@@ -81486,8 +81545,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 481,
-    "end_line": 500,
+    "start_line": 657,
+    "end_line": 676,
     "cites": []
    },
    {
@@ -81557,8 +81616,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 501,
-    "end_line": 528,
+    "start_line": 677,
+    "end_line": 704,
     "cites": [
      {
       "part": 3,
@@ -81663,8 +81722,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 529,
-    "end_line": 560,
+    "start_line": 705,
+    "end_line": 736,
     "cites": [
      {
       "part": 2,
@@ -81783,8 +81842,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 561,
-    "end_line": 600,
+    "start_line": 737,
+    "end_line": 776,
     "cites": [
      {
       "part": 2,
@@ -81821,7 +81880,7 @@
     "area": 15,
     "title": "Dialogue Cross-Part Dependency Master Table",
     "anchor": "area-15-dialogue-cross-part-dependency-master-table",
-    "line_count": 44,
+    "line_count": 45,
     "related": [
      {
       "consolidated": "character-ideology-law",
@@ -81884,8 +81943,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 601,
-    "end_line": 644,
+    "start_line": 777,
+    "end_line": 821,
     "cites": [
      {
       "part": 2,
@@ -82076,6 +82135,10 @@
      {
       "part": 40,
       "count": 2
+     },
+     {
+      "part": 43,
+      "count": 1
      }
     ]
    },
@@ -82146,8 +82209,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 645,
-    "end_line": 1008,
+    "start_line": 822,
+    "end_line": 1185,
     "cites": [
      {
       "part": 3,
@@ -82239,8 +82302,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 1009,
-    "end_line": 1248,
+    "start_line": 1186,
+    "end_line": 1425,
     "cites": [
      {
       "part": 28,
@@ -82344,8 +82407,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 1249,
-    "end_line": 1298,
+    "start_line": 1426,
+    "end_line": 1475,
     "cites": [
      {
       "part": 2,
@@ -82468,8 +82531,8 @@
       "source": "Dialogue may constitute IE events triggering Part 20 audit"
      }
     ],
-    "start_line": 1299,
-    "end_line": 1358,
+    "start_line": 1476,
+    "end_line": 1535,
     "cites": [
      {
       "part": 16,
@@ -83899,12 +83962,12 @@
      },
      {
       "part": 8,
-      "count": 4
+      "count": 5
      },
      {
       "part": 8,
       "area": 6,
-      "count": 1
+      "count": 2
      },
      {
       "part": 11,
@@ -85887,6 +85950,15 @@
      {
       "part": 5,
       "count": 7
+     },
+     {
+      "part": 15,
+      "count": 3
+     },
+     {
+      "part": 15,
+      "area": 9,
+      "count": 3
      }
     ]
    },
@@ -87236,7 +87308,7 @@
      },
      {
       "part": 8,
-      "count": 2
+      "count": 3
      },
      {
       "part": 11,
@@ -91369,10 +91441,10 @@
     "area": 6,
     "title": "Combat Scene Thematic Overlay",
     "anchor": "area-6-combat-scene-thematic-overlay",
-    "line_count": 62,
+    "line_count": 64,
     "related": [],
     "start_line": 260,
-    "end_line": 321,
+    "end_line": 323,
     "cites": [
      {
       "part": 5,
@@ -91389,7 +91461,7 @@
      },
      {
       "part": 28,
-      "count": 3
+      "count": 4
      },
      {
       "part": 28,
@@ -91406,10 +91478,10 @@
     "area": 7,
     "title": "Technology and Engineering Scene Thematic Law",
     "anchor": "area-7-technology-and-engineering-scene-thematic-law",
-    "line_count": 28,
+    "line_count": 30,
     "related": [],
-    "start_line": 322,
-    "end_line": 349,
+    "start_line": 324,
+    "end_line": 353,
     "cites": [
      {
       "part": 7,
@@ -91431,8 +91503,8 @@
     "anchor": "area-8-character-interiority-and-emotional-truth-mandate",
     "line_count": 33,
     "related": [],
-    "start_line": 350,
-    "end_line": 382,
+    "start_line": 354,
+    "end_line": 386,
     "cites": [
      {
       "part": 20,
@@ -91454,8 +91526,8 @@
     "anchor": "area-9-sensory-palette-law",
     "line_count": 28,
     "related": [],
-    "start_line": 383,
-    "end_line": 410,
+    "start_line": 387,
+    "end_line": 414,
     "cites": [
      {
       "part": 28,
@@ -91473,19 +91545,23 @@
     "anchor": "area-10-dual-track-novel-fusion-identity",
     "line_count": 24,
     "related": [],
-    "start_line": 411,
-    "end_line": 434,
+    "start_line": 415,
+    "end_line": 438,
     "cites": []
    },
    {
     "area": 11,
     "title": "World-Building as Living Texture Law",
     "anchor": "area-11-world-building-as-living-texture-law",
-    "line_count": 22,
+    "line_count": 24,
     "related": [],
-    "start_line": 435,
-    "end_line": 456,
+    "start_line": 439,
+    "end_line": 462,
     "cites": [
+     {
+      "part": 6,
+      "count": 2
+     },
      {
       "part": 28,
       "count": 1
@@ -91507,8 +91583,8 @@
     "anchor": "area-12-narrative-tone-register-law",
     "line_count": 30,
     "related": [],
-    "start_line": 457,
-    "end_line": 486,
+    "start_line": 463,
+    "end_line": 492,
     "cites": []
    },
    {
@@ -91517,8 +91593,8 @@
     "anchor": "area-13-dcg-thematic-preview-mandate",
     "line_count": 34,
     "related": [],
-    "start_line": 487,
-    "end_line": 520,
+    "start_line": 493,
+    "end_line": 526,
     "cites": [
      {
       "part": 28,
@@ -91541,8 +91617,8 @@
     "anchor": "area-14-part-36-conflict-resolution-protocol",
     "line_count": 40,
     "related": [],
-    "start_line": 521,
-    "end_line": 560,
+    "start_line": 527,
+    "end_line": 566,
     "cites": [
      {
       "part": 2,
@@ -91584,8 +91660,8 @@
     "anchor": "area-15-cross-part-sovereignty-delineation",
     "line_count": 114,
     "related": [],
-    "start_line": 561,
-    "end_line": 674,
+    "start_line": 567,
+    "end_line": 680,
     "cites": [
      {
       "part": 2,
@@ -91663,8 +91739,8 @@
     "anchor": "area-16-gate-1-check-16-novel-thematic-compliance-audit",
     "line_count": 192,
     "related": [],
-    "start_line": 675,
-    "end_line": 866,
+    "start_line": 681,
+    "end_line": 872,
     "cites": [
      {
       "part": 2,
@@ -91705,7 +91781,7 @@
      },
      {
       "part": 29,
-      "count": 9
+      "count": 15
      },
      {
       "part": 29,
@@ -91754,8 +91830,8 @@
     "anchor": "area-17-prose-vitality-law",
     "line_count": 140,
     "related": [],
-    "start_line": 867,
-    "end_line": 1006,
+    "start_line": 873,
+    "end_line": 1012,
     "cites": [
      {
       "part": 2,
@@ -91772,7 +91848,7 @@
      },
      {
       "part": 28,
-      "count": 11
+      "count": 9
      },
      {
       "part": 28,
@@ -91781,7 +91857,7 @@
      },
      {
       "part": 29,
-      "count": 12
+      "count": 21
      },
      {
       "part": 29,
@@ -91808,10 +91884,10 @@
     "area": 18,
     "title": "Narrator Voice",
     "anchor": "area-18-narrator-voice",
-    "line_count": 150,
+    "line_count": 169,
     "related": [],
-    "start_line": 1007,
-    "end_line": 1156,
+    "start_line": 1013,
+    "end_line": 1181,
     "cites": [
      {
       "part": 2,
@@ -91846,7 +91922,7 @@
      },
      {
       "part": 29,
-      "count": 6
+      "count": 7
      },
      {
       "part": 29,
@@ -91855,7 +91931,7 @@
      },
      {
       "part": 39,
-      "count": 10
+      "count": 11
      },
      {
       "part": 39,
@@ -91870,8 +91946,8 @@
     "anchor": "area-19-tone-across-an-area",
     "line_count": 59,
     "related": [],
-    "start_line": 1157,
-    "end_line": 1215,
+    "start_line": 1182,
+    "end_line": 1240,
     "cites": [
      {
       "part": 2,
@@ -91909,10 +91985,10 @@
     "area": 20,
     "title": "Scene Shape and Release",
     "anchor": "area-20-scene-shape-and-release",
-    "line_count": 63,
+    "line_count": 65,
     "related": [],
-    "start_line": 1216,
-    "end_line": 1278,
+    "start_line": 1241,
+    "end_line": 1305,
     "cites": [
      {
       "part": 2,
@@ -91946,8 +92022,8 @@
     "anchor": "area-21-motif-and-recurrence",
     "line_count": 45,
     "related": [],
-    "start_line": 1279,
-    "end_line": 1323,
+    "start_line": 1306,
+    "end_line": 1350,
     "cites": [
      {
       "part": 2,
@@ -91989,10 +92065,10 @@
     "area": 22,
     "title": "Mystery, Suspense and Open Questions",
     "anchor": "area-22-mystery-suspense-and-open-questions",
-    "line_count": 51,
+    "line_count": 53,
     "related": [],
-    "start_line": 1324,
-    "end_line": 1374,
+    "start_line": 1351,
+    "end_line": 1403,
     "cites": [
      {
       "part": 13,
@@ -92026,8 +92102,8 @@
     "anchor": "area-23-foreshadowing-and-payoff",
     "line_count": 41,
     "related": [],
-    "start_line": 1375,
-    "end_line": 1415,
+    "start_line": 1404,
+    "end_line": 1444,
     "cites": [
      {
       "part": 4,
@@ -92067,8 +92143,8 @@
     "anchor": "area-24-theme-at-scene-level",
     "line_count": 51,
     "related": [],
-    "start_line": 1416,
-    "end_line": 1466,
+    "start_line": 1445,
+    "end_line": 1495,
     "cites": [
      {
       "part": 20,
@@ -92111,8 +92187,8 @@
     "anchor": "area-25-tension-and-stakes",
     "line_count": 49,
     "related": [],
-    "start_line": 1467,
-    "end_line": 1515,
+    "start_line": 1496,
+    "end_line": 1544,
     "cites": [
      {
       "part": 2,
@@ -92144,10 +92220,10 @@
     "area": 26,
     "title": "Chapter and Area Openings, Closings, Hooks and Recaps",
     "anchor": "area-26-chapter-and-area-openings-closings-hooks-and-recaps",
-    "line_count": 67,
+    "line_count": 71,
     "related": [],
-    "start_line": 1516,
-    "end_line": 1582,
+    "start_line": 1545,
+    "end_line": 1615,
     "cites": [
      {
       "part": 2,
@@ -92186,8 +92262,8 @@
     "anchor": "area-27-special-scene-types",
     "line_count": 167,
     "related": [],
-    "start_line": 1583,
-    "end_line": 1749,
+    "start_line": 1616,
+    "end_line": 1782,
     "cites": [
      {
       "part": 2,
@@ -92478,7 +92554,7 @@
     "area": 2,
     "title": "Schema Templates",
     "anchor": "area-2-schema-templates",
-    "line_count": 21,
+    "line_count": 1106,
     "related": [
      {
       "consolidated": "cultivation-power-and-lifespan-law",
@@ -92542,41 +92618,405 @@
      }
     ],
     "start_line": 112,
-    "end_line": 132,
+    "end_line": 1217,
     "cites": [
      {
       "part": 3,
+      "count": 8
+     },
+     {
+      "part": 3,
+      "area": 1,
+      "count": 2
+     },
+     {
+      "part": 3,
+      "area": 5,
+      "count": 1
+     },
+     {
+      "part": 4,
+      "count": 10
+     },
+     {
+      "part": 4,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 4,
+      "area": 2,
       "count": 1
      },
      {
       "part": 6,
+      "count": 11
+     },
+     {
+      "part": 6,
+      "area": 7,
       "count": 1
      },
      {
       "part": 6,
       "area": 12,
+      "count": 4
+     },
+     {
+      "part": 7,
+      "count": 3
+     },
+     {
+      "part": 8,
+      "count": 6
+     },
+     {
+      "part": 11,
+      "count": 27
+     },
+     {
+      "part": 11,
+      "area": 2,
       "count": 1
      },
      {
-      "part": 19,
-      "count": 1
-     },
-     {
-      "part": 27,
-      "count": 1
-     },
-     {
-      "part": 27,
+      "part": 11,
       "area": 4,
       "count": 1
      },
      {
-      "part": 39,
+      "part": 11,
+      "area": 12,
+      "count": 2
+     },
+     {
+      "part": 11,
+      "area": 14,
+      "count": 2
+     },
+     {
+      "part": 12,
+      "count": 8
+     },
+     {
+      "part": 12,
+      "area": 11,
+      "count": 2
+     },
+     {
+      "part": 12,
+      "area": 12,
       "count": 1
      },
      {
-      "part": 42,
+      "part": 13,
+      "count": 15
+     },
+     {
+      "part": 13,
+      "area": 2,
+      "count": 5
+     },
+     {
+      "part": 13,
+      "area": 7,
+      "count": 1
+     },
+     {
+      "part": 13,
+      "area": 8,
+      "count": 1
+     },
+     {
+      "part": 13,
+      "area": 9,
+      "count": 1
+     },
+     {
+      "part": 13,
+      "area": 23,
+      "count": 1
+     },
+     {
+      "part": 14,
+      "count": 2
+     },
+     {
+      "part": 15,
+      "count": 1
+     },
+     {
+      "part": 16,
+      "count": 18
+     },
+     {
+      "part": 16,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 16,
+      "area": 2,
+      "count": 1
+     },
+     {
+      "part": 16,
+      "area": 4,
+      "count": 2
+     },
+     {
+      "part": 16,
+      "area": 16,
+      "count": 2
+     },
+     {
+      "part": 16,
+      "area": 18,
+      "count": 6
+     },
+     {
+      "part": 17,
       "count": 3
+     },
+     {
+      "part": 17,
+      "area": 6,
+      "count": 2
+     },
+     {
+      "part": 18,
+      "count": 16
+     },
+     {
+      "part": 18,
+      "area": 5,
+      "count": 2
+     },
+     {
+      "part": 18,
+      "area": 6,
+      "count": 3
+     },
+     {
+      "part": 18,
+      "area": 9,
+      "count": 1
+     },
+     {
+      "part": 19,
+      "count": 13
+     },
+     {
+      "part": 19,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 20,
+      "count": 10
+     },
+     {
+      "part": 20,
+      "area": 2,
+      "count": 1
+     },
+     {
+      "part": 20,
+      "area": 3,
+      "count": 6
+     },
+     {
+      "part": 20,
+      "area": 8,
+      "count": 1
+     },
+     {
+      "part": 21,
+      "count": 6
+     },
+     {
+      "part": 21,
+      "area": 2,
+      "count": 1
+     },
+     {
+      "part": 21,
+      "area": 3,
+      "count": 2
+     },
+     {
+      "part": 21,
+      "area": 6,
+      "count": 1
+     },
+     {
+      "part": 21,
+      "area": 7,
+      "count": 1
+     },
+     {
+      "part": 22,
+      "count": 15
+     },
+     {
+      "part": 22,
+      "area": 2,
+      "count": 3
+     },
+     {
+      "part": 22,
+      "area": 19,
+      "count": 1
+     },
+     {
+      "part": 23,
+      "count": 6
+     },
+     {
+      "part": 23,
+      "area": 2,
+      "count": 2
+     },
+     {
+      "part": 23,
+      "area": 9,
+      "count": 1
+     },
+     {
+      "part": 24,
+      "count": 1
+     },
+     {
+      "part": 25,
+      "count": 4
+     },
+     {
+      "part": 26,
+      "count": 4
+     },
+     {
+      "part": 26,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 26,
+      "area": 10,
+      "count": 1
+     },
+     {
+      "part": 26,
+      "area": 16,
+      "count": 1
+     },
+     {
+      "part": 27,
+      "count": 5
+     },
+     {
+      "part": 27,
+      "area": 4,
+      "count": 2
+     },
+     {
+      "part": 28,
+      "count": 23
+     },
+     {
+      "part": 28,
+      "area": 17,
+      "count": 21
+     },
+     {
+      "part": 28,
+      "area": 19,
+      "count": 1
+     },
+     {
+      "part": 28,
+      "area": 20,
+      "count": 1
+     },
+     {
+      "part": 29,
+      "count": 13
+     },
+     {
+      "part": 30,
+      "count": 3
+     },
+     {
+      "part": 31,
+      "count": 18
+     },
+     {
+      "part": 31,
+      "area": 21,
+      "count": 4
+     },
+     {
+      "part": 32,
+      "count": 6
+     },
+     {
+      "part": 32,
+      "area": 1,
+      "count": 3
+     },
+     {
+      "part": 32,
+      "area": 7,
+      "count": 1
+     },
+     {
+      "part": 33,
+      "count": 11
+     },
+     {
+      "part": 33,
+      "area": 1,
+      "count": 3
+     },
+     {
+      "part": 33,
+      "area": 2,
+      "count": 2
+     },
+     {
+      "part": 33,
+      "area": 10,
+      "count": 1
+     },
+     {
+      "part": 36,
+      "count": 2
+     },
+     {
+      "part": 39,
+      "count": 40
+     },
+     {
+      "part": 39,
+      "area": 4,
+      "count": 3
+     },
+     {
+      "part": 39,
+      "area": 18,
+      "count": 1
+     },
+     {
+      "part": 39,
+      "area": 41,
+      "count": 7
+     },
+     {
+      "part": 40,
+      "count": 6
+     },
+     {
+      "part": 42,
+      "count": 5
      },
      {
       "part": 42,
@@ -92584,8 +93024,13 @@
       "count": 1
      },
      {
-      "part": 43,
+      "part": 42,
+      "area": 16,
       "count": 1
+     },
+     {
+      "part": 43,
+      "count": 15
      }
     ]
    },
@@ -92593,7 +93038,7 @@
     "area": 3,
     "title": "Additional Ledger Types from Parts 1–37 Review",
     "anchor": "area-3-additional-ledger-types-from-parts-137-review",
-    "line_count": 37,
+    "line_count": 1018,
     "related": [
      {
       "consolidated": "cultivation-power-and-lifespan-law",
@@ -92656,56 +93101,278 @@
       "source": "No Area-level dependency: Area 3 catalogs the twelve non-entity-file ledger types and their folder names, none of which carries character cultivation-realm data. The Monster Ledger of Area 3.10 takes its stage field from Part 3 through Area 3.10 and Part 40 Area 3, and the Calendar Ledger of Area 3.11 depends on Part 41 (Areas 2 to 9) through Area 3.11 and Area 7."
      }
     ],
-    "start_line": 1213,
-    "end_line": 1249,
+    "start_line": 1218,
+    "end_line": 2235,
     "cites": [
      {
-      "part": 6,
+      "part": 2,
+      "count": 4
+     },
+     {
+      "part": 2,
+      "area": 3,
+      "count": 1
+     },
+     {
+      "part": 3,
+      "count": 7
+     },
+     {
+      "part": 3,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 3,
+      "area": 5,
+      "count": 1
+     },
+     {
+      "part": 3,
+      "area": 14,
+      "count": 1
+     },
+     {
+      "part": 3,
+      "area": 20,
+      "count": 1
+     },
+     {
+      "part": 4,
+      "count": 5
+     },
+     {
+      "part": 4,
+      "area": 1,
       "count": 2
      },
      {
+      "part": 4,
+      "area": 2,
+      "count": 2
+     },
+     {
+      "part": 4,
+      "area": 3,
+      "count": 1
+     },
+     {
+      "part": 6,
+      "count": 29
+     },
+     {
+      "part": 6,
+      "area": 12,
+      "count": 1
+     },
+     {
       "part": 8,
+      "count": 16
+     },
+     {
+      "part": 9,
+      "count": 4
+     },
+     {
+      "part": 9,
+      "area": 2,
       "count": 2
      },
      {
       "part": 9,
+      "area": 4,
       "count": 1
      },
      {
       "part": 10,
+      "count": 6
+     },
+     {
+      "part": 10,
+      "area": 2,
+      "count": 2
+     },
+     {
+      "part": 11,
+      "count": 5
+     },
+     {
+      "part": 11,
+      "area": 8,
       "count": 1
+     },
+     {
+      "part": 11,
+      "area": 11,
+      "count": 1
+     },
+     {
+      "part": 13,
+      "count": 6
      },
      {
       "part": 14,
-      "count": 1
+      "count": 4
      },
      {
       "part": 15,
+      "count": 5
+     },
+     {
+      "part": 15,
+      "area": 13,
+      "count": 2
+     },
+     {
+      "part": 16,
+      "count": 2
+     },
+     {
+      "part": 20,
       "count": 1
      },
      {
+      "part": 22,
+      "count": 3
+     },
+     {
       "part": 23,
+      "count": 4
+     },
+     {
+      "part": 24,
+      "count": 9
+     },
+     {
+      "part": 24,
+      "area": 2,
       "count": 1
      },
      {
       "part": 24,
+      "area": 4,
+      "count": 1
+     },
+     {
+      "part": 25,
+      "count": 4
+     },
+     {
+      "part": 26,
+      "count": 1
+     },
+     {
+      "part": 27,
+      "count": 4
+     },
+     {
+      "part": 28,
+      "count": 48
+     },
+     {
+      "part": 28,
+      "area": 3,
       "count": 1
      },
      {
       "part": 28,
+      "area": 17,
+      "count": 26
+     },
+     {
+      "part": 28,
+      "area": 20,
+      "count": 1
+     },
+     {
+      "part": 29,
+      "count": 1
+     },
+     {
+      "part": 30,
+      "count": 5
+     },
+     {
+      "part": 31,
+      "count": 5
+     },
+     {
+      "part": 31,
+      "area": 21,
       "count": 4
      },
      {
+      "part": 33,
+      "count": 2
+     },
+     {
+      "part": 38,
+      "count": 9
+     },
+     {
+      "part": 39,
+      "count": 5
+     },
+     {
+      "part": 39,
+      "area": 41,
+      "count": 1
+     },
+     {
       "part": 40,
+      "count": 41
+     },
+     {
+      "part": 40,
+      "area": 5,
+      "count": 2
+     },
+     {
+      "part": 40,
+      "area": 6,
+      "count": 1
+     },
+     {
+      "part": 40,
+      "area": 11,
+      "count": 1
+     },
+     {
+      "part": 40,
+      "area": 13,
       "count": 1
      },
      {
       "part": 41,
+      "count": 20
+     },
+     {
+      "part": 41,
+      "area": 2,
+      "count": 1
+     },
+     {
+      "part": 41,
+      "area": 3,
       "count": 1
      },
      {
       "part": 42,
+      "count": 32
+     },
+     {
+      "part": 42,
+      "area": 10,
       "count": 1
+     },
+     {
+      "part": 42,
+      "area": 16,
+      "count": 1
+     },
+     {
+      "part": 43,
+      "count": 7
      }
     ]
    },
@@ -92776,8 +93443,8 @@
       "source": "No Area-level dependency: Area 4 is a flat registry of ledger folder names, governing schema Areas and status, with no cultivation-realm field."
      }
     ],
-    "start_line": 2231,
-    "end_line": 2282,
+    "start_line": 2236,
+    "end_line": 2287,
     "cites": [
      {
       "part": 6,
@@ -92889,8 +93556,8 @@
       "source": "Character schema templates include the Cultivation Realm field (Part 3 definitions)"
      }
     ],
-    "start_line": 2283,
-    "end_line": 2310,
+    "start_line": 2288,
+    "end_line": 2315,
     "cites": [
      {
       "part": 25,
@@ -92992,8 +93659,8 @@
       "source": "No Area-level dependency: Area 6 is a procedural amendment workflow with no cultivation content."
      }
     ],
-    "start_line": 2311,
-    "end_line": 2320,
+    "start_line": 2316,
+    "end_line": 2325,
     "cites": []
    },
    {
@@ -93063,8 +93730,8 @@
       "source": "Character schema templates include the Cultivation Realm field (Part 3 definitions)"
      }
     ],
-    "start_line": 2321,
-    "end_line": 2369,
+    "start_line": 2326,
+    "end_line": 2374,
     "cites": [
      {
       "part": 3,
@@ -93470,7 +94137,7 @@
     "area": 2,
     "title": "The Chapter Spec Artifact Schema (Rich)",
     "anchor": "area-2-the-chapter-spec-artifact-schema-rich",
-    "line_count": 15,
+    "line_count": 374,
     "related": [
      {
       "consolidated": "narration-novel-book-structure-law",
@@ -93636,8 +94303,161 @@
      }
     ],
     "start_line": 127,
-    "end_line": 141,
-    "cites": []
+    "end_line": 500,
+    "cites": [
+     {
+      "part": 2,
+      "count": 13
+     },
+     {
+      "part": 2,
+      "area": 9,
+      "count": 1
+     },
+     {
+      "part": 5,
+      "count": 2
+     },
+     {
+      "part": 5,
+      "area": 5,
+      "count": 1
+     },
+     {
+      "part": 5,
+      "area": 12,
+      "count": 1
+     },
+     {
+      "part": 6,
+      "count": 1
+     },
+     {
+      "part": 14,
+      "count": 2
+     },
+     {
+      "part": 19,
+      "count": 1
+     },
+     {
+      "part": 24,
+      "count": 3
+     },
+     {
+      "part": 26,
+      "count": 2
+     },
+     {
+      "part": 26,
+      "area": 16,
+      "count": 2
+     },
+     {
+      "part": 27,
+      "count": 1
+     },
+     {
+      "part": 28,
+      "count": 13
+     },
+     {
+      "part": 28,
+      "area": 12,
+      "count": 3
+     },
+     {
+      "part": 28,
+      "area": 19,
+      "count": 1
+     },
+     {
+      "part": 28,
+      "area": 20,
+      "count": 1
+     },
+     {
+      "part": 29,
+      "count": 4
+     },
+     {
+      "part": 30,
+      "count": 24
+     },
+     {
+      "part": 35,
+      "count": 4
+     },
+     {
+      "part": 35,
+      "area": 1,
+      "count": 1
+     },
+     {
+      "part": 35,
+      "area": 3,
+      "count": 1
+     },
+     {
+      "part": 36,
+      "count": 20
+     },
+     {
+      "part": 36,
+      "area": 9,
+      "count": 1
+     },
+     {
+      "part": 39,
+      "count": 13
+     },
+     {
+      "part": 39,
+      "area": 44,
+      "count": 1
+     },
+     {
+      "part": 40,
+      "count": 4
+     },
+     {
+      "part": 40,
+      "area": 5,
+      "count": 1
+     },
+     {
+      "part": 40,
+      "area": 11,
+      "count": 1
+     },
+     {
+      "part": 41,
+      "count": 4
+     },
+     {
+      "part": 41,
+      "area": 4,
+      "count": 4
+     },
+     {
+      "part": 44,
+      "count": 3
+     },
+     {
+      "part": 44,
+      "area": 5,
+      "count": 2
+     },
+     {
+      "part": 45,
+      "count": 2
+     },
+     {
+      "part": 45,
+      "area": 12,
+      "count": 2
+     }
+    ]
    },
    {
     "area": 3,
@@ -94916,7 +95736,7 @@
     "area": 9,
     "title": "The Spec Chain",
     "anchor": "area-9-the-spec-chain",
-    "line_count": 234,
+    "line_count": 251,
     "related": [
      {
       "consolidated": "narration-novel-book-structure-law",
@@ -95082,7 +95902,7 @@
      }
     ],
     "start_line": 748,
-    "end_line": 981,
+    "end_line": 998,
     "cites": [
      {
       "part": 2,
@@ -95134,7 +95954,7 @@
     "area": 10,
     "title": "The Section Spec",
     "anchor": "area-10-the-section-spec",
-    "line_count": 18,
+    "line_count": 262,
     "related": [
      {
       "consolidated": "narration-novel-book-structure-law",
@@ -95300,15 +96120,64 @@
      }
     ],
     "start_line": 999,
-    "end_line": 1016,
+    "end_line": 1260,
     "cites": [
      {
       "part": 2,
+      "count": 15
+     },
+     {
+      "part": 18,
       "count": 2
      },
      {
+      "part": 24,
+      "count": 2
+     },
+     {
+      "part": 27,
+      "count": 2
+     },
+     {
+      "part": 28,
+      "count": 14
+     },
+     {
+      "part": 28,
+      "area": 17,
+      "count": 1
+     },
+     {
+      "part": 28,
+      "area": 18,
+      "count": 1
+     },
+     {
+      "part": 28,
+      "area": 20,
+      "count": 3
+     },
+     {
       "part": 30,
-      "count": 5
+      "count": 77
+     },
+     {
+      "part": 36,
+      "count": 6
+     },
+     {
+      "part": 36,
+      "area": 21,
+      "count": 1
+     },
+     {
+      "part": 41,
+      "count": 3
+     },
+     {
+      "part": 41,
+      "area": 4,
+      "count": 3
      }
     ]
    },
@@ -95316,7 +96185,7 @@
     "area": 11,
     "title": "The Novel-Part Spec",
     "anchor": "area-11-the-novel-part-spec",
-    "line_count": 18,
+    "line_count": 257,
     "related": [
      {
       "consolidated": "narration-novel-book-structure-law",
@@ -95482,11 +96351,36 @@
      }
     ],
     "start_line": 1261,
-    "end_line": 1278,
+    "end_line": 1517,
     "cites": [
+     {
+      "part": 2,
+      "count": 5
+     },
      {
       "part": 3,
       "count": 1
+     },
+     {
+      "part": 28,
+      "count": 4
+     },
+     {
+      "part": 30,
+      "count": 23
+     },
+     {
+      "part": 36,
+      "count": 4
+     },
+     {
+      "part": 41,
+      "count": 3
+     },
+     {
+      "part": 41,
+      "area": 4,
+      "count": 3
      }
     ]
    }
@@ -97875,7 +98769,7 @@
     "cites": [
      {
       "part": 29,
-      "count": 11
+      "count": 12
      },
      {
       "part": 29,
@@ -102136,21 +103030,42 @@
       "source": "Part 30's locked ages and end-state levels drive the mandatory age-band and power-tier drift entries"
      }
     ],
-    "line_count": 11,
+    "line_count": 230,
     "start_line": 5801,
-    "end_line": 5811,
+    "end_line": 6030,
     "cites": [
      {
+      "part": 18,
+      "count": 1
+     },
+     {
+      "part": 18,
+      "area": 6,
+      "count": 1
+     },
+     {
+      "part": 25,
+      "count": 1
+     },
+     {
+      "part": 30,
+      "count": 1
+     },
+     {
       "part": 37,
-      "count": 4
+      "count": 8
      },
      {
       "part": 37,
       "area": 2,
-      "count": 3
+      "count": 6
      },
      {
       "part": 38,
+      "count": 2
+     },
+     {
+      "part": 40,
       "count": 2
      }
     ]
@@ -104272,6 +105187,10 @@
      {
       "part": 30,
       "count": 1
+     },
+     {
+      "part": 43,
+      "count": 1
      }
     ]
    },
@@ -104652,6 +105571,10 @@
      {
       "part": 39,
       "count": 7
+     },
+     {
+      "part": 43,
+      "count": 3
      }
     ]
    },
@@ -110811,7 +111734,7 @@
     "area": 10,
     "title": "The Manual Ledger",
     "anchor": "area-10-the-manual-ledger",
-    "line_count": 277,
+    "line_count": 285,
     "related": [
      {
       "consolidated": "ledger-schema-law",
@@ -111001,7 +111924,7 @@
      }
     ],
     "start_line": 762,
-    "end_line": 1038,
+    "end_line": 1046,
     "cites": [
      {
       "part": 3,
@@ -111262,8 +112185,8 @@
       "source": "Part 38: a spec establishes no fact"
      }
     ],
-    "start_line": 1039,
-    "end_line": 1171,
+    "start_line": 1047,
+    "end_line": 1179,
     "cites": [
      {
       "part": 3,
@@ -111514,8 +112437,8 @@
       "source": "Part 38: a spec establishes no fact"
      }
     ],
-    "start_line": 1172,
-    "end_line": 1266,
+    "start_line": 1180,
+    "end_line": 1274,
     "cites": [
      {
       "part": 2,
@@ -111757,8 +112680,8 @@
       "source": "Part 38: a spec establishes no fact"
      }
     ],
-    "start_line": 1267,
-    "end_line": 1288,
+    "start_line": 1275,
+    "end_line": 1296,
     "cites": [
      {
       "part": 3,
@@ -111997,8 +112920,8 @@
       "source": "Part 37: thresholds, the schema templates, the folder registry, the B/L classification"
      }
     ],
-    "start_line": 1289,
-    "end_line": 1332,
+    "start_line": 1297,
+    "end_line": 1340,
     "cites": [
      {
       "part": 2,
@@ -112097,7 +113020,7 @@
     "area": 15,
     "title": "Amendments Part 42 Requires of Other Parts",
     "anchor": "area-15-amendments-part-42-requires-of-other-parts",
-    "line_count": 124,
+    "line_count": 126,
     "related": [
      {
       "consolidated": "cultivation-move-taxonomy-law",
@@ -112292,8 +113215,8 @@
       "source": "Part 38: a spec establishes no fact"
      }
     ],
-    "start_line": 1333,
-    "end_line": 1456,
+    "start_line": 1341,
+    "end_line": 1466,
     "cites": [
      {
       "part": 2,
@@ -112586,8 +113509,8 @@
       "source": "Part 38: a spec establishes no fact"
      }
     ],
-    "start_line": 1457,
-    "end_line": 1521,
+    "start_line": 1467,
+    "end_line": 1531,
     "cites": [
      {
       "part": 4,
@@ -112813,7 +113736,7 @@
      },
      {
       "part": 40,
-      "count": 1
+      "count": 3
      }
     ]
    },
@@ -116055,7 +116978,7 @@
      },
      {
       "part": 6,
-      "count": 1
+      "count": 2
      },
      {
       "part": 6,

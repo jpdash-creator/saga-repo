@@ -95,7 +95,7 @@ file	line	reference
 .claude/commands/area-history.md	16	canon-graph/scripts/refresh.py
 .claude/commands/canon-check.md	16	canon-graph/scripts/refresh.py
 .claude/commands/chapter-builder.md	16	canon-graph/scripts/refresh.py
-.claude/commands/chapter-builder.md	111	canon-graph/scripts/refresh.py
+.claude/commands/chapter-builder.md	112	canon-graph/scripts/refresh.py
 .claude/commands/chapter-spec.md	16	canon-graph/scripts/refresh.py
 .claude/commands/chapter-summary.md	16	canon-graph/scripts/refresh.py
 .claude/commands/character-behavior.md	16	canon-graph/scripts/refresh.py
@@ -108,12 +108,12 @@ file	line	reference
 .claude/commands/compile-phase.md	16	canon-graph/scripts/refresh.py
 .claude/commands/consequence-audit.md	16	canon-graph/scripts/refresh.py
 .claude/commands/create-chapter.md	16	canon-graph/scripts/refresh.py
-.claude/commands/create-chapter.md	417	canon-graph/scripts/refresh.py
+.claude/commands/create-chapter.md	418	canon-graph/scripts/refresh.py
 .claude/commands/create-image-phase.md	16	canon-graph/scripts/refresh.py
 .claude/commands/create-image-section.md	16	canon-graph/scripts/refresh.py
 .claude/commands/find.md	16	canon-graph/scripts/refresh.py
 .claude/commands/force-ledger-audit.md	15	canon-graph/scripts/refresh.py
-.claude/commands/force-ledger-audit.md	236	canon-graph/scripts/refresh.py
+.claude/commands/force-ledger-audit.md	246	canon-graph/scripts/refresh.py
 .claude/commands/hard-reset.md	16	canon-graph/scripts/refresh.py
 .claude/commands/ideology-audit.md	16	canon-graph/scripts/refresh.py
 .claude/commands/load-canon.md	15	canon-graph/scripts/refresh.py
@@ -121,7 +121,7 @@ file	line	reference
 .claude/commands/next-area.md	15	canon-graph/scripts/refresh.py
 .claude/commands/next-area.md	40	section-N/part-N/part-N-spec.md
 .claude/commands/next-area.md	41	section-N/section-N-spec.md
-.claude/commands/next-area.md	473	canon-graph/scripts/refresh.py
+.claude/commands/next-area.md	474	canon-graph/scripts/refresh.py
 .claude/commands/next-chapter.md	15	canon-graph/scripts/refresh.py
 .claude/commands/next-part.md	15	canon-graph/scripts/refresh.py
 .claude/commands/next-phase.md	16	canon-graph/scripts/refresh.py
@@ -140,11 +140,11 @@ file	line	reference
 .claude/commands/revise-area.md	16	canon-graph/scripts/refresh.py
 .claude/commands/revise-area.md	188	canon-graph/scripts/refresh.py
 .claude/commands/revise-chapter.md	16	canon-graph/scripts/refresh.py
-.claude/commands/revise-chapter.md	176	canon-graph/scripts/refresh.py
+.claude/commands/revise-chapter.md	184	canon-graph/scripts/refresh.py
 .claude/commands/rewind-to.md	17	canon-graph/scripts/refresh.py
 .claude/commands/run-canon-audit.md	16	canon-graph/scripts/refresh.py
 .claude/commands/run-canon-audit.md	44	canon-graph/scripts/refresh.py
-.claude/commands/run-canon-audit.md	95	canon-graph/scripts/refresh.py
+.claude/commands/run-canon-audit.md	96	canon-graph/scripts/refresh.py
 .claude/commands/section-spec.md	16	canon-graph/scripts/refresh.py
 .claude/commands/start-story.md	15	canon-graph/scripts/refresh.py
 .claude/commands/status.md	15	canon-graph/scripts/refresh.py
@@ -157,7 +157,7 @@ file	line	reference
 .claude/guardrails/tools/guardrail-canon-graph.md	89	canon-graph/scripts/ai_delta.py
 .claude/guardrails/tools/guardrail-canon-graph.md	91	canon-graph/scripts/prompt_delta.md
 .claude/guardrails/tools/guardrail-canon-graph.md	92	canon-graph/scripts/ai_delta.py
-.claude/skills/manual-and-weapon-style-law/SKILL.md	1027	cultivation/characters-ext.csv
+.claude/skills/manual-and-weapon-style-law/SKILL.md	1035	cultivation/characters-ext.csv
 .claude/skills/narration-novel-book-structure-law/SKILL.md	593	novel-starward-saga/phase-1/section-1/part-1/chapter-001/area-01.md
 .claude/skills/narration-novel-book-structure-law/SKILL.md	595	novel-starward-saga/phase-2/section-1/part-1/chapter-001/area-01.md
 .claude/skills/narration-novel-book-structure-law/SKILL.md	1040	phase-1/section-1/part-1/chapter-001/area-01.md

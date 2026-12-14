@@ -108,7 +108,8 @@ Part 28 Rule 20.8.1. The rules that bind:
   arrays and energy caches are set in italic like every item and are registered in the named-item
   register; their descriptive entries stay in `ledger-energy-relics-artifacts`.
 - **Not named items:** people, places, kingdoms, factions and institutions, and titles;
-  Named Moves and cultivation levels (bold-italic); events, research programs, scientific
+  Named Moves (Basic and Intermediate italic only, Advanced and higher bold-italic, Canon Amendment
+  2026-12-15) and cultivation levels (bold-italic); events, research programs, scientific
   frameworks, intelligence operations, routes and distances (each has its own ledger);
   species-language terms; category terms and tier labels from the numbered Parts.
 - **Documents and agreements go to the information ledger** (Rule 20.8.7). A named map,
@@ -143,7 +144,7 @@ Home of the rule: Part 40 Area 13. A monster is a living being and sits with per
 
 - **Roman type.** A Kind name and an Individual's name are set in roman. They are not italic (italic is
   for named items, and persons and species are not items, Rule 20.8.1(a)), and not bold or bold-italic.
-  A move a monster uses keeps the bold-italic Named Move form. A sentient monster's own-language term
+  A move a monster uses takes the Named Move form of its grade (Canon Amendment 2026-12-15). A sentient monster's own-language term
   follows Part 16 N16-14.
 - **Made by the 20.3 sequence.** The ledger scan of step one includes `ledger-character-monster/_index.md`.
   A wild beast is named by the local people in the Part 25 register of the region; a sentient monster by
@@ -158,7 +159,7 @@ Home of the rule: Part 40 Area 13. A monster is a living being and sits with per
 ## Move names
 
 Home of the rule: Part 42 Rule 42.12.2.3, the Move-Naming Law (Canon Amendment 2026-10-08), with Part 6 Area 6.2.
-A Named Move is not a named item (it stays bold-italic), but its name is an entity name and passes Check #17.
+A Named Move is not a named item (it is always named: Basic and Intermediate in italic only, Advanced and higher in bold-italic, Canon Amendment 2026-12-15), but its name is an entity name and passes Check #17.
 
 - **The law in short.** A move name belongs to the move and never to the situation in which it is called. It is one
   or two words (three only as the rule allows: at most 5 percent of a manual's moves, and Catastrophic or Mythic

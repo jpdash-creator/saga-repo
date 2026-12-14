@@ -29,6 +29,8 @@
 # (spaces counted) of the Chapter's written Areas. Both sides count the narration paragraphs only: the Area
 # Title Block, the Title Page and Chapter Header Block, date lines, scene breaks and line breaks are left out.
 # `write` refuses a text outside the band; `measure` reports it.
+# Condensed mode takes --spec-file <Chapter Spec .md> (read-only) on measure and write: a gap in the Area numbers is
+# accepted only where the spec marks that Area DROPPED.
 #
 # TWO MODES (--mode, default condensed):
 #   condensed  the original mode, for /chapter-builder: a condensed Chapter built from written Area files,
@@ -157,14 +159,33 @@ def area_files(phase: int, section: int, part: int, chapter: int, output_root: s
     return dx._sorted_numbered(folder, r"^area-(\d{2})\.md$")
 
 
-def source_length(phase: int, section: int, part: int, chapter: int, output_root: str) -> int:
-    """Characters of the Chapter's Areas: the narration after each Area's Reference line."""
+def dropped_areas(spec_text: str) -> set:
+    """Numbers of the Chapter Spec's Area blocks whose `Area status:` is DROPPED (a dropped Area keeps its number)."""
+    dropped, cur = set(), None
+    for line in spec_text.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
+        head = _AREA_HEAD_RE.match(line)
+        if head:
+            cur = int(head.group(1))
+        elif _HEAD_RE.match(line):
+            cur = None
+        elif cur is not None and _DROPPED_RE.match(line):
+            dropped.add(cur)
+    return dropped
+
+
+def source_length(phase: int, section: int, part: int, chapter: int, output_root: str, spec_text: str = "") -> int:
+    """
+    Characters of the Chapter's Areas: the narration after each Area's Reference line. A gap in the Area numbers is
+    accepted only where the Chapter Spec (spec_text) marks that Area DROPPED.
+    """
     files = area_files(phase, section, part, chapter, output_root)
     if not files:
         raise FileNotFoundError("no written Area .md files found for the Chapter; nothing to condense")
     numbers = [n for n, _p in files]
-    if numbers != list(range(1, len(numbers) + 1)):
-        raise ValueError(f"the Area files found are {numbers}; they should run from 1 with no gap")
+    missing = sorted(set(range(1, max(numbers) + 1)) - set(numbers) - dropped_areas(spec_text))
+    if missing:
+        raise ValueError(f"the Area files found are {numbers}; Area(s) {missing} are missing and not marked DROPPED "
+                         f"in the Chapter Spec (--spec-file)")
     total = 0
     for _n, path in files:
         text = dx._read_utf8(path)
@@ -210,11 +231,11 @@ def _strip_front(text: str) -> str:
 
 
 def measure(text: str, phase: int, section: int, part: int, chapter: int,
-            output_root: str = DEFAULT_OUTPUT_ROOT) -> tuple:
+            output_root: str = DEFAULT_OUTPUT_ROOT, spec_text: str = "") -> tuple:
     """(condensed chars, source chars, ratio, in band)."""
     text = _strip_front(text)
     condensed = _count(_body_paragraphs(text))
-    source = source_length(phase, section, part, chapter, output_root)
+    source = source_length(phase, section, part, chapter, output_root, spec_text)
     ratio = condensed / source if source else 0.0
     return condensed, source, ratio, MIN_RATIO <= ratio <= MAX_RATIO
 
@@ -353,7 +374,7 @@ def write_chapter(phase: int, section: int, part: int, chapter: int, text: str, 
                   phase_name: str = "", section_name: str = "", novel_part_name: str = "",
                   first_of_phase: bool = False, first_of_section: bool = False,
                   phase_epigraph: str = "", section_epigraph: str = "",
-                  output_root: str = DEFAULT_OUTPUT_ROOT, overwrite: bool = False) -> tuple:
+                  output_root: str = DEFAULT_OUTPUT_ROOT, overwrite: bool = False, spec_text: str = "") -> tuple:
     """
     Write the Chapter .md and .docx as a coupled pair into the Novel-Part folder. Returns (md path, docx path).
     Refuses, before any file is written: an empty chapter name; a Chapter text that breaks the structure above;
@@ -368,7 +389,7 @@ def write_chapter(phase: int, section: int, part: int, chapter: int, text: str, 
     text = _strip_front(text)
     paras = _paragraphs(text)
     _check_text(paras)
-    condensed, source, ratio, ok = measure(text, phase, section, part, chapter, output_root)
+    condensed, source, ratio, ok = measure(text, phase, section, part, chapter, output_root, spec_text)
     if not ok:
         raise ValueError(f"the condensed Chapter holds {condensed:,} of {source:,} characters "
                          f"({ratio:.1%}); it must hold {MIN_RATIO:.0%} to {MAX_RATIO:.0%}. Nothing was written.")
@@ -396,6 +417,7 @@ _AREA_HEAD_RE = re.compile(r"^###\s+Area\s+(\d+)\b", re.I)
 _HEAD_RE = re.compile(r"^#{1,3}\s")
 _TARGET_RE = re.compile(r"Size target:?\*{0,2}:?\s*(\d[\d,\.]*)", re.I)
 _STRETCH_RE = re.compile(r"Budget stretch:?\*{0,2}:?\s*(.+)", re.I)
+_DROPPED_RE = re.compile(r"^\s*(?:-\s+)?\*{0,2}Area status:?\*{0,2}:?\s*[*`]*DROPPED\b", re.I)
 
 
 def parse_spec_areas(spec_text: str) -> list:
@@ -777,7 +799,8 @@ def _build_parser():
                        help="condensed (default, /chapter-builder: condensed from written Area files) or whole "
                             "(/create-chapter: a Chapter written whole, word bands checked against --spec-file)")
         s.add_argument("--spec-file", default="",
-                       help="whole mode: the Chapter Spec .md (read-only) for Area size targets and stretches")
+                       help="the Chapter Spec .md (read-only): whole mode, Area size targets and stretches; "
+                            "condensed mode, the Areas marked DROPPED")
         s.add_argument("--text-file", required=True,
                        help="UTF-8 file holding the confirmed Chapter text (whole mode: with <!-- AREA NN --> markers)")
         for field in ("phase", "section", "part", "chapter"):
@@ -861,14 +884,15 @@ def main(argv=None) -> int:
     root = os.path.abspath(args.output_root)
     try:
         text = dx._read_utf8(args.text_file)
-        spec_text = dx._read_utf8(args.spec_file) if args.mode == "whole" else ""
+        spec_text = dx._read_utf8(args.spec_file) if args.spec_file else ""
         if args.command == "measure" and args.mode == "whole":
             res = measure_whole(text, spec_text, args.phase, args.section, args.part, args.chapter, root,
                                 args.accept_out_of_band)
             print(format_whole(res))
             return 0 if res["ok"] else 1
         if args.command == "measure":
-            condensed, source, ratio, ok = measure(text, args.phase, args.section, args.part, args.chapter, root)
+            condensed, source, ratio, ok = measure(text, args.phase, args.section, args.part, args.chapter, root,
+                                                   spec_text)
             print(f"condensed: {condensed:,} characters (spaces counted)")
             print(f"Areas:     {source:,} characters")
             print(f"ratio:     {ratio:.1%} (band {MIN_RATIO:.0%} to {MAX_RATIO:.0%})")
@@ -879,7 +903,8 @@ def main(argv=None) -> int:
             value = (dx._read_utf8(file_) if file_ else inline).strip()
             return "" if value.lower() == "unset" else value
         extra = (spec_text,) if args.mode == "whole" else ()
-        more = {"accept_out_of_band": args.accept_out_of_band} if args.mode == "whole" else {}
+        more = ({"accept_out_of_band": args.accept_out_of_band} if args.mode == "whole"
+                else {"spec_text": spec_text})
         md_path, docx_path = (write_chapter_whole if args.mode == "whole" else write_chapter)(
             args.phase, args.section, args.part, args.chapter, text, *extra, args.chapter_name,
             phase_name=args.phase_name, section_name=args.section_name, novel_part_name=args.novel_part_name,

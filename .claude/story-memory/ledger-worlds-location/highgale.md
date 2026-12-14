@@ -36,7 +36,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** East-south-east of the Aerie Palace, about 12 km direct (road about 15 km): a SKETCH value owned by `ledger-worlds-distance/_index.md` DIST-011 and not restated as canon here. No other distance is set.
+**Distance from Key Reference Points (Part 14 CMS):** East-south-east of the Aerie Palace, about 12 km direct (road about 15 km): a SKETCH value owned by `ledger-worlds-distance/_index.md` DIST-011 and not restated as canon here. No other distance is set. **Author ruling 2026-12-15:** Gale now lies west of Azure Sky; whether this bearing, the south-west road, the easterly and the smoke leaning west stand or turn round is OPEN-AUTHOR.
 **Travel Time from Key Points (Part 15):** SKETCH only: see `ledger-worlds-distance/_index.md` DIST-011 (from the Aerie Palace). Out of Elders' Rise the road bends west and climbs to the palace, an hour at a rider's pace (whether that hour and the hour from the palace down to the city are the same ground is not established). From the post below the Twinpost to Highgale is four days (`ledger-worlds-distance/_index.md` DIST-014).
 **Ambient Energy Class (Part 13 Area 2.3):** Not yet established (OPEN-AREA); no class is inherited from the plateau or the palace
 **Dominant Affinity Presence (Part 4):** Not yet established

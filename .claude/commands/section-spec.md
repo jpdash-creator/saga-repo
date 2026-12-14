@@ -350,10 +350,7 @@ presented before its Section Spec is confirmed.
    chain** the completion writes for the outgoing specs (Chapter, then Novel-Part, then Section,
    bottom-up) are not made here: the boundary command makes them in one write step at the last
    confirm of the chain, the new Chapter Spec's (Rule 9.4.4).
-   **On `[SKIP SPEC]`:** it writes the drafted spec the same way with Spec Status `DRAFT` (for a
-   substantial `revise`, `AMENDED-PENDING-RECONFIRM`, Part 38 Rule 3.5.2), sets the registry row Status to
-   match, and notes the skip in the spec's Audit and Settlement Notes (Rule 3.4.1). A DRAFT spec has no settling
-   power. **A `[SKIP SPEC]` stops the chain at this level:** no Novel-Part Spec or Chapter Spec in
+   **On `[SKIP SPEC]`:** this command keeps the draft only in `.claude/temp/spec-review/` for the author to pre-read, writes no spec file or registry row and leaves an existing spec as it was (Author ruling 2026-12-15). The skip is noted in the draft. **A `[SKIP SPEC]` stops the chain at this level:** no Novel-Part Spec or Chapter Spec in
    this Section can be built or revised until `[CONFIRM SPEC]`, and each refusal names
    `/section-spec`. No outgoing spec is completed, and the boundary command that was running can
    be run again.
@@ -493,7 +490,7 @@ Part 30 and the record leave a real branch):
     Novel-Part's movement, plus `SKIP — let AI decide`, each option with its thematic preview):
     (a) **Pacing**: Fast, Medium or Slow for the Novel-Part, with the planner's guidance stated
     in the question: fights are usually Fast, intrigue, deception, lore and thought are usually
-    Slow, dialogue is usually Medium, and it is always the author's call because it depends on
+    Medium with a high degree of immersion, dialogue is usually Medium, and it is always the author's call because it depends on
     the story; the planner offers its recommendation and the reason from the Novel-Part's
     movement. (b) **Word budget**: a figure for the Novel-Part offered from the Chapter list as a
     guide, with a plain chance to **raise** it ("raise it" is always one of the options, the new
@@ -637,8 +634,8 @@ for Section 8's last Novel-Part and then `/section-spec complete` for Section 8;
   `RETIRED`, every Novel-Part Spec and Chapter Spec build or revise in this Section is refused, and
   each refusal names `/section-spec` (Part 38 Rule 9.1.1). Specs already built under it keep the status
   they have; nothing flips automatically (Rule 9.4.2).
-- **`[SKIP SPEC]`** defers confirmation and keeps the work: the draft is written as `DRAFT`, the
-  registry row says `DRAFT`, the skip is noted in the Audit and Settlement Notes, and the chain stops here until
+- **`[SKIP SPEC]`** defers confirmation and keeps the draft only in `.claude/temp/spec-review/` for the author to pre-read, writes no spec file or registry row and leaves an existing spec as it was (Author ruling 2026-12-15);
+  the skip is noted in the draft, and the chain stops here until
   `[CONFIRM SPEC]`. The command can be run again.
 - **Built ahead and the story moved.** The built-against stamp is compared with reality at the
   boundary; only what the move touched is re-asked (Part 38 Rule 9.2.3).

@@ -23,7 +23,7 @@ Part 36 establishes the laws that ensure Starward Saga achieves this quality in 
 
 **Relationship to other Parts:** Part 36 does not replace, override or waive the technical compliance requirements of Parts 2 to 33, 35 and 39 (Parts 37 and 38 govern ledgers and specs, not prose form, and are outside this choice), or of the plain-words guardrail. It operates through them and chooses the form in which they are rendered (Area 14.1). An Area that satisfies all technical compliance but fails Part 36 is an Area that has built a technically correct skeleton with no living flesh on it. That is reported at Gate 1 Check #16 for the author's ruling. Part 36 is the law that the flesh must be present.
 
-**How the craft rules of this Part are read.** The craft rules of this Part are guidance posts. The writer may vary them within the Chapter Spec and may take creative liberty with how a scene meets them, and a deviation is reported as information, never as a FAIL. These limits stay hard: a contradiction of a canon fact or of a ledger, the content limits (Part 28 Area 12.3), a spec conformance or continuity breach, and the style bans (the em-dash, contractions in narration and in dialogue, and the like).
+**How the craft rules of this Part are read.** The craft rules of this Part are guidance posts. The writer may vary them within the Chapter Spec and may take creative liberty with how a scene meets them, and a deviation is reported as information, never as a FAIL. These limits stay hard: a contradiction of a canon fact or of a ledger, the content limits (Part 28 Area 12.3), a spec conformance or continuity breach, and the style bans (the em-dash, contractions in narration, and the like). Speech may contract (Part 29 Rule 29.2.1.1c; Canon Amendment 2026-12-15).
 
 ---
 
@@ -117,7 +117,7 @@ An Area that commits to no narrative tone — neither epic nor intimate, neither
 
 The following additional behaviors are also Part 36 violations. The list is explicitly non-exhaustive — the AI must use active judgment:
 
-- Summarizing in place of rendering — telling the reader an event happened at high speed instead of rendering the event
+- Summarizing in place of rendering — telling the reader an event happened at high speed instead of rendering the event. Summing up routine the reader has learned is lawful; fights, breakthroughs and turning decisions are never summed up (Rule 18.2.11; Canon Amendment 2026-12-15)
 - Dialogue used solely as an exposition vehicle, with no subtext, no relationship dynamic, and no emotional register beyond information transfer
 - Combat choreography narrated without physical or psychological weight
 - Character states described in past tense as background information when they should be rendered live, inside the scene
@@ -287,6 +287,8 @@ Every exchange in combat must leave a visible mark. Damage accumulates. Fatigue 
 >
 > He did not reach for more power. He let the dead hand drop, caught the hilt with the other, and slid his rear foot onto dry stone just before the veteran's shoulder came in. It struck his ribs and the pain went white, but his feet held. The veteran grinned, sure the young man was spent, and leaned his weight forward to end it.
 
+**Rule 6.2.5 — Threat and choice first (Canon Amendment 2026-12-15).** A fight leads with the danger and the choice facing the viewpoint. An effect may be shown before it is understood. The reader can follow what each side is trying to do without recalling any label. Every exchange stays on the page; mechanics, energy state and detection come where they change the threat, the choice or the result (Part 28 DP-1).
+
 ### 6.3 — Combination and Story Continuity
 
 The Four Combat Texture Requirements are not a checklist to be satisfied one by one. They operate simultaneously and are woven into the combat's natural movement. Their relative emphasis is governed by story continuity — a combat whose primary function is psychological revelation may dedicate more of its texture to CT-2 while still maintaining minimal CT-1, CT-3, and CT-4 presence. A combat whose primary function is world-building through the fight's environment may foreground CT-3 while still maintaining the others. The AI must use active judgment to weight the four requirements according to the scene's narrative purpose.
@@ -340,6 +342,8 @@ Every technology scene must have an internal arc: a problem, an attempt, a resul
 
 **TT-4 — Integration with Cultivation.**
 In scenes where both technology and cultivation are present or relevant — which in the dual-track world of the Starward Saga is most scenes involving characters of significant cultivation rank or in dual-track civilizations — the interplay between the two systems must be felt organically. The technology is not cultivation-neutral and the cultivation is not technology-blind. A character with significant cultivation operating technology feels the resonance or dissonance between the two systems. A technology designed for dual-track integration (Part 31) should feel integrated, not merely parallel. When a character operates technology that strains against their cultivation, or when cultivation enhances technology in unexpected ways, these interactions must be rendered physically and psychologically, not only mechanically.
+
+**Rule 7.2.1 — A system that carries plot gives evidence (Canon Amendment 2026-12-15).** The page establishes what people expect the system to do, what they observe when it does not, and what they can or cannot now do. A fault may look ordinary until physical evidence changes the reading. Observation, deduction and open question stay distinct, and separate questions are answered separately. Drafting guidance, judged and never counted.
 
 ### 7.3 — Combination and Story Continuity
 
@@ -451,6 +455,8 @@ Historical lore, cultivation tradition, religious and philosophical frameworks, 
 
 **Rule 11.2.4 — One new thing at a time.**
 This rule sets no count; it sets an order. Each term, name or Move that the reader has not yet met is met in use before the next unmet one arrives: acted on, felt or misread by a person in the scene. The only place where more than one may arrive together is the spec's planned debuts (Part 38 Rule 2.3.4, and the lore the Area block delivers under Rule 2.4.10).
+
+**Rule 11.2.5 — Consequence before classification (Canon Amendment 2026-12-15).** A rank, technique, rule or institution enters through what it lets someone do, stops them doing or costs them: what can be done in these conditions, what restrains it and who will notice. The formal label comes where knowing it changes the reader's understanding; a named move is still always named (Part 6 Rule 6.5.4). Cultivation reads through specific consequences for access, relationships and danger. Drafting guidance, judged and never counted.
 
 ---
 
@@ -727,7 +733,7 @@ If only one system is present or referenced, this dimension auto-passes.
 Result: `✓ DUAL-TRACK BALANCED — DT-1/DT-2/DT-3/DT-4 satisfied` or `N/A — single-system prose` or `REPORTED — [DT-1/DT-2/DT-3/DT-4 — description of the imbalance], for the author's ruling (nothing is blocked)`
 
 **Dimension 16-G — Own-Signature Test (Part 36 Area 17)**
-For each named recurring speaker with dialogue in the Area, ask: do this speaker's lines, read together, carry the voice their own registration records (Part 29 Rule 29.4.4.1)? The test is applied to enacted speech — sentence length and shape, fragment tolerance, subordination habits, idiom pool, punchline placement, disfluency profile — never to narrator assertions about how a line was delivered. The registered signatures are read as tendencies across the Area's lines, not as a formula for each line (Part 29 Rules 29.4.4.1 and 29.2.1.7, Canon Amendment 2026-10-08). A speaker is set against their own registration and against nothing else: speakers are never compared with one another, two voices that overlap are not a finding, and a comparison that bears on the people's relationship or on the story's impact is story material, not a test. If a speaker's lines contradict their recorded voice, or show none of it, without a governed voice-change event (Part 29 Rules 29.4.1.2 and 29.4.1.3), the dimension reports a departure, however strong the individual lines. Every departure from a speaker's own recorded voice comes to the author, for every tier, and the checker decides none of them; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under Part 43, or a slip, in which case the line is revised. (Canon Amendment 2026-12-12) This dimension is the qualitative twin of Part 29 Area 4's countable Own-Signature Test (audited as Check #19 element 19-3; §17.5).
+For each named recurring speaker with dialogue in the Area, ask: do this speaker's lines, read together, carry the voice their own registration records (Part 29 Rule 29.4.4.1)? The test is applied to enacted speech — sentence length and shape, fragment tolerance, subordination habits, idiom pool, punchline placement, disfluency profile — never to narrator assertions about how a line was delivered. The registered signatures are read as tendencies across the Area's lines, not as a formula for each line (Part 29 Rules 29.4.4.1 and 29.2.1.7, Canon Amendment 2026-10-08). This dimension sets a speaker against their own registration. The checker may also compare speakers to find voices that sound alike (Part 29 Rule 29.4.4.2 as amended, Canon Amendment 2026-12-15); that is fault DF-1 of Part 29 Rule 29.2.4.1, read at Check #4 under the Pattern Rule (Rule 29.2.4.2). Sharing a single trait stays lawful. If a speaker's lines contradict their recorded voice, or show none of it, without a governed voice-change event (Part 29 Rules 29.4.1.2 and 29.4.1.3), the dimension reports a departure, however strong the individual lines. Every departure from a speaker's own recorded voice comes to the author, for every tier, and the checker decides none of them; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under Part 43, or a slip, in which case the line is revised. (Canon Amendment 2026-12-12) This dimension is the qualitative twin of Part 29 Area 4's countable Own-Signature Test (audited as Check #19 element 19-3; §17.5).
 
 Result: `✓ VOICES HOLD — each of [N] named recurring speakers reads as their own registration` or `N/A — no named recurring speaker carries dialogue in the Area` or `REPORTED — [speaker]'s lines depart from their recorded voice — [brief description of the departure], for the author's ruling as an evolution or a slip`
 
@@ -781,7 +787,7 @@ The Voice and Variety block is the report-only companion (Part 35 section 4.4, R
 Result: `✓ VOICE AND VARIETY — none of the four target problems found` or `REPORTED — 16-K.[n] [problem]: "[quoted line]" ([Area]) — [description], for the author's ruling (nothing is blocked)` or `REPORTED — 16-K voice tag: "[quoted line]" ([Area]) — [how the narration departs from the tag]` or `REPORTED — 16-K person and tense (Rule 18.1.1): "[quoted line]" ([Area]) — [how the narration departs from third person, past tense], for the author's ruling (nothing is blocked)` or `NOTE — 16-K watchlist (Rule 18.2.8): "[quoted line]" ([Area]) — [listed entry or genre device], information only`
 
 **Named dimension 16-DP — Depth Pillars and Quota-Filler Test (Part 28 Area 4.2; Part 36 Area 14.5)**
-Report, on the Area (Area 2.4), any of the Ten Depth Pillars DP-1 through DP-10 (Part 28 Area 4.2) that the Area does not carry, and any number-led filler: a beat, disfluency, friction moment or closer inserted to satisfy a count rather than arising from the scene (Area 14.5; Area 17.4(b)). DP-2 includes the natural-speech standard (Part 29 Rule 29.2.1.7, Canon Amendment 2026-10-08): clipped, formulaic, tally-like or report-form speech, one sentence length throughout a scene, and a run of lines that each open on a vocative are quoted and reported here. Each finding is quoted and reported for the author's ruling. A Pillar a continued scene has not yet carried is reported open and judged at the scene's last Area (Area 2.4). This dimension never FAILs and blocks nothing; it is the one place the Depth Pillars and the quota-filler test are reported.
+Report, on the Area (Area 2.4), any of the Ten Depth Pillars DP-1 through DP-10 (Part 28 Area 4.2) that the Area does not carry, and any number-led filler: a beat, disfluency, friction moment or closer inserted to satisfy a count rather than arising from the scene (Area 14.5; Area 17.4(b)). DP-2 includes the real-speech standard (Part 29 Rule 29.2.1.7, Canon Amendment 2026-12-15): formulaic or tally-like speech, one sentence length throughout a scene, and a run of lines that each open on a vocative are quoted and reported here; fragments and broken speech are not faults. The four dialogue faults (sameness, briefing speech, traded one-liners, unanswered line) are read at Check #4, where a pattern fails (Part 29 Rules 29.2.4.1 to 29.2.4.3). Each finding is quoted and reported for the author's ruling. A Pillar a continued scene has not yet carried is reported open and judged at the scene's last Area (Area 2.4). This dimension never FAILs and blocks nothing; it is the one place the Depth Pillars and the quota-filler test are reported.
 
 Result: `✓ PILLARS CARRIED — DP-1 to DP-10 present on the Area, no number-led filler` or `OPEN — [Pillar] not yet carried; judged at the scene's last Area` or `REPORTED — [DP-n or quota-filler]: "[quoted line or location]" ([Area]) — [description], for the author's ruling (nothing is blocked)`
 
@@ -888,7 +894,7 @@ Paragraph after paragraph lands on the same closing shape: a neat aphorism, a ba
 *Countable enforcement:* the Closer-Variety Standard, Part 28 Area 13 (audited as Check #19 element 19-1; §17.5).
 
 **Vitality Sin 2 — Uniform Cadence.**
-Every speaker in the cast is given one delivery — clipped, epigrammatic, complete-sentenced, punchline at turn-end — in place of the voice their own registration records, so that soldiers, carters, clerks, smiths, grandmasters, and sovereigns all speak in the author's cadence and none in their own. A voice asserted by the narrator ("the way a blade goes into its sheath") does not count; each speaker's recorded voice must be enacted in the syntax itself, or it does not exist.
+Every speaker in the cast is given one delivery — clipped, epigrammatic, complete-sentenced, punchline at turn-end — in place of the voice their own registration records, so that soldiers, carters, clerks, smiths, grandmasters, and sovereigns all speak in the author's cadence and none in their own. A voice asserted by the narrator ("the way a blade goes into its sheath") does not count; each speaker's recorded voice must be enacted in the syntax itself, or it does not exist. (Canon Amendment 2026-12-15) Voice is traits with range, seen in what the speaker does to a conversation as much as in syntax (Part 29 Rules 29.4.1.4 and 29.4.4.5). Voices that sound alike are fault DF-1: a pattern of three or more in one Area fails Check #4 (Part 29 Rules 29.2.4.1 and 29.2.4.2).
 
 *Negative exemplar:* a smith diagnosing an instrument in polished court epigrams: "A biased beam can be argued with, Madam. A numb one just agrees with you." The clerk, the deputy, the smith, and the queen speak in one voice.
 
@@ -939,11 +945,11 @@ A craft-layer Authority Tier 0 rule lives at `.claude/guardrails/quality/guardra
 
 ### 17.4 — The Friction Floor Boundaries
 
-Authentic imperfection is achieved through: **interruption** (a speaker cut off by a speaker or by an event), **trail-off** (a sentence abandoned before its end), **self-correction** (a speaker revising mid-thought), **misreading** (a character taking another's meaning wrong, with the scene carrying the error), **unfinished thought**, and **plain unpolished sentences under pressure** — speech allowed to go flat, short, or graceless because the moment costs the speaker something.
+Authentic imperfection is achieved through: **interruption** (a speaker cut off by a speaker or by an event), **trail-off** (a sentence abandoned before its end), **self-correction** (a speaker revising mid-thought), **misreading** (a character taking another's meaning wrong, with the scene carrying the error), **unfinished thought**, and **plain unpolished sentences under pressure** — speech allowed to go flat, short, or graceless because the moment costs the speaker something. (Canon Amendment 2026-12-15) The open catalogue of Part 29 Rules 29.2.3.1 to 29.2.3.19 adds joking, teasing, dodging, late and literal answers, pet words and more; these belong to calm talk as well as to strain, and full sentences are not a rule of speech.
 
 Two boundaries are absolute:
 
-**(a) Never via contractions.** A contraction is barred in speech as in narration (Part 28 N28-13 and Part 29 Rule 29.2.1.1c as amended 2026-10-16). Disfluency in the Starward Saga is structural — broken, trailing, revised, or plain sentences — never orthographic. A contraction used to simulate looseness is not a friction beat and does not count toward the Friction Floor, and a contraction anywhere is a Part 28 violation.
+**(a) Never by a contraction alone (Canon Amendment 2026-12-15).** Narration never contracts; speech may, by the speaker's Contraction habit (Part 29 Rules 29.2.1.1c and 29.4.4.6). Disfluency in the Starward Saga is structural: broken, trailing, revised or plain sentences. A contraction alone is not a friction beat and does not count toward the Friction Floor (Part 29 Rule 29.4.4.4).
 
 **(b) Never as a mechanical quota-filler.** The Friction Floor is a floor for authentic humanity, not a checkbox. A disfluency must arise from the scene's pressure, the speaker's psychology (Part 26; EA-1 through EA-5), and the moment's stakes. A scene whose disfluencies read as inserted-to-pass — unmotivated, interchangeable, removable without loss — is reported for the author's ruling under Dimension 16-DP (Area 16.2). The cure for mechanical prose is never mechanical imperfection. The same holds for every numeric line in the Canon — see §14.5.
 
@@ -957,9 +963,9 @@ Two boundaries are absolute:
 |---|---|---|
 | 19-1 | Closer-Variety Standard (Part 28 Area 13) | The aphoristic-closer count in every window of three consecutive narration paragraphs of the Area, and the Area-wide aphoristic-closer rate — shown against the rule's per-window reference and its 25% reference rate (information only), with the scene-final paragraph exempt from the count |
 | 19-2 | Single-Statement Standard (Part 28 Area 13) | Insight-restatement stacks in the Area: every insight delivered more than once across the image, narration, and dialogue channels, in one Area or across the Areas of a continued scene, minus deliberate earned echoes — each unearned stack is shown as information |
-| 19-3 | Own-Signature Test (Part 29 Area 4) | Per-speaker prosody-signature conformance: each named recurring speaker's enacted syntax profile on the Prosodic Signature Menu items that speaker registered (PSM-1 to PSM-9, Part 29 Rule 29.4.4.1) shown as information against that speaker's own recorded signatures in the Area, and against no other speaker's |
-| 19-4 | Epigram Budget (Part 29 Area 4) | Polished maxims per speaker per scene (the Area): about 1 is the guide, and 0 for speakers whose established register is not epigrammatic |
-| 19-5 | Friction Floor / Human Texture Rule (Part 29 Area 4) | Authentic-imperfection beats in an Area that carries speech: the norm is at least a few (three is the guide post; Canon Amendment 2026-10-08, the earlier guide was 1), drawn from the §17.4 devices — contractions never count; read at the scene's last Area as information |
+| 19-3 | Own-Signature Test (Part 29 Area 4) | Per-speaker prosody-signature conformance: each named recurring speaker's enacted syntax profile on the Prosodic Signature Menu items that speaker registered (PSM-1 to PSM-9, Part 29 Rule 29.4.4.1) shown as information against that speaker's own recorded signatures in the Area; comparing speakers for sameness is fault DF-1 at Check #4 (Canon Amendment 2026-12-15) |
+| 19-4 | Epigram Budget (Part 29 Area 4) | Polished maxims per speaker per scene (the Area): about 1 is the guide, and 0 for speakers whose established register is not epigrammatic; neat one-liners traded back and forth are fault DF-3 at Check #4 (Canon Amendment 2026-12-15) |
+| 19-5 | Friction Floor / Human Texture Rule (Part 29 Area 4) | Authentic-imperfection beats in an Area that carries speech: the norm is at least a few (three is the guide post; Canon Amendment 2026-10-08, the earlier guide was 1), drawn from the §17.4 devices and Part 29 Rules 29.2.3.1 to 29.2.3.19 (Canon Amendment 2026-12-15) — a contraction alone never counts; read at the scene's last Area as information |
 
 **Unit of count.** In elements 19-1 to 19-5 and in Part 29 Rules 29.4.4.2 to 29.4.4.4, the counts run over the Area under audit (Part 2 Area 1; Area 2.4), and the scene-final paragraph is the last paragraph of the Area that ends its scene. Ceilings run on every pass; the floor of element 19-5 is reported open until the scene's last Area. A count that crosses its line is shown as information with its value, the line and the counting method, and is never auto-revised (Area 16.6(c)). The unit is stated once, in Part 2 Area 1; Part 28 N28-15 and the Part 29 Enforcement note point to it, and this note owns the Check #19 counting procedure.
 
@@ -1018,7 +1024,7 @@ The narration is third person, past tense, in Deep POV (Part 2 Area 4). Present 
 ### 18.2 — The Voice Rules
 
 **Rule 18.2.1 — Built from the registered mind.**
-In each POV segment the narration is assembled from that character's registered senses and thought pattern: the sense that leads and what registers first on entering a space, what the trade has trained the eye to see and what the blind spot lets through (L02); the mode of cognition, the grammar of self-address, what is counted, rehearsed or forbidden (L07). The test is the Part 39 POV Test and Head Test (Rules 39.6.1.1 and 39.11.1.1), which test a passage against this character's own registered perception (L02) and mind (L07) and against nothing else: take a stretch of description or interior narration from the segment, remove every proper noun, and ask whether what remains still carries that registration. It is judged and never counted.
+In each POV segment the narration is assembled from that character's registered senses and thought pattern: the sense that leads and what registers first on entering a space, what the trade has trained the eye to see and what the blind spot lets through (L02); the mode of cognition, the grammar of self-address, what is counted, rehearsed or forbidden (L07). The test is the Part 39 POV Test and Head Test (Rules 39.6.1.1 and 39.11.1.1), which test a passage against this character's own registered perception (L02) and mind (L07) and against nothing else: take a stretch of description or interior narration from the segment, remove every proper noun, and ask whether what remains still carries that registration. It is judged and never counted. (Canon Amendment 2026-12-15) The viewpoint governs selection, inference and error: details are chosen by what this character wants, fears, can read or is trying to hide in this moment. The narration keeps what the character perceives apart from what the character concludes from it. The character's habit of attention may make them miss something, and the miss may matter later. Where two characters share a habit (both count), the prose keeps each one's reason for it.
 
 **Rule 18.2.2 — Concrete before abstract.**
 Narration frames a thing by what can be seen, heard, touched or done before it says what the thing means, and it says what the thing means only where the concrete has not already carried it (Dimension 16-H). Where an image was available and the sentence reaches for an abstraction instead, that sentence is a finding. Area 17.2 gives the form: "The boy behind the woman was watching a bird." is a concrete detail trusted to land.
@@ -1027,7 +1033,7 @@ Narration frames a thing by what can be seen, heard, touched or done before it s
 A figure of speech (simile, metaphor, personification) is drawn from the material of the story's world and from the POV character's own trade and life, so that the comparison itself tells the reader who is looking. The sources are forge, road, weather, craft, rank, household and the technology of the setting. Figures taken from the lecture hall (models, frameworks, variables) or from a modern reader's daily life do not belong in narration. A figure earns its place by saying what the plain statement cannot, in fewer words or with more force; a figure laid over a sentence that was already clear is cut. A figure is not explained after it lands (Dimension 16-H), and one that has served is not used again in the Area unless it is a planted motif (Area 21); reuse is reported under Dimension 16-J. A paragraph usually carries one figure; a second figure in the same paragraph must change what the first shows. This is judged under Dimension 16-J Read 2 item (i), reported and never counted. This rule governs the source and use of images. Which words a sentence is built from stays with the plain-words guardrail (Check #22).
 
 **Rule 18.2.4 — The build varies; the finish follows the pressure.**
-Narration varies how its sentences and paragraphs are built: which element opens a sentence (the actor, the thing acted on, the sense, the thought), how a paragraph enters and how it leaves, when a run of plain statements is right and when one long accumulating sentence is right. The finish follows the pressure of the scene: a moment under strain may be written quick, plain or blunt, and a moment of ease may run long; the polish is not the same on every line, and a quiet paragraph is lawful where Part 28 Area 4.5 allows it. This is guidance for the drafter, a matter of judgment for Dimension 16-K.2, and a reported pattern under Dimension 16-J. Nothing in this Area measures sentence length, counts sentence shapes or sets a ceiling on either. Long sentences stay part of this novel's voice, short sentences are not a cure, and the plain-words guardrail's ruling on sentence rhythm is untouched.
+Narration varies how its sentences and paragraphs are built: which element opens a sentence (the actor, the thing acted on, the sense, the thought), how a paragraph enters and how it leaves, when a run of plain statements is right and when one long accumulating sentence is right. The finish follows the pressure of the scene: a moment under strain may be written quick, plain or blunt, and a moment of ease may run long; the polish is not the same on every line, and a quiet paragraph is lawful where Part 28 Area 4.5 allows it. This is guidance for the drafter, a matter of judgment for Dimension 16-K.2, and a reported pattern under Dimension 16-J. Nothing in this Area measures sentence length, counts sentence shapes or sets a ceiling on either. Long sentences stay part of this novel's voice, short sentences are not a cure, and the plain-words guardrail's ruling on sentence rhythm is untouched. (Canon Amendment 2026-12-15) Syntax follows the pressure: sentences accumulate when perception or effort accumulates, and at an irreversible moment (an assumption fails, something cannot be undone, attention narrows) a short sentence may break in. In the aftermath the prose may take time over what the crisis kept the character from noticing. This is judged guidance, never counted.
 
 **Rule 18.2.5 — No lecture.**
 Information reaches the page in the order the POV mind meets it: the thing seen, the thing wondered, the thing recalled, the thing concluded, each set off by the scene. It is never arranged in textbook order (a definition, then its parts in list order, then an example, then the implication), and the narration never addresses the reader as a student. The rule reaches every kind of content: mechanics, politics, history, feeling. The Exposition Ceiling (Area 3) is the reference line for explanatory runs, shown as information; this rule is the craft behind it (Sin 5).
@@ -1043,6 +1049,12 @@ The author keeps a short watchlist of stock gestures, stock phrases and genre tr
 
 **Rule 18.2.9 — Plain vocabulary and clear pictures (plain vocabulary, 2026-10-06).**
 The narration is built from everyday words: where a plainer word exists it is used, and a heavy, formal, literary or rare word stays only where the story needs it. One word carries one meaning in an Area (the same word is not used for two things). A special practice, blow, custom or object is shown by what people do and see, a picture over a bare label. A special or invented word is explained by the scene in one plain clause at its first use, one new special term at a time, and several special terms are not stacked in one sentence or one speech. A figure of speech must be clear at first read; one that stops the reader is cut. Canon terms (realm, move, place and Part 3 names) stay as they are. This rule governs words and clarity only: sentence length, rhythm and the finish of a passage stay with Rule 18.2.4, and imagery and sensory depth stay in full. The checks sit with the plain-words guardrail (Check #22).
+
+**Rule 18.2.10 — The mind sets how the paragraph moves (Canon Amendment 2026-12-15).** A segment advances the way its viewpoint thinks: by checking a detail and revising a conclusion, by hearing a change and answering it, by testing whether something will hold. The method comes from the character's own registration (Part 39 L02, L07); this law assigns none. Narration binds to the Directness Rule (plain, not roundabout). A character's inner thought is mostly direct too, but may behave like that character's speech as Part 29 defines it.
+
+**Rule 18.2.11 — Distance follows what is at stake (Canon Amendment 2026-12-15).** Narration may cover a morning, a district or a routine the reader has learned in a few broad sentences. It moves close when the viewpoint meets an exception, takes a risk or changes a belief. A routine is played in full when the reader needs to learn it or when doing it is itself the meaningful act. Fights, breakthroughs and turning decisions are never summed up.
+
+**Rule 18.2.12 — The viewpoint's question (Canon Amendment 2026-12-15).** Each viewpoint meets a different problem. Before drafting, the drafter writes, as a working note, the question this viewpoint is trying to answer (the healer: why does this wound not behave; the captain: why did help come late). Observations are chosen to answer it, to mislead the character or to show what the question leaves out. Two viewpoints on one event carry different questions. The author is not asked for it and no spec field records it.
 
 ### 18.3 — What the Gate Reports
 
@@ -1068,6 +1080,7 @@ The narration is built from everyday words: where a plainer word exists it is us
 - A smirk, or a smile that does not reach the eyes ("smirked", "did not reach his eyes").
 
 *Phrases and figures*
+- Speech given physical weight, as an object that stands, lies, is carried or set down ("the sentence stood", "set the words down") (Canon Amendment 2026-12-15). Watched and reported, never a FAIL; earned when the figure comes from this viewpoint's own trade or registration.
 - A wave of feeling that washes over a character ("washed over him", "washed over her").
 - A mixture of two feelings ("a mixture of", "a mix of").
 - Air or silence given weight ("the air grew heavy", "the air crackled", "deafening silence").
@@ -1087,6 +1100,18 @@ The narration is built from everyday words: where a plainer word exists it is us
 - The breakthrough forced in the middle of a fight by the danger of losing. Earned when the build toward it was visible beforehand (Rule 27.4.2) and it is a life event with its cost (Area 5), not a rescue.
 - The voice in the heirloom, the bonded relic or ancestor who answers whatever the hero needs to know. Earned when the voice can be wrong, can refuse, wants something and cannot answer on demand (Part 12, the bonding rules).
 - The invention that works the first time in the hour of need. Earned when the failures that came before are on the page and the result carries a cost (Area 7, TT-3).
+
+**Rule 18.3.1 — Review questions (report only) (Canon Amendment 2026-12-15).** These questions are for the drafter, the editor and the reviewer. At Gate 1 they are report only: none passes, fails or blocks, and the check count stays 24.
+- Q1: Could this paragraph pass unchanged into another viewpoint? What observation, inference or omission would make it this one's?
+- Q2: Swapped, would the two viewpoints notice different things and make different mistakes?
+- Q3: What does the reader get here and only here? Does a repeat do something it could not do the first time?
+- Q4: Without the technique names, can the reader say what the character is trying to do and what failure costs?
+- Q5: Read a calm passage and a crisis passage aloud: can you hear where attention changes?
+- Q6: Is the reader curious about the character's uncertainty, or lost about the basic situation?
+- Q7: Where does the narrator move closer, and what becomes visible there?
+- Q8: What became possible, forbidden, conspicuous or costly through this power?
+- Q9: Can the reader follow the evidence from a failure to a decision, and tell which part is still provisional?
+- Q10: Does the sentence after a strong image change understanding, or only confirm it?
 
 ### 18.4 — Gate 1 Hook and Hand-Offs
 
@@ -1132,7 +1157,7 @@ The narration is built from everyday words: where a plainer word exists it is us
 - The mind keeps its habit (Rule 18.2.1): it counts the knocks, and the last line shows it is still counting.
 - One figure only (Rule 18.2.3): the river leaning on the gate. Nothing else is dressed.
 - Fear is not named (Rule 18.2.6): it is the pin singing, the arms shaking and the counting that will not stop.
-- Speech is double-quoted and italic (Rule 29.2.1.1); this passage's speech uses no contraction, as Rule 29.2.1.1c requires. The thought, *Now,* is italic and present tense, which Rule 18.1.1 allows for thought.
+- Speech is double-quoted and italic (Rule 29.2.1.1); this passage's speech happens to use no contraction; speech may contract by the speaker's habit and narration never does (Rule 29.2.1.1c, Canon Amendment 2026-12-15). The thought, *Now,* is italic and present tense, which Rule 18.1.1 allows for thought.
 - It closes on the mind's own habit and not on a line about what the night meant.
 
 *Passage 3, after (158 words):*
@@ -1229,6 +1254,8 @@ The turn comes from what the scene has planted: a want set against the situation
 
 **Rule 20.2.3 — Release is placed.**
 Inside one scene the release comes at a chosen beat: after the turn, at the point the reader has most wanted it, or a beat later than expected when the delay is what the scene is about. A short passage after it shows what it cost or changed (a hand that will not open, a silence in the room), so that the reader feels the pressure go before the scene moves on. Pressure across an Area and a Chapter is Area 25, and suspense is Rule 22.2.4.
+
+**Rule 20.2.4 — Each step reveals something of its own (Canon Amendment 2026-12-15).** When narration walks through a series of places or actions that do the same work, keep the ones that each show something different (a sight, a fact, a person solving a problem) and fold or cut the rest. Drafting guidance, judged and never counted.
 
 ### 20.3 — Openings and Closings Differ
 
@@ -1352,6 +1379,8 @@ A question left open when an Area or a Chapter closes is a planned choice (Rule 
 
 **Rule 22.2.7 — Misdirection Stays Honest.**
 A false lead is built from true, well-rendered detail that a person can misread. Someone in the story makes the false impression (Part 24 N24-8); the narration does not.
+
+**Rule 22.2.8 — Oriented and fair (Canon Amendment 2026-12-15).** Through the scene, not only at its opening, the reader knows whose it is, what they want now and what they know well enough to act on; a larger cause may stay hidden. Where the viewpoint keeps back something they know, the page shows why (attention elsewhere, reluctance, a more pressing danger), within Rule 22.2.3. Observation, inference and mistake read as different things. Review test (report only): is the reader curious about the character's uncertainty, or lost about the situation?
 
 ### 22.3 — What the Gate Reports
 
@@ -1538,6 +1567,8 @@ The first Area of the novel shows, within its first paragraphs, the narrator's v
 
 ### 26.3 — Closings
 
+**Rule 26.2.6 — The question follows the sign (Canon Amendment 2026-12-15).** An opening may be quiet and patient, but shorter is the distance from the first irregularity to the viewpoint noticing or asking about it: that comes before the opening moves on to unrelated business. Drafting guidance, judged and never counted. Review test (report only): how far is the first sign from the first question?
+
 **Rule 26.3.1 — Land, Then Pull.**
 A closing delivers a complete experiential moment (Part 2 §1.4.2) and leaves one pull forward: a question, a cost, a decision, a change of state or an image. The pull is the Closing type the spec plans (Rule P2-Area-4): cliffhanger, turn or reveal, resolved, quiet landing, or question left open.
 
@@ -1563,6 +1594,8 @@ A thread that returns after a cut to another thread opens on what is unresolved 
 
 **Rule 26.4.4 — Thread Return (report only).**
 A thread that has been off the page longer than the stretch the author sets is listed when the Chapter opens, under Threads Carried In in the chapter spec (Part 38 template section 1), with a planned re-entry beat, and it is reported at Section close beside the POV report (Part 38 Rule 3.7.2). The stretch is the author's to set, for one thread or for the story; for one thread it may be written as a per-thread note in the threads table of the Section Spec (Part 38 Rule 10.3.4), and that note reads `unset` until the author sets it; where none is set, nothing is reported. The report is information: it sets no quota and no limit, raises no warning and blocks nothing, and a thread may stay off the page as long as the story needs. The re-entry itself is written under Rules 26.4.1 and 26.4.3.
+
+**Rule 26.4.5 — A retelling changes the event (Canon Amendment 2026-12-15).** A detail, fact, object or gesture is repeated only when its function changes. When an event already witnessed or told is told again (a later scene, another viewpoint, another audience), the prose gives what is new: what this teller or listener knows, what now depends on it, what happens next. Facts the reader already holds are carried in a line, and a return through another viewpoint earns its place only when it changes understanding or the decision open. Review test: what can the reader get only here? A retelling across Chapters that changes nothing is reported and never fails.
 
 ### 26.5 — What the Gate Reports
 

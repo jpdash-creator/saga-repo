@@ -311,7 +311,7 @@ A settlement's size is set by the Kingdom it stands in, not by the settlement's 
 
 Every size and separation figure in this table is a SKETCH value: a guide that does not bind a scene until the author or a scene fixes it.
 
-| Settlement | In a Km-1 to Km-5 Kingdom (500 km to 5 Mm) | In a Km-6 to Km-8 Kingdom (5 to 30 Mm) | In a Km-9 or Km-10 Kingdom (above 30 Mm) | Separation from Nearest Same-Type (centre to centre) | Notes |
+| Settlement | In a Km-1 to Km-5 Kingdom (county size to 5 Mm) | In a Km-6 to Km-8 Kingdom (5 to 30 Mm) | In a Km-9 or Km-10 Kingdom (above 30 Mm) | Separation from Nearest Same-Type (centre to centre) | Notes |
 |---|---|---|---|---|---|
 | Village (V-1 to V-10) | 10 m to 1 km | 10 m to 2 km | 10 m to 5 km | 1–10 km | Hamlet to large village core. Small settlements cluster. A Village at the top of its range may span a small valley. |
 | Town (T-1 to T-10) | 500 m to 8 km | 1–20 km | 2–50 km | 20–200 km | Towns govern surrounding Villages. Markets outside the walls count. |
@@ -319,7 +319,7 @@ Every size and separation figure in this table is a SKETCH value: a guide that d
 | Lesser Capital (K-1 to K-4) | 1–30 km | 2–80 km | 5–250 km | 50 km to 1 Mm | Seat of a district, county, region or province inside a Kingdom (Part 13 Area 6). Sized between a Town and a City. |
 | Capital (K-5 to K-10) | 10–120 km | 30–600 km | 100 km to 10 Mm | One per Kingdom; the nearest other Capital lies in the next Kingdom | Seat of a Kingdom, a major Kingdom, an Empire, a continent, a World or a multi-World polity. At the top of the last column a Capital can be a city the size of a World (about 10 Mm). |
 
-**Reading the table.** The top figure in each column is smaller than the smallest Kingdom of that column (500 km, 5 Mm, 30 Mm), so the Area 3.3 cap holds for every Kingdom in the band. A Capital of an Empire (K-7 and above) uses the column that matches the Empire's span, E-1 to E-3 in the Km-6 to Km-8 column and E-4 and above in the Km-9 to Km-10 column, and the Empire's Territory Extent in Area 3.3 is its cap. Two settlements of the same type never overlap, so their separation is at least the sum of their radii, and for two settlements of one Kingdom the separation never exceeds the Kingdom's Territory Extent. A settlement outside the Kingdom column it belongs to is recorded with its reason in its ledger entry. A settlement that belongs to no Kingdom takes the column of the Kingdom or Empire whose territory holds it, or the column its ledger entry names.
+**Reading the table.** The top figure in each column is smaller than 500 km, 5 Mm and 30 Mm in turn; in a Kingdom smaller than its column top (a county-size Km-1), the Area 3.3 cap cuts the range to the Kingdom's own extent (Canon Amendment 2026-12-15). A Capital of an Empire (K-7 and above) uses the column that matches the Empire's span, E-1 to E-3 in the Km-6 to Km-8 column and E-4 and above in the Km-9 to Km-10 column, and the Empire's Territory Extent in Area 3.3 is its cap. Two settlements of the same type never overlap, so their separation is at least the sum of their radii, and for two settlements of one Kingdom the separation never exceeds the Kingdom's Territory Extent. A settlement outside the Kingdom column it belongs to is recorded with its reason in its ledger entry. A settlement that belongs to no Kingdom takes the column of the Kingdom or Empire whose territory holds it, or the column its ledger entry names.
 
 ---
 
@@ -329,10 +329,10 @@ Territory Extent is the longest reach of a territory, measured along the surface
 
 | Location Tier | Territory Extent | Notes |
 |---|---|---|
-| Kingdom (Km-1 to Km-5) | 500 km – 5 Mm | Governs a continent segment of a planet |
+| Kingdom (Km-1 to Km-5) | County size (Km-1 floor) – 5 Mm | From a county or province (Part 13 Area 6) up to a continent segment of a planet (Canon Amendment 2026-12-15) |
 | Kingdom (Km-6 to Km-8) | 5–30 Mm | Full continent, several continents, or World-spanning; spans most of a planet |
 | Kingdom (Km-9 to Km-10) | Above 30 Mm, up to 10 light-years (neighboring star systems, Area 3.5) | Extends beyond a single World: World plus orbital bodies (Km-9); multiple Worlds within or across Star Systems (Km-10) |
-| Empire (E-1 to E-3) | 30 Mm – full planetary scale | Continental, multi-continental or full-World Empire; spans most of a planet |
+| Empire (E-1 to E-3) | 5 Mm – full planetary scale | Continental, multi-continental or full-World Empire; spans most of a planet (Canon Amendment 2026-12-15) |
 | Empire (E-4) | Full planetary scale up to about 500,000 km (orbital bodies and moons, Area 3.4) | A World plus its orbital bodies, moons, and near-space infrastructure |
 | Empire (E-5) | 1–50 AU | Governs a full Star System and its bodies; multi-planet governments occupy the lower end, from 1 AU |
 | Empire (E-6) | 1–10 light-years (neighboring star systems, Area 3.5) | Controls multiple Star Systems |
@@ -549,8 +549,8 @@ Formation arrays (Part 12, Area 7) project their effects across bounded spatial 
 
 | Array Tier | Standard Effect Radius | Maximum Achievable Radius (optimal CPM and placement) | Notes |
 |---|---|---|---|
-| Tier 1 (Mortal Grade) | 1–50 m | ~200 m | Room to compound scale; cultivation chambers and sect protection |
-| Tier 2 (Xiantian Grade) | 1–5 km | ~10 km | Sect ground to Town-scale; battlefield suppression arrays |
+| Tier 1 (Mortal Grade) | 1–50 m | ~200 m | Room to compound scale; sect protection (Canon Amendment 2026-12-14) |
+| Tier 2 (Xiantian Grade) | 1–5 km | ~10 km | Sect ground to Town-scale; battlefield suppression arrays; cultivation chambers, held to a room (Part 3, Area 14.6) (Canon Amendment 2026-12-14) |
 | Tier 3 (Core Grade) | 100–300 km | ~1,000 km | Regional-scale arrays; City and Capital protection formations |
 | Tier 4 (Divine Grade) | 10,000–30,000 km | Full planetary scale | Planetary-scale energy networks; orbital array systems |
 | Tier 5 (Primordial) | Star system scale | Multi-system scale | Beyond standard governance; Part 28 required |

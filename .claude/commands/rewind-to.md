@@ -53,7 +53,10 @@ Corresponds to canon command `[REWIND TO: ref]` (C-16).
    Chapter, Novel-Part, Section and Phase rows are recomputed from the rows that remain, and
    the Current Position block is rewritten from the last surviving Area, its date and its Phase
    Day; the Baseline tables (epoch, months, weekdays, fixed days, birth years, planned windows)
-   are not touched. The same reconcile step also performs the Part 38 spec rollback: every spec,
+   are not touched. The Manual Ledger rolls back too (Part 42 Rule 42.10.10.3): on the rows the
+   archived text first wrote, `first_area` returns to `Not yet established`, and the rows it added to
+   `ledger-named-moves` and `ledger-named-items` for them are removed; `/restore-archive` reverses
+   this. The same reconcile step also performs the Part 38 spec rollback: every spec,
    of all three kinds (Section Spec, Novel-Part Spec and Chapter Spec), **survives** the rewind,
    and every Area block of a Chapter Spec after the target reference rolls back to match the
    surviving record (`WRITTEN` → `PLANNED`, each with a variance note recording the rewind);

@@ -23,13 +23,13 @@
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
 **Physical Description:** Visible from the Azure Sky Palace platform on clear mornings as *"a dark and irregular line above the plain."* The air above the passes moves in patterns that experienced cultivators can read for weather prediction. The range is the source of the Lyraen River's headwaters.
-**Cultural Association (Part 25):** A pilgrimage tradition — citizens of many kingdoms undertake a pilgrimage to one or more Windward Range passes as a personal threshold rite; routes protected together under the Northern Accord; the range is the northern boundary of civilization on the continent's central spine
+**Cultural Association (Part 25):** A pilgrimage tradition — citizens of many kingdoms undertake a pilgrimage to one or more Windward Range passes as a personal threshold rite; routes protected together under the Northern Accord; the range is the boundary of civilization on the continent's central spine (the earlier "northern" is OPEN-AUTHOR since the Author ruling 2026-12-15)
 
 ---
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** North of the Azure Sky Palace platform, in line of sight on clear mornings; distance not established; separates Central Highlands from Northern Frozen Marches
+**Distance from Key Reference Points (Part 14 CMS):** Runs from the south-west through the west to the north-west of Azure Sky (`[ASKED]` Author ruling 2026-12-15); seen from the Azure Sky Palace platform, in line of sight on clear mornings (its bearing from the platform, recorded before as north, is OPEN-AUTHOR); distance not established; separates Central Highlands from Northern Frozen Marches
 **Travel Time from Key Points (Part 15):** Not yet established — mountain passes require traversal; seasonal accessibility to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Class 4–5 (high ambient energy; cultivation-dense mountain system; Class 5–6 in sect-held valley approaches)
 **Dominant Affinity Presence (Part 4):** Wind (dominant — the range generates the winds that define the Eastern Windward region and Gale Kingdom's affinity culture); ambient wind-energy concentration
@@ -75,6 +75,8 @@
 **From the Azure Sky Palace's west-edge platform.** The Range lies along the north as the far edge of what can be seen: in the last dark hour it is a dark, irregular line, no blacker than the sky above it but surer, with a few stars over it. Between the Range and the city lies the Azure Sky Kingdom's plain (`azorion.md` §5.1), and a pale road crosses the plain and runs out toward the Range. Nothing north of the Range's near edge is established from here: no pass, pilgrim, patrol, formation, village or forest. The distance from the platform to the Range is not stated.
 
 **Ruling, 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)), verbatim:** **"One range running west to east along the north of both kingdoms. The Windward Pass cuts its southern flank north-north-east of Azorion; the Aerie Plateau is tucked under its eastern stretch; Gale's 'climb' is through the Stormbreak Foothills on the Range's southern side."** The pass, the plateau and the foothills are placed against the Range as the ruling says (`windward-pass.md` Section 2, `aerie-plateau.md` §5.1, `ledger-worlds-location/gale-kingdom.md` §5.1). The ruling sets no length and no distance, and the distance from the platform to the Range is still not stated.
+
+**Author ruling 2026-12-15 `[ASKED]` (replaces the 2026-10-18 words above).** The Range runs from the south-west through the west to the north-west of Azure Sky. Gale is its central mountain country. Brackenhold stands at its north-western end, in rocky medium mountains. **OPEN-AUTHOR:** whether any of the Range also runs east across the north, behind Skyvein Forest. Until that is ruled, these have no settled ground: the platform view to the north (above, and `azorion.md`), the Windward Pass "north-north-east of Azorion" and the Twinpost, storm weather "on the Range to the north", and the Aerie Plateau "under its eastern stretch".
 
 ### 5.2 — Distinctive Sensory Signature (axis 12)
 

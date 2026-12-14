@@ -69,8 +69,8 @@ fallback.
    and the last Area of the previous Chapter (or its Chapter file, when that Chapter was built whole)
    when this is the Chapter's first, in full from the written `.md` files — so the voice you carry on is the voice on the page; (g)
    `narration-dialogue-and-social-interaction-law` Area 2 (Part 29: dialogue format, the
-   em-dash ban, the contraction rule (barred in narration AND in speech, Canon Amendment 2026-10-16) and Rules 29.2.1.7 and 29.2.1.7a, natural and flowing speech) and `narration-novel-book-structure-law` Areas 2 to 4 (Part 2:
-   conversation, combat and bold-italic Named Moves, point of view), the rules Gate 1 Checks 3,
+   em-dash ban, the contraction rule (narration never contracts, speech may), Rules 29.2.1.7 and 29.2.1.7a on real speech, the variation catalogue of Rules 29.2.3.1 to 29.2.3.19, the four faults and Pattern Rule of Rules 29.2.4.1 to 29.2.4.6, and each speaker's voice record under Rules 29.4.4.5 to 29.4.4.8, Canon Amendment 2026-12-15) and `narration-novel-book-structure-law` Areas 2 to 4 (Part 2:
+   conversation, combat and Named Moves, point of view), the rules Gate 1 Checks 3,
    4, 5, 9 and 12 test; (h) the reference passages in `narration-novel-thematic-law` Area 18.4,
    read as a model of the voice in kind and never in wording: they are invented and not canon, and
    no line, image or event from them is reused. Gate 1 Check #16 also tests the Ten Depth Pillars DP-1 to DP-10 (Part 28 Area 4.2) and the quota-filler test (Part 36 Area 14.5) as a named dimension, reported for the author's ruling; draft to them.
@@ -155,26 +155,36 @@ fallback.
   only, never petitions. Canon terms (realm, move and place names, Part 3 terms) stay as they are. **What
   this rule does not touch:** sentence length (short, medium and long all stay lawful), every character's
   rhythm, habits and speech pattern (the ledgers and Part 29 decide), imagery, sensory anchors and the
-  Depth Pillars, contractions (barred everywhere, narration and speech) and the em dash rule. It changes words, never events, names, order,
+  Depth Pillars, contractions (narration never, speech by habit) and the em dash rule. In speech the rule keeps plain words, explained special terms and no jargon wall, and drops the one-word-one-meaning tally, the figure-must-parse test and filler counts, so puns, muddled sayings and pet words live (Part 29 Rule 29.2.1.6, Canon Amendment 2026-12-15). It changes words, never events, names, order,
   length or structure.
 - Follow `guardrails/quality/guardrail-tier0-narrative-quality.md` (Part 36, primary reference
   `narration-novel-thematic-law`): the scene must be living, not a
   technically-accurate lecture. Technical correctness and narrative feel are both mandatory
   — never trade one for the other silently.
-- **Dialogue craft (Part 29 Rules 29.2.1.7 and 29.2.1.7a, Canon Amendments 2026-10-08 and 2026-10-16).** Write speech that sounds like a person
-  talking. Vary sentence length within a speech and across the scene; clipped, formulaic, tally-like and report-form
-  speech is a fault. Use subordinate clauses, interruptions, trailing off, self-correction and breath-broken speech. The
-  moment sets the manner: a calm exchange runs long and courteous, a tense one is tighter but still in full sentences, mortal
-  danger is breath-broken with shouted names, orders, curses and taunts, grief is unfinished, a command is complete and
-  steady. Combat speech is not required to be short or sparse. Do not address the listener by name or title in every
-  sentence, and do not open run after run of lines on a vocative; use a form of address where a person would, in the
-  form Part 29 Area 16 and the ledger give. Aim for a few friction beats in the Area (Rule 29.4.4.4), each from the
-  scene and never inserted to meet a count. A registered voice (prosodic signatures, a Tier D `F` and `PSM` code, a
-  conduct habit such as counting) is a set of traits delivered in natural speech, never a sentence formula.
-  **NO contraction anywhere, in speech or in narration** (Rule 29.2.1.1c as amended 2026-10-16; the dialogue allowance of
-  2026-10-08 is reversed): mandatory, a Gate 1 pass/fail item. The em dash stays barred everywhere.
-  **Flowing Dialogue Standard (Rule 29.2.1.7a, Canon Amendment 2026-10-16), self-check before hand-off: full grammatical sentences; speakers answer and build on the previous line; a turn may be one full sentence or several, as the moment needs, and a short reply is allowed whenever a short reply is what a person would say (Rule 29.2.1.7a(3), Canon Amendment 2026-11-01); no chain of clipped fragments; no statement-comma-clipped-jab pattern; intensity from rhythm, vocabulary and sentence length, never fragmenting. Word-cap pressure is met by cutting other material, never by clipping speech. Anti-patterns: "Quiet hedge! Not a thing in it!" and "Tighter above the elbow. Twist it till she swears." Gate 1 FAILs it.**
-- **Directness Rule (Canon Amendment 2026-11-01; `guardrails/quality/guardrail-plain-language.md` Part "Directness"; Gate 1 Check #22 element 22-D).** The author (2026-11-01, binding): "Statements, narration, dialogue are expected to be simple and straightforward and not roundabout. It can be short or long, does not matter." "Gestures and figurative language, comparisons and similes will do but do it straightforward, not roundabout. No extra clauses and no unusual or formal wording." "Medium detail: do not be rigid; you can use details; just do not do round about. Clean, clear English, plain English, no extra clauses." Write clean, clear, plain English, the way a person would say or tell it. Simple and straightforward, never roundabout; it can be short or long, the length does not matter. (1) No extra clauses: do not add words that say what the sentence or scene already makes clear. (2) No formal, stiff or unusual wording or word order (faults: "for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; right: "Let me read it standing."). (3) Gestures and body detail are welcome at a medium level; do not stack many onto one moment and do not explain them. (4) Similes and comparisons are fine when plain and straightforward; none that wanders or needs a second clause to land. (5) Sentence length is not counted or capped. (6) No contractions. (7) Test: could a reader take each sentence in on the first read, and would a person say or write it this way? The Contextual Earning Declaration (Beat Before / the Beat / Beat After) is a planning and reporting device, never a reason to explain a beat in the prose. Author's calibration: Corin, "I have the Grand Marshal's report. Let me read it standing."; Aalia at the Gate, medium detail, "Aalia crossed the threshold first, a pace ahead of her husband. She stopped, hands open at her sides. Valia saw it: not a guest's distance, not a queen's. A new one."; "She asked Mear how the roll stood. He answered without looking up." Self-check each paragraph before hand-off against the test in (7). Read `.claude/agent-memory/area-maker/feedback_directness_rule.md` before drafting.
+- **Dialogue craft (Part 29 Rules 29.2.1.7, 29.2.1.7a, 29.2.3 and 29.2.4, Canon Amendment 2026-12-15).** Speech sounds like
+  real people talking. Full sentences are not a rule. Trail-offs, broken starts, interruptions, self-correction,
+  fragments, jokes, teasing, dodging, late and literal answers, pet words, silence or action as a reply and many other
+  variations are wanted (Rules 29.2.3.1 to 29.2.3.19, an open catalogue and no checklist), each chosen by the speaker's
+  behaviour traits, audience, authority and breath. Decide first what each speaker notices, wants, asks and resists, and
+  let the sentence shape follow. A small exchange may stay small. Informal speech fits this world (oaths, idiom, rough
+  talk, teasing); no modern Earth slang. A few spoken lines may stand with no action or thought around them when the
+  speaker is clear (P29-10). Do not address the listener by name or title in every sentence; use the form Part 29 Area 16
+  and the ledger give. A registered voice is traits with range (what the speaker tends to do, and when it breaks), never a
+  sentence formula (Rules 29.4.4.5 to 29.4.4.8). The Directness Rule does not bind speech.
+  **Contractions (Rule 29.2.1.1c).** Narration never contracts (Gate 1 Check #4 FAIL). Speech may, by the speaker's
+  recorded Contraction habit (Rule 29.4.4.6), moved by rank, audience and mood; a speaker with no recorded habit follows
+  formality (F1 and F2 do not contract; F3 to F5 may). Thoughts in the character's own words follow the character; letters
+  follow their formality. The em dash stays barred everywhere.
+  **Four faults and the Pattern Rule, self-check before hand-off (Rules 29.2.4.1 to 29.2.4.4):** DF-1 sameness (speakers
+  sound alike); DF-2 briefing speech (report speech, or telling each other what both know); DF-3 traded one-liners; DF-4
+  unanswered line (a late, dodging or sideways reply that reacts is an answer). Three or more instances of one fault in
+  one Area (one Area block in a whole Chapter) FAIL Gate 1. Read the speakers against each other with the tags off.
+  Repair by changing what the speaker does, never by sprinkling a tic (Rule 29.2.4.6).
+  **Flow (Rule 29.2.1.7a, Canon Amendment 2026-12-15)** means people hear and react to one another; a line may be any
+  shape and a turn any length. Over length, cut other material before cutting the life out of the talk; where speech is
+  padding, cut the speech.
+- **Narration craft (author rulings, Canon Amendment 2026-12-15).** (1) Narration never contracts. (2) Named moves are always named: Basic and Intermediate in italic only, Advanced and every higher grade in bold-italic; level strings stay bold-italic (Part 29 Rule 29.2.1.1d). (3) Combat detail (energy state, mechanics, detection): mostly given for Advanced and higher moves; below Advanced, summarised the first time and not needed after; a repeated thing is never explained again. Every exchange stays on the page, and detail comes when it changes threat, choice or result. (4) Narration may sum up routine the reader has learned, never a fight, a breakthrough or a turning decision. (5) Before drafting an Area, note for yourself the question its viewpoint is trying to answer; it is a working note and the author is not asked. (6) A short sentence may break in at an irreversible moment; this is judged and never counted. (7) Guidance, never counted: openings stay patient but reach the first irregularity and the viewpoint's question sooner; the viewpoint governs what is selected, inferred and got wrong; give an image room before any explanation; repeat a detail only when its function changes, and in a retelling give only what is new; show what a rank or technique does, forbids or costs before classifying it; syntax follows pressure; keep the reader oriented and withhold fairly; move close for an exception, a risk or a changed belief and stay broad for routine; give each viewpoint a different problem; a system that carries plot shows evidence (expected, observed, now possible or not). (8) Speech given physical weight (a sentence that "stands" or "lies") belongs only to a viewpoint that makes the figure its own; it is reported, never failed.
+- **Directness Rule (narration only since Canon Amendment 2026-12-15; `guardrails/quality/guardrail-plain-language.md` Part "Directness"; Gate 1 Check #22 element 22-D).** It does not bind speech; inner thought is mostly direct but may behave like that character's speech; where the quotations below name dialogue, that part is repealed. The author (2026-11-01): "Statements, narration, dialogue are expected to be simple and straightforward and not roundabout. It can be short or long, does not matter." "Gestures and figurative language, comparisons and similes will do but do it straightforward, not roundabout. No extra clauses and no unusual or formal wording." "Medium detail: do not be rigid; you can use details; just do not do round about. Clean, clear English, plain English, no extra clauses." Write narration in clean, clear, plain English, the way a person would tell it. Simple and straightforward, never roundabout; it can be short or long, the length does not matter. (1) No extra clauses: do not add words that say what the sentence or scene already makes clear. (2) No formal, stiff or unusual wording or word order (faults: "for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; right: "Let me read it standing."). (3) Gestures and body detail are welcome at a medium level; do not stack many onto one moment and do not explain them. (4) Similes and comparisons are fine when plain and straightforward; none that wanders or needs a second clause to land. (5) Sentence length is not counted or capped. (6) No contractions in narration. (7) Test: could a reader take each sentence in on the first read, and would a person write it this way? The Contextual Earning Declaration (Beat Before / the Beat / Beat After) is a planning and reporting device, never a reason to explain a beat in the prose. Author's calibration: Aalia at the Gate, medium detail, "Aalia crossed the threshold first, a pace ahead of her husband. She stopped, hands open at her sides. Valia saw it: not a guest's distance, not a queen's. A new one."; "She asked Mear how the roll stood. He answered without looking up." Self-check each paragraph before hand-off against the test in (7). Read `.claude/agent-memory/area-maker/feedback_directness_rule.md` before drafting.
 - Prose vitality is Gate-1-audited, not optional style: the Four Vitality
   Sins defined in Part 36 Area 17 are blocking Check #19 territory, and the craft counts they
   ride with — Part 28 Area 13's Closer-Variety and Single-Statement rules and Part 29 Area 4's
@@ -289,7 +299,7 @@ fallback.
   and weaker beings, memory and grudge, handling) are shown in conduct, never stated as a narrator's
   property, and an Individual behaves as its Kind unless its own entry or its state says otherwise. Monster
   and Kind names are set in roman (never italic, bold or bold-italic); every distinct, memorable ability it
-  uses is a Named Move and keeps the bold-italic form, while regular punches, kicks, bites, charges and the
+  uses is a Named Move and keeps the move form of its grade (Basic and Intermediate italic, Advanced and higher bold-italic), while regular punches, kicks, bites, charges and the
   like stay plain description (Part 40 Rule 40.4.1.3). A monster never speaks, bargains or shows an ideology. **No sentient
   monster, and no allusion to one, may appear in Phase 1 (Law P30-L9), save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9).** A Tier C or D monster attacks,
   injures, flees and is killed freely, but if the draft reaches one of the four triggers of Part 40 Rule
@@ -357,7 +367,7 @@ checked list to the Gate 2 ledger instance (Part 28 Rule 20.8.4(e)). The block i
 **Named Moves hand-off (Part 6 Rule 6.5).** Every Named Move is
 registered in the generic register `ledger-named-moves/_index.md` and, wherever a person uses it,
 in that person's character-ledger entry. Read the register with the other ledgers and write each registered
-move exactly as registered, in its bold-italic form (a Named Move is never set in the italic of a named
+move exactly as registered, in the form of its grade (Basic and Intermediate italic, Advanced and higher bold-italic; Canon Amendment 2026-12-15) (a Named Move is never listed as a named
 item). For every Named Move that is NEW in the Area, including a named practice movement taught at a
 school, end your handoff with a block headed `NAMED MOVES (new in this Area)` that lists, one line each,
 the name as it stands in the text, its kind (Signature Named Move, Innate Move, Lineage or school

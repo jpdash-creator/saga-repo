@@ -1,6 +1,6 @@
 ---
 name: manual-and-weapon-style-law
-description: Governs manuals, the written or encoded transmission texts (Part 6 Area 7.1 Method L-2, Manual Study) that each hold a group of Named Moves for exactly one weapon type (on the cultivation axis of Area 16, for exactly one cultivation discipline), and the weapon-style disciplines they teach. The eight manual grades (Basic, Intermediate, Advanced, Elite, Signature, Fusion, Catastrophic, Mythic) with their fixed move-type composition, the 5-to-15 move rule, the fixed rounding rule and the 8-grade by N=5..15 composition table; the Known-but-Latent state model (every move in a held manual is Usable, Conditional or Latent for a given character, computed from the Part 6 Access Table, which is not amended) and the general Seal Rule (an effective-realm cap plus a blocked-type list, as the Olympus Suppression Seal binds Hercules and Bison); School Moves versus a personal Signature (Part 6 identity binding amended in scope, purpose kept); the five realm bands (M1, M2, XT, CF, DV) and the per-grade distribution of manuals across them; the four requirement ladders (energy, cultivation, affinity, sovereignty) with per-grade defaults grounded in Parts 3, 4 and 6; acquisition channels, institutions, rarity, access and copy-control; learning and mastery with manuals (Novice start, no skipping); the registry of the 79 weapon types and their relation to the Part 33 technology weapon taxonomy (powder weapons and siege engines stay within the Tier 3 handling sheet in Phase 1); the Manual Ledger (`ledger-manuals/`, CSV files keyed by one ID scheme, queried by ID and not searched, with the exact header line of every file, the characters and kits files, and the read-only query tool); eligibility for Tier C and Tier D characters; naming and registration (manual titles are plain-italic named items, move names are bold-italic Named Moves, the move-naming law of Rule 42.12.2.3 (Canon Amendment 2026-10-08: one or two words, tied to the weapon type and the level and grade of the move, never to a place, setting, tactic or enemy), Gate 2 flow, uniqueness across the whole ledger, the Azorion and Gale registers); narration standards N42-1 through N42-9; the cross-Part dependency table; the cultivation axis of Area 16 (a second axis of manuals, one cultivation discipline each, for 65 disciplines usable from Mortal Tier 2 Warrior, with the Support functions Revive and Cleanse and the checks C-23 to C-31); and the exact amendments Part 42 requires of Parts 6, 12, 17, 18, 19, 28, 33 and 37. Reach for this whenever a manual, a library or academy stock of techniques, a hero's or side character's manual kit, a weapon style, a School Move or a Latent move is planned, named, registered, written or audited. This is canon Part 42, domain cultivation, the single consolidated authority for the whole Part.
+description: Governs manuals, the written or encoded transmission texts (Part 6 Area 7.1 Method L-2, Manual Study) that each hold a group of Named Moves for exactly one weapon type (on the cultivation axis of Area 16, for exactly one cultivation discipline), and the weapon-style disciplines they teach. The eight manual grades (Basic, Intermediate, Advanced, Elite, Signature, Fusion, Catastrophic, Mythic) with their fixed move-type composition, the 5-to-15 move rule, the fixed rounding rule and the 8-grade by N=5..15 composition table; the Known-but-Latent state model (every move in a held manual is Usable, Conditional or Latent for a given character, computed from the Part 6 Access Table, which is not amended) and the general Seal Rule (an effective-realm cap plus a blocked-type list, as the Olympus Suppression Seal binds Hercules and Bison); School Moves versus a personal Signature (Part 6 identity binding amended in scope, purpose kept); the five realm bands (M1, M2, XT, CF, DV) and the per-grade distribution of manuals across them; the four requirement ladders (energy, cultivation, affinity, sovereignty) with per-grade defaults grounded in Parts 3, 4 and 6; acquisition channels, institutions, rarity, access and copy-control; learning and mastery with manuals (Novice start, no skipping); the registry of the 79 weapon types and their relation to the Part 33 technology weapon taxonomy (powder weapons and siege engines stay within the Tier 3 handling sheet in Phase 1); the Manual Ledger (`ledger-manuals/`, CSV files keyed by one ID scheme, queried by ID and not searched, with the exact header line of every file, the characters and kits files, and the read-only query tool); eligibility for Tier C and Tier D characters; naming and registration (manual titles are plain-italic named items, move names are Named Moves marked by grade, italic for Basic and Intermediate and bold-italic above, the move-naming law of Rule 42.12.2.3 (Canon Amendment 2026-10-08: one or two words, tied to the weapon type and the level and grade of the move, never to a place, setting, tactic or enemy), Gate 2 flow, uniqueness across the whole ledger, the Azorion and Gale registers); narration standards N42-1 through N42-9; the cross-Part dependency table; the cultivation axis of Area 16 (a second axis of manuals, one cultivation discipline each, for 65 disciplines usable from Mortal Tier 2 Warrior, with the Support functions Revive and Cleanse and the checks C-23 to C-31); and the exact amendments Part 42 requires of Parts 6, 12, 17, 18, 19, 28, 33 and 37. Reach for this whenever a manual, a library or academy stock of techniques, a hero's or side character's manual kit, a weapon style, a School Move or a Latent move is planned, named, registered, written or audited. This is canon Part 42, domain cultivation, the single consolidated authority for the whole Part.
 user-invocable: false
 ---
 
@@ -76,7 +76,7 @@ This file is the single authority for the whole of Part 42.
 
 **Rule 42.1.3.4 — Part 6 Stands on Realm Access.** Nothing in this Part widens or narrows the Part 6 Access Table. A manual of any grade gives no access that the Access Table does not give.
 
-**Rule 42.1.3.5 — The Titles Are Items, the Moves Are Named Moves.** A manual title is a named item, set in plain italic. A manual move is a Named Move, set in bold-italic. CSV cells hold plain text. Area 12 holds the form.
+**Rule 42.1.3.5 — The Titles Are Items, the Moves Are Named Moves.** A manual title is a named item, set in plain italic. A manual move is a Named Move, marked by its `move_type` (Basic and Intermediate italic, Advanced and higher bold-italic; Canon Amendment 2026-12-15). CSV cells hold plain text. Area 12 holds the form.
 
 **Rule 42.1.3.6 — Baseline, Changed Only by the Author's Word.** The eight grades and their composition, the rounding rule and its table, the move-count ranges, the ID schemes, the exact header lines, the code ladders and the per-grade defaults are Baseline (B). They change only by a formal Canon Amendment on the author's own word (a `[CANON AMENDMENT]`, `guardrails/commands/guardrail-command-law.md`); the Continuity Checker then edits them, logs the amendment and runs ALCA Mode A. The rows of the CSV files are Baseline stock until an Area writes a name, after which their `first_area`, `status` and `notes` cells are Living (L) (Part 37 Area 5).
 
@@ -445,7 +445,7 @@ The ladder runs NONE, QI-MIN, QI-LOW, QI-MOD, QI-HIGH, QI-VHI, QI-EXT, QI-REAL. 
 | Code | Meaning |
 |---|---|
 | DUAL-STREAM | the student can control two distinct power streams, with Adept mastery of a technique in each (Part 6 Rule 4.2.3 and Requirement F-1 of Area 10.2). A Fusion manual carries it |
-| LINK-PRIOR | the student holds an earlier manual of the same weapon type, from any lower grade, at mastery of Practiced or better as the kit records it (Area 11) (Canon Amendment 2026-12-13) |
+| LINK-PRIOR | the student holds an earlier manual of the same weapon type, from any lower grade, at mastery of Practiced or better as the kit records it (Area 11) (Canon Amendment 2026-12-13); on the cultivation axis, an earlier manual of the same discipline, as `cultivation/kits.csv` records it (Canon Amendment 2026-12-14) |
 | LINK-STEP | the student holds a Mobility:Step Named Move of Basic type or higher, at Practiced or better |
 | LINK-GUARD | the student holds a Defense:Shield or Defense:Deflect Named Move of Basic type or higher, at Practiced or better |
 | LAW-INSIGHT | the student has a recorded deep enlightenment of the principle the Mythic move works on (Part 6 Type 8 and Area 2.2) |
@@ -777,6 +777,14 @@ ledger-manuals/
   personal/<char>-manuals.csv     a person's own manuals (mentor, master, archive, found), one pair per individual
   personal/<char>-moves.csv       the moves of those manuals
   found/                          RESERVED for found manuals with no holder yet (Rule 42.10.7.4)
+  cultivation/                    the cultivation axis of Area 16 (Canon Amendment 2026-12-14):
+    affinities.csv                the 65 disciplines
+    manuals/<grade>/<AFF>.csv     cultivation manual definitions
+    moves/<grade>/<AFF>.csv       the moves of those manuals
+    kingdoms/azorion.csv, gale.csv  CAZ- and CGA- IDs -> cultivation manual IDs
+    kits.csv                      which cultivation manual each linked character holds
+    personal/, characters-ext.csv   not written yet (PCM- manuals; soul and heart record)
+    _rename-map/<GRD>-<AFF>.csv   rename record
   characters.csv                  realm snapshot, seal, weapons for every linked character
   character-kits.csv              which manual each linked character holds, from which source
   eligibility-rules.md            the eligibility rule for Tier C and Tier D characters
@@ -1018,7 +1026,7 @@ The option `--axis weapon|cultivation|both` (default `both`) chooses the axis th
 
 ### 10.10 — Writing, Rollback and Housekeeping
 
-**Rule 42.10.10.1 — Who Writes What.** The stock is written once, under the author's directive of 2026-10-05, by the generation workers and the orchestrator. After that, the Post-Write Ledger Update (Gate 2) edits only: the `first_area`, `status` and `notes` cells of the rows an Area first wrote or changed; the `characters.csv` and `character-kits.csv` rows of a character whose ledger changed; and, on the author's word, new rows and the rename pass of Rule 42.12.2.3(g), which replaces a `name` cell and keeps the old name in the manual row's `notes`. A header, a code, a composition or a baseline cell changes only by Canon Amendment (Rule 42.1.3.6).
+**Rule 42.10.10.1 — Who Writes What.** The stock is written once, under the author's directive of 2026-10-05, by the generation workers and the orchestrator. After that, the Post-Write Ledger Update (Gate 2) edits only: the `first_area`, `status` and `notes` cells of the rows an Area first wrote or changed; the `characters.csv`, `character-kits.csv` and `cultivation/kits.csv` rows of a character whose ledger changed (Canon Amendment 2026-12-14); and, on the author's word, new rows and the rename pass of Rule 42.12.2.3(g), which replaces a `name` cell and keeps the old name in the manual row's `notes`. A header, a code, a composition or a baseline cell changes only by Canon Amendment (Rule 42.1.3.6).
 
 **Rule 42.10.10.2 — One Row at a Time, Then Validate.** A Gate 2 edit changes one row's cells, and `validate` is run after the pass.
 
@@ -1117,7 +1125,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 
 **Rule 42.11.4.1 — Concrete Manual IDs, Marked DERIVED.** Each Tier A and Tier B side character gets concrete assigned manual IDs in `character-kits.csv`, chosen to fit the character's ledger (weapon, realm, kingdom, rank, institution and role), marked `DERIVED` for the author's review. The assigner does not go beyond what the character's ledger supports, and the institutional manuals assigned pass the eligibility test (Rule 42.11.6.1) unless the source is `MEN` or a found channel.
 
-**Rule 42.11.4.2 — The Manual Kit Pointer in the Ledger.** A hero, villain or side-character ledger holds, in its Section 3, a Manual Kit pointer line that lists the character's manual IDs and points at the kit. It holds no move block for a manual-borne move (Rule 42.12.4.3). Amendment 4 of Area 15 gives the line.
+**Rule 42.11.4.2 — The Manual Kit Pointer in the Ledger.** A hero, villain or side-character ledger holds, in its Section 3, a Manual Kit pointer line that lists the character's manual IDs and points at the kit. It holds no move block for a manual-borne move (Rule 42.12.4.3). Amendment 4 of Area 15 gives the line. A character with a row in `cultivation/kits.csv` also holds a Cultivation Manual Kit line that lists those `CMAN-` and `PCM-` IDs (Canon Amendment 2026-12-14).
 
 **Rule 42.11.4.3 — Promotion.** When a Tier C or Tier D character is promoted to Tier A or Tier B (Part 19 Lifecycle), the promotion pass adds the character's `characters.csv` row and kit rows by Rule 42.11.4.1.
 
@@ -1165,7 +1173,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 
 ### 11.8 — Keeping the Files Current
 
-**Rule 42.11.8.1 — Gate 2 Keeps Them.** At Gate 2 the Post-Write Ledger Update updates `characters.csv` when a character's ledger changed a realm, an effective realm, a seal, an affinity, a sovereignty or a weapon, and `character-kits.csv` when an Area shows a character gaining or learning a manual, with the `mastery` and `note` cells as the Area shows. A new Tier A or Tier B side character (Part 19, C-38) gets a code and a row.
+**Rule 42.11.8.1 — Gate 2 Keeps Them.** At Gate 2 the Post-Write Ledger Update updates `characters.csv` when a character's ledger changed a realm, an effective realm, a seal, an affinity, a sovereignty or a weapon, and `character-kits.csv` when an Area shows a character gaining or learning a manual, with the `mastery` and `note` cells as the Area shows; a cultivation manual (`CMAN-` or `PCM-`) is kept the same way in `cultivation/kits.csv`, with the Cultivation Manual Kit line (Canon Amendment 2026-12-14). A new Tier A or Tier B side character (Part 19, C-38) gets a code and a row.
 
 ---
 
@@ -1173,9 +1181,9 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 
 ### 12.1 — Manual Titles
 
-**Rule 42.12.1.1 — A Title Is a Named Item.** A manual's title is a named item (Part 28 Rule 20.8.1): a made thing, a text that a character could hold, read or copy, which the story calls by a proper name of its own. It is set in plain italic in the Area text and in every spec file, the name only, at its first use and at every use after, and in roman inside a passage that is already italic (Part 28 Rule 20.8.2). The article is never part of the name: the text writes `the *Title*`, and `The *Title*` at the start of a sentence. A title is never bold-italic, because it is not a Named Move. Its Type in the named-item register is `other item` (Rule 42.12.4.4). A title is unique across the whole ledger (check C-13).
+**Rule 42.12.1.1 — A Title Is a Named Item.** A manual's title is a named item (Part 28 Rule 20.8.1): a made thing, a text that a character could hold, read or copy, which the story calls by a proper name of its own. It is set in plain italic in the Area text and in every spec file, the name only, at its first use and at every use after, and in roman inside a passage that is already italic (Part 28 Rule 20.8.2). The article is never part of the name: the text writes `the *Title*`, and `The *Title*` at the start of a sentence. A title is never bold-italic. Its Type in the named-item register is `other item` (Rule 42.12.4.4). A title is unique across the whole ledger (check C-13).
 
-**Rule 42.12.1.2 — CSV Cells Are Plain.** The `title` and `name` cells of the CSV files hold plain text with no mark-up (Rule 42.10.1.3). The italic of a title and the bold-italic of a move name are added by the prose and the specs, never stored.
+**Rule 42.12.1.2 — CSV Cells Are Plain.** The `title` and `name` cells of the CSV files hold plain text with no mark-up (Rule 42.10.1.3). The italic of a title and the grade marking of a move name are added by the prose and the specs, never stored.
 
 **Rule 42.12.1.3 — What a Title Is Made Of.** A title names the book. It does not contain a move's name, an institution's name, a person's name or a grade code or ID. A title may use the register of its origin (Rule 42.12.3.1). A Common title uses everyday words (a primer, a drill-book, a handbook, a treatise, a canon, a workbook) with the weapon or a plain quality of the style. A title may not equal a proper name from a widely known published work, and may not carry a contemporary-Earth anachronism.
 
@@ -1183,7 +1191,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 
 ### 12.2 — Move Names
 
-**Rule 42.12.2.1 — Bold-Italic, Always.** A manual-borne move is a Named Move and keeps its bold-italic form at every mention, inside dialogue and outside it, with no dialogue exception and no roman break (Part 2 Rule 3.2.1; Part 6 Rule 6.5.4). A move name that contains the name of an item takes the move's form and nothing nests (Part 28 Rule 20.8.2(e)).
+**Rule 42.12.2.1 — Marked by Grade, Always (Canon Amendment 2026-12-15).** A manual-borne move is a Named Move, is always named, and keeps its grade's marking at every mention (Basic and Intermediate italic only; Advanced and higher bold-italic), inside dialogue and outside it, with no roman break (Part 2 Rule 3.2.1; Part 6 Rule 6.5.4). A move name that contains the name of an item takes the move's form and nothing nests (Part 28 Rule 20.8.2(e)).
 
 **Rule 42.12.2.2 — Every Move Name Is Unique.** Every move name is unique across the whole Manual Ledger (every generic, personal and found file) and does not equal or closely echo any Named Move in `ledger-named-moves`, in a hero, villain, side-character or monster ledger, any manual title, any item in `ledger-named-items`, or any institution, person or place the ledgers hold (check C-13 reads the first two; Rule 42.12.6.1 reads the rest).
 
@@ -1226,7 +1234,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 
 **Rule 42.12.4.2 — The Pointer Block.** `ledger-named-moves/_index.md` carries one block, in this form, placed under its Purpose notes:
 
-> **Manual-borne moves (Part 42).** The Named Moves that the manuals of `ledger-manuals/` carry are registered in that ledger by ID (`MV-…` and `PER-…`), in its CSV files, and are not listed row by row here. A manual-borne move becomes a full row of this register when its name is first written in prose, at the Gate 2 of that Area (Part 6 Rule 6.5.5), and its First Area Appearance is then also entered in its CSV row. The Pre-Write Ledger Check and the Part 6 Rule 6.2 collision scan read the Manual Ledger by ID and by name. Query: `manual_ledger_query.py`.
+> **Manual-borne moves (Part 42).** The Named Moves that the manuals of `ledger-manuals/` carry are registered in that ledger by ID (`MV-…` and `PER-…`; on the cultivation axis, under `ledger-manuals/cultivation/`, `CMV-…` and `PCM-…`) (Canon Amendment 2026-12-14), in its CSV files, and are not listed row by row here. A manual-borne move becomes a full row of this register when its name is first written in prose, at the Gate 2 of that Area (Part 6 Rule 6.5.5), and its First Area Appearance is then also entered in its CSV row. The Pre-Write Ledger Check and the Part 6 Rule 6.2 collision scan read the Manual Ledger by ID and by name. Query: `manual_ledger_query.py`.
 
 **Rule 42.12.4.3 — The User Holds a Pointer, Not a Block.** For a manual-borne move the user's character-ledger entry holds the Manual Kit pointer line (Rule 42.11.4.2) and no move block. The Manual Ledger row owns every value of the move (Part 6 Rule 6.5.6, one owner). The register row's Users cell points at the user's Manual Kit line, or, for a move no single person uses, at the institution's entry. A hero's own personal Signature keeps its move block in the hero's Section 3 as Part 6 Rule 6.5.2 says.
 
@@ -1238,7 +1246,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 1. sets `first_area` in the move's CSV row to the Area (`Area NN — Title (Ref: P.S.N.CCC.AA)`), and in the manual's CSV row too if the title is first written;
 2. adds a full row to `ledger-named-moves/_index.md`: Entity Name `***Name***`; Classification `Lineage or school technique`; First Area Appearance the Area; Entity File the move's CSV path and `move_id`; Status `Active`; Last Updated the date; Users a pointer to the user's Manual Kit line, or to the institution's entry; Naming Checks `manual ledger <move_id>; collision scan by ID and by name <date>; register <Common, Azorion, Gale or Brackenhold>; move-naming law Rule 42.12.2.3 <date>` (the last clause is added by the Canon Amendment of 2026-10-08);
 3. adds a pointer row to `ledger-named-items/_index.md` for a manual title first written (Rule 42.12.4.4);
-4. updates `character-kits.csv` and `characters.csv` where the Area shows a character gaining a manual, a mastery grade or a realm change (Rule 42.11.8.1);
+4. updates `character-kits.csv` (for a cultivation manual, `cultivation/kits.csv` (Canon Amendment 2026-12-14)) and `characters.csv` where the Area shows a character gaining a manual, a mastery grade or a realm change (Rule 42.11.8.1);
 5. runs `validate` (Rule 42.10.10.2).
 
 **Rule 42.12.5.2 — The Kind.** Every manual-borne move of every origin and every type is registered as `Lineage or school technique` (Part 6 Rule 6.5.3): the School Moves by Area 4, and the Basic to Elite moves because a manual is an institution's or a source's transmitted text. A hero's own personal Signature stays `Signature Named Move`.
@@ -1265,7 +1273,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 
 ## Area 13 — Narration Standards
 
-**Rule 42.13.1.1 (N42-1) — The Forms.** A manual's title is plain italic at every mention (`the *Title*`). A move from a manual is bold-italic at every mention, inside dialogue and outside it. The name of the school or institution that holds a manual is roman, as any institution name is. Gate 1 Check #12 reads both forms and Check #17 reads the naming.
+**Rule 42.13.1.1 (N42-1) — The Forms.** A manual's title is plain italic at every mention (`the *Title*`). A move from a manual is marked by its grade at every mention, inside dialogue and outside it: Basic and Intermediate italic, Advanced and higher bold-italic (Canon Amendment 2026-12-15). The name of the school or institution that holds a manual is roman, as any institution name is. Gate 1 Check #12 reads both forms and Check #17 reads the naming.
 
 **Rule 42.13.1.2 (N42-2) — Ledger Words Stay Out of the Prose.** The prose never carries an ID, a grade code (BAS, INT, ADV, ELI, SIG, FUS, CAT, MYT), a band code (M1, M2, XT, CF, DV), a composition string, an access group, a requirement code, the words Usable, Conditional or Latent as ledger terms, a `min_realm` string in the ledger form, or a count of the moves in a manual as a figure the ledger sets. The prose says in plain words what the manual is, what it asks and what it holds.
 
@@ -1308,7 +1316,7 @@ For Hercules and Bison every Signature and Catastrophic move is Latent under the
 | Dependency Row | Relationship | Governance Rule |
 |----------------|--------------|-----------------|
 | Gate audit (FCIA/ALCA) | Audit governance | The audit law in guardrails/audit/guardrail-audit-gate-law.md governs Area content produced under this Part. Gate 1 Check #12 reads the forms of Area 12 and Area 13; Check #17 reads the naming; Gate 2 writes the registers of Rule 42.12.5.1; ALCA reads the Manual Ledger against the generic register and the kits against the character ledgers (Areas 10 to 12). |
-| Canon-Part 2 | Part 42 → Part 2 | The bold-italic form of a Named Move (Rule 3.2.1) and the Area file structure stay Part 2's. Titles are plain italic named items (Rules 42.12.1.1, 42.12.2.1). |
+| Canon-Part 2 | Part 42 → Part 2 | The grade marking of a Named Move (Rule 3.2.1) and the Area file structure stay Part 2's. Titles are plain italic named items (Rules 42.12.1.1, 42.12.2.1). |
 | Canon-Part 3 | Part 42 → Part 3 | The ladder, the reserves, the Move Access Ceiling (Area 16.2), the Depletion States, Rule 16.2.1 and Rule 1.7.3 stay Part 3's. The energy and cultivation ladders are grounded in Areas 1, 12, 13 and 16 (Areas 3, 6). |
 | Canon-Part 4 | Part 42 → Part 4 | The nine Affinity Levels, the realm milestones and the 50-type catalog stay Part 4's. The affinity and sovereignty ladders use the exact level names (Area 6). |
 | Canon-Part 6 | Part 42 ↔ Part 6 | The Access Table, Types, Functions, cost classes, mastery, naming patterns (their length and what a name may name are limited by the move-naming law, Rule 42.12.2.3) and learning methods stay Part 6's and are read, not changed. Part 42 states the scope of Area 9.1 identity binding, the extension of Rule 6.5.1 and the pointers of Area 7.1, and Area 15 gives the exact texts. |
@@ -1376,6 +1384,8 @@ This Area lists the exact texts that Part 42 requires another Part to carry. Ano
 **Amendment 4 — Parts 17, 18 and 19 (and Part 37 Areas 2.1, 2.2, 2.3): the Manual Kit pointer, Section 3 of the character ledgers.** Add to the Section 3 template of the hero, villain and Tier A and Tier B side-character ledgers, after the `Signature Named Moves` subsection (and the `Innate Moves` subsection where there is one), a subsection with this line:
 
 > **Manual Kit (Part 42):** [the manual IDs from `ledger-manuals/character-kits.csv` for this character's `char_id`, separated by semicolons, or "none"]. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit [char_id]`.
+>
+> **Cultivation Manual Kit (Part 42 Area 16):** [the `CMAN-` and `PCM-` manual IDs from `ledger-manuals/cultivation/kits.csv` for this character's `char_id`, separated by semicolons]. The line is left out when the character has no row there. (Canon Amendment 2026-12-14)
 
 For Varya and Aegon the line reads:
 
@@ -1490,9 +1500,9 @@ A discipline therefore holds 59, 48, 35 or 30 manuals. The whole axis holds 2,83
 
 ### 16.4 — Requirements and Eligibility
 
-**Rule 42.16.4.1 — The Discipline Requirement.** The `affinity_req` cell is the discipline-requirement cell. For an affinity discipline it is `A2` to `A7`, never `NONE`, and obeys the band cap of Rule 42.6.4.2. For a soul type it is `SR1` to `SR12` (Part 4 Area 2.2, capped by the rung's realm equivalent). For Heart it is `HL1` to `HL5`. For BDY, QIP and FRM it is `NONE`. The `W` suffix is not used on this axis. `energy_req`, `cultivation_req` and `sovereignty_req` use the ladders and per-grade defaults of Area 6 without the M1 rows.
+**Rule 42.16.4.1 — The Discipline Requirement.** The `affinity_req` cell is the discipline-requirement cell. For an affinity discipline it is `A2` to `A7`, never `NONE`, and obeys the band cap of Rule 42.6.4.2, except that a Fusion manual carries `A4+A4` (Rule 42.6.6.1) (Canon Amendment 2026-12-14). For a soul type it is `SR1` to `SR12` (Part 4 Area 2.2, capped by the rung's realm equivalent). For Heart it is `HL1` to `HL5`. For BDY, QIP and FRM it is `NONE`. The `W` suffix is not used on this axis. `energy_req`, `cultivation_req` and `sovereignty_req` use the ladders and per-grade defaults of Area 6 without the M1 rows.
 
-**Rule 42.16.4.2 — Windows.** BAS: M2, `Warrior L1 Low` to `Warrior L9 Peak`. INT: M2, `Warrior L1 Low` to `Champion L9 Peak`. ADV, ELI, FUS, CAT, MYT: the windows of Rule 42.5.3.3. SIG: the windows of Rule 42.5.3.3, with the layout per kingdom by `sig_n`: 5 = 3 M2, 1 XT, 1 CF; 4 = 2 M2, 1 XT, 1 CF; 3 = 1 M2, 1 XT, 1 CF; 2 = 1 XT, 1 CF.
+**Rule 42.16.4.2 — Windows.** BAS: M2, `Warrior L1 Low` to `Warrior L9 Peak`. INT: M2, `Warrior L1 Low` to `Champion L9 Peak`. ADV, ELI, FUS, CAT, MYT: the windows of Rule 42.5.3.3. SIG: the windows of Rule 42.5.3.3, with the layout per kingdom by `sig_n`: 5 = 3 M2, 1 XT, 1 CF; 4 = 2 M2, 1 XT, 1 CF; 3 = 1 M2, 1 XT, 1 CF; 2 = 1 XT, 1 CF. A soul-type discipline has its own windows and layout (Canon Amendment 2026-12-14): BAS and INT are XT, `Demigod L1 Low` to `Void God L9 Peak` (and the one Monarch-gated M2 Basic of Rule 42.16.4.3); ADV, ELI and SIG have no M2 band and use their XT and CF windows; FUS, CAT and MYT are unchanged. Its Signature layout per kingdom is: `sig_n` 4 = 3 XT, 1 CF or 2 XT, 2 CF; 3 = 2 XT, 1 CF; 2 = 1 XT, 1 CF.
 
 **Rule 42.16.4.3 — Soul Types `[DERIVED]`.** The soul ladder begins at Demigod (Part 4 Area 2.2), so a soul-type discipline has no M2 band, except one Early Awakening Basic manual per soul type at Monarch (Part 4 Area 2.5). All other soul-type manuals open at Demigod L1 Low or above.
 
@@ -1536,7 +1546,7 @@ The following Cross-References table applies to every Area of Part 42. It is sta
 | `narration-novel-creative-flexibility-law` §Areas 3, 20 | HARD | Part 28: name immutability, the Rule 20.3 method, the Rule 20.8 named-item form and register, the MAJOR and MINOR split |
 | `narration-dialogue-and-social-interaction-law` §Area 12 | SOFT | Part 29: realm vocabulary in narration |
 | `narration-novel-macro-story-law` §Area 1 | HARD | Part 30: Law P30-L8, Law P30-L1, the Phase 1 narrative ceiling, the seal end-states |
-| `narration-novel-book-structure-law` §Area 3 | SOFT | Part 2: the bold-italic form of a Named Move |
+| `narration-novel-book-structure-law` §Area 3 | SOFT | Part 2: the grade marking of a Named Move |
 | `ledger-schema-law` §Areas 1, 3, 4, 5 | HARD | Part 37: thresholds, the schema templates, the folder registry, the B/L classification |
 | `spec-story-specification-law` §Area 1 | SOFT | Part 38: a spec establishes no fact |
 | `character-monster-law` | SOFT | Part 40: monster innate moves are S-3 and are not in manuals |

@@ -25,4 +25,4 @@ No shell, so counts come from Grep. The script `measure` is the figure of record
 
 **Characters (for /chapter-builder).** `output_mode` count, pattern `\A(?:[^\n]*\n){K}(?:[\r\n*]*[^\r\n*]){N}`: matches when the text after K lines holds at least N characters (newlines and asterisks skipped). K=1 staged file (each `---` adds 3), K=4 written Area (more if a title page). Steps of 500, 100, 25, then 1. Pass the exact file path: a glob with spaces in the name matches nothing.
 
-**Guard search before hand-off.** One alternation, case-insensitive, `-o -n`: em dash, contractions, banned words (as plain substrings: tail inside "tailboard"), digits, crutch words, non-ASCII.
+**Guard search before hand-off.** One alternation, case-insensitive, `-o -n`: em dash, contractions (a fault in narration only; speech may contract), banned words (as plain substrings: tail inside "tailboard"), digits, crutch words, non-ASCII.

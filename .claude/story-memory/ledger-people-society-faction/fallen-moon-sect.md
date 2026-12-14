@@ -5,13 +5,24 @@
 **Scale Code (Part 22):** Star System-wide influence; physical base on Moon of Saha; recruitment from across Sol Star System (Demigod Level 1 and above)
 **Phase 1 Status (Part 30 Law P30-L8 — Locked Canon):** FORBIDDEN ENTITY — Phase 2+ only. The Fallen Moon Sect may not be named, mentioned, depicted, referenced, or alluded to in any Phase 1 Area in any form. See Part 30 Law P30-L8.
 **FPT (Faction Power Tier):** not yet computed (Part 22 Area 21.1 formula); CS-F SCL-8; not an Apex Faction in the Part 22 Area 19 sense. Local standing: one of the three strongest sects in the Sol Star System; operates at or near the Moon's local cap (Core Formation Level 3 High)
+**Faction Category (Part 22 Area 2.1):** CS-F
 **First Area Appearance:** Not yet established — to be defined in prose
 **Last Updated:** 2026-12-12
 **Ledger Version:** 10.0
 
 ---
 
-## Section 1 — Identity and Classification (B)
+## Section 1 — Identity (B)
+
+**Category Code (Part 22 Area 2.1):** CS-F
+**Scale Code (Part 22 Area 2.3):** SCL-8 (header)
+**Founding / Origin:** not yet established
+**Leadership:** not yet established
+**Succession Mechanism (Part 22 Rule 22.2.1):** not yet established
+**Membership Size (approximate):** not yet established (Membership Scale in Section 2)
+**Territory or Base of Operations:** Moon of Saha
+**Primary Purpose / Mission:** not yet established
+**Charter Principles (Part 22 P22-5):** not yet established
 
 **Full Name:** Fallen Moon Sect
 **Common Name / Abbreviation:** Fallen Moon / The Fallen Moon
@@ -22,7 +33,18 @@
 **Primary Power / Affinity Identity (Part 4):** Space Affinity — the Fallen Moon Sect's core power domain, teaching philosophy, techniques, and sect identity are built around Space affinity cultivation; its name ("Fallen Moon") implies space-displacement, spatial falling, or dimensional descent as a thematic power expression
 **Primary Ideology (Part 20):** Not yet established — to be defined in prose; Space affinity sect philosophy often involves themes of distance, freedom, boundlessness, and transcendence of spatial limits
 
-## Section 2 — Power and Structure (B/L)
+## Section 2 — Classification (B/L)
+
+**Current FPT (Part 22):** not yet established
+**Peak FPT (Part 22 Rule 19.3.1):** not yet established
+**Special Status (Part 22 Area 19):** not yet established
+**Cultivation Orientation:** cultivation-dominant (Section 1)
+**Technology Orientation:** not yet established
+**CS% (Part 31):** 95% (below)
+**TS% (Part 31):** 10% (below)
+**Economy:** not yet established
+
+### Power and Structure
 
 **FPT Rating:** not yet computed (Part 22 Area 21.1); local standing: one of the three strongest factions in the Sol Star System; capable of acting as a system-wide authority; no faction in the Sol Star System below the Moon of Saha can challenge the Fallen Moon Sect alone
 **Leadership Hierarchy:**
@@ -38,7 +60,7 @@
 **Technology Synergy % (TS%) (Part 31 Area 21):** 10% — minimal technology presence; technology is a support tool, not a paradigm driver
 **Key Named Members (cross-ref: character ledgers):** None yet established — to be defined in prose
 
-## Section 3 — Resources (B/L)
+### Resources
 
 **Territory:** The Fallen Moon Sect's portion of the Moon of Saha — exact territorial division between the Three Moon Sects not yet established in prose
 **CPM Holdings (Part 11):** Exceptionally high — an apex cultivation sect operating at the system's power ceiling would command significant CPM resources; specific grades and quantities not yet established in prose
@@ -47,7 +69,17 @@
 **Vehicle Fleet (Part 32):** Not yet established — to be defined in prose
 **Information Networks (Part 24):** Not yet established — to be defined in prose; space affinity cultivation may provide unique information-gathering or surveillance capabilities
 
-## Section 4 — Affiliations and Relationships (B/L)
+## Section 3 — Key Members (B/L)
+
+**Leadership Characters:** not yet established
+**Named Members:** not yet established
+
+---
+
+## Section 4 — Relationships (B/L)
+
+**Hostile Factions:** not yet established
+**Relationship to Hero Group:** not yet established
 
 **Allied Factions (Part 23):**
 - **Full Moon Sect** — co-tenant of Moon of Saha; collective governance relationship (cross-ref: full-moon-sect.md)
@@ -59,20 +91,20 @@
 **Oaths and Binding Agreements (Part 23):** Not yet established — to be defined in prose
 **Hidden Affiliations:** Not yet established — to be defined in prose
 
-## Section 5 — Arc Status (L)
+### Arc Status
 
 **Current Status:** Dominant — the Fallen Moon Sect holds one of the three apex positions in the Sol Star System at story start; stable in power
 **Active Faction Events:** None established at story start
 **CSS Events affecting Faction (Part 27):** None yet — to be triggered by events written in Areas
 
-## Section 6 — Events Log (L)
+## Section 5 — Events Log (L)
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 
 ---
 
-## Section 7 — Lore (Part 28 Area 17)
+## Section 6 — Lore (Part 28 Area 17)
 
 **Schema:** Part 28 Area 17.2 — Faction domain, per the eleven required axes in `ledger-people-society-faction/_index.md`.
 **Depth Standard:** Part 28 Area 17.3 Proportionality Exception: a stub record, which holds the name, a one-line role and only the axes this file already touches. Every other axis reads OPEN-AREA, and an axis that reads OPEN-AREA counts as present. The sect is a Phase 2+ Forbidden Entity (Part 30 Law P30-L8), and no lore is invented before it is authorized to appear.

@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29, 31, 37 (Area 2.1 — fourteen-section character template), 39 (Behavioral Signature, Sections 11–12)
 **Ledger Type:** Side Character — Tier A (Part 19)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**Last Updated:** 2026-12-15
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -18,149 +18,56 @@
 **Species:** Human (consistent with all other Azure Sky Kingdom characters established to date)
 **Cultural Origin (CPT per Part 25):** Azure Sky Kingdom, Nine Suns Continent, Saha, Sol Star System — dual-track integrated culture (cultivation + technology)
 **Physical Description (immutable per the Establishment Rule):** She stands with her hands behind her and takes the cold without remark. Her face, hair, build, height and age are not given (OPEN-AREA).
-**Voice Register (per Part 29) (B/L):** **REGISTERED.** A frontier line officer holding a palace order's second commission, who carries **two registers and changes between them at a doorway**, and whose most dangerous speech is the speech in which nothing whatever has gone wrong with her manners. Schema: **Part 37 Area 2.1**, the fourteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.** She is **Tier A**, and §4.3.3 entitles a Tier A side character to a voice *"as distinct and governed as any hero or villain voice"* — this field is written to that depth and takes no economy of scope.
+**Voice Register (per Part 29) (B/L):** **REGISTERED.** *(Canon Amendment 2026-12-15; see Evolution Entry 1.)* A frontier line officer holding a palace order's second commission, with a tower self and a hall self that tend to change over at a doorway, and whose anger shows as manners with nothing wrong in them. Schema: **Part 37 Area 2.1**, the fourteen-section side-character template; **Area 2.3 is the Hero template and does not govern this file.** She is **Tier A**, and §4.3.3 entitles a Tier A side character to a voice *"as distinct and governed as any hero or villain voice"* — this field is written to that depth and takes no economy of scope.
 
-**The eight identity-content determinants of §4.2 land on her as follows.** **Cultivation realm and technology tier** (§2, supplied by the author — **Ruler Level 1 Mid**, Mortal Tier 2, Heavenly Scale Grade 4 Silver Peak; **CA 80%**, which §2 records as *very high on the 0–100 ledger scale*, and **TA 65%**, which §2 records as *moderately high, above the mid-point*) place her where Area 5.2 puts the Mortal Tier 2 speaker: a character who **manages her speech deliberately and knows what a sentence costs in political as well as emotional terms**, which is the whole mechanism of element 1 below. Her Technology Tier is unset (§2) and nothing here infers one; `B39-L24-TECH-02` registers field-grade instrument competence with **no fascination** — instruments maintained, logged, used — so the technology side of the dual-track culture reaches her lexicon as **equipment vocabulary and never as enthusiasm.** **No realm-relative or standing claim of any kind is made in this field and none may be read out of it.** **Cultural origin** (Azure Sky Kingdom, dual-track integrated, §1) gives her the oath-bound orders' plain forms (`B39-L18-FORM-01` — the service form only, casual swearing treated as noise) and a court grammar she is learning as a foreigner learns one (`B39-L19-CONFORM-01` — *the Guard's code fits her; the courtly one is learned like a foreign grammar*); the collision of those two is Rule 29.6.1.2 operating inside one speaker rather than between two. **Ideology** is unestablished (§4) and none is set here; what reaches the sentence is the one operative belief her conduct does carry, `B39-L06-RULE-01` — *keeps rules because the alternative kills soldiers, **and says so***. The saying-so is the speech act: her reasons are given, once, flat, and are never argued twice. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2); what reaches her sentences is `B39-L03-LATENCY-02` (feeling shows a full beat after its cause, so her speech is always slightly behind her state and never ahead of it), `B39-L03-MASK-01` (worry presents as briskness), and the absolute at `B39-L03-UNFAKE-01` — **enthusiasm for what she does not respect is simply not in her, and the courtier's warm nothing cannot be manufactured on the page.** **Social position** is a second: a commissioned Marshal-Lieutenant of the Azure Guard whose warrant is finite and whose daily station is another institution's hall by unwritten custom (§1, §7; azure-sky-kingdom-state.md §7.3). That finiteness is audible in every negotiation and every refusal — `B39-L12-OPEN-04` (opens by stating what she can and cannot commit), `B39-L12-NOTRADE-02` (will not exceed what the Marshal authorized), `B39-L10-REFUSE-01` (**refuses by stating whose order would be needed**) — and it is a register property, not merely a policy: **the boundary of her warrant is stated aloud rather than implied.** **Relationship context** modulates warmth and band and never accuracy: `B39-L19-INGROUP-01` (with soldiers the whole register loosens), `B39-L19-OUTGROUP-02` (warms instantly to anyone road-worn, regardless of banner), `B39-L13-BOUND-03` (**boundary defense outsourced to formality — the rank does it for her**, which is why the formality can never be spent), and `B39-L19-RANKMOD-01` (minimal change by rank, because she is already at parade correctness). **Emotional state** is the register's most important determinant and it is registered at element 2: anger does not raise the voice, it changes the vocabulary. **Information state** is a receiver: her office is the point where all road and dispatch traffic reaches the Queen's hall (§1, §9), and `B39-L15-RECV-99` `[SIGNATURE]`, `B39-L06-INFO-02` (the day's delta before the day's whole) and `B39-L09-HOLD-01` (sealed is sealed) make her a person who **holds far more than she says and never says anything she does not hold.**
+**The eight identity-content determinants of §4.2 land on her as follows.** **Cultivation realm and technology tier** (§2, supplied by the author — **Ruler Level 1 Mid**, Mortal Tier 2, Heavenly Scale Grade 4 Silver Peak; **CA 80%**, which §2 records as *very high on the 0–100 ledger scale*, and **TA 65%**, which §2 records as *moderately high, above the mid-point*) place her where Area 5.2 puts the Mortal Tier 2 speaker: a character who **manages her speech deliberately and knows what a sentence costs in political as well as emotional terms**, which is the whole mechanism of element 1 below. Her Technology Tier is unset (§2) and nothing here infers one; `B39-L24-TECH-02` registers field-grade instrument competence with **no fascination** — instruments maintained, logged, used — so the technology side of the dual-track culture reaches her lexicon as **equipment vocabulary and never as enthusiasm.** **No realm-relative or standing claim of any kind is made in this field and none may be read out of it.** **Cultural origin** (Azure Sky Kingdom, dual-track integrated, §1) gives her the oath-bound orders' plain forms (`B39-L18-FORM-01` — the service form only, casual swearing treated as noise) and a court grammar she is learning as a foreigner learns one (`B39-L19-CONFORM-01` — *the Guard's code fits her; the courtly one is learned like a foreign grammar*); the collision of those two is Rule 29.6.1.2 operating inside one speaker rather than between two. **Ideology** is unestablished (§4) and none is set here; what reaches the sentence is the one operative belief her conduct does carry, `B39-L06-RULE-01` — *keeps rules because the alternative kills soldiers, **and says so***. The saying-so is the speech act: she tends to give her reason plainly and not to argue it again, unless a life turns on being understood. **Psychological state** sets no PIS level here and none is implied (Rule 39.2.3.2); what reaches her sentences is `B39-L03-LATENCY-02` (feeling shows a full beat after its cause, so her speech is always slightly behind her state and never ahead of it), `B39-L03-MASK-01` (worry presents as briskness), and the absolute at `B39-L03-UNFAKE-01` — **enthusiasm for what she does not respect is simply not in her, and the courtier's warm nothing cannot be manufactured on the page.** **Social position** is a second: a commissioned Marshal-Lieutenant of the Azure Guard whose warrant is finite and whose daily station is another institution's hall by unwritten custom (§1, §7; azure-sky-kingdom-state.md §7.3). That finiteness is audible in every negotiation and every refusal — `B39-L12-OPEN-04` (opens by stating what she can and cannot commit), `B39-L12-NOTRADE-02` (will not exceed what the Marshal authorized), `B39-L10-REFUSE-01` (**refuses by stating whose order would be needed**) — and it is a register property, not merely a policy: **the boundary of her warrant is stated aloud rather than implied.** **Relationship context** modulates warmth and band and never accuracy: `B39-L19-INGROUP-01` (with soldiers the whole register loosens), `B39-L19-OUTGROUP-02` (warms instantly to anyone road-worn, regardless of banner), `B39-L13-BOUND-03` (**boundary defense outsourced to formality — the rank does it for her**, which is why the formality can never be spent), and `B39-L19-RANKMOD-01` (minimal change by rank, because she is already at parade correctness). **Emotional state** is the register's most important determinant and it is registered at element 2: anger does not raise the voice, it changes the vocabulary. **Information state** is a receiver: her office is the point where all road and dispatch traffic reaches the Queen's hall (§1, §9), and `B39-L15-RECV-99` `[SIGNATURE]`, `B39-L06-INFO-02` (the day's delta before the day's whole) and `B39-L09-HOLD-01` (sealed is sealed) make her a person who **holds far more than she says and never says anything she does not hold.**
 
-**The register that results is a woman with two doors and one voice on the far side of each: the fewest words the job needs, or a careful sentence in a language she did not grow up speaking — and, underneath both, a third form that is not a mood at all but a citation.**
+Contraction habit: easy in the yards and the tower, with soldiers and road-worn people; rarely in the hall; not at all when she is coldly angry. *(Canon Amendment 2026-12-15)*
+**What she does to a conversation (Canon Amendment 2026-12-15):** she notices a person's road, their readiness and the room's exits before its finery. She takes a report whole and asks afterwards. She asks what changed since yesterday. She resists by saying what she can and cannot commit, and whose order it would take. With anyone road-worn she warms fast and the pattern loosens.
+**Pressed (Canon Amendment 2026-12-15):** she may go shorter and calmer and start directing people by name, say outright that this ground is new to her, take the matter up the chain, or, if angry, turn correct and drop the names for offices.
 
 > **§4.3.3 — WHICH OF THE THREE PARAGRAPHS GOVERNS, decided rather than assumed, because a drafting agent will reach for one.** `[DERIVED]` *(flagged for author confirmation)* *(Deferred by the author on 2026-10-17.)*
 > - **ALLY VOICE governs.** §4.3.3 defines it as *"the voice of commitment... someone who has chosen to be in this with another person, with all the specific friction and complexity that implies,"* and expressly **not** supportive in a passive sense. That is her exactly: her stake is the remit, `B39-L08-LINE-01` registers that she will not abandon anyone under her protection at any price, and 11.4a registers three live working bonds (Kade, Voss, the Queen's table) with a costed, non-passive posture in each.
-> - **MENTOR VOICE does not govern and must not be borrowed.** Layer L16 is **dormant across all eight dimensions** — no dependent, ward, or mentee is established (§7, §11.1 Group IV) — so the mentor paragraph has no object in her file. **Its formula, *"asks questions that already contain the answer,"* is barred for her on a second and independent ground:** her registered correction conduct is `B39-L10-CRIT-02` (*corrects the act, never the person, on the spot, done*) and `B39-L15-DISSENT-01` (*invites dissent before deciding, forbids it after*). Correction in her mouth is a **statement that closes**, not a question that opens. A leading question would replace the mechanism and would also spend an epigram budget set at zero (element 5).
+> - **MENTOR VOICE does not govern and must not be borrowed.** Layer L16 is **dormant across all eight dimensions** — no dependent, ward, or mentee is established (§7, §11.1 Group IV) — so the mentor paragraph has no object in her file. **Its formula, *"asks questions that already contain the answer,"* is barred for her on a second and independent ground:** her registered correction conduct is `B39-L10-CRIT-02` (*corrects the act, never the person, on the spot, done*) and `B39-L15-DISSENT-01` (*invites dissent before deciding, forbids it after*). Correction in her mouth tends to be a **statement that closes** rather than a leading question (Canon Amendment 2026-12-15).
 > - **RIVAL VOICE does not govern.** §7 establishes **no antagonists** and none is invented here.
 
-> ### AREA 6 — THE FIVE FORMALITY REGISTERS, ASSIGNED. This is the field's load-bearing table and the whole of element 1(a) rests on it.
-> **The honest basis, stated first.** `[DERIVED]` `[FLAGGED FOR AUTHOR CONFIRMATION]` **No Part 25 court speech norm is established for the Azure Sky Kingdom anywhere in the ledger** — no civilization file, faction file or location file fixes what band any of these rooms speaks in. The *Native band* column is therefore **derived from Area 6's own definitions applied to the established facts about each room**, and from nothing else: §7.10 records the Queen's hall as a **working morning**, and §7.3 records the deputies' attendance as **unwritten practice, not constitutional rule**. Neither is a ceremony. **If the author ever fixes the kingdom's court norms, this column is the first thing to re-check, and element 1(a)'s countable rule follows it.**
->
-> | Room / interlocutor | Native band of that room | Her band | Overshoot |
-> |---|---|---|---|
-> | The Guard yards, the ranks, her own order's couriers, road and dispatch traffic | **F3 Semi-Formal** | **F3** | **0** |
-> | Grand Marshal Kade, on service business (§7; 11.4a row 1) | **F2 Formal** | **F2** | **0** |
-> | A genuinely ceremonial occasion, where the form is written down | **F1 Ceremonial** | **F1**, exactly and briskly (`B39-L20-SEAL-01`, `B39-L20-DEVIATE-01`, `B39-L20-PREC-01`) | **0** |
-> | Great Officers, courtiers, the Vice Chancellor at the same table (§7; 11.4a row 2) | **F3 Semi-Formal** | **F2 Formal** | **+1** |
-> | Queen Valia at a working morning (§7; 11.4a row 3) | **F2 Formal** | **F1 Ceremonial, reached for** | **+1** |
-> | **F4 Intimate** | — | **UNOCCUPIED** | — |
-> | **F5 Degraded** | — | **UNREACHED** | — |
->
-> - **⚠️ THE FINDING THE TABLE PRODUCES, AND IT IS THE CLEANEST THING IN HER REGISTER: HER ERROR IS CONFINED EXACTLY TO THE BANDS WHERE THE FORM IS UNWRITTEN.** `[DERIVED]` Where a form is **written down** — the service's upward address, the ceremonial order of a formal act, the drilled precedence of a procession — she is **native and exact**, because prescribed form is her professional first language (`B39-L20-DEVIATE-01`: *no deviation; form is easy for her and costs nothing*). Where the form is **custom** — a working morning whose whole legitimacy is unwritten practice (§7.3) — she is **one band high**. That is not two facts. It is one fact: **she can execute any form she can read, and the court's is not written anywhere.** `B39-L19-GUEST-01` is the conduct half already registered (*a guest's discipline; learns the house rules fast*) and this is its prosodic consequence — **she learns the rules that exist.**
-> - **THE COUNTABLE PROPERTY.** The overshoot is **exactly +1, never +2, and never negative.** She is never two bands high, which would be parody and is barred; and **she never drops below the room's native band anywhere**, which is what makes the coldness at `B39-L33-MISREAD-99` legible: the court is not reading rudeness, it is reading a formality that will not come down when the room relaxes.
-> - **F4 IS UNOCCUPIED, AND THIS IS A RELATIONSHIP FACT, NOT A TEMPERAMENT CLAIM.** `[DERIVED]` §7 establishes no intimate bond; Layer L17 is dormant across all eight dimensions and Layer L16 likewise. **Nothing in this field says she is incapable of F4 and nothing may be inferred that way.** `B39-L33-INTIMATE-01` registers that intimates know the humor under the flatness, which is a statement that an intimate register exists and is unwritten. **If the author establishes an intimate, the band opens and is authored then. No drafting agent may open it.**
-> - **F5 IS UNREACHED, AND THE REASON IS ALREADY IN THE LEDGER.** `[DERIVED]` Every ordinary route into Degraded register is registered as converting into procedure instead: `B39-L27-FEAR-99` (**fear converts to procedure; the drill takes over and the voice flattens**), `B39-L03-ANGER-99` (element 2), `B39-L15-DEGRADE-01` (the command voice **narrows** — shorter, calmer, slower — rather than breaking), `B39-L27-FATIGUE-01` (*slower, not sloppier; the drilled floors hold*). **The one registered state that would reach F5 is `B39-L27-PIS7-01`**, at which two or more Signatures cease and she is visibly not herself. **No PIS level is set by this field (Rule 39.2.3.2)**, and the rendering of any registered state in speech is Part 29 Area 10's work at draft time, applied from the state rather than pre-written here. **The author-locked first PIS-5 (THE ROOM IS SAFE, `B39-L27-PIS5-99`) does NOT reach F5**: it is an **absence of watching**, not a collapse of register, and a drafting agent who writes it as broken speech has written the wrong event.
+**Formality by room (Area 6) (Canon Amendment 2026-12-15)** `[DERIVED]`, no court norm being on record: in the Guard yards and on the road, semi-formal; with Grand Marshal Kade on service business, formal; in a written ceremony, exact and brisk; where the form is only custom (the Great Officers' table, the Queen's working morning) she tends to reach a step higher than the room. No intimate register is written (none may be invented, §7). Fear and fatigue usually turn her toward drill rather than broken speech; the first PIS-5 is an absence of watching and not broken talk.
 
-**Prosodic Signatures (Rule 29.4.4.1):** **REGISTERED.** **Five determinants from the Prosodic Signature Menu are addressed** — **item 7** (technical-register default, **ruled by the author: the cast-wide trigger is `` `[ASKED]` `` and the drop-depth is `` `[DERIVED]` `` and flagged as a proposal for author confirmation at Check #21, with its lexical half expressly still unregistered), **item 1** (sentence-length distribution: a **stated mix with a stated trigger**, which is the exact provision item 1 makes, author-locked), **item 5** (hedging versus bluntness, `[DERIVED]` and flagged), **item 3** (subordination depth, `[DERIVED]` and flagged) and **item 6** (epigram appetite, **RULED NOT EPIGRAMMATIC AT ZERO by explicit author ruling, `[ASKED]`) — **plus two elements deliberately NOT claimed as menu determinants:** the formality half of the threshold switch, which is **Part 29 Area 6** and is registered against the band table above, and **THE COLD PROCEDURE**, which is a §4.2 Emotional State and Social Position element that no single menu item owns. **Menu items 2, 4, 8 and 9 are recorded as unregistered by choice** and each is individually fenced. **Rule 29.4.4.1's floor of two is discharged by item 1 (author-locked) and item 5 (`[DERIVED]`, flagged); item 3 stands behind them.** Every element below is anchored to an existing Part 39 dimension **by citation only**; no dimension line is altered.
+**Prosodic Signatures (Rule 29.4.4.1):** **REGISTERED** *(Canon Amendment 2026-12-15; see Evolution Entry 1)*. Menu items 1, 3, 5, 6 and 7 are addressed below; 2, 4, 8 and 9 are unregistered by choice. Each is a leaning with range.
 
-> ### ⚠️ NO DEPENDENCY ON THE FLAGGED SECOND IMMUTABLE — checked deliberately and reported, because the brief asked.
-> **`B39-L23-SLEEP-99` (THE COMPLETE WAKING) is `[DERIVED]` and flagged for author confirmation at Check #21** (§11 header, `B39-L31-IMMUTABLE-99`, §12 Immutable Core line). *(Deferred by the author on 2026-10-17.)* **This register does not lean on it anywhere.** No element below cites it, and no countable rule changes if the author revises, narrows or rejects it. The dependencies this field actually carries are stated at each element: element 1 rests on `B39-L19-PLACE-99` and `B39-L13-STRANGER-99`, element 2 on `B39-L03-ANGER-99`, element 3 on `B39-L06-SPEED-99`, all four of which are ordinary Signatures and none of which is immutable. **The other immutable, `B39-L01-ENTRY-99`, is author-locked and is likewise not load-bearing here** — it is cited once, at element 1's trigger, as the reason a threshold is a live category for her at all.
+This register does not rest on the flagged second immutable (`B39-L23-SLEEP-99`).
 
-**1. THE THRESHOLD SWITCH — two registers, changed at a doorway. Author-locked, and it is an explicit register mix. Rule 29.4.4.1 item 1 expressly provides for *"a stated mix with a stated trigger,"* and this is one.** `[ASKED]`
-**Anchors:** `B39-L19-PLACE-99` `[SIGNATURE]` — *THE NEW POSTING: **two registers, tower self and hall self, switched at thresholds**; the hall itself held as a posting to be learned thoroughly, without complaining, one season at a time* — and `B39-L13-STRANGER-99` `[SIGNATURE]` — *THE FOREIGN-COUNTRY COURTESY: courteous with courtiers the way one is courteous in a foreign country, carefully and a little formally, an ambassador for people who are not in the room.* Carriers: `B39-L13-MASK-02` (*a court face and a line face, and **she knows exactly when each is on***) and `B39-L19-SEAM-02`.
+**1. Two selves at the doorway (menu item 1)** `[ASKED]` *(anchors `B39-L19-PLACE-99`, `B39-L13-STRANGER-99`, `B39-L13-MASK-02`, `B39-L19-SEAM-02`)*. The change tends to come with the threshold she walks through, so a courtier who follows her into the yard usually gets the tower self. She knows she is doing it. It can lag or slip: tired, startled, or with an old comrade in the hall, the yard comes out, and danger drops the hall manner altogether.
 
-- **⚠️ THE TRIGGER IS A LITERAL PHYSICAL THRESHOLD, AND THIS IS AN AUTHOR LOCK, NOT A METAPHOR.** `[ASKED]` The switch fires at **a doorway she walks through**, not at a change of topic, a change of audience, or a rise in stakes. **Countable, and an auditor runs it in one pass:** locate the last threshold the scene put her through; the register on the far side of it is the register she is in. **The corollaries are the useful half.**
-  1. **A courtier who follows her out into the yard gets the tower register**, and a soldier who is called into the hall gets the hall register. **The room governs, not the person.** This is the property most likely to be written wrong, and it is the property that makes the element visible on the page.
-  2. **There is no gradient and no transition beat.** The change is complete at the door and complete in the first sentence after it. She does not warm into the hall self or thaw out of it.
-  3. **She knows she is doing it.** `B39-L13-MASK-02` is explicit — *she knows exactly when each is on* — so it is never written as something that happens to her, and never discovered by her mid-scene.
-  4. **Why a threshold is a live category for her at all**, stated once and not built on: `B39-L01-ENTRY-99` `[IMMUTABLE]` and `B39-L36-TEXTURE-01` register a person for whom **crossing into a room is already an operational act** — the sightline taken, one beat of the face given to the air. The register change rides machinery that is already there. **No part of the countable rule depends on that immutable.**
+**(a) The hall self** `[ASKED]`. Courteous the way one is courteous abroad: a little over-formal, now and then reaching for a construction a native would not choose, and often with the plain soldier's answer sitting inside the careful approach. Nobody is rude about it. The courtesy is paid for the service and not to win anything for herself; it is neither deference nor nerves.
 
-**(a) FORMALITY — THE HALL SELF IS CAREFUL AND A LITTLE WRONG. Part 29 Area 6 element; deliberately NOT claimed as a menu determinant, because Area 6 is a separate Area and the nine menu items do not reach formality band.** `[ASKED]` for the value; `[DERIVED]` for the band assignments and the countable form, per the honest basis stated at the band table above.
-
-- **THE VALUE, in the author's own terms.** **Courteous the way one is courteous abroad: slightly over-formal, reaching for constructions a native would not choose. Correct, and never quite native.** The court can hear she is from somewhere else in every sentence, **and nobody is rude about it** — the non-correction is itself an Area 6 §6.3.2 social act and it is registered here as the room's standing behavior toward her.
-- **THE COUNTABLE FORM, PART ONE — THE BAND OVERSHOOT.** `[DERIVED]` Take any hall utterance. **Read the room's native band off the table above, read hers off the sentence, and subtract. The answer is +1.** Not zero, which would make her native; not +2, which would make her a joke; never negative, which would make her rude and is barred absolutely. **One band, every time, in every unwritten room.**
-- **⚠️ THE COUNTABLE FORM, PART TWO — THE FRAME/ANSWER INVERSION. This is the field's most useful discovery and it is what reconciles the over-formality with `B39-L19-SEAM-02`, which appears to contradict it and does not.** `[DERIVED]` **The apparent contradiction, stated plainly first:** `B39-L19-SEAM-02` registers *field informality surfacing at court in small ways — the tower stride on marble, **the flat soldier's answer where a courtier would upholster it***, and `B39-L33-MISREAD-99` registers *the plain soldier's form read as poor courtly manners.* **A speaker cannot be over-formal and under-formal in the same breath.** **The resolution is that she is both, at different levels of the same sentence, and that mismatch IS the non-nativeness.**
-  - **She spends her formality on the FRAME and leaves the ANSWER bare. A native does the reverse.** The frame is the address, the opening, the transition and the close; the answer is the substantive content in the middle. **A courtier keeps the frame light and upholsters the answer.** She builds a ceremonial frame and puts a flat report inside it.
-  - **The count, per hall utterance, and it is two numbers rather than one.** **Courtly elaboration in the frame: at or above what the room uses. Courtly elaboration in the answer: below what the room uses.** Both conditions must hold. **A hall utterance that is uniformly formal has been written wrong**, and a hall utterance that is uniformly plain has been written as the tower self in the wrong room.
-  - **Why this is what "correct, and never quite native" actually means on a page.** Nothing she says is incorrect — every construction is available, and a courtier could have used it. **What no courtier would have done is put it there.** The error is one of **distribution**, not of grammar, and distribution is exactly the kind of error a competent second-language speaker makes: the forms are all right and the weight is in the wrong place.
-  - **The non-native residue, countable.** **At least one construction per sustained hall exchange is right but not what the room would have chosen.** Below one, she has been written as native and the Signature is gone; the residue is the audible evidence of `B39-L13-STRANGER-99` and it may not be smoothed away because a page reads cleaner without it.
-- **THE AMBASSADOR CLAUSE, which is the anchor's own and is not decoration.** `[ASKED]` `B39-L13-STRANGER-99` says she is *an ambassador for people who are not in the room.* **The courtesy is discharged on behalf of the service, not offered on her own account**, and the consequence for the page is exact: **her hall formality never softens toward the listener and never seeks anything for herself.** It is owed to an absent party. This is also why it cannot be spent — `B39-L13-BOUND-03` registers boundary defense outsourced to formality, so the formality is doing a second job at the same time and has nothing left over to convert into warmth.
-- **What this element is NOT.** `[DERIVED]` **It is not deference** — `B39-L19-RANKMOD-01` registers minimal change by rank and `B39-L10-NAME-02` registers rank and surname *for everyone, evenly, including the mighty*. The overshoot is a property of the **room**, not of the listener's standing, and a drafting agent who scales it to the listener's power has written a courtier. **It is not menu item 3** — subordination depth is registered separately at element 4 and is the clause-level carrier of this element, not a restatement of it. **It is not anxiety**: `B39-L26-INSULT-01` (insult does not land, genuinely, not performed) and `B39-L27-FEAR-99` (court stakes rarely reach the scale) forbid writing the care as nerves. **She is not intimidated. She is foreign.**
-
-**(b) LENGTH — THE TOWER SELF IS FAR SHORTER. Menu item 1, sentence-length distribution: a stated mix with a stated trigger.** `[ASKED]`
-
-- **THE VALUE.** **On familiar ground she uses the fewest words the job needs. In the hall the sentences lengthen, because she is being careful, and the lengthening costs her something.** Already registered on the tower side as conduct: `B39-L15-ORDER-01` (*short imperative, complete, no decoration*), `B39-L10-TURN-01` (*speaks when the military matter arrives, otherwise content to be furniture*), `B39-L10-FILLER-01` (*genuinely no filler behavior*), `B39-L15-ANNOUNCE-02` (*announces only what is needed for action*).
-- **⚠️ THE COUNTABLE FORM, AND IT UNIFIES (a) AND (b) INTO ONE MECHANISM RATHER THAN TWO.** `[DERIVED]` **The lengthening is entirely in the frame.** Take the same matter and let her state it on both sides of a doorway: **the answer's word count is the same in both registers, and the hall version is longer by its frame alone.** The added words are the reached-for constructions of element 1(a); they are not added information, not added qualification, and not added warmth. **An auditor tests it by deleting the frame: what remains on the hall side is the tower sentence, unchanged.** A drafting agent who lengthens her *answers* in the hall has written a different person, because the answer is where `B39-L19-SEAM-02`'s flatness lives.
-- **WHERE THE COST GOES, since the author locked that the lengthening costs her and `B39-L09-CONCEAL-02` says nothing shows.** `[DERIVED]` The two hold together exactly: `B39-L09-CONCEAL-02` registers that she **conceals discomfort and cost as a duty of the post and keeps it without strain**, so **the cost is real and invisible in the sentence.** It is paid where the ledger already puts it — at `B39-L36-COST-99` (the court prices her manner and caps how far she rises), at CP-1 (**THE WEATHERPROOF AND THE EASE**), and in the one place it leaks: `B39-L03-LEAK-02`, **the field stride shortening, which only the ranks can read.** **Binding: the cost is never rendered in the line. It is rendered in the walk, in the career, and in what the court concludes about her.**
-- **THE PRESSURE OVERRIDE — a third state, and it outranks the threshold.** `[DERIVED]` `B39-L15-DEGRADE-01` registers that the command voice **narrows: shorter, calmer, slower as things worsen**; `B39-L31-REVERT-01` registers that she **reverts to field habits under any sustained load**; `B39-L27-FATIGUE-01` registers graceful degradation with the drilled floors holding. **Under load the length collapses to the tower minimum on either side of the threshold.** The doorway governs ordinary conditions; **load suspends the doorway.** This is the clause that makes `B39-L21-PANIC-99` (**AGAINST THE FLOW** — *the voice drops, the hands direct people*) legible in a marble hall: in a room going wrong she is in the tower register regardless of the room.
-  - **An honest boundary note, routed and not executed.** `[DERIVED]` `B39-L15-DEGRADE-01` and `B39-L21-PANIC-99` are **Part 39 registrations that describe sentence length and vocal pitch**, and the §4.4 boundary paragraph assigns sentence-length distribution to Part 29 exclusively. **This pass may not edit Section 11 and does not**: the registered values are **adopted into this element as its pressure clause rather than contradicted**, and the observation is routed to a Part 39 pass and to author confirmation at Check #21. **Pitch is not one of the nine menu determinants and no pitch value is registered here**; the voice dropping at `B39-L21-PANIC-99` is cited as a Part 39 vocal fact, audited at Check #20, and left exactly as written.
+**(b) Length** `[ASKED]`. On familiar ground she tends to use what the job needs; in the hall the sentences run longer because she is being careful, and it costs her. The cost shows in the stride and the career more than in the words. Under load she goes short on either side of the door (`B39-L15-DEGRADE-01`, `B39-L21-PANIC-99`).
 
 **2. THE COLD PROCEDURE — full titles and complete regulation form. Author-locked. Registered as a §4.2 Emotional State and Social Position element and deliberately NOT claimed as one of the nine menu determinants, for the reason given at the item 7 fence below.** `[ASKED]`
 **Anchor:** `B39-L03-ANGER-99` `[SIGNATURE]` — *THE COLD PROCEDURE: anger goes cold, procedural, dangerous-quiet — **the angrier she is, the more correct she becomes.*** Twin: `B39-L27-RAGE-01` (*rage goes cold and correct; the angrier, the more formal*), cited and not altered.
 
-- **THE VALUE.** **She stops using names. She gives everyone their office. She speaks in the exact language of the standing orders.** There is **no heat anywhere in it** — no volume, no speed, no adjective, no adverb of feeling. **The formality IS the heat**, and anyone who has served under her knows that the moment she becomes procedurally perfect something has gone very wrong.
-- **⚠️ THE ONE-PASS DIAGNOSTIC, AND IT IS A SINGLE WORD CLASS: THE NAMES ARE GONE.** `[DERIVED]` `B39-L10-NAME-02` registers her ordinary habit as **rank and surname for everyone, evenly, including the mighty.** The cold procedure is the marked departure from it: **the count of personal designations in the utterance is zero, and the count of office designations equals the number of persons referred to.** An auditor needs nothing else to identify the register. **Names present, in any room, at any length: this is not the cold procedure.**
-  - **Placement, stated so neither registry is double-counted.** `[DERIVED]` **Naming habit is Part 39 Layer L10** by the §4.4 boundary paragraph's own list and is already registered at `B39-L10-NAME-02`; **which address terms she uses is Part 29 Area 16**, recorded in her §7 Relational Address Standards block (author-approved correction, 2026-12-13). **What is registered here is neither**: it is the presence or absence of a *class* of designation in a sentence, which is a countable property of the sentence and therefore Part 29 Area 4's. **No dimension line is altered, no address form is invented, and a drafting agent needing a form that block does not give must stop and say so.** The extension to `B39-L10-NAME-02` implied by the author's lock — that the ordinary habit has a registered marked exception — is **recorded and routed to a Part 39 pass and to Check #21**, not executed here.
-- **THE FORM IS A CITATION, NOT A MOOD.** `[DERIVED]` *"The exact language of the standing orders"* is a lexical fact with a hard consequence: **the words are not hers.** She is quoting an institution. This is why the register carries no heat and why it cannot be argued with — there is no personal proposition in it to dispute. `B39-L06-RULE-01` supplies the reason she has the corpus by heart (*keeps rules because the alternative kills soldiers, and says so*) and `B39-L06-MEM-02` supplies the fluency (*procedures and routes, near-perfect; the body remembers drills her mind has stopped narrating*).
-  - **⚠️ NO REGULATION CORPUS IS INVENTED HERE AND NONE MAY BE COINED.** **No article number, no clause number, no named standing order, no quoted regulation text appears in this field**, and Part 28 Area 20's Entity Naming Law governs any that a later pass wants. **This element registers the FORM, not the CORPUS.** A drafting agent renders regulation register by its shape — complete, impersonal, prescribed, office-addressed — and not by inventing text for the Azure Guard to have written.
-- **NO HEAT, COUNTABLE.** `[DERIVED]` Zero volume markers, zero speed markers, zero interjections, zero evaluative adjectives about the person or the act. `B39-L10-OATH-02` registers that she **does not swear and that flatness is her profanity**, and `B39-L03-CHANNEL-01` registers that feeling goes into the hands and into work. **The anger is entirely in the register change and nowhere in the diction.**
-- **WHO CAN READ IT, and this is a room-side property an auditor can check on the page.** `[ASKED]` `[DERIVED]` **The ranks read it instantly; the court does not read it at all.** `B39-L33-BYRANK-02` registers the two audiences that do not speak to each other, and `B39-L31-SEEN-01` registers that the ranks notice her changes first and the court never does. **This is a dramatic asset and it is the element's best use:** the same utterance is a thunderclap to one half of the room and unremarkable to the other. **A drafting agent must render the recognition in the soldiers present and never in a narrator's gloss.**
-- **The registered discharge, which is what the cold procedure is for.** `B39-L13-BETRAY-01` — *goes cold and correct forever; no scene, no second chance.* **The cold procedure has a permanent form.** Ordinary anger passes; betrayal fixes the register in place for that person and does not come back. `B39-L13-CONFLICT-02` (contains conflict inside procedure and channels) and `B39-L10-REFUSE-01` (refuses by stating whose order would be needed) are the same machinery at lower temperature.
+- **The tendency (Canon Amendment 2026-12-15).** The angrier she is, the more correct she tends to get: names give way to offices, the words move toward the standing orders, and there is little heat in them. She does not usually swear. A name can still break through when the person matters to her. The ranks read it at once; the court does not. Betrayal can fix it in place for that person. No regulation text or article number may be coined (Part 28 Area 20).
 
-> ### ⚠️⚠️ THE SEPARATION — HOW A READER AND A DRAFTING AGENT TELL ELEMENT 1(a) FROM ELEMENT 2. This is the central problem in her register and it is answered here as a countable rule. `[DERIVED]` `[FLAGGED FOR AUTHOR CONFIRMATION]`
-> **The problem, stated honestly.** Element 1(a) makes her hall self **over-formal.** Element 2 makes her anger **maximally formal.** She now spends her working life in the hall. If the two cannot be told apart, her most distinctive Signature becomes invisible in the only room she is ever in.
-> **THE ANSWER: THEY ARE SEPARABLE CLEANLY, AND THE ASYMMETRY THE AUTHOR'S OWN MATERIAL SUPPLIES IS THE WHOLE OF IT.** The hall register is **careful and a little wrong** — a foreigner reaching. The anger register is **exactly correct** — regulation language, which is her native professional tongue. **They are not two points on one scale. They are two different languages, and the anger register does not go past the hall register: it goes sideways, out of the court's grammar and into the service's.**
->
-> **THE FIVE TESTS. Test 1 alone settles almost every case; the rest are for the hard ones, and any one of them is sufficient.**
->
-> | # | Test | Element 1(a) — the hall self | Element 2 — the cold procedure |
-> |---|---|---|---|
-> | **1** | **NAMES** | Rank and surname, present, evenly (`B39-L10-NAME-02`) | **Zero personal designations. Office designations only.** |
-> | **2** | **SOURCE OF THE FORMALITY** | The **court's** word-stock: courtesies, the polite periphrasis, the elaborated approach | The **service's** word-stock: the standing orders, the warrant, the office, the prescribed sequence |
-> | **3** | **ERROR RATE** | **At least one non-native construction** per sustained exchange. It is right, and it is not what the room would have chosen | **Exactly zero.** She is fluent. Nothing is reached for, because nothing is foreign |
-> | **4** | **DIRECTION** | **Up.** F3 room, F2 speaker; F2 room, F1 speaker. Overshoot +1 | **Sideways.** Exact F2 regulation, wherever she is standing |
-> | **5** | **WHAT THE LENGTH IS FOR** | **Discretionary.** The added words serve the listener. Delete them and the sentence still stands | **Prescribed.** Every clause is present because the form requires it. Delete one and the form is incomplete, which she would not permit. **Nothing in it is there for the listener** |
->
-> - **⚠️ THE COUNTER-INTUITIVE RESULT, AND IT IS THE MOST USEFUL SENTENCE IN THIS FIELD: AT THE QUEEN'S TABLE, HER ANGRIEST SPEECH IS LESS CEREMONIOUS THAN HER ORDINARY SPEECH.** Her ordinary hall register reaches for **F1**. The cold procedure is **exact F2.** So when the anger arrives, **the reached-for courtly frame falls away and the regulation arrives in its place** — the upholstery vanishes, the names vanish, the offices appear. **The room does not hear her climb. It hears her stop trying.** That is the tell, it is countable by tests 1 and 2 in one pass, and it is the drafting instruction: **do not write her becoming grander. Write the court grammar dropping out of her mouth.**
-> - **THE SAME EVENT IN THE TOWER REGISTER, for completeness, because the switch is symmetrical and the tests are not.** From the tower self the cold procedure **is** a rise: from the fewest words the job needs to complete prescribed form. **Test 4 therefore reads differently on the two sides of the threshold, which is why it is fourth and not first.** Tests 1, 2, 3 and 5 read identically in both rooms and are the reliable set.
-> - **THE PRESSURE REGISTER IS A THIRD THING AND MUST NOT BE CONFUSED WITH EITHER.** Under load (element 1(b)'s pressure clause) she goes **short and keeps the names**, because she is directing people by name. In the cold procedure she goes **complete and drops the names.** **Test 1 separates load from anger as cleanly as it separates anger from the hall.** A scene that is both — a disaster caused by someone's fault — resolves by sequence and not by blend: the load register runs while the thing is being handled, and the cold procedure arrives afterward, at the accounting.
-> - **THE ONE CASE THE TESTS DO NOT FULLY RESOLVE, STATED RATHER THAN PAPERED OVER.** `[DERIVED]` **A brief, low-grade irritation in the hall, expressed in one short sentence, is genuinely ambiguous**: too short to carry a non-native construction (test 3 needs a sustained exchange), possibly with no person referred to at all (test 1 idles), and F2 either way (test 4 idles). **The register does not distinguish it, and this is reported rather than solved.** Two things make it a small problem in practice. First, `B39-L03-ONSET-01` and `B39-L03-LATENCY-02` register her anger as **slow arrival, weather building, a full beat behind its cause** — she does not produce a one-line flash of temper, so the ambiguous case is rare by construction. Second, the correct handling when it does occur is to **let it be ambiguous on the page and resolve it in the next utterance**, which is what the ranks in the room are doing anyway. **A drafting agent who needs certainty in a single short line should lengthen the exchange rather than add a heat marker, because a heat marker breaks element 2 outright.**
+**Telling the hall self from anger:** the hall self reaches up into the court's manners and keeps names; anger drops the courtly approach for the service's words. At the Queen's table the room hears her stop trying. Under load she is short and uses names.
 
 **3. THE HONEST SLOW — hedging versus bluntness (menu item 5). `[DERIVED]` from an explicit speech act already in the register, and flagged for author confirmation.** *(Deferred by the author on 2026-10-17.)*
 **Anchor:** `B39-L06-SPEED-99` `[SIGNATURE]` — *THE HONEST SLOW: fast on familiar ground, openly slow on new — **and she names which ground she is on.***
 
-- **⚠️ THE VALUE, AND THE DISTINCTION IS THE WHOLE ELEMENT: SHE DOES NOT HEDGE. SHE DECLARES.** `[DERIVED]` A hedge **attaches to a claim and weakens it from inside** — *perhaps, possibly, I think, it may be, more or less, if I am not mistaken.* Her form does the opposite: **the uncertainty is lifted out of the claim and stated as its own flat sentence about her own footing, and the claim then arrives at full strength.** The anchor's clause *"she names which ground she is on"* is an explicit speech act, and this element is that act's prosodic consequence.
-- **THE COUNTABLE FORM, and it is a one-line test.** `[DERIVED]`
-  1. **The claim carries zero qualifiers.** The count of the qualifier class named above in any Isolde Farrow claim is **zero**, on familiar ground and on new ground alike.
-  2. **The uncertainty, when there is any, is a separate preceding sentence**, complete, declarative, and itself unhedged.
-  3. **Delete the ground-naming sentence and the remaining claim is completely unhedged.** That is the test. If deleting it leaves a softened claim behind, the element has been written as hedging and is broken.
-  4. **The subject of the ground-naming sentence is her own footing, never the proposition's likelihood.** She reports where she is standing. She does not rate how likely she is to be right.
-- **THE TEMPLATE ALREADY IN HER LEDGER, which is why this is a derivation rather than an invention.** `B39-L04-ILLNESS-02` — ***reports herself unfit exactly as she would report any asset unfit.*** **That is the exact grammar.** Her own footing is an asset with a condition, and its condition is reported in the same voice as a horse's, a road's or a courier's. The same act class is registered three more times: `B39-L06-ERROR-01` (**reports her own error upward first, unsoftened**), `B39-L12-WEAK-01` (**says plainly she is out-leveraged** and asks what the other side wants), and `B39-L28-HUMIL-01` (stands in it without flinching and never mentions it again). **In every one of them a fact about her own position is delivered as a fact, flat.**
-- **⚠️ THE SCOPE FENCE, AND IT IS REQUIRED, BECAUSE THE HALL IS PERMANENTLY NEW GROUND AND THE ELEMENT WOULD OTHERWISE EAT HER.** `[DERIVED]` **The ground she names is the MATTER, not the ROOM.** She names a question she has not stood on before. **She does not announce that the palace is new to her**, ever, and the locked concept forbids it in its own words: *not bitter about the posting and not sentimental about the line... thoroughly, without complaining.* **The naming attaches to a matter and fires once per matter, never once per sentence and never once per room.** A drafting agent who has her flagging her own newness at the door has written self-deprecation, which is a different character, reported at Check #19 as information.
-- **THE FREQUENCY CONSEQUENCE, which is the opposite of the usual movement and is worth stating.** `[DERIVED]` A hedge makes a claim **quieter**. Her form makes **an additional sentence appear.** So she is at her most audible precisely where she is least certain: **her uncertainty is loud, and her certainty is short.** On familiar ground the ground-naming sentence is absent and the claim stands alone, which is the tower register at its most compressed.
-- **WHAT IS NOT HEDGING AND MUST NOT BE MISCOUNTED.** `[DERIVED]`
-  - **A stated warrant limit is not a hedge.** `B39-L12-OPEN-04`, `B39-L12-NOTRADE-02` and `B39-L10-REFUSE-01` (*refuses by stating whose order would be needed*) are **flat statements about the boundary of her authority.** *This is not mine to give* is an unhedged sentence about a limit, not a weak sentence about a claim.
-  - **Referring a matter upward is not a hedge.** `B39-L06-DILEM-01` (**refers it up the chain, explicitly, as the chain's purpose**) and `B39-L18-COLLIDE-03` are a **decision to route**, stated as a decision. She does not soften a judgment; she declines to make one that is not hers and says whose it is.
-  - **Silence is not a hedge.** `B39-L09-MECH-01` registers **silence and topic discipline: says less, never false**, and `B39-L09-HOLD-01` registers secrets carried without strain. **Withholding and qualifying are different acts and only one of them is available to her.**
-  - **Revising is not a hedge.** `B39-L07-JUDGE-02` registers that she judges by condition and bearing and **revises freely.** A revision is a second unhedged sentence, not a retreat inside the first.
-  - **The formality of element 1(a) is not hedging.** The reached-for courtly constructions are **frame**, and element 1(b) establishes that the frame carries no added qualification. **A drafting agent who spends the hall register's extra words on softeners has collapsed element 1 into element 3 and broken both.**
+She tends not to hedge. When the matter is new to her she is likely to say so outright and then give her view at full strength, and she reports her own errors the same way. A limit of her warrant, a referral up the chain or a silence is not hedging. She does not usually remark that the palace itself is new to her, though an old comrade might get that out of her.
 
-**4. SUBORDINATION DEPTH — menu item 3. `[DERIVED]` and flagged. Registered because it is the clause-level carrier of element 1's frame/answer inversion and it makes the separation checkable inside a single sentence.**
-**Anchors:** `B39-L15-ORDER-01` (*short imperative, complete, no decoration*), `B39-L07-MODE-02` (*procedural: thinks in sequences and drills*), `B39-L19-SEAM-02`, `B39-L13-STRANGER-99`.
+**4. Subordination depth (menu item 3)** `[DERIVED]`, flagged. In the tower she tends to talk in plain sequences; in the hall the nesting gathers in the courtesies more than in the answer; in anger it leans to the condition and its consequence.
 
-- **THE VALUE, in three states, matching the three registers exactly.** `[DERIVED]`
-  1. **Tower register: flat.** Main clauses, sequenced. `B39-L07-MODE-02` registers a mind that runs in sequences and drills, and a sequence is a chain of independent clauses, not a nest. **Depth 0 to 1.**
-  2. **Hall register: nesting confined to the frame.** The reached-for constructions of element 1(a) are precisely the ones that subordinate — the courteous approach, the deferential preamble, the elaborated close. **The frame nests; the answer stays flat.** This is the frame/answer inversion measured at clause level, and it is the reason the two elements are registered separately rather than merged.
-  3. **Cold procedure: prescribed conditional structure, and no other.** Regulation form subordinates in one shape only, the condition and its consequence, because that is how standing orders are written. **It is not courteous subordination and must not be written as any.**
-- **THE COUNTABLE TEST.** `[DERIVED]` **Locate the deepest subordinate clause in any utterance and ask what it is doing.** Serving the listener's comfort: hall frame. Stating a condition on an action: cold procedure. Absent: tower. **The answer clause is flat in all three registers**, and a nested substantive answer is the register broken in whichever room it appears.
-- **What this is NOT.** `[DERIVED]` **Not element 3.** A qualifying construction and a subordinate clause are different objects; element 3 bans the first and this element governs the second, and an auditor must not read one as the other. **Not menu item 1.** Length and depth are independent: her hall frame is both longer and deeper, but the pressure register is shorter without becoming flatter, since a prescribed condition is not dropped for speed.
-
-**5. EPIGRAM APPETITE — menu item 6. ZERO. MARKED NOT EPIGRAMMATIC BY EXPLICIT AUTHOR RULING.** `[ASKED]`
-- **THE STATUS.** `[ASKED]` **The author ruled: her register is MARKED NOT EPIGRAMMATIC, and the budget is ZERO by that ruling.**
-- **THE ZERO RESTS ON THE RULING, NOT ON RULE 29.4.4.3's DEFAULT, AND THEREFORE NOT ON THE UNIFORM.** `[ASKED]` Rule 29.4.4.3 sets the default in its own words — an epigram is *"a marked speech event, not a default cadence,"* about one per speaker per scene is the guide, and **the guide is none for any speaker whose ledger Voice Register is not marked epigrammatic.** The rule then names its own default-to-zero list in full: ***soldiers, clerks, smiths, children, market folk.*** **That default reached her because she is a soldier. The ruling does not, and that is the point of ruling rather than defaulting: THE ZERO SURVIVES HER CEASING TO BE A SOLDIER.** Discharge her, break her, put her out of the service, and **the budget is still zero**, because it rests on **her reasons being particular or not being hers at all** — which is a property of the woman and not of the rank. **Her budget is ZERO PER SCENE.**
-- **⚠️ BINDING ON EVERY DRAFTING AGENT: A RULED ZERO IS NOT A LIFTABLE ONE.** A ruled determinant is not an open question to be resolved in the direction of a good line, and **a default can be lifted by a later pass that does not know why the budget was zero, while a ruling cannot.** **An epigram in an Isolde Farrow line is reported at Check #19 as information**, and only a further explicit author ruling may change this field.
-- **THE THREE PLACES THE MAXIM WILL BE MANUFACTURED, fenced.** `[DERIVED]`
-  1. **The dry understatement.** `B39-L11-MECH-01` registers **dry understatement about hardship** as her humor mechanism. **Understatement is the opposite figure from balanced antithesis**, and the failure is polishing it into one. Understatement is short, particular and slightly flat; a maxim is portable and finished. **Hers must stay unquotable.**
-  2. **The stated reason.** `B39-L06-RULE-01` — *keeps rules because the alternative kills soldiers, **and says so***. That is **a reason given once, about this rule, to this person.** The failure is generalizing it into a saying about rules and soldiers that is true of nobody. **Her reasons are particular or they are not hers.**
-  3. **The regulation register.** Element 2's prescribed language **looks quotable and is not hers to coin.** It is institutional text and it is not established (see the corpus fence at element 2). **A polished line in the cold procedure is doubly wrong: it spends a budget of zero and it invents canon.**
-- **What is not an epigram and must not be counted as one.** `[DERIVED]` `B39-L10-APOL-01` (**apology as after-action report: fault, cause, correction**) is a three-part prescribed form, not a maxim. `B39-L10-OATH-02` (**does not swear; flatness is her profanity**) is an absence, and an absence is not a figure. `B39-L18-REFUSE-01` (**will not swear to outcomes, only to conduct**) is a refusal stated flat.
-- **The material available to the author, recorded without deciding.** `[DERIVED]` **For zero:** `B39-L07-FORM-03` registers that **she distrusts formulas**, which is close to a direct argument against coined maxims, and `B39-L23-SUPER-01` registers her as **aggressively unsuperstitious, road-taught** — the two places a portable saying would ordinarily enter a soldier's mouth are both registered shut. **For rarely:** `B39-L18-FORM-01` records the service's own forms as the one inherited formal register she carries, and `B39-L11-WITH-02` records shared-conditions humor as the one setting where a worn soldiers' formulation could lawfully arrive as inherited rather than coined. **This is offered as material, not as a decision, and no line is coined here.**
+**5. Epigram appetite (menu item 6): not epigrammatic** `[ASKED]`, by the author's ruling, which does not depend on her being a soldier. Her reasons stay particular and her humour stays dry understatement about hardship; she does not coin maxims.
 
 **6. TECHNICAL-REGISTER DEFAULT (menu item 7) — REGISTERED BY AUTHOR RULING. The trigger is the author's and is cast-wide; the only thing derived here is how far the register drops.** `[ASKED]` `[DERIVED]`
 **GOVERNING RULE — CITATION ONLY.** Parts A and B below restate **Rule 29.4.4.1a(a) and (b)** (Part 29 Area 4 §4.4), which now governs the cast-wide working-conversation trigger and the per-character drop depth centrally, and **the central rule prevails if the two ever diverge.**
 **PART A — THE TRIGGER, AUTHOR-RULED, AND STATED IDENTICALLY IN EVERY LEDGER THAT CARRIES THIS ITEM.** `[ASKED]` The author's selected option, verbatim: ***"Whether it is a working conversation."*** **The technical register is ON when the exchange is work being done, and OFF when it is social — regardless of the subject, the place, or who is listening.** The author's own earlier formulation is kept beside it: ***"It depends on the nature of the conversation."*** **The trigger is a cast-wide rule.** Nothing about Isolde Farrow produced it, nothing about her modifies it, and **no later pass may narrow, condition or re-anchor it inside this file.**
 **PART B — WHAT VARIES PER CHARACTER, AUTHOR-RULED.** `[ASKED]` The author's selected option, verbatim: ***"The rule is the default; each varies in how far it drops"*** — ***"Everyone switches on the same trigger. What is registered per character is how completely the technical register goes off — some drop all the way to plain speech, some never fully leave it."*** **The registrable per-character fact is therefore the DEPTH OF THE DROP, and that depth is the only thing derived below.**
 - **HER DROP-DEPTH — IT THINS AND IT NEVER FULLY LEAVES. THE SERVICE STAYS IN HER SENTENCES AFTER THE WORK HAS STOPPED, BECAUSE SHE HAS NO OTHER REGISTER TO FALL INTO.** `[DERIVED]` ***A PROPOSAL, NOT A LOCK. Flagged for author confirmation at Gate 1 Check #21 and not author-locked until the author rules it.*** **Derived from her own registered material and from nothing else.** Three registrations converge on it. (i) `B39-L10-NAME-02` registers her ordinary habit as **rank and surname for everyone, evenly, including the mighty** — **the service's own designation system, running in every room she is in, whether or not work is being done.** (ii) `B39-L02-BLIND-01` registers that ***ornament and finery genuinely do not register; she can describe a hall's exits and not its tapestries.*** **There is no ornamental register available for her to drop into**, and a speaker with nothing to fall back into does not fall far. (iii) `B39-L13-STRANGER-99` `[SIGNATURE]` — **THE FOREIGN-COUNTRY COURTESY** — registers that she is *courteous with courtiers the way one is courteous in a foreign country, carefully and a little formally.* **The social exchange is handled as an unfamiliar posting rather than as a holiday from her own manner.** **The drop is therefore real and partial: the working exchange's density goes, and its frame stays.**
-  - **THE COUNTABLE FORM, for Check #19.** `[DERIVED]` **The count of service designations in a social exchange does not fall to zero**, because `B39-L10-NAME-02` puts rank and surname in every room. **What falls is everything else.** A scene in which she has dropped into an unmarked, ornamented, wholly civilian manner has written a register this file does not register.
+  - *(Canon Amendment 2026-12-15)* Off duty she usually keeps something of the service in her talk, rank and surname most of all; with someone she trusts more of it may fall away.
 - **⚠️ THIS DOES NOT REGISTER *WHICH* LEXICON IS THE ON DEFAULT, AND THE FENCE ON THAT QUESTION IS KEPT WORD FOR WORD.** `[ASKED]` `[DERIVED]` **The author ruled the trigger and the depth. The author did not choose between her two live candidates**, and this element does not choose either. On one side, **plain and concrete**, per `B39-L15-ORDER-01`'s undecorated form. On the other, **the field lexicon of `B39-L02-DEFORM-02`** — ***everything read as posting and season: rooms are billets, people are garrisons, the year is a rotation.*** **`B39-L02-DEFORM-02` is a Sensory-POV registration audited at Check #20: the deformation of perception runs continuously and is never switched off, and whether it reaches the SENTENCE as a default is still unruled.** A drafting agent may render the posting-and-season reading in her interior at any time; **putting it in her mouth as a default still requires a ruling that does not exist.** `B39-L02-LEAD-03` and `B39-L02-BLIND-01` are cited beside it and are likewise not converted.
-- **⚠️ ELEMENT 2 IS NOT THIS ELEMENT AND IS NOT ABSORBED BY IT. THE SEPARATION THIS FIELD WAS BUILT TO PROTECT IS INTACT.** `[ASKED]` `[DERIVED]` **THE COLD PROCEDURE** stays a **§4.2 Emotional State and Social Position element**, triggered by anger at `B39-L03-ANGER-99` `[SIGNATURE]` and `B39-L27-RAGE-01`, and **it is not a lexical default of any kind.** The reason the original fence gave still holds and is carried forward: **registering element 2 as item 7 would make her most marked register indistinguishable from an ordinary lexical habit**, which is the exact failure the separation exists to prevent. **The one-pass diagnostic is unchanged and remains the identifier: the names are gone.** Item 7's ON state never removes her names; **only element 2 does that**, and `B39-L09-TELL-02` (*the formal register arriving from nowhere*) still reads element 2 and not this one.
-- **Fences, so that nothing adjacent is disturbed.** `[DERIVED]` **This element does not touch element 1 (item 1), element 3 (item 5), element 4 (item 3) or element 5 (item 6)**, and none of the four is a lexical value. **Element 1's threshold switch is untouched**: it is author-locked, its trigger is a doorway, and **item 7's trigger is not a place trigger and does not modify it** — where a working exchange happens on the far side of a threshold, element 1 still governs the register she is in and this element governs only how far the working density drops when the work stops. **It fills no other slot**: items 2, 4, 8 and 9 remain unregistered by choice below and each keeps its own fence. **It registers no contextual register break**: a determinant with a stated trigger is provided for by Rule 29.4.4.1 itself and is not a Rule 29.4.1.2 second register.
+- **⚠️ ELEMENT 2 IS NOT THIS ELEMENT AND IS NOT ABSORBED BY IT. THE SEPARATION THIS FIELD WAS BUILT TO PROTECT IS INTACT.** `[ASKED]` `[DERIVED]` **THE COLD PROCEDURE** stays a **§4.2 Emotional State and Social Position element**, triggered by anger at `B39-L03-ANGER-99` `[SIGNATURE]` and `B39-L27-RAGE-01`, and **it is not a lexical default of any kind.** The reason the original fence gave still holds and is carried forward: **registering element 2 as item 7 would make her most marked register indistinguishable from an ordinary lexical habit**, which is the exact failure the separation exists to prevent. Item 7's ON state does not remove her names; **anger (element 2) does**, and `B39-L09-TELL-02` (*the formal register arriving from nowhere*) still reads element 2 and not this one.
+- **Fences, so that nothing adjacent is disturbed.** `[DERIVED]` **This element does not touch element 1 (item 1), element 3 (item 5), element 4 (item 3) or element 5 (item 6)**, and none of the four is a lexical value. **Element 1's threshold change is untouched**: it comes with the doorway, and **item 7's trigger is not a place trigger and does not modify it** — where a working exchange happens on the far side of a threshold, element 1 still governs the register she is in and this element governs only how far the working density drops when the work stops. **It fills no other slot**: items 2, 4, 8 and 9 remain unregistered by choice below and each keeps its own fence. **It registers no contextual register break**: a determinant with a stated trigger is provided for by Rule 29.4.4.1 itself and is not a Rule 29.4.1.2 second register.
 - **Part 29 Area 12 and Part 30 Law P30-L8, checked and reported as the brief requires.** `[DERIVED]` **This registration licenses no cultivation or technology vocabulary of any kind**, and Part 29 Area 12's governance of cultivation and technology diction is untouched. **Element 2's standing bar is carried forward and applies here too: no regulation corpus is invented, no article number, clause number, named standing order or quoted regulation text may be coined**, and Part 28 Area 20's Entity Naming Law governs any that a later pass wants. **No Phase 1 Forbidden Entity is named, implied or made reachable** — the Empire of Gods and the Three Moon Sects remain barred from prose, dialogue and interior monologue under **P30-L8**.
 
 **MENU ITEMS 2, 4, 8 AND 9 — DELIBERATELY LEFT UNREGISTERED.** `[DERIVED]`
@@ -173,13 +80,13 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 
 **Registration notes (Part 29 Area 4 compliance).**
 
-- **Rule 29.4.4.4 — Friction Floor source, and one genuinely unusual finding.** §4.4 routes the per-character friction material to **Part 39 Layers L10 and L29**, and hers are substantial: `B39-L10-INTERRUPT-01` (never interrupts, and outlasts those who do), `B39-L10-SILENCE-02` (silence as watchfulness, on duty in it), `B39-L10-LISTEN-02`, `B39-L10-FILLER-01`, `B39-L10-APOL-01` (fault, cause, correction), `B39-L29-WAIT-99` `[SIGNATURE]`, `B39-L29-SILENCE-02`, `B39-L29-TOLER-01`, and `B39-L36-TEXTURE-01` (one beat of the face given to the air at every threshold). **The finding: her registered voice satisfies the Friction Floor from inside itself, which is rare.** Element 1(a)'s **non-native construction is an authentic imperfection enacted in the syntax** — a right word in a wrong place, which is precisely the *"plain unpolished sentence"* class the floor asks for, and it occurs **in** the speech rather than around it. **This does not exempt any scene**, since the floor is per-scene and per-dialogue-unit, and it does not license inserted stumbles: `B39-L27-FATIGUE-01` and `B39-L15-DEGRADE-01` register a speaker who degrades **slower, not sloppier**, so **a manufactured disfluency in her mouth is itself the qualitative finding the Prose Vitality Law names, reported at Check #19 for the author's ruling.**
-- **Rules 29.2.1.1b and 29.2.1.1c — untouched and binding.** The **em-dash is prohibited in the prose body** and **contractions are categorically prohibited**, and neither prohibition admits any exception from this field. Every register above is complete grammar: element 1(b)'s tower minimum is short and finished, element 2's regulation form is complete by definition, element 3's ground-naming sentence is a whole declarative, element 4's nesting is ordinary subordination. **No agent-written illustrative dialogue appears anywhere in this field, deliberately.** Nothing about the content of her speech is established here beyond the shapes named above; no author specimen was supplied; and any example a later pass writes must obey both prohibitions and the Establishment Rule.
+- **Friction material** is Part 39 Layers L10 and L29 (Rule 29.4.4.4).
+- **No em dash** (Rule 29.2.1.1b). Contractions follow the habit line above (Canon Amendment 2026-12-15).
 - **Rule 39.2.3.1 and the §4.4 boundary paragraph — the Part 29 side only.** Every dimension code above is **cited as an anchor** and its conduct text is untouched. Turn-taking, use of silence, listening conduct, interruption tolerance, refusal form, apology form, praise and criticism delivery, **naming habit**, oath and expletive style, and what she does when she has nothing to say are **Layer L10** and are cited above as conduct rather than re-registered in prosodic language. Two observations are **routed and not executed**: the marked exception to `B39-L10-NAME-02` implied by element 2, and the prosodic content of `B39-L15-DEGRADE-01` and `B39-L21-PANIC-99`. Both go to a Part 39 pass and to **Check #21**.
 - **Rule 39.2.3.2 — no inner-state or classification value is set here.** No PIS level, CSS grade, IE event, ideology category, Heart level, soul rung, affinity or age band is set, implied or revised by this field. `B39-L27-PIS5-99` and `B39-L27-PIS7-01` are cited as **states, not registers**, and no prosodic value is derived from either; PIS-driven alteration of speech at draft time is **Part 29 Area 10's** work, applied from the registered state rather than pre-written here. **Her age remains unestablished (§1) and Layer L30 remains gated.**
 - **THE CLASSIFICATION DISCIPLINE.** Her cultivation classification is **Ruler Level 1 Mid, CA 80%, TA 65% (§2)**, and this field is written against those values. **No unclassified language appears anywhere above**, and **no comparative phrasing about the figures appears**: each is quoted as §2 states it, on the 0–100 ledger scale, and nothing is inferred from the relation between them or from any other character's values.
 - **Rule 29.4.4.2 — cross-character distinctness.** Per the author ruling, prosodic overlap between characters is **permitted** and **no distinctness check is run at derivation time**. Per the standing author ruling, **no cross-character comparison appears anywhere in this register and none may be added to it.** **The Skysworn's Marshal-Lieutenant appears nowhere in the register above.** §1's disambiguation clause names that officer solely because canon consistency about the shared rank requires it and is not extended; **no conduct, register, comparison, contrast or complementarity is registered for him, and none may be added.** Grand Marshal Kade, Vice Chancellor Voss and Queen Valia appear only as the rooms and interlocutors §7 and 11.4a already establish, and **no conduct is registered for any of them.**
-- **Contradiction sweep against Section 11, run over all 291 register lines.** **No line in Section 11 contradicts this register.** Seven potential collisions were checked and every one holds, each with its reconciliation recorded at the element it touches: **`B39-L19-SEAM-02` and `B39-L33-MISREAD-99` against element 1(a)** — the field's hardest case, a speaker who cannot be over-formal and under-formal at once, resolved by the **frame/answer inversion**, which is the only reading under which both registered lines are true of the same sentence; **`B39-L03-ANGER-99` against element 1(a)** — the central problem, resolved by the five separation tests; **`B39-L09-CONCEAL-02` against element 1(b)'s cost clause** — the cost is real and invisible, paid at `B39-L36-COST-99`, CP-1 and `B39-L03-LEAK-02` rather than in the sentence; **`B39-L15-DEGRADE-01` and `B39-L21-PANIC-99` against element 1(b)** — adopted as the pressure clause, with the boundary note routed; **`B39-L10-NAME-02` against element 2's name test** — the ordinary habit and its marked exception, with the extension routed and the dimension untouched; **`B39-L06-DILEM-01` and `B39-L12-OPEN-04` against element 3** — routing and warrant limits are unhedged statements and are excluded from the qualifier count; **`B39-L19-RANKMOD-01` against element 1(a)'s overshoot** — the overshoot keys off the room and not the listener's rank, so minimal rank modulation and a fixed one-band overshoot are consistent.
+- **Speech wording in Section 11** (short, complete, never interrupts, never swears, rank and surname) is read as tendency through Evolution Entry 1 (Canon Amendment 2026-12-15).
 - **Drafting status.** **Isolde Farrow carries a registered Part 29 speech register and prose may be drafted for her as a speaking character.** A scene pairing her with a character whose own register is not yet registered is blocked by **that** character's file, not by hers.
 
 *[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
@@ -276,7 +183,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 
 ### Relational Address Standards (Part 29 Area 16) — Marshal-Lieutenant Isolde Farrow (B/L)
 
-*(**Registered.** **The kingdom's system is not written here and is not copied here:** it lives at `ledger-people-society-faction/azure-sky-kingdom-state.md` → the **Relational Address System (Part 29 Area 16)** block, cited below as **A16.x**, and this section fills **only her own slots in it** (Part 37, No Duplication Across Ledgers). **The Locked palette at `varys.md` §7 and the author-settled palette at `valia.md` §7 GOVERN her everyday address to the sovereigns; they are pointed to and NOT restated, narrowed, extended, re-assigned or relocated here, and neither file was edited.** **Rule 39.2.3.1 boundary, stated once:** address **TERMS** are Area 16's and are set here; naming **HABIT** is **Part 39 Layer L10** and is already registered at §11.1 `B39-L10-NAME-02`, which was read **for boundary only** and is **not restated, re-registered, extended or contradicted** by anything below — **L10 answers whom she names and how often; this block answers by what term.** **No Part 29 Voice Register or Prosodic Signature content is read, written or implied.** **Part 30 Law P30-L8 honoured: no Phase 1 Forbidden Entity appears.** Per the author ruling this block is written **entirely on her own terms** — **no comparison to any other character appears anywhere in it.**)*
+*(**Registered.** **The kingdom's system is not written here and is not copied here:** it lives at `ledger-people-society-faction/azure-sky-kingdom-state.md` → the **Relational Address System (Part 29 Area 16)** block, cited below as **A16.x**, and this section fills **only her own slots in it** (Part 37, No Duplication Across Ledgers). **The Locked palette at `varys.md` §7 and the author-settled palette at `valia.md` §7 GOVERN her everyday address to the sovereigns; they are pointed to and NOT restated, narrowed, extended, re-assigned or relocated here, and neither file was edited.** **Rule 39.2.3.1 boundary, stated once:** address **TERMS** are Area 16's and are set here; naming **HABIT** is **Part 39 Layer L10** and is already registered at §11.1 `B39-L10-NAME-99`, which was read **for boundary only** and is **not restated, re-registered, extended or contradicted** by anything below — **L10 answers whom she names and how often; this block answers by what term.** **No Part 29 Voice Register or Prosodic Signature content is read, written or implied.** **Part 30 Law P30-L8 honoured: no Phase 1 Forbidden Entity appears.** Per the author ruling this block is written **entirely on her own terms** — **no comparison to any other character appears anywhere in it.**)*
 
 **⚠️ CAT-5 DEPTH AND LAYER — STATED FIRST, BECAUSE EVERY SOVEREIGN LINE BELOW DEPENDS ON IT.**
 
@@ -336,7 +243,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 
 1. **COINING A SERVICE FORM.** `[IMMUTABLE]` Any *"sir"* / *"ma'am"*-class form, any rank form, any order-internal address written into her mouth or aimed at her **belongs to A16.5 and is set at `azure-sky-military.md` (MA.1 to MA.14); the *"sir"* / *"ma'am"*-class word and the form for an Azure Guard sergeant exist in no file (MA.6, MA.10).** She is the only figure in this block whose whole professional register is routed away, so this is the error the office itself invites. **A drafting agent needing one must stop and say so** (Part 28 Area 20).
 2. **THE LAYER ERROR — a style spoken in her working day.** **The kingdom block names this the likeliest MAJOR CAT-5 failure a drafting pass will produce.** Road traffic at any hour, the urgent line, the Queen's working table and every corridor between them are **Layer 1**, where the palette's word stands **alone**.
-3. **TREATING HER DEPTH AS SETTLED IN EITHER DIRECTION.** MODERATE is **derived, not listed** — writing it as though A16.3.2 names her office is one error; writing her at **HIGH** on a newness reading canon does not establish is the same error reversed. **And `B39-L10-NAME-02` is Layer L10 habit and is not an address registration** — reading it as one imports a Part 39 line into this Area.
+3. **TREATING HER DEPTH AS SETTLED IN EITHER DIRECTION.** MODERATE is **derived, not listed** — writing it as though A16.3.2 names her office is one error; writing her at **HIGH** on a newness reading canon does not establish is the same error reversed. **And `B39-L10-NAME-99` is Layer L10 habit and is not an address registration** — reading it as one imports a Part 39 line into this Area.
 
 *[B/L — Address standards; governed by **Part 29 Area 16** through the Azure Sky Kingdom's own Relational Address System block at `azure-sky-kingdom-state.md`; registered. Updated when a ruling, an office change, or a first Area use fixes a form under Part 28's Establishment Threshold. **Every form above tagged `[DERIVED]` becomes immutable at first Area use** (A16.7).]*
 
@@ -405,145 +312,147 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 ### 11.1 — Layer Register
 *[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
 
+*11.1 option numbers re-coded against the Part 39 catalog, 2026-12-15 (author-approved; Rules 39.3.2.1, 39.3.2.3): where no catalog option matches a line, it reads `-99` and keeps its text. No value text changed.*
+
 **Group I — Body and Senses (L01–L05)**
 
-- `B39-L01-POSTURE-02` — parade-neutral that reads as ease: a garrison stillness worn so long it looks like comfort `[DERIVED]`
-- `B39-L01-GAIT-02` — field pace indoors: no wasted steps, the same stride on marble as on a tower stair `[DERIVED]` *(feeds `L19-SEAM-02`)*
-- `B39-L01-HANDS-03` — still by drill until given work; unoccupied hands rest at the belt line and stay there `[DERIVED]`
-- `B39-L01-GAZE-02` — brief direct contact, then the room: the door, the windows, the hands of strangers `[DERIVED]` *(Field System carrier)*
-- `B39-L01-STILL-02` — motionless is the default; movement is a decision `[DERIVED]`
+- `B39-L01-POSTURE-99` — parade-neutral that reads as ease: a garrison stillness worn so long it looks like comfort `[DERIVED]`
+- `B39-L01-GAIT-01` — field pace indoors: no wasted steps, the same stride on marble as on a tower stair `[DERIVED]` *(feeds `L19-SEAM-06`)*
+- `B39-L01-HANDS-99` — still by drill until given work; unoccupied hands rest at the belt line and stay there `[DERIVED]`
+- `B39-L01-GAZE-05` — brief direct contact, then the room: the door, the windows, the hands of strangers `[DERIVED]` *(Field System carrier)*
+- `B39-L01-STILL-01` — motionless is the default; movement is a decision `[DERIVED]`
 - `B39-L01-PROX-01` — exact arm's-interval spacing with everyone, drilled in; the interval never varies with rank `[DERIVED]`
-- `B39-L01-TOUCH-01` — forearm-grip register, soldier to soldier, and nothing else; contact otherwise reserved for aid and injury `[DERIVED]`
-- `B39-L01-OBJ-02` — gear-checked, then trusted: anything she will rely on is examined once, thoroughly, and never fussed over again `[DERIVED]`
+- `B39-L01-TOUCH-99` — forearm-grip register, soldier to soldier, and nothing else; contact otherwise reserved for aid and injury `[DERIVED]`
+- `B39-L01-OBJ-04` — gear-checked, then trusted: anything she will rely on is examined once, thoroughly, and never fussed over again `[DERIVED]`
 - `B39-L01-ENTRY-99` — **THE SEAT THAT SEES THE DOOR: she sits where she sees the door — takes the chair with the sightline without ever seeming to choose it, eats fast and finishes first, and is never surprised by weather; the field habits do not switch off, indoors or ever** `[ASKED]` `[SIGNATURE]` `[IMMUTABLE]` *(author-locked, immutable #1; Field System anchor; carriers `L05-FOOD-99`, `L04-WEATHER-99`)*
-- `B39-L01-EXIT-01` — leaves the moment business ends, without ceremony `[DERIVED]`
-- `B39-L01-STARTLE-01` — no visible startle, only a stillness `[DERIVED]`
-- `B39-L01-BREATH-03` — breathing that never changes, which unnerves people who watch for it `[DERIVED]`
+- `B39-L01-EXIT-99` — leaves the moment business ends, without ceremony `[DERIVED]`
+- `B39-L01-STARTLE-06` — no visible startle, only a stillness `[DERIVED]`
+- `B39-L01-BREATH-99` — breathing that never changes, which unnerves people who watch for it `[DERIVED]`
 
-- `B39-L02-LEAD-03` — weather on the skin: pressure and coming rain arrive before sight or sound claims her `[DERIVED]` *(Field System carrier)*
-- `B39-L02-FIRST-02` — first read of a room: what it is made of and what it would take to hold warm — a posting assessed in one beat `[DERIVED]`
-- `B39-L02-DEFORM-02` — everything read as posting and season: rooms are billets, people are garrisons, the year is a rotation `[DERIVED]`
-- `B39-L02-BLIND-01` — ornament and finery genuinely do not register; she can describe a hall's exits and not its tapestries `[DERIVED]`
-- `B39-L02-RANGE-02` — far-biased, horizon-trained; the near settles into detail only on demand `[DERIVED]`
-- `B39-L02-PEOPLE-01` — reads bearing and condition first — fed, rested, frightened — before rank `[DERIVED]`
+- `B39-L02-LEAD-09` — weather on the skin: pressure and coming rain arrive before sight or sound claims her `[DERIVED]` *(Field System carrier)*
+- `B39-L02-FIRST-03` — first read of a room: what it is made of and what it would take to hold warm — a posting assessed in one beat `[DERIVED]`
+- `B39-L02-DEFORM-99` — everything read as posting and season: rooms are billets, people are garrisons, the year is a rotation `[DERIVED]`
+- `B39-L02-BLIND-05` — ornament and finery genuinely do not register; she can describe a hall's exits and not its tapestries `[DERIVED]`
+- `B39-L02-RANGE-01` — far-biased, horizon-trained; the near settles into detail only on demand `[DERIVED]`
+- `B39-L02-PEOPLE-99` — reads bearing and condition first — fed, rested, frightened — before rank `[DERIVED]`
 - `B39-L02-THREAT-99` — **THE MISSING SOUND: wrongness of routine — the sound that should be there and is not; the boot-rhythm broken, the bell that did not ring** `[DERIVED]` `[SIGNATURE]`
-- `B39-L02-BEAUTY-02` — well-kept working gear of any craft; competence watched in silence `[DERIVED]`
+- `B39-L02-BEAUTY-99` — well-kept working gear of any craft; competence watched in silence `[DERIVED]`
 
-- `B39-L03-ONSET-01` — slow arrival, weather building `[DERIVED]`
-- `B39-L03-DECAY-02` — long slow ebb she works off physically `[DERIVED]`
+- `B39-L03-ONSET-03` — slow arrival, weather building `[DERIVED]`
+- `B39-L03-DECAY-99` — long slow ebb she works off physically `[DERIVED]`
 - `B39-L03-CHANNEL-01` — into the hands and into work `[DERIVED]`
 - `B39-L03-LATENCY-02` — uniformly long: feeling shows a full beat after the cause `[DERIVED]`
-- `B39-L03-MASK-01` — worry presents as briskness `[DERIVED]`
-- `B39-L03-LEAK-02` — the pace of her walk: the field stride shortens when something is wrong, and only the ranks can read it `[DERIVED]`
+- `B39-L03-MASK-99` — worry presents as briskness `[DERIVED]`
+- `B39-L03-LEAK-99` — the pace of her walk: the field stride shortens when something is wrong, and only the ranks can read it `[DERIVED]`
 - `B39-L03-UNFAKE-01` — enthusiasm for what she does not respect; the courtier's warm nothing is simply not in her `[DERIVED]`
-- `B39-L03-JOY-02` — physical: open air, weather, the road; a good day is one spent partly outdoors `[DERIVED]`
-- `B39-L03-ANGER-99` — **THE COLD PROCEDURE: anger goes cold, procedural, dangerous-quiet — the angrier she is, the more correct she becomes** `[DERIVED]` `[SIGNATURE]` *(pairs `L27-RAGE-01`)*
+- `B39-L03-JOY-99` — physical: open air, weather, the road; a good day is one spent partly outdoors `[DERIVED]`
+- `B39-L03-ANGER-99` — **THE COLD PROCEDURE: anger goes cold, procedural, dangerous-quiet — the angrier she is, the more correct she becomes** `[DERIVED]` `[SIGNATURE]` *(pairs `L27-RAGE-02`)*
 
 - `B39-L04-CHRONIC-01` — none registered; no condition attested, nothing invented `[N-A]`
 - `B39-L04-OLDWOUND-01` — none established; nothing attested, nothing invented `[N-A]`
 - `B39-L04-WEATHER-99` — never surprised by weather: reads the sky as a duty, dresses for the work, never remarks on it `[ASKED]` *(author-locked, element of immutable #1; Field System carrier)*
-- `B39-L04-ILLNESS-02` — reports herself unfit exactly as she would report any asset unfit `[DERIVED]`
-- `B39-L04-AGING-01` — not applicable: age unestablished (§1) and never set here (Rule 39.2.3.2); addressed after the author establishes it `[N-A]`
+- `B39-L04-ILLNESS-05` — reports herself unfit exactly as she would report any asset unfit `[DERIVED]`
+- `B39-L04-AGING-99` — not applicable: age unestablished (§1) and never set here (Rule 39.2.3.2); addressed after the author establishes it `[N-A]`
 - `B39-L04-AUGMENT-01` — none established `[N-A]`
-- `B39-L04-RECOVER-02` — treats convalescence as a posting with orders to be obeyed `[DERIVED]`
+- `B39-L04-RECOVER-99` — treats convalescence as a posting with orders to be obeyed `[DERIVED]`
 
 - `B39-L05-FOOD-99` — eats fast and finishes first; anything edible is good food `[ASKED]` *(author-locked, element of immutable #1; Field System carrier)*
-- `B39-L05-DRINK-02` — one measure, always: a fixed private ration nobody has seen her exceed `[DERIVED]`
-- `B39-L05-STRESS-02` — field-chews something plain; the hardtack habit survived the posting `[DERIVED]`
-- `B39-L05-RITUAL-02` — none: eats like fueling; the table is a task `[DERIVED]`
+- `B39-L05-DRINK-99` — one measure, always: a fixed private ration nobody has seen her exceed `[DERIVED]`
+- `B39-L05-STRESS-99` — field-chews something plain; the hardtack habit survived the posting `[DERIVED]`
+- `B39-L05-RITUAL-03` — none: eats like fueling; the table is a task `[DERIVED]`
 - `B39-L05-DISC-01` — ration discipline as second nature; could stop anything on order `[DERIVED]`
-- `B39-L05-ELIXIR-01` — not applicable at registration: whether she takes cultivation substances depends on unestablished Section 2 facts; unaddressed pending the author `[N-A]`
-- `B39-L05-IMPAIR-01` — has never been seen impaired and arranges it so `[DERIVED]`
+- `B39-L05-ELIXIR-99` — not applicable at registration: whether she takes cultivation substances depends on unestablished Section 2 facts; unaddressed pending the author `[N-A]`
+- `B39-L05-IMPAIR-10` — has never been seen impaired and arranges it so `[DERIVED]`
 
 > **The Field System (L01/L04/L05, author-locked — immutable #1 registered as one system):**
-> - **THE SEAT THAT SEES THE DOOR** — the anchor conduct: the sightline chair taken without ever seeming to be chosen, in any room, at any table, including the Queen's (carriers: `L01-ENTRY-99` anchor and Signature, `L01-GAZE-02`, `L02-THREAT-99` Signature, `L29-WAIT-99` Signature).
-> - **THE FIELD HABITS DO NOT SWITCH OFF** — the meaning under the conduct: eats fast and finishes first (`L05-FOOD-99`), never surprised by weather (`L04-WEATHER-99`, `L02-LEAD-03`), asleep anywhere and awake complete (`L23-SLEEP-99` immutable #2, `L22-SLEEP-02`). Indoors or ever — the register's own words. What the court reads as composure is mostly a calibration made somewhere genuinely cold (`L27-FEAR-99`).
+> - **THE SEAT THAT SEES THE DOOR** — the anchor conduct: the sightline chair taken without ever seeming to be chosen, in any room, at any table, including the Queen's (carriers: `L01-ENTRY-99` anchor and Signature, `L01-GAZE-05`, `L02-THREAT-99` Signature, `L29-WAIT-99` Signature).
+> - **THE FIELD HABITS DO NOT SWITCH OFF** — the meaning under the conduct: eats fast and finishes first (`L05-FOOD-99`), never surprised by weather (`L04-WEATHER-99`, `L02-LEAD-09`), asleep anywhere and awake complete (`L23-SLEEP-99` immutable #2, `L22-SLEEP-01`). Indoors or ever — the register's own words. What the court reads as composure is mostly a calibration made somewhere genuinely cold (`L27-FEAR-99`).
 > *The system collides with the settling-in project at CP-2 (11.3), and the author-locked first PIS-5 — THE ROOM IS SAFE — is the system failing exactly once (11.6 row 3).*
 
 **Group II — Mind (L06–L09)**
 
 - `B39-L06-SPEED-99` — **THE HONEST SLOW: fast on familiar ground, openly slow on new — and she names which ground she is on** `[DERIVED]` `[SIGNATURE]`
-- `B39-L06-INFO-02` — wants what changed since yesterday; the day's delta before the day's whole `[DERIVED]`
-- `B39-L06-RISK-01` — conservative with lives, free with her own effort `[DERIVED]`
+- `B39-L06-INFO-99` — wants what changed since yesterday; the day's delta before the day's whole `[DERIVED]`
+- `B39-L06-RISK-05` — conservative with lives, free with her own effort `[DERIVED]`
 - `B39-L06-HORIZON-02` — this posting, done properly; the horizon is the season and the rotation `[DERIVED]`
 - `B39-L06-ERROR-01` — reports her own error upward first, unsoftened `[DERIVED]` *(Rule 39.10.1.2 registered-error slot discharged at `L36-SUBOPT-99`)*
-- `B39-L06-ATTN-02` — watch-standing attention: long, even, unhurried `[DERIVED]`
-- `B39-L06-MEM-02` — procedures and routes, near-perfect; the body remembers drills her mind has stopped narrating `[DERIVED]`
-- `B39-L06-RULE-01` — keeps rules because the alternative kills soldiers, and says so `[DERIVED]`
-- `B39-L06-TIME-01` — bell-precise by drill; early is on time `[DERIVED]`
-- `B39-L06-DILEM-01` — refers it up the chain, explicitly, as the chain's purpose `[DERIVED]` *(pairs `L18-COLLIDE-03`; drift row 6 strains this)*
+- `B39-L06-ATTN-99` — watch-standing attention: long, even, unhurried `[DERIVED]`
+- `B39-L06-MEM-08` — procedures and routes, near-perfect; the body remembers drills her mind has stopped narrating `[DERIVED]`
+- `B39-L06-RULE-99` — keeps rules because the alternative kills soldiers, and says so `[DERIVED]`
+- `B39-L06-TIME-99` — bell-precise by drill; early is on time `[DERIVED]`
+- `B39-L06-DILEM-03` — refers it up the chain, explicitly, as the chain's purpose `[DERIVED]` *(pairs `L18-COLLIDE-99`; drift row 6 strains this)*
 
-- `B39-L07-MODE-02` — procedural: thinks in sequences and drills `[DERIVED]`
-- `B39-L07-SELF-02` — no self-address; thought runs silent and imperative `[DERIVED]`
-- `B39-L07-RUMIN-01` — does not ruminate; closes the day like a watch handed over `[DERIVED]`
+- `B39-L07-MODE-06` — procedural: thinks in sequences and drills `[DERIVED]`
+- `B39-L07-SELF-05` — no self-address; thought runs silent and imperative `[DERIVED]`
+- `B39-L07-RUMIN-03` — does not ruminate; closes the day like a watch handed over `[DERIVED]`
 - `B39-L07-COUNT-02` — counts paces, watches, and days-of-posting; the hall is on day-counts too, though she has stopped saying so `[DERIVED]`
-- `B39-L07-FORM-03` — none; she distrusts formulas `[DERIVED]`
-- `B39-L07-REHEARSE-02` — rehearses nothing; meets things as they come — the drill is the rehearsal, done years ago `[DERIVED]`
-- `B39-L07-FORBID-01` — does not permit herself contempt for civilians `[DERIVED]`
+- `B39-L07-FORM-09` — none; she distrusts formulas `[DERIVED]`
+- `B39-L07-REHEARSE-99` — rehearses nothing; meets things as they come — the drill is the rehearsal, done years ago `[DERIVED]`
+- `B39-L07-FORBID-99` — does not permit herself contempt for civilians `[DERIVED]`
 - `B39-L07-PACE-02` — matched: she thinks at speaking pace, honestly `[DERIVED]`
-- `B39-L07-JUDGE-02` — judges by condition and bearing, revises freely `[DERIVED]`
+- `B39-L07-JUDGE-99` — judges by condition and bearing, revises freely `[DERIVED]`
 
-- `B39-L08-REFLEX-02` — puts herself between — shields by instinct `[DERIVED]`
-- `B39-L08-LINE-01` — will not abandon anyone under her protection, at any price `[DERIVED]`
+- `B39-L08-REFLEX-01` — puts herself between — shields by instinct `[DERIVED]`
+- `B39-L08-LINE-99` — will not abandon anyone under her protection, at any price `[DERIVED]`
 - `B39-L08-UNSEEN-01` — identical seen and unseen, drilled into her `[DERIVED]`
-- `B39-L08-POWERLESS-02` — field courtesy: feeds and shelters first, asks after `[DERIVED]`
+- `B39-L08-POWERLESS-99` — field courtesy: feeds and shelters first, asks after `[DERIVED]`
 - `B39-L08-ADVANT-01` — declines unearned advantage plainly `[DERIVED]`
-- `B39-L08-GUILT-01` — guilt converts to service; she works it off, visibly `[DERIVED]`
-- `B39-L08-COST-01` — will pay in rank and standing without hesitation, but not in soldiers `[DERIVED]` *(feeds `L36-COST-99` — the cap on how far she rises)*
+- `B39-L08-GUILT-99` — guilt converts to service; she works it off, visibly `[DERIVED]`
+- `B39-L08-COST-99` — will pay in rank and standing without hesitation, but not in soldiers `[DERIVED]` *(feeds `L36-COST-99` — the cap on how far she rises)*
 - `B39-L08-GAP-01` — none worth registering; she is aligned, and it makes people trust or resent her `[DERIVED]`
 
-- `B39-L09-CAPACITY-01` — poor liar, knows it, structures her life to never need it `[DERIVED]`
-- `B39-L09-MECH-01` — silence and topic discipline: says less, never false `[DERIVED]`
-- `B39-L09-TELL-02` — the formal register arriving from nowhere `[DERIVED]`
-- `B39-L09-CONCEAL-02` — conceals discomfort and cost; professional compartmentalization is a duty of the post (§1 remit) and she keeps it without strain `[DERIVED]`
-- `B39-L09-HOLD-01` — carries secrets without strain; sealed is sealed `[DERIVED]`
-- `B39-L09-CAUGHT-02` — admits and states the duty that required it `[DERIVED]`
-- `B39-L09-DISCLOSE-03` — discloses to the chain, never sideways `[DERIVED]`
+- `B39-L09-CAPACITY-04` — poor liar, knows it, structures her life to never need it `[DERIVED]`
+- `B39-L09-MECH-99` — silence and topic discipline: says less, never false `[DERIVED]`
+- `B39-L09-TELL-01` — the formal register arriving from nowhere `[DERIVED]`
+- `B39-L09-CONCEAL-06` — conceals discomfort and cost; professional compartmentalization is a duty of the post (§1 remit) and she keeps it without strain `[DERIVED]`
+- `B39-L09-HOLD-08` — carries secrets without strain; sealed is sealed `[DERIVED]`
+- `B39-L09-CAUGHT-99` — admits and states the duty that required it `[DERIVED]`
+- `B39-L09-DISCLOSE-99` — discloses to the chain, never sideways `[DERIVED]`
 - `B39-L09-OTHERS-01` — keeps others' secrets as sealed dispatches, no exceptions `[DERIVED]`
 
 **Group III — Speech and Exchange (L10–L12)** *(conduct around speech only; every prosodic determinant — register, sentence shape, idiom, address terms — is Part 29's and untouched here per Rule 39.2.3.1. **Her Part 29 register is registered at §1, not here.**)*
 
-- `B39-L10-TURN-01` — speaks when the military matter arrives, otherwise content to be furniture `[DERIVED]`
-- `B39-L10-SILENCE-02` — silence as watchfulness: she is on duty in it `[DERIVED]`
-- `B39-L10-LISTEN-02` — listens still and unreadable; nothing moves but the attention `[DERIVED]`
-- `B39-L10-INTERRUPT-01` — never interrupts, and outlasts those who do `[DERIVED]`
-- `B39-L10-REFUSE-01` — refuses by stating whose order would be needed `[DERIVED]`
-- `B39-L10-APOL-01` — apology as after-action report: fault, cause, correction `[DERIVED]`
-- `B39-L10-PRAISE-02` — praise is more duty assigned; trust as compliment `[DERIVED]`
-- `B39-L10-CRIT-02` — corrects the act, never the person, on the spot, done `[DERIVED]`
-- `B39-L10-NAME-02` — rank and surname for everyone, evenly, including the mighty `[DERIVED]` *(habit only; address terms are Part 29 Area 16's)*
-- `B39-L10-OATH-02` — does not swear; flatness is her profanity `[DERIVED]`
+- `B39-L10-TURN-99` — speaks when the military matter arrives, otherwise content to be furniture `[DERIVED]`
+- `B39-L10-SILENCE-99` — silence as watchfulness: she is on duty in it `[DERIVED]`
+- `B39-L10-LISTEN-01` — listens still and unreadable; nothing moves but the attention `[DERIVED]`
+- `B39-L10-INTERRUPT-99` — never interrupts, and outlasts those who do `[DERIVED]`
+- `B39-L10-REFUSE-99` — refuses by stating whose order would be needed `[DERIVED]`
+- `B39-L10-APOL-99` — apology as after-action report: fault, cause, correction `[DERIVED]`
+- `B39-L10-PRAISE-03` — praise is more duty assigned; trust as compliment `[DERIVED]`
+- `B39-L10-CRIT-99` — corrects the act, never the person, on the spot, done `[DERIVED]`
+- `B39-L10-NAME-99` — rank and surname for everyone, evenly, including the mighty `[DERIVED]` *(habit only; address terms are Part 29 Area 16's)*
+- `B39-L10-OATH-01` — does not swear; flatness is her profanity `[DERIVED]`
 - `B39-L10-FILLER-01` — says nothing; genuinely no filler behavior `[DERIVED]`
 
 - `B39-L11-MECH-01` — dry understatement about hardship `[DERIVED]`
-- `B39-L11-WITH-02` — with those who have shared conditions, and no one else yet at court `[DERIVED]`
-- `B39-L11-RECV-01` — slow smile, no laugh; the smile is the laugh `[DERIVED]`
+- `B39-L11-WITH-99` — with those who have shared conditions, and no one else yet at court `[DERIVED]`
+- `B39-L11-RECV-02` — slow smile, no laugh; the smile is the laugh `[DERIVED]`
 - `B39-L11-TEASE-01` — takes teasing as inclusion and gives back interest — from the ranks; at court nobody has tried `[DERIVED]`
-- `B39-L11-CONCEAL-03` — conceals nothing; humor is simply rare and real `[DERIVED]`
-- `B39-L11-GAME-02` — plays soldiers' games well and courtiers' games not at all, on principle `[DERIVED]`
-- `B39-L11-PLAY-01` — children are drilled like tiny recruits, to their delight `[DERIVED]` *(pairs `L23-CHILD-01`)*
+- `B39-L11-CONCEAL-01` — conceals nothing; humor is simply rare and real `[DERIVED]`
+- `B39-L11-GAME-09` — plays soldiers' games well and courtiers' games not at all, on principle `[DERIVED]`
+- `B39-L11-PLAY-03` — children are drilled like tiny recruits, to their delight `[DERIVED]` *(pairs `L23-CHILD-99`)*
 
-- `B39-L12-OPEN-04` — opens by stating her warrant: what she can and cannot commit `[DERIVED]`
-- `B39-L12-CONCEDE-01` — concedes early on comfort, never on necessity `[DERIVED]`
-- `B39-L12-NOTRADE-02` — her warrant's limits: will not exceed what the Marshal authorized `[DERIVED]`
+- `B39-L12-OPEN-05` — opens by stating her warrant: what she can and cannot commit `[DERIVED]`
+- `B39-L12-CONCEDE-99` — concedes early on comfort, never on necessity `[DERIVED]`
+- `B39-L12-NOTRADE-99` — her warrant's limits: will not exceed what the Marshal authorized `[DERIVED]`
 - `B39-L12-WEAK-01` — says plainly she is out-leveraged and asks what the other side wants `[DERIVED]`
-- `B39-L12-GIFT-02` — accepts small gifts and redirects them downward `[DERIVED]`
-- `B39-L12-SUBORD-02` — correct with the other side's subordinates, exactly as with her own `[DERIVED]`
-- `B39-L12-CLOSE-01` — repeats the terms back plainly and asks for confirmation `[DERIVED]`
-- `B39-L12-AFTER-01` — delivers her side early and slightly over `[DERIVED]`
+- `B39-L12-GIFT-99` — accepts small gifts and redirects them downward `[DERIVED]`
+- `B39-L12-SUBORD-05` — correct with the other side's subordinates, exactly as with her own `[DERIVED]`
+- `B39-L12-CLOSE-03` — repeats the terms back plainly and asks for confirmation `[DERIVED]`
+- `B39-L12-AFTER-02` — delivers her side early and slightly over `[DERIVED]`
 
 **Group IV — People (L13–L18)**
 
 - `B39-L13-STRANGER-99` — **THE FOREIGN-COUNTRY COURTESY: courteous with courtiers the way one is courteous in a foreign country — carefully, and a little formally, an ambassador for people who are not in the room** `[DERIVED]` `[SIGNATURE]` *(the locked concept's own words)*
-- `B39-L13-UP-01` — parade-correct, total, restful; a clear chain above her is load-bearing comfort `[DERIVED]` *(pairs 11.4a Kade row)*
-- `B39-L13-DOWN-02` — strict and completely fair, which reads as warmth in time `[DERIVED]`
-- `B39-L13-TRUST-01` — slow, condition-tested; trust is earned on bad days `[DERIVED]`
-- `B39-L13-CONFLICT-02` — contains conflict inside procedure and channels `[DERIVED]`
-- `B39-L13-GROUP-01` — takes the watch role: edge of the group, facing out `[DERIVED]`
+- `B39-L13-UP-99` — parade-correct, total, restful; a clear chain above her is load-bearing comfort `[DERIVED]` *(pairs 11.4a Kade row)*
+- `B39-L13-DOWN-99` — strict and completely fair, which reads as warmth in time `[DERIVED]`
+- `B39-L13-TRUST-03` — slow, condition-tested; trust is earned on bad days `[DERIVED]`
+- `B39-L13-CONFLICT-04` — contains conflict inside procedure and channels `[DERIVED]`
+- `B39-L13-GROUP-99` — takes the watch role: edge of the group, facing out `[DERIVED]`
 - `B39-L13-DEBT-01` — repays fast and slightly over; hates owing `[DERIVED]`
-- `B39-L13-BOUND-03` — boundary defense outsourced to formality; the rank does it for her `[DERIVED]`
-- `B39-L13-MASK-02` — a court face and a line face, and she knows exactly when each is on `[DERIVED]` *(pairs `L19-PLACE-99`)*
-- `B39-L13-LOYAL-02` — loyalty to the service as a whole: steady, undramatic `[DERIVED]`
+- `B39-L13-BOUND-04` — boundary defense outsourced to formality; the rank does it for her `[DERIVED]`
+- `B39-L13-MASK-07` — a court face and a line face, and she knows exactly when each is on `[DERIVED]` *(pairs `L19-PLACE-99`)*
+- `B39-L13-LOYAL-99` — loyalty to the service as a whole: steady, undramatic `[DERIVED]`
 - `B39-L13-BETRAY-01` — goes cold and correct forever; no scene, no second chance `[DERIVED]`
 
 - `B39-L14-DELTA` — registered per relationship at 11.4a `[DERIVED]` *(three relational entries: Grand Marshal Kade, Vice Chancellor Voss, Queen Valia — the canon set, §7)*
@@ -556,175 +465,175 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 - `B39-L15-ORDER-01` — short imperative, complete, no decoration `[DERIVED]`
 - `B39-L15-DELEG-01` — delegates fully and inspects results only `[DERIVED]`
 - `B39-L15-DISSENT-01` — invites it before deciding, forbids it after `[DERIVED]`
-- `B39-L15-BLAME-01` — takes blame upward, passes credit downward, mechanically `[DERIVED]`
+- `B39-L15-BLAME-99` — takes blame upward, passes credit downward, mechanically `[DERIVED]`
 - `B39-L15-ROOM-01` — holds a room by stillness and evident readiness `[DERIVED]`
 - `B39-L15-RECV-99` — **THE WHOLE REPORT: receives a report complete — still, all attention, no interruption until the end; questions only after the rider has emptied the satchel and the memory** `[DERIVED]` `[SIGNATURE]` *(her office's daily act: the road-and-dispatch remit rides her own order's courier service — §1; azure-sky-kingdom-state.md §7.10)*
 - `B39-L15-ANNOUNCE-02` — announces only what is needed for action; the rest stays staffwork `[DERIVED]`
-- `B39-L15-FAIL-03` — absorbs first failures free, comes down hard on repeats `[DERIVED]`
+- `B39-L15-FAIL-99` — absorbs first failures free, comes down hard on repeats `[DERIVED]`
 - `B39-L15-DEGRADE-01` — command voice narrows: shorter, calmer, slower as things worsen `[DERIVED]`
 
-- `B39-L16-CORRECT-01` — dormant: no dependent, ward, or mentee established (§7); activates only by author decision `[N-A]`
-- `B39-L16-PERMIT-01` — dormant per L16 state `[N-A]`
-- `B39-L16-TEACH-01` — dormant per L16 state `[N-A]`
-- `B39-L16-DEPFAIL-01` — dormant per L16 state `[N-A]`
-- `B39-L16-PHYS-01` — dormant per L16 state `[N-A]`
-- `B39-L16-TRANSMIT-01` — dormant per L16 state `[N-A]`
-- `B39-L16-UNMEANT-01` — dormant per L16 state `[N-A]`
-- `B39-L16-AFTER-01` — dormant per L16 state `[N-A]`
+- `B39-L16-CORRECT-99` — dormant: no dependent, ward, or mentee established (§7); activates only by author decision `[N-A]`
+- `B39-L16-PERMIT-99` — dormant per L16 state `[N-A]`
+- `B39-L16-TEACH-99` — dormant per L16 state `[N-A]`
+- `B39-L16-DEPFAIL-99` — dormant per L16 state `[N-A]`
+- `B39-L16-PHYS-99` — dormant per L16 state `[N-A]`
+- `B39-L16-TRANSMIT-99` — dormant per L16 state `[N-A]`
+- `B39-L16-UNMEANT-99` — dormant per L16 state `[N-A]`
+- `B39-L16-AFTER-99` — dormant per L16 state `[N-A]`
 
-- `B39-L17-STAGE-01` — no bond, attraction, or history established (§7); the Layer is dormant and opens only by author decision — nothing invented `[DERIVED]`
-- `B39-L17-SHOW-01` — dormant per `L17-STAGE-01` `[N-A]`
-- `B39-L17-COURT-01` — dormant per `L17-STAGE-01` `[N-A]`
-- `B39-L17-AFFECT-01` — dormant per `L17-STAGE-01` `[N-A]`
-- `B39-L17-BOND-01` — dormant per `L17-STAGE-01` `[N-A]`
-- `B39-L17-JEALOUS-01` — dormant per `L17-STAGE-01` `[N-A]`
-- `B39-L17-APART-01` — dormant per `L17-STAGE-01` `[N-A]`
+- `B39-L17-STAGE-99` — no bond, attraction, or history established (§7); the Layer is dormant and opens only by author decision — nothing invented `[DERIVED]`
+- `B39-L17-SHOW-99` — dormant per `L17-STAGE-99` `[N-A]`
+- `B39-L17-COURT-99` — dormant per `L17-STAGE-99` `[N-A]`
+- `B39-L17-AFFECT-99` — dormant per `L17-STAGE-99` `[N-A]`
+- `B39-L17-BOND-99` — dormant per `L17-STAGE-99` `[N-A]`
+- `B39-L17-JEALOUS-99` — dormant per `L17-STAGE-99` `[N-A]`
+- `B39-L17-APART-99` — dormant per `L17-STAGE-99` `[N-A]`
 - `B39-L17-END-01` — not applicable; no ended bond registered — nothing invented `[N-A]`
 
-- `B39-L18-WEIGHT-02` — the oath is the spine of the life; everything else is furniture `[DERIVED]` *(the orders are bound by personal oath, not birthright — azure-sky-kingdom-state.md §7.4)*
-- `B39-L18-FORM-01` — the service form only; treats casual swearing as noise `[DERIVED]`
-- `B39-L18-COLLIDE-03` — refers the collision upward the moment she smells it, refusing to privately adjudicate `[DERIVED]` *(high value: the two-masters geometry — Marshal's line, Queen's table, both structural; drift row 6 strains this)*
+- `B39-L18-WEIGHT-01` — the oath is the spine of the life; everything else is furniture `[DERIVED]` *(the orders are bound by personal oath, not birthright — azure-sky-kingdom-state.md §7.4)*
+- `B39-L18-FORM-99` — the service form only; treats casual swearing as noise `[DERIVED]`
+- `B39-L18-COLLIDE-99` — refers the collision upward the moment she smells it, refusing to privately adjudicate `[DERIVED]` *(high value: the two-masters geometry — Marshal's line, Queen's table, both structural; drift row 6 strains this)*
 - `B39-L18-COST-01` — pays rising costs silently until the oath is discharged `[DERIVED]`
 - `B39-L18-BREAKER-02` — distinguishes broken faith from broken circumstance; forgives the latter `[DERIVED]`
-- `B39-L18-REFUSE-01` — will not swear to outcomes, only to conduct `[DERIVED]`
+- `B39-L18-REFUSE-99` — will not swear to outcomes, only to conduct `[DERIVED]`
 - `B39-L18-UNKEEP-01` — none exists; nothing invented `[N-A]`
 
 **Group V — World (L19–L23)**
 
 **Collective code binding (structural):** Azure Sky Kingdom (ruling state); the **Azure Guard** — the palace/capital order under the Grand Marshal's unified command (azure-sky-kingdom-state.md §7.4, §7.10); daily working presence at the Queen's hall by the deputies' custom, which is unwritten practice, not constitutional rule (§7.3); Twin Oath doctrine and the defensive posture (§7.2, §7.4). Full binding at 11.5.
 
-- `B39-L19-CONFORM-01` — high conformance, worn easily: the Guard's code fits her; the courtly one is learned like a foreign grammar `[DERIVED]`
-- `B39-L19-SEAM-02` — the named deviation: field informality surfacing at court in small ways — the tower stride on marble, the flat soldier's answer where a courtier would upholster it `[DERIVED]`
+- `B39-L19-CONFORM-99` — high conformance, worn easily: the Guard's code fits her; the courtly one is learned like a foreign grammar `[DERIVED]`
+- `B39-L19-SEAM-06` — the named deviation: field informality surfacing at court in small ways — the tower stride on marble, the flat soldier's answer where a courtier would upholster it `[DERIVED]`
 - `B39-L19-INGROUP-01` — with soldiers the whole register loosens: posture, conduct, laughter `[DERIVED]`
-- `B39-L19-OUTGROUP-02` — warms instantly to anyone road-worn, regardless of banner `[DERIVED]`
-- `B39-L19-RANKMOD-01` — minimal change; she is already at parade correctness `[DERIVED]`
-- `B39-L19-GUEST-01` — a guest's discipline: touches nothing not hers, learns the house rules fast — her daily station is another institution's hall (§7.3 custom) `[DERIVED]`
-- `B39-L19-FRICTION-01` — absorbs cross-institution friction into procedure; everything through channels `[DERIVED]`
-- `B39-L19-CRIT-02` — hears criticism of the service out unmoved, corrects only facts `[DERIVED]`
+- `B39-L19-OUTGROUP-99` — warms instantly to anyone road-worn, regardless of banner `[DERIVED]`
+- `B39-L19-RANKMOD-99` — minimal change; she is already at parade correctness `[DERIVED]`
+- `B39-L19-GUEST-99` — a guest's discipline: touches nothing not hers, learns the house rules fast — her daily station is another institution's hall (§7.3 custom) `[DERIVED]`
+- `B39-L19-FRICTION-99` — absorbs cross-institution friction into procedure; everything through channels `[DERIVED]`
+- `B39-L19-CRIT-99` — hears criticism of the service out unmoved, corrects only facts `[DERIVED]`
 - `B39-L19-PLACE-99` — **THE NEW POSTING: two registers — the tower-and-field self and the hall self — switched cleanly at thresholds; and the hall itself held as a posting to be learned the way she learned night watches and mountain winters: thoroughly, without complaining, one season at a time** `[DERIVED]` `[SIGNATURE]` *(the locked concept's center of gravity; CP-2 carrier)*
 
 - `B39-L20-HANDS-01` — parade stillness, hands at the belt line `[DERIVED]`
 - `B39-L20-PREC-01` — precedence instinct is military and exact; never in the wrong place in a procession `[DERIVED]`
-- `B39-L20-SEAL-01` — performs formal acts briskly: correctness without theater `[DERIVED]`
-- `B39-L20-DEVIATE-01` — no deviation; form is easy for her and costs nothing `[DERIVED]`
+- `B39-L20-SEAL-04` — performs formal acts briskly: correctness without theater `[DERIVED]`
+- `B39-L20-DEVIATE-99` — no deviation; form is easy for her and costs nothing `[DERIVED]`
 - `B39-L20-URGENT-99` — **THE URGENT LINE: urgency wins instantly and protocol is squared after, by the book — her remit IS the urgent line: all road and dispatch traffic reaching the Queen's hall (§1)** `[DERIVED]` `[SIGNATURE]`
-- `B39-L20-DEAD-01` — a soldier's economy: bareheaded silence, then work `[DERIVED]`
-- `B39-L20-FAITH-01` — observes the kingdom's forms without private devotion `[DERIVED]`
+- `B39-L20-DEAD-02` — a soldier's economy: bareheaded silence, then work `[DERIVED]`
+- `B39-L20-FAITH-99` — observes the kingdom's forms without private devotion `[DERIVED]`
 - `B39-L20-PRIVATE-01` — a fixed dawn routine that functions as ritual whether or not she calls it one `[DERIVED]`
 
 - `B39-L21-ASSEMBLY-01` — stands where posted, entirely at ease being furniture `[DERIVED]`
-- `B39-L21-STREET-02` — moves through streets at field pace, acknowledged or not `[DERIVED]`
-- `B39-L21-KNOWN-01` — recognized as the uniform, not the face, and prefers it `[DERIVED]`
-- `B39-L21-UNKNOWN-03` — unknown, she is exactly the same, which is the point of her `[DERIVED]`
-- `B39-L21-CROWD-02` — moves through crowds like terrain, no friction `[DERIVED]`
+- `B39-L21-STREET-01` — moves through streets at field pace, acknowledged or not `[DERIVED]`
+- `B39-L21-KNOWN-99` — recognized as the uniform, not the face, and prefers it `[DERIVED]`
+- `B39-L21-UNKNOWN-07` — unknown, she is exactly the same, which is the point of her `[DERIVED]`
+- `B39-L21-CROWD-01` — moves through crowds like terrain, no friction `[DERIVED]`
 - `B39-L21-PANIC-99` — **AGAINST THE FLOW: in public panic she moves against the flow toward the cause; the voice drops, the hands direct people** `[DERIVED]` `[SIGNATURE]` *(the Guard's own mandate — court and capital — met by the line veteran's reflex)*
 - `B39-L21-AFTER-01` — public duty costs her little; no recovery needed `[DERIVED]`
 
 - `B39-L22-PACK-99` — **THE KIT: field kit unchanged in years, packed blind in the dark** `[DERIVED]` `[SIGNATURE]`
-- `B39-L22-PACE-02` — march discipline; halts by the bell `[DERIVED]`
-- `B39-L22-NAV-02` — navigates by learned routes and weather sense `[DERIVED]`
-- `B39-L22-CAMP-01` — camp made by drill: shelter, water, watch, in order, every time `[DERIVED]`
-- `B39-L22-SLEEP-02` — on the road exactly as under a roof: asleep instantly, boots in reach `[DERIVED]` *(Complete Waking carrier — immutable #2 anchor at `L23-SLEEP-99`)*
-- `B39-L22-COMPANY-02` — keeps her own watch schedule regardless of the group's `[DERIVED]`
+- `B39-L22-PACE-05` — march discipline; halts by the bell `[DERIVED]`
+- `B39-L22-NAV-99` — navigates by learned routes and weather sense `[DERIVED]`
+- `B39-L22-CAMP-99` — camp made by drill: shelter, water, watch, in order, every time `[DERIVED]`
+- `B39-L22-SLEEP-01` — on the road exactly as under a roof: asleep instantly, boots in reach `[DERIVED]` *(Complete Waking carrier — immutable #2 anchor at `L23-SLEEP-99`)*
+- `B39-L22-COMPANY-99` — keeps her own watch schedule regardless of the group's `[DERIVED]`
 - `B39-L22-ARRIVE-01` — reports in first, rests second, always `[DERIVED]`
-- `B39-L22-RETURN-01` — brings road intelligence; every return is a debrief `[DERIVED]`
+- `B39-L22-RETURN-03` — brings road intelligence; every return is a debrief `[DERIVED]`
 
 - `B39-L23-SLEEP-99` — **THE COMPLETE WAKING: she can sleep anywhere, instantly, and wakes complete — no distance between asleep and ready** `[DERIVED]` `[SIGNATURE]` `[IMMUTABLE]` *(immutable #2 — derived verbatim from the author-locked concept per the second-immutable instruction, completing Rule 39.35.1.1; **flagged for author confirmation at Check #21**; Field System carrier)*
 - `B39-L23-DRESS-99` — uniform kept field-serviceable rather than parade-fine; and serving under the Signet Court roof, the hall's Binding staff consequence applies: within a season she has learned to dress lighter than the weather outside asks (OPEN-AREA) `[DERIVED]`
 - `B39-L23-MONEY-02` — needs little; pay banks untouched; has never checked the total `[DERIVED]`
-- `B39-L23-OWN-01` — owns little, all of it maintained and none of it precious `[DERIVED]`
+- `B39-L23-OWN-99` — owns little, all of it maintained and none of it precious `[DERIVED]`
 - `B39-L23-SPACE-01` — quarters like an inspection-ready billet, permanently `[DERIVED]`
 - `B39-L23-ROUTINE-01` — an unvaried soldier's morning older than her rank `[DERIVED]`
-- `B39-L23-OFFDUTY-01` — rides: distance for its own sake `[DERIVED]`
-- `B39-L23-ANIMAL-02` — easy quiet authority with working animals; horses are colleagues `[DERIVED]`
-- `B39-L23-CHILD-01` — treats children as small soldiers, gravely, to their delight `[DERIVED]` *(pairs `L11-PLAY-01`)*
+- `B39-L23-OFFDUTY-99` — rides: distance for its own sake `[DERIVED]`
+- `B39-L23-ANIMAL-01` — easy quiet authority with working animals; horses are colleagues `[DERIVED]`
+- `B39-L23-CHILD-99` — treats children as small soldiers, gravely, to their delight `[DERIVED]` *(pairs `L11-PLAY-03`)*
 - `B39-L23-SUPER-01` — none; aggressively unsuperstitious, road-taught `[DERIVED]`
-- `B39-L23-FREEDAY-01` — has not taken one in living memory and would not know how `[DERIVED]` *(feeds CP-1)*
+- `B39-L23-FREEDAY-09` — has not taken one in living memory and would not know how `[DERIVED]` *(feeds CP-1)*
 
 **Group VI — Practice and Power (L24–L26)** *(gated — **her realm is classified:** §2 carries **Ruler Level 1 Mid**, supplied by the author and verified there. **The gate is binding as written:** these values are realm-neutral conduct; whether and what she cultivates and her technology tier remain unestablished, the safe ground is only that a serving officer drills, and **no grade, level or classification is set or implied here — Rule 39.2.3.2.** **No value below is revised or re-derived from the supplied classification.**)*
 
 - `B39-L24-SESSION-01` — dawn weapons-and-fitness drill, unvaried, done before the palace wakes `[DERIVED]`
-- `B39-L24-PLACE-02` — the Guard yards with everyone else, on principle; outdoors regardless of season `[DERIVED]`
-- `B39-L24-BREAK-01` — gated: no practice facts established (§2); registered only after the author establishes what, if anything, she practices `[N-A]`
-- `B39-L24-POST-01` — gated as `L24-BREAK-01` `[N-A]`
-- `B39-L24-PLATEAU-01` — gated as `L24-BREAK-01` `[N-A]`
+- `B39-L24-PLACE-03` — the Guard yards with everyone else, on principle; outdoors regardless of season `[DERIVED]`
+- `B39-L24-BREAK-99` — gated: no practice facts established (§2); registered only after the author establishes what, if anything, she practices `[N-A]`
+- `B39-L24-POST-99` — gated as `L24-BREAK-99` `[N-A]`
+- `B39-L24-PLATEAU-99` — gated as `L24-BREAK-99` `[N-A]`
 - `B39-L24-AFFIN-01` — gated: affinity unestablished (§2) `[N-A]`
 - `B39-L24-HEART-01` — not applicable; Heart level not established and never set here (Rule 39.2.3.2) `[N-A]`
 - `B39-L24-SENSE-01` — gated on unestablished Section 2 facts `[N-A]`
-- `B39-L24-TECH-02` — field-grade instrument competence, no fascination — the technology-side order's officer treats instruments as equipment: maintained, logged, used `[DERIVED]` *(the Azure Guard is the dual-track kingdom's technology-side order — §7.4)*
-- `B39-L24-LEARN-01` — learns by drill: repetition to reflex, distrusts shortcuts `[DERIVED]`
-- `B39-L24-RESOURCE-01` — ration-discipline applied to everything, including herself `[DERIVED]`
+- `B39-L24-TECH-99` — field-grade instrument competence, no fascination — the technology-side order's officer treats instruments as equipment: maintained, logged, used `[DERIVED]` *(the Azure Guard is the dual-track kingdom's technology-side order — §7.4)*
+- `B39-L24-LEARN-02` — learns by drill: repetition to reflex, distrusts shortcuts `[DERIVED]`
+- `B39-L24-RESOURCE-99` — ration-discipline applied to everything, including herself `[DERIVED]`
 
-- `B39-L25-OPEN-01` — by the book: assesses, warns where warning is owed, commits completely `[DERIVED]`
+- `B39-L25-OPEN-99` — by the book: assesses, warns where warning is owed, commits completely `[DERIVED]`
 - `B39-L25-GUARD-01` — orthodox, drilled, unshowy `[DERIVED]`
-- `B39-L25-TEMPO-01` — steady drilled tempo, unbroken by feints `[DERIVED]`
-- `B39-L25-RANGE-01` — prefers whatever keeps her between threat and protected; the weapon itself awaits Section 3 establishment — nothing invented `[DERIVED]`
-- `B39-L25-FOOT-02` — parade-precise, small steps, never crosses her feet `[DERIVED]`
-- `B39-L25-TARGET-01` — disabling before lethal wherever the choice exists `[DERIVED]` *(guard doctrine: the fight happens near what she is protecting)*
-- `B39-L25-ESCAL-03` — will not escalate past her warrant without an order, and says so mid-fight `[DERIVED]`
+- `B39-L25-TEMPO-99` — steady drilled tempo, unbroken by feints `[DERIVED]`
+- `B39-L25-RANGE-99` — prefers whatever keeps her between threat and protected; the weapon itself awaits Section 3 establishment — nothing invented `[DERIVED]`
+- `B39-L25-FOOT-99` — parade-precise, small steps, never crosses her feet `[DERIVED]`
+- `B39-L25-TARGET-99` — disabling before lethal wherever the choice exists `[DERIVED]` *(guard doctrine: the fight happens near what she is protecting)*
+- `B39-L25-ESCAL-99` — will not escalate past her warrant without an order, and says so mid-fight `[DERIVED]`
 - `B39-L25-MOVE-01` — not applicable: no Named Moves exist (§3); doctrine authored only after any are created `[N-A]`
 - `B39-L25-BUDGET-02` — keeps a drilled reserve in every engagement; the last effort is spent only on order or for a protectee `[DERIVED]`
-- `B39-L25-HURT-01` — does not announce injury; adjusts and continues `[DERIVED]`
+- `B39-L25-HURT-07` — does not announce injury; adjusts and continues `[DERIVED]`
 - `B39-L25-PAIN-01` — silent, always `[DERIVED]`
 - `B39-L25-KILL-02` — best-supported reading, registered **Provisional**: years of line service on a contested boundary make service kills plausible and none is canonized — if she has killed, it was under orders and in the line, done cleanly, carried without ceremony; no count, no named event `[DERIVED]` *(**flagged for author confirmation at Check #21** — no kill history invented; drift row 1 at 11.6)*
 - `B39-L25-MERCY-01` — accepts surrender by the book — immediately, completely — and guards the prisoner as her own `[DERIVED]` *(the derivation reserved this for the author's hand; best concept-fit registered, confirmable at Check #21)*
-- `B39-L25-RETREAT-03` — treats retreat as maneuver, planned as carefully as attack `[DERIVED]`
-- `B39-L25-POST-01` — checks people first, gear second, herself last, in strict order `[DERIVED]`
-- `B39-L25-PROTECT-02` — no visible change, which is itself the tell: protection is her baseline state `[DERIVED]` *(the Guard's mandate worn as temperament)*
+- `B39-L25-RETREAT-05` — treats retreat as maneuver, planned as carefully as attack `[DERIVED]`
+- `B39-L25-POST-02` — checks people first, gear second, herself last, in strict order `[DERIVED]`
+- `B39-L25-PROTECT-01` — no visible change, which is itself the tell: protection is her baseline state `[DERIVED]` *(the Guard's mandate worn as temperament)*
 
-- `B39-L26-DIRECTION-01` — deliberately unchanged by any rise; constancy as chosen discipline `[DERIVED]`
-- `B39-L26-PATIENCE-02` — fixed; it was never about power `[DERIVED]`
-- `B39-L26-INSULT-01` — insult does not land — genuinely, not performed `[DERIVED]`
-- `B39-L26-WEAKER-02` — the weaker treated by the same courtesy as everyone, which from strength reads as grace; mirrors `L08-POWERLESS-02` `[DERIVED]`
-- `B39-L26-FEAR-03` — fears very little day-to-day and knows that is itself a thing to watch `[DERIVED]` *(the author-locked first PIS-5 sits exactly on this seam — drift row 3)*
-- `B39-L26-IMAGE-03` — does not think about herself in capability terms at all — only in remit terms `[DERIVED]`
-- `B39-L26-LOSS-02` — would take losses of station without visible grief and losses of usefulness very badly `[DERIVED]`
+- `B39-L26-DIRECTION-07` — deliberately unchanged by any rise; constancy as chosen discipline `[DERIVED]`
+- `B39-L26-PATIENCE-03` — fixed; it was never about power `[DERIVED]`
+- `B39-L26-INSULT-99` — insult does not land — genuinely, not performed `[DERIVED]`
+- `B39-L26-WEAKER-01` — the weaker treated by the same courtesy as everyone, which from strength reads as grace; mirrors `L08-POWERLESS-99` `[DERIVED]`
+- `B39-L26-FEAR-99` — fears very little day-to-day and knows that is itself a thing to watch `[DERIVED]` *(the author-locked first PIS-5 sits exactly on this seam — drift row 3)*
+- `B39-L26-IMAGE-07` — does not think about herself in capability terms at all — only in remit terms `[DERIVED]`
+- `B39-L26-LOSS-99` — would take losses of station without visible grief and losses of usefulness very badly `[DERIVED]`
 
 **Group VII — Pressure and Change (L27–L31)** *(modulation only; no PIS level is set — Rule 39.2.3.2)*
 
-- `B39-L27-FATIGUE-01` — degrades gracefully: slower, not sloppier; the drilled floors hold `[DERIVED]`
+- `B39-L27-FATIGUE-99` — degrades gracefully: slower, not sloppier; the drilled floors hold `[DERIVED]`
 - `B39-L27-GRIEF-01` — grief goes into work and rounds; she is most dutiful when bereaved `[DERIVED]`
 - `B39-L27-FEAR-99` — **THE COLD YARDSTICK: fear is calibrated against the boundary's genuine cold and genuine dark; court stakes rarely reach the scale, and fear that does arrive converts to procedure — the drill takes over and the voice flattens** `[DERIVED]` `[SIGNATURE]` *(the locked concept's own claim: nothing at court frightens someone who has been genuinely cold)*
-- `B39-L27-RAGE-01` — rage goes cold and correct; the angrier, the more formal `[DERIVED]` *(pairs `L03-ANGER-99`)*
-- `B39-L27-SHAME-01` — shame makes her precise; she over-performs the duty she failed `[DERIVED]`
+- `B39-L27-RAGE-02` — rage goes cold and correct; the angrier, the more formal `[DERIVED]` *(pairs `L03-ANGER-99`)*
+- `B39-L27-SHAME-02` — shame makes her precise; she over-performs the duty she failed `[DERIVED]`
 - `B39-L27-WIN-02` — praise is received like weather: acknowledged, not absorbed `[DERIVED]`
 - `B39-L27-POWERLESS-02` — endures it on watch-discipline: present, observing, ready `[DERIVED]`
-- `B39-L27-PIS3-01` — at PIS-3: small drops in field-polish; appetite the first casualty; nothing visible above the ranks; recovery clause (Rule 39.31.1.3): a night's proper sleep and a dawn drill `[DERIVED]`
+- `B39-L27-PIS3-99` — at PIS-3: small drops in field-polish; appetite the first casualty; nothing visible above the ranks; recovery clause (Rule 39.31.1.3): a night's proper sleep and a dawn drill `[DERIVED]`
 - `B39-L27-PIS5-99` — **at PIS-5: THE ROOM IS SAFE — she relaxes, genuinely stops watching, in a room she decided was safe, and is wrong** `[ASKED]` *(author-locked, WORST MOMENT; the modulation is an absence: the one failure the register permits her, reached only at depth — the field habits stand down exactly once, in exactly the wrong room; drift row 3 at 11.6. Recovery clause (Rule 39.31.1.3): the watching re-arms of itself; what does not recover unaided is her trust in her own reading of safe rooms — Check #21 on first occurrence)*
 - `B39-L27-PIS7-01` — at PIS-7: two or more Signatures cease and she is visibly not herself — the stillness breaks, the drilled economy goes; Check #21 opens automatically at this tier `[DERIVED]`
 
-- `B39-L28-WIN-01` — immediately audits the cost, then allows satisfaction `[DERIVED]`
+- `B39-L28-WIN-02` — immediately audits the cost, then allows satisfaction `[DERIVED]`
 - `B39-L28-LOSE-01` — drills the specific failure until it cannot recur `[DERIVED]`
-- `B39-L28-HUMIL-01` — stands in it without flinching and never mentions it again `[DERIVED]`
-- `B39-L28-SPARED-03` — accepts it with a soldier's plainness: some days the coin lands your side `[DERIVED]`
-- `B39-L28-SPARE-01` — sparing someone obliges her; she now watches over the spared `[DERIVED]`
-- `B39-L28-FAILED-02` — failure metabolizes into procedure: a new check exists within the week `[DERIVED]`
-- `B39-L28-UNEARNED-01` — audibly credits the true cause and redistributes the gain `[DERIVED]`
-- `B39-L28-AMBIG-02` — files it and waits; the field taught her most things clarify `[DERIVED]`
-- `B39-L28-NEXT-01` — the interval is short and structured: assess, adjust, go again `[DERIVED]`
+- `B39-L28-HUMIL-99` — stands in it without flinching and never mentions it again `[DERIVED]`
+- `B39-L28-SPARED-99` — accepts it with a soldier's plainness: some days the coin lands your side `[DERIVED]`
+- `B39-L28-SPARE-99` — sparing someone obliges her; she now watches over the spared `[DERIVED]`
+- `B39-L28-FAILED-06` — failure metabolizes into procedure: a new check exists within the week `[DERIVED]`
+- `B39-L28-UNEARNED-04` — audibly credits the true cause and redistributes the gain `[DERIVED]`
+- `B39-L28-AMBIG-99` — files it and waits; the field taught her most things clarify `[DERIVED]`
+- `B39-L28-NEXT-99` — the interval is short and structured: assess, adjust, go again `[DERIVED]`
 
 - `B39-L29-WAIT-99` — **THE SENTRY'S WAIT: waiting is a duty posture she can hold for hours — restful to watch, fully armed underneath** `[DERIVED]` `[SIGNATURE]` *(Field System carrier)*
 - `B39-L29-HANDS-02` — maintenance: something is always being kept serviceable `[DERIVED]`
-- `B39-L29-SILENCE-02` — genuinely restful in silence; one of the few `[DERIVED]`
-- `B39-L29-QUEUE-01` — stands the queue like a watch: unresentful, exactly placed `[DERIVED]`
+- `B39-L29-SILENCE-04` — genuinely restful in silence; one of the few `[DERIVED]`
+- `B39-L29-QUEUE-99` — stands the queue like a watch: unresentful, exactly placed `[DERIVED]`
 - `B39-L29-BEFORE-01` — pre-danger calm: equipment checked in fixed order, then stillness `[DERIVED]`
 - `B39-L29-TOLER-01` — high tolerance; the service is mostly waiting and she made peace years ago `[DERIVED]`
 - `B39-L29-WATCH-01` — watches a slow task with a professional's patience, no hovering `[DERIVED]`
 
-- `B39-L30-BAND-01` — not registered: age unestablished (§1) and the band is never set here (Rule 39.2.3.2); the Layer opens when the author establishes age `[N-A]`
-- `B39-L30-ANCHOR-01` — gated on band `[N-A]`
-- `B39-L30-PRECOC-01` — gated on band `[N-A]`
+- `B39-L30-BAND-99` — not registered: age unestablished (§1) and the band is never set here (Rule 39.2.3.2); the Layer opens when the author establishes age `[N-A]`
+- `B39-L30-ANCHOR-99` — gated on band `[N-A]`
+- `B39-L30-PRECOC-99` — gated on band `[N-A]`
 - `B39-L30-BEHIND-01` — gated on band `[N-A]`
-- `B39-L30-CROSS-01` — gated on band `[N-A]`
-- `B39-L30-RETAIN-01` — gated on band `[N-A]`
+- `B39-L30-CROSS-99` — gated on band `[N-A]`
+- `B39-L30-RETAIN-99` — gated on band `[N-A]`
 
 - `B39-L31-IMMUTABLE-99` — exactly two Signatures immutable: `L01-ENTRY-99` (THE SEAT THAT SEES THE DOOR — author-locked) and `L23-SLEEP-99` (THE COMPLETE WAKING — derived from the locked concept per the second-immutable instruction; flagged for author confirmation) `[ASKED]` *(Rule 39.35.1.1)*
-- `B39-L31-PLASTIC-01` — most plastic: the courtly surface, still visibly being learned; the off-duty register, which barely exists; the trust rate `[DERIVED]`
+- `B39-L31-PLASTIC-99` — most plastic: the courtly surface, still visibly being learned; the off-duty register, which barely exists; the trust rate `[DERIVED]`
 - `B39-L31-RATE-01` — slow, deliberate change only — one season at a time, like every posting before `[DERIVED]`
 - `B39-L31-PERM-01` — biases permanent: what the field wrote in her stays `[DERIVED]`
-- `B39-L31-REVERT-01` — reverts to field habits under any sustained load `[DERIVED]`
+- `B39-L31-REVERT-99` — reverts to field habits under any sustained load `[DERIVED]`
 - `B39-L31-AWARE-01` — tracks her own changes like equipment wear: noticed, logged, unremarked `[DERIVED]`
-- `B39-L31-SEEN-01` — the ranks notice her changes first; the court never does `[DERIVED]`
+- `B39-L31-SEEN-99` — the ranks notice her changes first; the court never does `[DERIVED]`
 
 **Group VIII — Identity Governance (L32–L36)**
 
@@ -734,11 +643,11 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 - `B39-L32-FRICTION-01` — not applicable; baseline human `[N-A]`
 - `B39-L32-TOWARD-01` — not applicable; baseline human `[N-A]`
 
-- `B39-L33-FIRST-02` — noticed first: the stillness, and the readiness underneath it `[DERIVED]`
+- `B39-L33-FIRST-01` — noticed first: the stillness, and the readiness underneath it `[DERIVED]`
 - `B39-L33-MISREAD-99` — routinely misread: the field constancy read as coldness, the plain soldier's form read as poor courtly manners; the specific wrong conclusion (Rule 39.37.1.2): that the watchfulness is suspicion of the room rather than care for it `[DERIVED]` *(this misread IS the author-locked cost — `L36-COST-99`)*
-- `B39-L33-BYRANK-02` — the ranks read one of their own who never fails them; the court reads reliable furniture with a cold edge — the Marshal's shadow `[DERIVED]`
-- `B39-L33-INTIMATE-01` — intimates know the humor under the flatness, and how much of the watching is spent on other people's behalf `[DERIVED]`
-- `B39-L33-REP-01` — reputation runs ahead of her in the yards and not at all in the halls `[DERIVED]`
+- `B39-L33-BYRANK-04` — the ranks read one of their own who never fails them; the court reads reliable furniture with a cold edge — the Marshal's shadow `[DERIVED]`
+- `B39-L33-INTIMATE-99` — intimates know the humor under the flatness, and how much of the watching is spent on other people's behalf `[DERIVED]`
+- `B39-L33-REP-99` — reputation runs ahead of her in the yards and not at all in the halls `[DERIVED]`
 
 - `B39-L34-CLASS` — registered per Signature in the table at 11.2 `[DERIVED]` *(all thirteen Signatures carry a named origin class; no origin cites deleted prose — design canon, the locked concept, and service formation only)*
 - `B39-L34-STATUS` — registered per Signature in the table at 11.2 `[DERIVED]` *(dominant value: ledger-established design canon, not yet in prose — her whole file)*
@@ -753,7 +662,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 - `B39-L36-COST-99` — **THE FIELD NEVER LEFT HER (cost): the frontier reflexes read as coldness and poor courtly form, and it caps how far she rises** `[ASKED]` *(author-locked, COST; see 11.3)*
 - `B39-L36-OFFREG-99` — off-register allowance: a day, occasionally, when she simply goes to look at open country and answers to no one `[DERIVED]` *(at most one per Section per Rule 39.40.2.4)*
 - `B39-L36-SUBOPT-99` — **THE ROOM THAT WAS ONLY A MEETING (sub-optimal tendency): she prepares for the room to go wrong when the room was only ever going to be a meeting** `[ASKED]` *(author-locked, SUBOPT; discharges the Rule 39.10.1.2 registered-error slot via `L06-ERROR-01`)*
-- `B39-L36-TEXTURE-01` — the habit of tasting the weather at every threshold, indoors or out: one beat of the face given to the air before the room gets her `[DERIVED]`
+- `B39-L36-TEXTURE-99` — the habit of tasting the weather at every threshold, indoors or out: one beat of the face given to the air before the room gets her `[DERIVED]`
 
 **Register coverage tally:** 291/291 dimensions on machine-checkable lines. `[ASKED]` 7 · `[DERIVED]` 243 · `[N-A]` 41 · `[AUTHOR-PENDING]` 0. Layer sums: L01 12 · L02 8 · L03 9 · L04 7 · L05 7 · L06 10 · L07 9 · L08 8 · L09 8 · L10 11 · L11 7 · L12 8 · L13 11 · L14 6 · L15 9 · L16 8 · L17 8 · L18 7 · L19 9 · L20 8 · L21 7 · L22 8 · L23 11 · L24 11 · L25 16 · L26 7 · L27 10 · L28 9 · L29 7 · L30 6 · L31 7 · L32 5 · L33 5 · L34 4 · L35 3 · L36 5 = 291.
 
@@ -783,7 +692,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **Registered theme:** ***the line veteran in marble — a frontier soldier of the palace order, learning the first roof of her career that is neither canvas nor garrison stone, while the field habits refuse to switch off.***
 
 **Contradiction Pair CP-1 — THE WEATHERPROOF AND THE EASE** `[DERIVED — flagged for author confirmation at Check #21]`
-`B39-L04-WEATHER-99` / `B39-L27-FEAR-99` (the hardship competence) versus `B39-L23-FREEDAY-01` / `B39-L36-OFFREG-99` (the ease she cannot use).
+`B39-L04-WEATHER-99` / `B39-L27-FEAR-99` (the hardship competence) versus `B39-L23-FREEDAY-09` / `B39-L36-OFFREG-99` (the ease she cannot use).
 **Collides:** utterly weatherproof in hardship, quietly undone by comfort — she does not know what to do with ease. The palace is the first posting whose hardship IS comfort: warmth kept for the work, chairs that expect to be sat in, hours with nothing to endure. She can stand any weather except none, and the one register she never drilled is rest.
 
 **Contradiction Pair CP-2 — THE DOOR AND THE SEASON** `[DERIVED — flagged for author confirmation at Check #21]`
@@ -804,11 +713,11 @@ The frontier reflexes read as coldness and poor courtly form — the sightline c
 | Rule | Code | Shown in Area |
 |---|---|---|
 | Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-01` | OPEN |
-| Rule 39.17.1.1, the mask shown both sides (a court face and a line face) | `B39-L13-MASK-02` | OPEN |
-| Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-02` | OPEN |
+| Rule 39.17.1.1, the mask shown both sides (a court face and a line face) | `B39-L13-MASK-07` | OPEN |
+| Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-01` | OPEN |
 | Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
 
-*The four lines are owed by the registered codes. Her humour line is `B39-L11-MECH-01` and not `B39-L11-MECH-10`, and her seam is `B39-L19-SEAM-02` and not `B39-L19-SEAM-01`, so those two rules owe her nothing. Chapter Spec 1.1.1.003 plans her two registers at the yard door under the Signature `B39-L19-PLACE-99` (which pairs `B39-L13-MASK-02`), not under the mask line, so the mask line stays OPEN for the Section-close report to weigh. Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it.*
+*The four lines are owed by the registered codes. Her humour line is `B39-L11-MECH-01` and not `B39-L11-MECH-10`, and her seam is `B39-L19-SEAM-06` and not `B39-L19-SEAM-01`, so those two rules owe her nothing. Chapter Spec 1.1.1.003 plans her two registers at the yard door under the Signature `B39-L19-PLACE-99` (which pairs `B39-L13-MASK-07`), not under the mask line, so the mask line stays OPEN for the Section-close report to weigh. Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it.*
 
 ---
 
@@ -817,13 +726,13 @@ The frontier reflexes read as coldness and poor courtly form — the sightline c
 | Context | What changes | Codes affected |
 |---|---|---|
 | The Queen's table, Great-Officer mornings | The ambassador register at its most complete; the formality never relaxes; the sightline chair is still taken — without ever seeming to be chosen | `L13-STRANGER-99`, `L01-ENTRY-99`, 11.4a Valia row |
-| Among the ranks and the yards | The register loosens: posture, laughter, teasing returned with interest; the slow smile | `L19-INGROUP-01`, `L11-WITH-02`, `L11-TEASE-01`, `L13-DOWN-02` |
+| Among the ranks and the yards | The register loosens: posture, laughter, teasing returned with interest; the slow smile | `L19-INGROUP-01`, `L11-WITH-99`, `L11-TEASE-01`, `L13-DOWN-99` |
 | Receiving road traffic | The whole report, uninterrupted; urgency wins instantly and protocol is squared after | `L15-RECV-99`, `L20-URGENT-99` |
-| A room going wrong | Against the flow, toward the cause; voice drops; she is between threat and protected before deciding to be | `L21-PANIC-99`, `L08-REFLEX-02`, `L25-PROTECT-02` |
-| New ground | The honest slow — she names it; a guest's discipline until the house rules are learned | `L06-SPEED-99`, `L19-GUEST-01` |
-| Bad weather, the road | Visibly in her element; the register eases the way other people's ease looks indoors | `L04-WEATHER-99`, `L02-LEAD-03`, `L03-JOY-02` |
-| Condescended to at court | Nothing lands; formality rises a degree; the misread deepens | `L26-INSULT-01`, `L33-MISREAD-99`, CP-1 |
-| Under rising load | The command voice narrows; the drilled floors hold; field habits surface first | `L15-DEGRADE-01`, `L27-FATIGUE-01`, `L31-REVERT-01` |
+| A room going wrong | Against the flow, toward the cause; voice drops; she is between threat and protected before deciding to be | `L21-PANIC-99`, `L08-REFLEX-01`, `L25-PROTECT-01` |
+| New ground | The honest slow — she names it; a guest's discipline until the house rules are learned | `L06-SPEED-99`, `L19-GUEST-99` |
+| Bad weather, the road | Visibly in her element; the register eases the way other people's ease looks indoors | `L04-WEATHER-99`, `L02-LEAD-09`, `L03-JOY-99` |
+| Condescended to at court | Nothing lands; formality rises a degree; the misread deepens | `L26-INSULT-99`, `L33-MISREAD-99`, CP-1 |
+| Under rising load | The command voice narrows; the drilled floors hold; field habits surface first | `L15-DEGRADE-01`, `L27-FATIGUE-99`, `L31-REVERT-99` |
 
 ---
 
@@ -842,11 +751,11 @@ The frontier reflexes read as coldness and poor courtly form — the sightline c
 
 ### 11.5 — Collective Code Binding (B/L)
 
-**Active collective codes:** **the Azure Sky Kingdom service — the Azure Guard** (her order specifically; the palace/capital order — guards throne, capital, and court, and runs the crown's own courier service; technology-side of the dual-track command — azure-sky-kingdom-state.md §7.4, §7.10), under Grand Marshal Kade's unified command (§7); bound by personal oath rather than birthright (§7.4), which her L18 register treats as the spine of the life. Her daily station is the Signet Court's hall by the deputies' custom — unwritten practice, not constitutional rule (§7.3): a **guest's binding, not membership**, honored at `L19-GUEST-01`; the hall's one Binding staff consequence (dress lighter than the weather asks — OPEN-AREA) is carried at `L23-DRESS-99`. No species code binds her (baseline human, L32).
+**Active collective codes:** **the Azure Sky Kingdom service — the Azure Guard** (her order specifically; the palace/capital order — guards throne, capital, and court, and runs the crown's own courier service; technology-side of the dual-track command — azure-sky-kingdom-state.md §7.4, §7.10), under Grand Marshal Kade's unified command (§7); bound by personal oath rather than birthright (§7.4), which her L18 register treats as the spine of the life. Her daily station is the Signet Court's hall by the deputies' custom — unwritten practice, not constitutional rule (§7.3): a **guest's binding, not membership**, honored at `L19-GUEST-99`; the hall's one Binding staff consequence (dress lighter than the weather asks — OPEN-AREA) is carried at `L23-DRESS-99`. No species code binds her (baseline human, L32).
 **Frontier provenance note:** her boundary years were tower rotations at the paired joint garrison the Ember Reach Watch keeps (§7.4, structural) — the frontier background the locked concept requires, held intact under the office correction; the displacement between that ground and this hall is the register's engine.
-**Conformance — `L19-CONFORM-01`:** high, worn easily; the Guard's code fits her, and the courtly code is learned like a foreign grammar — compliance complete, fluency pending.
-**Deviation seam — `L19-SEAM-02`:** field informality surfacing at court in small ways — the tower stride on marble, the flat soldier's answer where a courtier would upholster it. Named, recorded, and the author-locked cost (`L36-COST-99`) is this seam priced by the court.
-**Rank modulation — `L19-RANKMOD-01`:** minimal; she is already at parade correctness.
+**Conformance — `L19-CONFORM-99`:** high, worn easily; the Guard's code fits her, and the courtly code is learned like a foreign grammar — compliance complete, fluency pending.
+**Deviation seam — `L19-SEAM-06`:** field informality surfacing at court in small ways — the tower stride on marble, the flat soldier's answer where a courtier would upholster it. Named, recorded, and the author-locked cost (`L36-COST-99`) is this seam priced by the court.
+**Rank modulation — `L19-RANKMOD-99`:** minimal; she is already at parade correctness.
 **Forward note (planned, not executed):** which duties the Ember Reach remit adds inside the Guard, and her conduct toward the Watch's garrison, accrue in prose; nothing is pre-decided here.
 
 ---
@@ -859,10 +768,10 @@ The frontier reflexes read as coldness and poor courtly form — the sightline c
 |---|---|---|---|---|---|---|
 | **First kill** | T-1 | `L25-KILL-02` | — | **[Provisional — best-supported reading, flagged for Check #21.]** Her canon establishes no kill history and nothing is invented. What canon supports: a career soldier, years of line rotations on a contested boundary — service kills plausible, none canonized. Registered provisionally at `L25-KILL-02` (under orders, in the line, cleanly, carried without ceremony), no count, no named event. An author ruling at Check #21 confirms, retires this row as historical, or re-opens it live as a first-kill-in-Phase drift | Provisional | author ruling at Check #21 (Rule 39.42.5.2); a ruling of no-prior-kills re-registers `L25-KILL` at `-01` and makes this row a live T-1 trigger |
 | **First significant defeat** | T-1 | `L28-LOSE-01`; `L19-PLACE-99` execution; `L24-SESSION-01` intensity | The posting learned in sequence, season by season | **THE GROUND RE-WALKED.** `[DERIVED from the locked concept — flagged for author confirmation at Check #21.]` A real defeat gets the field treatment: the specific failure drilled until it cannot recur — and the posting re-learned from the start, as if the season count reset; the settling project loses its accumulated ground and she rebuilds it deliberately, without complaint | Permanent as method; the reset itself is temporary | none pre-declared; author-ruled at Check #21 |
-| **First PIS-5 event** | T-5 | `L27-PIS5-99`; `L01-ENTRY-99` execution; `L26-FEAR-03`; `L19-PLACE-99` destination | The watching total; safety assessed and never granted | **THE ROOM IS SAFE.** She relaxes — genuinely stops watching — in a room she decided was safe, and is wrong. The immutable is not moved: the field habits re-arm of themselves, harder. What does not come back unaided is her trust in her own declaration of a safe room — the settling project loses its destination: rooms may become familiar, never off-watch | **Permanent residue** (the re-armed watching; the lost destination); the lapse itself is momentary | recovery per Rule 39.31.1.3 registered at `L27-PIS5-99`; the residue is author-ruled at Check #21 on first occurrence |
+| **First PIS-5 event** | T-5 | `L27-PIS5-99`; `L01-ENTRY-99` execution; `L26-FEAR-99`; `L19-PLACE-99` destination | The watching total; safety assessed and never granted | **THE ROOM IS SAFE.** She relaxes — genuinely stops watching — in a room she decided was safe, and is wrong. The immutable is not moved: the field habits re-arm of themselves, harder. What does not come back unaided is her trust in her own declaration of a safe room — the settling project loses its destination: rooms may become familiar, never off-watch | **Permanent residue** (the re-armed watching; the lost destination); the lapse itself is momentary | recovery per Rule 39.31.1.3 registered at `L27-PIS5-99`; the residue is author-ruled at Check #21 on first occurrence |
 | **Realm/tier crossing** | T-4 | — | — | **[N-A with reason —** her realm is classified: the author supplied **Ruler Level 1 Mid**, verified in §2. **The row stays [N-A] because no crossing has occurred and no behavioral delta may be invented for one**, and nothing is set here (Rule 39.2.3.2). The classification act itself is routed to Check #21; the row is authored via the unmapped-trigger path (Rule 39.42.5.2) if and when a crossing happens**]** | [N-A] | none |
 | **Age-band crossing** | T-8 | — | — | **[N-A with reason — age unestablished (§1); the band is never set here (Rule 39.2.3.2); the row opens when the author establishes age]** | [N-A] | none |
-| **Loss of the most significant registered relationship** (Grand Marshal Kade — the load-bearing chain) | T-2 | `L13-UP-01` execution; `L18-COLLIDE-03`; `L06-DILEM-01`; 11.4a Kade row | The chain above her restful; every collision referred upward | **THE CHAIN GOES SILENT.** `[DERIVED from the locked concept — flagged for author confirmation at Check #21.]` The loss is taken as a soldier takes a posting change: the work continues, correct and complete, and the grief goes into rounds and duty (`L27-GRIEF-01`). What breaks is structural: the two-masters geometry loses its adjudicator — the referral path at `L18-COLLIDE-03` has nowhere to send, and for the first time she must privately adjudicate what the chain used to settle | **Permanent** | none pre-declared; how the adjudication habit resolves is author-ruled at Check #21 (Rule 39.42.3.1) |
+| **Loss of the most significant registered relationship** (Grand Marshal Kade — the load-bearing chain) | T-2 | `L13-UP-99` execution; `L18-COLLIDE-99`; `L06-DILEM-03`; 11.4a Kade row | The chain above her restful; every collision referred upward | **THE CHAIN GOES SILENT.** `[DERIVED from the locked concept — flagged for author confirmation at Check #21.]` The loss is taken as a soldier takes a posting change: the work continues, correct and complete, and the grief goes into rounds and duty (`L27-GRIEF-01`). What breaks is structural: the two-masters geometry loses its adjudicator — the referral path at `L18-COLLIDE-99` has nowhere to send, and for the first time she must privately adjudicate what the chain used to settle | **Permanent** | none pre-declared; how the adjudication habit resolves is author-ruled at Check #21 (Rule 39.42.3.1) |
 
 **Unmapped-trigger note:** promotion or passing-over (the `L36-COST-99` ceiling made event), reassignment away from the Queen's hall, any classification of her realm or age, and the first occasion the court correctly prices her are deliberately NOT pre-mapped; each fires Gate 1 Check #21 detection class D-2 and is ruled by the author, then written back into this map (Rule 39.42.5.2).
 **Drift count (Rule 39.35.1.3):** no registration-time consumption; 0 dimensions moved this Section (information only).
@@ -871,11 +780,11 @@ The frontier reflexes read as coldness and poor courtly form — the sightline c
 
 ### 11.7 — Read-By-Others Registry (Layer L33) (B/L)
 
-**Noticed first:** the stillness, and the readiness underneath it (`L33-FIRST-02`) — the sense of someone at rest and not off duty.
+**Noticed first:** the stillness, and the readiness underneath it (`L33-FIRST-01`) — the sense of someone at rest and not off duty.
 **Routinely misread as (`L33-MISREAD-99`):** **the field constancy read as coldness; the plain soldier's form read as poor courtly manners.** The specific wrong conclusion (Rule 39.37.1.2): that the watchfulness is suspicion of the room rather than care for it. This misread is the author-locked cost (`L36-COST-99`) operating in real time — the court prices what it can read, and it reads her wrong.
-**By rank (`L33-BYRANK-02`):** the ranks read one of their own who never fails them; the court reads reliable furniture with a cold edge — the Marshal's shadow. The two readings do not speak to each other, and she corrects neither.
-**By intimates (`L33-INTIMATE-01`):** intimates know the humor under the flatness, and how much of the watching is spent on other people's behalf.
-**Reputation gap (`L33-REP-01`):** reputation runs ahead of her in the yards and not at all in the halls; the gap is the cost's geography.
+**By rank (`L33-BYRANK-04`):** the ranks read one of their own who never fails them; the court reads reliable furniture with a cold edge — the Marshal's shadow. The two readings do not speak to each other, and she corrects neither.
+**By intimates (`L33-INTIMATE-99`):** intimates know the humor under the flatness, and how much of the watching is spent on other people's behalf.
+**Reputation gap (`L33-REP-99`):** reputation runs ahead of her in the yards and not at all in the halls; the gap is the cost's geography.
 **Last revised:** 2026-08-24 (registration).
 
 *[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
@@ -939,6 +848,7 @@ The frontier reflexes read as coldness and poor courtly form — the sightline c
 
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
+| 1 | Story date: not yet on the page; ruled on 2026-12-15 | Section 1, Voice Register and Prosodic Signatures (items 1, 3, 5, 6, 7), the author-locked doorway switch and cold procedure; read with the speech wording of Section 11 | Two registers switched completely at a literal doorway; hall speech exactly one formality band high; no names and no heat in anger; no hedging word in any claim; no epigram at all; no contractions; complete sentences. | Tendencies with range. The change usually comes at the threshold and can slip with fatigue, surprise or an old comrade, and danger drops the hall manner. The hall self tends to reach high. Anger tends to go correct and use offices, though a name can break through. She tends to say outright when ground is new and not to hedge, and does not coin maxims. She contracts in the yards and tower, rarely in the hall, not when coldly angry. | CHANGE | none (ruled before drafting) | author (2026-12-15) | Speech is to sound like real people; locked speech habits become tendencies that can break. |
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 

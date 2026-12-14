@@ -16,7 +16,7 @@
 **Location Tier (Part 13 Area 2.1):** Sub-World — the point where the descent road from the Windward Reach joins the Sapphire Road (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.11 — Sapphire Road, "capital to Gale via the Lyraen crossings")
 **Part 13 Character:** OPEN-AREA
 **Sacred Ground Status (Part 13 Area 9):** OPEN-AREA
-**Physical Description:** A water trough and staging point where wagons stand three deep; northbound traffic carries blue-steel bar stock bound for Gale's storm-cavalry, southbound traffic carries wind-affinity ingredient down from the Aerie Plateau. The Crossing is a waypoint on the Sapphire Road; the corridor-split where the Gale road goes east and the Azure Sky road goes south is the **Twinpost** (`twinpost.md`).
+**Physical Description:** A water trough and staging point where wagons stand three deep; northbound traffic carries blue-steel bar stock bound for Gale's storm-cavalry, southbound traffic carries wind-affinity ingredient down from the Aerie Plateau. The Crossing is a waypoint on the Sapphire Road; the corridor-split where the Gale road goes west (Author ruling 2026-12-15) and the Azure Sky road goes south is the **Twinpost** (`twinpost.md`).
 **Cultural Association (Part 25):** A working trade/dispersal waypoint, not a ceremonial site — carters, forge-crews, and Gale-side loads pass through in the ordinary business of the Sapphire Road trade.
 **Part 13 Class Code:** OPEN-AREA
 **Special Zone Status (Part 13 Area 2.5):** OPEN-AREA
@@ -29,7 +29,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** North of Azorion on the Sapphire Road; the point where the Windward Reach descent road terminates into the Sapphire Road. The Sapphire Road runs north from Azorion past the Crossing, then east to the Lyraen crossings (`ledger-worlds-distance/_index.md` DIST-010)
+**Distance from Key Reference Points (Part 14 CMS):** North of Azorion on the Sapphire Road; the point where the Windward Reach descent road terminates into the Sapphire Road. The Lyraen crossings are now west (Author ruling 2026-12-15); whether the Sapphire Road to them still runs north past the Crossing is OPEN-AUTHOR (`ledger-worlds-distance/_index.md` DIST-010)
 **Travel Time from Key Points (Part 15):** Within the half hour's ride of Azorion's Hammer-and-Hilt Gate at the paired morning bells
 **Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA
 **Dominant Affinity Presence (Part 4):** OPEN-AREA

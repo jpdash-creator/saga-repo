@@ -205,7 +205,7 @@ The power output of a fused affinity expression relative to the original compone
 
 *Note:* A Cross-Domain pairing (Area 2.2) reads its Stability column from the Opposed rows and its power and energy-cost columns from the Compatible rows of the same Stage.
 
-**Note on the Part 4 Reference:** Part 4, Area 1.6 establishes that combining two compatible affinities in a technique increases power output by 30–50% at equivalent efficiency cost, provided both affinities are at Level 4 (Resonance). This is the *technique-level coexistence baseline* — a cultivator using both affinities together without fusion. The fusion output table above represents *fusion-state* output, which exceeds coexistence significantly and aligns with the Part 6 Transcendent Fusion class (an additional 10-15% reduction in base success rate but "significantly greater" potential output per Part 6, Area 10.3).
+**Note on the Part 4 Reference:** Part 4, Area 1.6 establishes that combining two compatible affinities in a technique increases power output by 30–50% at equivalent efficiency cost, provided both affinities are at Level 4 (Resonance). This is the *technique-level coexistence baseline* — a cultivator using both affinities together without fusion. The fusion output table above represents *fusion-state* output, which from Stage 4 upward exceeds coexistence significantly (Canon Amendment 2026-12-14) and aligns with the Part 6 Transcendent Fusion class (an additional 10-15% reduction in base success rate but "significantly greater" potential output per Part 6, Area 10.3).
 
 ### 2.7 — The Fusion Origin Convergence Phenomenon
 
@@ -464,7 +464,7 @@ Cultivation and technology can interact through four models of progressively dee
 
 *Examples:* Technological observation systems that detect qi density and provide tactical data to cultivators. Cultivation qi used as fuel source for large-scale technological systems. Technological medical systems that assist cultivation recovery through non-qi mechanisms.
 
-**Model C — Symbiotic Integration:** Technology and cultivation have developed mutual dependencies — each performs significantly better in the presence of the other, and significantly worse in isolation. The two systems share operational data, feedback loops, and sometimes architectural elements. Symbiotic integration produces capabilities that neither system could achieve alone, but the two systems can still be separated (with performance cost).
+**Model C — Symbiotic Integration:** Technology and cultivation have developed mutual dependencies — each performs significantly better in the presence of the other, and significantly worse in isolation. The two systems share operational data, feedback loops, and sometimes architectural elements. Symbiotic integration produces capabilities that neither system could achieve alone, and the two systems are inseparable: neither can be taken out without redesign (Canon Amendment 2026-12-15).
 
 **Model D — Unified Integration:** The architectural barrier between cultivation and technology has been dissolved in a specific domain. The unified system operates as a single expression that cannot be meaningfully described as "cultivation" or "technology" — it is a new kind of thing. Unified integration produces the most powerful hybrid capabilities and is the rarest model.
 
@@ -818,7 +818,7 @@ When a fusion expression — a technique that could not exist without fusion —
 **The First Appearance Standard:** When a fusion expression appears for the first time in the novel, the narration provides sufficient context for the reader to understand both what it is and that it is fusion (not merely a strong technique). This typically includes:
 - A brief sensory signature that is qualitatively distinct from either component
 - A character's recognition (either the cultivator's internal awareness or an observer's recognition) that this is fusion in expression
-- The Named Move in bold-italic per Part 2 and Part 6 standards
+- The Named Move in its grade's marking per Part 2 and Part 6 standards (Canon Amendment 2026-12-15)
 
 ### 12.4 — Fusion Failure Narration
 

@@ -23,8 +23,8 @@ Corresponds to canon command `[COMPILE PHASE: N]` (C-25).
 1. Confirm every Chapter in the target Phase has an up-to-date Chapter file in its Novel-Part folder
    (made by `/chapter-builder` for a Chapter built by Area, by `/create-chapter` for a Chapter built
    whole): test each existing `Chapter NNN - <Chapter Name>.docx` by Part 2 Rule 5.3.5
-   (a per-Area file of the Chapter newer than it, or files of the Chapter moved to the archive since,
-   makes it stale). This command never condenses and does not build Chapter files on the fly: if any
+   (a per-Area file of the Chapter newer than it, by file modification time only,
+   makes it stale) (Canon Amendment 2026-12-15). This command never condenses and does not build Chapter files on the fly: if any
    Chapter has no Chapter file or a stale one, STOP, list those Chapters, and name the command for
    each by its Chapter Spec's Build mode. For `by-area` it is `/chapter-builder` (it needs the
    author's confirmation). `/chapter-builder` refuses a Chapter built whole, whose Chapter file is its

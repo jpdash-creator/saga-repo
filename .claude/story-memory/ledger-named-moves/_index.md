@@ -3,7 +3,7 @@
 **Ledger Domain:** Cultivation — Named Moves (the one generic register of every Named Move, Named Technique and Named Cultivation Practice)
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 6 (Cultivation Move Taxonomy Law, Area 6 Rule 6.5), Part 2 Area 3 (Combat and Move Rules)
 **Template:** Part 37 Area 3.9 — Schema Template: Named-Move Register
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-15
 **Index Version:** 10.0
 **Total Entries:** 71 (Signature Named Moves: 0; Innate Moves: 2; Lineage or school techniques: 69; Practice movements (unawakened): 0; Other: 0)
 
@@ -151,6 +151,8 @@
 | ***Bellybuckle*** | Lineage or school technique | Not yet established | `ledger-manuals/moves/intermediate/SAB.csv` (`MV-INT-SAB-007-06`, manual `MAN-INT-SAB-007`; the Manual Ledger owns every value of the move, and `ledger-character-side/gunnar-stavik.md` §3 holds no move block for it) | Active | 2026-10-23 | `ledger-character-side/gunnar-stavik.md` (Gunnar Stavik, Tier B; the Manual Kit line of §3, which points at the manual `MAN-INT-SAB-007`) | manual ledger MV-INT-SAB-007-06; collision scan by ID and by name 2026-10-23; register Common; move-naming law Rule 42.12.2.3 2026-10-23 | none |
 
 **Kit row.** The rows for ***Practised Hand*** and ***Watchful Restoration*** point at the Cultivation Manual Kit line of `ledger-character-hero/valia.md` §3. The DERIVED kit row that line names is written: `ledger-manuals/cultivation/kits.csv` (Part 42 Rule 42.16.3.2) holds the VLA row for `CMAN-ADV-HEA-006`, with the Azorion row `CAZ-ADV-HEA-006`.
+
+**Withdrawn working names (noted 2026-12-15).** Petroc Curnow, Brea Lawry, Ned Bolitho, Tamar Hendra, Mabyn Tippett, Silas Uren, Colan Rundle, Loveday Rowse, Dewi Moyle, Wynne Opie, Jenkin Lanyon, Eira Sleeman and Arthen Carne in the pointers above are withdrawn working names (the author, 2026-12-11; `ledger-character-side/_tier-d.md`). They stand as planning record, and no rewrite uses one without a fresh ruling by name.
 
 ---
 

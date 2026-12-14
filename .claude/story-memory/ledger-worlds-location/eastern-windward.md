@@ -22,7 +22,7 @@
 **Immediate Parent (file name):** nine-suns-continent.md (the region is one of the five internal regions of the Nine Suns Continent, Cosmological Area line above)
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** The descent from the Central Highlands plateau to the long eastern shore of the Nine Suns Continent. Wind-affinity cultivation kingdoms keep their maritime approaches clear for training and trade. The region transitions from highland terrain to coastal plain, descending toward the Greater Eastern Ocean. Includes the Tempest Valleys (named in nine-suns-continent.md §5.1) and the Long Coast.
+**Physical Description:** The descent from the Central Highlands plateau to the long eastern shore of the Nine Suns Continent. Wind-affinity cultivation kingdoms keep their maritime approaches clear for training and trade. The region transitions from highland terrain to coastal plain, descending toward the Greater Eastern Ocean. Includes the Tempest Valleys (named in nine-suns-continent.md §5.1) and the Long Coast. **Author ruling 2026-12-15 `[ASKED]`:** Gale lies west of Azure Sky and its sea, with the Long Coast, is on the south. This region's eastern placement, its name and whether the Tempest Valleys and Long Coast still belong to it are OPEN-AUTHOR.
 **Cultural Association (Part 25):** Wind-affinity cultivation dominant; maritime orientation; cultivation kingdoms with strong sea-trade character
 
 ---
@@ -45,7 +45,7 @@
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Multiple wind-affinity cultivation kingdoms; specific names not yet established beyond Gale Kingdom's Long Coast:
-- Gale Kingdom — Long Coast maritime frontier (eastern portion of Gale's territorial extent)
+- Gale Kingdom — Long Coast maritime frontier (on Gale's southern side since the Author ruling 2026-12-15; its place in this region OPEN-AUTHOR)
 - Additional Eastern Windward kingdoms — wind-affinity cultivation kingdoms; not yet named
 
 **Contested Status:** Not yet established — maritime approaches maintained by wind-affinity kingdoms

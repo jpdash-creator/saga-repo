@@ -18,7 +18,7 @@
 **Founder:** Aerion the First-Winged — first sovereign; Dragon-Human lineage; wind affinity of a depth recorded as beyond individual comparison in court annals
 **Founding Oath / Charter:** The Gale Oath-Binding — a single oath: one element, one kingdom, one line of succession through those who could carry the wind; oath text transmitted orally rather than written; wind itself is the Compact's medium of record
 **Current Rulers:** King Aeries (Dragon-Human tri-form; Ruler Level 2 Mid — cross-ref: aeries.md); Queen Aalia (Dragon-Human tri-form; Ruler Level 1 Mid — cross-ref: aalia.md)
-**Territorial Extent:** Eastern edge of the Central Highlands; descending from the Aerie Plateau in the west to the Long Coast in the east. *(Chapter Spec 1.1.1.005 places a planned raid at the foot of the Windward Range, on Gale's northern frontier with Brackenhold (Settled, the author's answer of 2026-10-18); a plan fact, recorded at `ledger-worlds-kingdom-state/brackenhold.md` Section 1, which holds the open questions on how it joins the other placements.)*
+**Territorial Extent:** The central mountain country of the Windward Range, west of Azure Sky across the Lyraen; descending from the Aerie Plateau southward to the Long Coast on the sea (`[ASKED]` Author ruling 2026-12-15). *(Chapter Spec 1.1.1.005 places a planned raid at the foot of the Windward Range, on Gale's northern frontier with Brackenhold (Settled, the author's answer of 2026-10-18); a plan fact, recorded at `ledger-worlds-kingdom-state/brackenhold.md` Section 1, which holds the open questions on how it joins the other placements.)* **Border meeting (`[ASKED]` Author ruling 2026-12-15):** Gale, Azure Sky and Brackenhold meet at Greenhollow Cross, on Azure Sky ground; where on Gale's frontier that point lies, and whether it joins the frontier at the foot of the Windward Range, are not established.
 **Capital / Seat of Power:** The Aerie Palace (royal seat) above the capital city on the plateau floor, **Highgale** (named by the author's ruling of 2026-10-18, `[ASKED]` Author ruling, 2026-10-18 (map consultation); cross-ref: ledger-worlds-location/highgale.md and ledger-worlds-location/aerie-palace.md Section 5.1). The palace has no walls; wind-cultivation wards define its perimeter and shelter
 
 ---
@@ -99,7 +99,7 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 11, 13 and 14) are at Level 2, which
 
 ## Section 5 — Internal Institutions (B/L)
 
-**Cultivation Academies:** Wind academies (names not yet established in prose); the Oath-Voices — a lineage of wind-academy masters holding the oral Founding Oath transmission chain
+**Cultivation Academies:** Wind academies — Stormbreak Academy, Aerie Academy and Long Coast Academy (`ledger-worlds-location/gale-kingdom.md`); the Oath-Voices — a lineage of wind-academy masters holding the oral Founding Oath transmission chain
 **Technology Guilds:** Aerie Artificers' College; Long Coast Shipwrights' Order (named in Section 2 and in the location ledger)
 **Information Services (Part 24):** Northern perimeter monitoring station — cultivation energy monitoring infrastructure on the Windward Range northern face; bilateral data-share with Azure Sky under Windward Protocol terms
 **Law Enforcement / Internal Security:** The Stone Tribunal — held on a named ring of stones at the Aerie Palace precinct; adjudicates wind-oath violations, dragon-lineage disputes, inter-clan matters; the Queen (Aalia's counter-sign authority for military matters)

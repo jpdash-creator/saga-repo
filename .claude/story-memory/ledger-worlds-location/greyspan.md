@@ -1,7 +1,7 @@
 # GREYSPAN — Location Ledger
 
 **Governing Canon Parts:** Parts 13, 22, 23, 25, 28 (Areas 17, 20), 30 (Law P30-L8)
-**Location Tier (Part 13 Area 2.1):** Tier 2 — Town (Azure Sky Kingdom, eastern border; a border town at a river bridge)
+**Location Tier (Part 13 Area 2.1):** Tier 2 — Town (Azure Sky Kingdom, western border (Author ruling 2026-12-15); a border town at a river bridge)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-authored, `consulted`
 **First Area Appearance:** Not yet established — to be defined in prose
 **Last Updated:** 2026-12-12
@@ -18,9 +18,9 @@
 **Full Name:** Greyspan
 **Naming etymology (established, immutable):** the **old grey bridge** the town stands at. Feature-plus-function compound per Part 28 Area 20.3.
 **Common Name / Aliases:** OPEN-AREA
-**Location Tier (Part 13 Area 2.1):** Tier 2 Town (Azure Sky Kingdom, eastern border; a border town at a river bridge)
+**Location Tier (Part 13 Area 2.1):** Tier 2 Town (Azure Sky Kingdom, western border (Author ruling 2026-12-15); a border town at a river bridge)
 **Containing Kingdom:** Azure Sky Kingdom (cross-ref: `ledger-worlds-location/azure-sky-kingdom.md`)
-**Physical Description (author-authored, pre-prose — immutable):** A border town at an **old grey bridge on the eastern border**. **The far bank belongs to another kingdom: Gale, across the Lyraen (`ledger-worlds-location/azure-sky-kingdom.md` §5.1).**
+**Physical Description (author-authored, pre-prose — immutable):** A border town at an **old grey bridge on the eastern border** (superseded on the side only: the western border, Author ruling 2026-12-15). **The far bank belongs to another kingdom: Gale, across the Lyraen (`ledger-worlds-location/azure-sky-kingdom.md` §5.1).**
 **Cultural Association (Part 25):** A town that lives with a disputed jurisdiction as ordinary weather. Not separately established beyond that.
 **Part 13 Class Code:** OPEN-AREA
 **Part 13 Character:** OPEN-AREA
@@ -35,7 +35,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Position:** On the **eastern border** of the Azure Sky Kingdom, at a bridged crossing of the Lyraen River. `ledger-worlds-location/azure-sky-kingdom.md` §5.1 and `lyraen-river.md` fix the kingdom's eastern bound as the Lyraen, with the far bank in the **Gale Kingdom's** sphere of customary use; Greyspan's far bank is Gale's, and the argument there is jurisdictional rather than martial.
+**Position:** On the **western border** (Author ruling 2026-12-15) of the Azure Sky Kingdom, at a bridged crossing of the Lyraen River. `ledger-worlds-location/azure-sky-kingdom.md` §5.1 and `lyraen-river.md` fix the kingdom's western bound as the Lyraen, with the far bank in the **Gale Kingdom's** sphere of customary use; Greyspan's far bank is Gale's, and the argument there is jurisdictional rather than martial.
 **Distance from Key Reference Points (Part 14 CMS):** OPEN-AREA
 **Travel Time from Key Points (Part 15):** OPEN-AREA
 **Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA

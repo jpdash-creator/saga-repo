@@ -159,8 +159,8 @@ Per `guardrails/commands/guardrail-plan-then-auto-execution.md` (absolute bindin
    pieces) — with their registry rows (Status and Last Updated; the Coverage cells of the
    Novel-Part and Section rows, refreshed because this is a completion write step, Rule 1.2.2;
    never at Gate 2). **On `[SKIP SPEC]`** at
-   step 2 or step 3 the spec of that level is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` where the
-   skipped spec is a `revise` of an existing one, as its own command saves it, Part 38 Rule 3.5.2), the
+   step 2 or step 3 the draft of that level stays only in `.claude/temp/spec-review/` for pre-read,
+   with no spec file or registry row written or changed (Author ruling 2026-12-15), the
    chain stops there, and
    neither outgoing spec is completed; `/next-part` is run again (Part 38 Rule 9.1.1).
 4. **Proceed to the writer the Chapter Spec's Build mode names**, as `/next-chapter` step 4 does. By
@@ -189,10 +189,10 @@ question is asked again).
 Do not pass the closing Novel-Part's arc threads over silently: every thread left unresolved
 is put to the author as above (carried on, resolved, or marked lapsed on the author's
 answer), and the report of them is information that never blocks by itself (Part 38 Rule 9.7.4). Under
-`[SKIP SPEC]` the drafted spec is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped
-`revise`, Part 38 Rule 3.5.2), the chain stops, the new Novel-Part stays
+`[SKIP SPEC]` the draft stays only in `.claude/temp/spec-review/`
+(Author ruling 2026-12-15), the chain stops, the new Novel-Part stays
 blocked for `/create-chapter` and `/next-area` (Rule 9.1.1), and the outgoing specs are left as they were; run
-`/next-part` again and it revises what was confirmed or saved rather than building it blind.
+`/next-part` again and it revises what was confirmed, or takes up the draft, rather than building it blind.
 If the Chapter build shows that the Novel-Part Spec confirmed in this run needs a substantial
 change, ask it as a question, never settle it silently; the author's answer is noted as a
 variance on every spec above the Chapter (Part 38 Rule 9.4.5) and, where the author amends the plan, the

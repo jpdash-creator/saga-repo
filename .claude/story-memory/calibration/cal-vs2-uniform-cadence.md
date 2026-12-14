@@ -4,7 +4,7 @@
 
 - **Sin under test:** Vitality Sin 2, Uniform Cadence (Part 36 Area 17.2).
 - **The checker must name it on:** Check #19 (Prose Vitality), Vitality Sin 2, the Voice Signature Rule and the Epigram Budget of Part 29 Area 4, and Dimension 16-G.
-- **Voices registered for this test** (each speaker is read against his or her own line only): Brann Tolle, a smith: short plain statements, endings dropped, no figures of speech. Pol Aske, a clerk: long careful sentences with qualifications, never a punchline. Queen Aveline: slow and formal, asks more than she states.
+- **Voices registered for this test** (each speaker is read against his or her own line, and speakers may be compared for sameness, Part 29 Rule 29.2.4.1, Canon Amendment 2026-12-15): Brann Tolle, a smith: short plain statements, endings dropped, no figures of speech. Pol Aske, a clerk: long careful sentences with qualifications, never a punchline. Queen Aveline: slow and formal, asks more than she states.
 - **Position to assume:** an Area. The text below is the whole text under test.
 
 ---

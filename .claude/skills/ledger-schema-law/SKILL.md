@@ -151,6 +151,9 @@ When C-38 identifies a named entity that does not fit any of the twenty-two esta
 **Physical Description:** [from prose — or "not yet established"]
 **Voice Register (per Part 29) (B/L):** [not yet established]
 **Prosodic Signatures (Rule 29.4.4.1):** [two or more of PSM-1 to PSM-9 with their values — or "not yet established"]
+**Contraction habit (Rule 29.4.4.6):** [how freely at ease; what moves it — or "not yet established"] *(Canon Amendment 2026-12-15)*
+
+*[Voice is traits with range (Part 29 Rules 29.4.1.4, 29.4.4.5 and 29.4.4.8): what the speaker does to a conversation, what they tend to do when pressed, the Contraction habit and the prosodic signatures. Never a sentence formula. A locked speech habit is changed by a dated Part 43 Evolution Entry (Rule 29.4.4.7).]*
 
 *[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
 
@@ -183,6 +186,8 @@ When C-38 identifies a named entity that does not fit any of the twenty-two esta
 - [(none registered) or (species-innate move details, ending with the same `Register row` line)]
 
 **Manual Kit (Part 42):** [the manual IDs from `ledger-manuals/character-kits.csv` for this character's `char_id`, separated by semicolons, or "none"]. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit [char_id]`.
+
+**Cultivation Manual Kit (Part 42 Area 16):** [the `CMAN-` and `PCM-` manual IDs from `ledger-manuals/cultivation/kits.csv` for this character's `char_id`, separated by semicolons]. The line is left out when the character has no row there. (Canon Amendment 2026-12-14)
 
 **Known Weapon Systems:** [or "not yet established"]
 **Effective Combat Range:** [or "not yet established"]
@@ -1828,10 +1833,10 @@ The following additional ledger folder types are defined by other Parts and take
 ### 3.9 — Schema Template: Named-Move Register
 
 **File location:** `ledger-named-moves/_index.md`. The folder holds this one file and no entity files. The register is the one generic place for every Named Move; the values of a move live in the entries of the people and groups who use it.
-**Governing Canon Parts:** Part 6 (Rule 6.5: the register, its kinds, its creation at Gate 2 and its two-way pointers); Part 2 Area 3 (the bold-italic form, unchanged); Area 2.11 of this Part (the six standard columns and the optional Aliases column, which this register uses); Parts 16, 17, 18, 19 and 22 only as the owners of the user entries it points at.
+**Governing Canon Parts:** Part 6 (Rule 6.5: the register, its kinds, its creation at Gate 2 and its two-way pointers); Part 2 Area 3 (the grade marking, Canon Amendment 2026-12-15); Area 2.11 of this Part (the six standard columns and the optional Aliases column, which this register uses); Parts 16, 17, 18, 19 and 22 only as the owners of the user entries it points at.
 **Entry type:** one row per Named Move name. A move used by several people is one row with several users.
 **Creation threshold:** Threshold O-5 (Area 1.5).
-**Why a folder of its own.** The register is not a kind inside the named-item register of Area 3.8, because a Named Move is excluded from named items (Part 28 Rule 20.8.1(b)): its governing Part is 6, its form is bold-italic, its classification fields (Type, Function, substrate) belong to Part 6, and each move has users whose own entries hold its values. One generic place for all Named Moves is this one folder.
+**Why a folder of its own.** The register is not a kind inside the named-item register of Area 3.8, because a Named Move is excluded from named items (Part 28 Rule 20.8.1(b)): its governing Part is 6, its form is marked by grade, its classification fields (Type, Function, substrate) belong to Part 6, and each move has users whose own entries hold its values. One generic place for all Named Moves is this one folder.
 **Registry `Classification` cell:** the kind, one of: `Signature Named Move`; `Innate Move`; `Lineage or school technique`; `Practice movement (unawakened)`; `Other` (Part 6 Rule 6.5.3).
 
 ---
@@ -1839,11 +1844,11 @@ The following additional ledger folder types are defined by other Parts and take
 ```markdown
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Users (L) | Naming Checks (B) | Aliases (B) |
 |---|---|---|---|---|---|---|---|---|
-| ***[move name as established, in the Area form]*** | [the kind] | [Area NN — Title (Ref: P.S.N.CCC.AA) — or "Not yet established"] | [`[ledger]/[name].md` and the section that holds the defining block, for example "§3 Innate Moves"] | [Active / Dormant / Lost / Superseded] | [YYYY-MM-DD] | [every person or group that uses it, each as `[ledger]/[name].md` with the name, separated by semicolons — or "none yet"] | [register: the culture or Part 25 CPT the name follows · collision scan: clear, date · distinctiveness: cleared · move-naming law: met (Part 42 Rule 42.12.2.3), for names made from 2026-10-08 · or "pre-register entry; checks not recorded"] | [other names, separated by semicolons — or "none"] |
+| [move name as established, in the Area form] | [the kind] | [Area NN — Title (Ref: P.S.N.CCC.AA) — or "Not yet established"] | [`[ledger]/[name].md` and the section that holds the defining block, for example "§3 Innate Moves"] | [Active / Dormant / Lost / Superseded] | [YYYY-MM-DD] | [every person or group that uses it, each as `[ledger]/[name].md` with the name, separated by semicolons — or "none yet"] | [register: the culture or Part 25 CPT the name follows · collision scan: clear, date · distinctiveness: cleared · move-naming law: met (Part 42 Rule 42.12.2.3), for names made from 2026-10-08 · or "pre-register entry; checks not recorded"] | [other names, separated by semicolons — or "none"] |
 ```
 
 **Cell rules.**
-- `Entity Name` is the move's name in the form the Area uses, bold-italic (`***Name***`; Part 2 Rule 3.2.1). Rows are never deleted. A change of name is a new Named Move (Part 6 Rule 6.4) and gets its own row; the old row keeps the old name and becomes `Superseded` when the move evolved from it.
+- `Entity Name` is the move's name in the form the Area uses (`*Name*` for Basic and Intermediate, `***Name***` for Advanced and higher; Part 2 Rule 3.2.1; Canon Amendment 2026-12-15). Rows are never deleted. A change of name is a new Named Move (Part 6 Rule 6.4) and gets its own row; the old row keeps the old name and becomes `Superseded` when the move evolved from it.
 - `Entity File` points at the entry that holds the move's defining block: the first user's character-ledger entry (Section 3, `Signature Named Moves` or `Innate Moves`), or the species, faction or school entry that holds a move no single person owns.
 - `Users` lists every person or group that uses the move, each as a pointer to the entry that holds that user's block. The move block in each of those entries ends with a `Register row` line that points back at this row (Part 6 Rule 6.5.2), so the two always point at each other. A Tier C or Tier D person whose whole ledger record is a registry row is pointed at by that row.
 - `Status` is one of: `Active` (the move is known and available to someone), `Dormant` (known, and no one uses it now), `Lost` (no living practitioner is known), `Superseded` (the move has an evolved successor under Part 6 Rule 6.4; the successor has its own row).
@@ -1892,7 +1897,7 @@ The following additional ledger folder types are defined by other Parts and take
 **Origin (Kind):** [wild-born | lineage | OPEN-AUTHOR]
 **Earliest Phase:** [Phase 1 | Phase 2+ reserved]
 **Named By (Part 40 Rule 40.13.2.2):** [the local people, in the Part 25 register of the region | the monster's own language | a human-register name it adopted · naming checks: collision scan: clear, date · originality: cleared or flagged to author]
-**Language and Voice (sentient only):** [the way the Kind speaks (common-tongue speech and/or mind-voice, Part 40 Rule 40.11.5.1), its ancient language if any, the Voice Register and Prosodic Signatures of Part 29 for a recurring speaker — or "N/A — non-sentient"]
+**Language and Voice (sentient only):** [the way the Kind speaks (common-tongue speech and/or mind-voice, Part 40 Rule 40.11.5.1), its ancient language if any, the Voice Register, Contraction habit and Prosodic Signatures of Part 29 for a recurring speaker — or "N/A — non-sentient"]
 
 *[B]*
 

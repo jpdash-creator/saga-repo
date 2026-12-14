@@ -169,7 +169,7 @@ Based on their relationship to cultivation-technology integration (Part 7 and Pa
 |--------------------------|------------------|-------------|
 | **Pure Technology Operator** | None (WU-I-A, WU-I-B) | No cultivation; operates technology by skill and training alone; maximizes technology tier capability |
 | **Technology-Enhanced Cultivator** | Model A–B (Light) | Cultivator who uses technology as tactical supplement; cultivation remains primary; technology enhances mobility, communication, logistics |
-| **Integrated Practitioner** | Model B–C | Genuine cultivation-technology synthesis; neither is purely primary; synergy outputs arise from integration; Part 31 governs outputs |
+| **Integrated Practitioner** | Model C–D | Genuine cultivation-technology synthesis; neither is purely primary; synergy outputs arise from integration; Part 31 governs outputs (Part 31, Area 12.1) (Canon Amendment 2026-12-14) |
 | **Deep Integration Practitioner** | Model C–D | Technology is inseparable from self; identity considerations arise (Part 20 ADI/FSI tensions); Part 26 Area 4 (integration psychology) applies |
 | **Model D Fusion Individual** | Model D | The deepest integration; cognitive architecture is partially technological; identity boundary questions (Part 20 IS-4/5 risk); Part 26 governs |
 
@@ -463,10 +463,10 @@ One of the unique requirements of the Starward Saga is that cultivation characte
 
 ### 10.2 — The Equalizer Effect
 
-The **Equalizer Effect** (Part 31 Area 15.1) is the formal name for the combat-parity phenomenon that integration technology produces. A Mortal T2 cultivator using Model B integration technology can achieve combat outputs equivalent to a Core Formation cultivator in specific circumstances.
+The **Equalizer Effect** (Part 31 Area 15.1) is the formal name for the combat-parity phenomenon that integration technology produces. A Mortal T2 cultivator using Model B integration technology can fight above their own standing in specific circumstances, by at most one step and only within the Mortal realm; technology never crosses a Major Realm, so it never carries them to Xiantian. Their cultivation tier does not change, and Model B combat output never passes Core Formation (Canon Amendment 2026-12-14).
 
 From a character classification perspective, the Equalizer Effect means:
-- A character's **effective combat tier** may differ from their **base cultivation tier** when technology integration is factored in
+- A character's **effective combat tier** may sit at most one step above their **base cultivation tier** when technology integration is factored in, and that step stops at the Major Realm barrier (Canon Amendment 2026-12-14)
 - A character's **effective weapon tier** (WS ceiling) may exceed what their cultivation realm alone would access
 - The narrative must acknowledge this parity — it is not a bug, it is the universe's core tension between cultivation and technology paths
 
@@ -767,7 +767,7 @@ Hybridity affects every dimension of power architecture. The following governanc
 
 **Rule 17.17.4.4 — Technology-Coupled Biology:** Technological Integration hybrids carry biology that is inseparable from their integrated technology. Healing, injury, and aging follow composite curves drawn from biological (Part 3 Areas 2 and 8) and technology-maintenance (Part 8) governance. This has arc implications: a Technology-Integrated hybrid cannot simply "remove" their technology without catastrophic biological consequence, which binds them to specific technology-support infrastructures (Part 31 Area 12, Integrated Practitioner Governance).
 
-**Rule 17.17.4.5 — Hybrid-Composite Move Substrate (S-8):** Hybrid sentients who possess both cultivation-energy capability (S-1) and species-innate anatomy (S-3) naturally develop S-1/S-3 Hybrid-Composite moves per Part 6 Area 12.5.2. This is the canonical combat signature of the hybrid sentient cultivator — moves that channel cultivation energy through species-innate anatomy, producing effects neither pure substrate could achieve alone. Under Firmament Lock, S-1/S-3 composites degrade to the underlying S-3 base at full S-3 capacity, preserving the hybrid's minimum combat floor — a substrate-level asymmetry that is structurally identity-defining for hybrid sentient cultivators.
+**Rule 17.17.4.5 — Hybrid-Composite Move Substrate (S-8):** Hybrid sentients who possess both cultivation-energy capability (S-1) and species-innate anatomy (S-3) naturally develop S-1/S-3 Hybrid-Composite moves per Part 6 Area 12.5.2. This is the canonical combat signature of the hybrid sentient cultivator — moves that channel cultivation energy through species-innate anatomy, producing effects neither pure substrate could achieve alone. The Firmament Lock binds the S-1 layer at its cap and does not suppress it; under a real blocking effect (soul suppression, suppression formations, meridian seals), S-1/S-3 composites degrade to the underlying S-3 base at full S-3 capacity, preserving the hybrid's minimum combat floor — a substrate-level asymmetry that is structurally identity-defining for hybrid sentient cultivators (Canon Amendment 2026-12-14).
 
 ### 17.5 — Social and Faction Reception Profile
 
@@ -928,7 +928,7 @@ Bipedal sentient species rarely exist in isolation. Their relationship to other 
 
 **N16-13 — Species-Anatomical Embodiment.** Prose involving an Augmented-Bipedal or Composite-Bipedal species-member must render the species-anatomical embodiment in sensory specificity. The reader must feel the character's anatomy — its weight, its mechanics, its sensory envelope, its social consequences. A Minotaur character in prose is not a human in costume; they are a Minotaur, and the prose must embody that.
 
-**N16-14 — Species-Language Name Rendering.** When a species-language term enters the prose — a Species-Cultural Proper Name move (Part 6 N6-14), a species-specific concept, a lineage-rite designation — the prose uses the species-language term in italics (or bold-italic in the case of Named Moves, Part 29 Rule 29.2.1.1d) without in-prose translation. Translation may occur in narrator exposition when the POV character needs the concept explained, but the species-language term is preserved as itself. This preserves species-cultural distinctness at the prose level.
+**N16-14 — Species-Language Name Rendering.** When a species-language term enters the prose — a Species-Cultural Proper Name move (Part 6 N6-14), a species-specific concept, a lineage-rite designation — the prose uses the species-language term in italics (or the grade's marking in the case of Named Moves, bold-italic for Advanced and higher, Part 29 Rule 29.2.1.1d, Canon Amendment 2026-12-15) without in-prose translation. Translation may occur in narrator exposition when the POV character needs the concept explained, but the species-language term is preserved as itself. This preserves species-cultural distinctness at the prose level.
 
 ---
 

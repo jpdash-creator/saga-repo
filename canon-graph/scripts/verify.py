@@ -31,13 +31,19 @@ for p in files:
                 lines+=1; gap+=(p,f'L{i}') not in have
 print('text lines',lines,'with no node',gap)
 idx=json.load(open('.claude/canon-manifest/skill-index.json',encoding='utf-8'))
-bad=0
+bad=badend=0
 for s in idx:
-    t=open(s['output_path'],encoding='utf-8').read().split('\n')
+    t=open(s['output_path'],encoding='utf-8').read().rstrip('\n').split('\n')
+    heads=[]; fence=False  # a '#' line inside a ``` block is not a heading (as in canon_linker.py)
+    for i,l in enumerate(t,1):
+        if l.strip().startswith('```'): fence=not fence
+        elif not fence and re.match(r'#{1,2}\s',l): heads.append(i)
     for a in s['areas']:
         bad+=not re.match(rf"## Area {a['area']}\b",t[a['start_line']-1])
+        badend+=a['end_line']!=next((i-1 for i in heads if i>a['start_line']),len(t))
 print('index start lines wrong',bad)
-if miss or gap or bad or sum(1 for l in L if l['source'] not in N or l['target'] not in N): raise SystemExit(1)
+print('index end lines wrong',badend)
+if miss or gap or bad or badend or sum(1 for l in L if l['source'] not in N or l['target'] not in N): raise SystemExit(1)
 for rel in ('mentions','similar_wording','cites_rule','stated_at','references_id'):
     c=[l for l in L if l['relation']==rel]
     for l in random.Random(7).sample(c,3):

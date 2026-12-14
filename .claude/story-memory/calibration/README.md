@@ -13,7 +13,7 @@ command reads it.
 **How a passage is laid out.** The file opens with a header that says it is test material,
 names the sin under test, names the check and dimension the checker must name, and gives the
 position to assume (for example, an Area that closes its scene). The passage text follows the
-header. It is written in house style (no em-dashes, no contractions anywhere, narration or dialogue, Canon Amendment 2026-10-16; dialogue as `*"..."*`)
+header. It is written in house style (no em-dashes, no contractions in narration, speech free to contract, Canon Amendment 2026-12-15; dialogue as `*"..."*`)
 so that the one named fault is the thing the checker has to find. Files are named
 `cal-cs<n>-<slug>.md` for Cardinal Sin n and `cal-vs<n>-<slug>.md` for Vitality Sin n.
 

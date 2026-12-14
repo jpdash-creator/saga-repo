@@ -44,8 +44,8 @@ Chapter reference, and when it is left out the command works on the active Chapt
   Rule 3.1.2, generalised by Rule 9.8.2): Areas already written are recorded **as-built**
   (status `WRITTEN`, beat/POV/pacing/size as actually delivered, audit notes where the record is
   reconstructed), and only the Chapter's remaining Areas go through forward planning and
-  consultation. When a spec for the Chapter already exists (a `DRAFT` saved by `[SKIP SPEC]`,
-  or one that survived a reset or a rewind), `build` runs as `revise` on it — never a blind
+  consultation. A pre-read draft left in `.claude/temp/spec-review/` is taken up again (Author ruling 2026-12-15). When a spec
+  for the Chapter already exists (one that survived a reset or a rewind), `build` runs as `revise` on it — never a blind
   rebuild.
 - **`review`** — review an existing spec and revise it until the author says it is ready for
   `/create-chapter`: the full review of Step 2 and the author's review rounds of Step 3, run on the
@@ -169,7 +169,7 @@ level in full (see Preconditions).
   Chapter's Novel-Part Spec AND its Section Spec are `CONFIRMED` or `COMPLETED`. The command
   reads both Spec Status lines (and registry rows) top-down, Section Spec first, and stops at
   the first link that is missing or not in force. A parent that does not exist, or is `DRAFT`
-  (saved by a `[SKIP SPEC]`), `AMENDED-PENDING-RECONFIRM` or `RETIRED`, refuses the build, and
+  `AMENDED-PENDING-RECONFIRM` or `RETIRED`, refuses the build, and
   the refusal names the command that fixes it: `/section-spec` for the Section Spec, `/part-spec`
   for the Novel-Part Spec (a `DRAFT` or `AMENDED-PENDING-RECONFIRM` parent is brought back to
   `CONFIRMED` by running that command again; a `RETIRED` one is replaced only if the author
@@ -322,8 +322,8 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    `/chapter-builder` condenses it); a SKIP records `whole`. (b) *Chapter pacing* — "How should the
    Chapter as a whole move?" Options are Fast, Medium and Slow with the planner's `(Recommended)`
    pick and its one-line reason, and the guidance stated in the question: fights are usually Fast,
-   intrigue, deception, lore and thought are usually Slow, dialogue is usually Medium, and it is
-   always the author's call because it depends on the story. The Chapter's value from the
+   intrigue, deception, lore and thought are usually Medium with a high degree of immersion,
+   dialogue is usually Medium, and it is always the author's call because it depends on the story. The Chapter's value from the
    Novel-Part Spec entry (if set) is shown as the pre-filled `(Recommended)` option. (c) *Chapter word
    budget* — "How many words should the Chapter be written to?" The default offered is the sum of
    the Area size targets (settled in the Area questions below; for a `whole` Chapter the author's
@@ -613,11 +613,9 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    `/next-chapter`, `/next-part`, `/next-section` or `/next-phase` runs this
    build, the completion of the outgoing specs is written in this same write step, bottom-up (Chapter,
    then Novel-Part, then Section, Rule 9.4.4), and the Coverage cells of the Novel-Part and Section
-   rows are refreshed in that step as a completion write (Rule 1.2.2). **On `[SKIP SPEC]`:** it writes the drafted spec the same
-   way with Spec Status `DRAFT` (for `revise`, `AMENDED-PENDING-RECONFIRM`, Part 38 Rule 3.5.2),
-   sets the registry row Status to `DRAFT`, and notes the skip in the spec's Audit and Settlement Notes
-   (Part 38 Rule 3.4.1). Nothing is written to the Novel-Part Spec or the Section Spec, and no
-   outgoing spec is completed. A DRAFT spec has no settling power, the chain stops at this level, and
+   rows are refreshed in that step as a completion write (Rule 1.2.2). **On `[SKIP SPEC]`:** this command keeps the draft only in `.claude/temp/spec-review/` for the author to pre-read, writes no spec file or registry row and leaves an existing spec as it was (Author ruling 2026-12-15). The skip is noted
+   in the draft. Nothing is written to the Novel-Part Spec or the Section Spec, and no
+   outgoing spec is completed. The chain stops at this level, and
    the Chapter stays blocked for `/next-area` and every other Area-writing command until
    `[CONFIRM SPEC]`.
 5. **Log the outcome to `.claude/story-memory/session-log/`** — this command writes the line:
@@ -685,9 +683,8 @@ Novel-Part, then Section — which `/next-part` and `/next-section` own, Part 38
 
 ## Failure/abort
 
-`[SKIP SPEC]` defers confirmation and keeps the work: the drafted spec is written with
-Spec Status `DRAFT`, the registry row says `DRAFT`, and the skip is noted in the spec's
-Audit and Settlement Notes (Part 38 Rule 3.4.1). The skip stops the chain at this level, and the Chapter stays
+`[SKIP SPEC]` defers confirmation and keeps the draft only in `.claude/temp/spec-review/` for the author to pre-read, writes no spec file or registry row and leaves an existing spec as it was (Author ruling 2026-12-15);
+the skip is noted in the draft (Part 38 Rule 3.4.1). The skip stops the chain at this level, and the Chapter stays
 blocked for `/next-area` until `[CONFIRM SPEC]`. A parent link that is missing, `DRAFT`,
 `AMENDED-PENDING-RECONFIRM` or `RETIRED` stops the build before any consultation and names the
 command to run (`/section-spec` or `/part-spec`); a Chapter with no entry in its Novel-Part Spec

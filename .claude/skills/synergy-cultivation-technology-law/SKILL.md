@@ -71,7 +71,7 @@ The per-tier table (SA band, TA and EA axis ranges, integration model, key unloc
 
 **Rule 2.1.2 — Civilization Tier Gap and Synergy Ceiling:** When practitioners from different civilization tiers interact, the synergy available is bounded by the lower civilization tier's infrastructure. A Divine-realm practitioner traveling from a CCT-11 (Galactic) civilization to a CCT-5 (Multi-World) civilization can access only the synergy categories Multi-World infrastructure supports. Their cultivation realm is unchanged; their synergy access is constrained by the available technology infrastructure.
 
-**Rule 2.1.3 — Part 21 Authority:** The CTD / CCT (Part 21) is the canonical civilization tier classification for all synergy access determinations in this Part. The SA Axis (Part 21 Area 2) maps directly to Integration Model accessibility. Each row of the Area 8 table is the most integrated model that tier can support (Rule 8.1); its SA band runs from the Part 21 Area 5 minimum to the SA level at which Part 21 Area 2.5 places that model. Part 31's synergy categories remain governed by the Area 8 table; civilization tier input is governed by Part 21.
+**Rule 2.1.3 — Part 21 Authority:** The CTD / CCT (Part 21) is the canonical civilization tier classification for all synergy access determinations in this Part. The SA Axis (Part 21 Area 2) maps directly to Integration Model accessibility. Each row of the Area 8 table is the most integrated model that tier can support (Rule 8.1); its SA band, which is typical and not required (Canon Amendment 2026-12-15), runs from the Part 21 Area 5 typical value to the SA level at which Part 21 Area 2.5 places that model. Part 31's synergy categories remain governed by the Area 8 table; civilization tier input is governed by Part 21.
 
 ---
 
@@ -603,7 +603,7 @@ The combined-force output is not purely additive. At Model B, the combined outpu
 
 **Rule 7.1.1 — Synergy Does Not Override the Realm Ceiling:** Combat output from cultivation-technology synergy is still bounded by the cultivation realm ceiling (Part 3, Area 6.3) on the cultivation-energy side and the Technology Ceiling (Part 8, P8-2) on the technology side. Synergy cannot produce cultivation-energy output above what the cultivator's realm ceiling permits. Synergy cannot produce technology output above what the Technology Ceiling permits. The emergent capability of synergy is bounded by both ceilings independently.
 
-**Rule 7.1.2 — The 3-Level Rule Applies to Cultivation-Side Combat:** The 3-Level Rule (Part 3, Area 7.2) applies to the cultivation-realm comparison in individual combat. Technology augmentation does not transform the cultivator's cultivation tier. A Mortal-realm cultivator in a Tier 8 technology system is not a Core-realm combatant — they have technology-scale force output (Tier 8 weapons) but their cultivation-side combat tier remains Mortal. These are assessed separately; the technology force may dominate; the cultivation-side combat tier does not change.
+**Rule 7.1.2 — The 3-Level Rule Applies to Cultivation-Side Combat:** The 3-Level Rule (Part 3, Area 7.2) applies to the cultivation-realm comparison in individual combat. Technology augmentation does not transform the cultivator's cultivation tier. A Mortal-realm cultivator in a Tier 8 technology system is not a Core-realm combatant — they have technology-scale force output (Tier 8 weapons) but their cultivation-side combat tier remains Mortal. These are assessed separately; the technology force may dominate; the cultivation-side combat tier does not change. Effective combat tier rises at most one step above the cultivator, that step never crosses a Major Realm, and Model B combat output never passes Core Formation (Canon Amendment 2026-12-14).
 
 ---
 
@@ -653,7 +653,7 @@ The most powerful strategic combat posture combines overwhelming technology forc
 
 This Area holds the single reference table mapping civilization tier to accessible synergy categories across all domains. Area 2.1 states the gate rules; this table is the only place the per-tier values are kept. The Axis columns are read from Part 21 (the EA column from Part 21 Area 2.3, which governs which CPM state each EA level reaches).
 
-| CCT / CTD | SA Band (Part 21 Area 5 minimum up to the SA of the tier's top model) | TA Axis Range (Part 21) | EA Axis / CPM Access (Part 21 Area 2.3) | Integration Model | Key Synergy Unlocks |
+| CCT / CTD | Typical SA Band, not required (Part 21 Area 5 typical value up to the SA of the tier's top model) (Canon Amendment 2026-12-15) | TA Axis Range (Part 21) | EA Axis / CPM Access (Part 21 Area 2.3) | Integration Model | Key Synergy Unlocks |
 |---|---|---|---|---|---|
 | CCT-1 — Subsistence | SA-0 to SA-1 | TA 1–2 | EA 1–2 / none to trace CPM | None | No institutional synergy capacity; cultivation and technology coexist without meaningful interface |
 | CCT-2 — Formative | SA-0 to SA-2 | TA 2–3 | EA 2–3 / trace CPM to Power Crystal | None | Coordination synergy only: basic coordination; cultivators applying physical strength and affinity to construction; early natural selection for CPM-positive terrain |
@@ -667,7 +667,7 @@ This Area holds the single reference table mapping civilization tier to accessib
 | CCT-10 — Clusteral | SA-7 to SA-9 | TA 10–11 | EA 10–11 / Shard to Core | Model C–D | Advanced symbiotic standard; early unified integration at cluster scale; conversion at the Shard to Core efficiency in the Area 9.1 table; lifespan synergy at civilizational deployment |
 | CCT-11 — Galactic | SA-8 to SA-10 | TA 11–12 | EA 11–12 / Core to Divine Liquid (Divine Liquid first accessible at EA-11, Part 21 Area 2.3) (Canon Amendment 2026-12-12) | Model D | Model D fully operational: full unified integration; galaxy-scale ambient qi enrichment; AI-scale cultivation optimization; CPM conversion at the Core to Divine Liquid efficiency in the Area 9.1 table; emergent capabilities at galactic scale |
 | CCT-12 to CCT-14 | SA-8 to SA-10 (CCT-12); SA-9 to SA-10 (CCT-13, CCT-14) | TA 12–14 | EA 12–14 / Core to Divine Liquid (Divine Liquid first accessible at EA-11, Part 21 Area 2.3) | Model D | Model D extended to civilization scale; synergy capabilities scale with civilization reach; energy substrate merging; CPM at near-theoretical maximum; cultivation and technology share a substrate-level energy fabric (CCT-13, SA-10 required for cross-dimensional applications); full multi-dimensional synergy architecture (CCT-14); all synergy categories at maximum depth |
-| CCT-15+ (Apex) | SA-10 (required) | TA 15–20 | EA 15–20 / Divine Liquid faction-accessible to absolute energy access | Transcendent | Synergy beyond model classification — requires Part 28 narrative authorization (Part 21 Area 7); energy, cultivation and technology operate as a unified substrate |
+| CCT-15+ (Apex) | SA-10 (typical, not required) (Canon Amendment 2026-12-15) | TA 15–20 | EA 15–20 / Divine Liquid faction-accessible to absolute energy access | Transcendent | Synergy beyond model classification — requires Part 28 narrative authorization (Part 21 Area 7); energy, cultivation and technology operate as a unified substrate |
 
 **Rule 8.1 — Synergy Access Is a Ceiling, Not a Floor:** The table specifies the maximum synergy accessible at each CTD tier. Civilizations may have lower actual synergy even at high CCT levels if they have not invested in integration infrastructure. A CCT-8 (Interstellar) civilization that has deliberately deprioritized CI Technology has the CCT to access Model C synergy but may have only Model A or B in practice. CCT gates the ceiling; investment determines actual position.
 
@@ -682,7 +682,7 @@ This Area holds the single reference table mapping civilization tier to accessib
 
 This Area provides the complete reference for how CPM grade (Part 11) gates cultivation-side synergy depth. Cross-reference with Part 8, Area 6.4 for technology-side CI Technology level requirements.
 
-| CPM State | Grades | CI Tech Min (Common grades) | Rare to Mythic | CI Levels Served | Conversion Efficiency | Synergy Output Character | Affinity Preservation |
+| CPM State | Grades | CI Tech Entry (Grade 1) | Rare to Mythic | CI Levels Served | Conversion Efficiency | Synergy Output Character | Affinity Preservation |
 |---|---|---|---|---|---|---|---|
 | Power Crystal | Grades 1–9, then Rare to Mythic | Level 3 | Level 4 | Level 3: Grades 1–4; Level 4: Grades 5–9 | 20–40% | Generic qi-power; high loss; supplementary fuel only | Preserved at Level 4 (one above minimum); affinity character lost at minimum CI level (Canon Amendment 2026-12-12) |
 | Gem | Grades 1–9, then Rare to Mythic | Level 4 | Level 5 | Level 4: Grades 1–4; Level 5: Grades 5–9 | 40–55% | Moderate qi-power; suitable for low-intensity CI systems | Partial — affinity preserved at Level 5 (one above minimum) |
@@ -690,7 +690,7 @@ This Area provides the complete reference for how CPM grade (Part 11) gates cult
 | Core | Grades 1–9, then Rare to Mythic | Level 8 | Level 9 | Level 8: Grades 1–3; Level 9: Grades 4–6; Level 10: Grades 7–9 | 70–85% | Very high density; Core energy damages Level 5–7 systems; primary fuel for advanced symbiotic systems | Yes — at Level 9; Class 3 relic integration enabled |
 | Divine Liquid | Grades 1–9, then Rare to Mythic | Level 11 | Level 12 | Level 11 and above: Grades 1–9 | 85–95% | Near-theoretical maximum; interfaces with spacetime structure; Level 10 and below containment fails | Yes — at Level 12; energy substrate merging begins at Level 16+ |
 
-A Rare, Epic, Legendary, Ancient or Mythic specimen is served by the same levels as Grade 9 of its state (Part 11, Rule 4.3.3) and needs the level shown in the "Rare to Mythic" column to be handled. In every row the CI Tech Min is the lowest level in the CI Levels Served column, the level that serves Grade 1 of the state; the CI Levels Served column is the grade ladder that Part 8 Rule 6.4.3 assigns to this table.
+A Rare, Epic, Legendary, Ancient or Mythic specimen is served by the same levels as Grade 9 of its state (Part 11, Rule 4.3.3) and needs the level shown in the "Rare to Mythic" column to be handled. In every row the CI Tech Entry is the lowest level in the CI Levels Served column, the level that serves Grade 1 of the state; the CI Levels Served column is the grade ladder that Part 8 Rule 6.4.3 assigns to this table. (Canon Amendment 2026-12-15)
 
 **Rule 9.1.1 — Grade Below Minimum Is Unusable in That CI System:** CPM below the minimum grade for a CI Technology system produces no useful output — the energy density is insufficient to drive the system. A Level 8 CI system fed with Gem CPM does not produce degraded Core-conversion output; it produces near-zero output. The minimum grade is a hard threshold, not a scaling input. The lowest fuel that drives each CI level is: Level 3, Power Crystal Grade 1; Level 4, Power Crystal Grade 5; Level 5, Gem Grade 5; Level 6, Shard Grade 4; Level 7, Shard Grade 7; Level 8, Core Grade 1; Level 9, Core Grade 4; Level 10, Core Grade 7; Level 11 and above, Divine Liquid Grade 1 (Part 11, Area 4.3).
 
@@ -706,7 +706,7 @@ Technology Energy domain level (Part 8 Domain 7) gates the technology-side energ
 
 | Energy Technology Level | Cultivation-Side Synergy Support |
 |---|---|
-| Level 1–4 | No cultivation energy interface; technology cannot detect or interface with cultivation energy, energy systems cannot interact with or produce qi-compatible outputs, and CPM produces only physical or thermal effects in these systems |
+| Level 1–4 | Energy-domain systems with no Type 12 (cultivation) interface: no cultivation energy interface; they cannot interact with cultivation energy or produce qi-compatible outputs, and CPM produces only physical or thermal effects in them. Sensing, containment and CPM conversion through a Type 12 interface follow Part 8, Area 6.4 and the Type 12 level table (Canon Amendment 2026-12-15) |
 | Level 5 | CPM-powered systems producing qi-compatible outputs can power cultivation infrastructure (formation arrays, cultivation training chambers, Sacred Ground enhancement) as effectively as direct CPM use; cultivation chambers and formation arrays deployable at planet scale |
 | Level 6–7 | Multi-world cultivation infrastructure; inner-to-outer-system cultivation zone support; energy systems sustaining formation array networks across stellar distances |
 | Level 8–10 | Stellar-scale energy systems interacting with ambient cultivation energy field; technology-generated Sacred Ground-equivalent zones at planetary and stellar scale; cultivation speed bonus on home worlds per the Area 10.2 table |
@@ -1191,7 +1191,7 @@ A cultivation-technology synergy output that produces Core-equivalent force cann
 
 ### 16.3 — The 3-Level Rule and Synergy
 
-The 3-Level Rule (Part 3, Area 7.2) applies to cultivation-realm comparisons in individual combat. Technology augmentation — including through synergy — does not transform a cultivator's individual cultivation tier. Technology-side force and cultivation-side force are assessed separately in combined-force conflicts (Part 5). The 3-Level Rule governs the cultivation-side comparison only.
+The 3-Level Rule (Part 3, Area 7.2) applies to cultivation-realm comparisons in individual combat. Technology augmentation — including through synergy — does not transform a cultivator's individual cultivation tier. Technology-side force and cultivation-side force are assessed separately in combined-force conflicts (Part 5). The 3-Level Rule governs the cultivation-side comparison only. Technology raises effective combat tier by at most one step above the cultivator, that step never crosses a Major Realm, and Model B combat output never passes Core Formation (Canon Amendment 2026-12-14).
 
 A Tier 8 technology weapon in the hands of a Mortal-realm cultivator provides enormous equipment-level force output. It does not make the cultivator a Core-realm combatant. Part 5 adjudicates the technology force and the cultivation force separately, as Rule 8.2.1 (Part 8) and this Rule both state.
 

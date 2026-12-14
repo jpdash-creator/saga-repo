@@ -22,14 +22,14 @@
 **Immediate Parent (file name):** nine-suns-continent.md (a waterway feature of the Nine Suns Continent, Cosmological Area line above; the polities that use it are listed in Section 3)
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** The continent's longest river. Flows from Windward Range headwaters south to the Southern Sea, emptying at the Lyraen delta where Saltmere (at the mouth) and Ironshore (eastern bank) are sited. The river forms the eastern boundary of the Azure Sky Kingdom's territory — the Lyraen River is the eastern edge, with the far bank lying within Gale Kingdom's sphere of customary use. The Lyraen River Compact governs the entire corridor from headwaters to sea.
+**Physical Description:** The continent's longest river. Flows from Windward Range headwaters south to the Southern Sea, emptying at the Lyraen delta where Saltmere (at the mouth) is sited, west of Farrowharbor (Author ruling 2026-12-15; Ironshore is no longer on the delta). The river forms the western boundary of the Azure Sky Kingdom's territory (Author ruling 2026-12-15), with the far bank lying within Gale Kingdom's sphere of customary use. The Lyraen River Compact governs the entire corridor from headwaters to sea.
 **Cultural Association (Part 25):** The continent's primary trade artery; multi-kingdom river compact framework; water-affinity cultivation concentrated along its basin; the Riverway (Lyraen barge trade south) is a principal trade route
 
 ---
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Source: Windward Range headwaters (northern inland); mouth: Southern Sea at Lyraen delta; eastern boundary of Azure Sky Kingdom's territory; spans from Central Highlands to Southern March
+**Distance from Key Reference Points (Part 14 CMS):** Source: Windward Range headwaters; mouth: Southern Sea at Lyraen delta, west of Farrowharbor; western boundary of Azure Sky Kingdom's territory (Author ruling 2026-12-15); spans from Central Highlands to Southern March
 **Travel Time from Key Points (Part 15):** Not yet established — barge trade operates on this river; specific transit times to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Class 2–3 (river basin; water-affinity energy along the course; Lyraen basin grain cultivation suggests moderate ambient energy)
 **Dominant Affinity Presence (Part 4):** Water (dominant along the river basin and delta zone)
@@ -45,10 +45,10 @@
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** Governed by the Lyraen River Compact — no single controlling faction; multi-kingdom framework:
-- Azure Sky Kingdom — western bank (Riverside March); customs towns; Lyraen Engineering Guild
+- Azure Sky Kingdom — eastern bank (Riverside March; Author ruling 2026-12-15); customs towns; Lyraen Engineering Guild
 - Gale Kingdom — far bank customary use; Lyraen crossings customs-sharing under Northern Accord
 - Saltmere — delta mouth (cross-ref: ledger-worlds-kingdom-state/saltmere.md)
-- Ironshore — eastern bank of delta (cross-ref: ledger-worlds-kingdom-state/ironshore.md)
+- Ironshore — no longer on the delta: on the south-east coast beside Azure Sky (Author ruling 2026-12-15; cross-ref: ledger-worlds-kingdom-state/ironshore.md)
 - Border Kingdoms of the Southern March — signatories; Lyraen basin presence
 
 **Contested Status:** The Lyraen River Compact governs the corridor; specific contested sections not yet established; customs towns are shared jurisdiction zones
@@ -75,7 +75,9 @@
 
 `[ASKED]` The author's ruling on the river's course, verbatim: **"From headwaters in the Range it runs south as the Azure Sky to Gale border past the crossings and Greyspan, then south-east through the lowland basin to a delta about 200 km east of Farrowharbor. The Tide March coast and Saltmere share one southern shoreline on the Southern Sea."** The Range is the Windward Range (`windward-range.md`). The delta's distance from Farrowharbor is held in the Distance Ledger as DIST-015 (`ledger-worlds-distance/_index.md`).
 
-`[ASKED]` The Azor is a tributary of the Lyraen (Author ruling, 2026-10-18 (map consultation); `azor-river.md`): it rises in the Windward Reach, runs south through Millbrook and Azorion, then east or south-east to join the Lyraen. The exact confluence is OPEN-AREA.
+`[ASKED]` **Author ruling 2026-12-15 (replaces the course above where they differ):** the river moves west and is the Azure Sky to Gale border, with its delta west of Farrowharbor. The crossings and Greyspan stay on the border. The "south-east through the lowland basin" and "about 200 km east of Farrowharbor" no longer hold; the course beyond this ruling is OPEN-AUTHOR.
+
+`[ASKED]` The Azor is a tributary of the Lyraen (Author ruling, 2026-10-18 (map consultation); `azor-river.md`): it rises in the Windward Reach, runs south through Millbrook and Azorion to join the Lyraen. The exact confluence is OPEN-AREA; how the Azor turns to reach a river now on the west (the earlier "east or south-east") is OPEN-AUTHOR (Author ruling 2026-12-15).
 
 ### 5.2 — The Crossing on the Road Between the Two Capitals
 

@@ -146,11 +146,18 @@ writes a Section Spec or a Novel-Part Spec. Its steps:
 2. **State record.** Update the Living fields of each entity the Area changed, including the Current
    Condition of every character it affected, and the Substance Introduction Register when the Area
    introduces an energy substance state to the reader.
+   **Manual Ledger** (Part 42 Rules 42.12.5.1 and 42.11.8.1): for a manual-borne move name the Area first
+   writes, set `first_area` in its CSV row and add its full row to `ledger-named-moves/_index.md`; for a manual
+   title first written, set `first_area` in the manual's CSV row and add its pointer row to
+   `ledger-named-items/_index.md`; keep `character-kits.csv` and `characters.csv` to what the Area shows;
+   then run `validate` (Rule 42.10.10.2).
 3. **Section 10 row.** Add the Canon Events Log row for the Area to each entity it changed.
 4. **Section 12.** Append the drift entry for each behavioral drift the Area executed, and edit
    Section 11 where the drift is Permanent (Part 39 Areas 41 and 42). Section 11.3a: open the
    block if it is absent, and write the Area reference for each owed beat the Area showed
-   (Part 39 Rule 39.41.5.2).
+   (Part 39 Rule 39.41.5.2). **Evolution Entries** (Part 43 Rule 43.5.3.2): write each evolution ruled at
+   Gate 1 into Section 14 of the character's ledger, never over the base profile, and include every one, all
+   tiers, in the report with what changed, the layer, the Area, who ruled and the reason (Rule 43.2.1.3).
 5. **Summary.** Enrich the narrative summary of each changed entity until the file passes the test
    "could I write the next scene using only this ledger file?"
 6. **Calendar rows** (Part 41 Area 9; Part 37 Threshold D-1).
@@ -179,7 +186,10 @@ ledger back (Part 41 Area 9, resets and rewinds): the Area rows
 of the archived or deleted Areas are removed, the Chapter, Novel-Part, Section and Phase rows are recomputed from the rows that remain, and the
 Current Position block is rewritten from the last surviving Area, with nothing read from `_archive`; a
 Section whose spec returns from `COMPLETED` to `CONFIRMED` is reopened there (its Section row Status
-`OPEN`); the Baseline tables are not touched. The rollback carries the
+`OPEN`); the Baseline tables are not touched. The same pass rolls the Manual Ledger back (Part 42 Rule
+42.10.10.3): on the rows the archived or deleted Areas (or the old text of a revised Area) first wrote,
+`first_area` returns to `Not yet established`, and the rows that text added to `ledger-named-moves` and
+`ledger-named-items` for them are removed; `/restore-archive` reverses this. The rollback carries the
 `COMPLETED` rule (Part 38 Rule 9.8.1): a `COMPLETED` Chapter Spec whose rows roll back returns to
 `CONFIRMED`; a `COMPLETED` Novel-Part Spec returns to `CONFIRMED` when any Chapter Spec of it is no
 longer `COMPLETED`, and a `COMPLETED` Section Spec likewise when any Novel-Part Spec of it is no longer

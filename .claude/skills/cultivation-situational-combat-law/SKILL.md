@@ -43,7 +43,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.1.1.7: P45-7: The Author Names a Move When the Author Wants One.** For a generic scene the planner and writer choose by this Part. Where the author names a move or a type (Elite, Signature), the author's word rules, within the Access Table and the Seal; where the author wants options, the planner offers options with the situation reading for each (Rule 45.10.3.3).
 
-**Rule 45.1.1.8: P45-8: Nothing Above Is Weakened.** The Access Table, the Seal, the 3-Level Rule, the Depletion States, the Move-Naming Law, the bold-italic Named Move form, Part 44, Part 29 Rule 29.12.1.3 (as amended by the Level-Once Rule, 2026-10-31) and every Part 5 rule stand as written. Part 45 chooses among what they allow.
+**Rule 45.1.1.8: P45-8: Nothing Above Is Weakened.** The Access Table, the Seal, the 3-Level Rule, the Depletion States, the Move-Naming Law, the Named Move form, Part 44, Part 29 Rule 29.12.1.3 (as amended by the Level-Once Rule, 2026-10-31) and every Part 5 rule stand as written. Part 45 chooses among what they allow.
 
 **Rule 45.1.1.9: P45-9: Arithmetic Stays Off the Page.** Level gaps, steps, percentages and energy figures live in the spec, the ledgers and the gate report. Prose shows what a person in the scene sees, hears and feels: breath, heat, a slowing hand, a blow that finds only air (Part 44 Rule 44.5.3 and Area 5.3 apply unchanged; Check #23 element 23-7 stands).
 
@@ -290,7 +290,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.11.3.1: The Test.** For each move of a fight the writer asks these questions in this order. A move that fails a question is dropped and the writer returns to the list of Usable moves.
 
-1. **Is the move Usable?** It is in a manual the fighter holds, it is Usable for their effective realm, and the Seal does not block its type (Part 42 Rule 42.3.3.1). A Latent move is out (Rule 45.8.2.3).
+1. **Is the move Usable?** It is in a manual the fighter holds, or it is the fighter's own registered personal Signature or innate move (or a monster's registered ability), read by Part 6 access (Area 4; innate moves and monster abilities by Area 12); it is Usable for their effective realm, and the Seal does not block its type (Part 42 Rule 42.3.3.1) (Canon Amendment 2026-12-15). A Latent move is out (Rule 45.8.2.3).
 2. **Can the body do it now?** The user's posture, holds, wounds and weapon allow it (S4, S12, Area 4 and Area 9).
 3. **Does the move reach the target as it now is?** The target's posture, height, size and anatomy leave the part open and in reach (S3, S5, S6, Area 4 and Area 5).
 4. **Does the ground and space allow it?** Footing, room for the arc, cover, crowding (S1, S2, Area 3).
@@ -343,7 +343,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.11.5.7: The Protector Who Leaves.** A guard who abandons the line or the protectee for a showy move.
 
-**Rule 45.11.5.8: Name Without the Move's Picture.** A Named Move is bold-italic at every mention (Part 42 Rule 42.13.1.1) and is shown by its picture in the same breath, as the Move-Naming and naming rules already require. The name is never used as a label for what the text did not show.
+**Rule 45.11.5.8: Name Without the Move's Picture.** A Named Move carries its grade's marking at every mention (Part 42 Rule 42.13.1.1; Canon Amendment 2026-12-15) and is shown by its picture in the same breath, as the Move-Naming and naming rules already require. The name is never used as a label for what the text did not show.
 
 **Rule 45.11.5.9: Narrating the Test.** The prose never lists the readings, the costs or the budget. The reader sees a person who looks at the ground, the foe, the people behind them, and does the thing that fits.
 

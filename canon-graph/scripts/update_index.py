@@ -23,7 +23,12 @@ g = json.load(open(f'{ROOT}/canon-graph/graph.json', encoding='utf-8'))
 spans, fixed = {}, 0
 for s in idx:
     lines = open(f"{ROOT}/{s['output_path']}", encoding='utf-8').read().rstrip('\n').split('\n')
-    heads = [(i, len(m[1]), m[2]) for i, l in enumerate(lines, 1) if (m := re.match(r'(#{1,6})\s+(.*)', l))]
+    heads, fence = [], False  # a '#' line inside a ``` block is not a heading (as in canon_linker.py)
+    for i, l in enumerate(lines, 1):
+        if l.strip().startswith('```'):
+            fence = not fence
+        elif not fence and (m := re.match(r'(#{1,6})\s+(.*)', l)):
+            heads.append((i, len(m[1]), m[2]))
     for a in s['areas']:
         start = next(i for i, lv, h in heads if lv == 2 and re.match(rf"Area {a['area']}\b", h))
         end = next((i - 1 for i, lv, _ in heads if i > start and lv <= 2), len(lines))

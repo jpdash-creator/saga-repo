@@ -29,7 +29,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Central zone of Azure Sky Kingdom territory; capital city at its center; Windward Reach to the north; Riverside March to the east; Ember Reach boundary to the west
+**Distance from Key Reference Points (Part 14 CMS):** Central zone of Azure Sky Kingdom territory; capital city at its center; Windward Reach to the north; Riverside March to the west; Ember Reach boundary to the east (Author ruling 2026-12-15)
 **Travel Time from Key Points (Part 15):** Not yet established — to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Class 3–4 (dual-track mixed-ambient)
 **Dominant Affinity Presence (Part 4):** Mixed (no single dominant — the Sapphire Basin reflects the Azure Sky Kingdom's breadth-before-dominance cultivation ethos)

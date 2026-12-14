@@ -36,7 +36,7 @@
 - **Gale Kingdom** — co-signatory; Lyraen headwaters on Windward Range; Lyraen customs-sharing noted under both the Compact and the Northern Accord
 
 **Unnamed Parties:**
-- Border Kingdoms of the Southern March — Compact signatories per nine-suns-continent.md §5.9; two members identified as geographically consistent candidate signatories via kingdom-lore cross-reference: **Saltmere** (Lyraen delta mouth; water-affinity maritime kingdom; cross-ref: saltmere.md) and **Ironshore** (eastern Lyraen delta bank; ironwood shipyards; cross-ref: ironshore.md) — formal Compact membership not yet confirmed in prose
+- Border Kingdoms of the Southern March — Compact signatories per nine-suns-continent.md §5.9; two members identified as geographically consistent candidate signatories via kingdom-lore cross-reference: **Saltmere** (Lyraen delta mouth; water-affinity maritime kingdom; cross-ref: saltmere.md) and **Ironshore** (south-east coast beside Azure Sky, no longer on the delta, Author ruling 2026-12-15, so its tie to the river is OPEN-AUTHOR; ironwood shipyards; cross-ref: ironshore.md) — formal Compact membership not yet confirmed in prose
 - Additional Lyraen-bordering kingdoms — referenced as possible signatories; not yet established in prose
 
 ---

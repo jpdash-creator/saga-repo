@@ -168,7 +168,7 @@ What the spec holds and does not hold:
 - `spec-story-specification-law` is the primary skill read (consolidated-first per
   `guardrails/authority/guardrail-consolidated-skill-reading.md`), Areas 9 and 11 in particular.
 - **The chain.** The Section Spec of this Novel-Part's Section must exist and be `CONFIRMED` or
-  `COMPLETED`. A Section Spec that is `DRAFT` (saved by `[SKIP SPEC]`), `AMENDED-PENDING-RECONFIRM`
+  `COMPLETED`. A Section Spec that is `DRAFT`, `AMENDED-PENDING-RECONFIRM`
   or `RETIRED`, or that does not exist, refuses this build, and the refusal names the command to run:
   `/section-spec` (Part 38 Rule 9.1.1). There is no Phase Spec: Part 30 is the Phase-level plan, and
   `/section-spec` refuses a Section that Part 30 has no entry for, so no Novel-Part Spec can be built
@@ -338,10 +338,7 @@ precedes any file write; a Chapter Spec is never presented before its Novel-Part
    **In a boundary chain** the completion writes for the outgoing specs (Chapter, then Novel-Part,
    then Section, bottom-up) are not made here; the boundary command makes them in one write step at
    the last confirm of the chain, the new Chapter Spec's (Part 38 Rule 9.4.4).
-   **On `[SKIP SPEC]`:** it writes the drafted spec the same way with Spec Status `DRAFT` (for a
-   substantial `revise`, `AMENDED-PENDING-RECONFIRM`, Rule 3.5.2), sets the registry row Status to match,
-   notes the skip in the spec's Audit and Settlement Notes (Rule 3.4.1) and appends nothing upward. A DRAFT spec has
-   no settling power. **A `[SKIP SPEC]` stops the chain at this level:** no Chapter Spec in this
+   **On `[SKIP SPEC]`:** this command keeps the draft only in `.claude/temp/spec-review/` for the author to pre-read, writes no spec file or registry row and leaves an existing spec as it was (Author ruling 2026-12-15). Nothing is appended upward, and the skip is noted in the draft. **A `[SKIP SPEC]` stops the chain at this level:** no Chapter Spec in this
    Novel-Part can be built or revised until `[CONFIRM SPEC]`, no outgoing spec is completed, and the
    boundary command that was running can be run again.
 5. **Log the outcome to `.claude/story-memory/session-log/`** — this command writes the line: mode,
@@ -412,8 +409,8 @@ shown with the original answer and the source of the change (Rule 4.2.4).
    same AskUserQuestion style as the topics above (2 to 3 concrete options built from the Chapter's
    key events and closing beat, plus `SKIP — let AI decide`, each option with its thematic
    preview): (a) **Pacing**: Fast, Medium or Slow for the Chapter, with the guidance stated in the
-   question: fights are usually Fast, intrigue, deception, lore and thought are usually Slow,
-   dialogue is usually Medium, and it is always the author's call because it depends on the story;
+   question: fights are usually Fast, intrigue, deception, lore and thought are usually Medium
+   with a high degree of immersion, dialogue is usually Medium, and it is always the author's call because it depends on the story;
    the planner offers its recommendation and the reason from the Chapter's key events. (b) **Word
    budget**: a figure for the Chapter, offered as a guide from its key events, with a plain chance
    to **raise** it ("raise it" is always an option, the new figure typed under "Other"); `unset` is
@@ -527,8 +524,8 @@ and `/next-phase` does not ask again for a completion already made.
   refuses the build and names `/section-spec`. A Section Spec with no entry for this Novel-Part sends
   the author to `/section-spec revise`. No Phase Spec exists, and Phase 2 waits until Part 30 is
   expanded for it.
-- **`[SKIP SPEC]`** defers confirmation and keeps the work: the draft is written as `DRAFT`, the
-  registry row says `DRAFT`, the skip is noted in the Audit and Settlement Notes, and the chain stops here until
+- **`[SKIP SPEC]`** defers confirmation and keeps the draft only in `.claude/temp/spec-review/` for the author to pre-read, writes no spec file or registry row and leaves an existing spec as it was (Author ruling 2026-12-15);
+  the skip is noted in the draft, and the chain stops here until
   `[CONFIRM SPEC]`. The command can be run again.
 - **Built ahead and the story moved.** The built-against stamp is compared with reality at the boundary;
   only what the move touched is re-asked (Part 38 Rule 9.2.3).

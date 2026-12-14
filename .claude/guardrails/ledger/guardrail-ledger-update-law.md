@@ -118,7 +118,7 @@ Update.** Both are mandatory, every single time, with no exception for "minor" A
   schema Area 3.12). When an Area first writes the name of a manual-borne move, the same Post-Write Ledger Update enters
   that move as a full row of `ledger-named-moves/_index.md` and sets its `first_area` in the CSV row of the Manual Ledger;
   when an Area first writes a manual title, the update enters a pointer row in `ledger-named-items/_index.md`; and the
-  update keeps `character-kits.csv` and `characters.csv` as Part 42 Rule 42.11.8.1 states. The Manual Ledger rows themselves
+  update keeps `character-kits.csv`, `cultivation/kits.csv` (Canon Amendment 2026-12-14) and `characters.csv` as Part 42 Rule 42.11.8.1 states. The Manual Ledger rows themselves
   exist from the author's directive and need no prose. A rewind, redraft or reset that removes the Area restores the
   CSV cells by the rollback of Part 42 Rule 42.10.10.3. `[SKIP WRITE]` writes nothing.
 - **Monsters are entered at Gate 2.** Every monster Kind

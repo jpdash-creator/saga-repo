@@ -137,7 +137,7 @@ A **monster** is a beast that the story tracks because it is dangerous in its ow
 
 **Rule 40.3.3.2 — The Beast Core.** A beast reaches a Beast Core at Core Realm (Part 11 Rule 11.1.1). Below Core Realm a beast has none.
 
-**Rule 40.3.3.3 — Recording a Rise.** An Individual's breakthrough is a Canon event: its exact stage (L) changes, a Section 10 row is written, and a Section 12 entry is written where a trait moves with it. A Kind's band (B) changes only by Canon Amendment at the author's word.
+**Rule 40.3.3.3 — Recording a Rise.** An Individual's breakthrough is a Canon event: its exact stage (L) changes, a Section 10 row is written, and a Section 14 Evolution Entry (Part 43) is written where a trait moves with it (Canon Amendment 2026-12-14). A Kind's band (B) changes only by Canon Amendment at the author's word.
 
 **Rule 40.3.3.4 — No Growth Pace.** The story decides when a monster rises and how fast. No timetable, quota or counter of growth exists for monsters.
 
@@ -162,7 +162,7 @@ A **monster** is a beast that the story tracks because it is dangerous in its ow
 
 **Rule 40.4.1.4 — Access and Scaling.** S-1 abilities are gated by the realm Access Table (Part 6 Area 4). S-3 abilities are not gated by realm and scale with the monster's anatomical development (age, size, conditioning, injury state; Part 6 Rule 12.3.3), recorded in the Kind entry as description. The Species Anatomical Development Scale of Part 16 Area 18.5 belongs to bipedal species and is not applied to monsters. S-3 abilities are immune to the Firmament Lock and to cultivation-energy suppression, and not to anatomical damage (Part 6 Rule 12.3.4).
 
-**Rule 40.4.1.5 — Form.** A Named Move keeps its bold-italic form (Part 6 Rule 6.5.4), whoever uses it. The monster's own name is set in roman (Rule 40.13.1.1). A move is a Named Move and is never a named item (Part 28 Rule 20.8.1(b)).
+**Rule 40.4.1.5 — Form.** A Named Move keeps its grade's marking (Part 6 Rule 6.5.4; Canon Amendment 2026-12-15), whoever uses it. The monster's own name is set in roman (Rule 40.13.1.1). A move is a Named Move and is never a named item (Part 28 Rule 20.8.1(b)).
 
 **Rule 40.4.1.6 — Registration at Gate 2, or at the Author's Interview.** A distinct monster ability is entered in the register by the Post-Write Ledger Update of the Area that first writes its name, on the `NAMED MOVES (new in this Area)` hand-off, with the Kind or Individual as the user; an ability the author sets in a `/new-character` or `/update-ledger` pass is entered in that same pass, its First Area Appearance reading `Not yet established`. An ability named only in a spec enters nothing (Part 38 Rule 1.3.2).
 
@@ -195,9 +195,9 @@ Monsters also have behaviour traits, and those traits are tracked.
 
 ### 5.2 — Baseline and Living
 
-**Rule 40.5.2.1 — Baseline on the Kind, Living on the Individual.** The Kind's trait lines are Baseline (B) and change only by Canon Amendment. An Individual's trait entries are Baseline where they record a difference from its Kind that its history fixed, and Living (L) where they record its current state: hungry, rutting, wounded, enraged, brooding; where it is now; the grudges it holds; its handler; its encounters.
+**Rule 40.5.2.1 — Baseline on the Kind, Living on the Individual.** The Kind's trait lines are Baseline (B) and change only by the author's Canon Amendment, never by an Evolution Entry (Canon Amendment 2026-12-14). An Individual's trait entries are Baseline where they record a difference from its Kind that its history fixed, and Living (L) where they record its current state: hungry, rutting, wounded, enraged, brooding; where it is now; the grudges it holds; its handler; its encounters.
 
-**Rule 40.5.2.2 — Drift Is Logged.** A genuine change of an Individual's habit (a stage advance, a changed temper after a wound, a taming) is a Section 12 entry and never a silent edit. A genuinely new habit that an Area shows without an entry is a finding of the light reading (Rule 40.5.4.1).
+**Rule 40.5.2.2 — Drift Is Logged.** A genuine change of one Individual's own habit (a changed temper after a wound, a taming) is a Part 43 Evolution Entry in Section 14 (Part 43 Rule 43.4.1.1), which the Gate 1 checker rules for a Tier C or D monster, and never a silent edit (Canon Amendment 2026-12-14). A genuinely new habit that an Area shows without an entry is a finding of the light reading (Rule 40.5.4.1).
 
 ### 5.3 — Standing Rules
 
@@ -209,7 +209,7 @@ Monsters also have behaviour traits, and those traits are tracked.
 
 ### 5.4 — How the Traits Are Audited
 
-**Rule 40.5.4.1 — Light Reading by Check #20.** Gate 1 Check #20 reads a monster's recorded traits in light form: element 20-2 asks that no rendered behaviour contradicts a recorded Baseline trait of the Kind or a Living trait of the Individual. A finding is cleared by revising the Area or by the author's word, never by a drift entry. Element 20-1 does not apply to a non-sentient monster, which is not a character and holds no registration; a sentient monster is registered in full (Rule 40.11.6.1). No new check is added, and the Gate 1 count stays 24.
+**Rule 40.5.4.1 — Light Reading by Check #20.** Gate 1 Check #20 reads a monster's recorded traits in light form: element 20-2 asks that no rendered behaviour contradicts a recorded Baseline trait of the Kind or a Living trait of the Individual. A finding is cleared by revising the Area, by the author's word or, for one Individual's own habit, by a Part 43 Evolution Entry in Section 14 (Rule 40.5.2.2), never by a drift entry (Canon Amendment 2026-12-14). Element 20-1 does not apply to a non-sentient monster, which is not a character and holds no registration; a sentient monster is registered in full (Rule 40.11.6.1). No new check is added, and the Gate 1 count stays 24.
 
 ---
 
@@ -426,7 +426,7 @@ The line points at those rules and restates none. Ordinary butchery (meat, hide)
 
 ### 13.1 — Form
 
-**Rule 40.13.1.1 — Roman Type.** A monster is a living being and sits with persons and species, not with made things. Part 28 Rule 20.8.1 limits named items to made or used things and excludes persons and species. Monster names, Kind names and Individual names are therefore set in roman. They are not italic, bold or bold-italic. A move a monster uses keeps the bold-italic Named Move form (Rule 40.4.1.5). A sentient monster's own-language term follows Part 16 N16-14. A Kind name is a common name of a category and is written in lower case in running prose.
+**Rule 40.13.1.1 — Roman Type.** A monster is a living being and sits with persons and species, not with made things. Part 28 Rule 20.8.1 limits named items to made or used things and excludes persons and species. Monster names, Kind names and Individual names are therefore set in roman. They are not italic, bold or bold-italic. A move a monster uses keeps the Named Move form of its grade (Rule 40.4.1.5). A sentient monster's own-language term follows Part 16 N16-14. A Kind name is a common name of a category and is written in lower case in running prose.
 
 ### 13.2 — How a Name Is Made
 
@@ -458,7 +458,7 @@ The line points at those rules and restates none. Ordinary butchery (meat, hide)
 
 **N40-7 — The Beast Does Not Speak, and the Speaker Is Not a Beast.** A non-sentient monster never speaks, bargains, plans in words or shows an ideology. A sentient monster is never rendered by default as a creature, a spectacle or a force (Part 16 N16-10 and N16-17).
 
-**N40-8 — The Forms.** Monster names in roman; Named Moves in bold-italic; named items in italic; mind-voice in single angle quotation marks naming its channel (Rules 40.13.1.1, 40.4.1.5 and 40.11.5.1).
+**N40-8 — The Forms.** Monster names in roman; Named Moves in their grade's marking (Canon Amendment 2026-12-15); named items in italic; mind-voice in single angle quotation marks naming its channel (Rules 40.13.1.1, 40.4.1.5 and 40.11.5.1).
 
 ---
 
@@ -467,7 +467,7 @@ The line points at those rules and restates none. Ordinary butchery (meat, hide)
 | Dependency Row | Relationship | Governance Rule |
 |----------------|--------------|-----------------|
 | Gate audit (FCIA/ALCA) | Audit governance | `guardrails/audit/guardrail-audit-gate-law.md` governs all monster content produced under this Part; the monster ledger is a Canon document subject to that audit. The Pre-Write Ledger Check reads it, the Post-Write Ledger Update writes it (Rule 40.7.4.1), and ALCA reads it with the other character ledgers. The Gate 1 count of 24 is unchanged. |
-| Canon-Part 2 | Part 40 ↔ Part 2 | Monster names are roman; Named Moves keep the bold-italic of Part 2 Rule 3.2.1; speech of a sentient monster follows the dialogue format of Part 2 Rule 2.2.2 (Areas 11 and 13). |
+| Canon-Part 2 | Part 40 ↔ Part 2 | Monster names are roman; Named Moves keep the grade marking of Part 2 Rule 3.2.1; speech of a sentient monster follows the dialogue format of Part 2 Rule 2.2.2 (Areas 11 and 13). |
 | Canon-Part 3 | Part 40 ↔ Part 3 | The ladder, breakthrough, comparison, Ambient Energy Class and footprint are Part 3's (Areas 3, 8). Rule 1.7.3 carries the Phase 1 clause for monsters (Rule 40.3.2.1). |
 | Canon-Part 4 | Part 40 → Part 4 | Affinity of a Core Realm beast; soul rung from Demigod (Rules 40.2.3.2, 40.3.4.1). |
 | Canon-Part 5 | Part 40 ↔ Part 5 | A monster is a non-person adversary; E1 unless Part 5 Area 5 says otherwise (Area 10). |

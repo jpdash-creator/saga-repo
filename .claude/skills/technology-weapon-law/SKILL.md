@@ -326,10 +326,10 @@ The following master reference table maps every weapon tier to its source in Par
 
 | Weapon Tier | Part 8 Type 8 Source Level | Paradigm Band | Technology Force Category (Part 8 Area 8.2) | Cultivation Defense Threshold | Highest Cultivation Defense |
 |---|---|---|---|---|---|
-| Tier 1 | Level 1 | TW-Band (TB-Alpha) | Force-1: Mortal Tier 1 equivalent | None required | Any cultivator |
-| Tier 2 | Level 2 | TW-Band (TB-Alpha) | Force-2: Mortal Tier 1–2 equivalent | Minor body cultivation hardening | Mortal T1+ |
+| Tier 1 | Level 1 | TW-Band (TB-Alpha) | Force-1: Mortal Tier 1 equivalent | Mortal Tier 2 Senior body cultivation | Mortal Tier 1 |
+| Tier 2 | Level 2 | TW-Band (TB-Alpha) | Force-2: Mortal Tier 1–2 equivalent | Mortal Tier 2 Senior body cultivation | Mortal Tier 2 Senior |
 | Tier 3 | Level 3 | TW-Band (TB-Beta) | Force-3: Mortal Tier 2 Senior–Warrior equivalent | Mortal Tier 2 Senior body cultivation | Mortal Tier 2 Warrior+ |
-| Tier 4 | Level 4 | TW-Band (TB-Beta) | Force-4: Mortal Tier 2 Champion–Ruler equivalent | Mortal Tier 2 Champion peak body cultivation | Mortal Tier 2 Ruler+ |
+| Tier 4 | Level 4 | TW-Band (TB-Beta) | Force-4: Mortal Tier 2 Champion–Ruler equivalent | Mortal Tier 2 Senior body cultivation | Mortal Tier 2 Ruler |
 | Tier 5 | Level 5 | TW-Band (TB-Gamma) | Force-5: Mortal Tier 2 Monarch–Xiantian boundary equivalent | Mortal Tier 2 Monarch peak (WS-I only) | Mortal Tier 2 Monarch peak only for WS-I |
 | Tier 6 | Level 6 | OW-Band (TB-Delta) | Force-6: Low Xiantian equivalent | Cultivation defense insufficient for WS-III+ | Xiantian Demigod cap at WS-I–II |
 | Tier 7 | Level 7 | OW-Band (TB-Delta) | Force-7: Xiantian mid-range equivalent | Cultivation defense fails at WS-III+ | Xiantian True God peak cap at WS-I |
@@ -341,7 +341,7 @@ The following master reference table maps every weapon tier to its source in Par
 | Tier 15–20 | Levels 15–20 | CW-Band (TB-Zeta) | Force-15–20: Divine peak (Tier 15) through post-realm-ceiling (Tiers 16–20) equivalents | Cultivation defense fails entirely | Technology shielding only |
 
 
-In Table 4.1 the Technology Force Category column names the group the weapon matches. The Cultivation Defense Threshold column names the lowest body-cultivated realm (Mortal Tier 2 Senior and above; an unawakened Mortal Tier 1 body is read by Rule 33.6.2 alone) that can take a hit from the tier's WS-I or WS-II weapon and still act; the Highest Cultivation Defense column names the top of the group the weapon still wounds. Defenders above that group are in Mode A and shrug off WS-I and WS-II hits; defenders inside it are in Mode B (Rule 33.6.1).
+In Table 4.1 the Technology Force Category column names the group the weapon matches. The Cultivation Defense Threshold column names the lowest body-cultivated realm (Mortal Tier 2 Senior and above; an unawakened Mortal Tier 1 body is read by Rule 33.6.2 alone) that can take a hit from the tier's WS-I or WS-II weapon and still act; the Highest Cultivation Defense column names the top of the group the weapon still wounds. Defenders above that group are in Mode A and shrug off WS-I and WS-II hits; defenders inside it are in Mode B (Rule 33.6.1). The Tier 1, Tier 2 and Tier 4 rows follow this reading and Rule 33.6.2. (Canon Amendment 2026-12-15)
 
 **Canonical Rule (Rule 33.4.1 — Cultivation Defense Failure Threshold):** This table is the authoritative source for cultivation defense thresholds against technology weapons, expanding Part 8's Rule 15.8.4. Above Tier 8, technology weapons exceed all known cultivation defensive capability entirely, including Divine Sea Realm defenses — technology shielding at an appropriate tier is the only viable defense. Technology weapons are not cultivation output, so Part 3's Categorical Impossibility Law (Part 3, Area 17.3) does not shield a cultivator from them; this table alone sets what cultivation defense can resist.
 

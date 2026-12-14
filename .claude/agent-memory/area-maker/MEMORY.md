@@ -5,5 +5,5 @@
 - [Tier D picking recipe](reference_tier_d_picking_recipe.md) — files, token order, band codes
 - [Chapter-mode lessons](feedback_chapter_mode_lessons.md) — signature slips, spec notes first, lean POVs, bare quotes, count drift, Ch009 battle Chapter (wrapped/wound, level at first appearance, no double-count)
 - [Hand-off refresh after an edit pass](feedback_handoff_refresh_after_edit_pass.md) — re-prove sizes, tallies, names, Tier D rows on the final text
-- [Directness Rule](feedback_directness_rule.md) — author words 2026-11-01: clean, clear, plain English, no extra clauses, no stiff wording; author's calibration picks; Check #22 element 22-D
+- [Directness Rule](feedback_directness_rule.md) — narration only since 2026-12-15, never speech: plain English, no extra clauses, no stiff wording; author's calibration picks; Check #22 element 22-D
 - [Pilot-style chapter lessons](feedback_pilot_style_chapter_lessons.md) — quiet-Area length, season check, hidden-detail words, double meanings, Tier D children, hero stillness

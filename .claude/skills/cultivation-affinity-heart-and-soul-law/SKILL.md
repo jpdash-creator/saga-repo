@@ -713,7 +713,7 @@ At Eternal Soul (Rung 12) and after physical body destruction, a cultivator can 
 ### 2.6 — Soul and Physical Cultivation Relationship
 
 **Soul Does Not Directly Increase Physical Power.**
-Soul rung advancement does not add to the cultivator's Heavenly Scale Grade or power density. The two ladders are parallel, not additive. A Grade 5 cultivator with Soul Domain (Rung 6) is still Grade 5 in physical power.
+Soul rung advancement does not add to the cultivator's Heavenly Scale Grade or power density. The two ladders are parallel, not additive. A Grade 10 (Core Formation) cultivator with Soul Domain (Rung 6) is still Grade 10 in physical power. (Canon Amendment 2026-12-14)
 
 **Soul Adds a Second Combat Dimension.**
 The soul cultivator fights on two levels simultaneously. An opponent who cannot respond in the metaphysical layer is fighting at a significant disadvantage even if physically superior.

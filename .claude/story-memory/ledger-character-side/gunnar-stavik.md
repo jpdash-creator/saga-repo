@@ -25,14 +25,15 @@
 **Voice Register (per Part 29) (B/L):** **REGISTERED — Tier B scope: his office and his craft** `[ASKED]` *(the author's answer at question 13 of the Tier B interview, 2026-10-22)*. Schema is **Part 37 Area 2.1**. Part 29 §4.3.3 gives a Tier B side character *"a consistent voice within their limited scope"*; the Tier A entitlement (a voice as distinct and governed as a hero's) is not claimed and may not be read out of this field.
 - **Scope (the author's words):** the watch order, the count, the handover, the report to the Court and to the Marshal, the road, and the mess table. **Courtship, philosophy and speech about his own grief are unregistered.** *(The count of the dead, said aloud, is a report and is inside the scope; his own grief spoken about is not.)* **Outside the scope nothing is registered and nothing may be invented.** A drafting agent who needs him in such a room stops and says so (Check #21, detection class D-2 route).
 - **His thought is under the same register.** He is a viewpoint holder (Area blocks 02, 07 and 08 of the plan). What his mind is like is set at Layer L07 (Section 11.1: `B39-L07-MODE-01`, verbal, in sentences close to what he would say aloud) and is not restated here. The thought is not a second voice.
-- **Contractions and the em dash are barred in every line of his, speech and thought alike** (Rules 29.2.1.1b and 29.2.1.1c, as amended by the Canon Amendment of 2026-10-16); dialogue is natural and flowing in full connected sentences (Rules 29.2.1.7 and 29.2.1.7a). The author's answer says the same: no contractions, no em dash.
-- **Epigram budget: none** `[ASKED]` *(the author's answer: "no epigram"; it is also the Rule 29.4.4.3 default for a soldier)*.
-**Prosodic Signatures (Rule 29.4.4.1):** three determinants of the Prosodic Signature Menu, all `[ASKED]` *(the author's answers at question 13, 2026-10-22)*:
-1. **PSM-1 — sentence-length distribution: a stated mix with a stated trigger.** Plain sentences of middle length in company; long formal clauses that end in the witness list when he is constituting an act. *(A long clause runs on in connected clauses and is never a chain of clipped fragments, Rules 29.2.1.7 and 29.2.1.7a.)*
-2. **PSM-5 — hedging versus bluntness: blunt on what he saw, bounded on causes.** He states what he saw without qualification; on why it happened he marks the limit of what he knows and sends the matter to the person it belongs to. *(The packet's illustration of the bounded form, not a registered line: "this is for the Marshal".)*
-3. **PSM-6 — epigram appetite: none.**
+- **No em dash** in his speech or thought (Rule 29.2.1.1b; the author's answer).
+Contraction habit: easy at the mess table and on the road with his own half; fuller words before the Court or the Marshal, when he binds something before witnesses, and under loss. *(Canon Amendment 2026-12-15)*
+**What he does to a conversation (Canon Amendment 2026-12-15; see Evolution Entry 1):** he reads the air and the voice before the matter. He asks for the place, the task and who is there to hear. He resists telling a thing before its hearers are gathered (an urgent warning goes to whoever is nearest), and he will not lie: he goes quiet, leaves, or answers a different question. He warms to an outsider faster than the code likes, and then he talks more than usual.
+**Pressed (Canon Amendment 2026-12-15):** he may narrow the talk to what has to be done, stand on form, or say what he saw and send the question of why to the person it belongs to. Which one depends on who is pressing and what has been lost.
+**Prosodic Signatures (Rule 29.4.4.1) (Canon Amendment 2026-12-15; see Evolution Entry 1):** from the author's answers at question 13, `[ASKED]`. These are leanings with range:
+1. **PSM-1:** middling, plain talk in company, running longer and more formal when he is making an act binding, often with the witnesses named. Breath, a wound or a fight can cut it to a few words.
+2. **PSM-5:** blunt about what he saw, careful about causes. With his own people he may guess, and will call it a guess.
+3. **PSM-6:** little taste for maxims; a remembered old saying can still come out when he checks himself by it.
 - **Not registered, by choice:** items 2, 3, 4, 7, 8 and 9.
-- **Traits, not formulas (Canon Amendment 2026-10-08):** each determinant colours his talk across the Area and is read in the tendency of the lines, never applied as a formula to every line (Rule 29.4.4.1).
 - **Part 39 boundary (Rule 39.2.3.1):** no prosodic determinant is restated at Section 11, and no Section 11 conduct is restated here.
 
 *[B — except the Voice Register and its Prosodic Signatures, which are B/L: they are edited only from a logged Section 12 entry (Part 29 Rule 29.4.1.2)]*
@@ -155,7 +156,7 @@
 
 He calls a soldier of his own by first name, downward. The old sergeant who taught him is not named.
 
-**The errors most likely when drafting him.** (1) Giving him a wind-name. (2) Using "Captain" where the author's forms say "Commander" (the post noun serves in Gale mouths, between the two posts, and in Corin's mouth). (3) Treating "Commander" as a rung of the Gale ladder. (4) Giving a binding word, a commission or a handover with no hearers named. (5) Any contraction or em dash, in speech or thought. (6) Any epigram. (7) Any interior thought, doubt or memory of his about the sovereigns. (8) Seating him: he stands. (9) Naming the old sergeant who taught him, or inventing the first death in his charge.
+**The errors most likely when drafting him.** (1) Giving him a wind-name. (2) Using "Captain" where the author's forms say "Commander" (the post noun serves in Gale mouths, between the two posts, and in Corin's mouth). (3) Treating "Commander" as a rung of the Gale ladder. (4) Giving a binding word, a commission or a handover with no hearers named. (5) Any em dash in speech or thought (Canon Amendment 2026-12-15; contractions follow the habit line above). (6) Giving him a taste for polished maxims. (7) Any interior thought, doubt or memory of his about the sovereigns. (8) Seating him: he stands. (9) Naming the old sergeant who taught him, or inventing the first death in his charge.
 
 **Family:** not set (`OPEN-AREA`); no person is named and none is invented.
 
@@ -205,7 +206,7 @@ He calls a soldier of his own by first name, downward. The old sergeant who taug
 **Immutable core (Rule 39.35.1.1):** **exactly 2** of the 12, `[ASKED]` — `B39-L20-SEAL-08` (names witnesses where none is required) and `B39-L07-FORM-02` ("a thing told before its hearers are gathered is gossip"), registered through `B39-L31-IMMUTABLE-99` (11.1). Both take `L34-END-01` at 11.2. Everything else is free to move.
 **Cross-character comparison (author ruling):** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
 **Provenance and evidence regime:** the evidence cited below is the author's interview answers of 2026-10-22 (the source of every `[ASKED]` line), the packet's proposals (the source of every `[DERIVED]` line), the confirmed Chapter Spec 1.1.1.009 (a planning input that records no event), the Gale ledgers (`gale-kingdom-state.md`, `gale-kingdom-military.md`), the Wing's ledger, the Manual Ledger, the Part 4 and Part 20 catalogs, and the Part rules named at each line. Scene chronicles in world files are not cited for behavior.
-**Speech discipline (Rule 39.2.3.1):** no Part 29 prosodic determinant is registered here; L10 carries conduct only. His Voice Register and Prosodic Signatures are at Section 1.
+**Speech discipline (Rule 39.2.3.1):** no Part 29 prosodic determinant is registered here; L10 carries conduct only. His Voice Register and Prosodic Signatures are at Section 1. Any "whole sentences" or witness-list wording in 11.1 to 11.4 is a tendency, read through Evolution Entry 1 (Canon Amendment 2026-12-15).
 
 ---
 
@@ -322,7 +323,7 @@ He calls a soldier of his own by first name, downward. The old sergeant who taug
 - `B39-L29-WATCH-01` — Watches closely and says nothing `[DERIVED]` *(the packet)*
 - *(The wait set is whole for Check #20 element 20-6: `WAIT`, `HANDS`, `SILENCE`, `QUEUE`, `BEFORE`, `TOLER` and `WATCH` are all set.)*
 - `B39-L30-BAND-05` — Established adult (ages 26 to 50 by the world calendar) `[ASKED]` *(age forty-four, the author's answer of 2026-10-22)*
-- `B39-L30-ANCHOR-01`, `B39-L30-PRECOC-01`, `B39-L30-BEHIND-01`, `B39-L30-CROSS-01`, `B39-L30-RETAIN-01` — not applicable (placeholder codes, as the other `[N-A]` lines of this file): an established adult; the child-anchor and band-transition dimensions bind YC-1 and YC-2 (Rule 39.34.1.1) `[N-A]`
+- `B39-L30-ANCHOR-99`, `B39-L30-PRECOC-01`, `B39-L30-BEHIND-01`, `B39-L30-CROSS-99`, `B39-L30-RETAIN-99` — not applicable: an established adult; the child-anchor and band-transition dimensions bind YC-1 and YC-2 (Rule 39.34.1.1) `[N-A]`
 - `B39-L31-IMMUTABLE-99` — AUTHOR-SPECIFIED: exactly two Signatures immutable, author-locked: `B39-L20-SEAL-08` and `B39-L07-FORM-02` `[ASKED]` *(Rule 39.35.1.1; the author's answer at question 9. The ten catalog options of `L31-IMMUTABLE` name other dimensions (a physical signature, the moral line, the craft, the powerless, one relational delta, dependents, the idle behavior, the emotional channel, a private ritual of `L20-PRIVATE`, oath-weight); none names `L20-SEAL` or `L07-FORM`, so the AUTHOR-SPECIFIED slot carries the two codes)*
 - **L31 open (6), `OPEN-AREA`:** `PLASTIC`, `RATE`, `PERM`, `REVERT`, `AWARE`, `SEEN`.
 
@@ -520,8 +521,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 
 | # | Date (story date / ruled on) | Layer, dimension or code | Was | Becomes | Kind (ADD / CHANGE / RETIRE) | Area Ref | Ruled by (author / agent) | Reason |
 |---|---|---|---|---|---|---|---|---|
-
-none recorded
+| 1 | Story date: not yet on the page; ruled on 2026-12-15 | Section 1, Voice Register and Prosodic Signatures PSM-1, PSM-5 and PSM-6, read with the speech wording of 11.1 to 11.4 | No contractions in speech or thought; full connected sentences; no epigram; long formal clauses ending in the witness list when constituting an act; place and task in whole sentences. | Tendencies with range. He contracts easily among his own half and less before rank, witnesses or loss. He leans to the long formal clause and the named witnesses when binding something, and can be cut to a few words by breath, a wound or a fight. He leans blunt on what he saw and careful on causes, and may guess among his own people. He has little taste for maxims. He still holds hard to telling a thing only once its hearers are gathered (`B39-L07-FORM-02`), though an urgent warning goes to whoever is nearest. | CHANGE | none (ruled before drafting) | author (2026-12-15) | Speech is to sound like real people; registered voices are traits with range and not formulas. |
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 

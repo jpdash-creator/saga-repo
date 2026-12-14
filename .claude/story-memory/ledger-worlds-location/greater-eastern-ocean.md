@@ -22,14 +22,13 @@
 **Immediate Parent (file name):** saha.md (the ocean is contained within Saha and bounds the Nine Suns Continent's eastern face, Location Tier line above)
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** The ocean that fronts the long eastern coast of the Nine Suns Continent. Wind-affinity cultivation kingdoms keep their maritime approaches clear for training and trade. Gale Kingdom's Long Coast faces this ocean. Extent and depth not yet established in prose beyond named existence and eastern boundary role.
-**Cultural Association (Part 25):** Maritime; wind-affinity cultivation kingdoms use this ocean for training and commerce; Long Coast maritime culture faces east onto this body of water
-
+**Physical Description:** The ocean that fronts the long eastern coast of the Nine Suns Continent. Wind-affinity cultivation kingdoms keep their maritime approaches clear for training and trade. **Author ruling 2026-12-15 `[ASKED]`:** Gale's Long Coast faces the sea on the south, so it no longer fronts this ocean; whether the far eastern Ember Reach coast does is OPEN-AUTHOR. Extent and depth not yet established in prose beyond named existence and eastern boundary role.
+**Cultural Association (Part 25):** Maritime; wind-affinity cultivation kingdoms use this ocean for training and commerce
 ---
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Bounds the eastern face of the Nine Suns Continent; Long Coast (Gale Kingdom) is the primary continental interface, about 480 km east of the Azure Sky Palace platform
+**Distance from Key Reference Points (Part 14 CMS):** Bounds the eastern face of the Nine Suns Continent; its continental interface is OPEN-AUTHOR (the Long Coast is now on the south; Author ruling 2026-12-15)
 **Travel Time from Key Points (Part 15):** Not yet established — to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Not yet established — wind-affinity energy concentration near the Long Coast expected; specific class to be confirmed in prose
 **Dominant Affinity Presence (Part 4):** Wind (dominant near the Long Coast and Eastern Windward approaches)
@@ -45,7 +44,7 @@
 ## Section 3 — Faction/Civilization Control (B/L)
 
 **Controlling Faction(s):** No single controlling faction — open ocean; multiple kingdoms have maritime presence:
-- Gale Kingdom — Long Coast maritime frontier; Long Coast Fleet patrols this ocean face
+- Gale Kingdom — no longer a coast on this ocean (Author ruling 2026-12-15; the Long Coast is on the south)
 - Additional Eastern Windward wind-affinity kingdoms — maritime approach zones
 
 **Contested Status:** Not yet established — open ocean; contested maritime approaches may exist

@@ -47,8 +47,9 @@ The file pair is written **only** by `.claude/tools/chapter_builder.py` (authori
 - **Dates.** The Chapter opens with its date line (`*Year 1247, Ilovany, Orvil, Day 1*`), once. While the Areas stay on the same
   date the line is not repeated. When a scene's date differs from the scene before it, that scene opens, directly after its
   `---`, with its own date line, and the `.docx` gives that scene the drop cap an Area opening has.
-- **Plain English** and the form of the Area text: `*"..."*` dialogue, `***Named Move***`, the Part 29 and Part 36 standards
-  the Areas were written to.
+- **Plain English** and the form of the Area text: `*"..."*` dialogue, Named Moves by grade (Basic and Intermediate
+  `*Move*`, Advanced and higher `***Move***`), the Part 29 and Part 36 standards the Areas were written to. Speech keeps its
+  contractions, fragments and broken lines as the Areas have them (Canon Amendment 2026-12-15).
 
 ## Sequence
 
@@ -58,21 +59,21 @@ The file pair is written **only** by `.claude/tools/chapter_builder.py` (authori
    P.S.N.CCC was built whole by /create-chapter; there are no Areas to condense. Use /revise-chapter to
    change it or /redraft-chapter to write it afresh." This command condenses written Areas only
    (the condensed mode of the script, not `--mode whole`).
-   Every Area row must be terminal (`WRITTEN`, or `DROPPED` with a variance note) and its `area-NN.md` present in `chapter-NNN/`
-   (never the `_archive` folder). If any is not, stop and list them (see Failure/abort). Read the Chapter name, the Novel-Part
+   Every Area row must be terminal (`WRITTEN`, or `DROPPED` with a variance note), and `area-NN.md` must be present in
+   `chapter-NNN/` for every `WRITTEN` row (never the `_archive` folder). If any is not, stop and list them (see Failure/abort). Read the Chapter name, the Novel-Part
    name, the Phase and Section names, and, for a Chapter that opens a Phase or a Section, the Title Page epigraph lines
    exactly as `/next-area` Step 5 sources them (the Part 30 Phase line, the Section Spec's Epigraph line; never written
    by an agent).
 2. **Existing file test.** If `Chapter NNN - <Name>.md` or `.docx` already exists in the Novel-Part folder, say whether it is
-   stale (a per-Area file of the Chapter is newer than it, or files of the Chapter were moved to the archive since, Part 2
-   Rule 5.3.5) or current, and ask before replacing it; nothing is written before the answer. Staging in step 3 and 4 is
+   stale (a per-Area file of the Chapter is newer than it, by file modification time only, Part 2
+   Rule 5.3.5 (Canon Amendment 2026-12-15)) or current, and ask before replacing it; nothing is written before the answer. Staging in step 3 and 4 is
    free; only step 6 replaces a file.
 3. **Condense (Area Maker).** Start the `area-maker` agent with: the Chapter Spec (whole), every written `area-NN.md`, the length
    band, the Dates rule and the Essence rule above, and the staging path
    `.claude/temp/Chapter NNN - <Chapter Name>.md`. It writes the Chapter text there (date line first, `---` between scenes, no
    headers) and nothing in `projects/`. It has no Bash access, so it does not run the script.
 4. **Measure.** Run
-   `python .claude/tools/chapter_builder.py measure --text-file ".claude/temp/Chapter NNN - <Name>.md" --phase P --section S --part N --chapter C`.
+   `python .claude/tools/chapter_builder.py measure --text-file ".claude/temp/Chapter NNN - <Name>.md" --spec-file "<Chapter Spec>" --phase P --section S --part N --chapter C`.
    Outside the band: send the figures back to the Area Maker to extend or trim, and measure again.
 5. **Audit and author review.** The `continuity-checker` reads the staged text against the Chapter Spec and the Areas and
    reports lost or changed canon: a missing beat, name, planted setup or closing beat, a changed fact, an added fact, a date
@@ -80,7 +81,7 @@ The file pair is written **only** by `.claude/tools/chapter_builder.py` (authori
    The author may correct the text, ask for another pass, or confirm. Nothing is written to the Novel-Part folder until the
    author confirms in words (never by silence).
 6. **Write.** On confirmation run
-   `python .claude/tools/chapter_builder.py write --text-file ".claude/temp/Chapter NNN - <Name>.md" --phase P --section S --part N --chapter C --chapter-name "<name>" --phase-name "<name>" --section-name "<name>" --novel-part-name "<name>" [--first-of-phase] [--first-of-section] [--phase-epigraph-file "<file>"] [--section-epigraph-file "<file>"] [--overwrite]`
+   `python .claude/tools/chapter_builder.py write --text-file ".claude/temp/Chapter NNN - <Name>.md" --spec-file "<Chapter Spec>" --phase P --section S --part N --chapter C --chapter-name "<name>" --phase-name "<name>" --section-name "<name>" --novel-part-name "<name>" [--first-of-phase] [--first-of-section] [--phase-epigraph-file "<file>"] [--section-epigraph-file "<file>"] [--overwrite]`
    Give `--first-of-phase` or `--first-of-section` only when the Chapter opens the Phase or Section (the script then prints
    the Title Page), `--phase-epigraph-file` only with `--first-of-phase`, and `--overwrite` only after the author said yes at step 2.
    The script measures again, then writes the `.docx` and the `.md` together; it writes nothing if the text is out of band,

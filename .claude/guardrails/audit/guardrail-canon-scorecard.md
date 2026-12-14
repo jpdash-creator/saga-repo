@@ -21,7 +21,7 @@ exactly one row below. A file that fits no row is a **Major** finding in the cat
 | 4 | Commands | `commands/` | Harness: commands | 10 |
 | 5 | Agents and agent memory | `agents/`, `agent-memory/`, the calibration result | Harness: agents and tooling | 10 |
 | 6 | Tools and settings | `tools/`, `settings*.json`, `temp/`, loose files | Harness: agents and tooling | 5 |
-| 7 | Ledgers and specs | `story-memory/` except `calibration/` and `session-log/` | ALCA | 15 |
+| 7 | Ledgers and specs | `story-memory/` except `calibration/` and `session-log/` (specs are audited, not scored) | ALCA | 15 |
 | 8 | Written story | the FCIA scope under `projects/novel-starward-saga/` (outside `.claude/`) | FCIA | 15 |
 
 **Not audited**, and named as such in the report: `tools/__pycache__/`, `*.lock` files,
@@ -59,7 +59,7 @@ does not exist; a step that contradicts a guardrail or a skill; a missing confir
 |---|---|---|
 | Critical | 25 | Canon or a safeguard is broken: two authorities that cannot both be followed, a Tier 0 breach, an unauthorized script, forbidden realm vocabulary, a route to losing story or ledger data |
 | Major | 10 | Work will likely go wrong: a broken reference, a command or agent that disagrees with its guardrail, ledger schema drift, a stale count or status that steers behaviour, a MISSED calibration passage |
-| Minor | 3 (at most 30 in one category) | Untidy but harmless to output: stale wording, a docs mismatch that steers nothing, a stray file |
+| Minor | 3 (at most 30 in one file) | Untidy but harmless to output: stale wording, a docs mismatch that steers nothing, a stray file |
 | Info | 0 | An observation |
 
 One root cause is one finding, however many files show it, and it is charged to one category, the one that
@@ -68,7 +68,15 @@ scored.
 
 ## Scoring
 
-- **Category score** = 100 minus its deductions, never below 0. The Minor deductions of one category total at most 30 points, however many Minor findings it holds; Critical and Major deductions are not capped (Canon Amendment 2026-12-12).
+- **Every category is scored per file** (Author ruling, 2026-12-14). Each audited file of the category starts at 100,
+  loses the deductions of its own findings, and never goes below 0. The Minor deductions of one file total at most
+  30 points; Critical and Major deductions are not capped.
+- **Category score** = the average of its files' scores, rounded to a whole number. A finding counts against the file
+  its line is in. The report also gives each category's Critical, Major and Minor totals and how many files have no
+  Major finding, so the average hides nothing.
+- **Specs are left out of the score** (Author ruling, 2026-12-14): nothing under
+  `story-memory/phase-section-part-chapter-area-specs/` is counted, as a file or as a finding. They are reviewed
+  when the story is written. An audit still lists their findings, under their own heading.
 - **N/A**: a category with nothing to check (no written Areas, for one) is marked N/A and left out.
 - **PARTIAL**: a lane that could not read all of its files says which. Its categories carry the word PARTIAL,
   and so does the overall score. An unread file is never counted as clean.
@@ -78,6 +86,12 @@ scored.
 - **Bands**: 90 to 100 Healthy · 75 to 89 Sound · 60 to 74 Needs work · below 60 At risk.
 
 The score informs and never governs: it fails no Area, blocks no command and authorizes no fix.
+
+## Accepted findings
+
+`guardrails/audit/accepted-findings-register.md` lists the findings the author has accepted as they
+stand. Every lane instance is handed it, and a finding that matches an entry is not raised or scored.
+The Summary says how many entries applied (Author ruling, 2026-12-14).
 
 ## The report
 

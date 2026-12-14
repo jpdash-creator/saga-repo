@@ -231,8 +231,8 @@ Per `guardrails/commands/guardrail-plan-then-auto-execution.md` (absolute bindin
    ledger), and `/section-spec` **complete** never sets it. The variance notes the builds append to a higher
    spec (Rule 9.4.5) are written in their own build's write step, top-down: the Section Spec
    first, then the Novel-Part Spec, then the lower spec itself. **On `[SKIP SPEC]` at any of
-   steps 3 to 5** the spec of that level is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` where the
-   skipped spec is a `revise` of an existing one, as its own command saves it, Part 38 Rule 3.5.2), the
+   steps 3 to 5** the draft of that level stays only in `.claude/temp/spec-review/` for pre-read,
+   with no spec file or registry row written or changed (Author ruling 2026-12-15), the
    chain stops there, and none of
    the outgoing specs is completed; `/next-section` is run again (Rule 9.1.1).
 6. **Proceed to the writer the Chapter Spec's Build mode names**, as `/next-chapter` step 4 does. By
@@ -264,10 +264,9 @@ missing its variance annotations; the author answers "Not yet" to "Has this Sect
 finished?" (nothing written; run again later, and the question is asked again); a Check #21
 question from the Section-close review is still open; or the audit chain of step 2b reports a
 FAIL the author has not ruled on. Under `[SKIP SPEC]` at any of the three confirm gates the
-drafted spec is saved as `DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped `revise`, Part 38 Rule
-3.5.2), the chain stops there, the new Section stays blocked for
+draft stays only in `.claude/temp/spec-review/` (Author ruling 2026-12-15), the chain stops there, the new Section stays blocked for
 `/create-chapter` and `/next-area` (Part 38 Rule 9.1.1), and the outgoing specs are left as they were; run `/next-section`
-again and it revises what was confirmed or saved rather than building it blind. If a lower
+again and it revises what was confirmed, or takes up the draft, rather than building it blind. If a lower
 build shows that a spec confirmed earlier in this run needs a substantial change (a conflict
 with the Section Spec found while building a Novel-Part Spec, for example), ask it as a
 question, never settle it silently; a departure is noted as variance on every spec above it,

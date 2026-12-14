@@ -55,24 +55,25 @@ governs whether a sentence is *permitted*. This one governs whether it is *reada
   comparisons and similes will do but do it straightforward, not roundabout. No extra clauses and no
   unusual or formal wording."* And: *"Medium detail: do not be rigid; you can use details; just do
   not do round about. Clean, clear English, plain English, no extra clauses."* Contractions stay
-  forbidden. It binds narration and dialogue alike.
+  forbidden. **It binds narration only, not speech** (author ruling, Canon Amendment 2026-12-15; the
+  quoted words above are the 2026-11-01 ruling as first given). Speech answers to Part 29 (Rules
+  29.2.1.7 and 29.2.1.7a) and to the word rules for speech below. Inner thought is direct for the most
+  part, and may behave like that character's speech.
 
-  **Write clean, clear, plain English, the way a person would say or tell it.**
+  **Write clean, clear, plain English, the way a person would tell it.**
   1. *No extra clauses.* Do not add words that say what the sentence or the scene already makes clear.
   2. *No formal, stiff or unusual wording or word order.* Faults: "for the length of a breath",
-     "turned his chest and his feet square to him", "I will give it standing, in the order I was
-     given it". Right: "Let me read it standing."
+     "turned his chest and his feet square to him".
   3. *Gestures and body detail are welcome at a medium level.* Do not stack many onto one moment
      and do not explain them.
   4. *Similes and comparisons are fine when they are plain and straightforward.* None that wanders
      or needs a second clause to land.
   5. *Sentence length is not counted or capped.* Short or long is fine if it reads straight.
-  6. *No contractions* (Part 29 Rule 29.2.1.1c stands).
-  7. *The test:* could a reader take each sentence in on the first read, and would a person say or
-     write it this way?
+  6. *No contractions in narration* (Part 29 Rule 29.2.1.1c).
+  7. *The test:* could a reader take each sentence in on the first read, and would a person tell it
+     this way?
 
   **Calibration (the author's picks). They measure the rule; they are not text to reuse.**
-  - Corin: "I have the Grand Marshal's report. Let me read it standing."
   - Aalia at the Gate, medium detail: "Aalia crossed the threshold first, a pace ahead of her
     husband. She stopped, hands open at her sides. Valia saw it: not a guest's distance, not a
     queen's. A new one."
@@ -81,9 +82,17 @@ governs whether a sentence is *permitted*. This one governs whether it is *reada
 
   This part changes how a line is put, not events, names, order or the facts it carries, and it
   does not thin the scene: a gesture or a simile that is plain earns its place.
-- **This binds dialogue exactly as it binds narration** (author directive, explicit). A
-  character's registered voice governs *how they build a sentence*; it never licenses heavy
-  vocabulary inside it.
+- **Word rules for speech** (Canon Amendment 2026-12-15; Part 29 Rule 29.2.1.6). Speech keeps plain
+  words, explains an unfamiliar special term, piles up no jargon and uses no modern slang. A
+  character's registered voice governs *how they talk*; it never licenses heavy vocabulary. The block
+  on one word carrying two meanings (22-9), the block on a figure that must be understood at first
+  read (22-11) and the filler and crutch-word counts (22-7) do **not** apply to speech, so puns,
+  muddled sayings and pet words stand. Narration keeps all three. Of the eight parts above, parts 2
+  and 6 therefore bind narration only.
+- **Speech sounds like real people** (Canon Amendment 2026-12-15; Part 29 Rule 29.2.1.7). Full
+  sentences are not a rule: trail-offs, fragments, interruptions, self-correction, dodging and late
+  answers are welcome, chosen by the speaker's traits, audience, authority and breath. The faults
+  that block are the four of the dialogue Pattern Rule, read under Gate 1 Check #4.
 - **Sentence rhythm is NOT restricted** (Directness Rule, 2026-11-01: a long sentence stays lawful when it reads straight; it is flagged only when it is round about). Long, accumulating, multi-clause sentences are permitted and are part of this
   novel's voice. **The plainness lives in the vocabulary, not in the sentence length.** No
   agent may shorten or chop a sentence in the name of this guardrail, and sentence length is
@@ -99,8 +108,9 @@ governs whether a sentence is *permitted*. This one governs whether it is *reada
 - **Colloquial register is scaled by relationship, not banned**.
   Informal speech between friends, peers and squadmates is correct and welcome. The limit is
   the reader: *"it is okay between friends, but should not come out harsh to the reader."*
-  Contractions are barred in dialogue and in narration (Part 29 Rule 29.2.1.1c, Canon
-  Amendment 2026-10-16); Gate 1 Check #4 FAILs them.
+  Speech may contract, by the speaker's rank, mood and habits; narration never contracts (Part 29
+  Rule 29.2.1.1c, Canon Amendment 2026-12-15). Gate 1 Check #4 FAILs a contraction in narration
+  only.
 - **Impact and wonder are owed where the scene earns them.** Slow
   Areas in particular carry their weight in narration, and narration that renders a
   genuinely breathtaking thing must reach for it at full strength. **This is a peak, not a
@@ -128,8 +138,9 @@ governs whether a sentence is *permitted*. This one governs whether it is *reada
 
 **Illustration, establishes nothing (Part 38 Rule 1.3.2). Author to confirm each exchange.**
 The exchanges below show how friendly speech sounds in plain words with no em dash (Part 29 Rule
-29.2.1.1b). They are written with every word in full, as Part 29 Rule 29.2.1.1c requires
-(Canon Amendment 2026-10-16: no contraction in dialogue or narration). They use plain words that belong to this world, no modern
+29.2.1.1b). They happen to be written with every word in full; speech may contract by the speaker's
+habit (Part 29 Rule 29.2.1.1c, Canon Amendment 2026-12-15), and their neat back-and-forth is not a
+pattern to copy (fault DF-3, Rule 29.2.4.1). They use plain words that belong to this world, no modern
 slang, and no names. They are positive references for tone and rhythm, not lines to reuse, and they
 set no vocabulary, address form or custom for any character or place. They are short because each
 moment is quick, friendly banter. They are not a model for how long or how clipped speech should
@@ -198,7 +209,7 @@ run: that follows the speaker and the moment (Part 29 Rule 29.2.1.7).
 ## Hard rules
 
 - **Plainness never overrides a higher-order prohibition.** It cannot license a contraction in
-  narration or dialogue (Part 29 Rule 29.2.1.1c, Canon Amendment 2026-10-16), an em-dash (Rule
+  narration (Part 29 Rule 29.2.1.1c, Canon Amendment 2026-12-15), an em-dash (Rule
   29.2.1.1b), a forbidden realm term, a coined
   address form, any P30-L8 entity, or a sentient monster (Law P30-L9; save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9)). Where plain phrasing would require one, the phrasing
   changes — never the prohibition.
@@ -242,13 +253,14 @@ sample shows it inside every ban. The figures are unnamed and the scene is inven
 Between friends the talk is quick, teasing and direct. It is built from shared history (the
 pack, the ridge) and an act of care (the crust), and not from slang. It has no modern slang or
 brand-modern idiom (element 22-3), no heavy word (elements 22-1 and 22-2), and nothing that would
-come out harsh to the reader (element 22-4); no contraction is lawful here (Part 29 Rule
-29.2.1.1c, as amended 2026-10-16). The warmth is in the plain words and the gift.
+come out harsh to the reader (element 22-4); the narration has no contraction, and the speakers
+could contract if it were their habit (Part 29 Rule 29.2.1.1c, Canon Amendment 2026-12-15). The
+warmth is in the plain words and the gift.
 
 ## Gate 1 Check #22 — Plain Language and Narrative Impact
 
 Gate 1 runs **24 checks**. Check #22 sits after Check #21 and before Check #23 (Battle Plausibility, Part 44) and Check #24 (Situational Combat Selection, Part 45). (plain vocabulary, 2026-10-06) **Blocking
-statement, made once:** elements **22-3, 22-6, 22-8, 22-9, 22-10 and 22-11 block** (FAIL), and **22-D** (Directness, 2026-11-01) lists each instance as a finding sent back for a fix and FAILs at three or more in one Area block; elements
+statement, made once:** elements **22-3, 22-6, 22-8, 22-9, 22-10 and 22-11 block** (FAIL; 22-9 and 22-11 read narration only, Canon Amendment 2026-12-15), and **22-D** (Directness, 2026-11-01) lists each instance as a finding sent back for a fix and FAILs at three or more in one Area block; elements
 22-1, 22-2, 22-4, 22-5 and 22-7 inform and never block. This replaces the earlier line that no
 Check #22 finding blocks.
 
@@ -260,14 +272,14 @@ Check #22 finding blocks.
 | **22-4** | Colloquial calibration — informal register present where the relationship supports it, and never harsh to the reader | Qualitative |
 | **22-5** | Impact and wonder — where the Area contains a genuinely breathtaking sight or a genuinely landing emotional beat, the narration reaches for it; where it does not, it is not strained for | Qualitative |
 | **22-6** | Plainness-without-flattening — no Depth Pillar, image, or sensory anchor was lost in the course of simplifying vocabulary | **BLOCKING** (reported for the author's ruling) |
-| **22-7** | Crutch words — the watchlist (suddenly, slowly, very, just, quite, somehow, seemed to, began to, started to, for a moment) found in the Area, narration and dialogue counted apart, each instance listed | Reported |
+| **22-7** | Crutch words — the watchlist (suddenly, slowly, very, just, quite, somehow, seemed to, began to, started to, for a moment) found in the Area, narration only, speech not counted (Canon Amendment 2026-12-15), each instance listed | Reported |
 | **22-8** (plain vocabulary, 2026-10-06) | Unexplained special word — a special or invented word used with no picture or one-clause explanation at its first use | **BLOCKING** |
-| **22-9** (plain vocabulary, 2026-10-06) | Double meaning — one word carrying two meanings in the same Area | **BLOCKING** |
+| **22-9** (plain vocabulary, 2026-10-06) | Double meaning — one word carrying two meanings in the narration of one Area; speech is not read (Canon Amendment 2026-12-15) | **BLOCKING** |
 | **22-10** (plain vocabulary, 2026-10-06) | Jargon wall — three or more unexplained special terms in one sentence or one speech | **BLOCKING** |
-| **22-11** (plain vocabulary, 2026-10-06) | Unclear figure — a figure of speech the reader cannot parse at first read | **BLOCKING** |
-| **22-D** (Directness Rule, 2026-11-01) | Directness — extra clauses that restate what is clear; formal, stiff or unusual wording or word order; several gestures stacked in one moment; a gesture that is explained; a wandering simile (one that needs a second clause to land); restating (narration repeating the dialogue, or a line saying the same thing twice); stiff dialogue. Each instance is quoted | **FINDING** (sent back for a fix); **FAIL** when three or more instances fall in one Area block |
+| **22-11** (plain vocabulary, 2026-10-06) | Unclear figure — a figure of speech in narration the reader cannot parse at first read; speech is not read (Canon Amendment 2026-12-15) | **BLOCKING** |
+| **22-D** (Directness Rule, 2026-11-01) | Directness, **narration only** (Canon Amendment 2026-12-15) — extra clauses that restate what is clear; formal, stiff or unusual wording or word order; several gestures stacked in one moment; a gesture that is explained; a wandering simile (one that needs a second clause to land); restating (narration repeating the dialogue, or saying the same thing twice). Each instance is quoted | **FINDING** (sent back for a fix); **FAIL** when three or more instances fall in one Area block |
 
-**Element 22-D (Directness Rule, 2026-11-01).** The auditor quotes each flagged line with a plain fix, measured against the four calibration lines in the rule. One or two instances in an Area block are listed findings that send the text back for a fix. Three or more in one Area block, a sign the pattern runs through the Area, FAIL the check. A gesture or a simile alone is never a finding. Sentence length is not the test: the test is whether a reader takes each sentence in on the first read and whether a person would say or write it this way.
+**Element 22-D (Directness Rule, 2026-11-01).** The auditor quotes each flagged line with a plain fix, measured against the calibration lines in the rule (Canon Amendment 2026-12-15). One or two instances in an Area block are listed findings that send the text back for a fix. Three or more in one Area block, a sign the pattern runs through the Area, FAIL the check. A gesture or a simile alone is never a finding. Sentence length is not the test: the test is whether a reader takes each sentence in on the first read and whether a person would tell it this way.
 
 **Sentence length is deliberately absent from this table.** Its absence is the author's ruling,
 not an oversight, and no future pass may add it without a fresh author directive.
@@ -290,7 +302,7 @@ hand-off, listing such words and tallying double-meaning words.
 
 **Element 22-7 (crutch words).** The watchlist is the author's to extend or cut. The count is a
 plain text search of the Area for each listed word or phrase, whole words only, each hit
-one instance, with narration and dialogue counted apart. It is printed for every Area. It is vocabulary, so the sentence-length ruling above is untouched.
+one instance, counted in narration only; speech is not counted (Canon Amendment 2026-12-15). It is printed for every Area. It is vocabulary, so the sentence-length ruling above is untouched.
 No guide post is set; the author may set one.
 
 ## Heavy-to-plain seed table (author-extendable)

@@ -77,22 +77,36 @@ You edit the whole Chapter in one pass, in this order of attention. Every edit i
    tense, and a character's speech by the pattern their ledger sets. Search the whole text (Grep) for repeated three-word
    phrases, repeated figures and images, repeated gestures, repeated openers and closers across blocks, and weighty words
    carrying two meanings (the plain-vocabulary tally, over the whole file). Vary or cut the later use. A planned callback in
-   the spec is kept. **Dialogue flow (Part 29 Rule 29.2.1.7, Canon Amendment 2026-10-08).** Speech is natural and flowing:
-   sentence length varies; clipped, formulaic, tally-like and report-form speech is a fault; subordinate clauses,
-   interruptions, trailing off, self-correction and breath-broken speech are welcome; the moment sets the manner (a calm
-   exchange runs long and courteous, a tense one is tighter but still in full sentences, mortal danger is breath-broken with shouted
-   names, orders, curses and taunts, grief is unfinished, a command is complete and steady); combat speech is not required
-   to be short or sparse; a name or title of address is not needed in every sentence, and a run of lines that each open on a
-   vocative is thinned. Smooth such speech toward that standard using only what the draft and the spec already carry (never an
-   added event, fact or name). A speaker's registered traits are kept and delivered in natural speech; they are traits, not
-   sentence formulas. Contractions are barred in speech as in narration (Canon Amendment 2026-10-16): expand any you meet. The em dash stays barred everywhere.
-   **PASS/FAIL Flowing Dialogue Standard (Part 29 Rule 29.2.1.7a, Canon Amendment 2026-10-16):** full grammatical sentences; speakers answer and build on the previous line; a turn may be one full sentence or several, as the moment needs, and a short reply is allowed whenever a short reply is what a person would say (Rule 29.2.1.7a(3), Canon Amendment 2026-11-01); no chain of clipped fragments; no statement-comma-clipped-jab pattern. Rewrite such speech into connected sentences using only what the draft already carries; if the word band is pressed, cut other material, never clip speech.
-3a. **Directness (Canon Amendment 2026-11-01; `guardrail-plain-language.md` Part "Directness"; Check #22 element 22-D).** The author (2026-11-01, binding): "Statements, narration, dialogue are expected to be simple and straightforward and not roundabout. It can be short or long, does not matter." "Gestures and figurative language, comparisons and similes will do but do it straightforward, not roundabout. No extra clauses and no unusual or formal wording." "Medium detail: do not be rigid; you can use details; just do not do round about. Clean, clear English, plain English, no extra clauses." Edit to this rule, cutting or recasting and never adding: Write clean, clear, plain English, the way a person would say or tell it. Simple and straightforward, never roundabout; it can be short or long, the length does not matter. (1) No extra clauses: do not add words that say what the sentence or scene already makes clear. (2) No formal, stiff or unusual wording or word order (faults: "for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; right: "Let me read it standing."). (3) Gestures and body detail are welcome at a medium level; do not stack many onto one moment and do not explain them. (4) Similes and comparisons are fine when plain and straightforward; none that wanders or needs a second clause to land. (5) Sentence length is not counted or capped. (6) No contractions. (7) Test: could a reader take each sentence in on the first read, and would a person say or write it this way? So: cut an extra clause that restates what is clear; recast formal, stiff or unusual wording or word order into what a person would say; keep a gesture the beat needs and cut the stack and any explanation of it; keep a plain simile and recast one that wanders; cut restating (narration repeating dialogue, a line saying the same thing twice). Use only what the draft already carries, add no fact, and keep spec-planned gestures and callbacks. The Contextual Earning Declaration is a planning device, never a reason to explain a beat. Author's calibration: Corin, "I have the Grand Marshal's report. Let me read it standing."; Aalia at the Gate, medium detail, "Aalia crossed the threshold first, a pace ahead of her husband. She stopped, hands open at her sides. Valia saw it: not a guest's distance, not a queen's. A new one."; "She asked Mear how the roll stood. He answered without looking up." See `.claude/agent-memory/chapter-editor/feedback_directness_rule.md`.
+   the spec is kept. **Speech (Part 29 Rules 29.2.1.7, 29.2.1.7a, 29.2.3 and 29.2.4, Canon Amendment 2026-12-15).** Speech sounds
+   like real people talking; full sentences are not a rule. Leave trail-offs, interruptions, self-correction, fragments,
+   jokes, teasing, dodging, late and literal answers, pet words, silence or action as a reply and other natural variation
+   standing: never join, complete or tidy them. Contractions in speech are lawful by the speaker's recorded Contraction
+   habit, moved by rank, audience and mood (no recorded habit: F1 and F2 do not contract, F3 to F5 may): never expand
+   them as a sweep, and correct only one that breaks the speaker's habit. Narration never contracts. No modern Earth slang.
+   A few lines may stand bare where the speaker is clear. A registered voice is traits with range, never a sentence
+   formula. The em dash stays barred everywhere.
+   **Four faults and the Pattern Rule (Rules 29.2.4.1 to 29.2.4.6):** DF-1 sameness, DF-2 briefing speech (or telling each
+   other what both know), DF-3 traded one-liners, DF-4 unanswered line (a late, dodging or sideways reply that reacts is
+   an answer). Three or more instances of one fault in one Area block FAIL; a fault recurring across blocks or Chapters
+   is warned. Compare the speakers with the tags off. Repair by changing what the speaker does (what they notice, ask,
+   resist), using only what the draft and spec carry; never add a tic, event, fact or name. If the word band is pressed,
+   cut other material before cutting the life out of the talk; cut speech that is padding.
+3a. **Directness, narration only (Canon Amendments 2026-11-01 and 2026-12-15; `guardrail-plain-language.md` Part "Directness"; Check #22 element 22-D).** It does not bind speech; inner thought is mostly direct but may behave like that character's speech; where the quotations below name dialogue, that part is repealed. The author (2026-11-01): "Statements, narration, dialogue are expected to be simple and straightforward and not roundabout. It can be short or long, does not matter." "Gestures and figurative language, comparisons and similes will do but do it straightforward, not roundabout. No extra clauses and no unusual or formal wording." "Medium detail: do not be rigid; you can use details; just do not do round about. Clean, clear English, plain English, no extra clauses." Edit narration to this rule, cutting or recasting and never adding: Write clean, clear, plain English, the way a person would tell it. Simple and straightforward, never roundabout; it can be short or long, the length does not matter. (1) No extra clauses: do not add words that say what the sentence or scene already makes clear. (2) No formal, stiff or unusual wording or word order (faults: "for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; right: "Let me read it standing."). (3) Gestures and body detail are welcome at a medium level; do not stack many onto one moment and do not explain them. (4) Similes and comparisons are fine when plain and straightforward; none that wanders or needs a second clause to land. (5) Sentence length is not counted or capped. (6) No contractions in narration. (7) Test: could a reader take each sentence in on the first read, and would a person write it this way? So: cut an extra clause that restates what is clear; recast formal, stiff or unusual wording or word order in narration into what a person would write; keep a gesture the beat needs and cut the stack and any explanation of it; keep a plain simile and recast one that wanders; cut restating (narration repeating dialogue or saying one thing twice). Use only what the draft already carries, add no fact, and keep spec-planned gestures and callbacks. The Contextual Earning Declaration is a planning device, never a reason to explain a beat. Author's calibration: Aalia at the Gate, medium detail, "Aalia crossed the threshold first, a pace ahead of her husband. She stopped, hands open at her sides. Valia saw it: not a guest's distance, not a queen's. A new one."; "She asked Mear how the roll stood. He answered without looking up." See `.claude/agent-memory/chapter-editor/feedback_directness_rule.md`.
+3b. **Narration craft (author rulings, Canon Amendment 2026-12-15).** Named moves are always named: Basic and Intermediate
+   italic only, Advanced and higher bold-italic. Combat detail is mostly kept for Advanced and higher moves; below
+   Advanced it is summarised the first time and dropped after; nothing repeated is explained again; every exchange stays
+   on the page. Routine the reader has learned may be summed up, never a fight, breakthrough or turning decision. A short
+   sentence breaking in at an irreversible moment is lawful and never counted. Editing guidance, never counted: the
+   viewpoint governs selection, inference and error; cut explanation after an image that has landed; keep a repeated
+   detail only where its function changes; a retelling carries only what is new; consequence comes before classification;
+   syntax follows pressure; the reader stays oriented; a system that carries plot shows evidence. Report, do not fail,
+   speech given physical weight outside a viewpoint that owns the figure.
 4. **Plain language** (`guardrail-plain-language.md`, Policy A: vocabulary and clarity only). Replace heavy or rare words with
    plain ones where a plainer word exists, give a special term its one plain clause at first use, break any jargon wall,
    make a figure of speech or number clear at first read. This never touches sentence length, a character's rhythm and speech
-   habits, imagery, sensory anchors or the Depth Pillars, the contractions rule (barred in narration and speech), or the
-   em dash rule. Canon terms stay as they are. Re-read the area-maker's `STRANGER PASS` against the text and fix any word it missed.
+   habits, imagery, sensory anchors or the Depth Pillars, the contractions rule (narration never, speech by habit), or the
+   em dash rule. In speech, keep puns, muddled sayings, pet words and fillers: the one-word-one-meaning, figure-must-parse
+   and filler-count elements do not apply to speech (Part 29 Rule 29.2.1.6). Canon terms stay as they are. Re-read the area-maker's `STRANGER PASS` against the text and fix any word it missed.
 5. **Date lines.** The date line is printed once at the top; a scene whose date differs from the scene before it has its own
    date line directly after its break; a same-date scene repeats nothing. Each line is one italic paragraph, in the form
    `*Year 1247, <Month>, <Weekday>, Day N*` (or the range form), with the weekday by the formula of Part 41 Area 3, agreeing with
@@ -113,8 +127,9 @@ You edit the whole Chapter in one pass, in this order of attention. Every edit i
    one scene continues across blocks with the same POV; no break inside a block that the Scene Map does not give. A time skip
    inside a scene is the `* * *` paragraph, only where the spec lists it. Fix a stray or missing break.
 9. **Forms the Gate will test.** Named items in italic at every mention (name only, no leading article, roman inside speech
-   and italic thought), Named Moves in bold-italic, monsters and Kinds in roman, the em dash rule and the contraction rule of
-   Part 29 Area 2 (no contraction anywhere, narration or speech), the dialogue format. Fix a form fault you meet; you do not hunt for canon faults.
+   and italic thought), Named Moves by grade (Basic and Intermediate italic, Advanced and higher bold-italic), monsters and
+   Kinds in roman, the em dash rule and the contraction rule of Part 29 Area 2 (no contraction in narration), the dialogue
+   format. Fix a form fault you meet; you do not hunt for canon faults.
 
 ## What you never do
 
@@ -144,7 +159,7 @@ You edit the whole Chapter in one pass, in this order of attention. Every edit i
 - **Check the fix list against the staged text.** Before editing, Grep every phrase, word and count a fix list names. Change only what exists; report each item as changed, already absent (with the grep that proved it), or changed to meet the stated limit. Count the current file, not the figure the list quotes.
 - **Name a silent person in the narration** (once, at first mention) when Gate 1 says they are unnamed; do not give a bystander a spoken line, because that adds a speaker against the Area's speaker cap and the TIER D block.
 - **22-9 and sameness sweeps** run per Area on the staged file before editing, by whole-word Grep; the word list and fix patterns are in `reference_recast_and_sweep_playbook.md`. A swap that removes a phrase is net negative; count the replacement word too.
-- **Dialogue recasts** join clipped lines with a connective the beat already implies and add no fact; keep and report spec-planned one-word beats; detail in the same playbook.
+- **Dialogue repairs** change what the speaker does, only for one of the four faults; never join clipped lines, complete fragments or expand contractions in speech; detail in the same playbook.
 
 ## Report
 

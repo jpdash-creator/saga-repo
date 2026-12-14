@@ -29,10 +29,10 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Southern extent of Nine Suns Continent; bounded by Central Highlands (north), Southern Sea (south), Ember Reach (west), Eastern Windward coast (east)
+**Distance from Key Reference Points (Part 14 CMS):** Southern extent of Nine Suns Continent; bounded by Central Highlands (north), Southern Sea (south); the Ember Reach now lies far east (Author ruling 2026-12-15), so the western and eastern bounds are OPEN-AUTHOR
 **Travel Time from Key Points (Part 15):** Not yet established — to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Class 2–3 (lower than Central Highlands; industrial technology zones may suppress ambient energy further)
-**Dominant Affinity Presence (Part 4):** Water (Lyraen basin and Southern Sea proximity); mixed with fire-affinity influence from the Ember Reach western boundary
+**Dominant Affinity Presence (Part 4):** Water (Lyraen basin and Southern Sea proximity); mixed with fire-affinity influence from the Ember Reach boundary (now to the east; Author ruling 2026-12-15)
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 45% — below continental average; technology-dominant character predominates
 **Technology Synergy % (TS%) (Part 31 Area 21):** 65% — above continental average; raw material abundance and river infrastructure drive manufacturing scale
 **Flora and Fauna:** OPEN-AREA
@@ -46,7 +46,7 @@
 
 **Controlling Faction(s):** Multiple border kingdoms; no single controlling entity:
 - Saltmere — mouth of the Lyraen delta (cross-ref: ledger-worlds-kingdom-state/saltmere.md)
-- Ironshore — eastern bank of the Lyraen delta (cross-ref: ledger-worlds-kingdom-state/ironshore.md)
+- Ironshore — south-east coast beside Azure Sky (Author ruling 2026-12-15; cross-ref: ledger-worlds-kingdom-state/ironshore.md)
 - Additional Southern March kingdoms — numerous; not yet named
 - Azure Sky Kingdom's southern coast — Farrowharbor (fleet home port) and Saltmarsh (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.1). It meets the Southern March in one continuous southern shoreline from the Tide March east to Saltmere and the delta (`[ASKED]` Author ruling, 2026-10-18 (map consultation): "The Tide March coast and Saltmere share one southern shoreline on the Southern Sea."). Where that coast begins and ends is not established and is not inferred here
 

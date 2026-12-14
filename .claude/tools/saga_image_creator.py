@@ -4,7 +4,7 @@
 # Commands: /create-image-phase and /create-image-section
 #
 # Three generation modes:
-#   Mode A — OpenAI DALL-E (gpt-image-1 / dall-e-3)
+#   Mode A — OpenAI Images API (gpt-image-1)
 #   Mode B — Stability AI (Stable Diffusion via REST API)
 #   Mode C — Pure Python SVG (programmatic; the prompt and parameters come from the command line, the script asks nothing)
 #
@@ -101,7 +101,7 @@ def get_section_icon_paths(phase: int, section: int, output_root: str) -> tuple[
 
 def _generate_openai(prompt: str, png_path: str) -> None:
     """
-    Call OpenAI Images API (DALL-E 3 / gpt-image-1) and write PNG to png_path.
+    Call OpenAI Images API (gpt-image-1) and write PNG to png_path.
     API key read from OPENAI_API_KEY environment variable.
     """
     try:
@@ -119,28 +119,23 @@ def _generate_openai(prompt: str, png_path: str) -> None:
 
     client = openai.OpenAI(api_key=api_key)
 
-    # Prefer gpt-image-1 (newest); fall back to dall-e-3
-    for model in ("gpt-image-1", "dall-e-3"):
-        try:
-            response = client.images.generate(
-                model=model,
-                prompt=prompt,
-                size="1024x1024",
-                response_format="b64_json",
-                n=1,
-            )
-            image_data = base64.b64decode(response.data[0].b64_json)
-            os.makedirs(os.path.dirname(png_path), exist_ok=True)
-            with open(png_path, "wb") as f:
-                f.write(image_data)
-            print(f"  [OpenAI {model}] PNG written: {png_path}")
-            return
-        except Exception as exc:
-            # If gpt-image-1 is unavailable, try dall-e-3
-            if model == "gpt-image-1":
-                print(f"  [OpenAI] gpt-image-1 unavailable ({exc}), trying dall-e-3...")
-                continue
-            raise RuntimeError(f"OpenAI image generation failed: {exc}") from exc
+    # gpt-image-1 returns base64 by default and rejects response_format. There is no fallback model.
+    try:
+        response = client.images.generate(
+            model="gpt-image-1",
+            prompt=prompt,
+            size="1024x1024",
+            n=1,
+        )
+        image_data = base64.b64decode(response.data[0].b64_json)
+    except Exception as exc:
+        raise RuntimeError(
+            f"OpenAI image generation with gpt-image-1 failed: {exc}. No PNG was written."
+        ) from exc
+    os.makedirs(os.path.dirname(png_path), exist_ok=True)
+    with open(png_path, "wb") as f:
+        f.write(image_data)
+    print(f"  [OpenAI gpt-image-1] PNG written: {png_path}")
 
 
 # ═══════════════════════════════════════════════════════════════════════════

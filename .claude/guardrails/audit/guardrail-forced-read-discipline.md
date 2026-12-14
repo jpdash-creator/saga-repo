@@ -76,7 +76,7 @@ Never route from memory or from a guessed folder name, Part number or file name.
    of `related[]` edges and `dependency-graph.json` rows whose topic is on the page, following
    `HARD` edges first; an edge whose topic is not on the page is not read.
 3. **Read the section.** Search the skill file for the Area's `## Area N` heading and read from it
-   to the next `## ` heading, with the file's opening overview. Never cut a section by the index's
+   to the next `## ` heading that is not inside a code block, with the file's opening overview. Never cut a section by the index's
    `line_count`, which is approximate. A check with no Area of its own (a form rule, a count) is
    read from its guardrail and the Rules it cites.
 4. **Ledger records.** `ledger-architecture-map.json` names the folder, and that folder's

@@ -29,7 +29,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Distance from Key Reference Points (Part 14 CMS):** Central region of Nine Suns Continent; bounded by Southern March (south), Ember Reach (west), Eastern Windward (east), Northern Frozen Marches (north, via Windward Range)
+**Distance from Key Reference Points (Part 14 CMS):** Central region of Nine Suns Continent; bounded by Southern March (south), Ember Reach (east; Author ruling 2026-12-15), Northern Frozen Marches (north); its western bound and where the Eastern Windward and the Range now sit are OPEN-AUTHOR
 **Travel Time from Key Points (Part 15):** Not yet established — to be defined in prose
 **Ambient Energy Class (Part 13 Area 2.3):** Class 3–5 (high ambient energy density — the reason cultivation-dominant kingdoms cluster here; specific class varies by sub-zone)
 **Dominant Affinity Presence (Part 4):** Wind (prominent — Gale Kingdom's founding identity and Windward Range proximity); Mixed (Azure Sky Kingdom's dual-track zone)
@@ -46,7 +46,7 @@
 
 **Controlling Faction(s):** Multiple kingdoms control sub-territories:
 - Azure Sky Kingdom — central-western plateau (cross-ref: `ledger-people-society-faction/azure-sky-kingdom-state.md`)
-- Gale Kingdom — the Aerie Plateau, its central heartland (the Long Coast lies in Eastern Windward) (cross-ref: `ledger-people-society-faction/gale-kingdom-state.md`)
+- Gale Kingdom — the Aerie Plateau, its central heartland (the Long Coast is on the south, Author ruling 2026-12-15; its region is OPEN-AUTHOR) (cross-ref: `ledger-people-society-faction/gale-kingdom-state.md`)
 - Additional Central Highlands kingdoms — not yet named; to be established in prose
 
 **Contested Status:** Windward Range passes — patrolled together by Azure Sky and Gale under the Northern Accord; not contested between them but strategically significant

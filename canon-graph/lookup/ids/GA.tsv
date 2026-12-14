@@ -501,7 +501,7 @@ GA-ADV-STS-001	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:500
 GA-ADV-STS-002	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:501
 GA-ADV-STS-003	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:502
 GA-ADV-STS-004	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:503
-GA-ADV-STS-005	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:800
+GA-ADV-STS-005	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:808
 GA-ADV-STS-005	referenced-by	.claude/story-memory/ledger-manuals/_index.md:73
 GA-ADV-STS-005	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:504
 GA-ADV-STS-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:505
@@ -1214,7 +1214,7 @@ GA-BAS-SAB-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1210
 GA-BAS-SAB-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1211
 GA-BAS-SAB-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1212
 GA-BAS-SAB-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1213
-GA-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:68
+GA-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
 GA-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:38
 GA-BAS-SAB-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1214
 GA-BAS-SAI-001	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1215
@@ -2436,7 +2436,7 @@ GA-INT-SAB-003	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2429
 GA-INT-SAB-004	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2430
 GA-INT-SAB-005	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2431
 GA-INT-SAB-006	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2432
-GA-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:68
+GA-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
 GA-INT-SAB-007	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:38
 GA-INT-SAB-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2433
 GA-INT-SAB-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2434

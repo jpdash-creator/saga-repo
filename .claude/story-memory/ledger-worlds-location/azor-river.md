@@ -29,7 +29,7 @@
 **Immediate Parent (file name):** ledger-worlds-location/azure-sky-kingdom.md (an Azure Sky river that runs through Millbrook and Azorion; `[ASKED]` Author ruling, 2026-10-18 (map consultation)). It is a tributary of the Lyraen River (cross-ref: lyraen-river.md).
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** The author's chosen course description (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): "a river rising in the Windward Reach, running south through Millbrook and Azorion, then east or south-east to join the Lyraen". Nothing of its width, depth, current, banks or crossings is established. The exact confluence is OPEN-AREA.
+**Physical Description:** The author's chosen course description (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): "a river rising in the Windward Reach, running south through Millbrook and Azorion, then east or south-east to join the Lyraen". Nothing of its width, depth, current, banks or crossings is established. The exact confluence is OPEN-AREA. **Author ruling 2026-12-15:** the Lyraen is now on the west, so "east or south-east" cannot reach it; the course below Azorion is OPEN-AUTHOR.
 **Cultural Association (Part 25):** Not yet established. The one cultural fact on record is the author's reading of Azorion as the city on the Azor, "the way many old cities carry their river's name".
 
 ---
@@ -74,7 +74,7 @@
 
 ### 5.1 — Geographic Extent (axis 1; Author ruling, 2026-10-18 (map consultation))
 
-`[ASKED]` The course, in the author's chosen description: "a river rising in the Windward Reach, running south through Millbrook and Azorion, then east or south-east to join the Lyraen". The Azor is a tributary of the Lyraen (`lyraen-river.md` §5.1). Millbrook stands on it (`millbrook.md` Section 2) and Azorion stands on it (`azorion.md` §5.1). The exact confluence is OPEN-AREA.
+`[ASKED]` The course, in the author's chosen description: "a river rising in the Windward Reach, running south through Millbrook and Azorion, then east or south-east to join the Lyraen". The Azor is a tributary of the Lyraen (`lyraen-river.md` §5.1). Millbrook stands on it (`millbrook.md` Section 2) and Azorion stands on it (`azorion.md` §5.1). The exact confluence is OPEN-AREA. **Author ruling 2026-12-15:** the Lyraen is now on the west; the "east or south-east" leg is OPEN-AUTHOR.
 
 ### 5.2 — Open Items — flag, do not invent
 

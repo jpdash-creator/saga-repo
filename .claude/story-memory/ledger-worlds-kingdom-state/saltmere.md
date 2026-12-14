@@ -19,7 +19,7 @@
 **Founder:** Not yet established — to be defined in prose
 **Founding Oath / Charter:** Not yet established — to be defined in prose
 **Current Rulers:** Not yet established — to be defined in prose
-**Territorial Extent:** Sits at the mouth of the Lyraen delta, where the continent's longest river empties into the Southern Sea; Southern March, Nine Suns Continent southern face. The delta lies about 200 km east of Farrowharbor along the coast, and the Tide March coast and Saltmere share one southern shoreline on the Southern Sea (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `ledger-worlds-location/lyraen-river.md` §5.1). Which stretch of coast Saltmere holds against Saltmarsh and Farrowharbor stays OPEN-AREA
+**Territorial Extent:** Sits at the mouth of the Lyraen delta, where the continent's longest river empties into the Southern Sea; Southern March, Nine Suns Continent southern face. The delta lies west of Farrowharbor along the coast (`[ASKED]` Author ruling 2026-12-15; the about 200 km is carried, DIST-015), and the Tide March coast and Saltmere share one southern shoreline on the Southern Sea (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `ledger-worlds-location/lyraen-river.md` §5.1). Which stretch of coast Saltmere holds against Saltmarsh and Farrowharbor stays OPEN-AREA
 **Capital / Seat of Power:** Port at the Lyraen delta mouth (not yet named in prose)
 
 ---

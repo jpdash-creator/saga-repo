@@ -116,7 +116,7 @@ it governs `/next-area`.
 
    **A link that already exists is revised, never rebuilt blind.** If any link of the chain
    already exists (for example specs that survived `/reset-story` with statuses rolled back, a
-   `DRAFT` left by an earlier `[SKIP SPEC]`, or a Section Spec or Novel-Part Spec built ahead with
+   or a Section Spec or Novel-Part Spec built ahead with
    `/section-spec build` or `/part-spec build`), that link is taken through its command's
    **revise** flow, top-down, and what survives is re-confirmed with its own `[CONFIRM SPEC]`
    (consultation scoped to what changed). A link built ahead carries a built-against stamp, which
@@ -125,11 +125,10 @@ it governs `/next-area`.
    three kinds (Part 38 Rule 7.1.2), so after one there is nothing to revise and the whole chain
    is a fresh build.
 
-   **A `[SKIP SPEC]` at any level stops the chain at that level** (Rule 9.1.1): the drafted spec
-   is saved as `DRAFT` by its own command (`AMENDED-PENDING-RECONFIRM` where the skipped spec is a
-   `revise` of an existing one, Part 38 Rule 3.5.2), nothing below it is built, no Area is planned or
-   drafted, and `/start-story` can be run again; it then takes the saved spec (`DRAFT` or
-   `AMENDED-PENDING-RECONFIRM`) through the revise path above. No Area is planned or drafted until all
+   **A `[SKIP SPEC]` at any level stops the chain at that level** (Rule 9.1.1): the draft
+   stays only in `.claude/temp/spec-review/` for pre-read, and no spec file or registry row is written or
+   changed (Author ruling 2026-12-15); nothing below it is built, no Area is planned or
+   drafted, and `/start-story` can be run again; it then takes up that draft. No Area is planned or drafted until all
    three specs are confirmed.
 5. **Auto Mode begins; choose the writer by Build mode.** After `[CONFIRM SPEC]` of Chapter 1's spec,
    proceed by default to `/create-chapter` for Chapter 1 (Build mode `whole`, the default for a new spec):
@@ -208,8 +207,8 @@ binding rather than a convenience; see
 
 If written Areas or Chapters already exist, do not overwrite silently; escalate via `AskUserQuestion`.
 
-`[SKIP SPEC]` at any of the three levels stops the chain there as step 4 says: the spec is saved
-`DRAFT` (`AMENDED-PENDING-RECONFIRM` for a skipped `revise`), nothing below it is built, and nothing is
+`[SKIP SPEC]` at any of the three levels stops the chain there as step 4 says: the draft stays only
+in `.claude/temp/spec-review/` (Author ruling 2026-12-15), nothing below it is built, and nothing is
 planned or drafted until the chain is confirmed.
 If Part 30 has no Section entry for Section 1, `/section-spec` refuses and says Part 30 must be
 expanded first; a conflict between author intent and Locked Canon, or between a spec and an

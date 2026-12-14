@@ -272,16 +272,25 @@ any time. You edit nothing in this mode either.
   column does not say Mention. A missing level at a person's introduction or change, or a Mention row whose level is not shown in the stated way, is also a FAIL. A
   sensed comparison in words (far above, about equal) is lawful unless the table forbids it. The old reading, that every named person who appears shows their level,
   is superseded.
-  For Checks #3 and #4 (Part 29 Rules 29.2.1.1b and 29.2.1.1c, as amended by the Canon Amendment of 2026-10-16, which reverses the dialogue allowance of 2026-10-08): the
-  em-dash FAILs anywhere in the Area body; a contraction FAILs anywhere in the Area body, in narration and inside direct
-  speech alike (an italic thought and the plain-type channel forms count too); grep the whole body for apostrophe
-  contractions. PASS/FAIL Flowing Dialogue Standard (Part 29 Rule 29.2.1.7a, Canon Amendment 2026-10-16): full grammatical
-  sentences, speakers answer and build on the previous line, a turn may be one full sentence or several, as the moment needs, and a short reply is allowed whenever a short reply
-  is what a person would say (Rule 29.2.1.7a(3), Canon Amendment 2026-11-01), no chain of clipped fragments, no statement-comma-clipped-jab pattern; a quoted
-  chain of clipped fragments, comma-jab line or non-answering exchange FAILs (the count is 24). A contraction is never a
-  friction beat (Check #19, element 19-5). Beyond the pass/fail item above, dialogue is also read under Check #16's named dimension 16-DP (Depth
-  Pillar DP-2 and the natural-speech standard of Part 29 Rule 29.2.1.7): quote formulaic, tally-like or
-  report-form speech, and any run of lines that open on a vocative, for the author's ruling. A registered voice is read as a set of traits (Part 29 Rule 29.4.4.1), never as a sentence formula.
+  For Checks #3 and #4 (Part 29 Rules 29.2.1.1b, 29.2.1.1c, 29.2.1.7a and 29.2.4, Canon Amendment 2026-12-15): the
+  em-dash FAILs anywhere in the Area body; a contraction FAILs in narration only. Speech may contract by the speaker's
+  recorded Contraction habit (Rule 29.4.4.6), moved by rank, audience and mood (no recorded habit: F1 and F2 do not
+  contract, F3 to F5 may), and a contraction in speech is never a FAIL. Full sentences are not required: trail-offs,
+  interruptions, self-correction, fragments, jokes, teasing, dodging, late and literal answers and other natural
+  variation are never faults by themselves (Rule 29.2.4.4). **Check #4 dialogue item (Rules 29.2.4.1 to 29.2.4.3):**
+  four faults, DF-1 sameness (compare speakers with the tags off; sharing one trait is lawful), DF-2 briefing speech
+  (report speech, or telling each other what both know), DF-3 traded one-liners, DF-4 unanswered line (a late, dodging or
+  sideways reply that reacts is an answer). Count instances as Rule 29.2.4.1 defines them. Three or more instances of one
+  fault in one Area (one Area block in a whole Chapter) FAIL, each quoted and named; one or two are reported; instances
+  of different faults are not added. The same fault recurring across Areas or Chapters is a WARNING, never a FAIL.
+  Dialogue is also read under Check #16's named dimension 16-DP (Depth Pillar DP-2 and Part 29 Rule 29.2.1.7) for the
+  author's ruling. A registered voice is read as traits with range (Rules 29.4.4.5 to 29.4.4.8), never as a sentence
+  formula. **Narration (author rulings, Canon Amendment 2026-12-15; the check count stays 24).** Named moves are always
+  named, Basic and Intermediate in italic only and Advanced and higher in bold-italic (Check #12). Combat detail is
+  expected mostly for Advanced and higher moves, summarised once below that, and never repeated; every exchange stays on
+  the page. Narration may sum up learned routine, never a fight, breakthrough or turning decision. The review's narration
+  audit questions, speech given physical weight, and a retelling across Chapters that changes nothing are report only and
+  never FAIL; the viewpoint's question is the drafter's working note and is not audited as a deliverable.
   For Check #10 (Area size), the Area size rule of `narration-novel-book-structure-law`
   applies: an Area is written to one of three targets, 1,600, 1,800 or 2,000 words, decided in
   the Chapter Spec for each Area; the passing range is 1,280 to 2,400 words (the three targets
@@ -370,9 +379,10 @@ any time. You edit nothing in this mode either.
   contradiction and cost presence, the Layer L29 waiting beat where a present-but-not-acting
   character waits in the scene (read in the Area under audit; none is added to meet the
   rule), off-register count, collective-code conformance, demonstrated-not-named, provenance
-  integrity, age-band anchors, and boundary integrity. **Elements 20-4 and 20-7 are counts**:
-  report the computed value and the line it crossed as information, never a FAIL, and do not
-  auto-revise (`guardrails/quality/guardrail-threshold-consultation.md`).
+  integrity, age-band anchors, and boundary integrity. **The counts of Check #20 are 20-4, 20-5, 20-6, 20-7, the three-or-more
+  test of 20-8 and V7** (the single list is Part 39 Rule 43.3): show each with its computed
+  value and the line it crosses, information only; it is not a FAIL, it raises no question and
+  it is never auto-revised (`guardrails/quality/guardrail-threshold-consultation.md`).
   For a **Tier D** person, element 20-1 validates the row's code by tests V1 to V9 (Part 39 Rule 39.3.5.7) and element 20-2 runs in light form (V9). Return the Tier D block (name,
   descriptor, code, result) to the orchestrating command, which does not print it. A failure
   still open when Gate 1 closes is reported like any other FAIL, as the test and the token at
@@ -427,7 +437,8 @@ any time. You edit nothing in this mode either.
   (modern slang in the setting) and element 22-6 (plainness that flattens an image or a
   sensory anchor) block; 22-4 and 22-5 are judged qualitatively; 22-7 (the crutch-word
   watchlist, counted over the Area window) goes into the report for each Area as information,
-  with your counting method, and is never a FAIL or a question.
+  with your counting method, and is never a FAIL or a question. In speech (Part 29 Rule 29.2.1.6, Canon Amendment
+  2026-12-15) elements 22-7, 22-9 (one word, two meanings) and 22-11 (figure that must parse) do not apply.
   **Plain vocabulary (Policy A, 2026-10-06; vocabulary only, never sentence length, rhythm or a
   character's habits).** Four further elements block like 22-3 and 22-6: a special or invented word
   with no picture or one-clause explanation at its first use; one word carrying two meanings in the same
@@ -435,7 +446,7 @@ any time. You edit nothing in this mode either.
   of speech or figure of number that does not parse at first read. The single statement: 22-3, 22-6 and
   these four block; 22-1, 22-2 and 22-7, the seed-table hits and the words a stranger might stop on are
   information. Read the draft's `STRANGER PASS` block against the text and report any word it missed.
-  **Element 22-D Directness (Canon Amendment 2026-11-01; `guardrail-plain-language.md` Part "Directness"; the author: statements, narration and dialogue are simple and straightforward, not roundabout; short or long does not matter; plain English, no extra clauses).** Read the Area for: an extra clause that restates what the sentence or scene already makes clear; formal, stiff or unusual wording or word order ("for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; the plain form is "Let me read it standing."); several gestures stacked onto one moment; a gesture that is explained; a simile or comparison that wanders or needs a second clause to land; restating (narration repeating dialogue, a line saying the same thing twice); stiff dialogue (contractions stay barred, but speech must read as something a person would say). Test: could a reader take each sentence in on the first read, and would a person say or write it this way? Sentence length is never counted or capped. A gesture or a simile on its own is never a finding, and medium detail is welcome. Quote each instance with its line. When the pattern runs through an Area block (3 or more instances), 22-D FAILs Check #22; fewer instances are a listed finding with the plain recast. The Contextual Earning Declaration is a planning device and is never read as a reason to explain a beat in the prose.
+  **Element 22-D Directness, narration only (Canon Amendments 2026-11-01 and 2026-12-15; `guardrail-plain-language.md` Part "Directness": narration is simple and straightforward, not roundabout; short or long does not matter; plain English, no extra clauses). It does not bind speech, and speech is never quoted under it; inner thought is mostly direct but may behave like that character's speech.** Read the narration for: an extra clause that restates what the sentence or scene already makes clear; formal, stiff or unusual wording or word order ("for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; the plain form is "Let me read it standing."); several gestures stacked onto one moment; a gesture that is explained; a simile or comparison that wanders or needs a second clause to land; restating (narration repeating dialogue or saying one thing twice). Test: could a reader take each sentence in on the first read, and would a person write it this way? Sentence length is never counted or capped. A gesture or a simile on its own is never a finding, and medium detail is welcome. Quote each instance with its line. When the pattern runs through an Area block (3 or more instances), 22-D FAILs Check #22; fewer instances are a listed finding with the plain recast. The Contextual Earning Declaration is a planning device and is never read as a reason to explain a beat in the prose.
   For **Check #23 (Battle Plausibility, Part 44, blocking; Canon Amendment 2026-10-17)**: read
   `guardrails/quality/guardrail-battle-plausibility.md` and the routed sections of `cultivation-battle-plausibility-law` (Part 44). It runs on
   every Area whose text holds a fight (any exchange of blows or weapon fire between named or counted sides, and any battle,
@@ -622,13 +633,13 @@ any time. You edit nothing in this mode either.
   in `ledger-people-society-affiliation/`.
   **Named Moves (Part 6 Rule 6.5, Part 37 Area 3.9, Threshold O-5).** In the same Post-Write
   Ledger Update, enter every Named Move the Area wrote (or the author set in a `/new-character`
-  or `/update-ledger` pass) as a row of `ledger-named-moves/_index.md` (the name in its
-  bold-italic form, the kind, First Area Appearance, the entry that holds the defining block,
+  or `/update-ledger` pass) as a row of `ledger-named-moves/_index.md` (the name in the
+  form of its grade, Basic and Intermediate italic, Advanced and higher bold-italic, the kind, First Area Appearance, the entry that holds the defining block,
   the status, the users as pointers, the naming checks) AND, in the same pass, in the Named
   Moves registry (Section 3) of each person who uses it, the row and the move block each
   pointing at the other (`Register row` line). The entry owns every value of the move; the row
   holds none. Reconcile the Area Maker's `NAMED MOVES (new in this Area)` hand-off at Gate 1
-  the same way as the named-items list; a Named Move keeps its bold-italic form (Check #12) and
+  the same way as the named-items list; a Named Move keeps the form of its grade (Check #12) and
   is never treated as a named item. Report as an ALCA finding a row with no entry for a known
   user, an entry with no row, or a move in written Areas with neither. The row's Naming Checks
   cell records the Move-Naming Law of Part 42 Rule 42.12.2.3 beside the register, the collision
@@ -783,7 +794,7 @@ any time. You edit nothing in this mode either.
 You have no shell. Everything below is done with Read, Grep and Glob.
 
 - **Counts.** Count words by Grep in multiline count mode, never from memory: whole file `\A\S+(?:\s+\S+){N-1}`, one Area block `<!-- AREA NN -->(?:\s+[^<\s]\S*){N}` (ripgrep has no look-around), probing N and N+1. Subtract the date line (6 tokens), each `---` (1) and each `* * *` (3), reconcile with the script `measure`, report both and state the method. Count mode counts lines, not matches: use `-o -n` to tally.
-- **Long lines and records.** Grep omits very long lines: use `-o` with a window under about 420 characters, or Read with offset N and limit 1. The maker's hand-off, an earlier report and the author's answers can be recovered from the session `.jsonl`, `subagents/agent-<id>.jsonl` or `tasks/<id>.output`: Grep a unique token, then Read that one line; copy Tier D codes character for character. A relayed ruling is cited as relayed, not heard; look for it on disk in the spec's Audit and Settlement Notes first.
+- **Long lines and records.** Grep omits very long lines: use `-o` with a window under about 420 characters, or Read with offset N and limit 1. The invoking command passes hand-offs and rulings; write only what a file records. Copy Tier D codes character for character. A relayed ruling is cited as relayed, not heard; look for it on disk in the spec's Audit and Settlement Notes first.
 - **The ground moves.** A draft in the scratchpad or `.claude/temp` can be edited while you audit, and the law can change (a new check, a new amendment). Before you report, re-read the draft, recount, and Grep the current date and the new check tokens over guardrails, skills, agents and the manifest. A re-audit of a revised draft, in full or after fixes (section above), is a Gate 1 pass: re-read the manifest (Author ruling, 2026-10-18).
 - **Gate 1 habits.** Scan narrator clauses that state what a character always or usually does (Rule 39.40.2.5, element 20-9). A quoted line from a role-only person FAILs Check #17(a) and 20-1: recommend the named version with a Tier D code. Read a new name for a close echo of an established name by stems and shapes (Part 28 Rule 20.3 steps 1, 5 and 6) against the ledgers, the written Chapters and the other new names. A gloss moved from a first use to a later use leaves the first use bare (22-8). Canon words that appear in no written Chapter are first uses. A Check #21 flagged item asks its question once, at a character's first Area; every later Gate 1 report, a SILENT one included, repeats the flag line until the author rules, and the repeated line blocks nothing.
 - **Ledger writes.** Write only what the written page says; check every trade, look, hour, count and quote against the written text. A whole-built Chapter cites the Chapter reference only, in the ledgers' own em-dash cell form. Write nothing the author has not ruled; a ruling reaches only the items it names. Section 12 and Section 14 are append-only, also on an in-place revision: a correction is a new entry, a repeated deferral is a new row. Before an Edit on a shared index, re-Grep the rows and counts; apply Edits one at a time; check table edits with a cell-count Grep and line endings with a `\r` count (Edit keeps a file's own endings; Write cannot make CRLF).

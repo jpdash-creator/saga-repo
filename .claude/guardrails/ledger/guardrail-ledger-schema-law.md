@@ -46,8 +46,8 @@ describes a ledger schema differently, **Part 37 governs**.
   Area 3.9, Threshold O-5; defined by Part 6 Rule 6.5). Every Named Move is entered as a row at Gate 2,
   and, wherever a person uses it, also in that person's character-ledger entry (the Section 3
   Named Moves registries), the row and the entry each pointing at the other. The entry owns every
-  value of the move; the register holds none. A Named Move is not a named item: its form stays
-  bold-italic.
+  value of the move; the register holds none. A Named Move is not a named item: its form follows its
+  grade, Basic and Intermediate in italic only, Advanced and higher in bold-italic (Canon Amendment 2026-12-15).
 - **Manuals have a ledger, `ledger-manuals/`** (Part 37 Area 3.12, Threshold O-6; defined by Part 42, the Manual and
   Weapon Style Law). It is a set of CSV files keyed by one ID scheme, with an `_index.md` design record, and holds no
   entity file. The Manual Ledger owns every value of a manual-borne move; `ledger-named-moves/_index.md` carries a

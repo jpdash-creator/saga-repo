@@ -52,7 +52,7 @@ Across eight Areas, Part 43 defines: the principles (Area 1); who rules an evolu
 | Hero (Part 17) | The author, always | The Gate 1 continuity-checker detects it and asks with `AskUserQuestion` (Part 39 Area 44.4); nothing changes in a ledger until the author rules `[EVOLVE]` |
 | Tier A and Tier B side character (Part 19), Tier A and Tier B villain (Part 18), Tier A and Tier B monster (Part 40) | The author | The same question and the same hold |
 | A villain whose tier reads UNMAPPED (Part 18 Rule 18.6.3.3) | The author | The same question and the same hold |
-| Tier C and Tier D side character, villain or monster | The Gate 1 continuity-checker | It decides at Gate 1 and records its decision and its reasons. No question is asked (Canon Amendment 2026-12-12) |
+| Tier C and Tier D side character, villain or monster | The Gate 1 continuity-checker | It decides at Gate 1 and records its decision and its reasons. No question is asked (Canon Amendment 2026-12-12). For a monster it rules only one Individual's own habit, written in Section 14; a Kind's Baseline changes only by the author's Canon Amendment (Part 40 Rules 40.5.2.1 and 40.5.2.2) (Canon Amendment 2026-12-14) |
 | Any immutable, any tier | The author, always | See Rule 43.2.1.2 |
 | A departure from a speaker's own recorded voice (Part 29 Rule 29.4.4.2), any tier | The author, always | It comes to the author for every tier and the checker decides it for no tier; it is not a FAIL by itself, the Gate 1 report lists it, and the author rules it an evolution, which is recorded as an Evolution Entry under this Part, or a slip, in which case the line is revised (Canon Amendment 2026-12-12) |
 

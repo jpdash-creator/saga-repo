@@ -89,13 +89,13 @@ Multiple kingdoms control territories across the Nine Suns Continent. No single 
 
 ### 5.1 — Geographic Extent
 
-The Nine Suns Continent is the primary habitable continental landmass of Saha within the Firmament-Locked interior of the Sol Star System. The continent is bounded on all four cardinal sides by open ocean — the **Greater Eastern Ocean** (east, fronted by Gale's Long Coast), the **Southern Sea** (south, fronted by the Border Kingdoms of the Southern March and Azure Sky Kingdom's southern coast (Farrowharbor, Saltmarsh)), the **Western Reach** (west, fronted by the Ember Reach volcanic coastline), and the **Northern Ice** (north, a frozen high-latitude sea beyond the Windward Range and its northern extensions).
+The Nine Suns Continent is the primary habitable continental landmass of Saha within the Firmament-Locked interior of the Sol Star System. The continent is bounded on all four cardinal sides by open ocean — the **Greater Eastern Ocean** (east), the **Southern Sea** (south, fronted by Gale's Long Coast, the Border Kingdoms of the Southern March and Azure Sky Kingdom's southern coast (Farrowharbor, Saltmarsh)), the **Western Reach** (west) (Author ruling 2026-12-15: which ocean the far eastern Ember Reach coast fronts is OPEN-AUTHOR), and the **Northern Ice** (north, a frozen high-latitude sea beyond the Windward Range and its northern extensions).
 
 Internal geography organizes into five canonical continental regions:
 - **The Central Highlands** — the mid-continent plateau and mountain belt; contains the Windward Range and the Aerie Plateau; home to Azure Sky and Gale Kingdoms.
 - **The Southern March** — the southern plains and Lyraen basin extending to the Southern Sea; home to the Border Kingdoms of the Southern March and the southern stretches of the Lyraen River Compact.
-- **The Ember Reach** — the western volcanic coast and its inland ridges; home to fire-affinity and stone-affinity polities whose names are to be established in prose.
-- **The Eastern Windward** — the eastern descent from the Aerie Plateau to the Long Coast; includes the Tempest Valleys and the Long Coast itself.
+- **The Ember Reach** — the far eastern volcanic coast (Author ruling 2026-12-15) and its inland ridges; home to fire-affinity and stone-affinity polities whose names are to be established in prose.
+- **The Eastern Windward** — the eastern descent from the Aerie Plateau to the Long Coast; includes the Tempest Valleys and the Long Coast itself. (Author ruling 2026-12-15 puts Gale west and its coast south; this region's placement and name are OPEN-AUTHOR.)
 - **The Northern Frozen Marches** — the high-latitude belt beyond the Windward Range; canonically the continental frontier with the Moon Sects' sect-held valleys.
 
 ### 5.2 — Founding and Continental History
@@ -119,11 +119,11 @@ The continent contains the following canonical political tiers at story start:
 
 - **Saltmere** — Sits at the mouth of the Lyraen delta, where the continent's longest river empties into the Southern Sea. A water-affinity cultivation kingdom that also operates a maritime technology fleet; combines tidal-energy harvesting with current-reading cultivation; its port is the heaviest-traffic node on the continent's southern face. (Southern March — pre-established canon; scene-of-origin to be reconfirmed)
 
-- **Ironshore** — Occupies the eastern bank of the Lyraen delta. Delta kingdom whose ironwood shipyards produce the continent's most reliable long-hull vessels; water-affinity cultivators service hulls and navigation instruments. (Southern March — pre-established canon; scene-of-origin to be reconfirmed)
+- **Ironshore** — On the south-east coast beside Azure Sky (Author ruling 2026-12-15; earlier on the eastern bank of the Lyraen delta). Coastal kingdom whose ironwood shipyards produce the continent's most reliable long-hull vessels; water-affinity cultivators service hulls and navigation instruments. (Southern March — pre-established canon; scene-of-origin to be reconfirmed)
 
 - **Cindervast** — The Ember Reach's dominant polity. Fire-affinity cultivation and industrial thermal technology have grown into each other over generations until the boundary between a fire cultivator's furnace and an engineered forge is not always clear from the outside. (Ember Reach — pre-established canon; scene-of-origin to be reconfirmed)
 
-- **Brackenhold** — a kingdom of the continent, named by the author on 2026-10-08 (a MAJOR name): its king, Osgar Brack, has worn his crown three years and wants the lower road and the mine at the top of it. Its placement is ruled (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): north-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky and the Ember Reach polities. Its tier and its class are not established (cross-ref: `ledger-worlds-kingdom-state/brackenhold.md`).
+- **Brackenhold** — a kingdom of the continent, named by the author on 2026-10-08 (a MAJOR name): its king, Osgar Brack, has worn his crown three years and wants the lower road and the mine at the top of it. Its placement is ruled (`[ASKED]` Author ruling, 2026-10-18 (map consultation)): north-west of the Azure Sky Kingdom, across the lower ford, bordering Azure Sky. It meets Azure Sky and Gale at Greenhollow Cross, and the Ember Reach lies on the other side of Azure Sky (`[ASKED]` Author ruling 2026-12-15). Its tier and its class are not established (cross-ref: `ledger-worlds-kingdom-state/brackenhold.md`).
 
 The continent recognizes no empire-tier polity at story start (the Empire of Gods civilizational frame is cosmic-scale, not continental).
 
@@ -189,8 +189,8 @@ Light is lamp and candle. Power is coal, water and steam. Nothing with an engine
 
 - **The Windward Range** — the continental mountain spine separating Central Highlands from the Northern Frozen Marches; shared jurisdictionally between Azure Sky, Gale, and (de facto) Moon Sect valleys.
 - **The Lyraen River** — continental artery running south from the Windward headwaters to the Southern Sea; the central trade route of the Lyraen River Compact.
-- **The Ember Reach** — the western volcanic coastline; a named frontier region and the western cultural limit of the Central Highlands' paired-oath cultures.
-- **The Long Coast** — the eastern windward coast of Gale Kingdom; continental maritime frontier.
+- **The Ember Reach** — the far eastern volcanic coastline (Author ruling 2026-12-15); a named frontier region and the eastern cultural limit of the Central Highlands' paired-oath cultures.
+- **The Long Coast** — the southern windward coast of Gale Kingdom (Author ruling 2026-12-15); continental maritime frontier.
 - **The Nine Suns Reckoning Stone** — a named continental-scale monument (location to be set in prose) on which the Nine Suns calendar is formally maintained; the reckoning of the current year is made here by rotating diplomatic delegation. The calendar it maintains is the Nine Suns calendar held in `ledger-worlds-calendar/_index.md` (Part 41, Calendar Law); the Stone's own location stays to be set in prose.
 
 ### 5.9 — Continental Diplomatic Architecture

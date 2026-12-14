@@ -3732,7 +3732,7 @@ MAN-ADV-GLV-011	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/AD
 MAN-ADV-GLV-011	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/ADV-GLV.csv:99
 MAN-ADV-GLV-011	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:209
 MAN-ADV-GLV-011	row	.claude/story-memory/ledger-manuals/manuals/advanced/GLV.csv:12
-MAN-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-character-side/magnus-dalsen.md:69
+MAN-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-character-side/magnus-dalsen.md:72
 MAN-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/ADV-GLV.csv:109
 MAN-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/ADV-GLV.csv:110
 MAN-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/ADV-GLV.csv:111
@@ -9301,8 +9301,8 @@ MAN-ADV-STS-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/AD
 MAN-ADV-STS-004	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:549
 MAN-ADV-STS-004	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:503
 MAN-ADV-STS-004	row	.claude/story-memory/ledger-manuals/manuals/advanced/STS.csv:5
-MAN-ADV-STS-005	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:785
-MAN-ADV-STS-005	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:797
+MAN-ADV-STS-005	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:793
+MAN-ADV-STS-005	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:805
 MAN-ADV-STS-005	referenced-by	.claude/story-memory/ledger-manuals/_index.md:64
 MAN-ADV-STS-005	referenced-by	.claude/story-memory/ledger-manuals/_index.md:70
 MAN-ADV-STS-005	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/ADV-STS.csv:40
@@ -13224,7 +13224,7 @@ MAN-BAS-GLV-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BA
 MAN-BAS-GLV-010	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:912
 MAN-BAS-GLV-010	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:866
 MAN-BAS-GLV-010	row	.claude/story-memory/ledger-manuals/manuals/basic/GLV.csv:11
-MAN-BAS-GLV-011	referenced-by	.claude/story-memory/ledger-character-side/magnus-dalsen.md:69
+MAN-BAS-GLV-011	referenced-by	.claude/story-memory/ledger-character-side/magnus-dalsen.md:72
 MAN-BAS-GLV-011	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-GLV.csv:67
 MAN-BAS-GLV-011	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-GLV.csv:68
 MAN-BAS-GLV-011	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-GLV.csv:69
@@ -15702,7 +15702,7 @@ MAN-BAS-PIK-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BA
 MAN-BAS-PIK-004	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1177
 MAN-BAS-PIK-004	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1131
 MAN-BAS-PIK-004	row	.claude/story-memory/ledger-manuals/manuals/basic/PIK.csv:5
-MAN-BAS-PIK-005	referenced-by	.claude/story-memory/ledger-character-side/isolde-farrow.md:218
+MAN-BAS-PIK-005	referenced-by	.claude/story-memory/ledger-character-side/isolde-farrow.md:125
 MAN-BAS-PIK-005	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-PIK.csv:28
 MAN-BAS-PIK-005	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-PIK.csv:29
 MAN-BAS-PIK-005	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-PIK.csv:30
@@ -16420,8 +16420,8 @@ MAN-BAS-SAB-005	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.
 MAN-BAS-SAB-005	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:124
 MAN-BAS-SAB-005	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:130
 MAN-BAS-SAB-005	row	.claude/story-memory/ledger-manuals/manuals/basic/SAB.csv:6
-MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:236
-MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:979
+MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:238
+MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:981
 MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:31
 MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:32
 MAN-BAS-SAB-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:33
@@ -16456,7 +16456,7 @@ MAN-BAS-SAB-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azori
 MAN-BAS-SAB-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1210
 MAN-BAS-SAB-008	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:119
 MAN-BAS-SAB-008	row	.claude/story-memory/ledger-manuals/manuals/basic/SAB.csv:9
-MAN-BAS-SAB-009	referenced-by	.claude/story-memory/ledger-character-side/bastion-crowe.md:219
+MAN-BAS-SAB-009	referenced-by	.claude/story-memory/ledger-character-side/bastion-crowe.md:199
 MAN-BAS-SAB-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:50
 MAN-BAS-SAB-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:51
 MAN-BAS-SAB-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:52
@@ -16487,9 +16487,9 @@ MAN-BAS-SAB-011	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.
 MAN-BAS-SAB-011	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:117
 MAN-BAS-SAB-011	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:128
 MAN-BAS-SAB-011	row	.claude/story-memory/ledger-manuals/manuals/basic/SAB.csv:12
-MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:63
-MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:68
-MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/ossian-kade.md:192
+MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:64
+MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
+MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-character-side/ossian-kade.md:185
 MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:68
 MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:69
 MAN-BAS-SAB-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-SAB.csv:70
@@ -17592,8 +17592,8 @@ MAN-BAS-STS-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BA
 MAN-BAS-STS-006	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1373
 MAN-BAS-STS-006	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:1327
 MAN-BAS-STS-006	row	.claude/story-memory/ledger-manuals/manuals/basic/STS.csv:7
-MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:61
-MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:66
+MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:62
+MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:67
 MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:44
 MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:45
 MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:46
@@ -33868,7 +33868,7 @@ MAN-INT-GLV-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/IN
 MAN-INT-GLV-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2238
 MAN-INT-GLV-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2152
 MAN-INT-GLV-008	row	.claude/story-memory/ledger-manuals/manuals/intermediate/GLV.csv:9
-MAN-INT-GLV-009	referenced-by	.claude/story-memory/ledger-character-side/magnus-dalsen.md:69
+MAN-INT-GLV-009	referenced-by	.claude/story-memory/ledger-character-side/magnus-dalsen.md:72
 MAN-INT-GLV-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-GLV.csv:66
 MAN-INT-GLV-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-GLV.csv:67
 MAN-INT-GLV-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-GLV.csv:68
@@ -36198,7 +36198,7 @@ MAN-INT-PIK-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/IN
 MAN-INT-PIK-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2454
 MAN-INT-PIK-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2368
 MAN-INT-PIK-003	row	.claude/story-memory/ledger-manuals/manuals/intermediate/PIK.csv:4
-MAN-INT-PIK-004	referenced-by	.claude/story-memory/ledger-character-side/isolde-farrow.md:218
+MAN-INT-PIK-004	referenced-by	.claude/story-memory/ledger-character-side/isolde-farrow.md:125
 MAN-INT-PIK-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-PIK.csv:23
 MAN-INT-PIK-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-PIK.csv:24
 MAN-INT-PIK-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-PIK.csv:25
@@ -36845,9 +36845,9 @@ MAN-INT-SAB-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/IN
 MAN-INT-SAB-002	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2514
 MAN-INT-SAB-002	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2428
 MAN-INT-SAB-002	row	.claude/story-memory/ledger-manuals/manuals/intermediate/SAB.csv:3
-MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-character-side/bastion-crowe.md:219
-MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:236
-MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:979
+MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-character-side/bastion-crowe.md:199
+MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:238
+MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-character-side/corin-vale.md:981
 MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-SAB.csv:15
 MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-SAB.csv:16
 MAN-INT-SAB-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-SAB.csv:17
@@ -36899,9 +36899,9 @@ MAN-INT-SAB-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/IN
 MAN-INT-SAB-006	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2518
 MAN-INT-SAB-006	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2432
 MAN-INT-SAB-006	row	.claude/story-memory/ledger-manuals/manuals/intermediate/SAB.csv:7
-MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:63
-MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:68
-MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/ossian-kade.md:192
+MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:64
+MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
+MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/ossian-kade.md:185
 MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-SAB.csv:42
 MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-SAB.csv:43
 MAN-INT-SAB-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-SAB.csv:44
@@ -37933,8 +37933,8 @@ MAN-INT-STS-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/IN
 MAN-INT-STS-002	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2611
 MAN-INT-STS-002	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2525
 MAN-INT-STS-002	row	.claude/story-memory/ledger-manuals/manuals/intermediate/STS.csv:3
-MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:61
-MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:66
+MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:62
+MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-character-side/max-pryce.md:67
 MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:15
 MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:16
 MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:17
@@ -39467,7 +39467,7 @@ MAN-SIG-BFS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-BFS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-BFS.csv:86
 MAN-SIG-BFS-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2626
 MAN-SIG-BFS-008	row	.claude/story-memory/ledger-manuals/manuals/signature/BFS.csv:9
-MAN-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:170
+MAN-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:179
 MAN-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-BFS.csv:87
 MAN-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-BFS.csv:88
 MAN-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-BFS.csv:89
@@ -41579,7 +41579,7 @@ MAN-SIG-DAG-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-DAG-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-DAG.csv:99
 MAN-SIG-DAG-009	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2705
 MAN-SIG-DAG-009	row	.claude/story-memory/ledger-manuals/manuals/signature/DAG.csv:10
-MAN-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:170
+MAN-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:179
 MAN-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-DAG.csv:101
 MAN-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-DAG.csv:102
 MAN-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-DAG.csv:103
@@ -41975,7 +41975,7 @@ MAN-SIG-FAL-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-FAL-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-FAL.csv:35
 MAN-SIG-FAL-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2815
 MAN-SIG-FAL-003	row	.claude/story-memory/ledger-manuals/manuals/signature/FAL.csv:4
-MAN-SIG-FAL-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:165
+MAN-SIG-FAL-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:174
 MAN-SIG-FAL-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-FAL.csv:36
 MAN-SIG-FAL-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-FAL.csv:37
 MAN-SIG-FAL-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-FAL.csv:38
@@ -43170,7 +43170,7 @@ MAN-SIG-GRS-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-GRS-006	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:64
 MAN-SIG-GRS-006	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2866
 MAN-SIG-GRS-006	row	.claude/story-memory/ledger-manuals/manuals/signature/GRS.csv:7
-MAN-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-character-hero/aeries.md:187
+MAN-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-character-hero/aeries.md:189
 MAN-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:65
 MAN-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:66
 MAN-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:67
@@ -43197,7 +43197,7 @@ MAN-SIG-GRS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-GRS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:84
 MAN-SIG-GRS-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2764
 MAN-SIG-GRS-008	row	.claude/story-memory/ledger-manuals/manuals/signature/GRS.csv:9
-MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-character-hero/aeries.md:187
+MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-character-hero/aeries.md:189
 MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:85
 MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:86
 MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:87
@@ -43212,7 +43212,7 @@ MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:11
 MAN-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2765
 MAN-SIG-GRS-009	row	.claude/story-memory/ledger-manuals/manuals/signature/GRS.csv:10
-MAN-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-character-hero/aeries.md:187
+MAN-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-character-hero/aeries.md:189
 MAN-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:100
 MAN-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:101
 MAN-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-GRS.csv:102
@@ -43572,7 +43572,7 @@ MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulf
 MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:379
 MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:381
 MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:52
-MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:563
+MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:562
 MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:68
 MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:73
 MAN-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-manuals/_index.md:25
@@ -43841,7 +43841,7 @@ MAN-SIG-HKS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-HKS-007	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-HKS.csv:77
 MAN-SIG-HKS-007	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2787
 MAN-SIG-HKS-007	row	.claude/story-memory/ledger-manuals/manuals/signature/HKS.csv:8
-MAN-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:170
+MAN-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:179
 MAN-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-HKS.csv:78
 MAN-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-HKS.csv:79
 MAN-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-HKS.csv:80
@@ -44257,7 +44257,7 @@ MAN-SIG-JIA-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-JIA-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-JIA.csv:34
 MAN-SIG-JIA-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2905
 MAN-SIG-JIA-003	row	.claude/story-memory/ledger-manuals/manuals/signature/JIA.csv:4
-MAN-SIG-JIA-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:165
+MAN-SIG-JIA-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:174
 MAN-SIG-JIA-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-JIA.csv:35
 MAN-SIG-JIA-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-JIA.csv:36
 MAN-SIG-JIA-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-JIA.csv:37
@@ -44377,7 +44377,7 @@ MAN-SIG-JIA-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-JIA-012	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-JIA.csv:133
 MAN-SIG-JIA-012	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2810
 MAN-SIG-JIA-012	row	.claude/story-memory/ledger-manuals/manuals/signature/JIA.csv:13
-MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:209
+MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:197
 MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:10
 MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:11
 MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:2
@@ -44391,7 +44391,7 @@ MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:7
 MAN-SIG-KAT-001	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2909
 MAN-SIG-KAT-001	row	.claude/story-memory/ledger-manuals/manuals/signature/KAT.csv:2
-MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:209
+MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:197
 MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:12
 MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:13
 MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:14
@@ -44406,7 +44406,7 @@ MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:7
 MAN-SIG-KAT-002	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2910
 MAN-SIG-KAT-002	row	.claude/story-memory/ledger-manuals/manuals/signature/KAT.csv:3
-MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:209
+MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:197
 MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:23
 MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:24
 MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:25
@@ -44422,7 +44422,7 @@ MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:7
 MAN-SIG-KAT-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2911
 MAN-SIG-KAT-003	row	.claude/story-memory/ledger-manuals/manuals/signature/KAT.csv:4
-MAN-SIG-KAT-004	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:209
+MAN-SIG-KAT-004	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:197
 MAN-SIG-KAT-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:35
 MAN-SIG-KAT-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:36
 MAN-SIG-KAT-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-KAT.csv:37
@@ -47609,7 +47609,7 @@ MAN-SIG-SAB-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-SAB-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SAB.csv:32
 MAN-SIG-SAB-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:3043
 MAN-SIG-SAB-003	row	.claude/story-memory/ledger-manuals/manuals/signature/SAB.csv:4
-MAN-SIG-SAB-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:165
+MAN-SIG-SAB-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:174
 MAN-SIG-SAB-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SAB.csv:33
 MAN-SIG-SAB-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SAB.csv:34
 MAN-SIG-SAB-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SAB.csv:35
@@ -48377,7 +48377,7 @@ MAN-SIG-SHS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-SHS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SHS.csv:90
 MAN-SIG-SHS-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2950
 MAN-SIG-SHS-008	row	.claude/story-memory/ledger-manuals/manuals/signature/SHS.csv:9
-MAN-SIG-SHS-009	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:170
+MAN-SIG-SHS-009	referenced-by	.claude/story-memory/ledger-character-hero/aalia.md:179
 MAN-SIG-SHS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SHS.csv:100
 MAN-SIG-SHS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SHS.csv:91
 MAN-SIG-SHS-009	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-SHS.csv:92
@@ -49254,7 +49254,7 @@ MAN-SIG-STS-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SI
 MAN-SIG-STS-003	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-STS.csv:35
 MAN-SIG-STS-003	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:3109
 MAN-SIG-STS-003	row	.claude/story-memory/ledger-manuals/manuals/signature/STS.csv:4
-MAN-SIG-STS-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:165
+MAN-SIG-STS-004	referenced-by	.claude/story-memory/ledger-character-hero/varys.md:174
 MAN-SIG-STS-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-STS.csv:36
 MAN-SIG-STS-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-STS.csv:37
 MAN-SIG-STS-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/SIG-STS.csv:38

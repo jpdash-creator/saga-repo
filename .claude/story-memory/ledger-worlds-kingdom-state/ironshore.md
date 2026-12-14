@@ -20,7 +20,7 @@
 **Founder:** Not yet established — to be defined in prose
 **Founding Oath / Charter:** Not yet established — to be defined in prose
 **Current Rulers:** Not yet established — to be defined in prose
-**Territorial Extent:** Eastern bank of the Lyraen delta, Southern March, Nine Suns Continent. The delta lies about 200 km east of Farrowharbor along the coast, and Ironshore stands on the one continuous southern shoreline that runs from Saltmarsh east to Saltmere and Ironshore (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `ledger-worlds-location/lyraen-river.md` §5.1 and `ledger-worlds-location/southern-sea.md`). Which stretch of coast Saltmere holds against Saltmarsh and Farrowharbor stays OPEN-AREA (`saltmere.md`)
+**Territorial Extent:** The south-east coast beside Azure Sky, on the sea (`[ASKED]` Author ruling 2026-12-15; earlier the eastern bank of the Lyraen delta, which now lies west of Farrowharbor; `ledger-worlds-location/lyraen-river.md` §5.1 and `ledger-worlds-location/southern-sea.md`). No distance is set. Which stretch of coast Saltmere holds against Saltmarsh and Farrowharbor stays OPEN-AREA (`saltmere.md`)
 **Capital / Seat of Power:** Not yet established — delta kingdom; likely a port or rivermouth settlement
 
 ---
@@ -111,6 +111,6 @@
 **Depth Standard:** Part 28 Area 17.3 — Breadth-and-Depth (baseline — brief prose introduction; depth to be built as prose develops)
 **Audit Hook:** ALCA dimension AL-10 (`guardrails/audit/guardrail-alca.md`)
 
-**Geographic baseline.** Ironshore lies far to the south of the Azure Sky Kingdom, on the coast, on the eastern bank of the Lyraen delta.
+**Geographic baseline.** Ironshore lies on the south-east coast beside the Azure Sky Kingdom (Author ruling 2026-12-15).
 
 [Lore subsections to be populated as prose evidence accumulates]

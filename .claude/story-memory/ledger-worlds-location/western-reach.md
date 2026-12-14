@@ -22,7 +22,7 @@
 **Immediate Parent (file name):** saha.md (an oceanic feature of Saha)
 **Containing World:** Saha (cross-ref: saha.md) *[Hidden (author, 2026-12-12): not known to any hero, character or reader; never stated in narration or dialogue until the author rules the reveal. See ledger-society-information/world-and-star-system-names.md.]*
 **Containing Star System:** Sol Star System (cross-ref: sol-star-system.md) *[Hidden (author, 2026-12-12): as the line above.]*
-**Physical Description:** A narrower ocean face on the western side of the Nine Suns Continent, fronted by the volcanic ridges of the Ember Reach. Narrower than the Greater Eastern Ocean. The volcanic character of the Ember Reach defines the coastal interface here.
+**Physical Description:** A narrower ocean face on the western side of the Nine Suns Continent, fronted by the volcanic ridges of the Ember Reach. Narrower than the Greater Eastern Ocean. The volcanic character of the Ember Reach defines the coastal interface here. **Author ruling 2026-12-15 `[ASKED]`:** the Ember Reach lies far to the east of Azure Sky, so the Reach no longer meets this ocean on the west. Which ocean the Ember Reach fronts, and what lies on this western face, are OPEN-AUTHOR; the fronting statements in this file wait on that.
 **Cultural Association (Part 25):** Ember Reach volcanic-coast culture; fire-affinity and stone-affinity kingdoms face this sea
 
 ---

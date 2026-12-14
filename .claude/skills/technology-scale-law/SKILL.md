@@ -967,13 +967,15 @@ The Technology-Relic Hybrid Classes defined in Part 7, Area 5.2 require minimum 
 
 The technology-side interface for Condensed Power Material (Part 11) requires minimum Cultivation Integration Technology (Type 12) levels by CPM state:
 
-| CPM State (Part 11) | Minimum CI Technology Level (all Common grades) | Rare to Mythic | Conversion Efficiency at Minimum | Conversion Efficiency Range | Notes |
+| CPM State (Part 11) | CI Technology Entry Level (Grade 1) | Rare to Mythic | Conversion Efficiency at Minimum | Conversion Efficiency Range | Notes |
 |---|---|---|---|---|---|
 | Power Crystal | Level 3 | Level 4 | 20% | 20–40% | Basic extraction possible; significant qi quality loss at minimum; approaching 40% with refinement |
 | Gem | Level 4 | Level 5 | 40% | 40–55% | Energy density requires advanced shielding to avoid system damage |
 | Shard | Level 5 | Level 6 | 55% | 55–70% | Molecular-level precision required for safe handling |
 | Core | Level 8 | Level 9 | 70% | 70–85% | Atomic-scale precision required; Core energy density damages Level 5–7 systems |
 | Divine Liquid | Level 11 | Level 12 | 85% | 85–95% | Divine Liquid energy properties interact with spacetime at micro-scale; Level 10 and below containment fails |
+
+The levels above are the Grade 1 entry level for each state; the grade ladder for higher Common grades is Part 31, Table 9.1 (Area 9.1). (Canon Amendment 2026-12-15)
 
 **Rule 6.4.1 — Attempting Higher-Grade CPM with Insufficient Technology:** Technology cannot safely convert CPM at grades above what its CI Technology level allows. Attempting higher-grade CPM in insufficient systems causes conversion failure with energy release proportional to the CPM grade — potentially catastrophic for the surrounding environment and all nearby cultivators.
 
@@ -1041,7 +1043,7 @@ Technology combat output is classified against cultivation-equivalent power for 
 | Tier 18 | Post-realm-ceiling equivalent | Multi-universal warfare |
 | Tier 19–20 | Narrative-mythological | Dimensional and absolute; these cannot be operational combat tools within governed narrative |
 
-**Rule 8.2.1 — Technology Does Not Override the Individual Combat Tier:** The 3-Level Rule (Part 3, Area 7.2) applies to individual cultivation vs. cultivation combat. Technology augmentation does not transform a cultivator's individual combat tier. A Tier 5 weapon in the hands of a Mortal Tier 1 cultivator provides equipment-level advantage and may produce significant destructive output — but it does not make the cultivator a Xiantian-equivalent combatant. Part 5 adjudicates individual combat tier and technology-augmented output separately.
+**Rule 8.2.1 — Technology Does Not Change the Cultivation Tier:** The 3-Level Rule (Part 3, Area 7.2) applies to individual cultivation vs. cultivation combat. Technology augmentation never changes a cultivator's cultivation tier; it raises effective combat tier by at most one step above the cultivator, that step never crosses a Major Realm, and Model B combat output never passes Core Formation (Canon Amendment 2026-12-14). A Tier 5 weapon in the hands of a Mortal Tier 1 cultivator provides equipment-level advantage and may produce significant destructive output — but it does not make the cultivator a Xiantian-equivalent combatant. Part 5 adjudicates individual combat tier and technology-augmented output separately.
 
 **Rule 8.2.2 — Technology Deployment vs. Cultivation Combat Are Separate Force Categories:** When both technology and cultivation are active in a conflict, each force category is classified separately under its own Part, and Part 5 Area 7.7 (Combined Force) says how the Chapter Spec decides the outcome and how the win and the loss are written. A battle involving Tier 8 weapons systems AND Divine-realm cultivators requires two-track classification.
 
@@ -1318,7 +1320,7 @@ A: Part 31 Area 10 establishes what technology tier can produce what ambient ene
 | Part 8 ↔ Part 22 | Faction Law — Bidirectional Active | Part 8 governs Part 22 (technology side): technology depth is a primary FPT calculation input; the Technology Axis (TA) tier of a faction determines its technology-side FPT component; Science/Technology Factions (STF, Part 22 Area 9.2) are organized around Part 8's 14-domain taxonomy — each STF faction is classified by which technology domains it specializes in and at what level; technology faction tier ceilings are bounded by the Part 8 Technology Ceiling law (P8-2) as governed by the faction's containing civilization CCT; weapon and sensor technology deployed by Military/Security and Space Force factions (MSF, SPC) are classified using Part 8 Area 8.2 Technology Force Category table. Part 22 governs Part 8 (organizational context): faction control of technology infrastructure, technology-sector monopolies, research faction politics, factional competition as technology advancement driver, and technology-base of territorial power are governed by Part 22; technology tier differences between factions are a primary FPT gap mechanism |
 | Part 8 ↔ Part 25 | Culture and Social Law — Bidirectional Active | Technology paradigm (Part 8's 20-tier scale) is the primary structural determinant of the Technology Axis of Cultural Formation (TA-C) in Part 25's Five Cultural Formation Axes. A civilization's technology tier does not merely determine capability — it determines what counts as primitive, modern, and advanced in cultural terms: a CTD-5 civilization views interplanetary travel as routine life, while a CTD-2 civilization views electrical power as a cultural achievement. Part 8's technology type domains map to cultural identity axes: Type 9 Transportation Technology determines whether "travel culture" means walking, riding, or FTL gate-hopping; Type 2 Information Technology determines whether knowledge culture is oral, print, or digital; Type 12 Cultivation Integration Technology determines whether technology is culturally separable from cultivation practice. The Access Stratification dynamic in Part 8 (Technology Ceiling creates different access tiers within a civilization) creates Part 25's culture-of-access tensions: the cultural gulf between a citizen who has access to Tier 5 medical technology and one who does not is a Part 25 social stratification event governed by Part 25 Area 13 (Technology-Culture Interface). The Technology-as-Identity cultural phenomenon (Part 25 Area 8) — where some civilizations treat technology as their primary identity marker while others treat it as corruption or pragmatic tool — shapes Part 8 Type 12 CI Technology adoption rates within civilizations; the cultural resistance to technology integration in cultivation-dominant civilizations is a Part 25 cultural governance matter that feeds back into the Soft Correspondence Tendency Table (Part 31 Area 13.2) explanations for why cultivation-dominant civilizations tend toward lower technology tiers |
 | Part 8 → Part 27 | Consequence Law — Active | Technology failure events, technology-caused harm, and technology misuse consequences governed by Part 27 |
-| Part 8 ↔ Part 28 | Creative Flexibility Law — Bidirectional | The technology tier architecture, the 20-level domain classification framework, the Technology Ceiling principle, and the Type 8 Military domain weapon tiers are all Part 28 Locked Canon — no creative act may produce a technology output that exceeds the civilization's governed technology ceiling without the Part 28 authorization that Part 28 Area 9.2 (Tier 2 list) and Areas 27.1 and 36.2 of this Part require (Canon Amendment 2026-12-12); technology product names, company names, technology brand names, and named technology models are Part 28 Negotiable Canon; Part 28's simultaneous compliance mandate (P28-2) requires Part 8 consultation for every creative act involving a technology object, vehicle, weapon, or system — technology tier placement is always checked against Part 8 before prose execution |
+| Part 8 ↔ Part 28 | Creative Flexibility Law — Bidirectional | The technology tier architecture, the 20-level domain classification framework, the Technology Ceiling principle, and the Type 8 Military domain weapon tiers are all Part 28 Locked Canon — no creative act may produce a technology output that exceeds the civilization's governed technology ceiling without a narrative justification for the exceptional circumstance (technology transfer, ancient ruin, etc.; enough at two or more tiers above, Area 36.2 Step 3) or the Part 28 authorization that Part 28 Area 9.2 (Tier 2 list) and Area 27.1 of this Part describe (Canon Amendment 2026-12-15); technology product names, company names, technology brand names, and named technology models are Part 28 Negotiable Canon; Part 28's simultaneous compliance mandate (P28-2) requires Part 8 consultation for every creative act involving a technology object, vehicle, weapon, or system — technology tier placement is always checked against Part 8 before prose execution |
 | Part 8 → Part 30 | Novel Macro Story Law — Active | Part 30 provides story rhythm and escalation pacing guidance and adds a separate Phase narrative ceiling on what appears on the page (Phase 1: Tier 3 operational, Tier 6 Firmament Lock cap; one narrow villain-side exception, Canon Amendment 2026-10-19); Part 8, Area 5 governs the in-world Technology Ceiling as a function of civilization tier, which Part 30 does not set or change (two layers, Area 4.4 and Area 24.2); the Soft Correspondence Tendency Table is governed by Part 31 Area 13 |
 | Part 8 ↔ Part 31 | Cultivation-Technology Synergy Law, Bidirectional Active | Part 8 holds the technology-side thresholds for the integration models (Area 6), the CI Technology level each CPM state needs (Area 6.4) and the Technology Ceiling (P8-2); Part 31 governs every synergy output produced when those thresholds are met (Part 31 Areas 5, 7, 8 and 9), the Soft Correspondence Tendency Table (Part 31 Area 13), the ambient-energy effects of Energy Technology (Part 31 Areas 9.2 and 10), the lowest fuel that drives each CI level (Part 31 Table 9.1) and the narration standards for synergy (Part 31 Area 17); where Part 31 holds a copy of the Area 6.4 table and the copies differ, Area 6.4 governs (Area 21.5) |
 | Part 8 → Part 23 | Affiliation Law — Active | Technology licensing affiliations (Part 23 Area 19.2) are governed by Part 8 tier definitions — the licensing faction's technology tier determines what it can offer; the Technology Ceiling (Part 8 P8-2) applies to all technology transfer in trade alliance affiliations regardless of treaty terms; standard compatibility agreements (Part 23 Area 19.2) between technology factions create affiliation dependencies governed by Part 8's technology interface standards; STF and ACR faction affiliation strategies are shaped by their technology tier position relative to rival factions |
@@ -1446,7 +1448,7 @@ Unknown from Part 8's governance perspective. Whether Absolute Intelligence cons
 
 ### 15.8 — Domain 8 (Military & Defense): Rules and Disambiguation
 
-**Rule 15.8.1 — Weapons Are Held to the Technology Ceiling:** Military technology cannot be deployed at a tier above the civilization's Technology Ceiling without Part 28 authorization, even through exceptional investment. Rule 5.1.1's one-tier tolerance applies — a civilization can have military technology at most one tier above its majority-domain level in military specifically. That one-tier tolerance is the ceiling for military technology; a weapon above it needs the Part 28 authorization that Area 36.2 Step 3 describes (Canon Amendment 2026-12-12).
+**Rule 15.8.1 — Weapons Are Held to the Technology Ceiling:** Military technology cannot be deployed at a tier above the civilization's Technology Ceiling through exceptional investment alone; it needs a narrative justification for the exceptional circumstance (technology transfer, ancient ruin, etc.; Area 36.2 Step 3) or Part 28 authorization. Rule 5.1.1's one-tier tolerance applies — a civilization can have military technology at most one tier above its majority-domain level in military specifically. That one-tier tolerance is the ceiling for military technology; a weapon above it needs the justification or authorization that Area 36.2 Step 3 describes (Canon Amendment 2026-12-15).
 
 **Rule 15.8.2 — Stellar Detonation as Narrative Event:** Stellar weapons capable of triggering stellar events (Level 8 Military) are narrative-weight events, not tactical tools. A stellar detonation event is equivalent in narrative weight to a cultivation combat incident beyond the Divine Sea Realm (not defined). Part 2 (Novel Book Structure Law) governs the prose requirements for depicting such events. They are not routine deployments even in a Tier 8 civilization.
 
@@ -1875,13 +1877,13 @@ This table provides the per-tier threat capability summary for use by authors wh
 
 | CPM State | Technology Level Required | Safe Conversion Range | Notes |
 |---|---|---|---|
-| Power Crystal (all grades) | Level 3 minimum | 20–40% | First viable CPM-technology interface |
-| Gem (all grades) | Level 4 minimum | 40–55% | Requires advanced shielding |
-| Shard (all grades) | Level 5 minimum | 55–70% | Molecular precision required |
-| Core (all grades) | Level 8 minimum | 70–85% | Atomic-scale precision; Level 5–7 systems fail |
+| Power Crystal (Grade 1 entry) | Level 3 minimum | 20–40% | First viable CPM-technology interface |
+| Gem (Grade 1 entry) | Level 4 minimum | 40–55% | Requires advanced shielding |
+| Shard (Grade 1 entry) | Level 5 minimum | 55–70% | Molecular precision required |
+| Core (Grade 1 entry) | Level 8 minimum | 70–85% | Atomic-scale precision; Level 5–7 systems fail |
 | Divine Liquid | Level 11 minimum | 85–95% | Spacetime interaction; lower levels catastrophically fail |
 
-*Area 6.4 owns this table. This copy is a quick reference, and Part 31 Area 9.1 holds a second copy; if a copy differs from Area 6.4, Area 6.4 governs.*
+*Each level is the Grade 1 entry level; the grade ladder is Part 31, Table 9.1. (Canon Amendment 2026-12-15) Area 6.4 owns this table. This copy is a quick reference, and Part 31 Area 9.1 holds a second copy; if a copy differs from Area 6.4, Area 6.4 governs.*
 
 Rare to Mythic specimens need one CI Technology level above the minimum shown (Area 6.4).
 
@@ -2150,7 +2152,7 @@ Determine by: sort the 14 domain levels from highest to lowest and take the 7th 
 Determine by: Part 3 realm ladder. This is independent of the technology tier.
 
 **Question 3: Is the technology claim within the civilization's Technology Ceiling?**
-Technology Ceiling = Civ tier + one-tier tolerance (at most 3 domains). If the claim exceeds the ceiling: not valid without Part 28 authorization.
+Technology Ceiling = Civ tier + one-tier tolerance (at most 3 domains). If the claim is two or more tiers above the civilization tier: not valid without a narrative justification for the exceptional circumstance (technology transfer, ancient ruin, etc.; Area 36.2 Step 3) or Part 28 authorization. One tier above in more than three domains: not valid without Part 28 authorization. (Canon Amendment 2026-12-15)
 
 **Question 4: If the claim involves cultivation-technology integration, what integration model is being claimed?**
 Check technology-side threshold (Area 6.2) and cultivation-side threshold (Part 7, Area 6.2). Effective model = lower threshold of the two.
@@ -2341,15 +2343,15 @@ A combined reference integrating technology tier, civilization tier, population 
 | CI Tech Level | Integration Model Unlocked | CPM Handled | Max Conversion Efficiency |
 |---|---|---|---|
 | Level 1–2 | Pre-integration (sensing/containment only) | Power Crystal containment | 0% conversion |
-| Level 3 | Model A (Parallel) | Power Crystal (all grades) | See Area 6.4 |
-| Level 4 | Model A–B | Gem (all grades) | See Area 6.4 |
-| Level 5–6 | Model B | Shard (all grades) | See Area 6.4 |
-| Level 7 | Model B–C (transition) | Shard (all grades) | See Area 6.4 |
-| Level 8–9 | Model C | Core (all grades) | See Area 6.4 |
-| Level 10 | Model C–D (transition) | Core (all grades) | See Area 6.4 |
+| Level 3 | Model A (Parallel) | Power Crystal (Grade 1 entry) | See Area 6.4 |
+| Level 4 | Model A–B | Gem (Grade 1 entry) | See Area 6.4 |
+| Level 5–6 | Model B | Shard (Grade 1 entry) | See Area 6.4 |
+| Level 7 | Model B–C (transition) | Shard | See Area 6.4 |
+| Level 8–9 | Model C | Core (Grade 1 entry) | See Area 6.4 |
+| Level 10 | Model C–D (transition) | Core | See Area 6.4 |
 | Level 11–20 | Model D | Divine Liquid | See Area 6.4 |
 
-In the rows above, "all grades" means all Common grades: a Rare to Mythic specimen needs one CI Technology level above the minimum for its state (Area 6.4, Rule 6.4.3).
+In the rows above, each state's entry level serves its Grade 1; higher Common grades follow the grade ladder in Part 31, Table 9.1, and a Rare to Mythic specimen needs one CI Technology level above the entry level for its state (Area 6.4, Rule 6.4.3). (Canon Amendment 2026-12-15)
 
 *For CPM interface minimums (Core = CI Level 8, Divine Liquid = CI Level 11), affinity-typed outputs, and full synergy capability per level: **Part 31, Area 9**.*
 

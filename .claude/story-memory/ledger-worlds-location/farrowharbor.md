@@ -9,7 +9,7 @@
 
 > **Depth standard: Proportionality Exception.** Only what is established. **Nothing is inferred.**
 >
-> **Azure Sky coastal entity.** The Azure Sky Kingdom holds a southern coast and a standing fleet (`ledger-worlds-location/azure-sky-kingdom.md` §5.1, `azure-sky-military.md`). **Gale's Long Coast, Long Coast Fleet, Shipwrights' Order, harbor-lords and Long Coast Warden are cited nowhere in this file**: they are that kingdom's, on its **eastern** maritime frontier.
+> **Azure Sky coastal entity.** The Azure Sky Kingdom holds a southern coast and a standing fleet (`ledger-worlds-location/azure-sky-kingdom.md` §5.1, `azure-sky-military.md`). **Gale's Long Coast, Long Coast Fleet, Shipwrights' Order, harbor-lords and Long Coast Warden are cited nowhere in this file**: they are that kingdom's, on its **southern** maritime frontier (Author ruling 2026-12-15).
 
 ---
 
@@ -80,7 +80,7 @@ The islets are the port's defence and its character at once: **an approach no on
 
 | # | Open item | Status |
 |---|---|---|
-| 1 | The sea Farrowharbor faces; its coastal geography; distance from Azorion | **The sea: resolved, the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); the Lyraen delta lies about 200 km east along the coast (same ruling). **Its other coastal geography and the distance from Azorion: not established; not inferred** |
+| 1 | The sea Farrowharbor faces; its coastal geography; distance from Azorion | **The sea: resolved, the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation)); the Lyraen delta lies west along the coast (Author ruling 2026-12-15; the about 200 km is in DIST-015). **Its other coastal geography and the distance from Azorion: not established; not inferred** |
 | 2 | Fleet strength, ship classes, named vessels, shipyards, any Part 32/33 entity | **NOT ESTABLISHED. No vessel is named and no naval rank ladder or address vocabulary exists** — see `azure-sky-military.md`; **none may be coined** |
 | 3 | Population, governance, founding, Part 13 classification, CS%/TS% | Not established; kingdom figures **not inherited** |
 

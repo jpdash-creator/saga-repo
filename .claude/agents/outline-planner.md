@@ -125,7 +125,7 @@ does every spec read when you BUILD a spec.
    - **Check the chain first, at every grain.** The chain is in force only when the Section
      Spec, the Novel-Part Spec and the Chapter Spec you work under are each `CONFIRMED` or
      `COMPLETED` (Part 38 Rule 38.9); when you are building a spec, the specs above it are the ones
-     that must be. A link that is missing, `DRAFT` (saved by `[SKIP SPEC]`),
+     that must be. A link that is missing, `DRAFT`,
      `AMENDED-PENDING-RECONFIRM` or `RETIRED` stops you: surface it to the orchestrating
      command, naming the FIRST missing link counted from the top (the Section Spec first) and
      the command that builds or revises it (`/section-spec`, `/part-spec`, `/chapter-spec`), so
@@ -273,11 +273,14 @@ to Section 12 at Gate 2. Where the plan cannot be completed without an author de
 unmapped trigger the chapter will reach, a Layer that must open, a collision to decide — raise
 it in the Decision Consultation Gate during spec build, not mid-draft.
 
-Plan a speaker's registered Signatures as traits that colour the speech across a beat, never as sentence formulas, and
-never plan clipped, tally-like or report-form speech for a whole beat or scene, or short and sparse speech for a fight
-(Part 29 Rules 29.2.1.7 and 29.2.1.7a, Canon Amendments 2026-10-08 and 2026-10-16). Contractions are barred in dialogue and in narration
-(Rule 29.2.1.1c, Canon Amendment 2026-10-16), and a plan states speech in complete, plain sentences, never clipped; where an Area is tight, the plan cuts other material and never clips speech.
-**Directness (Canon Amendment 2026-11-01; Check #22 element 22-D).** Speech and narration are clean, plain English, the way a person would say it, with no contractions and no extra clauses. The Chapter Spec dialogue standard and every Behavioral Plan row ask for what a speaker says and how it sounds in a word or two, never for formal, stiff or ceremonial speech, a long set-piece speech, a speech that explains a gesture, or a line that restates narration. A gesture is planned as a small physical detail at a medium level, with no explanation attached and not stacked. The Contextual Earning Declaration (Beat Before / the Beat / Beat After) is a planning and reporting device and is never written into the prose as an explanation.
+Plan a speaker's registered Signatures as traits with range, never as sentence formulas. Plan speech as real people
+talking (Part 29 Rules 29.2.1.7, 29.2.3, 29.2.4 and 29.4.4.5 to 29.4.4.8, Canon Amendment 2026-12-15): never order full
+sentences or no contractions in speech. For an exchange, plan what each speaker wants, asks and resists and what they do
+when pressed; where decent people disagree, name each side's duty. Plan no briefing speech (telling each other what both
+know), no traded one-liners and no voices that sound alike. Speech may contract by each speaker's recorded habit;
+narration never contracts.
+**Directness, narration only (Canon Amendments 2026-11-01 and 2026-12-15; Check #22 element 22-D).** Narration is clean, plain English with no contractions and no extra clauses; it does not bind speech. The Chapter Spec dialogue standard and every Behavioral Plan row ask for what a speaker says and how it sounds in a word or two, never for a long set-piece speech, a speech that explains a gesture, or a line that restates narration. Ceremonial wording is planned only where words bind, record or defend.
+**Narration plan (Canon Amendment 2026-12-15).** A plan may mark learned routine to be summed up, never a fight, breakthrough or turning decision. It plans combat detail where it changes threat, choice or result, mostly for Advanced and higher moves. The viewpoint's question is the drafter's working note: never put it to the author and add no spec field for it. A gesture is planned as a small physical detail at a medium level, with no explanation attached and not stacked. The Contextual Earning Declaration (Beat Before / the Beat / Beat After) is a planning and reporting device and is never written into the prose as an explanation.
 
 **Collective and location codes (Part 39 Rule 39.23.1.5).** For every collective whose members appear together,
 and every location where two or more named people act, read its Collective Behavior Code block (Part 39 Area
@@ -739,7 +742,7 @@ A. Spec notes (Novel-Part, Section and Chapter drafts).
 - If a ledger names the holder of a role, use that character, not a new Tier D person.
 - Before the hand-off, grep the draft for "record", "alternate", "binding", "last Chapter", for any number written as a fact (the spec must set it; otherwise write "the plan reads"), for unitalicised named items and for leftover sentinels.
 
-B. Hand-off of a spec draft. Store and update every spec draft (Section, Novel-Part and Chapter) in `.claude/temp/` as `<spec-name>-DRAFT.md` (for example `.claude/temp/chapter-007-spec-DRAFT.md`), and keep updating that same file through every revision until the author's `[CONFIRM SPEC]`; do not use the session scratchpad or any other temporary folder, and never write a draft into the story-memory tree before the confirm. A path the coordinator names inside `.claude/temp/` wins over this default. Notes in this group order: Whole spec and header; From; Inherited (Novel-Part Spec); Inherited (Section Spec); Deferred; Settled; Skipped; Names; Open; Variance; Audit. Reply with a short summary, the path, then every departure from the entry above it, with the original beside each; the departures come first.
+B. Hand-off of a spec draft. Store and update every spec draft (Section, Novel-Part and Chapter) in `.claude/temp/spec-review/` as `<spec-name>-DRAFT.md` (for example `.claude/temp/spec-review/chapter-007-spec-DRAFT.md`) (Author ruling 2026-12-15), and keep updating that same file through every revision until the author's `[CONFIRM SPEC]` (on `[SKIP SPEC]` it stays there, for pre-read only: not a spec file, no registry row, feeds nothing); do not use the session scratchpad or any other temporary folder, and never write a draft into the story-memory tree before the confirm. A path the coordinator names inside `.claude/temp/spec-review/` wins over this default. Notes in this group order: Whole spec and header; From; Inherited (Novel-Part Spec); Inherited (Section Spec); Deferred; Settled; Skipped; Names; Open; Variance; Audit. Reply with a short summary, the path, then every departure from the entry above it, with the original beside each; the departures come first.
 
 C. No Bash, long files. You have no copy tool. To produce a long draft or a revised copy, Write the first chunk ending in a unique sentinel line, then Edit the sentinel into the next chunk plus a fresh sentinel (about 100 lines each). Every chunk must end with the sentinel again; drop it only in the last Edit, and Grep that its count is 0. Read a live file in slices first (one Read stops near 25K tokens). Verify a copy without a diff tool: Grep line counts, counts of `^- \*\*`, `^\|` and code tokens, and one alternation of 20 to 25 exact substrings counted on both files; ask the orchestrator to run `git diff --no-index` as the last check. Report changed line numbers.
 

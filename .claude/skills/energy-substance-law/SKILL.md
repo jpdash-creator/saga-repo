@@ -147,7 +147,7 @@ Power Crystals hold **unstructured energy** — the energy has condensed into ma
 | Grade 9 | Monarch | Monarch-level battle, or a Monarch's long residence |
 | Rare to Mythic | Monarch (Summit) | By class (Area 4.5): Rare from Xiantian-zone natural condensation, Epic from Core Realm emission condensation, Legendary from Divine-zone formation, Ancient and Mythic as Area 4.5 sets |
 
-A Grade 1 Power Crystal used by a Xiantian cultivator is still technically usable but far below optimal — the energy density is too low to meaningfully affect their reserves. A Grade 9 Power Crystal used by a Mortal Tier 1 cultivator in the Unawakened or Skin stage causes immediate harm. Full mismatch rules are in Area 7.3 (a cultivator's own grade gap) and Area 8.2 (non-cultivators and bystanders).
+A Grade 1 Power Crystal used by a Xiantian cultivator is still technically usable but far below optimal — the energy density is too low to meaningfully affect their reserves. A Grade 9 Power Crystal used by a Mortal Tier 1 cultivator in the Unawakened or Skin stage causes immediate harm. Full mismatch rules are in Area 7.3 (a cultivator's own grade gap) and Area 8.2 (non-cultivators and bystanders; nearness to a Core follows Area 2.4, Canon Amendment 2026-12-14).
 
 **Cultivation Applications:**
 - *Minor Recovery:* Restores small amounts of qi between training sessions. Does not address serious depletion.
@@ -290,11 +290,11 @@ The self-sustaining circulation means a Core's energy supply is theoretically in
 **Cultivation Applications:**
 - *Realm Crossing at Core Realm and Above:* Cores are the minimum-required substance for assisting Core Realm breakthrough events (Core Formation onward). The sustained self-generating energy output provides the continuous support needed for the hours-long Core Formation breakthrough process. Lower-state substances deplete before the process completes. Cores sustain it. Attempting Core Realm breakthrough without Core substance support is possible but significantly more dangerous.
 - *Stabilizing Extended Breakthroughs:* Core Solidification to Divine Transformation is among the most prolonged and dangerous realm crossings. A Core's continuous energy generation provides the stabilizing flow that prevents collapse during the extended crisis phase of this transition.
-- *Fuel for Fusion Preparation:* Core-state energy is the minimum energy substrate for Fusion technique preparation (Part 6, Area 10; Part 7). The self-sustaining energy output provides the uninterrupted flow required to maintain Fusion structure during the preparation phase.
+- *Fuel for Fusion Preparation:* The self-sustaining energy output provides the uninterrupted flow required to maintain Fusion structure during the preparation phase (Canon Amendment 2026-12-14).
 - *Continuous Cultivation Enhancement:* Unlike all lower states, a Core in constant proximity provides ongoing passive cultivation enhancement — not a surge but a sustained elevation of ambient energy density that meaningfully accelerates cultivation growth over time.
 
 **Hazard Profile:**
-- The self-sustaining energy field is dangerous to all beings two or more Major Realms below the realm the Core is tuned to. A Grade 3 Core in the presence of a Mortal T1 cultivator causes internal pressure damage within minutes of proximity.
+- The self-sustaining energy field is dangerous to all beings two or more Major Realms below the realm the Core is tuned to. A Grade 3 Core in the presence of a Mortal T1 cultivator causes internal pressure damage within minutes of proximity. Being near a Core is safe for any being not that far below; handling (touching or using) a Core follows the Core row of Area 8.2 (Canon Amendment 2026-12-14).
 - **Internal Reversal:** Forcing a Core's circulation system to merge with an incompatible cultivator's qi system causes the Core's circulation to drive energy backwards through the cultivator's meridians. This is the most dangerous substance-related injury in the system and can permanently destroy meridian pathways (Area 8.5).
 - Cores alter the local environment over time — continuous Core proximity accelerates the cultivation of anyone nearby, including unintended bystanders. This creates responsibility obligations in populated settings.
 
@@ -681,7 +681,7 @@ Absorption is a cultivation skill, not an automatic consequence of contact. Cult
 
 Four conditions must be met for safe absorption:
 
-1. **Realm Compatibility:** The substance grade must fall within the cultivator's safe absorption range (Area 7.3 governs a cultivator's own grade gap; Area 8.2 governs non-cultivators and bystanders).
+1. **Realm Compatibility:** The substance grade must fall within the cultivator's safe absorption range (Area 7.3 governs a cultivator's own grade gap; Area 8.2 governs non-cultivators and bystanders, except that nearness to a Core follows Area 2.4 (Canon Amendment 2026-12-14)).
 2. **Internal Stability:** The cultivator's qi must be in a stable, non-turbulent state before absorption. Attempting absorption while in qi turbulence, mid-technique, or in psychological agitation significantly increases risk.
 3. **Environmental Stability:** Absorption ideally occurs in a location with stable ambient qi and minimal competing energy fields. Combat environments, spiritually disturbed locations, and locations with conflicting energy signatures (multiple opposing affinity energies in close proximity) all increase absorption risk.
 4. **Pacing:** Absorption rate must match the cultivator's processing capacity. Rushing absorption is the primary cause of overdose. There is no cultivation virtue in fast absorption — slow, deliberate absorption extracts the same total energy with far less risk.
@@ -836,7 +836,7 @@ Part 3's damage and recovery rules (Area 8) govern how these injuries are narrat
 | Core substance (any grade) | Lethal within minutes | Immediate severe harm; Internal Reversal risk | Safe | Full benefit |
 | Divine Liquid | Instantly lethal | Instant meridian incineration below Divine Transformation | Heaven Treading and above: safe by direct absorption; Divine Transformation and Sea Formation: safe only through a Part 12 relic (Area 2.5) | Full benefit for compatible Divine sub-realm |
 
-Area 7.3 governs a cultivator's own grade gap; this table governs non-cultivators and bystanders.
+Area 7.3 governs a cultivator's own grade gap; this table governs non-cultivators and bystanders. Its Core row applies to handling (touching or using) a Core; being near one is safe unless the being is two or more Major Realms below the realm the Core is tuned to (Area 2.4) (Canon Amendment 2026-12-14).
 
 ### 8.3 — Beast Attraction
 

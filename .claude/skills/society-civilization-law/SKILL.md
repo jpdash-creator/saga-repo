@@ -63,7 +63,7 @@ A civilization's Location Axis is determined by what territory it *structurally 
 
 ### P21-8 — Advancement Requires All Five Axes
 
-CCT advancement to a new Tier requires all five axes to have reached or surpassed the minimum threshold for that Tier (SA-0 and SA-1 excepted), with one allowance: CA, TA, EA or LA may lag its threshold by up to two levels (Rule 4.1.1). No civilization can achieve CCT-N status while CA, TA, EA or LA falls more than two levels below the minimum threshold for CCT-N. Extraordinary strength in one axis cannot substitute for structural deficiency in another.
+CCT advancement to a new Tier requires CA, TA, EA and LA to have reached or surpassed the minimum threshold for that Tier; no Tier requires a minimum SA level, though SA counts in the synthesis formula (Area 4.2) (Canon Amendment 2026-12-15). There is one allowance: CA, TA, EA or LA may lag its threshold by up to two levels (Rule 4.1.1). No civilization can achieve CCT-N status while CA, TA, EA or LA falls more than two levels below the minimum threshold for CCT-N. Extraordinary strength in one axis cannot substitute for structural deficiency in another.
 
 ### P21-9 — Regression Is Governed Law
 
@@ -417,7 +417,7 @@ The Composite Civilization Tier is bounded from above by the lowest single axis 
 
 **Rule 4.1.2 — Soft Pull:** If two or more of CA, TA, EA and LA are at the minimum value (tied for lowest), the CCT cannot exceed the lowest by more than 1 tier.
 
-**Rule 4.1.3 — SA Special Case:** SA-0 does not hard-cap the CCT. A civilization with SA-0 (pure cultivation or pure technology) may still achieve high CCT, but with a CCT cap of [average of the four non-SA axes], rounded down. SA-0 civilizations cannot exceed CCT-14 under any circumstances — at extreme cosmic scales, the inability to integrate becomes a structural limitation. An SA-0 or SA-1 civilization is not held to the Min SA column of Area 5 or to the SA part of Area 9.2 item 1; for an SA-0 civilization the CCT-14 cap is its only limit from SA.
+**Rule 4.1.3 — SA Special Case:** No CCT requires a minimum SA level; SA counts where it enters the synthesis formula (Area 4.2). An SA-0 civilization (pure cultivation or pure technology) has a CCT cap of [average of the four non-SA axes], rounded down. (Canon Amendment 2026-12-15)
 
 ### 4.2 — The Synthesis Formula
 
@@ -438,7 +438,7 @@ Identify the range (highest minus lowest of CA, TA, EA and LA; SA is not part of
 
 **Step 3 — Synthesis Floor Check:**
 
-The final CCT = Base − Penalty, subject to Rule 4.1.1 (hard floor cap), Rule 4.1.2 (soft pull), Rule 4.1.3 (SA special case) and the Min SA column of Area 5.
+The final CCT = Base − Penalty, subject to Rule 4.1.1 (hard floor cap), Rule 4.1.2 (soft pull), Rule 4.1.3 (SA special case). No minimum SA level applies (Canon Amendment 2026-12-15).
 
 **Step 4 — Rounding and Banding:**
 
@@ -468,9 +468,9 @@ CCT is not a fixed value — civilizations change. For narrative purposes:
 
 ## Area 5 — CTD Minimum Axis Thresholds
 
-Each Civilization Tier Designation requires minimum axis values across all five axes. These are the structural requirements — what a civilization must have achieved to be classified at that CTD; CA, TA, EA and LA may lag their minimums by up to two levels (Rule 4.1.1).
+Each Civilization Tier Designation requires minimum values on CA, TA, EA and LA; no CTD requires a minimum SA level, and the SA column below is typical only (Canon Amendment 2026-12-15). These are the structural requirements — what a civilization must have achieved to be classified at that CTD; CA, TA, EA and LA may lag their minimums by up to two levels (Rule 4.1.1).
 
-| Designation | CCT | Min CA | Min TA | Min EA | Min LA | Min SA (not required of SA-0 or SA-1 civilizations, Rule 4.1.3) | Character Summary |
+| Designation | CCT | Min CA | Min TA | Min EA | Min LA | Typical SA (not required, Canon Amendment 2026-12-15) | Character Summary |
 |---|---|---|---|---|---|---|---|
 | Subsistence | 1 | CA-1 | TA-1 | EA-1 | LA-1 | SA-0 | Pre-institutional; subsistence-scale |
 | Formative | 2 | CA-2 | TA-2 | EA-2 | LA-2 | SA-0 | Early organization; first structural form |
@@ -525,7 +525,7 @@ Types are named using the structure: **[Dominant Axis]-[Character]**.
 - Economic infrastructure often underdeveloped relative to cultivation infrastructure
 - Susceptible to technology-based warfare from equivalently-tiered or lower-tiered TA-dominant civilizations
 
-**Characteristic Tiers:** CS-Type is most common at Solarian through Galactic for cultivation-rich regions. Above Galactic, SA requirements force CS-Type civilizations to develop TA or stagnate.
+**Characteristic Tiers:** CS-Type is most common at Solarian through Galactic for cultivation-rich regions. Above Galactic, CS-Type civilizations usually develop TA or stagnate; no SA level is required (Canon Amendment 2026-12-15).
 
 **Example SA Profile:** CS-Type at Stellar (CCT-7) typically has SA-4 to SA-5 — early coordination, CPM as fuel, but not deep integration.
 
@@ -544,7 +544,7 @@ Types are named using the structure: **[Dominant Axis]-[Character]**.
 **Vulnerabilities:**
 - Zero or minimal CI Technology — SA-0 or SA-1 by definition; locked out of synergy categories
 - Cannot access CPM-based energy, soul-sense research advantages, or Sacred Ground environments
-- Absolute upper CCT limit of CCT-14 when SA is 0 (SA-0 cap rule, Area 4.1.3) unless cultivation is adopted (Canon Amendment 2026-12-12)
+- CCT cap at SA-0 of the average of the four non-SA axes (Rule 4.1.3); no SA level is required by any tier (Canon Amendment 2026-12-15)
 - Vulnerable to soul-sense intelligence and perception advantages of CS-Type civilizations at equivalent tier
 
 **Characteristic Tiers:** TS-Type appears across all CCT levels. Many civilizations that have never encountered cultivation remain TS-Type indefinitely. Some TS-Type civilizations transition to Balanced-Path once they achieve first contact with cultivation knowledge.
@@ -869,7 +869,7 @@ Each axis advances through distinct mechanisms:
 
 CCT advancement (moving from one Designation to the next) is one of the most significant events in a civilization's history. It requires:
 
-1. All five axis minimums for the target CTD are sustained (Area 5 table), allowing the two-level lag on CA, TA, EA and LA that Rule 4.1.1 permits.
+1. The CA, TA, EA and LA minimums for the target CTD are sustained (Area 5 table), allowing the two-level lag that Rule 4.1.1 permits; there is no SA minimum (Canon Amendment 2026-12-15).
 2. The synthesis formula (Area 4.2) produces a result at or above the target CCT level.
 3. The new axis state has been sustained for at least two generations (Rule 4.4.2).
 
@@ -1067,7 +1067,7 @@ When depicting interaction between civilizations of significantly different CCT 
 
 ### 15.1 — CCT as the Primary Synergy Gate
 
-The CCT (CCT-1 through CCT-20) is the tier reference of Part 31's Civilization Tier Synergy Access Table (Part 31 Area 8), which names tiers by CTD. Each row gives the most integrated model the tier can support (Part 31 Rule 8.1); the SA values that go with a tier are set by the Area 5 minimums and Area 2.5:
+The CCT (CCT-1 through CCT-20) is the tier reference of Part 31's Civilization Tier Synergy Access Table (Part 31 Area 8), which names tiers by CTD. Each row gives the most integrated model the tier can support (Part 31 Rule 8.1); the typical (not required) SA values that go with a tier are shown in Area 5 and Area 2.5 (Canon Amendment 2026-12-15):
 
 | Designation (CCT) | Synergy Access (Part 31 Area 8) |
 |---|---|

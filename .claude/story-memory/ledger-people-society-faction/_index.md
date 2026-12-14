@@ -64,7 +64,7 @@
 3. **Ideological Orientation** — Part 20 category and variant; named doctrinal texts or slogans where applicable.
 4. **Membership Size Class** — Part 22 Scale Code.
 5. **Resource Class** — treasury, territorial holdings, cultivation/technology assets, named material advantages.
-6. **Governance Archetype** — hierarchical / decentralized / cell / consensus / autocratic / hybrid (per Part 22).
+6. **Governance Archetype** — Autocracy / Council Oligarchy / Meritocracy / Democracy (Internal) / Hereditary Succession / Electoral Appointment / Contract-Based Authority / Theocratic Authority, or a hybrid (per Part 22 Area 22.1) (Canon Amendment 2026-12-15).
 7. **Public Face** — what the faction presents to outsiders; official narratives.
 8. **Private Reality** — what insiders know that outsiders do not; internal tensions, secret doctrines, hidden costs of membership.
 9. **Known Rivals and Allies** — Part 23 affiliation positions; named rivalries with specific origin events; named alliances with specific terms.

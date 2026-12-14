@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Palace Workroom (a small room on the household side of the Azure Sky Palace, within the royal seat)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-14
 **Ledger Version:** v1.0
 
 ---
@@ -88,6 +88,6 @@ None established. Tools hang on the pegs and small parts of metal and pale wood 
 
 ## Collective Behavior Code (Part 39 Layer L19) (B/L)
 
-**Code Status:** Not yet registered
+**Code Status:** None, by the author's ruling
 
-The room lies inside the palace complex, whose location-form block (`azure-sky-palace.md`, registered 2026-10-06) covers the complex and says nothing of this room. Whether the room needs a block of its own is OPEN-AUTHOR, and it is decided when a scene first places two or more named characters in the room (Part 37 Area 2.4 addendum). No conduct imposed by the room is established.
+The palace location code (`azure-sky-palace.md`, registered 2026-10-06) covers the complex, including Varys at the threshold in Chapter Spec 1.1.1.001, Area 03. The Peg Room has no separate code and imposes no established conduct. Chapter Spec 1.1.1.001, Section 7 records the author's ruling of 2026-12-11 and 2026-12-13.

@@ -36,7 +36,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Position:** **The southern coast of the Azure Sky Kingdom**, on tidal flats. **The sea it faces is the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `southern-sea.md`), on the one continuous southern shoreline "from Saltmarsh east to Saltmere and Ironshore" (same ruling). **Its relation to Farrowharbor and its distance from Azorion are NOT established** and are not inferred.
+**Position:** **The southern coast of the Azure Sky Kingdom**, on tidal flats. **The sea it faces is the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `southern-sea.md`), on the one continuous southern shoreline "from Saltmarsh east to Saltmere and Ironshore" (same ruling; since the Author ruling 2026-12-15 Saltmere lies west, at the delta, and Ironshore on the south-east coast). **Its relation to Farrowharbor and its distance from Azorion are NOT established** and are not inferred.
 **Travel time:** SKETCH only: see `ledger-worlds-distance/_index.md` DIST-009 (Farrowharbor to Saltmarsh) and DIST-008 (Azorion to Farrowharbor).
 **Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA
 **Dominant Affinity Presence (Part 4):** OPEN-AREA

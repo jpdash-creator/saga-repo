@@ -27,7 +27,7 @@ every Area without exception:
   `.claude/guardrails/quality/guardrail-plain-language.md` — can be fulfilled multiple ways, Part 36 chooses the
   form (Part 36 Area 14.1), and nothing is waived. (plain vocabulary, 2026-10-06) That guardrail now
   also covers clarity and one meaning per word (a special word explained at first use, no jargon wall,
-  figures clear at first read); its Check #22 elements 22-3, 22-6 and 22-8 to 22-11 block, the rest inform. (Directness Rule, 2026-11-01) It also holds the Directness Rule: clean, clear, plain English the way a person would say it, with no extra clauses, no formal or stiff wording, and no stacked or explained gestures; element 22-D lists each round-about line and FAILs at three or more in one Area block.
+  figures clear at first read); its Check #22 elements 22-3, 22-6 and 22-8 to 22-11 block, the rest inform. (Directness Rule, 2026-11-01) It also holds the Directness Rule: clean, clear, plain English the way a person would say it, with no extra clauses, no formal or stiff wording, and no stacked or explained gestures; element 22-D lists each round-about line and FAILs at three or more in one Area block. (Canon Amendment 2026-12-15) Directness binds narration only, never speech; 22-7, 22-9 and 22-11 do not read speech.
   When it can only be fulfilled one way and that way conflicts with the living-scene
   mandate, **the conflict must be escalated via `AskUserQuestion`, through the orchestrating command, before drafting proceeds —
   there is no silent resolution, even for minimal variance.**
@@ -61,6 +61,18 @@ every Area without exception:
   least a few beats in an Area that carries speech (Part 29 Rule 29.4.4.4, Canon Amendment 2026-10-08), still
   information only; the natural-speech standard (Part 29 Rule 29.2.1.7) is read under dimension 16-DP and never FAILs
   on its own.
+- **Speech and narration (Canon Amendment 2026-12-15).** Full sentences are not a rule, speech may contract
+  and narration never does. Dialogue fails only by pattern, under Check #4: three or more instances of one
+  fault (speakers sounding alike, briefing speech, traded one-liners, unanswered lines) in one Area; the same
+  fault recurring across Areas or Chapters is a warning. Speakers may be compared. The review audit questions
+  are report only; "speech as a physical object" is watched and reported and never fails; a retelling across
+  Chapters that changes nothing is reported and never fails. The review's narration points (patient but shorter
+  openings; the viewpoint governs selection, inference and error; image before explanation; repetition only when
+  its function changes; consequence before classification; syntax follows pressure; orientation and fair
+  withholding; narrative distance; a different problem for each viewpoint; cultivation legible through specific
+  consequences; systems that produce evidence) are drafting guidance. A short sentence may break in at an
+  irreversible moment: judged, never counted. The viewpoint's question is the drafter's working note and is not
+  asked of the author. The check count stays 24.
 - **Check #16 dimension 16-J (Area flow review)** reviews the Area against the Area before it,
   as one flow, at every Gate 1: breaks of time, place, point of view or character state
   block; sameness patterns are reported with quoted lines and the author rules

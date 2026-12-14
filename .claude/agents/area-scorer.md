@@ -149,7 +149,8 @@ never directs a prose change.
 | Lecturing (explanation runs) | | | |
 | Even polish (texture and pace) | | | |
 | Feelings named, not felt | | | |
-| One voice for everyone (narration and speakers) | | | |
+| One voice for everyone (narration and speakers; compare speakers with the tags off, Part 29 Rule 29.2.4.1 DF-1) | | | |
+| Speech (briefing speech, traded one-liners, unanswered lines: Part 29 DF-2 to DF-4; report only here) | | | |
 | Openings and closers (this Area; its opening and closing type against the spec lists and the previous Area's; the opening is the first paragraph of narration, never the date line) | | | |
 | Recurring images and callbacks | | | |
 | Vocabulary (words a stranger might stop on; words carrying two meanings in the Area; plain vocabulary, 2026-10-06) | | | |

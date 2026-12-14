@@ -30,6 +30,7 @@ The Gale Kingdom is a sovereign kingdom on the Nine Suns Continent of Saha, imme
 
 **Neighboring Entities:**
 - Azure Sky Kingdom — immediate neighbor; allied; ruled by King Varys and Queen Valia (cross-ref: ledger-worlds-location/azure-sky-kingdom.md)
+- Brackenhold — neighbor; Azure Sky, Gale and Brackenhold meet at Greenhollow Cross, on Azure Sky ground (`[ASKED]` Author ruling 2026-12-15; cross-ref: greenhollow-cross.md). Where on Gale's frontier that point lies is not established
 - Additional neighboring kingdoms — not yet named
 
 **Cultural Association (Part 25):** Cultivation-dominant culture with technology integration; Dragon-Human royal lineage gives the kingdom a distinct species/cultural identity; specific traditions not yet established in prose
@@ -96,9 +97,9 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 
 ### 5.1 — Geographic Extent
 
-The Gale Kingdom occupies the eastern highland and mountain belt of the central Nine Suns Continent, immediately east of Azure Sky Kingdom across the Lyraen River. Its territory climbs from the river bank eastward through the **Stormbreak Foothills**, up into the **Windward Range** (the shared mountain range with Azure Sky — the kingdoms patrol together the named high passes under the Northern Accord), and into the high **Aerie Plateau**, an altitude plateau that is the kingdom's demographic and spiritual heart. Beyond the Aerie Plateau to the east, the kingdom descends through the **Tempest Valleys** (steep cultivation-hardened valleys channeling prevailing easterly winds) to the **Long Coast** — a windward coastline of headlands and sea-cliffs that forms Gale's eastern frontier. **Clarified by the author's ruling of 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)):** the climb from the Lyraen is through the Stormbreak Foothills on the Range's southern side, and the Aerie Plateau lies under the Range's eastern stretch (`windward-range.md` §5.1).
+The Gale Kingdom is the central mountain country of the **Windward Range** (`[ASKED]` Author ruling 2026-12-15), west of Azure Sky Kingdom across the Lyraen River, with the village where the two meet Brackenhold at Azure Sky's north-west corner. Its territory climbs from the river bank through the **Stormbreak Foothills**, up into the Range (the shared mountain range with Azure Sky — the kingdoms patrol together the named high passes under the Northern Accord), and into the high **Aerie Plateau**, an altitude plateau that is the kingdom's demographic and spiritual heart. Beyond the Aerie Plateau the kingdom descends through the **Tempest Valleys** (steep cultivation-hardened valleys channeling prevailing easterly winds) to the **Long Coast** — a windward coastline of headlands and sea-cliffs that forms Gale's southern frontier, on the sea. **OPEN-AUTHOR:** where the Aerie Plateau and the foothills sit against the Range (the 2026-10-18 "Range's southern side" and "eastern stretch" no longer hold), and whether the plateau's easterly wind and the other inner bearings of Gale stand.
 
-Three physiographic zones structure the kingdom: the **Lyraen Frontier** (western river-bank strip shared jurisdictionally with Azure Sky under the Lyraen River Compact), the **Aerie Plateau** (central high-altitude heartland where the royal seat and the principal wind-academies stand), and the **Long Coast** (eastern maritime edge — cliff-top watch-fortresses and storm-wind harbors).
+Three physiographic zones structure the kingdom: the **Lyraen Frontier** (eastern river-bank strip (Author ruling 2026-12-15) shared jurisdictionally with Azure Sky under the Lyraen River Compact), the **Aerie Plateau** (central high-altitude heartland where the royal seat and the principal wind-academies stand), and the **Long Coast** (southern maritime edge — cliff-top watch-fortresses and storm-wind harbors).
 
 ### 5.2 — Founding History
 
@@ -149,7 +150,7 @@ Signature canonical technologies:
 - **Highgale** — the Gale capital city on the Aerie Plateau floor beneath the royal seat (§5.3; cross-ref: highgale.md).
 - **Wind Crossing** — the exposed ritual causeway to the Aerie Palace where ambient wind is said to measure petitioners.
 - **Stormbreak Citadel** — the kingdom's principal frontier fortress on the Lyraen Frontier; garrisoned by a joint wind-cultivation and dragon-lineage order; paired diplomatically with Azure Sky's Ember Reach Boundary Towers under the Northern Accord.
-- **Long Coast Watch-Fortresses** — a chain of cliff-top watch-towers along the eastern coast, crewed by Long Coast Shipwrights' Order militia and wind-cultivation lookouts.
+- **Long Coast Watch-Fortresses** — a chain of cliff-top watch-towers along the southern coast (Author ruling 2026-12-15), crewed by Long Coast Shipwrights' Order militia and wind-cultivation lookouts.
 - **Aerion's Landing Stone** — the canonical stone on the Aerie Plateau where Aerion the First-Winged is said to have landed at the completion of the Gale Ascent; site of the annual Festival of the Gale Ascent ceremonial flight-end.
 
 ### 5.9 — Diplomatic Posture
@@ -168,7 +169,7 @@ Principal exports: **wind-affinity cultivation ingredients** (rare herbs and sto
 
 Principal imports: Azure Sky's blue-steel weapons and armor (the kingdom canonically equips its storm-cavalry with Azure Sky forge output), Skylight Analytic Hall signaling and navigation instruments for redundancy when storm-kite relays fail, and agricultural staples during Tempest Valley lean seasons.
 
-Named trade routes: the **Sapphire Road** (shared with Azure Sky — capital to capital), the **Windward Trail** (highland trail across the Windward Range, seasonal), and the **Long Coast Reach** (maritime trade along the eastern coast).
+Named trade routes: the **Sapphire Road** (shared with Azure Sky — capital to capital), the **Windward Trail** (highland trail across the Windward Range, seasonal), and the **Long Coast Reach** (maritime trade along the southern coast; Author ruling 2026-12-15).
 
 ### 5.12 — Architectural and Sensory Signature
 
