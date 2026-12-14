@@ -9,6 +9,9 @@ disable-model-invocation: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `files.tsv` (every place that cites a file to be moved or cleared) and `codes.tsv` `chapter_ref <P.S.N.CCC>`. Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and

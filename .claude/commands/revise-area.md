@@ -8,6 +8,9 @@ user-invocable: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `files.tsv` for the spec and ledger files in scope, `names.tsv` for each entity they name, `areas.tsv` and `rules.tsv` for the law the draft needs. Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
@@ -176,6 +179,19 @@ here (`guardrails/commands/guardrail-plan-then-auto-execution.md`).
    recorded window, First to Latest) are recomputed
    where the line changed and left as they are where it did not. The written text file begins
    with the date line, as `/next-area` sets out.
+
+## Final step: graph update and review (required)
+
+After Gate 2: once every lane and every file move has finished. This run is not reported complete until it passes.
+
+```powershell
+python -X utf8 canon-graph/scripts/refresh.py
+```
+
+Then review it (`guardrails/tools/guardrail-canon-graph.md`, section 3a): the run exits clean;
+`canon-graph/unresolved.tsv` has no new line (fix it, or put it to the author); and each file, name
+and id this run wrote is found by a search of `canon-graph/lookup/`. Report one line:
+`Graph: refreshed; unresolved <n>; checked <what>`.
 
 ## Failure/abort
 

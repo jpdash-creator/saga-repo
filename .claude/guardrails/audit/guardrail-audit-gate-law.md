@@ -181,6 +181,10 @@ accepted. No prose is written to disk, and no ledger is updated, outside this se
    sets it to COMPLETED when the last Area row is written (Part 38 Rule 3.6.1 item 1), the Chapter
    Spec's registry row following.
 
+**Gate 2 closes with the graph (Author ruling, 2026-12-14).** In the Area and the Whole-Chapter pipeline alike,
+after the files and every Gate 2 lane, the orchestrating command updates and reviews the canon graph
+(`.claude/guardrails/tools/guardrail-canon-graph.md`, section 3a). Gate 2 is not complete without it.
+
 ## Hard rules
 
 - **Gate 1 source reads are routed (Author ruling, 2026-12-14).** The checker routes each scene and check

@@ -8,6 +8,9 @@ user-invocable: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `files.tsv` for the spec and ledger files in scope, `names.tsv` for each entity they name, `areas.tsv` and `rules.tsv` for the law the draft needs. Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
@@ -164,6 +167,21 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
    `.claude/story-memory/session-log/` (the Chapter reference, the change requested in a few words, the
    outcome, the lanes run). Report the output paths, the word figures against the band, the archive folder,
    and what each lane changed.
+
+## Final step: graph update and review (required)
+
+After Gate 2: once the affected lanes and the Step 6 clean up and log have finished. This run is not reported complete until it passes.
+
+```powershell
+python -X utf8 canon-graph/scripts/refresh.py
+```
+
+Then review it (`guardrails/tools/guardrail-canon-graph.md`, section 3a): the run exits clean;
+`canon-graph/unresolved.tsv` has no new line (fix it, or put it to the author); and each file, name
+and id this run wrote is found by a search of `canon-graph/lookup/`. Report one line:
+`Graph: refreshed; unresolved <n>; checked <what>`.
+When this run completes a Chapter, run the changed-files AI pass first (section 4 of that guardrail), so
+the refresh includes it.
 
 ## Failure/abort
 

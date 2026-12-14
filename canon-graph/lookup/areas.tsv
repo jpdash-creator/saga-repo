@@ -3437,8 +3437,8 @@ Part 17 Area 15	related Part 16 Area 6	.claude/skills/character-hero-law/SKILL.m
 Part 17 Area 15	related Part 16 Area 7	.claude/skills/character-hero-law/SKILL.md
 Part 17 Area 15	related Part 16 Area 8	.claude/skills/character-hero-law/SKILL.md
 Part 17 Area 15	related Part 16 Area 9	.claude/skills/character-hero-law/SKILL.md
-Part 17 Area 2	cites_area	.claude/commands/new-character.md:115
-Part 17 Area 2	cites_area	.claude/commands/new-character.md:49
+Part 17 Area 2	cites_area	.claude/commands/new-character.md:118
+Part 17 Area 2	cites_area	.claude/commands/new-character.md:52
 Part 17 Area 2	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:4975
 Part 17 Area 2	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5368
 Part 17 Area 2	cites_area	.claude/skills/character-consequence-law/SKILL.md:826
@@ -3784,7 +3784,7 @@ Part 18 Area 5	related Part 16 Area 7	.claude/skills/character-villain-law/SKILL
 Part 18 Area 5	related Part 16 Area 8	.claude/skills/character-villain-law/SKILL.md
 Part 18 Area 5	related Part 16 Area 9	.claude/skills/character-villain-law/SKILL.md
 Part 18 Area 6	cites_area	.claude/agents/continuity-checker.md:540
-Part 18 Area 6	cites_area	.claude/commands/character-behavior.md:101
+Part 18 Area 6	cites_area	.claude/commands/character-behavior.md:104
 Part 18 Area 6	cites_area	.claude/guardrails/_index.md:67
 Part 18 Area 6	cites_area	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:27
 Part 18 Area 6	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:26
@@ -3841,8 +3841,8 @@ Part 18 Area 6	related Part 16 Area 6	.claude/skills/character-villain-law/SKILL
 Part 18 Area 6	related Part 16 Area 7	.claude/skills/character-villain-law/SKILL.md
 Part 18 Area 6	related Part 16 Area 8	.claude/skills/character-villain-law/SKILL.md
 Part 18 Area 6	related Part 16 Area 9	.claude/skills/character-villain-law/SKILL.md
-Part 18 Area 7	cites_area	.claude/commands/new-character.md:101
-Part 18 Area 7	cites_area	.claude/commands/new-character.md:48
+Part 18 Area 7	cites_area	.claude/commands/new-character.md:104
+Part 18 Area 7	cites_area	.claude/commands/new-character.md:51
 Part 18 Area 7	cites_area	.claude/skills/character-villain-law/SKILL.md:21
 Part 18 Area 7	cites_area	.claude/skills/character-villain-law/SKILL.md:415
 Part 18 Area 7	defines	.claude/skills/character-villain-law/SKILL.md:415
@@ -4049,8 +4049,8 @@ Part 19 Area 5	related Part 16 Area 6	.claude/skills/character-side-character-la
 Part 19 Area 5	related Part 16 Area 7	.claude/skills/character-side-character-law/SKILL.md
 Part 19 Area 5	related Part 16 Area 8	.claude/skills/character-side-character-law/SKILL.md
 Part 19 Area 5	related Part 16 Area 9	.claude/skills/character-side-character-law/SKILL.md
-Part 19 Area 6	cites_area	.claude/commands/new-character.md:123
-Part 19 Area 6	cites_area	.claude/commands/new-character.md:50
+Part 19 Area 6	cites_area	.claude/commands/new-character.md:126
+Part 19 Area 6	cites_area	.claude/commands/new-character.md:53
 Part 19 Area 6	cites_area	.claude/skills/character-side-character-law/SKILL.md:21
 Part 19 Area 6	cites_area	.claude/skills/character-side-character-law/SKILL.md:236
 Part 19 Area 6	cites_area	.claude/skills/character-side-character-law/SKILL.md:61
@@ -4269,7 +4269,7 @@ Part 2 Area 6	cites_area	.claude/tools/area_docx_creator.py:3
 Part 2 Area 6	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:643
 Part 2 Area 6	related Part 3 Area 1	.claude/skills/narration-novel-book-structure-law/SKILL.md
 Part 2 Area 6	related Part 3 Area 9	.claude/skills/narration-novel-book-structure-law/SKILL.md
-Part 2 Area 7	cites_area	.claude/commands/compile-phase-md.md:19
+Part 2 Area 7	cites_area	.claude/commands/compile-phase-md.md:22
 Part 2 Area 7	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1493
 Part 2 Area 7	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:527
 Part 2 Area 7	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:910
@@ -4289,8 +4289,8 @@ Part 2 Area 8	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL
 Part 2 Area 8	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:632
 Part 2 Area 8	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1129
 Part 2 Area 9	cites_area	.claude/agents/outline-planner.md:520
-Part 2 Area 9	cites_area	.claude/commands/part-spec.md:121
-Part 2 Area 9	cites_area	.claude/commands/section-spec.md:138
+Part 2 Area 9	cites_area	.claude/commands/part-spec.md:124
+Part 2 Area 9	cites_area	.claude/commands/section-spec.md:141
 Part 2 Area 9	cites_area	.claude/guardrails/ledger/guardrail-story-spec-law.md:23
 Part 2 Area 9	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1178
 Part 2 Area 9	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1194
@@ -4322,7 +4322,7 @@ Part 2 Area 9	cites_area	.claude/story-memory/phase-section-part-chapter-area-sp
 Part 2 Area 9	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:68
 Part 2 Area 9	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:93
 Part 2 Area 9	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1178
-Part 20 Area 1	cites_area	.claude/commands/new-character.md:103
+Part 20 Area 1	cites_area	.claude/commands/new-character.md:106
 Part 20 Area 1	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:1649
 Part 20 Area 1	cites_area	.claude/skills/character-hero-law/SKILL.md:226
 Part 20 Area 1	cites_area	.claude/skills/character-hero-law/SKILL.md:285
@@ -9103,7 +9103,7 @@ Part 26 Area 9	related Part 5 Area 6	.claude/skills/character-psychological-law/
 Part 26 Area 9	related Part 5 Area 7	.claude/skills/character-psychological-law/SKILL.md
 Part 26 Area 9	related Part 5 Area 8	.claude/skills/character-psychological-law/SKILL.md
 Part 26 Area 9	related Part 5 Area 9	.claude/skills/character-psychological-law/SKILL.md
-Part 27 Area 1	cites_area	.claude/commands/consequence-audit.md:32
+Part 27 Area 1	cites_area	.claude/commands/consequence-audit.md:35
 Part 27 Area 1	cites_area	.claude/skills/character-consequence-law/SKILL.md:19
 Part 27 Area 1	cites_area	.claude/skills/character-consequence-law/SKILL.md:27
 Part 27 Area 1	cites_area	.claude/skills/character-consequence-law/SKILL.md:868
@@ -9546,7 +9546,7 @@ Part 28 Area 12	related Part 3 Area 8	.claude/skills/narration-novel-creative-fl
 Part 28 Area 12	related Part 3 Area 9	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 13	cites_area	.claude/agents/area-maker.md:180
 Part 28 Area 13	cites_area	.claude/agents/continuity-checker.md:358
-Part 28 Area 13	cites_area	.claude/commands/next-area.md:244
+Part 28 Area 13	cites_area	.claude/commands/next-area.md:247
 Part 28 Area 13	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:46
 Part 28 Area 13	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:55
 Part 28 Area 13	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5710
@@ -10172,7 +10172,7 @@ Part 28 Area 17	related Part 3 Area 7	.claude/skills/narration-novel-creative-fl
 Part 28 Area 17	related Part 3 Area 8	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 17	related Part 3 Area 9	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 18	cites_area	.claude/agents/area-maker.md:390
-Part 28 Area 18	cites_area	.claude/commands/next-area.md:370
+Part 28 Area 18	cites_area	.claude/commands/next-area.md:373
 Part 28 Area 18	cites_area	.claude/guardrails/commands/guardrail-command-law.md:56
 Part 28 Area 18	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1046
 Part 28 Area 18	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1048
@@ -10243,7 +10243,7 @@ Part 28 Area 18	related Part 3 Area 7	.claude/skills/narration-novel-creative-fl
 Part 28 Area 18	related Part 3 Area 8	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 18	related Part 3 Area 9	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 19	cites_area	.claude/agents/outline-planner.md:696
-Part 28 Area 19	cites_area	.claude/commands/revise-area.md:51
+Part 28 Area 19	cites_area	.claude/commands/revise-area.md:54
 Part 28 Area 19	cites_area	.claude/guardrails/authority/guardrail-consolidated-skill-reading.md:61
 Part 28 Area 19	cites_area	.claude/guardrails/commands/guardrail-command-law.md:45
 Part 28 Area 19	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6331
@@ -10283,7 +10283,7 @@ Part 28 Area 19	related Part 3 Area 6	.claude/skills/narration-novel-creative-fl
 Part 28 Area 19	related Part 3 Area 7	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 19	related Part 3 Area 8	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 19	related Part 3 Area 9	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
-Part 28 Area 2	cites_area	.claude/commands/section-spec.md:367
+Part 28 Area 2	cites_area	.claude/commands/section-spec.md:370
 Part 28 Area 2	cites_area	.claude/guardrails/_index.md:93
 Part 28 Area 2	cites_area	.claude/guardrails/authority/guardrail-locked-vs-negotiable-canon.md:3
 Part 28 Area 2	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:45
@@ -10312,11 +10312,11 @@ Part 28 Area 2	related Part 3 Area 9	.claude/skills/narration-novel-creative-fle
 Part 28 Area 20	cites_area	.claude/agents/area-maker.md:255
 Part 28 Area 20	cites_area	.claude/agents/continuity-checker.md:302
 Part 28 Area 20	cites_area	.claude/agents/outline-planner.md:713
-Part 28 Area 20	cites_area	.claude/commands/chapter-spec.md:288
-Part 28 Area 20	cites_area	.claude/commands/next-area.md:178
-Part 28 Area 20	cites_area	.claude/commands/next-area.md:242
-Part 28 Area 20	cites_area	.claude/commands/part-spec.md:432
-Part 28 Area 20	cites_area	.claude/commands/section-spec.md:403
+Part 28 Area 20	cites_area	.claude/commands/chapter-spec.md:291
+Part 28 Area 20	cites_area	.claude/commands/next-area.md:181
+Part 28 Area 20	cites_area	.claude/commands/next-area.md:245
+Part 28 Area 20	cites_area	.claude/commands/part-spec.md:435
+Part 28 Area 20	cites_area	.claude/commands/section-spec.md:406
 Part 28 Area 20	cites_area	.claude/guardrails/_index.md:113
 Part 28 Area 20	cites_area	.claude/guardrails/quality/guardrail-entity-naming-law.md:3
 Part 28 Area 20	cites_area	.claude/skills/character-monster-law/SKILL.md:85
@@ -10640,7 +10640,7 @@ Part 28 Area 3	related Part 3 Area 9	.claude/skills/narration-novel-creative-fle
 Part 28 Area 4	cites_area	.claude/agents/area-maker.md:246
 Part 28 Area 4	cites_area	.claude/agents/area-maker.md:76
 Part 28 Area 4	cites_area	.claude/agents/continuity-checker.md:363
-Part 28 Area 4	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:206
+Part 28 Area 4	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:210
 Part 28 Area 4	cites_area	.claude/guardrails/commands/guardrail-command-law.md:34
 Part 28 Area 4	cites_area	.claude/skills/character-hero-law/SKILL.md:720
 Part 28 Area 4	cites_area	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:1250
@@ -10714,7 +10714,7 @@ Part 28 Area 5	related Part 3 Area 7	.claude/skills/narration-novel-creative-fle
 Part 28 Area 5	related Part 3 Area 8	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 5	related Part 3 Area 9	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md
 Part 28 Area 6	cites_area	.agents/skills/character-behavioral-synthesis-law/SKILL.md:3
-Part 28 Area 6	cites_area	.claude/commands/character-behavior.md:27
+Part 28 Area 6	cites_area	.claude/commands/character-behavior.md:30
 Part 28 Area 6	cites_area	.claude/guardrails/authority/guardrail-authority-tier-system.md:30
 Part 28 Area 6	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:133
 Part 28 Area 6	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:14
@@ -11262,7 +11262,7 @@ Part 29 Area 3	related Part 20 Area 9	.claude/skills/narration-dialogue-and-soci
 Part 29 Area 4	cites_area	.agents/skills/character-behavioral-synthesis-law/SKILL.md:3
 Part 29 Area 4	cites_area	.claude/agents/area-maker.md:180
 Part 29 Area 4	cites_area	.claude/agents/continuity-checker.md:359
-Part 29 Area 4	cites_area	.claude/commands/next-area.md:244
+Part 29 Area 4	cites_area	.claude/commands/next-area.md:247
 Part 29 Area 4	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:46
 Part 29 Area 4	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:134
 Part 29 Area 4	cites_area	.claude/guardrails/quality/guardrail-plain-language.md:382
@@ -12289,7 +12289,7 @@ Part 3 Area 6	related Part 2 Area 9	.claude/skills/cultivation-power-and-lifespa
 Part 3 Area 7	cites_area	.claude/agents/area-maker.md:140
 Part 3 Area 7	cites_area	.claude/agents/continuity-checker.md:449
 Part 3 Area 7	cites_area	.claude/agents/outline-planner.md:676
-Part 3 Area 7	cites_area	.claude/commands/next-area.md:319
+Part 3 Area 7	cites_area	.claude/commands/next-area.md:322
 Part 3 Area 7	cites_area	.claude/guardrails/_index.md:116
 Part 3 Area 7	cites_area	.claude/guardrails/_index.md:84
 Part 3 Area 7	cites_area	.claude/guardrails/quality/guardrail-battle-plausibility.md:10
@@ -14029,8 +14029,8 @@ Part 35 Area 3	related Part 30 Area 2	.claude/skills/narration-content-density-l
 Part 35 Area 3	related Part 36 Area 8	.claude/skills/narration-content-density-law/SKILL.md
 Part 35 Area 4	cites_area	.claude/agents/area-scorer.md:167
 Part 35 Area 4	cites_area	.claude/agents/area-scorer.md:241
-Part 35 Area 4	cites_area	.claude/commands/create-chapter.md:399
-Part 35 Area 4	cites_area	.claude/commands/next-area.md:462
+Part 35 Area 4	cites_area	.claude/commands/create-chapter.md:402
+Part 35 Area 4	cites_area	.claude/commands/next-area.md:465
 Part 35 Area 4	cites_area	.claude/skills/narration-content-density-law/SKILL.md:20
 Part 35 Area 4	cites_area	.claude/skills/narration-content-density-law/SKILL.md:201
 Part 35 Area 4	cites_area	.claude/skills/narration-content-density-law/SKILL.md:344
@@ -14101,7 +14101,7 @@ Part 36 Area 12	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:457
 Part 36 Area 13	cites_area	.claude/agents/outline-planner.md:413
 Part 36 Area 13	cites_area	.claude/agents/outline-planner.md:555
 Part 36 Area 13	cites_area	.claude/agents/outline-planner.md:82
-Part 36 Area 13	cites_area	.claude/commands/section-spec.md:391
+Part 36 Area 13	cites_area	.claude/commands/section-spec.md:394
 Part 36 Area 13	cites_area	.claude/guardrails/ledger/guardrail-story-spec-law.md:52
 Part 36 Area 13	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1325
 Part 36 Area 13	cites_area	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1507
@@ -14238,7 +14238,7 @@ Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:
 Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:608
 Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:779
 Part 36 Area 20	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1216
-Part 36 Area 21	cites_area	.claude/commands/threads.md:39
+Part 36 Area 21	cites_area	.claude/commands/threads.md:42
 Part 36 Area 21	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:1027
 Part 36 Area 21	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:1279
 Part 36 Area 21	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:1450
@@ -14393,11 +14393,11 @@ Part 37 Area 1	related Part 3 Area 6	.claude/skills/ledger-schema-law/SKILL.md
 Part 37 Area 1	related Part 3 Area 7	.claude/skills/ledger-schema-law/SKILL.md
 Part 37 Area 1	related Part 3 Area 8	.claude/skills/ledger-schema-law/SKILL.md
 Part 37 Area 1	related Part 3 Area 9	.claude/skills/ledger-schema-law/SKILL.md
-Part 37 Area 2	cites_area	.claude/commands/new-character.md:125
-Part 37 Area 2	cites_area	.claude/commands/new-character.md:48
-Part 37 Area 2	cites_area	.claude/commands/new-character.md:49
-Part 37 Area 2	cites_area	.claude/commands/new-character.md:50
+Part 37 Area 2	cites_area	.claude/commands/new-character.md:128
 Part 37 Area 2	cites_area	.claude/commands/new-character.md:51
+Part 37 Area 2	cites_area	.claude/commands/new-character.md:52
+Part 37 Area 2	cites_area	.claude/commands/new-character.md:53
+Part 37 Area 2	cites_area	.claude/commands/new-character.md:54
 Part 37 Area 2	cites_area	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:102
 Part 37 Area 2	cites_area	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:118
 Part 37 Area 2	cites_area	.claude/guardrails/ledger/guardrail-ledger-update-law.md:74
@@ -14659,9 +14659,9 @@ Part 37 Area 2	related Part 3 Area 9	.claude/skills/ledger-schema-law/SKILL.md
 Part 37 Area 3	cites_area	.claude/agents/continuity-checker.md:613
 Part 37 Area 3	cites_area	.claude/agents/continuity-checker.md:620
 Part 37 Area 3	cites_area	.claude/agents/continuity-checker.md:623
-Part 37 Area 3	cites_area	.claude/commands/force-ledger-audit.md:132
-Part 37 Area 3	cites_area	.claude/commands/new-character.md:52
-Part 37 Area 3	cites_area	.claude/commands/new-character.md:53
+Part 37 Area 3	cites_area	.claude/commands/force-ledger-audit.md:135
+Part 37 Area 3	cites_area	.claude/commands/new-character.md:55
+Part 37 Area 3	cites_area	.claude/commands/new-character.md:56
 Part 37 Area 3	cites_area	.claude/guardrails/audit/guardrail-alca.md:48
 Part 37 Area 3	cites_area	.claude/guardrails/audit/guardrail-alca.md:54
 Part 37 Area 3	cites_area	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:19
@@ -14964,8 +14964,8 @@ Part 38 Area 10	related Part 41 Area 5	.claude/skills/spec-story-specification-l
 Part 38 Area 10	related Part 41 Area 9	.claude/skills/spec-story-specification-law/SKILL.md
 Part 38 Area 10	related Part 45 Area 12	.claude/skills/spec-story-specification-law/SKILL.md
 Part 38 Area 11	cites_area	.claude/agents/outline-planner.md:481
-Part 38 Area 11	cites_area	.claude/commands/next-section.md:198
-Part 38 Area 11	cites_area	.claude/commands/start-story.md:92
+Part 38 Area 11	cites_area	.claude/commands/next-section.md:201
+Part 38 Area 11	cites_area	.claude/commands/start-story.md:95
 Part 38 Area 11	cites_area	.claude/guardrails/ledger/guardrail-story-spec-law.md:25
 Part 38 Area 11	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1001
 Part 38 Area 11	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:11
@@ -15241,13 +15241,13 @@ Part 38 Area 8	related Part 41 Area 9	.claude/skills/spec-story-specification-la
 Part 38 Area 8	related Part 45 Area 12	.claude/skills/spec-story-specification-law/SKILL.md
 Part 38 Area 9	cites_area	.claude/agents/outline-planner.md:296
 Part 38 Area 9	cites_area	.claude/agents/outline-planner.md:300
-Part 38 Area 9	cites_area	.claude/commands/chapter-spec.md:23
-Part 38 Area 9	cites_area	.claude/commands/next-chapter.md:29
-Part 38 Area 9	cites_area	.claude/commands/next-part.md:33
-Part 38 Area 9	cites_area	.claude/commands/next-section.md:34
-Part 38 Area 9	cites_area	.claude/commands/start-story.md:20
-Part 38 Area 9	cites_area	.claude/commands/start-story.md:52
-Part 38 Area 9	cites_area	.claude/commands/start-story.md:66
+Part 38 Area 9	cites_area	.claude/commands/chapter-spec.md:26
+Part 38 Area 9	cites_area	.claude/commands/next-chapter.md:32
+Part 38 Area 9	cites_area	.claude/commands/next-part.md:36
+Part 38 Area 9	cites_area	.claude/commands/next-section.md:37
+Part 38 Area 9	cites_area	.claude/commands/start-story.md:23
+Part 38 Area 9	cites_area	.claude/commands/start-story.md:55
+Part 38 Area 9	cites_area	.claude/commands/start-story.md:69
 Part 38 Area 9	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1001
 Part 38 Area 9	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1263
 Part 38 Area 9	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:28
@@ -16041,7 +16041,7 @@ Part 39 Area 38	related Part 37 Area 2	.claude/skills/character-behavioral-synth
 Part 39 Area 38	related Part 38 Area 2	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 38	related Part 5 Area 3	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 38	related Part 6 Area 9	.claude/skills/character-behavioral-synthesis-law/SKILL.md
-Part 39 Area 39	cites_area	.claude/commands/character-behavior.md:55
+Part 39 Area 39	cites_area	.claude/commands/character-behavior.md:58
 Part 39 Area 39	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:258
 Part 39 Area 39	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5374
 Part 39 Area 39	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5676
@@ -16143,7 +16143,7 @@ Part 39 Area 39	related Part 37 Area 2	.claude/skills/character-behavioral-synth
 Part 39 Area 39	related Part 38 Area 2	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 39	related Part 5 Area 3	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 39	related Part 6 Area 9	.claude/skills/character-behavioral-synthesis-law/SKILL.md
-Part 39 Area 4	cites_area	.claude/commands/character-behavior.md:88
+Part 39 Area 4	cites_area	.claude/commands/character-behavior.md:91
 Part 39 Area 4	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:26
 Part 39 Area 4	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:25
 Part 39 Area 4	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:254
@@ -16234,10 +16234,10 @@ Part 39 Area 40	related Part 38 Area 2	.claude/skills/character-behavioral-synth
 Part 39 Area 40	related Part 5 Area 3	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 40	related Part 6 Area 9	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 41	cites_area	.claude/agents/continuity-checker.md:578
-Part 39 Area 41	cites_area	.claude/commands/chapter-spec.md:279
-Part 39 Area 41	cites_area	.claude/commands/create-chapter.md:182
-Part 39 Area 41	cites_area	.claude/commands/force-ledger-audit.md:148
-Part 39 Area 41	cites_area	.claude/commands/next-area.md:195
+Part 39 Area 41	cites_area	.claude/commands/chapter-spec.md:282
+Part 39 Area 41	cites_area	.claude/commands/create-chapter.md:185
+Part 39 Area 41	cites_area	.claude/commands/force-ledger-audit.md:151
+Part 39 Area 41	cites_area	.claude/commands/next-area.md:198
 Part 39 Area 41	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:168
 Part 39 Area 41	cites_area	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:102
 Part 39 Area 41	cites_area	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:143
@@ -16432,8 +16432,8 @@ Part 39 Area 42	related Part 38 Area 2	.claude/skills/character-behavioral-synth
 Part 39 Area 42	related Part 5 Area 3	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 42	related Part 6 Area 9	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 43	cites_area	.claude/agents/continuity-checker.md:364
-Part 39 Area 43	cites_area	.claude/commands/next-area.md:300
-Part 39 Area 43	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:214
+Part 39 Area 43	cites_area	.claude/commands/next-area.md:303
+Part 39 Area 43	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:218
 Part 39 Area 43	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:52
 Part 39 Area 43	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:100
 Part 39 Area 43	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:105
@@ -16475,10 +16475,10 @@ Part 39 Area 43	related Part 5 Area 3	.claude/skills/character-behavioral-synthe
 Part 39 Area 43	related Part 6 Area 9	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 44	cites_area	.claude/agents/continuity-checker.md:381
 Part 39 Area 44	cites_area	.claude/agents/continuity-checker.md:382
-Part 39 Area 44	cites_area	.claude/commands/next-area.md:306
 Part 39 Area 44	cites_area	.claude/commands/next-area.md:309
-Part 39 Area 44	cites_area	.claude/commands/next-section.md:140
-Part 39 Area 44	cites_area	.claude/commands/status.md:56
+Part 39 Area 44	cites_area	.claude/commands/next-area.md:312
+Part 39 Area 44	cites_area	.claude/commands/next-section.md:143
+Part 39 Area 44	cites_area	.claude/commands/status.md:59
 Part 39 Area 44	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:119
 Part 39 Area 44	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:54
 Part 39 Area 44	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:60
@@ -16558,8 +16558,8 @@ Part 39 Area 44	related Part 37 Area 2	.claude/skills/character-behavioral-synth
 Part 39 Area 44	related Part 38 Area 2	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 44	related Part 5 Area 3	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 44	related Part 6 Area 9	.claude/skills/character-behavioral-synthesis-law/SKILL.md
-Part 39 Area 45	cites_area	.claude/commands/character-behavior.md:49
-Part 39 Area 45	cites_area	.claude/commands/character-behavior.md:75
+Part 39 Area 45	cites_area	.claude/commands/character-behavior.md:52
+Part 39 Area 45	cites_area	.claude/commands/character-behavior.md:78
 Part 39 Area 45	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:129
 Part 39 Area 45	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:25
 Part 39 Area 45	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:2511
@@ -17264,7 +17264,7 @@ Part 40 Area 10	related Part 5 Area 4	.claude/skills/character-monster-law/SKILL
 Part 40 Area 10	related Part 5 Area 5	.claude/skills/character-monster-law/SKILL.md
 Part 40 Area 10	related Part 6 Area 12	.claude/skills/character-monster-law/SKILL.md
 Part 40 Area 10	related Part 6 Area 6	.claude/skills/character-monster-law/SKILL.md
-Part 40 Area 11	cites_area	.claude/commands/new-character.md:53
+Part 40 Area 11	cites_area	.claude/commands/new-character.md:56
 Part 40 Area 11	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:232
 Part 40 Area 11	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:266
 Part 40 Area 11	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5388
@@ -17443,9 +17443,9 @@ Part 40 Area 15	related Part 37 Area 4	.claude/skills/character-monster-law/SKIL
 Part 40 Area 15	related Part 37 Area 5	.claude/skills/character-monster-law/SKILL.md
 Part 40 Area 15	related Part 6 Area 12	.claude/skills/character-monster-law/SKILL.md
 Part 40 Area 15	related Part 6 Area 6	.claude/skills/character-monster-law/SKILL.md
-Part 40 Area 2	cites_area	.claude/commands/new-character.md:131
-Part 40 Area 2	cites_area	.claude/commands/new-character.md:52
-Part 40 Area 2	cites_area	.claude/commands/new-character.md:53
+Part 40 Area 2	cites_area	.claude/commands/new-character.md:134
+Part 40 Area 2	cites_area	.claude/commands/new-character.md:55
+Part 40 Area 2	cites_area	.claude/commands/new-character.md:56
 Part 40 Area 2	cites_area	.claude/skills/character-monster-law/SKILL.md:23
 Part 40 Area 2	cites_area	.claude/skills/character-monster-law/SKILL.md:75
 Part 40 Area 2	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:8
@@ -17539,7 +17539,7 @@ Part 40 Area 4	related Part 37 Area 4	.claude/skills/character-monster-law/SKILL
 Part 40 Area 4	related Part 37 Area 5	.claude/skills/character-monster-law/SKILL.md
 Part 40 Area 4	related Part 6 Area 12	.claude/skills/character-monster-law/SKILL.md
 Part 40 Area 4	related Part 6 Area 6	.claude/skills/character-monster-law/SKILL.md
-Part 40 Area 5	cites_area	.claude/commands/new-character.md:96
+Part 40 Area 5	cites_area	.claude/commands/new-character.md:99
 Part 40 Area 5	cites_area	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:28
 Part 40 Area 5	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:267
 Part 40 Area 5	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6127
@@ -17801,10 +17801,10 @@ Part 41 Area 10	related Part 39 Area 27	.claude/skills/worlds-calendar-law/SKILL
 Part 41 Area 2	cites_area	.claude/agents/area-maker.md:227
 Part 41 Area 2	cites_area	.claude/agents/continuity-checker.md:479
 Part 41 Area 2	cites_area	.claude/agents/outline-planner.md:253
-Part 41 Area 2	cites_area	.claude/commands/chapter-spec.md:413
-Part 41 Area 2	cites_area	.claude/commands/next-area.md:227
-Part 41 Area 2	cites_area	.claude/commands/part-spec.md:77
-Part 41 Area 2	cites_area	.claude/commands/start-story.md:168
+Part 41 Area 2	cites_area	.claude/commands/chapter-spec.md:416
+Part 41 Area 2	cites_area	.claude/commands/next-area.md:230
+Part 41 Area 2	cites_area	.claude/commands/part-spec.md:80
+Part 41 Area 2	cites_area	.claude/commands/start-story.md:171
 Part 41 Area 2	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:28
 Part 41 Area 2	cites_area	.claude/skills/ledger-schema-law/SKILL.md:2116
 Part 41 Area 2	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:23
@@ -17853,8 +17853,8 @@ Part 41 Area 3	cites_area	.claude/agents/chapter-editor.md:98
 Part 41 Area 3	cites_area	.claude/agents/continuity-checker.md:168
 Part 41 Area 3	cites_area	.claude/agents/continuity-checker.md:471
 Part 41 Area 3	cites_area	.claude/agents/outline-planner.md:254
-Part 41 Area 3	cites_area	.claude/commands/start-story.md:167
-Part 41 Area 3	cites_area	.claude/commands/status.md:85
+Part 41 Area 3	cites_area	.claude/commands/start-story.md:170
+Part 41 Area 3	cites_area	.claude/commands/status.md:88
 Part 41 Area 3	cites_area	.claude/skills/ledger-schema-law/SKILL.md:2130
 Part 41 Area 3	cites_area	.claude/skills/society-culture-and-social-law/SKILL.md:646
 Part 41 Area 3	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:128
@@ -17927,22 +17927,22 @@ Part 41 Area 3	related Part 39 Area 27	.claude/skills/worlds-calendar-law/SKILL.
 Part 41 Area 4	cites_area	.claude/agents/continuity-checker.md:657
 Part 41 Area 4	cites_area	.claude/agents/continuity-checker.md:734
 Part 41 Area 4	cites_area	.claude/agents/outline-planner.md:370
-Part 41 Area 4	cites_area	.claude/commands/chapter-spec.md:408
-Part 41 Area 4	cites_area	.claude/commands/chapter-spec.md:561
-Part 41 Area 4	cites_area	.claude/commands/next-chapter.md:113
-Part 41 Area 4	cites_area	.claude/commands/next-part.md:125
-Part 41 Area 4	cites_area	.claude/commands/next-phase.md:41
-Part 41 Area 4	cites_area	.claude/commands/next-phase.md:43
-Part 41 Area 4	cites_area	.claude/commands/next-section.md:188
-Part 41 Area 4	cites_area	.claude/commands/part-spec.md:270
-Part 41 Area 4	cites_area	.claude/commands/part-spec.md:382
-Part 41 Area 4	cites_area	.claude/commands/part-spec.md:75
-Part 41 Area 4	cites_area	.claude/commands/section-spec.md:301
-Part 41 Area 4	cites_area	.claude/commands/section-spec.md:450
-Part 41 Area 4	cites_area	.claude/commands/section-spec.md:83
-Part 41 Area 4	cites_area	.claude/commands/start-story.md:166
-Part 41 Area 4	cites_area	.claude/commands/start-story.md:99
-Part 41 Area 4	cites_area	.claude/commands/timeline.md:43
+Part 41 Area 4	cites_area	.claude/commands/chapter-spec.md:411
+Part 41 Area 4	cites_area	.claude/commands/chapter-spec.md:564
+Part 41 Area 4	cites_area	.claude/commands/next-chapter.md:116
+Part 41 Area 4	cites_area	.claude/commands/next-part.md:128
+Part 41 Area 4	cites_area	.claude/commands/next-phase.md:44
+Part 41 Area 4	cites_area	.claude/commands/next-phase.md:46
+Part 41 Area 4	cites_area	.claude/commands/next-section.md:191
+Part 41 Area 4	cites_area	.claude/commands/part-spec.md:273
+Part 41 Area 4	cites_area	.claude/commands/part-spec.md:385
+Part 41 Area 4	cites_area	.claude/commands/part-spec.md:78
+Part 41 Area 4	cites_area	.claude/commands/section-spec.md:304
+Part 41 Area 4	cites_area	.claude/commands/section-spec.md:453
+Part 41 Area 4	cites_area	.claude/commands/section-spec.md:86
+Part 41 Area 4	cites_area	.claude/commands/start-story.md:102
+Part 41 Area 4	cites_area	.claude/commands/start-story.md:169
+Part 41 Area 4	cites_area	.claude/commands/timeline.md:46
 Part 41 Area 4	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1035
 Part 41 Area 4	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1065
 Part 41 Area 4	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1144
@@ -18023,14 +18023,14 @@ Part 41 Area 5	cites_area	.claude/agents/continuity-checker.md:468
 Part 41 Area 5	cites_area	.claude/agents/continuity-checker.md:553
 Part 41 Area 5	cites_area	.claude/agents/outline-planner.md:243
 Part 41 Area 5	cites_area	.claude/agents/outline-planner.md:606
-Part 41 Area 5	cites_area	.claude/commands/area-history.md:27
-Part 41 Area 5	cites_area	.claude/commands/chapter-spec.md:409
-Part 41 Area 5	cites_area	.claude/commands/create-chapter.md:169
-Part 41 Area 5	cites_area	.claude/commands/next-area.md:176
-Part 41 Area 5	cites_area	.claude/commands/next-area.md:231
-Part 41 Area 5	cites_area	.claude/commands/next-area.md:321
-Part 41 Area 5	cites_area	.claude/commands/revise-area.md:71
-Part 41 Area 5	cites_area	.claude/commands/start-story.md:171
+Part 41 Area 5	cites_area	.claude/commands/area-history.md:30
+Part 41 Area 5	cites_area	.claude/commands/chapter-spec.md:412
+Part 41 Area 5	cites_area	.claude/commands/create-chapter.md:172
+Part 41 Area 5	cites_area	.claude/commands/next-area.md:179
+Part 41 Area 5	cites_area	.claude/commands/next-area.md:234
+Part 41 Area 5	cites_area	.claude/commands/next-area.md:324
+Part 41 Area 5	cites_area	.claude/commands/revise-area.md:74
+Part 41 Area 5	cites_area	.claude/commands/start-story.md:174
 Part 41 Area 5	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:121
 Part 41 Area 5	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:28
 Part 41 Area 5	cites_area	.claude/guardrails/quality/guardrail-threshold-consultation.md:50
@@ -18090,23 +18090,23 @@ Part 41 Area 5	related Part 38 Area 9	.claude/skills/worlds-calendar-law/SKILL.m
 Part 41 Area 5	related Part 39 Area 27	.claude/skills/worlds-calendar-law/SKILL.md
 Part 41 Area 6	cites_area	.claude/agents/continuity-checker.md:167
 Part 41 Area 6	cites_area	.claude/agents/continuity-checker.md:520
-Part 41 Area 6	cites_area	.claude/commands/chapter-spec.md:562
-Part 41 Area 6	cites_area	.claude/commands/create-chapter.md:214
-Part 41 Area 6	cites_area	.claude/commands/create-chapter.md:266
-Part 41 Area 6	cites_area	.claude/commands/force-ledger-audit.md:95
-Part 41 Area 6	cites_area	.claude/commands/next-area.md:225
-Part 41 Area 6	cites_area	.claude/commands/next-area.md:322
-Part 41 Area 6	cites_area	.claude/commands/redraft-area.md:128
-Part 41 Area 6	cites_area	.claude/commands/redraft-chapter.md:159
-Part 41 Area 6	cites_area	.claude/commands/restore-archive.md:51
-Part 41 Area 6	cites_area	.claude/commands/restore-archive.md:89
-Part 41 Area 6	cites_area	.claude/commands/revise-area.md:103
-Part 41 Area 6	cites_area	.claude/commands/revise-area.md:73
-Part 41 Area 6	cites_area	.claude/commands/revise-chapter.md:81
-Part 41 Area 6	cites_area	.claude/commands/timeline.md:86
-Part 41 Area 6	cites_area	.claude/commands/timeline.md:88
-Part 41 Area 6	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:278
+Part 41 Area 6	cites_area	.claude/commands/chapter-spec.md:565
+Part 41 Area 6	cites_area	.claude/commands/create-chapter.md:217
+Part 41 Area 6	cites_area	.claude/commands/create-chapter.md:269
+Part 41 Area 6	cites_area	.claude/commands/force-ledger-audit.md:98
+Part 41 Area 6	cites_area	.claude/commands/next-area.md:228
+Part 41 Area 6	cites_area	.claude/commands/next-area.md:325
+Part 41 Area 6	cites_area	.claude/commands/redraft-area.md:131
+Part 41 Area 6	cites_area	.claude/commands/redraft-chapter.md:162
+Part 41 Area 6	cites_area	.claude/commands/restore-archive.md:54
+Part 41 Area 6	cites_area	.claude/commands/restore-archive.md:92
+Part 41 Area 6	cites_area	.claude/commands/revise-area.md:106
+Part 41 Area 6	cites_area	.claude/commands/revise-area.md:76
+Part 41 Area 6	cites_area	.claude/commands/revise-chapter.md:84
+Part 41 Area 6	cites_area	.claude/commands/timeline.md:89
+Part 41 Area 6	cites_area	.claude/commands/timeline.md:91
 Part 41 Area 6	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:28
+Part 41 Area 6	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:282
 Part 41 Area 6	cites_area	.claude/skills/narration-novel-macro-story-law/SKILL.md:858
 Part 41 Area 6	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:23
 Part 41 Area 6	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:239
@@ -18233,35 +18233,35 @@ Part 41 Area 9	cites_area	.claude/agents/area-maker.md:93
 Part 41 Area 9	cites_area	.claude/agents/continuity-checker.md:565
 Part 41 Area 9	cites_area	.claude/agents/continuity-checker.md:651
 Part 41 Area 9	cites_area	.claude/agents/outline-planner.md:110
-Part 41 Area 9	cites_area	.claude/commands/create-chapter.md:380
-Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:120
-Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:153
-Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:175
-Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:192
-Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:92
-Part 41 Area 9	cites_area	.claude/commands/hard-reset.md:34
-Part 41 Area 9	cites_area	.claude/commands/hard-reset.md:80
-Part 41 Area 9	cites_area	.claude/commands/next-area.md:148
-Part 41 Area 9	cites_area	.claude/commands/next-area.md:80
-Part 41 Area 9	cites_area	.claude/commands/next-chapter.md:115
-Part 41 Area 9	cites_area	.claude/commands/next-part.md:126
-Part 41 Area 9	cites_area	.claude/commands/next-phase.md:36
-Part 41 Area 9	cites_area	.claude/commands/next-section.md:190
-Part 41 Area 9	cites_area	.claude/commands/next-section.md:227
-Part 41 Area 9	cites_area	.claude/commands/part-spec.md:80
-Part 41 Area 9	cites_area	.claude/commands/redraft-area.md:97
-Part 41 Area 9	cites_area	.claude/commands/redraft-chapter.md:127
-Part 41 Area 9	cites_area	.claude/commands/reset-chapter.md:46
-Part 41 Area 9	cites_area	.claude/commands/reset-ledgers.md:49
-Part 41 Area 9	cites_area	.claude/commands/reset-phase.md:40
-Part 41 Area 9	cites_area	.claude/commands/reset-story.md:76
-Part 41 Area 9	cites_area	.claude/commands/restore-archive.md:49
-Part 41 Area 9	cites_area	.claude/commands/revise-area.md:174
-Part 41 Area 9	cites_area	.claude/commands/rewind-to.md:48
-Part 41 Area 9	cites_area	.claude/commands/section-spec.md:610
-Part 41 Area 9	cites_area	.claude/commands/section-spec.md:85
-Part 41 Area 9	cites_area	.claude/commands/status.md:57
-Part 41 Area 9	cites_area	.claude/commands/timeline.md:39
+Part 41 Area 9	cites_area	.claude/commands/create-chapter.md:383
+Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:123
+Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:156
+Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:178
+Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:195
+Part 41 Area 9	cites_area	.claude/commands/force-ledger-audit.md:95
+Part 41 Area 9	cites_area	.claude/commands/hard-reset.md:37
+Part 41 Area 9	cites_area	.claude/commands/hard-reset.md:83
+Part 41 Area 9	cites_area	.claude/commands/next-area.md:151
+Part 41 Area 9	cites_area	.claude/commands/next-area.md:83
+Part 41 Area 9	cites_area	.claude/commands/next-chapter.md:118
+Part 41 Area 9	cites_area	.claude/commands/next-part.md:129
+Part 41 Area 9	cites_area	.claude/commands/next-phase.md:39
+Part 41 Area 9	cites_area	.claude/commands/next-section.md:193
+Part 41 Area 9	cites_area	.claude/commands/next-section.md:230
+Part 41 Area 9	cites_area	.claude/commands/part-spec.md:83
+Part 41 Area 9	cites_area	.claude/commands/redraft-area.md:100
+Part 41 Area 9	cites_area	.claude/commands/redraft-chapter.md:130
+Part 41 Area 9	cites_area	.claude/commands/reset-chapter.md:49
+Part 41 Area 9	cites_area	.claude/commands/reset-ledgers.md:52
+Part 41 Area 9	cites_area	.claude/commands/reset-phase.md:43
+Part 41 Area 9	cites_area	.claude/commands/reset-story.md:79
+Part 41 Area 9	cites_area	.claude/commands/restore-archive.md:52
+Part 41 Area 9	cites_area	.claude/commands/revise-area.md:177
+Part 41 Area 9	cites_area	.claude/commands/rewind-to.md:51
+Part 41 Area 9	cites_area	.claude/commands/section-spec.md:613
+Part 41 Area 9	cites_area	.claude/commands/section-spec.md:88
+Part 41 Area 9	cites_area	.claude/commands/status.md:60
+Part 41 Area 9	cites_area	.claude/commands/timeline.md:42
 Part 41 Area 9	cites_area	.claude/guardrails/audit/guardrail-audit-gate-law.md:169
 Part 41 Area 9	cites_area	.claude/guardrails/ledger/guardrail-ledger-update-law.md:141
 Part 41 Area 9	cites_area	.claude/guardrails/ledger/guardrail-ledger-update-law.md:30

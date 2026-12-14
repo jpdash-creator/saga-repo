@@ -8,6 +8,9 @@ user-invocable: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `rules.tsv`, `areas.tsv`, `parts.tsv` and `canon-graph/unresolved.tsv`. Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
@@ -37,7 +40,9 @@ structural change is still reported for explicit decision, never auto-applied
 0. **Inventory** (`.claude/guardrails/audit/guardrail-canon-scorecard.md`). The orchestrating command lists every
    file under `.claude/`, assigns each to a category, and runs the read-only Manual Ledger check
    (`python -X utf8 -B .claude/tools/manual_ledger_query.py validate`). Each lane is handed its file list, and
-   the ALCA lane also gets the check output.
+   the ALCA lane also gets the check output. It first runs
+   `python -X utf8 canon-graph/scripts/refresh.py` and hands the CCIA lane `canon-graph/unresolved.tsv`: each
+   line is a broken reference to report.
 1. Launch the **continuity-checker instances of every lane in parallel** (single message, one Agent
    call per instance); the lanes are independent and read-only. Each lane's file list (Step 0) is split
    across as many instances as its files need, by disjoint file groups (no file belongs to two
@@ -80,6 +85,21 @@ structural change is still reported for explicit decision, never auto-applied
    score it as `guardrail-canon-scorecard.md` sets out: the overall score and band, a row per category, the
    findings most severe first, and the files not audited. Print it and log it to
    `.claude/story-memory/session-log/`.
+
+## Final step: graph update and review (required)
+
+After the Unified Audit Summary is logged, and again after every round of fixes that follows from
+it, however those fixes are made. This run is not reported complete until it passes.
+
+```powershell
+python -X utf8 canon-graph/scripts/refresh.py
+```
+
+Then review it (`guardrails/tools/guardrail-canon-graph.md`, section 3a): the run exits clean;
+`canon-graph/unresolved.tsv` has no new line (fix it, or put it to the author); and each file, name
+and id this run wrote is found by a search of `canon-graph/lookup/`. Report one line:
+`Graph: refreshed; unresolved <n>; checked <what>`.
+A broken reference still open is a finding of the audit and goes into the Summary.
 
 ## Failure/abort
 

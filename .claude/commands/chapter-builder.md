@@ -8,6 +8,9 @@ user-invocable: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `files.tsv` for the spec and ledger files in scope, `names.tsv` for each entity they name. Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
@@ -99,6 +102,21 @@ The file pair is written **only** by `.claude/tools/chapter_builder.py` (authori
 - Rebuilding is always allowed (after `/revise-area` or a redraft); the old file is replaced only after the author confirms.
 - The condensing is prose work, so it has the Area Maker's standards, not a script's. The script only counts, structures and
   typesets what it is handed.
+
+## Final step: graph update and review (required)
+
+After the written pair is verified (Step 7). This run is not reported complete until it passes.
+
+```powershell
+python -X utf8 canon-graph/scripts/refresh.py
+```
+
+Then review it (`guardrails/tools/guardrail-canon-graph.md`, section 3a): the run exits clean;
+`canon-graph/unresolved.tsv` has no new line (fix it, or put it to the author); and each file, name
+and id this run wrote is found by a search of `canon-graph/lookup/`. Report one line:
+`Graph: refreshed; unresolved <n>; checked <what>`.
+When this run completes a Chapter, run the changed-files AI pass first (section 4 of that guardrail), so
+the refresh includes it.
 
 ## Failure/abort
 

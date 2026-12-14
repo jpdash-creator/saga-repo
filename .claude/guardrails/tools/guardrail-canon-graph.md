@@ -25,6 +25,11 @@ text search (Grep) on the key at the start of the line. Never read a lookup file
 | Law, threshold, layer, element, chapter reference, amendment date | `codes.tsv` | `law P30-L8` |
 | A concept from the AI pass and what it connects to | `concepts.tsv` | the concept name |
 
+**Read by line.** The graph is there to reach information quickly: every command and agent starts from
+a lookup, then opens the hit at its line (Read with `offset` and `limit`) and takes the section around
+it. Search the wider repository only when the lookups give nothing, and read a whole file only where a
+rule asks for it. Each command names the lookup to start from.
+
 `graph.json` is the full graph. It is not committed and not searchable by text; a tool with graphify
 installed may also use `graphify query`, `path` or `explain` on it.
 
@@ -54,6 +59,26 @@ check, and a new line in `canon-graph/unresolved.tsv` is a broken reference to f
 author. An agent that has no shell does not run it: it lists the files it wrote in its report.
 Several parallel writers are followed by one refresh, never one each. Commit the refreshed
 `canon-graph/` files together with the change that caused them.
+
+## 3a. Graph update and review: the named points
+
+These commands carry it as a written final step, and none is complete without it:
+
+| Point | Command |
+|---|---|
+| Canon audit, and every round of fixes after it | `/run-canon-audit` |
+| Ledger audit and ledger writes | `/force-ledger-audit`, `/update-ledger` |
+| Gate 2 of a written or revised Chapter or Area | `/create-chapter`, `/next-area`, `/revise-area`, `/revise-chapter`, `/chapter-builder` |
+
+A command that runs one of these as a step (`/next-chapter`, a redraft, a rewind) inherits it. A canon
+fix made outside a command is followed by the same step.
+
+**Review** means all of:
+1. `refresh.py` exits clean (its checks passed).
+2. `canon-graph/unresolved.tsv` has no new line; a new one is fixed or put to the author.
+3. Each file, new name and new id written is found by a search of `canon-graph/lookup/`. One that is
+   missing is reported: a ledger entry the graph cannot see is usually missing from its folder's
+   `_index.md` or lacks its heading.
 
 ## 4. AI links for changed files, after each Chapter
 

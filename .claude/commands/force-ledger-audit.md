@@ -7,6 +7,9 @@ user-invocable: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `files.tsv` for the spec and ledger files in scope, `names.tsv` for each entity they name. Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
@@ -223,6 +226,20 @@ variance note, and removes the Chapter's calendar rows; as the reconciliation pa
 does the reverse. A Chapter file on disk whose Chapter Spec rows are not `WRITTEN(P.S.N.CCC)`, or that no
 Section 10 row or calendar row cites, is the `incomplete Gate 2 at P.S.N.CCC` that `/status` lists, and the
 standalone run performs the Rule 3.6.1 sync for it.
+
+## Final step: graph update and review (required)
+
+Standalone mode: after the confirmed writes. Gate 2 mode: the ledger lane does not run it; the
+command that launched the lanes runs it after all of them have returned. This run is not reported complete until it passes.
+
+```powershell
+python -X utf8 canon-graph/scripts/refresh.py
+```
+
+Then review it (`guardrails/tools/guardrail-canon-graph.md`, section 3a): the run exits clean;
+`canon-graph/unresolved.tsv` has no new line (fix it, or put it to the author); and each file, name
+and id this run wrote is found by a search of `canon-graph/lookup/`. Report one line:
+`Graph: refreshed; unresolved <n>; checked <what>`.
 
 ## Failure/abort
 

@@ -164,6 +164,10 @@ Update.** Both are mandatory, every single time, with no exception for "minor" A
   pre-write read set for a whole-built Chapter reads the Current Position block and the open Chapter's row, and the
   previous Chapter in full. `[SKIP WRITE]` writes nothing.
 
+**The graph follows the ledgers (Author ruling, 2026-12-14).** After a ledger update or a ledger audit writes,
+the launching command updates and reviews the canon graph
+(`.claude/guardrails/tools/guardrail-canon-graph.md`, section 3a).
+
 ## Escalation
 
 If a Pre-Write Check or Post-Write Update can't be completed (e.g. ambiguous entity

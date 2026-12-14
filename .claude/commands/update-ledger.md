@@ -8,6 +8,9 @@ user-invocable: true
 
 ## Canon graph (required)
 
+**Find it through the graph.** Start with `names.tsv` (the entity's record and every mention). Open each hit at its line
+and read that section, not the whole file, unless a rule of this command asks for the whole file.
+
 Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
 launch do the same. If anything in the repository was written, by you or an agent, run
 `python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
@@ -50,6 +53,19 @@ for an explicit amendment decision every time, never silently proceeds
 ## Rename pass (Part 28 Rule 18.4.4)
 
 Retitling a delivered Chapter or Area is one pass of this command with the container as the entity. The author names the old and the new name, and that ruling is the Canon amendment Step 2 asks for. The pass rewrites the old name to the new one in every ledger event row that carries one of the container's Reference Codes, keeps each row's full name-chain (Part 28 Rule 18.3.4) and changes nothing else. `/revise-area` is needed only for a Chapter name. How the file pair of a Chapter built whole (one Chapter file and no Area files) takes a new name is `OPEN-AUTHOR`: no route is set, and the author rules it when such a rename is first needed (author, 2026-12-12).
+
+## Final step: graph update and review (required)
+
+After the last ledger write, a rename pass included. This run is not reported complete until it passes.
+
+```powershell
+python -X utf8 canon-graph/scripts/refresh.py
+```
+
+Then review it (`guardrails/tools/guardrail-canon-graph.md`, section 3a): the run exits clean;
+`canon-graph/unresolved.tsv` has no new line (fix it, or put it to the author); and each file, name
+and id this run wrote is found by a search of `canon-graph/lookup/`. Report one line:
+`Graph: refreshed; unresolved <n>; checked <what>`.
 
 ## Failure/abort
 
