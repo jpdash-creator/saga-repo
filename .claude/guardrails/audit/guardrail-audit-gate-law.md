@@ -183,6 +183,13 @@ accepted. No prose is written to disk, and no ledger is updated, outside this se
 
 ## Hard rules
 
+- **Gate 1 source reads are routed (Author ruling, 2026-12-14).** The checker routes each scene and check
+  through the canon manifest and the canon index to the governing sections and to the ledger records the
+  text uses, expands to whole documents on a rule conflict, an unresolved reference or a canon change
+  that affects the chapter, and reports a Source Map with every expansion highlighted. The rule is owned
+  by `.claude/guardrails/audit/guardrail-forced-read-discipline.md`, "Gate 1 source reads". The
+  orchestrating command passes the checker the list of canon files changed since the Chapter Spec's
+  `Confirmed` date, as that section sets out.
 - **Full-Canon Named-Result Check.** Every audit pass evaluates all applicable Parts
   (currently 2–33 and 35–45 (Part 45 registered, 2026-10-19)) by name — Triggered / Not Triggered / N/A. Silent omission of any Part is itself a POST-AUDIT
   FAIL. (Author ruling, 2026-10-18) The pass that names every Part is the first full audit of a draft and any full re-run; a re-audit after fixes names the checks it re-ran and carries the others from the first full audit (section "Re-audit after fixes").
@@ -287,8 +294,8 @@ instances) after every fix pass, stays the rule wherever this section calls for 
    Area block whose word figure moved with no listed fix is read in full.
 6. **What stays.** The re-audit is a Gate 1 pass: the 24-check instance re-reads `.claude/canon-manifest/*.json` fresh
    from disk (the targeted read of `.claude/guardrails/audit/guardrail-forced-read-discipline.md`), and the Parts,
-   ledgers and spec block behind each check it runs are read in full (an instance resumed by `SendMessage` holds them
-   from its first pass). Two instances launched together are the shape of the first audit and of a full re-run; a
+   ledgers and spec block behind each check it runs are read by the routed rule of "Gate 1 source reads" (an instance
+   resumed by `SendMessage` holds them from its first pass). Two instances launched together are the shape of the first audit and of a full re-run; a
    re-audit of local fixes may run in one instance, the 24-check instance, which carries the sweep, with the flow-review
    instance joining only when a finding came from the flow review or a fix touches the flow or a seam. The third rule
    of the Correction Protocol stands: a re-audit that disagrees with the first full audit about text the fixes did not

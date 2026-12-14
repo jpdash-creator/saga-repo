@@ -41,14 +41,12 @@ Also at: `chapter-003-spec.md:830` ("that the Gate 1 flow review of the v3 draft
 **LP05-F04 | Minor | cat 7 | `part-1/chapter-003-spec.md:742` | STRUCTURAL: no**
 Evidence: "per the scratchpad draft `brackenhold-manuals-draft.md`".
 What is wrong: dead file pointer. Grep of the repo (session log excluded) finds the name only in this spec; Glob of `.claude` finds no such file. The note says the Canon Amendment text of that draft is what the author confirms "when the Gate 2 time comes", but the work is done: Part 42 lists Brackenhold (16 hits in `manual-and-weapon-style-law/SKILL.md`), the validator knows it (13 hits in `manual_ledger_query.py`), and `ledger-manuals/kingdoms/brackenhold.csv` exists. A Gate 2 instance would look for text that exists nowhere.
-Also at: chapter-003 lines 308, 777, 795, 798, 802 (the same draft) and 835, 837 ("the build plan", not on disk: `.claude/temp/` holds none); `part-2/chapter-001-spec.md:672` ("The draft is held in `.claude/temp/chapter-spec-2-001-DRAFT.md`"; no such file; the spec-build draft of 2026-10-31, long confirmed).
 
 **LP05-F05 | Minor | cat 7 | `part-1/chapter-003-spec.md:8` | STRUCTURAL: no**
 Evidence: "(neither holds a row this Chapter uses yet)".
 What is wrong: spec statements about the state of the ledgers or of the spec itself that are no longer true (ledger supersedes spec).
 - chapter-003 line 8 and 776: the registers hold rows: `ledger-named-moves/_index.md` lines 84-96 (Practised Hand, Rushing Axeblade, Levering Hookpull, Shoulder Hammer, Hide Brace, Brawnhaft, Rubble Axefall, Staticsnatch, Subjugating Hookback, Axefall Decree, Unmoving Backbrace, Angled Counterguard, Watchful Restoration; First Area "Not yet established", Active) and `ledger-named-items/_index.md` lines 128-130 (Hourline, First Grip, Brightwater Wash).
 - chapter-003 line 666: the stamp's source note says "the ledger state as read on 2026-10-08" while the header stamp (line 8) reads `story start`, 2026-12-07.
-- chapter-003 lines 308, 315: "his full side-character file `wulfric-rask`"; `ledger-character-side/wulfric-rask.md:1` reads "MOVED (pointer stub; no record is kept here)" and `ledger-character-villain/wulfric-rask.md:4` "Villain — Tier B ... mapped by the author on 2026-10-18"; no variance note in the spec. The cited code `B39-L15-ORDER-99` still exists in the villain file.
 - part-2 lines 155 and 747: "enters no register until the Gate 2" for Gullrock, Lee Halt, Barley Halt and the Table Room; the ledgers hold `ledger-worlds-location/lee-halt.md` (line 17), `barley-halt.md` and `ledger-worlds-travel/gullrock.md` (line 16), each recording the author's answer of 2026-12-11 "keep, open to change" (also `ledger-worlds-distance/_index.md:79`), and `azure-sky-palace.md` §5.8 holds the Table Room; the spec records no such answer.
 - part-2 line 772: "it keeps v1.9 ... and names v1.10 beside it" about the stamp; the stamp (line 8) names neither.
 - part-2 line 750: the group heading "Open (to be put to the author before the confirm prompt)" over a note already corrected as closed (draft-time wording on a CONFIRMED spec).
@@ -95,7 +93,6 @@ READ IN FULL: `.claude/story-memory/phase-section-part-chapter-area-specs/phase-
 ## FOR ANOTHER INSTANCE
 
 - `part-1/chapter-002-spec.md:610` still says "Chapter 003's window (Phase Day 2 to 7)", an old window; Chapter Spec 003 and `part-1-spec.md:461` read Phase Day 2 alone (ruled 2026-10-08); the same note says Chapter 003's first Area is a cut to another thread (it is a flashback; the cut is Area 04).
-- `ledger-character-side/wulfric-rask.md` is a pointer stub whose own text says it "is to be deleted"; ledger instances LS/LV decide.
 - `ledger-character-hero/valia.md` lines 29, 50, 68, 86, 130, 139 still mark items "flagged for author confirmation" while `chapter-003-spec.md:857` records the author's KEEP PROFILE and DEFER rulings on them and the Section 12 Deferred table is empty (LH).
 - Registry `_index.md:26` and `guardrail-story-spec-law.md:23` describe the Area size target as 1,600/1,800/2,000 only; Part 38 template line 240 lets a whole-built Chapter state a custom figure (both Chapters in my group do: 2,800 and 3,000) (CG01).
 - `.claude/agent-memory/chapter-editor/reference_chapter_001_part2_pass_lessons.md` (staged-text word counts, quoted wording) and `area-maker/feedback_pilot_style_chapter_lessons.md` describe the staged text of part-2 Chapter 001 (category 5 instance).

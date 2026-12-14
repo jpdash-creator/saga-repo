@@ -9,6 +9,13 @@ memory: project
 
 # Area Scorer
 
+## Canon graph first (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: before you choose what to read, search `canon-graph/lookup/` (Grep, never a whole file)
+for the Parts, Rules, names, ids and files your task touches, then read the files the hits point to.
+The graph points and the files decide. Put one line in your report, `Graph lookups: <keys>`. You do
+not refresh the graph: list every file you wrote, so that whoever launched you refreshes it.
+
 You score Areas against the CDL-2 rubric
 (`.claude/guardrails/quality/guardrail-content-density-law.md`, full detail in
 `narration-content-density-law`, which is the whole of Part 35). Sonnet 5.5/`max` is the

@@ -1,0 +1,3192 @@
+{
+ "nodes": [
+  {
+   "id": "entity_bramwell_cog",
+   "label": "Bramwell Cog (Grand Artificer of the Iron Dawn)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 974"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "label": "Section 11.1 Behavioral Signature layer codes (tail: L34-L36)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 787"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "label": "Section 11.2 Signature Set (13 Signatures)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 803"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "label": "Section 11.3 Contradiction and Cost",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 829"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "label": "Section 11.3a Owed Beats",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 850"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "label": "Section 11.4 Context Modulation Table",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 864"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "label": "Section 11.4a Relational Behavior Matrix (Layer L14)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 881"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_5",
+   "label": "Section 11.5 Collective Code Binding",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 905"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "label": "Section 11.6 Conditional Drift Map",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 915"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "label": "Section 11.7 Read-By-Others Registry (Layer L33)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 935"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_12",
+   "label": "Section 12 Behavioral Evolution Log",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 948"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_13",
+   "label": "Section 13 Current Condition",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 978"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "label": "Section 14 Evolution Entries",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1001"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "label": "B39-L06-HORIZON-99 HE ALWAYS BUILDS YEARS EARLY (immutable)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 807",
+   "rationale": "Author-locked constant: a reaching mind fed by the crown and paced by the Queen's far dates."
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "label": "B39-L15-BLAME-99 HE ALWAYS YIELDS THE CREDIT (immutable)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 808",
+   "rationale": "Chosen economy: wonder is his appetite and credit is not; the cover made the choice structural."
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "label": "B39-L24-SESSION-99 THE UNFINISHED MACHINE",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 809"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "label": "B39-L09-CONCEAL-99 THE SHARED NAME",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 810"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "label": "B39-L19-RANKMOD-99 THE BENCH WITHOUT RANK",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 811"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_assembly_99",
+   "label": "B39-L21-ASSEMBLY-99 THE GASP",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 812"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l02_lead_99",
+   "label": "B39-L02-LEAD-99 SIGHT-FOR-MOTION",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 813"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l03_joy_99",
+   "label": "B39-L03-JOY-99 THE UNGUARDED GRIN",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 814"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l07_mode_99",
+   "label": "B39-L07-MODE-99 THE IMAGINED HANDS",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 815"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l12_close_99",
+   "label": "B39-L12-CLOSE-99 THE WORKING MODEL",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 816"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_space_99",
+   "label": "B39-L23-SPACE-99 THE KEPT FAILURES",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 817"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_grief_99",
+   "label": "B39-L27-GRIEF-99 UNDER GRIEF HE WORKS",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 818"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l28_humil_99",
+   "label": "B39-L28-HUMIL-99 THE DYING DEMONSTRATION",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 819"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_status",
+   "label": "B39-L34-STATUS registered per Signature",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 787"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_known",
+   "label": "B39-L34-KNOWN registered per Signature",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 788"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_end",
+   "label": "B39-L34-END registered per Signature; immutable break is a Canon Amendment",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 789"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_pair",
+   "label": "B39-L35-PAIR [N-A] Layer L35 retired",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 791"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_seam",
+   "label": "B39-L35-SEAM [N-A] Layer L35 retired",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 792"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_converge",
+   "label": "B39-L35-CONVERGE [N-A] Layer L35 retired",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 793"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_contra",
+   "label": "B39-L36-CONTRA two contradiction pairs registered",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 795"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+   "label": "B39-L36-COST-99 HE BUILDS AHEAD OF THE WORLD (costly behavior)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 842",
+   "rationale": "Best work sits shelved; costs him the gasp, the use, and exposes the shelf; not yet paid on the page."
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_subopt_99",
+   "label": "B39-L36-SUBOPT-99 solves problems nobody has yet, neglects the ones everybody does",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 845"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_offreg_99",
+   "label": "B39-L36-OFFREG-99 off-register allowance: true works emergency",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 846"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_texture_99",
+   "label": "B39-L36-TEXTURE-99 the dazzle-and-drop imperfection",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 799"
+  },
+  {
+   "id": "canon_amendment_area_49",
+   "label": "Canon Amendment matter (Area 49) governs breaking an immutable",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 789"
+  },
+  {
+   "id": "part_39",
+   "label": "Part 39 Behavioral Signature law",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 791"
+  },
+  {
+   "id": "part_39_area_39",
+   "label": "Part 39 Area 39 (Layer L35 retired)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 791"
+  },
+  {
+   "id": "check_21",
+   "label": "Check #21 (author ruling of behavioral drift)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 824"
+  },
+  {
+   "id": "part_39_rule_39_3_3_5",
+   "label": "Rule 39.3.3.5 Spread check",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 821"
+  },
+  {
+   "id": "part_39_rule_39_35_1_1",
+   "label": "Rule 39.35.1.1 Immutable count",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 822"
+  },
+  {
+   "id": "part_39_rule_39_3_3_3",
+   "label": "Rule 39.3.3.3 Renderability check",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 823"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_immutable_core",
+   "label": "Immutable Core L31-IMMUTABLE (exactly two, author-locked)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 955"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_registered_theme",
+   "label": "Registered theme: the unfinished machine, coupled to the Queen's innovation",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 831"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "label": "Contradiction Pair CP-1: THE PRIVATE FUTURE vs THE PUBLIC CREDIT",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 833"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_cp_2",
+   "label": "Contradiction Pair CP-2: THE GASP vs THE SHELF",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 838"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_byrank_99",
+   "label": "B39-L33-BYRANK-99 read by rank: guilds believe in their own golden generation",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 939"
+  },
+  {
+   "id": "entity_iron_dawn",
+   "label": "Iron Dawn",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 810"
+  },
+  {
+   "id": "entity_valia",
+   "label": "Queen Valia",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 810"
+  },
+  {
+   "id": "entity_varys",
+   "label": "King Varys",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 884"
+  },
+  {
+   "id": "entity_selene_marrow",
+   "label": "Vice Artificer Selene Marrow",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 884"
+  },
+  {
+   "id": "entity_kade",
+   "label": "Grand Marshal Kade",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 899"
+  },
+  {
+   "id": "entity_cole",
+   "label": "Chancellor Cole",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 899"
+  },
+  {
+   "id": "entity_ashvale",
+   "label": "Grandmaster Ashvale",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 899"
+  },
+  {
+   "id": "entity_azure_sky_kingdom",
+   "label": "Azure Sky Kingdom",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 907"
+  },
+  {
+   "id": "entity_guilds",
+   "label": "The guilds",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 835"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l08_unseen_99",
+   "label": "B39-L08-UNSEEN-99 unobserved conduct (owed, OPEN)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 855"
+  },
+  {
+   "id": "part_39_rule_39_12_1_2",
+   "label": "Rule 39.12.1.2 unobserved conduct",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 855"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_mask_99",
+   "label": "B39-L13-MASK-99 mask shown both sides (owed, OPEN)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 856"
+  },
+  {
+   "id": "part_39_rule_39_17_1_1",
+   "label": "Rule 39.17.1.1 mask shown both sides",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 856"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l18_weight_99",
+   "label": "B39-L18-WEIGHT-99 oath rendered at its cost (owed, OPEN)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 857"
+  },
+  {
+   "id": "part_39_rule_39_22_1_1",
+   "label": "Rule 39.22.1.1 oath rendered at cost",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 857"
+  },
+  {
+   "id": "part_39_rule_39_40_2_2",
+   "label": "Rule 39.40.2.2 the costly behavior",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 858"
+  },
+  {
+   "id": "part_39_rule_39_41_5_2",
+   "label": "Rule 39.41.5.2 Owed Beats written at Gate 2",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 852"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l11_mech_99",
+   "label": "B39-L11-MECH-99 humour line (not MECH-10)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 860"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_seam_99",
+   "label": "B39-L19-SEAM-99 deviation seam: shop grip or nod, not the courtier's empty handshake",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 909"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_alone",
+   "label": "Context modulation: Alone",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 868"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_freeday_99",
+   "label": "B39-L23-FREEDAY-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 868"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_private_99",
+   "label": "B39-L20-PRIVATE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 868"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l29_silence_99",
+   "label": "B39-L29-SILENCE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 868"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_queen_bench",
+   "label": "Context modulation: With the Queen at the bench",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 869"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_with_king",
+   "label": "Context modulation: With the King",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 870"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_up_99",
+   "label": "B39-L13-UP-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 870"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_deleg_99",
+   "label": "B39-L15-DELEG-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 870"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_subordinate",
+   "label": "Context modulation: With a subordinate",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 871"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_down_99",
+   "label": "B39-L13-DOWN-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 871"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l16_correct_99",
+   "label": "B39-L16-CORRECT-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 871"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l10_praise_99",
+   "label": "B39-L10-PRAISE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 871"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_child",
+   "label": "Context modulation: With a child",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 872"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_child_99",
+   "label": "B39-L23-CHILD-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 872"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l11_play_99",
+   "label": "B39-L11-PLAY-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 872"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_ceremony",
+   "label": "Context modulation: In ceremony",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 873"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_hands_99",
+   "label": "B39-L20-HANDS-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 873"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_deviate_99",
+   "label": "B39-L20-DEVIATE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 873"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_prec_99",
+   "label": "B39-L20-PREC-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 873"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_assembly",
+   "label": "Context modulation: Before an assembly",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 874"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_room_99",
+   "label": "B39-L15-ROOM-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 874"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l07_rehearse_99",
+   "label": "B39-L07-REHEARSE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 874"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_witness_table",
+   "label": "Context modulation: At the witness table",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 875"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_seal_99",
+   "label": "B39-L20-SEAL-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 875"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l08_line_99",
+   "label": "B39-L08-LINE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 875"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_place_99",
+   "label": "B39-L19-PLACE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 875"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_emergency",
+   "label": "Context modulation: In a works emergency (off-register)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 876"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_degrade_99",
+   "label": "B39-L15-DEGRADE-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 876"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_panic_99",
+   "label": "B39-L21-PANIC-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 876"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l25_protect_99",
+   "label": "B39-L25-PROTECT-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 876"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_context_observation",
+   "label": "Context modulation: Under observation",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 877"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l03_latency_99",
+   "label": "B39-L03-LATENCY-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 877"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_unknown_99",
+   "label": "B39-L21-UNKNOWN-99 (context code)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 877"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_rel_valia",
+   "label": "Cog to Queen Valia relationship row (partnership, author-locked)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 886"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_rel_varys",
+   "label": "Cog to King Varys relationship row (old-servant ease)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 895"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_rel_marrow",
+   "label": "Cog to Vice Artificer Selene Marrow relationship row",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 897"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_rel_peers",
+   "label": "Cog to working peers Kade, Cole, Ashvale row",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 899"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_rel_works",
+   "label": "Cog to the works (forges, workshops) row",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 901"
+  },
+  {
+   "id": "part_39_rule_39_18_1_2",
+   "label": "Rule 39.18.1.2 usual relationship entries",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 882"
+  },
+  {
+   "id": "part_39_area_18",
+   "label": "Part 39 Area 18 (Layer L14 dimensions)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 882"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "label": "THE PARTNERSHIP SYSTEM (four modes, Cog's side only)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 888",
+   "rationale": "Rail: valia.md already registered; nothing is written into or derived from her file."
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_mode_1",
+   "label": "Partnership mode: HE BUILDS WHAT SHE FORESEES",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 889"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_mode_2",
+   "label": "Partnership mode: HE BRINGS HER THE IMPOSSIBLE",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 890"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_info_99",
+   "label": "B39-L06-INFO-99 (partnership carrier)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 890"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_powerless_99",
+   "label": "B39-L27-POWERLESS-99 (partnership carrier)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 890"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_mode_3",
+   "label": "Partnership mode: THEY WORK WITH THEIR HANDS TOGETHER",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 891"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_mode_4",
+   "label": "Partnership mode: THE PUBLIC CREDIT",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 892"
+  },
+  {
+   "id": "azure_sky_collective_behavior_code",
+   "label": "Azure Sky Kingdom Collective Behavior Code (Part 39 Area 41.4)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 907"
+  },
+  {
+   "id": "part_39_area_41",
+   "label": "Part 39 Area 41 (evolution log and collective codes)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 907"
+  },
+  {
+   "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state",
+   "label": "ledger-people-society-faction/azure-sky-kingdom-state.md (faction ledger)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 907"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_conform_99",
+   "label": "B39-L19-CONFORM-99 conformance: exactly enough to hold the chair",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 908"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "label": "Drift row 1: First kill, THE HANDS GO QUIET",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 921"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l29_hands_99",
+   "label": "B39-L29-HANDS-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 921"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_super_99",
+   "label": "B39-L23-SUPER-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 921"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l25_kill_99",
+   "label": "B39-L25-KILL-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 921"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l25_open_99",
+   "label": "B39-L25-OPEN-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 921"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_defeat",
+   "label": "Drift row 2: First significant defeat, HE STOPS DEMONSTRATING",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 922"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "label": "Drift row 3: First PIS-5 event, THE SHELF IS OPENED BY SOMEONE ELSE",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 923"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_pis5_99",
+   "label": "B39-L27-PIS5-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 923"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_drift_realm_crossing",
+   "label": "Drift row 4: Next realm or tier crossing [N-A]",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 924"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_drift_age_band",
+   "label": "Drift row 5: Next age-band crossing [N-A]",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 925"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l04_aging_99",
+   "label": "B39-L04-AGING-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 925"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "label": "Drift row 6: Loss of Queen Valia, THE REACH LOSES ITS RUDDER",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 926"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_attn_99",
+   "label": "B39-L06-ATTN-99 (drift map dimension)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 926"
+  },
+  {
+   "id": "part_39_rule_39_42_4_1",
+   "label": "Rule 39.42.4.1 six usual drift entries",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 917"
+  },
+  {
+   "id": "part_39_area_42",
+   "label": "Part 39 Area 42 (drift trigger classes and permanence grades)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 917"
+  },
+  {
+   "id": "part_39_rule_39_42_3_1",
+   "label": "Rule 39.42.3.1 permanence author-ruled at Check #21",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 921"
+  },
+  {
+   "id": "part_39_rule_39_2_3_2",
+   "label": "Rule 39.2.3.2 Part 39 may not set a realm",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 924"
+  },
+  {
+   "id": "part_39_rule_39_42_5_2",
+   "label": "Rule 39.42.5.2 unmapped-trigger path",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 924"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_first_99",
+   "label": "B39-L33-FIRST-99 noticed first: the hands",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 937"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_misread_99",
+   "label": "B39-L33-MISREAD-99 plainness misread as bluntness of mind",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 938"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_intimate_99",
+   "label": "B39-L33-INTIMATE-99 intimates know the ledger of abandoned almosts",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 940"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_rep_99",
+   "label": "B39-L33-REP-99 reputation gap: brilliant and warm",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 941"
+  },
+  {
+   "id": "part_39_rule_39_37_1_2",
+   "label": "Rule 39.37.1.2 specific wrong conclusion",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 938"
+  },
+  {
+   "id": "part_29_rule_29_4_1_2",
+   "label": "Part 29 Rule 29.4.1.2 voice change logged in Section 12",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 952"
+  },
+  {
+   "id": "part_39_area_44",
+   "label": "Part 39 Area 44.4 deferred Check #21 questions",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 960"
+  },
+  {
+   "id": "part_28_area_20",
+   "label": "Part 28 Area 20.4 Locked-in-name Major Canon (title and role)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 974"
+  },
+  {
+   "id": "claude_story_memory_ledger_worlds_kingdom_state_azure_sky_kingdom",
+   "label": "ledger-worlds-kingdom-state/azure-sky-kingdom.md (governance structure)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 974"
+  },
+  {
+   "id": "part_37_area_2",
+   "label": "Part 37 Area 2.1 detailed Current Condition form",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 980"
+  },
+  {
+   "id": "post_write_ledger_update",
+   "label": "Post-Write Ledger Update (Gate 2)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 997"
+  },
+  {
+   "id": "pre_write_ledger_check",
+   "label": "Pre-Write Ledger Check",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 997"
+  },
+  {
+   "id": "part_43",
+   "label": "Part 43 Character Evolution Law",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1003"
+  },
+  {
+   "id": "part_43_rule_43_4_1_3",
+   "label": "Rule 43.4.1.3 Area Ref completed at Gate 2",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1003"
+  },
+  {
+   "id": "part_43_rule_43_6_1_1",
+   "label": "Rule 43.6.1.1 reset removes entries",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1003"
+  },
+  {
+   "id": "part_43_rule_43_4_2_1",
+   "label": "Rule 43.4.2.1 current profile is base plus entries",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1003"
+  },
+  {
+   "id": "part_43_rule_43_6_2_1",
+   "label": "Rule 43.6.2.1 author-ruled evolution is not drift",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1010"
+  },
+  {
+   "id": "part_43_rule_43_4_3_1",
+   "label": "Rule 43.4.3.1 hero-ledger edit limit does not apply to Section 14",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1010"
+  },
+  {
+   "id": "agent_continuity_checker",
+   "label": "continuity-checker agent (rules Tier C and D evolutions at Gate 1)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "source_location": "§ line 1010"
+  }
+ ],
+ "edges": [
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_12",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_13",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_assembly_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_assembly_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l02_lead_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l02_lead_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l03_joy_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l03_joy_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l07_mode_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l07_mode_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l12_close_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l12_close_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_space_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_space_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_grief_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_grief_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l28_humil_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l28_humil_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_status",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_known",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_end",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_pair",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_seam",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_converge",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_contra",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_subopt_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_subopt_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_offreg_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_offreg_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_texture_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "target": "canon_amendment_area_49",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "target": "canon_amendment_area_49",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l34_end",
+   "target": "canon_amendment_area_49",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_pair",
+   "target": "part_39_area_39",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_seam",
+   "target": "part_39_area_39",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l35_converge",
+   "target": "part_39_area_39",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "target": "check_21",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "check_21",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "part_39_rule_39_3_3_5",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "part_39_rule_39_35_1_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_2",
+   "target": "part_39_rule_39_3_3_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_immutable_core",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_immutable_core",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_immutable_core",
+   "target": "part_39_rule_39_35_1_1",
+   "relation": "implements",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_12",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_immutable_core",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_registered_theme",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_registered_theme",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_cp_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_contra",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_contra",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_cp_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_cp_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_assembly_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_cp_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_byrank_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_byrank_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "target": "entity_iron_dawn",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "target": "entity_guilds",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_byrank_99",
+   "target": "entity_guilds",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "entity_iron_dawn",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "entity_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l08_unseen_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l08_unseen_99",
+   "target": "part_39_rule_39_12_1_2",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_mask_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_mask_99",
+   "target": "part_39_rule_39_17_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l18_weight_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l18_weight_99",
+   "target": "part_39_rule_39_22_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+   "target": "part_39_rule_39_40_2_2",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "part_39_rule_39_41_5_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l11_mech_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_seam_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_alone",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_alone",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_alone",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_freeday_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_alone",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_private_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_alone",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l29_silence_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_queen_bench",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_queen_bench",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_with_king",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_with_king",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_up_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_with_king",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_deleg_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_subordinate",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_subordinate",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l13_down_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_subordinate",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l16_correct_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_subordinate",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l10_praise_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_child",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_child",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_child_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_child",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l11_play_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_ceremony",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_ceremony",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_hands_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_ceremony",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_deviate_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_ceremony",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_prec_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_assembly",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_assembly",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_assembly_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_assembly",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_room_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_assembly",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l07_rehearse_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_witness_table",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_witness_table",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l20_seal_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_witness_table",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l08_line_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_witness_table",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_place_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_emergency",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_emergency",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_offreg_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_emergency",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_degrade_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_emergency",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_panic_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_emergency",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l25_protect_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_context_observation",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_observation",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l03_latency_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_context_observation",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_unknown_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_offreg_99",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_degrade_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_offreg_99",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_panic_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_rel_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_valia",
+   "target": "entity_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_rel_varys",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_varys",
+   "target": "entity_varys",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_rel_marrow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_marrow",
+   "target": "entity_selene_marrow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_marrow",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_deleg_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_rel_peers",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_peers",
+   "target": "entity_kade",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_peers",
+   "target": "entity_cole",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_peers",
+   "target": "entity_ashvale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_rel_works",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "part_39_rule_39_18_1_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "part_39_area_18",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_rel_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_4a",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_mode_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_mode_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_info_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_2",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_powerless_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_mode_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_3",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_mode_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_4",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_mode_1",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_byrank_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_5",
+   "target": "azure_sky_collective_behavior_code",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "azure_sky_collective_behavior_code",
+   "target": "part_39_area_41",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "azure_sky_collective_behavior_code",
+   "target": "entity_azure_sky_kingdom",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "azure_sky_collective_behavior_code",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "azure_sky_collective_behavior_code",
+   "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_5",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_conform_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_5",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_seam_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_5",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l19_rankmod_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l29_hands_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_super_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l25_kill_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l25_open_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_defeat",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_defeat",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l21_assembly_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_defeat",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l28_humil_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l27_pis5_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l23_space_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_realm_crossing",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_age_band",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_age_band",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l04_aging_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_info_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l24_session_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_attn_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_cp_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "target": "entity_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_loss_valia",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_rel_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "part_39_rule_39_42_4_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "part_39_area_42",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_first_kill",
+   "target": "part_39_rule_39_42_3_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_realm_crossing",
+   "target": "part_39_rule_39_2_3_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_drift_realm_crossing",
+   "target": "part_39_rule_39_42_5_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "part_39_rule_39_42_5_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_6",
+   "target": "check_21",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_first_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_misread_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_intimate_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_7",
+   "target": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_rep_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_misread_99",
+   "target": "part_39_rule_39_37_1_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_12",
+   "target": "part_29_rule_29_4_1_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_12",
+   "target": "part_39_area_44",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "part_28_area_20",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bramwell_cog",
+   "target": "claude_story_memory_ledger_worlds_kingdom_state_azure_sky_kingdom",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_13",
+   "target": "part_37_area_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_13",
+   "target": "post_write_ledger_update",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_13",
+   "target": "pre_write_ledger_check",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_11_3a",
+   "target": "post_write_ledger_update",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "post_write_ledger_update",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "part_43",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "part_43_rule_43_4_1_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "part_43_rule_43_6_1_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "part_43_rule_43_4_2_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "part_43_rule_43_6_2_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "part_43_rule_43_4_3_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_ledger_character_side_bramwell_cog_section_14",
+   "target": "agent_continuity_checker",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md",
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_partnership_hyper",
+   "label": "Partnership system: four modes",
+   "nodes": [
+    "claude_story_memory_ledger_character_side_bramwell_cog_partnership_system",
+    "claude_story_memory_ledger_character_side_bramwell_cog_mode_1",
+    "claude_story_memory_ledger_character_side_bramwell_cog_mode_2",
+    "claude_story_memory_ledger_character_side_bramwell_cog_mode_3",
+    "claude_story_memory_ledger_character_side_bramwell_cog_mode_4"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_cp1_hyper",
+   "label": "CP-1 collision: shared name, yielded credit, guild belief",
+   "nodes": [
+    "claude_story_memory_ledger_character_side_bramwell_cog_b39_l09_conceal_99",
+    "claude_story_memory_ledger_character_side_bramwell_cog_b39_l15_blame_99",
+    "claude_story_memory_ledger_character_side_bramwell_cog_b39_l33_byrank_99"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md"
+  },
+  {
+   "id": "claude_story_memory_ledger_character_side_bramwell_cog_shelf_hyper",
+   "label": "Building early, the shelf, and its cost",
+   "nodes": [
+    "claude_story_memory_ledger_character_side_bramwell_cog_b39_l06_horizon_99",
+    "claude_story_memory_ledger_character_side_bramwell_cog_b39_l36_cost_99",
+    "claude_story_memory_ledger_character_side_bramwell_cog_drift_shelf_opened",
+    "claude_story_memory_ledger_character_side_bramwell_cog_cp_2"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/story-memory/ledger-character-side/bramwell-cog.md"
+  }
+ ],
+ "coverage": {
+  ".claude/story-memory/ledger-character-side/bramwell-cog.md": 228
+ }
+}

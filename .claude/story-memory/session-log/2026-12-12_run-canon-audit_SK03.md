@@ -7,7 +7,6 @@
 - File group: `E:\Code\saga-repo\.claude\skills\technology-scale-law\SKILL.md` (Part 8, Technology Scale Law)
 - Manifest rows: `canon-manifest/skill-index.json` lines 966 to 1296
 - Guardrails read first: `guardrails/_index.md`, `audit/guardrail-canon-scorecard.md`, `audit/guardrail-ccia.md`, `audit/guardrail-alca.md`, `authority/guardrail-consolidated-skill-reading.md`, `authority/guardrail-domain-ownership.md`, `authority/guardrail-prohibited-creative-acts.md`
-- Protocol read in full: `.claude/temp/run-canon-audit-protocol.md` (257 lines)
 
 ## Status
 
@@ -27,7 +26,6 @@ Critical 0 · Major 0 · Minor 16 (15 charged to category 1, 1 charged to catego
 - AL-9 skill-index.json rows 966-1296: skill_id, part 8, domain `technology`, title "Technology Scale Law" (= H1), output_path (exists), area_count 37 (= 37 `## Area` headings). All 37 Area titles equal the headings. All 37 `line_count` values equal the distance between heading lines (checked one by one, e.g. Area 2 = 75 to 501 = 426, Area 39 = 2703 to 2728 = 25). `related`: 10 edges, all on Area 1, all to `cultivation-combat-and-fight-law` Areas 1-10, relation HARD; that skill has 16 Areas so every target exists; they mirror dependency-graph.json lines 52-56.
 - dependency-graph.json for Part 8: Part 8 is authority in 8 edges (dependents 5, 6, 7, 16, 31, 32, 33, 37; lines 52, 94, 108, 220, 507, 556, 577, 619) and dependent in 2 (authority 33 at line 122; authority 1 at line 801). See F17 and Info I8.
 - domain-map.json for Part 8 (lines 50-55): "Technology Scale", tier 1, sub_domains "Technology tier system (Tiers 1-20), Type 8 domain levels, weapon tier source". See Info I7.
-- Cross-Part citations: about 135 distinct cited targets were located by Grep or targeted Read in the cited skill, guardrail, command or ledger (every Part cited, every numbered Rule or Law cited: Part 3 Rule 1.7.3, Part 12 Rule 2.2.3, Part 18 Rule 18.4.1.3, Part 33 Rule 33.4.1, P9-4, P13-8, P14-FTL-1 to 4, P24-ITC4-2, P28-2; Part 31 Areas 2.3, 3.1, 3.2, 5, 7.3, 8, 9, 9.1, 9.2, 9.3, 10, 10.1, 10.2, 12, 13, 13.1, 13.2, 13.3, 15, 17, 19.2; Parts 3, 4, 5, 7, 9, 10, 11, 13, 14, 15, 16, 21, 22, 23, 24, 25, 29, 30, 32, 33 sub-Areas; C-10, C-13, C-19; FC-2, FC-3, FC-13; AL-6, AL-7; `sol-star-system.md`, `ledger-technology-weapon`, both kingdom-state ledgers, continent ledger section 5.6, Part 37 character Section 2). Every locator exists. For about 40 of them the claim was also compared with the target's text. Six claims do not match their target (F06 three claims, F08 two claims, F05 one claim); they are findings below.
 - Skill-owned counts checked against disk: Part 13 Areas 1-27, Part 14 Areas 1-17, Part 15 Areas 1-20, Part 21 Areas 1-22, Part 22 Areas 1-30, Part 25 Areas 1-29 (all equal manifest area_count); 19 transitions in 17 rows (Part 9 Area 4.2 has 17 rows); 50 affinity types (Part 4 Area 1.3); five paradigm bands (Part 15). Agree.
 
 ## Findings
@@ -113,7 +111,6 @@ Wrong: Area 32 Archetype 6 "The Military-Industrial Civilization" (line 2446) se
 ### SK03-F17 | Minor | category 3 (charged to the manifest; AL-9; possible overlap with CM01) | STRUCTURAL: yes
 File: `.claude/canon-manifest/dependency-graph.json` lines 121-126
 Evidence: "dependent_part": 8, "authority_part": 33, "topic": "Type 8 domain levels are weapon tier source"
-Wrong: the topic says Part 33's weapon tiers come from Part 8, which is the edge already recorded the right way round at lines 576-581 ("dependent_part": 33, "authority_part": 8, "Weapon tier source is Part 8 Type 8 domain levels"). With Part 8 as dependent, the topic text states the opposite of what the edge says. (Part 8 does depend on Part 33 for one real thing, the defence-threshold table: Part 8 Rule 15.8.4 points to Rule 33.4.1; that would need its own topic.)
 
 (F16 was drafted and then demoted to Info I13, so the numbering skips F16.)
 
@@ -138,7 +135,6 @@ Wrong: the topic says Part 33's weapon tiers come from Part 8, which is the edge
 
 - Area 5.1 CTD column equals Part 21 Area 3 names (Subsistence to Absolute, 20 of 20); Part 21 Area 2.2 TA table equals Part 8 Area 5.3 (the 7-of-14 rule).
 - Area 14 TA-to-CMS mapping (TA-1..4 to CMS 1..4, TA-5 to 5, TA-6 to 6, TA-7..9 to 7, TA-10 to 8) equals Part 14 CMS Tiers 1-9 (lines 93-173); sensor range figures at lines 1315 equal Part 14 Area 5.1.
-- Area 8.2 force categories equal Part 33 Table 4.1 (Force-1 to Force-11 and groups); Rule 15.8.4 equals Part 33 Rule 33.4.1 (Tier 8: Divine realm defence only for WS-I; Tier 9 and up technology shielding only).
 - Rule 8.1.3, 8.2.1 and 8.2.2 equal Part 5 Area 7.7 (line 582, 587); escalation tiers E1 to E7 names equal Part 5 headings (lines 216-316).
 - Phase 1 statements (Tier 3 operational, Tier 4 reachable, Tier 6 Firmament Lock cap, villain-side exception of 2026-10-19) equal Part 30 section 1.3 (line 110) and `sol-star-system.md` Two-Layer Ceiling Model (lines 70-85).
 - Area 21.6 vehicle speeds equal Part 32 Areas 2.3 to 2.6 (15-25 km/h, 80-150 km/h, 850-1,200 km/h, 8-30 minutes).

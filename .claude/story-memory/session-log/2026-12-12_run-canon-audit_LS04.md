@@ -13,7 +13,6 @@
 ## Reads of lane and guardrail files (status)
 
 READ IN FULL (instance read set, protocol rule 2 and section D):
-- `.claude/temp/run-canon-audit-protocol.md` (256 lines)
 - `guardrails/_index.md` (138 lines); `guardrails/audit/guardrail-canon-scorecard.md` (87); `guardrails/audit/guardrail-alca.md` (67)
 - `guardrails/ledger/guardrail-ledger-schema-law.md` (162); `guardrails/ledger/guardrail-ledger-update-law.md` (171)
 - `guardrails/authority/guardrail-prohibited-creative-acts.md` (47)
@@ -82,7 +81,6 @@ FOR ANOTHER INSTANCE:
 - `ledger-character-side/_index.md:338-339`: the Pending author confirmations rows for Doran Fell and Edran Voss point at "doran-fell.md, Sections 4 and 7" and "edran-voss.md, Sections 4 and 7", while the derived items named sit in each file's Section 1 (Voice Register) and Section 7; each file's own Section 4 (Ideology) holds only open tokens. (LS01)
 - `ledger-people-society-faction/azure-sky-kingdom-state.md:244` and :288-299: member list and per-member register omit Edran Voss (see F01). (faction instance)
 - Contraction-permission bracket (same root cause as F02) in 8 other side files: kellan-rothe.md:128, maren-cole.md:213, ossian-kade.md:151, isolde-farrow.md:177, vaneth.md:207, yun-ashvale.md:154, corin-vale.md:189, tamsin-holt.md:202. Other mentions of "Canon Amendment 2026-10-08" not read for wording: brannic-ost.md:72, gunnar-stavik.md:35, magnus-dalsen.md:35, max-pryce.md:33.
-- `ledger-character-side/wulfric-rask.md` exists as well as `ledger-character-villain/wulfric-rask.md` (Part 37 No Duplication Across Ledgers); neither read here, one may be a pointer.
 
 READ IN FULL: E:\Code\saga-repo\.claude\story-memory\ledger-character-side\edran-voss.md (942 lines)
 

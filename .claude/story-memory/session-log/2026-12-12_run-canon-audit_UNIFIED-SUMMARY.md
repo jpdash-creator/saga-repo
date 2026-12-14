@@ -241,7 +241,6 @@ python-docx read-back against "exactly six scripts") and 6.1 (the reset flow rem
   `chapter-004-spec.md:901-908`, `chapter-009-spec.md:1130`, `chapter-005-spec.md:866-867`).
   `part-1-spec.md:514` keeps prose-only details of Chapter 003 as a carry-in, and `chapter-004-spec.md:246`,
   :804, `chapter-007-spec.md:29` and `chapter-005-spec.md:390` rely on details the earlier specs do not plan.
-  The author's own review of these, `.claude/temp/prose-facts.md` (336 facts), has decisions through fact 76.
   (LW02-F04; LW01-F06; LX01-F09; LS01-F09; LP02-F01; LP03-F07; LP05-F03; LP06-F08; LP09-F05; verified at :219)
 
 ## Minor (364)
@@ -468,7 +467,6 @@ Most useful single findings:
 - `varya.md:1004` drift map lacks two rows Part 37 names (LH02-F10).
 - Side `_index.md:201-297`: 95 of 104 Tier D rows hold description text in the Current Condition cell
   (LS01-F08); :467-475 has no Lore registry row for Magnus Dalsen (LS01-F05).
-- `ledger-character-side/wulfric-rask.md` is a five-line stub whose own text asks for its deletion (LS01-F10).
 - `_rename-map/` (710 files) and `names.json` are defined in no canon text though notes and agent memory rely
   on them. STRUCTURAL. (LX01-F10)
 - `ledger-worlds-kingdom-state/gale-kingdom.md:130` points at `gale-kingdom-military.md` §6.13; Section 6 ends
@@ -519,5 +517,4 @@ Not read in full:
   rename-map files were sampled. Checked by the tool's structural checks only: `kingdoms/azorion.csv`,
   `kingdoms/gale.csv`, `cultivation/kingdoms/*`, and the text of about 2,500 stock CSV files.
 - `temp/starward-codex-canon-paths.patch`, `temp/reset-story-verification-y4uc2ihv/script.log` and `before.json`,
-  `temp/prose-facts.md`, `temp/prose-facts-decisions.md`: identified from their first lines.
 - Written story: none exists, so FCIA had nothing to read.

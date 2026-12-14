@@ -5,6 +5,13 @@ user-invocable: true
 
 # `/load-canon`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[LOAD CANON]` (C-35). Read-only session init; makes no
 changes. Useful at the start of a session, or any time you want a full-state refresh rather
 than trusting conversational memory (`.claude/guardrails/ledger/guardrail-session-log-not-canon.md`).
@@ -44,7 +51,7 @@ to here.)
 2. Read the other manifest files in `.claude/canon-manifest/` in full. `skill-index.json` is too
    large for a full read: read it by targeted lookup only (search it for the Part, Area or skill
    the task needs and read that entry), as
-   `guardrails/quality/guardrail-forced-read-discipline.md` does at its checkpoints.
+   `guardrails/audit/guardrail-forced-read-discipline.md` does at its checkpoints.
    Skill reads during this init are consolidated-first: each Part has exactly one skill,
    named `<group>-<title>`, and that is the read.
 3. Read every `.claude/story-memory/ledger-*/_index.md`. Read the story-spec registry

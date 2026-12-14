@@ -39,7 +39,6 @@ Counts: Critical 0, Major 1, Minor 3, Info 1. Lines below are in `chapter-004-sp
 - Parent `part-1-spec.md` Chapter 004 entry: name, window, hook, closing beat, pacing, budget agree.
 - Clean body, one final Audit and Settlement Notes section; no written-prose residue; Signature "Fired" cells empty.
 - Calendar: Day 2 Nuvil, Day 8 Orvil (Part 41); scene numbers S11, S12 follow Chapter 003.
-- Engagement Ledgers: minor-step gaps (4 sub-levels, Part 3), affinity reach 6 and 2, TT-2, TT-5, VC-4, VC-6; all 20 sword move IDs, names, types agree with `ledger-manuals/moves/*/STS.csv`; both HEA moves with `advanced/HEA.csv`; 21 new names count.
 - Level table "last shown" references agree with Chapter Specs 001 and 003 (sampled Aegon, Varya, Valia, Yun).
 - Signature codes spot-checked by Grep in the hero, Yun, Kellan, Max and side-index entries; files for Aster House, the yard (code Registered), Max Pryce exist; Valia kit row on CAZ-ADV-HEA-006 exists.
 - Forbidden realm vocabulary: no hit.

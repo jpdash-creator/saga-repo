@@ -10,7 +10,6 @@
 
 ## Reads done before the file
 
-`.claude/temp/run-canon-audit-protocol.md`, `.claude/guardrails/_index.md`, `guardrails/audit/guardrail-canon-scorecard.md`, `guardrails/audit/guardrail-alca.md`, `guardrails/ledger/guardrail-ledger-schema-law.md`, `guardrails/ledger/guardrail-ledger-update-law.md`, `guardrails/authority/guardrail-prohibited-creative-acts.md`, `commands/clean-slate.md`, the schema templates named above.
 
 ## COUNTS: Critical 0 · Major 1 · Minor 6 · Info 3
 

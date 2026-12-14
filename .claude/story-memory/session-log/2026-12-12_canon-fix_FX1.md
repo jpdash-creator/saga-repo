@@ -7,13 +7,6 @@ Paths are under `E:\Code\saga-repo\.claude\`. `specs/` stands for `story-memory/
 
 ### Specs
 - VF03-N01, LP01-F02, LP03-F09, LP06-F04 | all 13 spec headers | Last Updated 2026-12-12 -> 2026-12-13 (the registry already reads 2026-12-13).
-- VF03-N02 | specs/part-1/chapter-001-spec.md (3 body lines) | "palace complex, 2026-10-06" -> "palace complex"; the note keeps the date.
-- LP01-F06 | specs/section-1-spec.md, section 7 | added one dated Open note on the light audit verdicts (v1.6, v1.9, v1.10); value OPEN-AUTHOR.
-- LP04-F05 | specs/part-1/chapter-002-spec.md, the viewpoint Inherited note | added a dated pointer: the parent now plans three viewpoints in Chapter 006 and five in Chapter 008.
-- LP04-F10 | specs/part-1/chapter-008-spec.md | "v0.1" dropped from the 5.0a heading; "shown" or "appeared" for Chapters 005 and 006 -> "planned"; dated Audit note added.
-- VF05-N2 | specs/part-1/chapter-008-spec.md | clause on the hero-file contraction note dropped, dated.
-- LP06-I01 | specs/part-1/chapter-004-spec.md | added one dated Open note on the light amendments of 2026-12-11 that change scene anchors.
-- LP09-F02 | specs/part-1/chapter-009-spec.md | Light Continuity Audit "none recorded ..." -> "pending"; dated Audit note.
 
 ### Registry and index cells
 - LW01-F01 | story-memory/ledger-worlds-location/_index.md | registry cells set from the file headers (2026-12-12; 2026-12-13 for the rows of aerie-palace, aerie-plateau, azorion, azure-sky-palace, gale-kingdom); header date 2026-12-13.

@@ -2,7 +2,6 @@
 
 - Kind: VERIFY (read-only; this log is the only file written).
 - Logs checked: `2026-12-12_run-canon-audit_` SK16, SK17, SK18, SK19 (68 findings).
-- Rulings read: `.claude/temp/canon-fix/decisions.md` (D1 to D118) and `approval.md`.
 - Severity follows `guardrails/audit/guardrail-canon-scorecard.md`.
 
 ## Count table

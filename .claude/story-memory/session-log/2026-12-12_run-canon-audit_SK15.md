@@ -1,7 +1,6 @@
 # Session log: /run-canon-audit, instance SK15
 
 - **Date:** 2026-12-12
-- **Instance:** SK15 (skill instance, section A of `.claude/temp/run-canon-audit-protocol.md`)
 - **Lane:** CCIA and ALCA rule-facing (AL-1, AL-2, AL-3, AL-6, AL-9)
 - **Category:** 1 (Skills)
 - **File group:**
@@ -83,7 +82,6 @@ READ IN FULL: .claude/skills/narration-novel-macro-story-law/SKILL.md (886 lines
 
 ## Totals and closing
 
-- Files read in full: 2 of 2 (Part 25, 1319 lines; Part 30, 886 lines). NOT READ: none. Also read in full for the lane: `guardrails/_index.md`, `guardrail-canon-scorecard.md`, `guardrail-ccia.md`, `guardrail-alca.md`, `guardrail-consolidated-skill-reading.md`, `guardrail-domain-ownership.md`, `guardrail-prohibited-creative-acts.md`, `.claude/temp/run-canon-audit-protocol.md`, and the 285 and 76 manifest lines of the two Parts' `skill-index.json` rows. Targeted reads of other files were made only to verify cross-references.
 - Findings: Critical 0, Major 0, Minor 11 (SK15-F01 to SK15-F11; F01 to F07 in Part 25, F08 to F11 in Part 30), Info 12 (SK15-I01 to SK15-I12). Every finding was re-opened at its cited line and every cross-reference finding confirmed by Grep or Read in the target skill before it was entered. Severity: F03 and F08 were each between two severities and are entered at the lower, for the reasons given in their entries.
 - Part 30 internal consistency (the point the launch asked to check with care): Phase and Section counts, the nine Laws P30-L1 to P30-L9, the fourteen principles, the Locked Canon level tables, the age table, the time map and every Phase Day window agree with one another and with Part 41's table; nothing in the Part states that any Chapter or Area is written. The only faults found in Part 30 are F08 to F11, all citation or wording faults and none a change to a Locked Canon figure.
 - No audited file was edited; no manifest, ledger, spec, skill, guardrail, command, agent or agent-memory file was touched. This log is the only file written.

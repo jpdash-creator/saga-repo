@@ -1,0 +1,1981 @@
+{
+"nodes": [
+{
+"id": "entity_varya",
+"label": "Varya (princess of Azure Sky, hero)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 920"
+},
+{
+"id": "entity_aegon",
+"label": "Aegon",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 906"
+},
+{
+"id": "entity_varys",
+"label": "Varys (father, sovereign)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 920"
+},
+{
+"id": "entity_valia",
+"label": "Valia (mother)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 920"
+},
+{
+"id": "entity_aeries",
+"label": "King Aeries",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1017"
+},
+{
+"id": "entity_aalia",
+"label": "Queen Aalia",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1017"
+},
+{
+"id": "entity_azure_sky_kingdom",
+"label": "Azure Sky Kingdom",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 920"
+},
+{
+"id": "entity_gale_kingdom",
+"label": "Gale Kingdom",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1017"
+},
+{
+"id": "entity_world_trees",
+"label": "The Seven World Trees",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 967"
+},
+{
+"id": "entity_azure_sky_palace",
+"label": "Azure Sky Palace",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "entity_signet_court",
+"label": "Signet Court",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "part_39",
+"label": "Part 39 Character Behavioral Synthesis Law",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 928"
+},
+{
+"id": "part_30",
+"label": "Part 30",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 897"
+},
+{
+"id": "part_43",
+"label": "Part 43 Character Evolution Law",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1118"
+},
+{
+"id": "part_37",
+"label": "Part 37",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "part_29_area_16",
+"label": "Part 29 Area 16 address forms (Locked Canon)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1011"
+},
+{
+"id": "part_28_area_20",
+"label": "Part 28 Area 20 MAJOR entities",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 967"
+},
+{
+"id": "part_16",
+"label": "Part 16 age bands",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 890"
+},
+{
+"id": "part_6_area_12",
+"label": "Part 6 Area 12.3.1 Innate Moves",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 910"
+},
+{
+"id": "part_3_area_1",
+"label": "Part 3 Area 1 (Unawakened child has no cultivation practice)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1124"
+},
+{
+"id": "check_21",
+"label": "Gate 1 Check #21 behavioral drift detection",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1051"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l30_band",
+"label": "L30 age band young child YC-1 (age 8)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 890"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l30_child_anchors",
+"label": "L30 child anchors 03 04 06 10 (hunger, naive question, certainty, needing proximity)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 891"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l30_retain_01",
+"label": "L30-RETAIN-01 one child anchor retained into adulthood (reserved)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 898"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"label": "L31 Immutable Core of eight Signatures",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 900"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l31_plastic",
+"label": "L31 narrow plastic set",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 901"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l31_change_rules",
+"label": "L31 change rate, permanence, reversion, awareness",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 902"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l32_human",
+"label": "L32 baseline human, not applicable",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 910"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l34_origins",
+"label": "L34 origin class, status, known and end per Signature",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 922"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l35_retired",
+"label": "L35 retired Layer",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 927"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"label": "L01-HANDS-06 counts something",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 943"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l01_breath_01",
+"label": "L01-BREATH-01 breathes on a cultivator's count",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 944"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l01_prox_08",
+"label": "L01-PROX-08 interposes by reflex",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 945"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"label": "L02-DEFORM-07 reads everything as flow, blockage, root, balance",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 946"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l07_mode_04",
+"label": "L07-MODE-04 thinks in positions and diagrams",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 947"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l06_info_01",
+"label": "L06-INFO-01 asks until the answer is exact",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 948"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"label": "L08-REFLEX-08 truth reflex",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 949"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l24_session_04",
+"label": "L24-SESSION-04 practises before dawn alone",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 950"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l24_tech_05",
+"label": "L24-TECH-05 dismantles new things",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 951"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l29_toler_02",
+"label": "L29-TOLER-02 idleness is physical distress",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 952"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l13_trust_04",
+"label": "L13-TRUST-04 trusts competence, never character",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 953"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l03_mask_04",
+"label": "L03-MASK-04 shame presents as formality",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 954"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"label": "11.2 Signature Set (twelve Signatures, 9 Layers)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 939"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l09_conceal_09",
+"label": "L09-CONCEAL-09 one thing concealed for years",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 964"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"label": "The kept dream of an enormous tree (L07-RUMIN-01)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 966",
+"rationale": "Prose never names, numbers or places it, so the reader knows only what she knows; no link to the World Trees is established."
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l02_blind_02",
+"label": "L02-BLIND-02 cannot read a face",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 970",
+"rationale": "Registered reason a prodigy with +3 minor steps and a Void Root remains beatable for nine years."
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l36_cost_09",
+"label": "L36-COST-09 concealment requiring continuous effort",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 973"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l36_subopt_03",
+"label": "L36-SUBOPT-03 trusts the wrong category of person",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 976"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l36_offreg_08",
+"label": "L36-OFFREG-08 off-register when only witness",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 977"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"label": "11.3a Owed Beats (four OPEN lines)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 981"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l08_unseen_08",
+"label": "L08-UNSEEN-08 unobserved conduct",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 987"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l13_mask_04",
+"label": "L13-MASK-04 public certainty, private uncertainty",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 988"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l18_weight_05",
+"label": "L18-WEIGHT-05 oath at its cost",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 989"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_context_table",
+"label": "11.4 Context Modulation Table",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 994"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l19_rankmod_07",
+"label": "L19-RANKMOD-07 suppresses counting before superiors",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1028"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l19_seam_07",
+"label": "L19-SEAM-07 goes where a princess does not go",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1027"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_seam_target_pending",
+"label": "L19-SEAM-07 target still pending (court decorum unwritten)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1029",
+"rationale": "Court and class decorum is written nowhere, so no substitute target is invented."
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l19_conform_05",
+"label": "L19-CONFORM-05 reluctant conformance",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1026"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l19_friction_08",
+"label": "L19-FRICTION-08 holds Gale bond across faction line",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1004"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_rel_varys",
+"label": "Relational delta toward Varys (L14)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1011"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_rel_valia",
+"label": "Relational delta toward Valia (L14)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1013",
+"rationale": "The one person she cannot lie to is the one she has not told."
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_rel_aegon",
+"label": "Relational delta toward Aegon (L14)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1015"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_rel_aeries_aalia",
+"label": "Relational delta toward Aeries and Aalia (fictive kin)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1017"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_rel_future_mentor",
+"label": "Relational entry for future mentor (reserved)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1019"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"label": "Azure Sky Kingdom ruling-state Collective Behavior Code",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_the_readiness",
+"label": "THE READINESS",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_the_kit_never_used",
+"label": "THE KIT THAT IS NEVER USED",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_the_balance",
+"label": "THE BALANCE (cultivation and technology equal; disputes to physical reference)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_the_forms_are_kept",
+"label": "THE FORMS ARE KEPT",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_and_if_it_came_tomorrow",
+"label": "Rank-blind question 'and if it came tomorrow'",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1025"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"label": "11.6 Conditional Drift Map",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1033"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"label": "First Awakening (S1 to S2, about age 9)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1039"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_second_awakening",
+"label": "Second Awakening (Section 6, under World Tree)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1048"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_first_defeat",
+"label": "First significant defeat drift trigger",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1041"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_first_kill",
+"label": "First kill drift trigger (the uncounted thing)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1043"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_first_pis5",
+"label": "First PIS-5 event: dream arrives waking",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1044"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_yc1_yc2_crossing",
+"label": "Age band crossing YC-1 to YC-2",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1045"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_mentor_loss",
+"label": "Loss of a future mentor: the hour becomes observance",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1046"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l17_opens",
+"label": "Layer L17 opens at permitted age band",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1047"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_loss_of_relationship",
+"label": "Loss of most significant relationship (OPEN-AUTHOR)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1049"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_read_by_others",
+"label": "11.7 Read-By-Others Registry (L33)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1056"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l33_readings",
+"label": "L33 first noticed, misread as pedantry, by-rank, reputation gap",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 916"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_l33_intimate_04",
+"label": "L33-INTIMATE-04 Aegon knows the counting stops",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 919"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_evolution_log",
+"label": "Section 12 Behavioral Evolution Log (Drift Count 0)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1069"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_current_condition",
+"label": "Section 13 Current Condition (none recorded)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1093"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_evolution_entries",
+"label": "Section 14 Evolution Entries",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1116"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_evolution_entry_1",
+"label": "Evolution Entry 1: early echo counted breath",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1124",
+"rationale": "Author ruling 2026-10-21; a child's counted breath, no cultivation practice; not drift."
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_post_write_ledger_update",
+"label": "Post-Write Ledger Update at Gate 2",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 983"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_varya_chapter_001_spec",
+"label": "Chapter Spec Phase 1 Section 1 Part 1 Chapter 001",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"source_location": "§ line 1029"
+}
+],
+"edges": [
+{
+"source": "entity_varya",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "entity_azure_sky_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_l30_band",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_l32_human",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l30_band",
+"target": "part_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l30_band",
+"target": "claude_story_memory_ledger_character_hero_varya_l30_child_anchors",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l30_retain_01",
+"target": "claude_story_memory_ledger_character_hero_varya_l30_child_anchors",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l30_child_anchors",
+"target": "claude_story_memory_ledger_character_hero_varya_rel_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_breath_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_prox_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l07_mode_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l06_info_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"target": "claude_story_memory_ledger_character_hero_varya_l24_session_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_plastic",
+"target": "claude_story_memory_ledger_character_hero_varya_l24_tech_05",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_plastic",
+"target": "claude_story_memory_ledger_character_hero_varya_l29_toler_02",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_plastic",
+"target": "claude_story_memory_ledger_character_hero_varya_l13_trust_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_plastic",
+"target": "claude_story_memory_ledger_character_hero_varya_l03_mask_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_change_rules",
+"target": "claude_story_memory_ledger_character_hero_varya_l36_cost_09",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l31_change_rules",
+"target": "part_30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l32_human",
+"target": "part_6_area_12",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l34_origins",
+"target": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l35_retired",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_breath_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_prox_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l07_mode_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l06_info_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l24_session_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l24_tech_05",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l29_toler_02",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l13_trust_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "claude_story_memory_ledger_character_hero_varya_l03_mask_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_signature_set",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l01_breath_01",
+"target": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l24_session_04",
+"target": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"target": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"target": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"target": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"relation": "rationale_for",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l03_mask_04",
+"target": "entity_azure_sky_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"target": "claude_story_memory_ledger_character_hero_varya_l09_conceal_09",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l09_conceal_09",
+"target": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"target": "entity_world_trees",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"target": "part_30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_world_trees",
+"target": "part_28_area_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"target": "claude_story_memory_ledger_character_hero_varya_l02_blind_02",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l36_cost_09",
+"target": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l36_cost_09",
+"target": "claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l36_subopt_03",
+"target": "claude_story_memory_ledger_character_hero_varya_l13_trust_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l36_subopt_03",
+"target": "claude_story_memory_ledger_character_hero_varya_l02_blind_02",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l36_offreg_08",
+"target": "claude_story_memory_ledger_character_hero_varya_l08_unseen_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"target": "claude_story_memory_ledger_character_hero_varya_l08_unseen_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"target": "claude_story_memory_ledger_character_hero_varya_l13_mask_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"target": "claude_story_memory_ledger_character_hero_varya_l18_weight_05",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"target": "claude_story_memory_ledger_character_hero_varya_l36_cost_09",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_owed_beats",
+"target": "claude_story_memory_ledger_character_hero_varya_post_write_ledger_update",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_context_table",
+"target": "claude_story_memory_ledger_character_hero_varya_l08_unseen_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_context_table",
+"target": "claude_story_memory_ledger_character_hero_varya_l03_mask_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_context_table",
+"target": "claude_story_memory_ledger_character_hero_varya_l19_rankmod_07",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_context_table",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_prox_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_context_table",
+"target": "claude_story_memory_ledger_character_hero_varya_l19_friction_08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_context_table",
+"target": "claude_story_memory_ledger_character_hero_varya_l13_mask_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l19_rankmod_07",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l19_friction_08",
+"target": "entity_gale_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_rel_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_rel_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_rel_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_rel_aeries_aalia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_rel_future_mentor",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_varys",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_varys",
+"target": "part_29_area_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_valia",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_valia",
+"target": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_aegon",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_aegon",
+"target": "claude_story_memory_ledger_character_hero_varya_l33_intimate_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_aeries_aalia",
+"target": "entity_aeries",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_aeries_aalia",
+"target": "entity_aalia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_rel_aeries_aalia",
+"target": "part_29_area_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_aeries",
+"target": "entity_gale_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_aalia",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_aeries",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_varya",
+"target": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "entity_azure_sky_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_the_readiness",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_the_kit_never_used",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_the_balance",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_the_forms_are_kept",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_and_if_it_came_tomorrow",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_l19_conform_05",
+"relation": "shares_data_with",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_l19_seam_07",
+"relation": "shares_data_with",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_azure_sky_collective_code",
+"target": "claude_story_memory_ledger_character_hero_varya_l19_rankmod_07",
+"relation": "shares_data_with",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l19_seam_07",
+"target": "claude_story_memory_ledger_character_hero_varya_seam_target_pending",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_seam_target_pending",
+"target": "entity_azure_sky_palace",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_seam_target_pending",
+"target": "entity_signet_court",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_seam_target_pending",
+"target": "claude_story_memory_ledger_character_hero_varya_chapter_001_spec",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_seam_target_pending",
+"target": "claude_story_memory_ledger_character_hero_varya_the_forms_are_kept",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "entity_signet_court",
+"target": "entity_azure_sky_palace",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_second_awakening",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_first_defeat",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_first_kill",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_first_pis5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_yc1_yc2_crossing",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_mentor_loss",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_l17_opens",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "claude_story_memory_ledger_character_hero_varya_loss_of_relationship",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_drift_map",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"target": "part_30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"target": "claude_story_memory_ledger_character_hero_varya_l09_conceal_09",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_awakening",
+"target": "claude_story_memory_ledger_character_hero_varya_l36_cost_09",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_second_awakening",
+"target": "entity_world_trees",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_second_awakening",
+"target": "entity_aegon",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_defeat",
+"target": "claude_story_memory_ledger_character_hero_varya_l06_info_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_defeat",
+"target": "claude_story_memory_ledger_character_hero_varya_l24_session_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_kill",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_first_pis5",
+"target": "claude_story_memory_ledger_character_hero_varya_the_dream",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_yc1_yc2_crossing",
+"target": "claude_story_memory_ledger_character_hero_varya_l30_retain_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_mentor_loss",
+"target": "claude_story_memory_ledger_character_hero_varya_l24_session_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l17_opens",
+"target": "part_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_read_by_others",
+"target": "claude_story_memory_ledger_character_hero_varya_l33_readings",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_read_by_others",
+"target": "claude_story_memory_ledger_character_hero_varya_l33_intimate_04",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l33_readings",
+"target": "claude_story_memory_ledger_character_hero_varya_l06_info_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l33_readings",
+"target": "entity_gale_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l33_intimate_04",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_l33_intimate_04",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_hands_06",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_log",
+"target": "claude_story_memory_ledger_character_hero_varya_l31_immutable",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_log",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_log",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_current_condition",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_current_condition",
+"target": "claude_story_memory_ledger_character_hero_varya_post_write_ledger_update",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_entries",
+"target": "part_43",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_entries",
+"target": "claude_story_memory_ledger_character_hero_varya_evolution_entry_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_entry_1",
+"target": "claude_story_memory_ledger_character_hero_varya_l01_breath_01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_entry_1",
+"target": "part_3_area_1",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_varya_evolution_entry_1",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md",
+"weight": 1.0
+}
+],
+"hyperedges": [
+{
+"id": "varya_concealment_cluster",
+"label": "Truth reflex against the kept dream",
+"nodes": [
+"claude_story_memory_ledger_character_hero_varya_l08_reflex_08",
+"claude_story_memory_ledger_character_hero_varya_l09_conceal_09",
+"claude_story_memory_ledger_character_hero_varya_the_dream",
+"claude_story_memory_ledger_character_hero_varya_l36_cost_09"
+],
+"relation": "form",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md"
+},
+{
+"id": "varya_misread_cluster",
+"label": "Reads the flow, misreads the person",
+"nodes": [
+"claude_story_memory_ledger_character_hero_varya_l02_deform_07",
+"claude_story_memory_ledger_character_hero_varya_l02_blind_02",
+"claude_story_memory_ledger_character_hero_varya_l13_trust_04",
+"claude_story_memory_ledger_character_hero_varya_l36_subopt_03"
+],
+"relation": "form",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/varya.md"
+}
+],
+"coverage": {
+".claude/story-memory/ledger-character-hero/varya.md": 241
+}
+}

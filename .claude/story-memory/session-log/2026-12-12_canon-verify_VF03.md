@@ -2,7 +2,6 @@
 
 - Run: verification of the canon audit fix pass of 2026-12-12; written 2026-12-13.
 - Logs verified: `2026-12-12_run-canon-audit_` LP01, LP02, LP03, LP04, LP05 (47 numbered findings; their "for another instance" items are not counted).
-- Rulings read first: `.claude/temp/canon-fix/decisions.md` and `approval.md`.
 - Method: Grep and targeted reads of the current files. The specs were not re-read whole. No `_archive` or calibration file was read. No file other than this log was written.
 
 ## Counts

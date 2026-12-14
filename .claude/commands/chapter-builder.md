@@ -6,6 +6,14 @@ user-invocable: true
 
 # `/chapter-builder`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+When this run completes a Chapter, also run the changed-files AI pass (section 4 of that guardrail).
+
 Corresponds to canon command `[CHAPTER BUILDER]` (C-24). It **replaces `/export-chapter`**, which is retired. It reads one
 Chapter's Chapter Spec and its written Areas, has the Area Maker condense them into a single Chapter text, and (after the
 author confirms) writes the Chapter as a coupled `.md` and `.docx` pair into the Novel-Part folder:

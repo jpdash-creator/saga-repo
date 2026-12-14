@@ -133,7 +133,6 @@ READ IN FULL: E:\Code\saga-repo\.claude\story-memory\ledger-character-side\max-p
 
 Read in full (5 lines). It is a pointer stub: "WULFRIC RASK — MOVED (pointer stub; no record is kept here)". It states that on 2026-10-18
 the author mapped him a Tier B villain, that his one canonical file moved to `ledger-character-villain/wulfric-rask.md`, that the
-stub "holds no value and no record", and that "it is to be deleted (`git rm ledger-character-side/wulfric-rask.md`)". Verdict is
 below (after the index is read, because the index decides whether the character is side, villain or both).
 
 READ IN FULL: E:\Code\saga-repo\.claude\story-memory\ledger-character-side\wulfric-rask.md (5 lines)
@@ -185,7 +184,6 @@ Clean-slate residue Grep on the index (all 14 patterns): 21 hits, all read in co
 labels ("established in ledger, not yet in prose"), and plan references to Chapter Specs; none claims prose was written, except the
 two provenance notes of LS01-F09. Forbidden realm vocabulary: 0 hits (folder-wide Grep).
 
-Wulfric verdict (the question put to this instance). (a) Is the 5-line `ledger-character-side/wulfric-rask.md` a lawful pointer? It is
 harmless but not a schema-prescribed artifact: Part 37 prescribes a pointer ROW in the old folder's `_index.md` (the index row at
 line 64 is that pointer; for monsters the "Migrated to the Villain Ledger" table does the same), never a pointer file; the stub holds
 no value and no record, so it does not breach "no duplication across ledgers"; its own text says it exists only because the writer
@@ -221,7 +219,6 @@ READ IN FULL: E:\Code\saga-repo\.claude\story-memory\ledger-character-side\_inde
   sentence); no spec plans that line (Grep of the spec chain for "parting line" and "future-recurrence": no hit; Brannic is named in `part-1-spec.md`
   and `chapter-009-spec.md` only in cast lists, and as "off the page" after the Chapter 009 variance of 2026-10-22). Also at `_index.md:311` "Ruan Fenner and Orla were named in Garth Maddock's speech at
   drafting". Clean-slate rule: drop notes that report what a written page showed. The recurrence hook itself is a lawful descriptive fact. | STRUCTURAL: no
-- LS01-F10 | Minor | cat 7 | `ledger-character-side/wulfric-rask.md:5` (and `_index.md:64`) | "it is to be deleted (`git rm ledger-character-side/wulfric-rask.md`)" |
   Stray 5-line pointer stub for a character the index files as villain only; the index row says "none here" while the file exists; Part 37 prescribes a
   pointer row, not a stub file. Left in place because `/clean-slate` never deletes a file. For the author: delete by `git rm`. | STRUCTURAL: no
 - LS01-F11 | Minor | cat 7 | `ledger-character-side/_index.md:67` | "| 2026-10-23 |" in the Last Updated cell and a Status that does not mention
@@ -259,7 +256,6 @@ file carry Section 14 (Evolution Entries): wording drift in the schema text, fil
   while `magnus-dalsen.md` Section 14 holds Evolution Entry 1 (ruled 2026-10-31). Spec Open notes are the spec lane's to close.
 - SK or CG instance (schema text): `skills/ledger-schema-law/SKILL.md:120` ("Area 2.1 carries thirteen sections") and `guardrails/ledger/guardrail-ledger-schema-law.md` ("Character
   ledgers are thirteen-section") against the template body, which ends at Section 14 — Evolution Entries (SKILL.md line 370) and which every side file carries. Info.
-- LV01: `ledger-character-villain/wulfric-rask.md` lines 9, 562, 564 point at `ledger-character-side/wulfric-rask.md` (the stub); if the stub is deleted these pointers need a line each.
 - LS02 to LS08 (the other 14 side files): the same "Tier Requirement" label (F02) and, for edran-voss, kellan-rothe, tamsin-holt and yun-ashvale, the extra "Also On-Page" header
   field (F04) are in their files; the Brannic and Vaneth files repeat the "explicit future-recurrence commitment" hook (brannic-ost.md:369-370, vaneth.md:475-476) that F09 reads at the
   index.

@@ -78,7 +78,6 @@ Two small internal inconsistencies.
 - `ledger-people-society-faction/northern-accord-expeditionary-wing.md` line 71 ("Named members of the picked detachment at the post below the Twinpost") and `ledger-character-side/gunnar-stavik.md` line 372 (a 2026-10-23 ruling about Haldor Vinje) carry the same removed-draft names.
 - `phase-1/section-1/part-1/part-1-spec.md` line 7 (header): "the Continuity Checker's light audit of the chain runs before that confirm" is a stale pending note for v1.11 (the confirm is recorded as given).
 - Level Table (Part 38 Rule 2.4.13): only `part-2/chapter-001-spec.md` carries a `Level Table`; Chapters 004, 007 and 008 handle Level-Once in prose; Chapter Specs 001, 002, 003, 005 and 006 never mention it.
-- `ledger-character-side/wulfric-rask.md` is a pointer stub whose own text says it "is to be deleted"; the canonical file is `ledger-character-villain/wulfric-rask.md`.
 
 ## Checks that PASSED (no finding)
 

@@ -7,6 +7,13 @@ disable-model-invocation: true
 
 # `/reset-phase`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[RESET PHASE: N]` (C-23). Scoped deletion — only the named
 Phase's Area files (all its Sections/Novel-Parts/Chapters, `chapter-NNN/area-NN.docx` and
 `area-NN.md`) under `projects/novel-starward-saga/phase-N/`.

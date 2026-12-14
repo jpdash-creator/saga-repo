@@ -5,6 +5,14 @@ user-invocable: true
 
 # `/next-area`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+When this run completes a Chapter, also run the changed-files AI pass (section 4 of that guardrail).
+
 Corresponds to canon command `[NEXT AREA]` (C-4).
 
 The Area pipeline's command: the one command that writes one Area (`/create-chapter` is the second
@@ -228,7 +236,8 @@ write or ledger update; exactly one Area per invocation throughout.
    output to the 24-check instance for Check #17(b). A name added or changed by a fix is looked up
    before the re-audit. After a Gate 2 write to the Manual Ledger this command runs the same tool with
    `validate` (Rule 42.10.9.3).
-3. Invoke **continuity-checker** to run the Gate 1 Post-Draft Audit as two read-only instances
+3. Pass the 24-check instance the canon files changed since the Chapter Spec's `Confirmed` date
+   (`guardrail-forced-read-discipline.md`, "Gate 1 source reads", expansion trigger 3). Invoke **continuity-checker** to run the Gate 1 Post-Draft Audit as two read-only instances
    launched together: the **24** checks on the draft, and the Area flow review (Check #16 dimension
    16-J) over the Area window. The 24 checks include Part 36 Check #16, the Part 28 Area 20 Entity
    Naming Check #17, the Part 38 Spec Conformance Check #18 (stated below) and the Prose Vitality Check
@@ -363,9 +372,9 @@ write or ledger update; exactly one Area per invocation throughout.
    date of the previous Area and the Area window), and a "redraft in progress" line when later Area
    files sit after it on disk), the **full text of the Area, verbatim, its date line first**, never a
    summary, an excerpt, a paraphrase or a file path, the Contextual Earning Declaration, and the
-   Post-Draft Audit Report (it names the Triggered Parts and every FAIL and gives one line counting the
-   Not Triggered and N/A Parts; the full named-result list, every Part as Triggered, Not Triggered or
-   N/A, goes to the session log, which meets the gate law's omission rule) with the Area window
+   Post-Draft Audit Report in full (all 24 checks by number, every Part by name as Triggered, Not
+   Triggered or N/A, the highlighted `EXPANDED:` lines or `Expansions: none`, and the Source Map; the same
+   list also goes to the session log; command law, Gate 1 Chat Delivery format) with the Area window
    verdict, any reported flow pattern and its quoted lines, one line on the FAIL loop where it ran (the first
    audit's FAIL checks, the mode of the re-audit and its result; Author ruling, 2026-10-18), and the plan-versus-written list (Part 38
    Rule 6.1.4; a list with a BLOCKS line gets no confirmation prompt), then the confirmation prompt,

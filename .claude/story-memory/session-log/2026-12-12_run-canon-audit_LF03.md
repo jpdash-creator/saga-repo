@@ -16,7 +16,6 @@
 
 READ IN FULL: guardrails/_index.md (138 lines); guardrails/audit/guardrail-canon-scorecard.md (87); guardrails/audit/guardrail-alca.md (67); guardrails/authority/guardrail-prohibited-creative-acts.md (47); guardrails/ledger/guardrail-ledger-schema-law.md (162); guardrails/ledger/guardrail-ledger-update-law.md (171); commands/clean-slate.md (90).
 Schema templates read: ledger-schema-law SKILL.md 669-883 (2.6 Faction, 2.7 Civilization), 1120-1201 (2.11 Registry entry incl. Registry B and C), 1380-1550 (3.3 Affiliation Agreement, 3.4 Information), 2220-2299 (Area 4 folder registry, Area 5 field classification); character-behavioral-synthesis-law SKILL.md 5801-6030 (Part 39 Area 41, the Collective Behavior Code block 41.4).
-Protocol: temp/run-canon-audit-protocol.md read in full (257 lines).
 Disk check: faction folder holds 13 files (my 5 + _index.md owned by LF01 + 7 others owned by other instances); civilization folder 5 files; affiliation folder 3 files; information folder 1 file. All match my group list.
 
 ## Per-file findings

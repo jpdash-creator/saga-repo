@@ -11,7 +11,6 @@
 - Special checks asked by the launch prompt:
   - Part 2 numbers (1,600 / 1,800 / 2,000 targets; 1,280 to 2,400; 55% to 60%; 72%; 0.55 T to 0.72 T) against `guardrails/_index.md` and `guardrails/audit/guardrail-audit-gate-law.md`
   - Part 29 contraction bar (Rule 29.2.1.1c), Cultivation Visibility (Rule 29.12.1.3) and the Level-Once amendment against `guardrails/quality/guardrail-plain-language.md` and `guardrail-level-once.md`
-- Lane reads done first (all in full): `guardrails/_index.md`, `audit/guardrail-canon-scorecard.md`, `audit/guardrail-ccia.md`, `audit/guardrail-alca.md`, `authority/guardrail-consolidated-skill-reading.md`, `authority/guardrail-domain-ownership.md`, `authority/guardrail-prohibited-creative-acts.md`, `temp/run-canon-audit-protocol.md`; and, for the Part 29 comparison, `quality/guardrail-level-once.md` and `quality/guardrail-plain-language.md` in full.
 
 ## Progress
 

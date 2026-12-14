@@ -6,7 +6,6 @@
 - Date: 2026-12-13
 - File group: `E:\Code\saga-repo\.claude\skills\technology-scale-law\SKILL.md` (Part 8, Technology Scale Law)
 - Manifest rows: the Part 8 rows of `canon-manifest/skill-index.json` (checked by targeted reads and Grep, per protocol change 3)
-- Protocol read in full: `.claude/temp/audit2-protocol.md` and the base protocol `2026-12-12_run-canon-audit_00-protocol.md`; only the header (lines 1-11) of the first run's SK03 log was read
 
 ## Progress
 

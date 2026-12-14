@@ -6,3 +6,5 @@ description: "Governs the shape of the Starward Saga novel itself — how it is 
 # narration-novel-book-structure-law
 
 Read [.claude/skills/narration-novel-book-structure-law/SKILL.md](../../../.claude/skills/narration-novel-book-structure-law/SKILL.md) for the current authority, templates and cross-references. Use the read scope required by the active Saga command and its guardrails.
+
+Canon graph, required: follow [.claude/guardrails/tools/guardrail-canon-graph.md](../../../.claude/guardrails/tools/guardrail-canon-graph.md) — search `canon-graph/lookup/` before choosing what to read, and run `python -X utf8 canon-graph/scripts/refresh.py` after any write.

@@ -410,7 +410,6 @@ F04 does not apply to the present state (no Chapter file exists) and matters onl
 - HA (tools): tools/requirements.txt lines 2-4 say "exactly these 5 scripts are canon-authorized" and name five; the guardrail
   and the folder have six (chapter_builder.py is missing from the list).
 - HA (loose files): story-memory/grep.exe.stackdump, story-memory/ledger-manuals/grep.exe.stackdump,
-  story-memory/ledger-manuals/sh.exe.stackdump; .claude/temp/prose-facts.md, prose-facts-decisions.md and
   starward-codex-canon-paths.patch (the protocol file and the reset-story verification folder are known).
 - HA (agents): agents/area-scorer.md lines 213-214 carry the same one-pass model scope as HC01-F08.
 - HC02: commands/chapter-builder.md line 77 has the same ad-hoc python-docx read-back as HC01-F05.

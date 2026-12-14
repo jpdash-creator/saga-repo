@@ -13,7 +13,6 @@
 ## Reads of the lane set (status)
 
 Read in full, from disk, before the two files:
-- `.claude/temp/run-canon-audit-protocol.md` (257 lines)
 - `.claude/guardrails/_index.md` (137), `audit/guardrail-canon-scorecard.md` (86), `audit/guardrail-alca.md` (66), `ledger/guardrail-ledger-schema-law.md` (161), `ledger/guardrail-ledger-update-law.md` (170), `authority/guardrail-prohibited-creative-acts.md` (46)
 - `.claude/commands/clean-slate.md` (89): Scrub rules and Verify list
 - `skills/ledger-schema-law/SKILL.md` lines 32 to 111 (Area 1), 114 to 383 (template 2.1 Side Character), 2272 to 2299 (Area 5)

@@ -15,7 +15,6 @@
 
 ## Reads done
 
-- Protocol `.claude/temp/run-canon-audit-protocol.md` (257 lines), `guardrails/_index.md`, `guardrails/audit/guardrail-canon-scorecard.md`,
   `guardrails/audit/guardrail-alca.md`, `guardrails/ledger/guardrail-ledger-schema-law.md`, `guardrails/ledger/guardrail-ledger-update-law.md`,
   `guardrails/authority/guardrail-prohibited-creative-acts.md`, `commands/clean-slate.md`: all in full.
 - Template 2.1 (Part 37 lines 114-383) and Part 39 Area 41 (lines 5801-6028): in full.

@@ -1,0 +1,2308 @@
+{
+ "nodes": [
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "label": "Chapter Spec 008: The Hour Nobody Watches (1.1.1.008)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "part_38",
+   "label": "Part 38 Story Specification Law",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_built_against_stamp",
+   "label": "Built-against stamp: story start, pre-draft ledger step",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_pre_draft_ledger_step",
+   "label": "Pre-draft ledger step (2026-10-22)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "label": "Chapter Purpose: evening of Day 21 in three rooms",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20"
+  },
+  {
+   "id": "part_30",
+   "label": "Part 30 (Section mandates, Locked Canon)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 15"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_calendar_window",
+   "label": "Calendar Window: Melorany Day 21 (Phase Day 49)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 24"
+  },
+  {
+   "id": "part_41",
+   "label": "Part 41 worlds-calendar-law",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "part_41_area_4",
+   "label": "Part 41 Area 4 (Phase Day, month length)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 24"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_promise",
+   "label": "Thread: The Promise",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 27"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_2_seal",
+   "label": "Thread row 2: the Seal",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 28"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_3_cause",
+   "label": "Thread row 3: a cause of their own (proof of innocence)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 29"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_11_lone_banner",
+   "label": "Thread row 11 and The Lone Banner: two unexplained raids",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 36"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_12_village_keeps",
+   "label": "Thread row 12: village keeps what it saw; no court knows it",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 30"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_13_hidden_edge",
+   "label": "Thread row 13: hidden edge held back",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 38"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_one_sky",
+   "label": "Thread: One Sky and the storm front",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 34"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_friendship",
+   "label": "The Friendship Established",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 37"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_alliance",
+   "label": "The Alliance Established",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 35"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_opening_hook",
+   "label": "Opening hook: the one hour that belongs to the two of them",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 55"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_closing_beat",
+   "label": "Closing beat: storm reaches Azorion roof; peace not said again",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 56"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_size_target",
+   "label": "Chapter size target 18,000 words; 72 percent cap per Area",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 61"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_tier_scope",
+   "label": "Tier Scope Bracket: 5-7 Areas, advisory",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 84"
+  },
+  {
+   "id": "part_2_area_9",
+   "label": "Part 2 Area 9 (advisory-in-force brackets)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 79"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l8",
+   "label": "Exclusion P30-L8 Forbidden Entities; only the word Olympus, Seal, reasons, promise",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 88"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l9",
+   "label": "Exclusion P30-L9 no Sentient Monsters",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 89"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tech_ceiling",
+   "label": "Exclusion: Phase 1 Tier 3 technology ceiling",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 90"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_sapphire_line",
+   "label": "Exclusion: Sapphire Line and hum or resonance wording removed",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 91"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_author_held",
+   "label": "Exclusion: author-held matters (Brackenhold, Valia sealed work, heritages)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 92"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tier1_no_qi",
+   "label": "Exclusion: Tier 1 children hold no qi",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 93"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_vocab_ceiling",
+   "label": "Exclusion: realm words above Ruler only inside the hour",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 94"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_sensing",
+   "label": "Sensing ruling: Warrior and above by soul sense, Senior and below by pressure",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 95"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_hour_wall",
+   "label": "Hour and wall: speech bound to the hour; reversion not shown; Bison sheathed",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 96"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_unwatched_rooms",
+   "label": "Unwatched rooms: no third person in any room",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 97"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_no_court_no_war",
+   "label": "No court knows the village and no war",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 98"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_dialogue_standard",
+   "label": "Dialogue standard: no contractions, full sentences",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 99"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_address",
+   "label": "Address: bare names, first names, my father and my uncle",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 100"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_named_items",
+   "label": "Named items and Named Moves: Seal in italic, no Named Move",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 101"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_child_harm",
+   "label": "Child-harm limit (Part 28 Rule 12.3.2)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 102"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_visibility",
+   "label": "Cultivation Visibility: level and route for every person",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 103"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_crisis_density",
+   "label": "P30-L5 Crisis-Density Tracking: no combat, one revelation",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 106"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s22",
+   "label": "Scene S22: the exiles' hour on the high ground (Areas 01-02)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 119"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s23",
+   "label": "Scene S23: the bedroom at the Aerie (Areas 03-04)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 120"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s24",
+   "label": "Scene S24: the room behind the door (Areas 05-06)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 121"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_visibility_table",
+   "label": "Section 5.0a Cultivation Visibility table",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 123"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_wall_of_hour",
+   "label": "Section 5.0b The Wall of the Hour: what opens and what stays shut",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 145"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_sending_reading",
+   "label": "The reading: someone sent them; men sent this",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 149"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "label": "Area 01 The Work Set Down (Hercules)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 152"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "label": "Area 02 The One Word (Hercules)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 232"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "label": "Area 03 The Room at the End of the Wing (Aeries)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 313"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "label": "Area 04 The Same Sky by Morning (Aalia)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 393"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "label": "Area 05 Behind Their Door (Valia)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 473"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "label": "Area 06 The Three Names (Varys)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 555"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_completion_record",
+   "label": "Section 6 Completion Record (not yet written)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 636"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_audit_notes",
+   "label": "Section 7 Audit and Settlement Notes (CONFIRMED v1.0)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 644"
+  },
+  {
+   "id": "entity_hercules",
+   "label": "Hercules (true Demigod Level 1 Mid under shown Champion 8 High)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 65"
+  },
+  {
+   "id": "entity_bison",
+   "label": "Bison",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 74"
+  },
+  {
+   "id": "entity_aeries",
+   "label": "Aeries, king of Gale (Ruler Level 2 Mid)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 135"
+  },
+  {
+   "id": "entity_aalia",
+   "label": "Aalia, queen of Gale (Ruler Level 1 Mid)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 136"
+  },
+  {
+   "id": "entity_varys",
+   "label": "Varys, king of Azure Sky (Ruler Level 3 Mid)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 67"
+  },
+  {
+   "id": "entity_valia",
+   "label": "Valia, queen of Azure Sky (Ruler Level 1 Mid)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 68"
+  },
+  {
+   "id": "entity_varya",
+   "label": "Varya",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 69"
+  },
+  {
+   "id": "entity_aegon",
+   "label": "Aegon",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 72"
+  },
+  {
+   "id": "entity_greenhollow_cross",
+   "label": "Greenhollow Cross",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "entity_aerie_palace",
+   "label": "Aerie Palace",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "entity_azure_sky_palace",
+   "label": "Azure Sky Palace",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "entity_azorion",
+   "label": "Azorion",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "entity_brackenhold",
+   "label": "Brackenhold",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 566"
+  },
+  {
+   "id": "entity_cindervast",
+   "label": "Cindervast",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 566"
+  },
+  {
+   "id": "entity_ironshore",
+   "label": "Ironshore",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 566"
+  },
+  {
+   "id": "entity_ledger_named_items",
+   "label": "ledger-named-items register",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "entity_olympus_suppression_seal",
+   "label": "Olympus Suppression Seal",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 28"
+  },
+  {
+   "id": "entity_olympus",
+   "label": "The word Olympus (spoken once)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 233"
+  },
+  {
+   "id": "entity_bell_on_post",
+   "label": "Bell on a post at the head of the slide",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 33"
+  },
+  {
+   "id": "entity_night_of_the_host",
+   "label": "Night of the beasts: dead host of Chapter 006",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 149"
+  },
+  {
+   "id": "entity_chapter_1_1_1_005",
+   "label": "Chapter 005 (cross-reference)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 338"
+  },
+  {
+   "id": "entity_chapter_1_1_1_006",
+   "label": "Chapter 006 (cross-reference)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 177"
+  },
+  {
+   "id": "entity_chapter_1_1_1_007",
+   "label": "Chapter 007 (cross-reference)",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 498"
+  },
+  {
+   "id": "check_21",
+   "label": "Check #21 behaviour enquiry",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 222"
+  },
+  {
+   "id": "part_39",
+   "label": "Part 39 Behavioral Signature law",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "part_39_area_41",
+   "label": "Part 39 Area 41 Owed Beats",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 219"
+  },
+  {
+   "id": "part_3",
+   "label": "Part 3 cultivation table and vocabulary ceiling",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 93"
+  },
+  {
+   "id": "part_14_area_4",
+   "label": "Part 14 Area 4 soul sense ranges",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 95"
+  },
+  {
+   "id": "part_29",
+   "label": "Part 29 narration and dialogue rules",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 99"
+  },
+  {
+   "id": "part_28",
+   "label": "Part 28 naming, header and content rules",
+   "file_type": "document",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 101"
+  },
+  {
+   "id": "part_40_area_11",
+   "label": "Part 40 Area 11 talking beasts",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 89"
+  },
+  {
+   "id": "entity_b39_l23_routine_99",
+   "label": "B39-L23-ROUTINE-99 THE UNWATCHED HOUR",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 211"
+  },
+  {
+   "id": "entity_b39_l31_revert_99",
+   "label": "B39-L31-REVERT-99 reversion trigger (not fired)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 227"
+  },
+  {
+   "id": "entity_b39_l36_offreg_99",
+   "label": "B39-L36-OFFREG-99 single off-register act",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 311"
+  },
+  {
+   "id": "entity_b39_l18_weight_99",
+   "label": "B39-L18-WEIGHT-99 oath at its cost / Pause before the promise",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 219"
+  },
+  {
+   "id": "entity_b39_l13_loyal_01",
+   "label": "B39-L13-LOYAL-01 THE PRESENCE",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 214"
+  },
+  {
+   "id": "entity_b39_l17_affect_99",
+   "label": "B39-L17-AFFECT-99 unguarded room",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 372"
+  },
+  {
+   "id": "entity_b39_l01_obj_99",
+   "label": "B39-L01-OBJ-99 SHE SETS THINGS RIGHT",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 378"
+  },
+  {
+   "id": "entity_b39_l02_deform_99",
+   "label": "B39-L02-DEFORM-99 perceptual deformation (wound-reader, bout-reader)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 533"
+  },
+  {
+   "id": "entity_b39_l06_dilem_04",
+   "label": "B39-L06-DILEM-04 THE WORST FIRST",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 534"
+  },
+  {
+   "id": "entity_b39_l14_delta_99",
+   "label": "B39-L14-DELTA-99 register change by witness",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 532"
+  },
+  {
+   "id": "entity_b39_l27_pis5_99",
+   "label": "B39-L27-PIS5-99 THE LEDGER SPOKEN (not fired)",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 551"
+  },
+  {
+   "id": "entity_code_aerie_open_edge",
+   "label": "Aerie collective code THE OPEN EDGE",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 368"
+  },
+  {
+   "id": "entity_code_bison_system",
+   "label": "Bison System: unwatched hour and unbearable subject",
+   "file_type": "concept",
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 207"
+  }
+ ],
+ "edges": [
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "part_38",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 3",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "part_30",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "part_41",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "part_39",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_built_against_stamp",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_built_against_stamp",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_pre_draft_ledger_step",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_pre_draft_ledger_step",
+   "target": "entity_ledger_named_items",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 8",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_promise",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_alliance",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_friendship",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_one_sky",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_chapter_purpose",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_13_hidden_edge",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 20",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_calendar_window",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 23",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_calendar_window",
+   "target": "part_41_area_4",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 24",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_calendar_window",
+   "target": "part_41",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 24",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_2_seal",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 43",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_2_seal",
+   "target": "entity_olympus_suppression_seal",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 28",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_3_cause",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 44",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_11_lone_banner",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 47",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_12_village_keeps",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 51",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_12_village_keeps",
+   "target": "entity_greenhollow_cross",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 30",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_one_sky",
+   "target": "entity_azorion",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 48",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_opening_hook",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 55",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_closing_beat",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 56",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_size_target",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 61",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_tier_scope",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 84",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_tier_scope",
+   "target": "part_2_area_9",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 79",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_tier_scope",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 80",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l8",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 88",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l8",
+   "target": "part_30",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 88",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l8",
+   "target": "entity_olympus",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 88",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l9",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 89",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l9",
+   "target": "part_40_area_11",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 89",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_p30_l9",
+   "target": "entity_night_of_the_host",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 89",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tech_ceiling",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 90",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_sapphire_line",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 91",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_author_held",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 92",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_author_held",
+   "target": "entity_brackenhold",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 92",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_author_held",
+   "target": "entity_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 92",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tier1_no_qi",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 93",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tier1_no_qi",
+   "target": "part_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 93",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tier1_no_qi",
+   "target": "entity_varya",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 93",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_tier1_no_qi",
+   "target": "entity_aegon",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 93",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_vocab_ceiling",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 94",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_excl_vocab_ceiling",
+   "target": "part_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 94",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_sensing",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 95",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_sensing",
+   "target": "part_14_area_4",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 95",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_hour_wall",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 96",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_unwatched_rooms",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 97",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_no_court_no_war",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 98",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_dialogue_standard",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 99",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_dialogue_standard",
+   "target": "part_29",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 99",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_address",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 100",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_named_items",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 101",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_named_items",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 101",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_named_items",
+   "target": "entity_olympus_suppression_seal",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 101",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_named_items",
+   "target": "entity_ledger_named_items",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 101",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_child_harm",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 102",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_child_harm",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 102",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_visibility",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 103",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_visibility",
+   "target": "part_29",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 103",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_visibility_table",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_visibility",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 125",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_visibility_table",
+   "target": "part_14_area_4",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 125",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_crisis_density",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 106",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_crisis_density",
+   "target": "part_30",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 106",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s22",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 119",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s23",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 120",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s24",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 121",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s22",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 119",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s22",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 119",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s23",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 120",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s23",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 120",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s24",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 121",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s24",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 121",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_wall_of_hour",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_rule_hour_wall",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 145",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_wall_of_hour",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 246",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_wall_of_hour",
+   "target": "entity_olympus",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 147",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_wall_of_hour",
+   "target": "entity_olympus_suppression_seal",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 147",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_sending_reading",
+   "target": "entity_night_of_the_host",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 149",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_hercules",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 155",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_bison",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 153",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_greenhollow_cross",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 194",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_bell_on_post",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 163",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_sending_reading",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 163",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_12_village_keeps",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 176",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_chapter_1_1_1_006",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 177",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_chapter_1_1_1_007",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 177",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 164",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_hercules",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 235",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_bison",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 275",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_olympus",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 233",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_olympus_suppression_seal",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 277",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_promise",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 233",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_3_cause",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 264",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_2_seal",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 264",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_ledger_named_items",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 279",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_aeries",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 316",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_aalia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 356",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_aegon",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 324",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_aerie_palace",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 355",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_11_lone_banner",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 337",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_chapter_1_1_1_005",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 338",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 325",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "target": "entity_aalia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 396",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "target": "entity_aeries",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 436",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "target": "entity_aerie_palace",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 435",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_alliance",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 417",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "target": "entity_chapter_1_1_1_005",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 418",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 476",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_varys",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 516",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_azure_sky_palace",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 515",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_brackenhold",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 484",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_varya",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 484",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_aegon",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 484",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_chapter_1_1_1_007",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 498",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 485",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "entity_varys",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 558",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "entity_valia",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 598",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "entity_brackenhold",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 566",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "entity_cindervast",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 566",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "entity_ironshore",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 566",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_row_11_lone_banner",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 583",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_06",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_one_sky",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 584",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_hercules",
+   "target": "entity_b39_l23_routine_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 211",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_hercules",
+   "target": "entity_b39_l31_revert_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 227",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_hercules",
+   "target": "entity_b39_l36_offreg_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 311",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_hercules",
+   "target": "entity_b39_l18_weight_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 219",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_bison",
+   "target": "entity_b39_l13_loyal_01",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 214",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_b39_l23_routine_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 211",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_b39_l36_offreg_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 311",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_b39_l36_offreg_99",
+   "target": "entity_olympus",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 311",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "entity_b39_l31_revert_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 308",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_aeries",
+   "target": "entity_b39_l17_affect_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 372",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_varys",
+   "target": "entity_b39_l17_affect_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 539",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_aeries",
+   "target": "entity_b39_l18_weight_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 458",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_aalia",
+   "target": "entity_b39_l01_obj_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 378",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_b39_l17_affect_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 372",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_04",
+   "target": "entity_b39_l01_obj_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 454",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_valia",
+   "target": "entity_b39_l02_deform_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 533",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_varys",
+   "target": "entity_b39_l02_deform_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 614",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_valia",
+   "target": "entity_b39_l06_dilem_04",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 534",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_valia",
+   "target": "entity_b39_l14_delta_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 532",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "entity_b39_l14_delta_99",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 532",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_varys",
+   "target": "entity_b39_l27_pis5_99",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 551",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_03",
+   "target": "entity_code_aerie_open_edge",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 368",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_code_aerie_open_edge",
+   "target": "entity_aerie_palace",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 368",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "entity_code_bison_system",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 207",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_code_bison_system",
+   "target": "entity_olympus",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 207",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "target": "check_21",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 222",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_02",
+   "target": "check_21",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 303",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_05",
+   "target": "check_21",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 545",
+   "weight": 1.0
+  },
+  {
+   "source": "part_39_area_41",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_area_01",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 219",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_completion_record",
+   "target": "part_38",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 638",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_audit_notes",
+   "target": "part_38",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 646",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_audit_notes",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 646",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_spec",
+   "target": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_completion_record",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md",
+   "source_location": "§ line 636",
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_hyper_three_rooms",
+   "label": "One evening, three rooms under one sky",
+   "nodes": [
+    "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s22",
+    "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s23",
+    "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_scene_s24",
+    "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_one_sky"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_hyper_three_kingdoms",
+   "label": "Three kingdoms named by position",
+   "nodes": [
+    "entity_brackenhold",
+    "entity_cindervast",
+    "entity_ironshore"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md"
+  },
+  {
+   "id": "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_hyper_opened_wall",
+   "label": "The wall of the hour: Seal, Olympus, promise",
+   "nodes": [
+    "entity_olympus",
+    "entity_olympus_suppression_seal",
+    "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_thread_promise",
+    "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_008_spec_wall_of_hour"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md"
+  }
+ ],
+ "coverage": {
+  ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md": 648
+ }
+}

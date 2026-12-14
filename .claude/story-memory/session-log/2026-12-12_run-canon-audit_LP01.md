@@ -14,7 +14,6 @@
 
 ## Reads before the group (protocol rule 2), all in full
 
-- `.claude/guardrails/_index.md` (138 lines); `guardrails/audit/guardrail-canon-scorecard.md` (87); `guardrails/audit/guardrail-alca.md` (67); `guardrails/ledger/guardrail-story-spec-law.md` (71); `guardrails/authority/guardrail-prohibited-creative-acts.md` (47); `commands/clean-slate.md` (90); `temp/run-canon-audit-protocol.md` (257).
 - Part 38 (`skills/spec-story-specification-law/SKILL.md`): lines 950-1510 in full (9.10 clean body, Area 10 Section Spec, Area 11 Novel-Part Spec); lines 86-89 (Rule 1.2.2, 1.2.3), 374-378 (Rules 2.3.9, 2.3.10), 687-708 (Area 7 resets), 919-922 (Rule 9.8.1), 828-833 read for the registry, writer and size checks; the rest by heading Grep.
 - Part 41 month table and weekday formula (`skills/worlds-calendar-law/SKILL.md` lines 86-170) read to check every date, Phase Day and weekday.
 - Part 30 (`skills/narration-novel-macro-story-law/SKILL.md`): Section 1 block (lines 425-464), Setups table (828-863) and the P30-L8 text (305-323) read.

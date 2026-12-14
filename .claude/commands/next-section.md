@@ -5,6 +5,13 @@ user-invocable: true
 
 # `/next-section`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[NEXT SECTION]` (C-8). Phase 1 has exactly 8 Sections, locked
 per Part 30 — confirm which Section is next against `narration-novel-macro-story-law`
 (Area 2 — Phase 1 Narrative Arc Map) rather than assuming.

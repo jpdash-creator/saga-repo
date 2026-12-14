@@ -9,7 +9,6 @@
   1. `E:\Code\saga-repo\.claude\skills\energy-substance-law\SKILL.md` (Part 11; area_count 14)
   2. `E:\Code\saga-repo\.claude\skills\energy-relics-and-artifacts-law\SKILL.md` (Part 12; area_count 17)
   3. `E:\Code\saga-repo\.claude\skills\character-monster-law\SKILL.md` (Part 40; area_count 15)
-- **Protocols read:** `.claude/temp/audit2-protocol.md`; base protocol `2026-12-12_run-canon-audit_00-protocol.md`. Nothing of the first run's findings was read (header only).
 - **Guardrails read:** `_index.md`, canon-scorecard, ccia, alca, consolidated-skill-reading, domain-ownership, prohibited-creative-acts.
 
 ## Coverage

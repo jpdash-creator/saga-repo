@@ -11,7 +11,6 @@
 
 ## Status
 
-- Protocol read: yes (`.claude/temp/run-canon-audit-protocol.md`, 257 lines)
 - Guardrail reads done: `_index.md`, `guardrail-canon-scorecard.md`, `guardrail-alca.md`, `guardrail-story-spec-law.md`, `guardrail-prohibited-creative-acts.md`, `commands/clean-slate.md`
 - chapter-005-spec.md: all lines 1 to 869 read (Read calls at offsets 1, 121, 231, 331, 431, 531, 631, 731, 801). Verification complete; final findings are below (the interim list that follows is superseded: C1 became F02, C2 became F04, C3 became F01, C4 is not a finding (lawful custom size target, I03), C5 became F06, C6 became F05, C7 and the Witness Ring/location items became F07 and I02, C8 became I01; F03 was found later in the ledger cross-check).
 

@@ -6,6 +6,13 @@ user-invocable: true
 
 # `/timeline`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Read-only view of when things happen in the story. The command has no command code. It lays out
 the in-story dates of one Section, Novel-Part by Novel-Part, Chapter by Chapter and Area by Area, so
 the order of events, the gaps between Areas and the planned time skips can be seen without opening

@@ -6,6 +6,13 @@ user-invocable: true
 
 # `/find`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Read-only search of what is already written. The command has no command code. It looks for a name,
 a word or a phrase in the written Areas and in the ledgers and lists each place it appears, so a
 person, a place, a line of dialogue or a detail can be traced without opening files one by one. It

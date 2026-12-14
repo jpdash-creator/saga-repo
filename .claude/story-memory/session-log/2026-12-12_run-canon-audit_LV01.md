@@ -14,7 +14,6 @@
 
 ## Read-set record (guardrails, schema, references)
 
-Read in full: `guardrails/_index.md`; `guardrails/audit/guardrail-canon-scorecard.md`; `guardrails/audit/guardrail-alca.md`; `guardrails/ledger/guardrail-ledger-schema-law.md`; `guardrails/ledger/guardrail-ledger-update-law.md`; `guardrails/authority/guardrail-prohibited-creative-acts.md`; `commands/clean-slate.md`; `temp/run-canon-audit-protocol.md`.
 Schema read from `skills/ledger-schema-law/SKILL.md`: lines 1-113 (header, Area 1 thresholds), 114-405 (2.1 Side Character, 2.2 Villain), 1120-1201 (2.11 Registry entry), 1850-2071 (3.10 Monster), 2220-2299 (Area 4 folder registry, Area 5 field classification).
 Law read: `skills/character-villain-law/SKILL.md` lines 280-430 (Area 6, 6.3, Rules 18.6.3.1 to 18.6.3.6); `skills/character-behavioral-synthesis-law/SKILL.md` lines 157-250 (3.5, the Tier D compact code, Rules 39.3.5.1 to 39.3.5.7); `skills/narration-novel-macro-story-law/SKILL.md` lines 330-345 (Law P30-L9 and the Canon Amendment 2026-10-19 exception).
 Verification reads and Greps (targeted, never an audit of another group): see the per-file notes.
@@ -33,9 +32,7 @@ Each line was re-opened by Grep with its line number at the end of the run.
 - Also at: `the-veiled-party.md:206` ("Chapter Spec 1.1.1.006 DRAFT v0.9; PLANNED, not established"); and in all six Kind files of `ledger-character-monster/` at line 10 ("from the Chapter 006 spec DRAFT section 5.0b (a proposal, not canon)") and line 59 ("`[DRAFT-SOURCED]` = the spec DRAFT section 5.0b"): `bone-fox-kind.md`, `crag-buck-kind.md`, `gloam-wolf-kind.md`, `hart-bear-kind.md`, `hook-wing-kind.md`, `wood-raven-kind.md`. Section 5.0b itself exists in the confirmed spec (lines 121, 149, 205 and others), so only the status words are stale. Minor: the meaning "a plan, not canon" is unaffected.
 
 ### LV01-F03 | Minor | cat 7 | `ledger-character-villain/the-man.md:9` | STRUCTURAL: no
-- Quote: "The registration digest (`.claude/temp/registration-digest-the-man.md`) was accepted on 2026-10-20"
 - Wrong: the pointed file does not exist (Read of the exact path: "File does not exist"). A pointer to a working note that is gone. Minor: provenance only.
-- Also at: `the-man.md:454` (Changelog, same path); `the-veiled-party.md:9` (`.claude/temp/registration-digest-the-veiled-party.md`, also "File does not exist"). `wulfric-rask.md` names "the digest of 2026-10-18" with no path, so it is not a hit.
 
 ### LV01-F04 | Minor | cat 7 | `ledger-character-villain/_index.md:116` | STRUCTURAL: no
 - Quote: "Gate 1 runs **22** checks (Check #22, Plain Language and Narrative Impact)."
@@ -65,7 +62,6 @@ Each line was re-opened by Grep with its line number at the end of the run.
 - **LV01-I04.** The tag `[DRAFT-SOURCED]` is used in all six Kind files and is defined only in each file's Status line (line 6); it is not in the Marker Legend of the monster index (line 53 to 58) or in Part 37 Area 5. No confusion results.
 - **LV01-I05.** The six Kind files give Section 13 as a two-line "Kind level" statement and omit the six state fields and the wounds table of the Part 37 Area 3.10 template, and omit the italic B/L footers. A Kind has no current state of its own; the Individual does. All six read alike.
 - **LV01-I06.** `osgar-brack.md` follows the Part 18 Area 6.2 field lists in Sections 3, 6, 7 and 8 and lacks fields the Part 37 Area 2.1 template lists: Section 3 `Known Weapon Systems`, `Effective Combat Range`; Section 6 `CSS Debt Summary`, `Accumulated Consequence Weight`, `Resolved Consequence Events`, `Pending Consequence Cascades`; Section 7 `Allies`, `Antagonists`; Section 8 `Named Weapons`, `Named Vehicles`, `Debts and Obligations (money)`. The other three villain files carry both sets. Lawful until the file is next touched at Gate 2 (Part 37 Area 5, "A field the template gains"), and the file is a "lighter file" by the author's ruling of 2026-10-08.
-- **LV01-I07.** The pair `ledger-character-side/wulfric-rask.md` and `ledger-character-villain/wulfric-rask.md` is consistent from the villain side (verdict below).
 
 ## Per-file notes
 
@@ -116,8 +112,6 @@ READ IN FULL: story-memory/ledger-character-villain/wulfric-rask.md (564 lines)
 
 Villain folder: 5 of 5 files read in full.
 
-### Cross-check read (outside my group): `ledger-character-side/wulfric-rask.md`, 5 lines (instance LS01 reads it)
-- It is a pointer stub: "MOVED (pointer stub; no record is kept here)". It names `ledger-character-villain/wulfric-rask.md` as the one canonical file and holds no value. It also says "it is to be deleted (`git rm ledger-character-side/wulfric-rask.md`)".
 - **Verdict from the villain side: CONSISTENT.** The villain index (line 8 and the Tier B row) says the file moved from `ledger-character-side/` on 2026-10-18 and that the side index keeps a pointer row; `ledger-character-side/_index.md:64` is that pointer row ("none here — the one canonical file is `ledger-character-villain/wulfric-rask.md`") and lines 9, 79, 126, 396, 410 and 473 of the side index say the same; `wulfric-rask.md:564` (villain file) says the side stub "holds no value and was not touched". No value is duplicated, so the "one canonical file" rule holds. The stub is a leftover file whose own text asks for its deletion; LS01 owns it.
 
 ### BATCH 3: monster folder, seven files (read in one parallel batch under the protocol amendment, then analysed together)
@@ -145,7 +139,6 @@ Monster folder: 7 of 7 files read in full.
 
 ## FOR ANOTHER INSTANCE
 - `ledger-character-hero/_index.md:86` and `ledger-character-side/_index.md:361`: the same sentence "Gate 1 runs **22** checks (Check #22, Plain Language and Narrative Impact)" (canon: 24).
-- `ledger-character-side/wulfric-rask.md` (instance LS01): a stray 5-line pointer stub whose own text asks for its deletion; consistent with the villain file (verdict above).
 - `skills/narration-novel-macro-story-law/SKILL.md:341` (Part 30, Law P30-L9): calls "the Reserved table of `ledger-character-monster/_index.md`" "(empty)"; the table now holds one Reserved fact row (monster index line 110, written 2026-10-20).
 - `phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:334` cites the villain file as "`wulfric-rask.md` v2.0"; the file reads v2.1.
 

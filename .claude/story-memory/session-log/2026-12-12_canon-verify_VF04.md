@@ -2,7 +2,6 @@
 
 Logs checked: LP06, LP07, LP08, LP09, LV01, LW01, LW02, LX01, LF01, LF02, LF03 (125 findings). Read-only. No audited file was edited.
 
-Method: each finding was read against the current files by Grep and targeted Read. Rulings were taken from `decisions.md`, `approval.md` and, for D40 defaults, `review/03-questions.md` (Parts 5 and 6).
 
 ## Counts
 

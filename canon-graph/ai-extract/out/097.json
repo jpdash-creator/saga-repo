@@ -1,0 +1,3022 @@
+{
+"nodes": [
+{
+"id": "entity_valia",
+"label": "Valia (Queen of Azure Sky, healer)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 797"
+},
+{
+"id": "entity_varys",
+"label": "Varys (husband, co-sovereign)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 797"
+},
+{
+"id": "entity_varya",
+"label": "Varya (daughter)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 854"
+},
+{
+"id": "entity_aalia",
+"label": "Aalia (best friend, peer sovereign)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 819"
+},
+{
+"id": "entity_aegon",
+"label": "Aegon (fictive nephew)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 857"
+},
+{
+"id": "entity_aeries",
+"label": "Aeries (ally by extension)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1101"
+},
+{
+"id": "entity_edran_voss",
+"label": "Vice Chancellor Edran Voss",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1103"
+},
+{
+"id": "entity_isolde_farrow",
+"label": "Marshal-Lieutenant Isolde Farrow",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1103"
+},
+{
+"id": "entity_tamsin_holt",
+"label": "Clerk of Record Tamsin Holt",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1103"
+},
+{
+"id": "entity_selene_marrow",
+"label": "Vice Artificer Selene Marrow",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1103"
+},
+{
+"id": "entity_bramwell_cog",
+"label": "Bramwell Cog",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 876"
+},
+{
+"id": "entity_iron_dawn",
+"label": "Iron Dawn",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 876"
+},
+{
+"id": "entity_azure_sky_kingdom",
+"label": "Azure Sky Kingdom ruling state",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "entity_azure_sky_palace",
+"label": "Azure Sky Palace location block",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 832"
+},
+{
+"id": "entity_signet_court",
+"label": "Signet Court",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 832"
+},
+{
+"id": "entity_aster_house",
+"label": "Aster House",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1127"
+},
+{
+"id": "entity_twin_courts_bridge",
+"label": "Twin Courts Bridge span",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1223"
+},
+{
+"id": "entity_practised_hand",
+"label": "Practised Hand (Named Move CMV-ADV-HEA-006-02)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1221"
+},
+{
+"id": "entity_watchful_restoration",
+"label": "Watchful Restoration (Named Move CMV-ADV-HEA-006-08)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1222"
+},
+{
+"id": "part_3",
+"label": "Part 3 realm physics",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 902"
+},
+{
+"id": "part_4",
+"label": "Part 4 affinity law",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 869"
+},
+{
+"id": "part_5",
+"label": "Part 5 combat law",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 902"
+},
+{
+"id": "part_6",
+"label": "Part 6 move grants",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 910"
+},
+{
+"id": "part_16",
+"label": "Part 16 young character bands",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 961"
+},
+{
+"id": "part_26",
+"label": "Part 26 terminal states",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1015"
+},
+{
+"id": "part_30",
+"label": "Part 30 Locked climb",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1140"
+},
+{
+"id": "part_37",
+"label": "Part 37 collective code and current condition",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "part_39",
+"label": "Part 39 Behavioral Signature law",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 930"
+},
+{
+"id": "part_43",
+"label": "Part 43 Character Evolution Law",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1215"
+},
+{
+"id": "check_21",
+"label": "Gate 1 Check #21 (behavior drift ruling)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 941"
+},
+{
+"id": "agent_continuity_checker",
+"label": "continuity-checker agent",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1229"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"label": "11.2 Signature Set (Baseline)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1009"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"label": "11.3 Contradiction and Cost",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1034"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"label": "11.3a Owed Beats",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1062"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"label": "11.4 Context Modulation Table",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1074"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"label": "11.4a Relational Behavior Matrix (L14)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1091"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"label": "11.5 Collective Code Binding",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1109"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"label": "11.6 Conditional Drift Map",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1131"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"label": "11.7 Read-By-Others Registry (L33)",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1150"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s12",
+"label": "Section 12 Behavioral Evolution Log",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1164"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s13",
+"label": "Section 13 Current Condition",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1190"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_s14",
+"label": "Section 14 Evolution Entries",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1213"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_tally",
+"label": "Register coverage tally 291/291 dimensions",
+"file_type": "document",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1005"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_affect",
+"label": "B39-L17-AFFECT-99 The Held Silence",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 797",
+"rationale": "making him say it would cost him something she refuses to price"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_oath",
+"label": "B39-L18-WEIGHT-99 oath as committed prognosis",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 803"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_oathcost",
+"label": "B39-L18-COST-99 standing invoice of the wager",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 806"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_conform",
+"label": "B39-L19-CONFORM-99 conforms as author of the code",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 813"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_seam",
+"label": "B39-L19-SEAM-99 the queen's table seam",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 814"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_rankmod",
+"label": "B39-L19-RANKMOD-99 modulates for body not rank",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 817"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_place",
+"label": "B39-L19-PLACE-99 the bench-room",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 821"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_dead",
+"label": "B39-L20-DEAD-99 the dead wait for the living",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 828"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_faith",
+"label": "B39-L20-FAITH-99 Ascending Twinship filed as treatment",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 829"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_private",
+"label": "B39-L20-PRIVATE-99 ledger of faces opened alone",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 830"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_assembly",
+"label": "B39-L21-ASSEMBLY-99 The Table, Not the Dais",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 832"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_panic",
+"label": "B39-L21-PANIC-99 sorting point in public panic",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 837"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_routine",
+"label": "B39-L23-ROUTINE-99 The Unhurried Hour",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 854",
+"rationale": "ordinary mothering on purpose"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_child",
+"label": "B39-L23-CHILD-99 children received as full guests",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 857"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_session",
+"label": "B39-L24-SESSION-10 practice folded into treatment",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 862"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_brk",
+"label": "B39-L24-BREAK-99 breakthrough as ordinary procedure",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 864"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_post",
+"label": "B39-L24-POST-99 one evening with Varys",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 865"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_affin",
+"label": "B39-L24-AFFIN-99 The Rationed Miracle",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 867"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_tech",
+"label": "B39-L24-TECH-99 The Open Bench system anchor",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 870"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_open",
+"label": "B39-L25-OPEN-99 The Surgeon Armed",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 895"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_move",
+"label": "B39-L25-MOVE-01 Named Move doctrine base line",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 910"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_target",
+"label": "B39-L25-TARGET-99 targets function not life",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 908"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_escal",
+"label": "B39-L25-ESCAL-01 strict proportionality",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 909"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_budget",
+"label": "B39-L25-BUDGET-99 reserves kept for healing",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 911"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_kill",
+"label": "B39-L25-KILL-99 has killed multiple times",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 914"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_lpost",
+"label": "B39-L25-POST-08 treats enemy wounded",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 917"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_protect",
+"label": "B39-L25-PROTECT-99 The One Trigger (immutable)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 918",
+"rationale": "only a genuine threat to Varya unsheathes her"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_fear26",
+"label": "B39-L26-FEAR-99 triage question containing Varya",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 924"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_image",
+"label": "B39-L26-IMAGE-99 exact unshared self-account",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 925"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_fear27",
+"label": "B39-L27-FEAR-99 fear runs as procedure",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 934"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_pis5",
+"label": "B39-L27-PIS5-99 The Hearth Stops Mid-Gesture",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 940",
+"rationale": "the restart proves the sheath is a choice"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_pis7",
+"label": "B39-L27-PIS7-99 sheath opens out of context",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 941"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_immut",
+"label": "B39-L31-IMMUTABLE exactly two immutable signatures",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 968"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_cost",
+"label": "B39-L36-COST-99 The Unbilled Hours",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1000"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_subopt",
+"label": "B39-L36-SUBOPT-99 worst-first error",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1002"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_offreg",
+"label": "B39-L36-OFFREG-99 off-register acts before licensed eyes",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1001"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_mask",
+"label": "B39-L13-MASK-99 The Warm Hearth (immutable)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1013",
+"rationale": "the sameness of public and private is the concealment"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_deform",
+"label": "B39-L02-DEFORM-99 The Wound-Reader",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1015"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_dilem",
+"label": "B39-L06-DILEM-04 The Worst First, Said Aloud",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1017"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_horizon",
+"label": "B39-L06-HORIZON-05 The Far Date",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1018"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_crit",
+"label": "B39-L10-CRIT-99 The Gentle Scalpel",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1019"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_conceal",
+"label": "B39-L09-CONCEAL-99 The Ledger of Faces",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1022"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_touch",
+"label": "B39-L01-TOUCH-99 The Hand That Reads",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1023"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_onset",
+"label": "B39-L03-ONSET-05 The Queued Heart",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1024"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_misread",
+"label": "B39-L33-MISREAD-99 warmth read as the whole of her",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 985"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_rep",
+"label": "B39-L33-REP-99 under-read at home by design",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 988"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_intimate",
+"label": "B39-L33-INTIMATE-99 who has seen the warmth off",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 987"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_unseen",
+"label": "B39-L08-UNSEEN-99 unobserved conduct",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1068"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_blind",
+"label": "L02-BLIND-99 cannot read her own child",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1095"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_forbid07",
+"label": "L07-FORBID-99 triage question never completed",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1095"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_caught",
+"label": "B39-L09-CAUGHT-99 confirms named concealment (held open)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 882"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_with11",
+"label": "B39-L11-WITH-99 peer laugh with Aalia",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1099"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_openbench",
+"label": "The Open Bench: credit public, doing stays",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 872"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_benchsys",
+"label": "The Bench System (four L24 conducts)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 886"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_greatwork",
+"label": "The Great Work (sealed private project)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 890"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"label": "The Fight System: total knowledge of bodies",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 897"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_pressure",
+"label": "Group VII Pressure and Change (L27-L31)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 928"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_theme",
+"label": "Theme: the sheathed edge",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1036"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_cp1",
+"label": "CP-1 The Hearth vs The Edge",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1038"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_cp2",
+"label": "CP-2 The Ration vs The Warmth",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1042"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_cp3",
+"label": "CP-3 The Far Date vs The Present Child",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1046"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_cp4",
+"label": "CP-4 The Trigger vs The Sheath",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1050"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_mother",
+"label": "Mother System (four rooms)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1095"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_code",
+"label": "Azure Sky Collective Behavior Code",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_forms",
+"label": "Provision: The Forms Are Kept",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_readiness",
+"label": "Code conduct: The Readiness",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_kit",
+"label": "Code conduct: The Kit That Is Never Used",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_balance",
+"label": "Code conduct: The Balance",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1111"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_seamruling",
+"label": "Author ruling: form is kept, warmth fills it",
+"file_type": "rationale",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1117"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_astercode",
+"label": "Aster House code binding (no verdict until held)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1127"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_d_kill",
+"label": "Drift row: first kill retired",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1137"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_d_defeat",
+"label": "Drift row: The Tempo Breaks",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1138"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_d_pis5",
+"label": "Drift row: first PIS-5 event",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1139"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_d_realm",
+"label": "Drift row: One Evening, One Person",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1140"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_d_age",
+"label": "Drift row: age-band crossing N-A",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1141"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_d_loss",
+"label": "Drift row: The Far Dates Die",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1142"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_unmapped",
+"label": "Unmapped-trigger handling (loss of Varys, first unsheathing)",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1144"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_handruling",
+"label": "Check #21 ruling: stopped cup reads as L01-STILL-99",
+"file_type": "rationale",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1179"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_owed_rule",
+"label": "Owed beats stay OPEN until an Area shows them",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1072"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_wounds",
+"label": "Wounds and lasting marks table",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1202"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev1",
+"label": "Evolution Entry 1: adds Practised Hand",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1221"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev2",
+"label": "Evolution Entry 2: adds Watchful Restoration",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1222"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev3",
+"label": "Evolution Entry 3: unguarded register on the span",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1223"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev4",
+"label": "Evolution Entry 4: plain acknowledgement 'I know'",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1224"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev5",
+"label": "Evolution Entry 5: banter register with Aalia",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1225"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev6",
+"label": "Evolution Entry 6: hands may shake after hard hour",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1226"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ev7",
+"label": "Evolution Entry 7: supersedes span part of Entry 3",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1227"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_append",
+"label": "Evolution logs are append-only",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1215"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_crosschar",
+"label": "Author ruling: no collision or swap tests recorded",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1030"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_spread",
+"label": "Signature spread check: 12 across 11 Layers",
+"file_type": "concept",
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"source_location": "§ line 1026"
+}
+],
+"edges": [
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s12",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s13",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_s14",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_tally",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_protect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_protect",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_deform",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_deform",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_dilem",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_dilem",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_horizon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_horizon",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_crit",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_crit",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_assembly",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_assembly",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_affect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_affect",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_conceal",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_conceal",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_touch",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_touch",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_onset",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_onset",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_spread",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "claude_story_memory_ledger_character_hero_valia_crosschar",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_2",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_immut",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_immut",
+"target": "claude_story_memory_ledger_character_hero_valia_protect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_tally",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_pressure",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_pressure",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "INFERRED",
+"confidence_score": 0.95,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_affect",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_post",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_routine",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_protect",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fear26",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_child",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_with11",
+"target": "entity_aalia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_tech",
+"target": "claude_story_memory_ledger_character_hero_valia_openbench",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_openbench",
+"target": "claude_story_memory_ledger_character_hero_valia_benchsys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_benchsys",
+"target": "claude_story_memory_ledger_character_hero_valia_greatwork",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_openbench",
+"target": "entity_bramwell_cog",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_openbench",
+"target": "entity_iron_dawn",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_openbench",
+"target": "claude_story_memory_ledger_character_hero_valia_caught",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_open",
+"target": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "claude_story_memory_ledger_character_hero_valia_target",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "claude_story_memory_ledger_character_hero_valia_escal",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "claude_story_memory_ledger_character_hero_valia_lpost",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "claude_story_memory_ledger_character_hero_valia_kill",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "part_5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "part_3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_move",
+"target": "part_6",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_move",
+"target": "claude_story_memory_ledger_character_hero_valia_ev1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_move",
+"target": "claude_story_memory_ledger_character_hero_valia_ev2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_protect",
+"target": "part_5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_budget",
+"target": "part_3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"target": "claude_story_memory_ledger_character_hero_valia_deform",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_pis5",
+"target": "part_39",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_pis7",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_affin",
+"target": "part_4",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_faith",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_dead",
+"target": "entity_valia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_horizon",
+"target": "claude_story_memory_ledger_character_hero_valia_greatwork",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.75,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_oathcost",
+"target": "claude_story_memory_ledger_character_hero_valia_horizon",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.75,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_oath",
+"target": "claude_story_memory_ledger_character_hero_valia_crit",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.55,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_session",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.75,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_brk",
+"target": "claude_story_memory_ledger_character_hero_valia_post",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_panic",
+"target": "claude_story_memory_ledger_character_hero_valia_dilem",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.65,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_private",
+"target": "claude_story_memory_ledger_character_hero_valia_conceal",
+"relation": "semantically_similar_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_subopt",
+"target": "claude_story_memory_ledger_character_hero_valia_cp2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_subopt",
+"target": "claude_story_memory_ledger_character_hero_valia_dilem",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.95,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cost",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cost",
+"target": "claude_story_memory_ledger_character_hero_valia_conceal",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_offreg",
+"target": "claude_story_memory_ledger_character_hero_valia_intimate",
+"relation": "references",
+"confidence": "INFERRED",
+"confidence_score": 0.75,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_misread",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_rep",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_intimate",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_intimate",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_intimate",
+"target": "entity_aalia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_intimate",
+"target": "claude_story_memory_ledger_character_hero_valia_blind",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_image",
+"target": "claude_story_memory_ledger_character_hero_valia_rep",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"target": "claude_story_memory_ledger_character_hero_valia_misread",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"target": "claude_story_memory_ledger_character_hero_valia_rep",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"target": "claude_story_memory_ledger_character_hero_valia_intimate",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_7",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_theme",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp1",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp1",
+"target": "claude_story_memory_ledger_character_hero_valia_protect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp2",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp2",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp2",
+"target": "claude_story_memory_ledger_character_hero_valia_dilem",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp2",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp3",
+"target": "claude_story_memory_ledger_character_hero_valia_horizon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp3",
+"target": "claude_story_memory_ledger_character_hero_valia_routine",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp4",
+"target": "claude_story_memory_ledger_character_hero_valia_protect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp4",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_cp1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_cp2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_cp3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_cp4",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp4",
+"target": "claude_story_memory_ledger_character_hero_valia_forbid07",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_cp4",
+"target": "claude_story_memory_ledger_character_hero_valia_fear26",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_cost",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_subopt",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3",
+"target": "claude_story_memory_ledger_character_hero_valia_offreg",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"target": "claude_story_memory_ledger_character_hero_valia_unseen",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"target": "claude_story_memory_ledger_character_hero_valia_oath",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"target": "claude_story_memory_ledger_character_hero_valia_cost",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"target": "part_39",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_3a",
+"target": "claude_story_memory_ledger_character_hero_valia_owed_rule",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"target": "claude_story_memory_ledger_character_hero_valia_place",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"target": "claude_story_memory_ledger_character_hero_valia_open",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"target": "claude_story_memory_ledger_character_hero_valia_assembly",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"target": "claude_story_memory_ledger_character_hero_valia_protect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4",
+"target": "claude_story_memory_ledger_character_hero_valia_child",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_mother",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_mother",
+"target": "claude_story_memory_ledger_character_hero_valia_routine",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "claude_story_memory_ledger_character_hero_valia_mother",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_aegon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_aalia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_aeries",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_edran_voss",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_isolde_farrow",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_tamsin_holt",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_4a",
+"target": "entity_selene_marrow",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_affect",
+"target": "claude_story_memory_ledger_character_hero_valia_conceal",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.55,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_blind",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_forbid07",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"target": "claude_story_memory_ledger_character_hero_valia_code",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_code",
+"target": "entity_azure_sky_kingdom",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_code",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_code",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_code",
+"target": "claude_story_memory_ledger_character_hero_valia_forms",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_code",
+"target": "claude_story_memory_ledger_character_hero_valia_readiness",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_code",
+"target": "claude_story_memory_ledger_character_hero_valia_kit",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_code",
+"target": "claude_story_memory_ledger_character_hero_valia_balance",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"target": "entity_azure_sky_palace",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_signet_court",
+"target": "entity_azure_sky_palace",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_conform",
+"target": "claude_story_memory_ledger_character_hero_valia_code",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_seam",
+"target": "claude_story_memory_ledger_character_hero_valia_forms",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_seam",
+"target": "claude_story_memory_ledger_character_hero_valia_assembly",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_seamruling",
+"target": "claude_story_memory_ledger_character_hero_valia_seam",
+"relation": "rationale_for",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_seamruling",
+"target": "claude_story_memory_ledger_character_hero_valia_forms",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_assembly",
+"target": "claude_story_memory_ledger_character_hero_valia_forms",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"target": "claude_story_memory_ledger_character_hero_valia_rankmod",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"target": "claude_story_memory_ledger_character_hero_valia_conform",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_astercode",
+"target": "entity_aster_house",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_5",
+"target": "claude_story_memory_ledger_character_hero_valia_astercode",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "entity_valia",
+"target": "claude_story_memory_ledger_character_hero_valia_astercode",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_d_kill",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_d_defeat",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_d_pis5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_d_realm",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_d_age",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_d_loss",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_kill",
+"target": "claude_story_memory_ledger_character_hero_valia_kill",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_pis5",
+"target": "claude_story_memory_ledger_character_hero_valia_pis5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_realm",
+"target": "claude_story_memory_ledger_character_hero_valia_post",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_realm",
+"target": "claude_story_memory_ledger_character_hero_valia_affect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_realm",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_realm",
+"target": "part_30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_loss",
+"target": "claude_story_memory_ledger_character_hero_valia_horizon",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_loss",
+"target": "entity_varya",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_loss",
+"target": "claude_story_memory_ledger_character_hero_valia_tech",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_d_loss",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_unmapped",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_unmapped",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_unmapped",
+"target": "claude_story_memory_ledger_character_hero_valia_cp1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s11_6",
+"target": "claude_story_memory_ledger_character_hero_valia_unmapped",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s12",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s12",
+"target": "claude_story_memory_ledger_character_hero_valia_immut",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s12",
+"target": "claude_story_memory_ledger_character_hero_valia_handruling",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_handruling",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_handruling",
+"target": "claude_story_memory_ledger_character_hero_valia_pis5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s13",
+"target": "claude_story_memory_ledger_character_hero_valia_wounds",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s13",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "part_43",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_append",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "agent_continuity_checker",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "agent_continuity_checker",
+"target": "check_21",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.65,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev4",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev6",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_s14",
+"target": "claude_story_memory_ledger_character_hero_valia_ev7",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev1",
+"target": "entity_practised_hand",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev1",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev1",
+"target": "claude_story_memory_ledger_character_hero_valia_cost",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev1",
+"target": "claude_story_memory_ledger_character_hero_valia_escal",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev2",
+"target": "entity_watchful_restoration",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev2",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev2",
+"target": "claude_story_memory_ledger_character_hero_valia_cost",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev3",
+"target": "entity_twin_courts_bridge",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev3",
+"target": "claude_story_memory_ledger_character_hero_valia_mask",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev3",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev4",
+"target": "claude_story_memory_ledger_character_hero_valia_affect",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev4",
+"target": "entity_varys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev5",
+"target": "entity_aalia",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev5",
+"target": "claude_story_memory_ledger_character_hero_valia_with11",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev6",
+"target": "claude_story_memory_ledger_character_hero_valia_fear27",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev6",
+"target": "claude_story_memory_ledger_character_hero_valia_onset",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev7",
+"target": "claude_story_memory_ledger_character_hero_valia_ev3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev7",
+"target": "entity_twin_courts_bridge",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_ev7",
+"target": "part_43",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_caught",
+"target": "claude_story_memory_ledger_character_hero_valia_openbench",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_dead",
+"target": "claude_story_memory_ledger_character_hero_valia_affin",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.55,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_target",
+"target": "claude_story_memory_ledger_character_hero_valia_escal",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+},
+{
+"source": "claude_story_memory_ledger_character_hero_valia_lpost",
+"target": "claude_story_memory_ledger_character_hero_valia_fightsys",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+"weight": 1.0
+}
+],
+"hyperedges": [
+{
+"id": "claude_story_memory_ledger_character_hero_valia_signature_immutables",
+"label": "Hearth, trigger and contradiction structure",
+"nodes": [
+"claude_story_memory_ledger_character_hero_valia_mask",
+"claude_story_memory_ledger_character_hero_valia_protect",
+"claude_story_memory_ledger_character_hero_valia_cp1",
+"claude_story_memory_ledger_character_hero_valia_cp4"
+],
+"relation": "form",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_ration_complex",
+"label": "Rationed miracle, triage, ledger of faces and unbilled hours",
+"nodes": [
+"claude_story_memory_ledger_character_hero_valia_affin",
+"claude_story_memory_ledger_character_hero_valia_dilem",
+"claude_story_memory_ledger_character_hero_valia_conceal",
+"claude_story_memory_ledger_character_hero_valia_cost"
+],
+"relation": "form",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md"
+},
+{
+"id": "claude_story_memory_ledger_character_hero_valia_named_moves_evolution",
+"label": "Named Moves added by Evolution Entries 1 and 2",
+"nodes": [
+"claude_story_memory_ledger_character_hero_valia_move",
+"claude_story_memory_ledger_character_hero_valia_ev1",
+"claude_story_memory_ledger_character_hero_valia_ev2"
+],
+"relation": "form",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/story-memory/ledger-character-hero/valia.md"
+}
+],
+"coverage": {
+".claude/story-memory/ledger-character-hero/valia.md": 437
+}
+}

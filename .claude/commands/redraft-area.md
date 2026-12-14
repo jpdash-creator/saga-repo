@@ -7,6 +7,13 @@ disable-model-invocation: true
 
 # `/redraft-area`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[REDRAFT AREA: ref]` (C-29). One Area is archived whole and
 written again, from the Chapter Spec's plan, as a fresh Area.
 

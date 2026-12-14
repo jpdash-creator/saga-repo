@@ -1,0 +1,17 @@
+BR-ADV-HAL-001	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:9
+BR-ADV-HAL-002	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:10
+BR-ADV-HAL-014	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:13
+BR-BAS-HAL-001	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:2
+BR-BAS-HAL-006	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:3
+BR-BAS-HAL-008	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:4
+BR-BAS-HAL-010	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:5
+BR-INT-HAL-004	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:6
+BR-INT-HAL-005	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:7
+BR-INT-HAL-009	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:8
+BR-INT-HAL-011	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:11
+BR-INT-HAL-012	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:12
+BR-SIG-HAL-013	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:801
+BR-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-character-villain/wulfric-rask.md:73
+BR-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-manuals/_index.md:74
+BR-SIG-HAL-013	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:37
+BR-SIG-HAL-013	row	.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv:14

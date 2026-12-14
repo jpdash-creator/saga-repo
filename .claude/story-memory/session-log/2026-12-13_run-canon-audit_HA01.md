@@ -18,9 +18,7 @@ READ IN FULL: .claude/agents/chapter-editor.md (175 lines)
 READ IN FULL: .claude/agents/continuity-checker.md (779 lines, two pages)
 READ IN FULL: .claude/agents/outline-planner.md (764 lines, two pages)
 READ IN FULL: .claude/settings.local.json (8 lines): parses as read; `allow` is empty; one env value (subagent cap 75); no secret; no `settings.json` present.
-READ (identification): .claude/temp/prose-facts.md, .claude/temp/prose-facts-decisions.md (first 6 lines each)
 READ: .claude/tools/requirements.txt (names the six authorized scripts, agrees with the guardrail), .claude/tools/.gitignore (`__pycache__/`)
-NOT AUDITED by rule: .claude/scheduled_tasks.lock (`*.lock`; opened once, one line, no secret), .claude/temp/canon-fix/, .claude/temp/audit2-protocol.md
 
 Also read for the checks: guardrails `_index.md`, canon-scorecard, plan-then-auto-execution, authorized-scripts-only, prohibited-creative-acts, audit-gate-law, forced-read-discipline, content-density-law (all in full); command-law, story-spec-law, ledger-update-law, side-character index (passages); Parts 35, 38, 42 (passages).
 
@@ -69,10 +67,8 @@ Checks run on the five agents: frontmatter (model claude-sonnet-5-5, effort max,
 - Wrong: garbled sentence left by a text replacement (lines 526 to 527).
 
 ### HA01-F08 | Minor | category 6 | STRUCTURAL: no
-- File: `.claude/temp/prose-facts.md:1`
 - Evidence: "# Facts first set down in the deleted chapter prose"
 - Wrong: leftover working file of the clean-slate pass in `temp/`; no command, agent, guardrail or skill names it.
-- Also at: `.claude/temp/prose-facts-decisions.md:1`.
 
 ## FOR ANOTHER INSTANCE
 - Commands (HC): no command runs `find-name` for a new Named Move or `validate` after a Gate 2 Manual Ledger write (Part 42 Rules 42.12.6.1, 42.10.9.3); `next-area.md` shows no Manual Ledger `first_area` step (see F01, F03).

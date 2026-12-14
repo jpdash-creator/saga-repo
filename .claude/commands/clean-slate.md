@@ -6,6 +6,13 @@ disable-model-invocation: true
 
 # `/clean-slate`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[CLEAN SLATE]` (Command C-44). It is `/reset-story` followed by a
 **history scrub**: `/reset-story` removes the written files and rolls statuses back, but leaves
 the notes about what was written inside the ledgers and specs. This command removes those too.

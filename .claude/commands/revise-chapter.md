@@ -6,6 +6,14 @@ user-invocable: true
 
 # `/revise-chapter`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+When this run completes a Chapter, also run the changed-files AI pass (section 4 of that guardrail).
+
 Corresponds to canon command `[REVISE CHAPTER]` (C-43). A targeted, in-place revision of one Chapter that was
 built whole by `/create-chapter` (its Area rows read `WRITTEN(P.S.N.CCC)` and it has no Area files). It takes
 **one change request**. It is not exempt from the audit pipeline because the Chapter was accepted before. To

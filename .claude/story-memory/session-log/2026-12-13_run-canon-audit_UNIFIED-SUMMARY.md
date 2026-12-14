@@ -40,7 +40,6 @@ the first run did. If ruled Critical, the overall stays 40 (below the cap of 69)
 - 57 instance logs, `2026-12-13_run-canon-audit_<ID>.md`: SK01 to SK19, CG01, CM01, HC01, HC02, HA01 to HA04,
   LH01 to LH05, LS01 to LS08, LV01, LF01 to LF03, LW01, LW02, LX01, LP01 to LP09, CAL1. No FCIA instance: no
   written story. All 57 report nothing unread in their groups.
-- Manual Ledger check of the day: `RESULT: 0 FAIL, 1 INFO` (C-29), as recorded in `temp/audit2-protocol.md`.
 - Disclosed by instances: LP06, LS06 and HA01 read a few lines past the header of the first run's log, and SK05
   saw one two-word match. Their findings rest on the files.
 - The merge re-opened the cited lines for every Critical or Major candidate. 7 candidates were downgraded to
@@ -168,7 +167,6 @@ Reading key: **Pn:line** is the `SKILL.md` of Part n under `.claude/skills/`. Le
   CAT-8 row to the hero blocks. (LH03-F02, LH04-F04)
 - **7.4 An impossible span in a locked Signature.** `hero/varys.md:781` (also :994, :1063) "eleven years" of
   conduct toward Varya, who is 8. Signature 7 is author-locked. Fix: author to reword. (LH05-F01)
-- **7.5 A callback to a line never planned.** `spec/part-1/chapter-007-spec.md:550`, :561, :563 "as she said once
   before"; no spec plans the remark. Fix: drop the callback or plan the line in Spec 003. (LP03-F01)
 - **7.6 The plan body contradicts the author's ruling.** `chapter-008-spec.md:163`, :153 put the far ford first;
   the ruling at :811 is the dead first. Fix: reorder anchor 3. (LP04-F01)
@@ -225,7 +223,6 @@ One entry is one finding. Lines are as the instance logs give them.
 - Merged: header cross-reference lists omit cited Parts: P11:11, P12:11, P40:11, P13:11, P15:11, P29:11, P38:12.
 - Merged: Tier D rows still placed in `side/_index.md` after the move to `_tier-d.md`: P44:177, P38:323, and
   ledger pointers (`aerie-palace.md:49`, `bluecleft-mine.md:50`, `whistledeep-mine.md:50`,
-  `ks/gale-kingdom.md:130`, `chapter-002-spec.md:168`).
 - Merged: Off-Register Allowance lacks "used this Section": P37:298, :321 and P39:5876.
 - P39: :1821 stale friction guide; :713 sensory "quota"; :5246 immutable route; :6189 checker carve-out missing;
   :5986 third Code Status value; :6470 example lacks L34 codes; :6563 wrong option code; :6012 "in full" against
@@ -318,7 +315,6 @@ omits `/revise-area`; `run-canon-audit.md:55` "a sixth agent".
 
 ### Category 6, Tools and settings (9)
 
-`temp/prose-facts.md:1` leftover (and the decisions file); `manual_ledger_query.py:2196` cultivation
 Conditional handling, :2331 `kit` omits cultivation rows, :1559 cultivation kit pointers unchecked;
 `reset_story.py:139` plan references read as written ones (also `reset-ledgers.md:39`);
 `saga_image_creator.py:51` cannot make 300x360, :129 `response_format` likely rejected (external, not
@@ -399,7 +395,6 @@ Specs:
 
 Not audited, by the scorecard and the run protocol: `tools/__pycache__/`, `*.lock`
 (`scheduled_tasks.lock`), `story-memory/session-log/`, `story-memory/calibration/` passages (CAL1 only),
-`temp/canon-fix/`, `temp/audit2-protocol.md`.
 
 Not read in full:
 
@@ -407,7 +402,6 @@ Not read in full:
   `cultivation/_rename-map/` read by neither (the reason for PARTIAL); `names.json` sampled.
 - `canon-manifest/skill-index.json`: structure, titles, line counts and sampled edges (protocol change 3; not
   counted as unread).
-- `temp/prose-facts.md`, `temp/prose-facts-decisions.md`: identified from their first lines.
 - Written story: none exists.
 
 ## Comparison with the first run (2026-12-12)

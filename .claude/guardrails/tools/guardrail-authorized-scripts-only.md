@@ -40,6 +40,11 @@ Exactly six scripts are canon-authorized, and they live at `.claude/tools/` (the
 not a style preference, it's the highest severity the canon defines. If a task seems to need
 a new script, that is itself a signal to stop and ask, not to write one.
 
+**Canon graph scripts (Author ruling, 2026-12-14).** The scripts under `canon-graph/scripts/` (rule: `guardrail-canon-graph.md`) build, refresh and check the
+generated canon graph. They are lookup tooling outside the six above: they write `canon-graph/` and, for
+`update_index.py`, only the `start_line`, `end_line`, `line_count` and `cites` fields of
+`canon-manifest/skill-index.json`. None writes story, ledger, spec, Area or Chapter content.
+
 ## Hard rules
 
 - **Chapter pair verification.** The chapter builder stages both formats before publishing.

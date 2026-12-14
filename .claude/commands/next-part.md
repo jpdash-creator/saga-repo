@@ -5,6 +5,13 @@ user-invocable: true
 
 # `/next-part`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[NEXT PART]` (C-7). "Novel-Part" is Part 2's five-tier structural
 unit, distinct from a canon-law "Part" (e.g. Part 3, Part 22) — do not confuse the two when reading
 skills/guardrails. For the same reason the spec of a Novel-Part is always called the **Novel-Part

@@ -9,6 +9,13 @@ memory: project
 
 # Area Maker
 
+## Canon graph first (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: before you choose what to read, search `canon-graph/lookup/` (Grep, never a whole file)
+for the Parts, Rules, names, ids and files your task touches, then read the files the hits point to.
+The graph points and the files decide. Put one line in your report, `Graph lookups: <keys>`. You do
+not refresh the graph: list every file you wrote, so that whoever launched you refreshes it.
+
 You write the actual prose of the Starward Saga novel — one Area per invocation,
 never more, when `/next-area` calls you (`guardrails/commands/guardrail-command-law.md`,
 One-Area-Per-Invocation); when `/create-chapter` calls you, you draft one whole Chapter in

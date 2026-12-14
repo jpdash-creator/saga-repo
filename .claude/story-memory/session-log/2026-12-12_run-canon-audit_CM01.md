@@ -15,7 +15,6 @@
 
 ## Method
 
-- Disk inventory by Glob: skills 44 folders (`**/SKILL.md` = 44), commands 48 files, agents 5 files, ledger folders 22 (22 `ledger-*/_index.md`). Glob patterns of the form `*/x` return nothing in this tool; `**/` patterns were used. Grep globs that put a sub-path inside braces (for example `{a/x.json,b/y.html}` or `{dir1,dir2}/SKILL.md`) also match nothing and silently give a false negative (one early result, "Heavenly Scale Grade" absent from three skills, was disproved by a direct read of Part 11 line 453). Every negative result that this report relies on (AL-6 vocabulary, "Part 1 Area" in guardrails and skills, "NSA" and "entity registry", "lifespan" in the domain map, "Cultivation Axis" in the manifest) was run with a plain file path, a plain `**/name` glob, or a brace glob without a sub-path (which works: the "Cultivation Axis" search returned a hit in the same call).
 - Dependency graph: 324 edges (324 `dependent_part`, 324 `nsa_note`), 2,271 lines, all read. Every Part number is in 1..45. Every top-level Area cited in an edge topic is within the target Part's `area_count` (checked edge by edge in the read). Sub-Area citations spot-checked by Grep: Part 31 Area 21.14 (21.14.1 present), Part 14 Area 5.3 ("5.3 Technology Weapon / Effect Range"), Part 25 Area 29.2, Part 4 Area 1.4 ("1.4 Affinity Talent and Access Rules"), Part 6 Area 3.7 (cited from Part 44), Part 37 Areas 2.1 to 2.10 and 3.8 to 3.12 (Registry and template list), Part 12 Rule 2.2.3, Part 37 Thresholds C-1..C-3, M-1..M-3, L-1, L-2, F-1, V-1, D-1, O-1..O-6. Citations to Part 1 and Part 34 Areas cannot be verified: neither Part has a skill (see F06).
 - Skill-index: the top-level structure only, by Grep of `skill_id`, `part`, `title`, `domain`, `output_path`, `area_count` and `canon_version` lines, plus `^## Area ` counts per skill compared with `area_count`.
 
@@ -64,7 +63,6 @@ CM01-F05 | Minor | Cat 3 | .claude/canon-manifest/skill-index.json:13410
 
 CM01-F06 | Minor | Cat 3 | .claude/canon-manifest/domain-map.json:5 (and :11; dependency-graph.json:761)
 - Evidence: `"domain": "Canon Governance and Audit", "authority_part": 1, "authority_tier": 0`.
-- Wrong: Parts 1 and 34 are registered at Tier 0 (domain-map.json:5, :11) and 39 graph edges name Part 1 as authority (the universal edge at :761 and 38 more, citing Part 1 Areas 1 to 8, 5.1, 5.4 and 5.5), yet neither Part has a skill, a skill-index row or any document that says where its Areas live: Grep finds "Part 1 Area" in no guardrail and no skill. The tier guardrail (`guardrail-authority-tier-system.md:11-38`) lists exactly Parts 36, 28, 29, 39 and the plain-language guardrail at Tier 0 and places Parts 1 and 34 in neither tier; `guardrails/_index.md:91` says "five distinct layers". The universal edge reads "applies to all Parts 2-34", so Parts 35, 36 and 39 to 45 carry no Part 1 edge. Part 34's "entity registry, CCIA run log" (domain-map.json:12) name no artifact.
 - Why Minor: every agent reads the guardrail layer first, so nothing depends on resolving "Part 1 Area N".
 - STRUCTURAL: yes
 

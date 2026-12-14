@@ -7,6 +7,13 @@ disable-model-invocation: true
 
 # `/reset-chapter`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[RESET CHAPTER: ref]` (C-22). Scoped deletion — only the named
 Chapter's Area files (`chapter-NNN/area-NN.docx` and `area-NN.md`; the current Chapter when
 none is named) under `projects/novel-starward-saga/`. The Chapter's spec file **survives** the

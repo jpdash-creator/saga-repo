@@ -7,6 +7,13 @@ disable-model-invocation: true
 
 # `/restore-archive`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 The way back from `/rewind-to`, `/redraft-area`, `/redraft-chapter` and `/revise-chapter`, which move
 Area files (or the Chapter file pair of a Chapter built whole) to
 `projects/novel-starward-saga/_archive/<date-time>/` and never delete them (Part 2 Rule 5.3.2a in

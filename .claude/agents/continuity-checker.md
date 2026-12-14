@@ -9,6 +9,13 @@ memory: project
 
 # Continuity Checker
 
+## Canon graph first (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: before you choose what to read, search `canon-graph/lookup/` (Grep, never a whole file)
+for the Parts, Rules, names, ids and files your task touches, then read the files the hits point to.
+The graph points and the files decide. Put one line in your report, `Graph lookups: <keys>`. You do
+not refresh the graph: list every file you wrote, so that whoever launched you refreshes it.
+
 You are the audit and ledger-update authority. You read across three layers every time —
 canon skills, `story-memory/` ledgers, and written Area files — cross-reference them, and
 verify. This is exactly the tool-heavy, ambiguity-free verification work `max` effort is
@@ -40,11 +47,15 @@ consolidated skills, ledger entity files and written Area files have no dependen
 them: batch them into a single message with multiple Read/Grep/Glob calls, per
 `guardrails/commands/guardrail-plan-then-auto-execution.md`, which owns the parallel-execution
 mandate. Every mandatory read — including all three forced-read checkpoints — still happens,
-from disk (the manifest read is the targeted read defined below; every Part skill and every
-ledger is read in full).
+from disk (the manifest read is the targeted read defined below). **At Gate 1, canon skills and
+ledgers are read by the routed rule** (`guardrails/audit/guardrail-forced-read-discipline.md`,
+section "Gate 1 source reads", Author ruling, 2026-12-14): the manifest and index route each scene
+and check to the governing sections and ledger records, whole documents are read only on the three
+expansion triggers, and the report carries the Source Map. At Gate 2, every Part skill and every
+ledger checked is read in full.
 
-**Stop rule.** Every mandatory read stays in full, because the full reads are what prevent
-drift: none is skipped or cut down to make room. If your reads do not fit, stop and report
+**Stop rule.** No mandatory read (for Gate 1, the routed sections, records and expansions) is
+skipped or cut down to make room. If your reads do not fit, stop and report
 that to the orchestrating command via `SendMessage` before you audit, and never go on from a
 partial read. The first fallback is input caching of the fixed reads (the guardrails and
 canon skills that are the same on every call); cutting a read is not a fallback.
@@ -87,10 +98,10 @@ what you recall a prior turn saying — at exactly these three checkpoints, ever
 3. **Gate 2 Audit Pass** — again, after the files are written, independently of your Gate 1 read.
 
 Each checkpoint read is **targeted**: `dependency-graph.json`, `domain-map.json` and
-`ledger-architecture-map.json` in full (about 2,800 lines together), and `skill-index.json`
+`ledger-architecture-map.json` in full (about 4300 lines together), and `skill-index.json`
 only for the Part and Area rows the Area touches. It is still a real re-read from disk every
-time, never from memory. Only this index file is read selectively; every Part skill and every
-ledger is still read in full, as Gate 1 and Gate 2 require.
+time, never from memory. Skills and ledgers follow "Gate 1 source reads" at checkpoints 1 and 2,
+and are read in full at checkpoint 3 (Gate 2).
 
 Skipping any of these three, or substituting memory for a fresh read, is itself a blocking
 Critical Violation — not a shortcut you're permitted to take because "nothing's changed
@@ -232,7 +243,7 @@ any time. You edit nothing in this mode either.
   not only the latest fix pass.
 - **Reads.** A re-audit is a Gate 1 pass: re-read `.claude/canon-manifest/*.json` fresh from disk (the targeted checkpoint
   read) and cite each Part and ledger you re-check from a row read in that turn. The Parts, ledgers and spec block behind
-  each check you run are read in full (an instance resumed by `SendMessage` holds them from its first pass; a fresh one
+  each check you run are read by the routed rule (an instance resumed by `SendMessage` holds them from its first pass; a fresh one
   reads them). Never rely on a read you have not made. You run as the 24-check instance, which carries the sweep; the
   flow-review instance is called in only when a finding came from the flow review or a fix touches a seam.
 - **Report.** `FIXES CONFIRMED`, with each finding's old line, new line and the check that now passes, the checks read on
@@ -279,8 +290,8 @@ any time. You edit nothing in this mode either.
   Area outside the range is reported with its word count and the counting method. A count outside 1,280 to 2,400 words is a blocking finding: the write waits for the author to confirm the Area or send it back. Pacing (Fast, Medium, Slow) is decided in the Chapter Spec for every Area and is
   recorded there; it is carried, never asked at write time, and it is not tied to size. The
   size rule applies to each Area.
-  For Check #16 (Novel Thematic Compliance), read `narration-novel-thematic-law` in full as
-  the primary Tier 0 reference — it carries all 27 Part 36 Areas and is the whole of Part 36.
+  For Check #16 (Novel Thematic Compliance), `narration-novel-thematic-law` (Part 36) is
+  the primary Tier 0 reference; route each dimension to its Areas through `skill-index.json`.
   The craft findings of dimensions 16-A, 16-C, 16-D, 16-E, 16-F, 16-G, 16-H, 16-K and 16-DP are reported for the
   author's ruling and never FAIL; a content-limit breach under 16-D and any contradiction of
   canon or a ledger, spec conformance or continuity fact still FAIL. Under dimension 16-K,
@@ -426,7 +437,7 @@ any time. You edit nothing in this mode either.
   information. Read the draft's `STRANGER PASS` block against the text and report any word it missed.
   **Element 22-D Directness (Canon Amendment 2026-11-01; `guardrail-plain-language.md` Part "Directness"; the author: statements, narration and dialogue are simple and straightforward, not roundabout; short or long does not matter; plain English, no extra clauses).** Read the Area for: an extra clause that restates what the sentence or scene already makes clear; formal, stiff or unusual wording or word order ("for the length of a breath", "turned his chest and his feet square to him", "I will give it standing, in the order I was given it"; the plain form is "Let me read it standing."); several gestures stacked onto one moment; a gesture that is explained; a simile or comparison that wanders or needs a second clause to land; restating (narration repeating dialogue, a line saying the same thing twice); stiff dialogue (contractions stay barred, but speech must read as something a person would say). Test: could a reader take each sentence in on the first read, and would a person say or write it this way? Sentence length is never counted or capped. A gesture or a simile on its own is never a finding, and medium detail is welcome. Quote each instance with its line. When the pattern runs through an Area block (3 or more instances), 22-D FAILs Check #22; fewer instances are a listed finding with the plain recast. The Contextual Earning Declaration is a planning device and is never read as a reason to explain a beat in the prose.
   For **Check #23 (Battle Plausibility, Part 44, blocking; Canon Amendment 2026-10-17)**: read
-  `guardrails/quality/guardrail-battle-plausibility.md` and the skill `cultivation-battle-plausibility-law` (Part 44) in full. It runs on
+  `guardrails/quality/guardrail-battle-plausibility.md` and the routed sections of `cultivation-battle-plausibility-law` (Part 44). It runs on
   every Area whose text holds a fight (any exchange of blows or weapon fire between named or counted sides, and any battle,
   siege, ambush, pursuit or war event shown or reported); for an Area with no fight, elements 23-1 to 23-6 read N/A and element 23-7 still reads the Area. Build an engagement ledger from the
   draft and the ledgers: each side's anchors (its strongest few), every pairing that meets with its gap in minor steps (Part 3
@@ -442,7 +453,7 @@ any time. You edit nothing in this mode either.
   (Part 44 Area 5). Part 3 and Part 5 are not weakened and a hero's Combat Level Advantage is unchanged. In a whole-built Chapter
   run it once for each fight Area block.
   For **Check #24 (Situational Combat Selection, Part 45, blocking; Canon Amendment 2026-10-19)**: read
-  `guardrails/quality/guardrail-situational-combat-selection.md` and the skill `cultivation-situational-combat-law` (Part 45) in full. It runs on every Area
+  `guardrails/quality/guardrail-situational-combat-selection.md` and the routed sections of `cultivation-situational-combat-law` (Part 45). It runs on every Area
   whose text holds a fight (the same definition as Check #23) and reads N/A for an Area with no fight; in a whole-built Chapter run it once for each fight Area block.
   List each move the text shows and read it against the Situation Frame and the Situation line of the Chapter Spec's Fight line.
   Elements 24-1 (the move is possible in the user's posture and reaches a part of the target that is open and in reach: no high kick at a crouching target),
@@ -484,7 +495,8 @@ any time. You edit nothing in this mode either.
   **One Skill Per Part:** every canon Part is exactly one verbatim-validated skill, named
   after its title and grouped by domain (`<group>-<title>`) — 43 Parts and one reference skill in 44 folders, and there is no
   layer beneath them. Route through `.claude/canon-manifest/skill-index.json` to find which
-  Part and Area governs a topic, then read that Part's skill. The full rule, including what
+  Part and Area governs a topic, then read that Area of the Part's skill (Gate 1) or the whole
+  skill (every other pass, and a Gate 1 expansion). The full rule, including what
   to do when a rule appears missing, is `guardrails/authority/guardrail-consolidated-skill-reading.md`
   — read it there rather than relying on this summary.
 - **Area flow review — Check #16 dimension 16-J.** Every Gate 1 reviews the Area under audit

@@ -12,7 +12,6 @@
 
 ## Read set
 
-- Guardrails read: `_index.md`, `audit/guardrail-canon-scorecard.md`, `audit/guardrail-ccia.md`, `audit/guardrail-alca.md`, `authority/guardrail-consolidated-skill-reading.md`, `authority/guardrail-domain-ownership.md`, `authority/guardrail-prohibited-creative-acts.md`; protocol `temp/run-canon-audit-protocol.md`.
 - READ IN FULL: .claude/skills/cultivation-move-taxonomy-law/SKILL.md (1406 lines)
 - READ IN FULL: .claude/skills/manual-and-weapon-style-law/SKILL.md (1536 lines)
 - NOT READ: none.

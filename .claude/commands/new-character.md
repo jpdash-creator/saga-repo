@@ -6,6 +6,13 @@ user-invocable: true
 
 # `/new-character`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Builds the **baseline record** of a character who has no ledger yet: who they are, where they
 start, what they believe, what they carry and what they can do. The author is interviewed through
 `AskUserQuestion`. The command writes Character Ledger **Sections 1 to 10**, opens the Current

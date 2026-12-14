@@ -57,10 +57,12 @@ happens, but may never skip Gate 1, skip the Inter-Gate Confirmation, or skip Ga
   18.3.1), Reference Code (written `P.S.N.CCC.AA`: Phase, Section, Novel-Part, three-digit Chapter, two-digit Area), the Chapter Spec's pacing for the Area, a **Calendar line** (chat only: the date
   line as written, the Phase Day it stands for, and the date of the Area before it), and a
   "redraft in progress" line when later Areas sit after it on disk; (2) the **full text of the Area, verbatim, its date line first**; (3) the Contextual Earning
-  Declaration; (4) the Post-Draft Audit Report, which names the Triggered Parts and every
-  FAIL and gives one line counting the Not Triggered and N/A Parts (the full named-result
-  list, every Part as Triggered, Not Triggered or N/A, goes to the session log, which meets
-  the omission rule of the Full-Canon Named-Result Check in `.claude/guardrails/audit/guardrail-audit-gate-law.md`),
+  Declaration; (4) the Post-Draft Audit Report, printed in full (Author ruling, 2026-12-14): all 24
+  checks by number with each result, every canon Part by name as Triggered, Not Triggered or N/A
+  (which meets the omission rule of the Full-Canon Named-Result Check in
+  `.claude/guardrails/audit/guardrail-audit-gate-law.md`; the same list also goes to the session log),
+  the highlighted `EXPANDED:` lines (or `Expansions: none`) and the Source Map of
+  `.claude/guardrails/audit/guardrail-forced-read-discipline.md`, "Gate 1 source reads",
   and which carries the flow verdict, any
   reported flow pattern with its quoted lines (Check #16 dimension 16-J) and the
   plan-versus-written list (Part 38 Rule 6.1.4; a list with a BLOCKS line gets no

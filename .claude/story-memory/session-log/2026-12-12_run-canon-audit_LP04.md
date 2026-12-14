@@ -158,7 +158,6 @@ reference; but nothing in the spec says so, and the author's `[DEFER]` rulings o
 
 **LP04-F08 | Minor | cat 7 | chapter-008-spec.md:649 (also :773, :784, :785, :802)**
 - Quote: "the temp copy is left in place and is no longer the spec" (line 649).
-- The notes point to four temp files, "left in place": `.claude/temp/chapter-008-spec-DRAFT.md`, `section-spec-amend-DRAFT.md`, `part-spec-amend-DRAFT.md` and `chapter-007-completion-DRAFT.md`; two variance notes
   (lines 784 and 785) send the reader to them for "the originals and the proposed wording, edit by edit (edits SS-2 to SS-11, PS-2 to PS-7)". Glob of `**/*DRAFT*` under `.claude` finds no file, and `.claude/temp/`
   holds only `starward-codex-canon-paths.patch`, `reset-story-verification-y4uc2ihv/`, `prose-facts.md`, `prose-facts-decisions.md` and the run protocol. A pointer to files that no longer exist. The substance mostly survives
   (each variance note quotes "Original beside it"), so the harm is low. STRUCTURAL: no. Also found, not audited (other group): `chapter-007-spec.md` (2 hits of `DRAFT.md`) and `part-2/chapter-001-spec.md` (1 hit).

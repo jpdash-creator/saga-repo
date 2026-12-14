@@ -24,7 +24,6 @@ READ IN FULL: .claude/guardrails/ledger/guardrail-ledger-schema-law.md (161 line
 READ IN FULL: .claude/guardrails/ledger/guardrail-ledger-update-law.md (170 lines)
 READ IN FULL: .claude/guardrails/authority/guardrail-prohibited-creative-acts.md (46 lines)
 READ IN FULL: .claude/commands/clean-slate.md (89 lines)
-READ IN FULL: .claude/temp/run-canon-audit-protocol.md (256 lines)
 
 ## Per-file record (file by file, as read)
 

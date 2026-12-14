@@ -5,7 +5,6 @@
 - **Category:** 1 (Skills)
 - **Date:** 2026-12-13
 - **File group (each to be read in full):** `character-ideology-law` (Part 20), `character-psychological-law` (Part 26), `character-consequence-law` (Part 27), one `SKILL.md` each under `E:\Code\saga-repo\.claude\skills\`, with their rows in `canon-manifest/skill-index.json` (targeted reads).
-- **Read set done:** `temp/audit2-protocol.md`, base protocol, first-run log header only, `guardrails/_index.md`, scorecard, CCIA, ALCA, consolidated-skill-reading, domain-ownership, prohibited-creative-acts.
 
 ## Findings
 

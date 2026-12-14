@@ -6,6 +6,13 @@ user-invocable: true
 
 # `/area-history`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[AREA HISTORY: N]` (C-33). Read-only listing sourced from
 `projects/novel-starward-saga/` file listings and the Chapter Specs, not from memory. The `_archive`
 folder is never read, listed or counted (Part 2 Rule 5.3.2a).

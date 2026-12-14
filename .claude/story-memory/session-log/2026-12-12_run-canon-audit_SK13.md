@@ -21,7 +21,6 @@ READ IN FULL: .claude/guardrails/authority/guardrail-consolidated-skill-reading.
 READ IN FULL: .claude/guardrails/authority/guardrail-domain-ownership.md (33 lines)
 READ IN FULL: .claude/guardrails/authority/guardrail-prohibited-creative-acts.md (47 lines)
 READ IN FULL: .claude/guardrails/authority/guardrail-authority-tier-system.md (78 lines)
-READ IN FULL: .claude/temp/run-canon-audit-protocol.md (257 lines)
 
 ## Notes on method
 

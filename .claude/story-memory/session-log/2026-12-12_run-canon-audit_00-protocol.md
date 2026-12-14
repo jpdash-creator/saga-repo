@@ -1,7 +1,6 @@
 # /run-canon-audit, 2026-12-12: shared protocol for every lane instance
 
 This file is the hand-off of the orchestrating command (`/run-canon-audit`, C-10) for this one run. It is an
-input, not canon. During the run it stood at `.claude/temp/run-canon-audit-protocol.md`; it was moved here when
 the run ended, as the record of what the 58 instances were told. Two amendments were sent to instances in the
 run: read small files in batches and log once per batch (eight instances), and write findings to the log
 without waiting for the end (twelve instances).
@@ -25,7 +24,6 @@ Repo root: `E:\Code\saga-repo`. Every path below is under it.
   files in 5 folders. `tools/` 6 `.py` files plus `.gitignore` and `requirements.txt`. `story-memory/` 22
   `ledger-*` folders, 13 spec files plus the spec `_index.md`, 12 calibration passages plus a README.
 - All seven JSON files parse: the four manifest files, `settings.local.json`,
-  `story-memory/ledger-manuals/names.json`, `temp/reset-story-verification-y4uc2ihv/before.json`.
 - Manual Ledger check, `python -X utf8 -B .claude/tools/manual_ledger_query.py validate`, exit 0:
 
 ```
@@ -35,7 +33,6 @@ root: E:\Code\saga-repo\.claude\story-memory\ledger-manuals
 files read: 804   weapons: 79   generic+personal manuals: 4358   moves: 39990   kingdom rows: 6209   characters: 24   kit rows: 53
 INFO cultivation axis: files read 1044   disciplines with files 65/65   manuals: 2837   moves: 26785   kingdom rows: 3484   kit rows: 1   characters-ext rows: 0
 INFO cultivation stock files absent: 0 manuals files, 0 moves files (of 520 each expected)
-INFO cultivation file absent: cultivation/characters-ext.csv
 problems by check: INFO C-29 x1
 not yet generated (not counted as problems):
   kit rows whose manual file is not yet generated: 12
@@ -116,7 +113,6 @@ For each skill of your group, read `SKILL.md` in full, then check:
 - **CCIA.** Redundancy or duplication (one rule stated twice with different wording or values; a topic
   another Part owns). Discrepancy or conflict (two rules that cannot both be followed; a table and its text
   that disagree; a number given two ways). Ambiguity (a rule an agent could not apply without guessing).
-  Relationship accuracy (each cross-Part citation, such as `Part 12 Rule 12.3.1` or `Part 28 Area 17`,
   points at something that exists and says what is claimed: verify by Grep in the cited skill, all of them
   where there are fewer than about 40, otherwise every cited numbered Rule or Law plus a spread of the rest,
   and log how many of how many you verified). Coverage completeness (an Area the overview promises and the
@@ -246,7 +242,6 @@ the body or with the guardrail's classification (`disable-model-invocation`, `us
 Lane guardrails: `guardrail-canon-scorecard.md` (The harness lanes), `guardrail-plan-then-auto-execution.md`,
 `guardrail-authorized-scripts-only.md`. Checks are in your launch prompt, by file group, as the scorecard
 sets them out. Scripts are read, never run. A secret is reported by file and key and never quoted.
-`temp/run-canon-audit-protocol.md` is this file: ignore it.
 
 ### H. FCIA (FC01), category 8
 

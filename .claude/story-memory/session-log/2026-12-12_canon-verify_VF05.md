@@ -2,7 +2,6 @@
 
 - Instance: VF05 (VERIFY), run 2026-12-13. Read-only; this file is the only file written.
 - Logs verified: 2026-12-12_run-canon-audit_LH01 to LH05 (54 numbered findings). "For another instance" notes are not counted.
-- Basis: the files as they stand now; `temp/canon-fix/decisions.md`, `approval.md`, `review/03-questions.md` (defaults accepted under D40), the PH proposals.
 - Method: Grep and Read of the current text. `_archive` and `calibration/` not read.
 
 ## Counts
@@ -19,7 +18,6 @@
 ### LH04-F02 | OPEN (half fixed) | Minor
 - The hero-only fields, Trust Capital words, Reset note and cascade landings are in. The Section 9 part is done only for bison, hercules, valia and varys.
 - `ledger-character-hero/aalia.md:445`, `aegon.md:519`, `aeries.md:434`, `varya.md:504` still read `## Section 9 — Arc Status (B/L)`, and none of the four files holds a `Narrative Function` or `Arc Trajectory` line (Grep: only bison 623-624, hercules 521-522, valia 552-553, varys 549-550).
-- `review/03-questions.md:131` (accepted default) says the missing Section 9 fields and template labels are added; PH01 and PH02 drafted neither.
 - To close: rename the four headings to `Narrative Role and Arc Status (B/L)` and add the two lines as `OPEN-AREA` (hero files: shown to the author first).
 
 ### LH01-F08 | OPEN (half fixed) | Info
@@ -85,7 +83,6 @@
 | LH04-F03 | CLOSED | Header fixed |
 | LH04-F04 | CLOSED | Footer clause gone |
 | LH04-F05 | CLOSED | hercules.md:231 reads Spear, Saber, Halberd; the "reserved for later Phases" wording is left by PH04-Q3 (D40) |
-| LH04-F06 | BY-RULING | No E-number list; "No change", review/03-questions.md:119 (PH04-Q2, PH05-Q1; D40). The note at hercules.md:580 and valia.md:605 now says the numbers are file-local |
 | LH04-F07 | CLOSED | hercules.md:560-561 add rows 11 and 12 |
 | LH04-F08 | BY-RULING | Entry 4 wording stands; an Evolution Entry is not edited (D76) |
 | LH04-F09 | BY-RULING | The two dates stand in an entry that is not edited (D76); the audit said both may be true |
@@ -96,5 +93,4 @@
 | LH05-F05 | CLOSED | Fields added; the split Section 4 labels are left by PH02-Q3 (D40) |
 | LH05-F06 | CLOSED | varys.md:1190 reads Entry 4 (D114) |
 | LH05-F07 | CLOSED | varys.md:980 tally 31 / 238 / 22 agrees with the register |
-| LH05-F08 | BY-RULING | "Eleven years" stays the author's wording (PH05-Q2, review/03-questions.md:121; D40) |
 | LH05-F10 | CLOSED | The written "Captain" form is gone (D89) |

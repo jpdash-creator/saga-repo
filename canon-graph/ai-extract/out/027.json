@@ -1,0 +1,3592 @@
+{
+ "nodes": [
+  {
+   "id": "claude_skills_character_psychological_law_skill_character_psychological_law",
+   "label": "Character Psychological Law (Part 26 authority skill)",
+   "file_type": "document",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 7"
+  },
+  {
+   "id": "part_26",
+   "label": "Part 26 - Character Psychological Law",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 17"
+  },
+  {
+   "id": "part_26_area_1",
+   "label": "Part 26 Area 1 - Foundational Principle and Psychological Architecture",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 25"
+  },
+  {
+   "id": "part_26_area_2",
+   "label": "Part 26 Area 2 - Psychological Impact Categories",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 75"
+  },
+  {
+   "id": "part_26_area_3",
+   "label": "Part 26 Area 3 - Cultivation-Specific Psychological Impacts",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 255"
+  },
+  {
+   "id": "part_26_area_4",
+   "label": "Part 26 Area 4 - Technology-Specific Psychological Impacts",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 318"
+  },
+  {
+   "id": "part_26_area_5",
+   "label": "Part 26 Area 5 - Impact Variations by Character Type",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 358"
+  },
+  {
+   "id": "part_26_area_6",
+   "label": "Part 26 Area 6 - Coping Mechanisms",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 406"
+  },
+  {
+   "id": "part_26_area_7",
+   "label": "Part 26 Area 7 - Cultivation-Based Coping and Healing",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 482"
+  },
+  {
+   "id": "part_26_area_8",
+   "label": "Part 26 Area 8 - Technology-Based Coping and Healing",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 538"
+  },
+  {
+   "id": "part_26_area_9",
+   "label": "Part 26 Area 9 - Recovery and Resolution Pathways",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 575"
+  },
+  {
+   "id": "part_26_area_10",
+   "label": "Part 26 Area 10 - Psychological States and Combat Performance",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 615"
+  },
+  {
+   "id": "part_26_area_11",
+   "label": "Part 26 Area 11 - Psychological Dimensions of Key Life Events",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 655"
+  },
+  {
+   "id": "part_26_area_12",
+   "label": "Part 26 Area 12 - Societal and Civilizational Event Impacts",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 689"
+  },
+  {
+   "id": "part_26_area_13",
+   "label": "Part 26 Area 13 - Special Psychological States",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 709"
+  },
+  {
+   "id": "part_26_area_14",
+   "label": "Part 26 Area 14 - Impacts on Character Arcs",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 735"
+  },
+  {
+   "id": "part_26_area_15",
+   "label": "Part 26 Area 15 - Cross-Part Interaction Governance",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 784"
+  },
+  {
+   "id": "part_26_area_16",
+   "label": "Part 26 Area 16 - Psychological States Taxonomy Reference",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 864"
+  },
+  {
+   "id": "part_26_area_17",
+   "label": "Part 26 Area 17 - Non-Cultivator Psychological Governance",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 902"
+  },
+  {
+   "id": "part_26_area_18",
+   "label": "Part 26 Area 18 - Governing Boundaries",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 924"
+  },
+  {
+   "id": "part_26_area_19",
+   "label": "Part 26 Area 19 - Cross-Part Dependency Master Table",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 941"
+  },
+  {
+   "id": "part_26_area_20",
+   "label": "Part 26 Area 20 - Authoring Notes and Governance Footer",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 983"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "label": "Four-Layer Psychological Architecture",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 27"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_layer_conscious",
+   "label": "Layer 1 Conscious (Mind)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 31"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_layer_emotional_somatic",
+   "label": "Layer 2 Emotional-Somatic (Body-Mind)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 34"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_layer_identity",
+   "label": "Layer 3 Identity (Self)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 37"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_layer_will",
+   "label": "Layer 4 Will (Cultivation Heart Interface)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 40"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pis_scale",
+   "label": "Psychological Impact Scale (PIS-1 to PIS-10; positive events use the same weight)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 43"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pis_tracking_rule",
+   "label": "PIS-3+ canon tracking (PIS-3 one-line tally per Section, PIS-4+ dated entry)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 67"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_accumulation_decompensation",
+   "label": "Accumulation and decompensation (illustrative, no counter)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 70"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_kill_impact",
+   "label": "Kill Impact: First Kill threshold event and variations",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 81"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_habituation_arc",
+   "label": "Repeated Killing trajectories: Desensitization, Principled Integration, Escalating Weight",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 98"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_battle_survival_trauma",
+   "label": "Battle Survival Trauma (near-death, prolonged battle)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 104"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_scale_horror",
+   "label": "Scale Horror: witnessing mass death and atrocity",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 119"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_grief_taxonomy",
+   "label": "Grief Taxonomy (Standard PIS by loss type)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 133",
+   "rationale": "Where a PIS table example and this Standard disagree, the Standard governs (Canon Amendment 2026-12-12)"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_grief_progression",
+   "label": "Grief Progression Model: Shock, Flooding, Rebuilding, Integration/Ossification, Resolved/Chronic",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 146"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_moral_injury",
+   "label": "Moral Injury (commission, omission, witness, authority, complicity)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 168",
+   "rationale": "Wound of the gap between who the character needed to be and who they were"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_heart_ceiling",
+   "label": "Unresolved moral injury creates Cultivation Heart ceiling",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 193",
+   "rationale": "Heart cultivation requires coherence; moral injury introduces incoherence until resolved"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_identity_crisis",
+   "label": "Identity Crisis: Power, Role, Value, Breakthrough Fracture",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 199"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_isolation_types",
+   "label": "Isolation Psychology: Circumstantial, Power, Lifespan, Cultivation Path",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 219"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_cultivation_obsession",
+   "label": "Cultivation Obsession: Power, Technique, Revenge",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 239"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_cpm_dependency",
+   "label": "CPM Substance Overuse and dependency",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 249"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_relic_dependency",
+   "label": "Energy Relic Dependency",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 251"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_qi_deviation_aftermath",
+   "label": "Qi Deviation Psychological Aftermath and Post-Qi-Deviation Syndrome",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 257"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_soul_impacts",
+   "label": "Soul Cultivation impacts: contamination, overextension, resonance trauma",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 268"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_heart_suppression",
+   "label": "Heart Suppression",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 282"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_heart_contamination",
+   "label": "Heart Contamination (Heart keeps no orientation; expresses character's will)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 285",
+   "rationale": "Canon Amendment 2026-12-12"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_heart_awakening_trigger",
+   "label": "Heart Awakening psychological trigger (PIS-5+ crisis)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 288"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_affinity_impacts",
+   "label": "Affinity Awakening and Affinity-Emotion Entanglement",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 291"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_origin_convergence_crisis",
+   "label": "Origin Convergence Identity Crisis (PIS-6)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 299"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_breakthrough_identity",
+   "label": "Major Realm Transition identity events (Mortal-Xiantian-Core-Divine)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 304"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_remote_lethality",
+   "label": "Remote Lethality Dissociation and Collateral Impact Accumulation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 324"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_weapon_dependency",
+   "label": "Weapon System Dependency",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 330"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_integration_drift",
+   "label": "Integration Identity Drift and Model D burden",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 337"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_system_failure_trauma",
+   "label": "System Failure Trauma",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 343"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_information_overload",
+   "label": "Decision Paralysis and Secrecy Burden",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 346"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_vulnerability_profiles",
+   "label": "Cultivator and technology-operator vulnerability profiles",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 360"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_leadership_burdens",
+   "label": "Leadership burdens: Decision Authority and Survivor Authority",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 383"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_rule_26_5_4_1",
+   "label": "Rule 26.5.4.1 Young characters: grade stays, weight and form change (YC-1 to YC-3)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 397",
+   "rationale": "Changes no grade of the PIS scale"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_coping_definition",
+   "label": "Coping is not healing; the Coping Paradox",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 408"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_active_processing",
+   "label": "Active Processing: Memory Integration, Witness Cultivation, Narrative Making",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 425"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_relational_coping",
+   "label": "Relational Coping: Witness, Mentor, Community of Practice",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 433"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_somatic_coping",
+   "label": "Somatic coping: Intensive Training and Exhaustion Practice",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 441"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_shared_lightness",
+   "label": "Lightness and Belonging: Shared Lightness, Shared Craft or Meal",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 447"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_emotional_lockdown",
+   "label": "Suppression and Numbing: Emotional Lockdown, Qi Flooding",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 461"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_rage_displacement",
+   "label": "Rage Displacement and World Projection",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 468"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_power_revenge_seeking",
+   "label": "Power Seeking as Avoidance and Revenge Seeking as Deferred Grief",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 474"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_practice_stabilization",
+   "label": "Cultivation practice as psychological stabilization",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 484"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_heart_cultivation_work",
+   "label": "Heart Cultivation as psychological deepening",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 497",
+   "rationale": "The Heart develops through how wounds are navigated"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_soul_integration",
+   "label": "Soul Sense, Soul Healing Techniques, Soul Record",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 510"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_affinity_environments",
+   "label": "Affinity environments and Sacred Ground support",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 523"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_medical_healing",
+   "label": "Medical technology healing: stabilization T4-7, mapping T7-10, protocols T12+",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 540"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_formation_environments",
+   "label": "Formation Arrays: calm, resonance, memory processing",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 553"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_social_support",
+   "label": "Psychological Support Institutions and Post-Combat Recovery Protocols (CCT)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 563"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_recovery_vs_resolution",
+   "label": "Recovery versus Resolution",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 577"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_five_pathways",
+   "label": "Five Resolution Pathways",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 586"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pathway_witness",
+   "label": "Pathway 1 Witness and Validation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 590"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pathway_meaning",
+   "label": "Pathway 2 Meaning Integration",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 593"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pathway_transformation",
+   "label": "Pathway 3 Cultivation Transformation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 596"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pathway_atonement",
+   "label": "Pathway 4 Accountability and Atonement",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 599"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_pathway_time",
+   "label": "Pathway 5 Time and Maturity",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 602"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_chronic_states",
+   "label": "Productive and Limiting Chronic States",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 605"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_state_performance_table",
+   "label": "Psychological State to cultivation/technique/Heart effect table",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 617"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_breakthrough_readiness",
+   "label": "Breakthrough readiness list (guide, not a gate)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 633"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_precombat_states",
+   "label": "Four Psychological Pre-Combat States",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 638"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_rule_10_2_1",
+   "label": "Rule 10.2.1 Scope boundary: 10.1 and 10.2 modifiers never summed",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 650"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_milestone_impacts",
+   "label": "Major cultivation milestone impacts (first move, first victory, Core Formation, master loss)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 657"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_sect_relationship",
+   "label": "Sect as container; Sect Destruction and Betrayal",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 674"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_cultural_impacts",
+   "label": "Cultural Genocide (PIS-8) and Cultural Dissonance",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 691"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_civilizational_events",
+   "label": "CCT Regression Witness and Apocalyptic Event Survival",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 699"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_hollow_state",
+   "label": "Psychological Death (Hollow State)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 711"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_cultivation_madness",
+   "label": "Cultivation Madness",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 725"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_arc_types",
+   "label": "Five Psychological Arc Types: Opening, Deepening, Descent and Recovery, Corruption, Integration",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 737"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_1",
+   "label": "Standard N26-1: States shown, not named",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 755"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_2",
+   "label": "Standard N26-2: Coping visible",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 758"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_3",
+   "label": "Standard N26-3: Growth earned",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 761"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_4",
+   "label": "Standard N26-4: Consistency across scenes",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 764"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_5",
+   "label": "Standard N26-5: Physiological specificity",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 767"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_6",
+   "label": "Standard N26-6: Cultural context of expression",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 770"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_7",
+   "label": "Standard N26-7: Positive states are canon events",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 773"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_8",
+   "label": "Standard N26-8: Realism in power development",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 776"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_n26_9",
+   "label": "Standard N26-9: Spec Emotional line uses Area 16 states",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 779"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "label": "Primary and Secondary Psychological State list",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 866"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_noncultivator_psychology",
+   "label": "Ordinary Person Psychology",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 904"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_powerlessness_burden",
+   "label": "The Powerlessness Burden",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 915"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_boundaries_list",
+   "label": "Ten domains Part 26 does not govern",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 926"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_mandate",
+   "label": "Governing Mandate Summary",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 988"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_cross_reference_appendix",
+   "label": "Appendix A cross-references to Part 5 skill (HARD/SOFT)",
+   "file_type": "document",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 997"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_authority_note",
+   "label": "Appendix B subordination to guardrail grounding",
+   "file_type": "document",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 1082"
+  },
+  {
+   "id": "part_2",
+   "label": "Part 2",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 947"
+  },
+  {
+   "id": "part_3",
+   "label": "Part 3",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 786"
+  },
+  {
+   "id": "part_4",
+   "label": "Part 4",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 796"
+  },
+  {
+   "id": "part_5",
+   "label": "Part 5",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 810"
+  },
+  {
+   "id": "part_6",
+   "label": "Part 6",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 818"
+  },
+  {
+   "id": "part_7",
+   "label": "Part 7",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 952"
+  },
+  {
+   "id": "part_8",
+   "label": "Part 8",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 542"
+  },
+  {
+   "id": "part_11",
+   "label": "Part 11",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 249"
+  },
+  {
+   "id": "part_12",
+   "label": "Part 12",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 251"
+  },
+  {
+   "id": "part_13",
+   "label": "Part 13",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 533"
+  },
+  {
+   "id": "part_16",
+   "label": "Part 16",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 957"
+  },
+  {
+   "id": "part_17",
+   "label": "Part 17",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 958"
+  },
+  {
+   "id": "part_18",
+   "label": "Part 18",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 959"
+  },
+  {
+   "id": "part_19",
+   "label": "Part 19",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 960"
+  },
+  {
+   "id": "part_20",
+   "label": "Part 20",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 825"
+  },
+  {
+   "id": "part_21",
+   "label": "Part 21",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 962"
+  },
+  {
+   "id": "part_22",
+   "label": "Part 22",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 676"
+  },
+  {
+   "id": "part_23",
+   "label": "Part 23",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 964"
+  },
+  {
+   "id": "part_24",
+   "label": "Part 24",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 353"
+  },
+  {
+   "id": "part_25",
+   "label": "Part 25",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 832"
+  },
+  {
+   "id": "part_27",
+   "label": "Part 27",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 840"
+  },
+  {
+   "id": "part_28",
+   "label": "Part 28",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 968"
+  },
+  {
+   "id": "part_29",
+   "label": "Part 29",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 848"
+  },
+  {
+   "id": "part_30",
+   "label": "Part 30",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 970"
+  },
+  {
+   "id": "part_31",
+   "label": "Part 31",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 855"
+  },
+  {
+   "id": "part_32",
+   "label": "Part 32",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 972"
+  },
+  {
+   "id": "part_33",
+   "label": "Part 33",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 322"
+  },
+  {
+   "id": "part_36",
+   "label": "Part 36",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 449"
+  },
+  {
+   "id": "part_37",
+   "label": "Part 37",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 975"
+  },
+  {
+   "id": "part_38",
+   "label": "Part 38",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 976"
+  },
+  {
+   "id": "part_39",
+   "label": "Part 39",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 977"
+  },
+  {
+   "id": "part_40",
+   "label": "Part 40",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 978"
+  },
+  {
+   "id": "part_43",
+   "label": "Part 43",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 979"
+  },
+  {
+   "id": "part_3_area_15",
+   "label": "Part 3 Area 15 - Qi Deviation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 259"
+  },
+  {
+   "id": "part_3_area_8",
+   "label": "Part 3 Area 8 - Physical injury",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 794"
+  },
+  {
+   "id": "part_4_area_2",
+   "label": "Part 4 Area 2 - Soul cultivation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 270"
+  },
+  {
+   "id": "part_4_area_3",
+   "label": "Part 4 Area 3 - Cultivation Heart and Broken Heart",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 280"
+  },
+  {
+   "id": "part_13_area_9",
+   "label": "Part 13 Area 9 - Sacred Grounds",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 534"
+  },
+  {
+   "id": "part_12_area_7",
+   "label": "Part 12 Area 7 - Formation arrays",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 555"
+  },
+  {
+   "id": "part_27_area_3",
+   "label": "Part 27 Area 3 - Psychological consequences",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 845"
+  },
+  {
+   "id": "part_27_area_10",
+   "label": "Part 27 Area 10 - Consequence resolution (Area 10.3)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 636"
+  },
+  {
+   "id": "part_36_area_27",
+   "label": "Part 36 Area 27 - Humour rendering (Area 27.5)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 449"
+  },
+  {
+   "id": "part_16_area_16",
+   "label": "Part 16 Area 16 - Young character bands YC-1 to YC-3",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 395"
+  },
+  {
+   "id": "part_39_area_2",
+   "label": "Part 39 Area 2 - Part 39 never grades a PIS event",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 977"
+  },
+  {
+   "id": "part_17_area_5",
+   "label": "Part 17 Area 5 - Psychological State to Combat Performance Table",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 958"
+  },
+  {
+   "id": "part_5_area_1",
+   "label": "Part 5 Area 1 - Domain boundary",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 1005"
+  },
+  {
+   "id": "part_5_area_4",
+   "label": "Part 5 Area 4 - Force Legitimacy Categories",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 1014"
+  },
+  {
+   "id": "part_5_area_5",
+   "label": "Part 5 Area 5 - Proportional force and escalation tiers",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 1015"
+  },
+  {
+   "id": "part_5_area_7",
+   "label": "Part 5 Area 7 - Escalation Violation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 1017"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_ledger_section_5",
+   "label": "Character Ledger Section 5 (Psychological Profile)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 945"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_c18_consequence_audit",
+   "label": "[CONSEQUENCE AUDIT] C-18",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 945"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_c17_ideology_audit",
+   "label": "[IDEOLOGY AUDIT] C-17",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 945"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_fcia_alca_audit",
+   "label": "Gate audit FCIA (FC-8, FC-13) and ALCA (AL-8, AL-2)",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 946"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_guardrail_ledger_update_law",
+   "label": "guardrails/ledger/guardrail-ledger-update-law.md",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 945"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_guardrail_audit_gate_law",
+   "label": "guardrails/audit/guardrail-audit-gate-law.md",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 946"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_villain_archetypes",
+   "label": "Five villain psychological archetypes: Armored, Consumed, Calcified, Fractured, Hollow",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 959"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_skill_combat_fight_law",
+   "label": "cultivation-combat-and-fight-law skill",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 999"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_skill_behavioral_l27",
+   "label": "Part 39 Layer L27 Stress-State Modulation",
+   "file_type": "concept",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 977"
+  },
+  {
+   "id": "command_run_canon_audit",
+   "label": "/run-canon-audit",
+   "file_type": "code",
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "source_location": "\u00a7 line 946"
+  }
+ ],
+ "edges": [
+  {
+   "source": "claude_skills_character_psychological_law_skill_character_psychological_law",
+   "target": "part_26",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_1",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_2",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_3",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_4",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_5",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_6",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_7",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_8",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_9",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_10",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_11",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_12",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_13",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_14",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_16",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_17",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_18",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_20",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "target": "part_26_area_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_layer_conscious",
+   "target": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_layer_emotional_somatic",
+   "target": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_layer_identity",
+   "target": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_layer_will",
+   "target": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pis_scale",
+   "target": "part_26_area_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pis_tracking_rule",
+   "target": "part_26_area_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_accumulation_decompensation",
+   "target": "part_26_area_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pis_tracking_rule",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_accumulation_decompensation",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_kill_impact",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_habituation_arc",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_battle_survival_trauma",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_scale_horror",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_grief_taxonomy",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_grief_progression",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_moral_injury",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_ceiling",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_identity_crisis",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_isolation_types",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cultivation_obsession",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cpm_dependency",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_relic_dependency",
+   "target": "part_26_area_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_qi_deviation_aftermath",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_soul_impacts",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_suppression",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_contamination",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_awakening_trigger",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_affinity_impacts",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_origin_convergence_crisis",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_breakthrough_identity",
+   "target": "part_26_area_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_remote_lethality",
+   "target": "part_26_area_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_weapon_dependency",
+   "target": "part_26_area_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_integration_drift",
+   "target": "part_26_area_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_system_failure_trauma",
+   "target": "part_26_area_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_information_overload",
+   "target": "part_26_area_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_vulnerability_profiles",
+   "target": "part_26_area_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_leadership_burdens",
+   "target": "part_26_area_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_26_5_4_1",
+   "target": "part_26_area_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_coping_definition",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_active_processing",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_relational_coping",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_somatic_coping",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_shared_lightness",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_emotional_lockdown",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rage_displacement",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_power_revenge_seeking",
+   "target": "part_26_area_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_practice_stabilization",
+   "target": "part_26_area_7",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_cultivation_work",
+   "target": "part_26_area_7",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_soul_integration",
+   "target": "part_26_area_7",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_affinity_environments",
+   "target": "part_26_area_7",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_medical_healing",
+   "target": "part_26_area_8",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_formation_environments",
+   "target": "part_26_area_8",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_social_support",
+   "target": "part_26_area_8",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_recovery_vs_resolution",
+   "target": "part_26_area_9",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_five_pathways",
+   "target": "part_26_area_9",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pathway_witness",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pathway_meaning",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pathway_transformation",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pathway_atonement",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pathway_time",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_chronic_states",
+   "target": "part_26_area_9",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_state_performance_table",
+   "target": "part_26_area_10",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_breakthrough_readiness",
+   "target": "part_26_area_10",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_precombat_states",
+   "target": "part_26_area_10",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_10_2_1",
+   "target": "part_26_area_10",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_milestone_impacts",
+   "target": "part_26_area_11",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_sect_relationship",
+   "target": "part_26_area_11",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cultural_impacts",
+   "target": "part_26_area_12",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_civilizational_events",
+   "target": "part_26_area_12",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_hollow_state",
+   "target": "part_26_area_13",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cultivation_madness",
+   "target": "part_26_area_13",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_arc_types",
+   "target": "part_26_area_14",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_1",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_2",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_3",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_4",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_5",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_6",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_7",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_8",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_9",
+   "target": "part_26_area_14",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "target": "part_26_area_16",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_noncultivator_psychology",
+   "target": "part_26_area_17",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_powerlessness_burden",
+   "target": "part_26_area_17",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_boundaries_list",
+   "target": "part_26_area_18",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_mandate",
+   "target": "part_26_area_20",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cross_reference_appendix",
+   "target": "part_26",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_character_psychological_law",
+   "target": "claude_skills_character_psychological_law_skill_authority_note",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_3_area_15",
+   "target": "part_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_3_area_8",
+   "target": "part_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_4_area_2",
+   "target": "part_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_4_area_3",
+   "target": "part_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_13_area_9",
+   "target": "part_13",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_12_area_7",
+   "target": "part_12",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_27_area_3",
+   "target": "part_27",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_27_area_10",
+   "target": "part_27",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_36_area_27",
+   "target": "part_36",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_16_area_16",
+   "target": "part_16",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_39_area_2",
+   "target": "part_39",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_17_area_5",
+   "target": "part_17",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_5_area_1",
+   "target": "part_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_5_area_4",
+   "target": "part_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_5_area_5",
+   "target": "part_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_5_area_7",
+   "target": "part_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_1",
+   "target": "part_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_3",
+   "target": "part_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_3",
+   "target": "part_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_4",
+   "target": "part_31",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_4",
+   "target": "part_33",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_4",
+   "target": "part_24",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_6",
+   "target": "part_36",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_8",
+   "target": "part_8",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_8",
+   "target": "part_21",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_10",
+   "target": "part_5",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_10",
+   "target": "part_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_11",
+   "target": "part_22",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_11",
+   "target": "part_25",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_12",
+   "target": "part_25",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_12",
+   "target": "part_21",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_5",
+   "target": "part_16",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_14",
+   "target": "part_38",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_3",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_4",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_5",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_6",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_20",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_25",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_27",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_29",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_15",
+   "target": "part_31",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_2",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_7",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_11",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_12",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_13",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_16",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_17",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_18",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_19",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_22",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_23",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_24",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_28",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_30",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_32",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_33",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_36",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_37",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_38",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_39",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_40",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_26_area_19",
+   "target": "part_43",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_qi_deviation_aftermath",
+   "target": "part_3_area_15",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cultivation_madness",
+   "target": "part_3_area_15",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_soul_impacts",
+   "target": "part_4_area_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_layer_will",
+   "target": "part_4_area_3",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_contamination",
+   "target": "part_4_area_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_ceiling",
+   "target": "part_4_area_3",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_cultivation_work",
+   "target": "part_4_area_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_soul_integration",
+   "target": "part_4_area_2",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_affinity_environments",
+   "target": "part_13_area_9",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_formation_environments",
+   "target": "part_12_area_7",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_medical_healing",
+   "target": "part_8",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_social_support",
+   "target": "part_21",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_shared_lightness",
+   "target": "part_36_area_27",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_26_5_4_1",
+   "target": "part_16_area_16",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_26_5_4_1",
+   "target": "part_39",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cpm_dependency",
+   "target": "part_11",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_relic_dependency",
+   "target": "part_12",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_integration_drift",
+   "target": "part_31",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_breakthrough_readiness",
+   "target": "part_27_area_10",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_27_area_3",
+   "target": "part_26",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_39_area_2",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "part_17_area_5",
+   "target": "claude_skills_character_psychological_law_skill_precombat_states",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_26_5_4_1",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_kill_impact",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_grief_taxonomy",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_moral_injury",
+   "target": "claude_skills_character_psychological_law_skill_heart_ceiling",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_moral_injury",
+   "target": "claude_skills_character_psychological_law_skill_pathway_atonement",
+   "relation": "references",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_ceiling",
+   "target": "claude_skills_character_psychological_law_skill_state_performance_table",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_grief_progression",
+   "target": "claude_skills_character_psychological_law_skill_recovery_vs_resolution",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_identity_crisis",
+   "target": "claude_skills_character_psychological_law_skill_breakthrough_identity",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_isolation_types",
+   "target": "claude_skills_character_psychological_law_skill_breakthrough_identity",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cultivation_obsession",
+   "target": "claude_skills_character_psychological_law_skill_power_revenge_seeking",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_weapon_dependency",
+   "target": "claude_skills_character_psychological_law_skill_relic_dependency",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_integration_drift",
+   "target": "claude_skills_character_psychological_law_skill_origin_convergence_crisis",
+   "relation": "semantically_similar_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_suppression",
+   "target": "claude_skills_character_psychological_law_skill_emotional_lockdown",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_heart_awakening_trigger",
+   "target": "claude_skills_character_psychological_law_skill_arc_types",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_relational_coping",
+   "target": "claude_skills_character_psychological_law_skill_pathway_witness",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_active_processing",
+   "target": "claude_skills_character_psychological_law_skill_pathway_meaning",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_shared_lightness",
+   "target": "claude_skills_character_psychological_law_skill_n26_7",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_shared_lightness",
+   "target": "claude_skills_character_psychological_law_skill_rage_displacement",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.55,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pathway_transformation",
+   "target": "claude_skills_character_psychological_law_skill_practice_stabilization",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_hollow_state",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_hollow_state",
+   "target": "claude_skills_character_psychological_law_skill_layer_will",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_chronic_states",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_10_2_1",
+   "target": "claude_skills_character_psychological_law_skill_state_performance_table",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_10_2_1",
+   "target": "claude_skills_character_psychological_law_skill_precombat_states",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_breakthrough_readiness",
+   "target": "claude_skills_character_psychological_law_skill_state_performance_table",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "target": "claude_skills_character_psychological_law_skill_n26_9",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_1",
+   "target": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_9",
+   "target": "part_38",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_6",
+   "target": "part_25",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_3",
+   "target": "claude_skills_character_psychological_law_skill_five_pathways",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_n26_8",
+   "target": "claude_skills_character_psychological_law_skill_arc_types",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_shared_lightness",
+   "target": "claude_skills_character_psychological_law_skill_n26_3",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rule_26_5_4_1",
+   "target": "claude_skills_character_psychological_law_skill_n26_7",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_powerlessness_burden",
+   "target": "claude_skills_character_psychological_law_skill_noncultivator_psychology",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_milestone_impacts",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cultural_impacts",
+   "target": "claude_skills_character_psychological_law_skill_n26_6",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_sect_relationship",
+   "target": "claude_skills_character_psychological_law_skill_relational_coping",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_mandate",
+   "target": "claude_skills_character_psychological_law_skill_four_layer_architecture",
+   "relation": "references",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_boundaries_list",
+   "target": "part_4",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_boundaries_list",
+   "target": "part_20",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_boundaries_list",
+   "target": "part_27",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_information_overload",
+   "target": "part_24",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_remote_lethality",
+   "target": "part_33",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cross_reference_appendix",
+   "target": "part_5_area_1",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_rage_displacement",
+   "target": "part_5_area_4",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_power_revenge_seeking",
+   "target": "part_5_area_5",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_emotional_lockdown",
+   "target": "part_5_area_7",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "target": "part_5_area_4",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "target": "part_5_area_5",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_state_taxonomy",
+   "target": "part_5_area_7",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_pis_tracking_rule",
+   "target": "claude_skills_character_psychological_law_skill_ledger_section_5",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_ledger_section_5",
+   "target": "claude_skills_character_psychological_law_skill_guardrail_ledger_update_law",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_c18_consequence_audit",
+   "target": "claude_skills_character_psychological_law_skill_ledger_section_5",
+   "relation": "shares_data_with",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_c17_ideology_audit",
+   "target": "claude_skills_character_psychological_law_skill_ledger_section_5",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_fcia_alca_audit",
+   "target": "claude_skills_character_psychological_law_skill_guardrail_audit_gate_law",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_fcia_alca_audit",
+   "target": "claude_skills_character_psychological_law_skill_character_psychological_law",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_run_canon_audit",
+   "target": "claude_skills_character_psychological_law_skill_fcia_alca_audit",
+   "relation": "implements",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_authority_note",
+   "target": "command_run_canon_audit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_authority_note",
+   "target": "claude_skills_character_psychological_law_skill_guardrail_audit_gate_law",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_villain_archetypes",
+   "target": "part_18",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_villain_archetypes",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_skill_combat_fight_law",
+   "target": "part_5",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_cross_reference_appendix",
+   "target": "claude_skills_character_psychological_law_skill_skill_combat_fight_law",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_skill_behavioral_l27",
+   "target": "part_39",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_skill_behavioral_l27",
+   "target": "claude_skills_character_psychological_law_skill_pis_scale",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_skills_character_psychological_law_skill_ledger_section_5",
+   "target": "part_37",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md",
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "claude_skills_character_psychological_law_skill_performance_modifiers",
+   "label": "Psychological state modifies performance without summing",
+   "nodes": [
+    "claude_skills_character_psychological_law_skill_state_performance_table",
+    "claude_skills_character_psychological_law_skill_precombat_states",
+    "claude_skills_character_psychological_law_skill_rule_10_2_1"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_heart_psychology",
+   "label": "Heart states driven by psychological pathways",
+   "nodes": [
+    "claude_skills_character_psychological_law_skill_heart_suppression",
+    "claude_skills_character_psychological_law_skill_heart_contamination",
+    "claude_skills_character_psychological_law_skill_heart_awakening_trigger",
+    "claude_skills_character_psychological_law_skill_heart_ceiling"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md"
+  },
+  {
+   "id": "claude_skills_character_psychological_law_skill_resolution_system",
+   "label": "Coping, recovery and resolution",
+   "nodes": [
+    "claude_skills_character_psychological_law_skill_coping_definition",
+    "claude_skills_character_psychological_law_skill_recovery_vs_resolution",
+    "claude_skills_character_psychological_law_skill_five_pathways",
+    "claude_skills_character_psychological_law_skill_chronic_states"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/skills/character-psychological-law/SKILL.md"
+  }
+ ],
+ "coverage": {
+  ".claude/skills/character-psychological-law/SKILL.md": 1085
+ }
+}

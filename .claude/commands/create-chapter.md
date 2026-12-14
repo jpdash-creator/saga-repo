@@ -6,6 +6,14 @@ user-invocable: true
 
 # `/create-chapter`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+When this run completes a Chapter, also run the changed-files AI pass (section 4 of that guardrail).
+
 Corresponds to canon command `[CREATE CHAPTER]` (C-42). It builds one **whole Chapter** from its confirmed
 Chapter Spec in a single cycle. There are no Area files: the only output is the Chapter file pair in the
 Novel-Part folder, written by `.claude/tools/chapter_builder.py` (authorized script 6) in `--mode whole`:
@@ -238,6 +246,8 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    before the re-audit. After a Gate 2 write to the Manual Ledger this command runs the same tool with
    `validate` (Rule 42.10.9.3).
 5. **Gate 1: Post-Draft Audit** (`guardrails/audit/guardrail-audit-gate-law.md`, whole-Chapter section).
+   With it, pass the 24-check instance the canon files changed since the Chapter Spec's `Confirmed` date
+   (`guardrail-forced-read-discipline.md`, "Gate 1 source reads", expansion trigger 3).
    Send the measured text to the two **continuity-checker** instances already grounded: the **24 checks** on
    the whole Chapter, and the **flow review** (Check #16 dimension 16-J) across the whole Chapter, every Area
    seam and the join with the previous text. Adaptations for the whole Chapter:
@@ -308,8 +318,9 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    lines `Area NN` in a small label above each block here so the author sees the join, never a summary, an
    excerpt or a file path); the **measure figures** (words per Area block against its band, the Chapter
    total against 0.55 T to 0.72 T, any named stretch used); the Contextual Earning Declaration; the
-   Post-Draft Audit Report (Triggered Parts and every FAIL, one line counting Not Triggered and N/A Parts;
-   the full named-result list goes to the session log) with the flow-review verdict, any reported pattern
+   Post-Draft Audit Report in full (all 24 checks by number, every Part by name as Triggered, Not Triggered
+   or N/A, the highlighted `EXPANDED:` lines or `Expansions: none`, and the Source Map; the same list also
+   goes to the session log) with the flow-review verdict, any reported pattern
    and its quoted lines, one line on the FAIL loop where it ran (the first audit's FAIL checks, the mode of the
    re-audit and its result; Author ruling, 2026-10-18), and the plan-versus-written list per Area block (a list with a BLOCKS line gets no
    confirmation prompt); then the confirmation prompt, which says that `[CONFIRM WRITE]` accepts the listed

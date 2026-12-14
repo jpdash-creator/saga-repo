@@ -10,7 +10,6 @@
   2. `E:\Code\saga-repo\.claude\skills\energy-relics-and-artifacts-law\SKILL.md` (Part 12; manifest rows 1835-2025; area_count 17)
   3. `E:\Code\saga-repo\.claude\skills\character-monster-law\SKILL.md` (Part 40; manifest rows 12460-12920; area_count 15)
 - **Guardrails read first:** `guardrails/_index.md`, `audit/guardrail-canon-scorecard.md`, `audit/guardrail-ccia.md`, `audit/guardrail-alca.md`, `authority/guardrail-consolidated-skill-reading.md`, `authority/guardrail-domain-ownership.md`, `authority/guardrail-prohibited-creative-acts.md`.
-- **Protocol read in full:** `.claude/temp/run-canon-audit-protocol.md` (256 lines).
 
 ## Manifest rows as read (for AL-9)
 

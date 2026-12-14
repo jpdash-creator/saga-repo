@@ -6,6 +6,13 @@ disable-model-invocation: true
 
 # `/reset-story`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[RESET STORY]` (C-21). It runs the one authorized reset
 script with the two flags that define this command's scope:
 

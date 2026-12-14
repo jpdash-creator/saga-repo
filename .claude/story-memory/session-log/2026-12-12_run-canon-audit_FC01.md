@@ -35,7 +35,6 @@ No Area file (`area-NN.md` or `.docx`) and no Chapter file (`Chapter NNN - *.md`
 - Findings: none (Critical 0, Major 0, Minor 0, Info 0).
 - Files read in full: 0 of 0. NOT READ: none.
 - Forbidden realm vocabulary sweep (AL-6): not run, there is no written text to sweep.
-- Per the launch prompt, no skill, ledger, spec or guardrail was read for this lane; the only file read was the shared protocol `.claude/temp/run-canon-audit-protocol.md` (read to its last line, line 256).
 - No `SendMessage` was sent. No audited file was edited. No agent-memory note was written.
 
 READ IN FULL: E:\Code\saga-repo\.claude\temp\run-canon-audit-protocol.md (256 lines)

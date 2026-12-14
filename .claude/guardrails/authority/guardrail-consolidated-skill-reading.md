@@ -49,7 +49,9 @@ only skill in the `reference` group. It has no Part number, is not counted among
 it is canon only for unit sizes and rung words, and only where Part 22 Area 5.4 is silent (author, 2026-12-12; Canon Amendment 2026-12-12). A Part may cite it for those two things, and Part 22 Area 5.4 wins on any conflict, as the skill's own yield clause says.
 
 - **One Part, one file, one read.** When a Part's rules are needed, its consolidated skill
-  *is* the read. There is no second place to look and no deeper file to open.
+  *is* the read. There is no second place to look and no deeper file to open. The Gate 1 checker
+  reads the routed Area sections inside that file, and the whole file on an expansion trigger
+  (`guardrails/audit/guardrail-forced-read-discipline.md`, "Gate 1 source reads").
 - **Area-level routing lives in the manifest, not in separate skills.**
   `canon-manifest/skill-index.json` holds one entry per consolidated skill with a nested
   `areas[]` array — `area`, `title`, `anchor`, `line_count`, and that Area's

@@ -6,6 +6,13 @@ disable-model-invocation: true
 
 # `/hard-reset`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[HARD RESET]` (Command C-1), executed via the sole authorized
 `reset_story.py` (`.claude/guardrails/tools/guardrail-authorized-scripts-only.md`). This is
 the most destructive command in the system — it may only be triggered by an explicit human

@@ -1,0 +1,2562 @@
+{
+"nodes": [
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_character_behavioral_synthesis_law",
+"label": "Character Behavioral Synthesis Law (Part 39 skill)",
+"file_type": "document",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1"
+},
+{
+"id": "part_39",
+"label": "Part 39 Character Behavioral Synthesis",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 17",
+"rationale": "Characters rendered under Parts 16-29 alone were correct but mechanical; Part 39 specifies and records what a particular person does"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_1",
+"label": "P39-1 Behavior Is Canon",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 35"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_2",
+"label": "P39-2 Behavior Is Specified Before Prose",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 37",
+"rationale": "Behavior discovered mid-draft is invented under deadline pressure and causes mechanical rendering"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_3",
+"label": "P39-3 Specificity Over Category",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 39"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_4",
+"label": "P39-4 Every Behavior Has an Origin",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 41",
+"rationale": "Behavior without provenance is decoration and reads as authored rather than lived"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_5",
+"label": "P39-5 Behavior Is Plural and In Tension",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 43"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_6",
+"label": "P39-6 Behavior Is Contextual",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 45"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_7",
+"label": "P39-7 Behavior Is Collective As Well As Individual",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 47"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_8",
+"label": "P39-8 Behavior Changes And Change Is Earned",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 49"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_9",
+"label": "P39-9 Change Is Graded Not Binary",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 51"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_10",
+"label": "P39-10 Old Behavior Persists Under Pressure",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 53"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_11",
+"label": "P39-11 Behavior Is Demonstrated Never Named",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 55"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_12",
+"label": "P39-12 Each Character Is Separate",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 57"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_13",
+"label": "P39-13 Optimal Behavior Is Suspicious Behavior",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 59",
+"rationale": "A cast that behaves optimally for its goals is a cast of solved equations"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_p39_14",
+"label": "P39-14 Part 39 Renders It Never Excuses",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 61"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"label": "Sovereignty Delineation Boundary Table (Area 2)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 77",
+"rationale": "Stops the synthesis Part from ruling on neighbouring Parts' territory"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_1",
+"label": "Rule 39.2.3.1 No Prosodic Re-Registration",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 98"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_2",
+"label": "Rule 39.2.3.2 No Inner-State Adjudication",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 100"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_signature_architecture",
+"label": "Behavioral Signature Architecture Group-Layer-Dimension-Option",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 104"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_1",
+"label": "Rule 39.3.2.1 Option Code Format B39-Lnn-DIM-nn",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 117"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_2",
+"label": "Rule 39.3.2.2 Codes Are Stable",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 119"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_3",
+"label": "Rule 39.3.2.3 Citation of code and value",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 121"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_4",
+"label": "Rule 39.3.2.4 Option Text Is a Seed",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 123"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_1",
+"label": "Rule 39.3.3.1 Addressed and provenance tags ASKED DERIVED N-A",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 127"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_2",
+"label": "Rule 39.3.3.2 Signature",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 135"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_3",
+"label": "Rule 39.3.3.3 Signature Must Be Renderable",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 137"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_4",
+"label": "Rule 39.3.3.4 Signature Recurrence (information)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 139"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_5",
+"label": "Rule 39.3.3.5 Signature Spread",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 141"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"label": "Behavioral Profile Object (seven blocks in Ledger Section 11)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 143"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"label": "Tier D Compact Code (Section 3.5)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 157"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_1",
+"label": "Rule 39.3.5.1 What the Code Is and Is Not",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 163"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"label": "Rule 39.3.5.2 Grammar and Spelling Table (14 segments)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 165"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_3",
+"label": "Rule 39.3.5.3 Minimum Set and Guide Posts",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 192"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"label": "Rule 39.3.5.4 Open Layers and Bars",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 196"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_5",
+"label": "Rule 39.3.5.5 Limits on Authority-Bearing Tokens",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 212"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_6",
+"label": "Rule 39.3.5.6 Picking Timing and Change",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 230"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_7",
+"label": "Rule 39.3.5.7 Validation at Gate 1 (V1 to V9)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 239"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_1_1",
+"label": "Rule 39.4.1.1 Uniform Full Depth and tier requirement table",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 258",
+"rationale": "Narrative weight does not decide whether a character is a whole person"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_named_conversational",
+"label": "Tier D Named Conversational (registry row only)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 273"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"label": "Rule 39.4.2.1 Mandatory-Core Six (L01 L10 L03 L08 L29 L34)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 285"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1",
+"label": "Rule 39.4.3.1 Registration Precedes Appearance",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 298"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"label": "Rule 39.4.3.1a Tier D Carve-Out: speech only",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 302",
+"rationale": "Without Tier D, answers were narrated at named people instead of spoken by them"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2",
+"label": "Rule 39.4.3.2 Tier Promotion Triggers Full Registration",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 327"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2a",
+"label": "Rule 39.4.3.2a Promotion Out of Tier D Carries the Code",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 329"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_3",
+"label": "Rule 39.4.3.3 No Retroactive Demotion",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 336"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_4",
+"label": "Rule 39.4.3.4 Villain Registration Timing",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 338"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_5",
+"label": "Rule 39.4.3.5 Ensemble Registration Order",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 340"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"label": "L01 Kinesic and Physical Behavior",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 350",
+"dimensions": "POSTURE GAIT HANDS GAZE STILL PROX TOUCH OBJ ENTRY EXIT STARTLE BREATH"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_5_1_1",
+"label": "Rule 39.5.1.1 Kinesics rendered inside a beat",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 360"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_5_1_2",
+"label": "Rule 39.5.1.2 Two-Body Rule",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 362"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l02",
+"label": "L02 Sensory POV Signature",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 567",
+"dimensions": "LEAD FIRST DEFORM BLIND RANGE PEOPLE THREAT BEAUTY"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_6_1_1",
+"label": "Rule 39.6.1.1 The POV Test",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 577"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_6_1_2",
+"label": "Rule 39.6.1.2 Non-POV Application",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 579"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"label": "L03 Emotional Expression Grammar",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 717",
+"dimensions": "ONSET DECAY CHANNEL LATENCY MASK LEAK UNFAKE JOY ANGER"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_7_1_1",
+"label": "Rule 39.7.1.1 The Transfer Function Is the Character",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 727"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_7_1_2",
+"label": "Rule 39.7.1.2 Asymmetry Requirement",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 729"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l04",
+"label": "L04 Body-State and Long-Term Condition",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 883",
+"dimensions": "CHRONIC OLDWOUND WEATHER ILLNESS AGING AUGMENT RECOVER"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_8_1_1",
+"label": "Rule 39.8.1.1 Condition Is Habit Not Announcement",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 893"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_8_1_2",
+"label": "Rule 39.8.1.2 The Nine-Year Rule",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 895"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l05",
+"label": "L05 Consumption and Substance Behavior",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1017",
+"dimensions": "FOOD DRINK STRESS RITUAL DISC ELIXIR IMPAIR"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_9_1_1",
+"label": "Rule 39.9.1.1 Consumption Is Scene Furniture That Characterizes",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1027"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"label": "L06 Cognitive and Decision Behavior",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1155",
+"dimensions": "SPEED INFO RISK HORIZON ERROR ATTN MEM RULE TIME DILEM"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_1",
+"label": "Rule 39.10.1.1 Decision Is Shown as Process",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1165"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_2",
+"label": "Rule 39.10.1.2 Registered Error",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1167"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_dim_l06_error",
+"label": "L06-ERROR response to own error",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1235"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l07",
+"label": "L07 Interior Thought-Pattern Signature",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1337"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_11_1_1",
+"label": "Rule 39.11.1.1 The Head Test",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1347"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l08",
+"label": "L08 Moral Reflex",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1151"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l09",
+"label": "L09 Deception",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1151"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l10",
+"label": "L10 Speech-Adjacent",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 290"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l14",
+"label": "L14 Relational Behavior Matrix",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 150"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l19",
+"label": "L19 Collective and Faction Coupling",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 47"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l25",
+"label": "L25 Combat behavior",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 90"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l27",
+"label": "L27 Stress-State Modulation",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 87"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l29",
+"label": "L29 Idle Waiting and Boredom",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 293"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l30",
+"label": "L30 Age-Band",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 89"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l31",
+"label": "L31 Evolution and Drift",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 49"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l33",
+"label": "L33 Read-By-Others",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 153"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l34",
+"label": "L34 Behavioral Provenance",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 41"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l35",
+"label": "L35 Distinctness (retired)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 258"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_layer_l36",
+"label": "L36 Anti-Mechanical Enforcement contradiction and cost",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 43"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"label": "Conditional Drift Map (Area 42)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 152"
+},
+{
+"id": "check_20",
+"label": "Gate 1 Check 20 Behavioral Conformance",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 25"
+},
+{
+"id": "check_21",
+"label": "Gate 1 Check 21 Behavioral Change Detection",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 25"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_interview",
+"label": "Behavioral Interview Protocol (Area 45)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 25"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_plan",
+"label": "Part 38 chapter-spec Behavioral Plan (Area 46)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 25"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_ledger_sections_11_12",
+"label": "Character Ledger Sections 11 and 12",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 155"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_two_gate_guardrail",
+"label": "guardrail-audit-gate-law (Two-Gate pipeline)",
+"file_type": "document",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 13"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_domain_ownership_guardrail",
+"label": "guardrail-domain-ownership",
+"file_type": "document",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 75"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_ledger_update_guardrail",
+"label": "guardrail-ledger-update-law",
+"file_type": "document",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 317"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_threshold_consultation_guardrail",
+"label": "guardrail-threshold-consultation",
+"file_type": "document",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 279"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_prohibited_acts_guardrail",
+"label": "guardrail-prohibited-creative-acts",
+"file_type": "document",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 226"
+},
+{
+"id": "part_2",
+"label": "Part 2 (POV governance)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 713"
+},
+{
+"id": "part_3",
+"label": "Part 3 (realms)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 17"
+},
+{
+"id": "part_4",
+"label": "Part 4 (affinity, soul, Heart)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 17"
+},
+{
+"id": "part_5",
+"label": "Part 5 (combat legitimacy)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 90"
+},
+{
+"id": "part_6",
+"label": "Part 6 (Named Move taxonomy)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 91"
+},
+{
+"id": "part_8",
+"label": "Part 8 (augmentation technology)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 889"
+},
+{
+"id": "part_11",
+"label": "Part 11 (CPM substances)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 1023"
+},
+{
+"id": "part_16",
+"label": "Part 16 (classification)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 89"
+},
+{
+"id": "part_18",
+"label": "Part 18 (villain law)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 263"
+},
+{
+"id": "part_19",
+"label": "Part 19 (side characters)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 161"
+},
+{
+"id": "part_20",
+"label": "Part 20 (ideology)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 86"
+},
+{
+"id": "part_25",
+"label": "Part 25 (cultural paradigm)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 184"
+},
+{
+"id": "part_26",
+"label": "Part 26 (psychology)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 87"
+},
+{
+"id": "part_27",
+"label": "Part 27 (consequence)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 88"
+},
+{
+"id": "part_28",
+"label": "Part 28 (creative flexibility)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 81"
+},
+{
+"id": "part_29",
+"label": "Part 29 (dialogue, prosody, address)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 83"
+},
+{
+"id": "part_30",
+"label": "Part 30 (locked end-states, ceilings)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 216"
+},
+{
+"id": "part_36",
+"label": "Part 36 (living scene and prose vitality)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 92"
+},
+{
+"id": "part_37",
+"label": "Part 37 (ledger schema)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 93"
+},
+{
+"id": "part_38",
+"label": "Part 38 (story specification)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 94"
+},
+{
+"id": "part_40",
+"label": "Part 40 (monster law)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 266"
+},
+{
+"id": "part_43",
+"label": "Part 43 (evolution law)",
+"file_type": "concept",
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"source_location": "§ line 235"
+}
+],
+"edges": [
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_character_behavioral_synthesis_law",
+"target": "part_39",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_4",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_6",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_7",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_8",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_9",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_10",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_11",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_12",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_13",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_14",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_signature_architecture",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "check_20",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "check_21",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_interview",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_plan",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "part_39",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_ledger_sections_11_12",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_character_behavioral_synthesis_law",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_two_gate_guardrail",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_domain_ownership_guardrail",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_ledger_update_guardrail",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_named_conversational",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_threshold_consultation_guardrail",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_5",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_prohibited_acts_guardrail",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_1",
+"target": "check_20",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_interview",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_plan",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l34",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_5",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_5",
+"target": "part_28",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_6",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l14",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_6",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_7",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_8",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l31",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_8",
+"target": "check_21",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_8",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_9",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_10",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_11",
+"target": "part_36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_11",
+"target": "part_28",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_12",
+"target": "part_29",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_12",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l35",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_13",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_14",
+"target": "part_3",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_14",
+"target": "part_5",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_p39_14",
+"target": "part_30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_28",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_29",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_26",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_27",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_5",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_6",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_boundary_table",
+"target": "part_38",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_1",
+"target": "part_29",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l10",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l09",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l07",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_2_3_2",
+"target": "part_26",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_signature_architecture",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_3",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l34",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_2_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l14",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_interview",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_1",
+"target": "check_21",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_1",
+"target": "check_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_ledger_sections_11_12",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_3",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_11",
+"relation": "implements",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_4",
+"target": "check_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_5",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_3_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_ledger_sections_11_12",
+"relation": "shares_data_with",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l14",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l19",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l33",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l36",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_profile_object",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l34",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_3",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_5",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_6",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_7",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"target": "part_19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_29",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_3",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_4",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_26",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_2",
+"target": "part_25",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_3",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l14",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l31",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l33",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l34",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l35",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l10",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l25",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l27",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_5",
+"target": "part_30",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_5",
+"target": "part_3",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_5",
+"target": "part_4",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_6",
+"target": "part_43",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_6",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_6",
+"target": "check_21",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_6",
+"target": "part_40",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_7",
+"target": "check_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_7",
+"target": "part_43",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_1_1",
+"target": "part_19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_1_1",
+"target": "part_18",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_1_1",
+"target": "part_40",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_1_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l35",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_named_conversational",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_named_conversational",
+"target": "part_19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_named_conversational",
+"target": "check_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l10",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l08",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l29",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l34",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1",
+"target": "check_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_named_conversational",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"target": "part_19",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_mandatory_core_six",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2a",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2a",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_behavioral_interview",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_3",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_4",
+"target": "part_37",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_4",
+"target": "part_18",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_4",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l27",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_5",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l35",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_5_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_5_1_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_5_1_1",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_11",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"target": "part_29",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"target": "part_36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"target": "part_26",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l01",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l27",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l02",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_6_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l02",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_6_1_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l02",
+"target": "part_36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l02",
+"target": "part_2",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_7_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_7_1_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"target": "part_26",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"target": "part_28",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l03",
+"target": "part_18",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l04",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_8_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l04",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_8_1_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l04",
+"target": "part_27",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l04",
+"target": "part_8",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_8_1_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_conditional_drift_map",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l05",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_9_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l05",
+"target": "part_11",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l05",
+"target": "part_3",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l05",
+"target": "part_25",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_2",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_dim_l06_error",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_dim_l06_error",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_layer_l36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_10_1_2",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_p39_13",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"target": "part_20",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"target": "part_26",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l07",
+"target": "claude_skills_character_behavioral_synthesis_law_skill_rule_39_11_1_1",
+"relation": "references",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l07",
+"target": "part_36",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l07",
+"target": "part_2",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l08",
+"target": "part_20",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l29",
+"target": "check_20",
+"relation": "conceptually_related_to",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+},
+{
+"source": "claude_skills_character_behavioral_synthesis_law_skill_layer_l30",
+"target": "part_16",
+"relation": "cites",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+"weight": 1.0
+}
+],
+"hyperedges": [
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_tier_d_flow",
+"label": "Tier D lifecycle: speech carve-out, picked code, Gate 1 validation, promotion",
+"nodes": [
+"claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_1a",
+"claude_skills_character_behavioral_synthesis_law_skill_tier_d_compact_code",
+"claude_skills_character_behavioral_synthesis_law_skill_rule_39_3_5_7",
+"claude_skills_character_behavioral_synthesis_law_skill_rule_39_4_3_2a"
+],
+"relation": "form",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_group_ii_mind",
+"label": "Group II Mind layers L06-L09",
+"nodes": [
+"claude_skills_character_behavioral_synthesis_law_skill_layer_l06",
+"claude_skills_character_behavioral_synthesis_law_skill_layer_l07",
+"claude_skills_character_behavioral_synthesis_law_skill_layer_l08",
+"claude_skills_character_behavioral_synthesis_law_skill_layer_l09"
+],
+"relation": "form",
+"confidence": "EXTRACTED",
+"confidence_score": 1.0,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md"
+},
+{
+"id": "claude_skills_character_behavioral_synthesis_law_skill_behavior_gate_checks",
+"label": "Behavior registration enforced at Gate 1",
+"nodes": [
+"check_20",
+"check_21",
+"claude_skills_character_behavioral_synthesis_law_skill_ledger_sections_11_12"
+],
+"relation": "form",
+"confidence": "INFERRED",
+"confidence_score": 0.85,
+"source_file": ".claude/skills/character-behavioral-synthesis-law/SKILL.md"
+}
+],
+"coverage": {
+".claude/skills/character-behavioral-synthesis-law/SKILL.md": 1348
+}
+}

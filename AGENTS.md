@@ -15,3 +15,14 @@ and the relevant entries in `.claude/canon-manifest/skill-index.json` to locate
 governing canon. Read the authoritative sections and any full documents that
 the command requires. Use `/load-canon` for a full-state refresh and
 `/run-canon-audit` for a full canon audit.
+
+## Canon graph (required, every tool)
+
+`.claude/guardrails/tools/guardrail-canon-graph.md` binds Claude Code, Codex and GitHub Copilot alike. In short:
+
+1. Before choosing what to read, search the text lookups in `canon-graph/lookup/` for the Parts,
+   Rules, names, ids or files the task touches. Lines are `key<TAB>relation<TAB>file:line`.
+2. The graph points; the files decide. It is never canon.
+3. After anything writes to the repository, run `python -X utf8 canon-graph/scripts/refresh.py` once
+   and review its result before reporting the work done.
+4. After a completed Chapter, run the changed-files AI pass (section 4 of the guardrail).

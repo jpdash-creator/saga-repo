@@ -21,7 +21,6 @@
 
 READ IN FULL: E:\Code\saga-repo\.claude\skills\character-behavioral-synthesis-law\SKILL.md, lines 1-30 and 3191-7142 (3,982 lines: my whole assigned range, Areas 23 to 50, Appendix A, Appendix B, Index Totals).
 NOT READ: nothing in my range.
-Read only as targeted cross-reference passages, not audited (SK01's half): SKILL.md lines 96-159 (Rules 39.2.3.x, 39.3.2.x to 39.3.3.x, Area 3.4), 160-250 (Area 3.5), 258-349 (Area 4). Other files read only to verify citations: listed in the verification log.
 
 ## Verification log (checks done and results)
 

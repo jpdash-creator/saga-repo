@@ -5,6 +5,13 @@ user-invocable: true
 
 # `/threads`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Read-only view of the story's open promises. The command has no command code. It reads the specs
 of the chain and lists the setups planted and not yet paid off, the cliffhangers and open questions
 not yet resolved, and the threads carried from one Chapter to the next, with the plan beside what

@@ -8,7 +8,6 @@
   - `character-ideology-law` (Part 20), manifest rows `skill-index.json` lines 3426 to 3588
   - `character-psychological-law` (Part 26), manifest rows lines 4894 to 5105
   - `character-consequence-law` (Part 27), manifest rows lines 5106 to 5310
-- **Read set done before the group:** `guardrails/_index.md`, `guardrails/audit/guardrail-canon-scorecard.md`, `guardrail-ccia.md`, `guardrail-alca.md`, `guardrails/authority/guardrail-consolidated-skill-reading.md`, `guardrail-domain-ownership.md`, `guardrail-prohibited-creative-acts.md`; the protocol file `temp/run-canon-audit-protocol.md`.
 - **Disk line counts (Grep count of lines):** ideology 1,001; psychological 1,078; consequence 903.
 - **Manifest facts read:** Part 20 `area_count` 13 (line_count sum 974); Part 26 `area_count` 20 (sum 1,053); Part 27 `area_count` 19 (sum 876).
 

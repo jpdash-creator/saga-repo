@@ -2545,5 +2545,1293 @@
   "topic": "Part 10 governs the knowledge content that cultivation-assisted research produces (Part 10 Area 16)",
   "strength": "SOFT",
   "nsa_note": "Medium - synergy pair"
+ },
+ {
+  "dependent_part": 2,
+  "authority_part": 28,
+  "topic": "Part 2 needs Part 28's Named Depth Pillars DP-1 to DP-10 and naming-line marker rule to set the depth and format every Area must meet.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 2,
+  "authority_part": 30,
+  "topic": "Part 2 takes the Phase and Section names, the Phase epigraph and the Section count used for headings and progress tracking from Part 30.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 5,
+  "topic": "Part 3 names Part 5 as the combat structure that builds on Part 3's physical comparison rules and footprints.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 6,
+  "topic": "Part 3 defers to Part 6 for the classification, naming, narration and success-rate standards of Named Moves whose physical ceiling Part 3 sets.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 11,
+  "topic": "Part 3 needs Part 11's substance definitions, grades and safe-grade lookup to apply its absorption physiology and resource-based breakthrough rules, while Part 3's ladder governs Part 11's thresholds.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 12,
+  "topic": "Part 3 needs Part 12's relic tiers and formation arrays for cross-realm harm exceptions, injury treatment and elevated cultivation environments.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 14,
+  "topic": "Part 3 needs Part 14's soul sense range table and distance scale, which it states Part 14 owns.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 15,
+  "topic": "Part 3 takes flight and travel speeds that Part 15 owns, while Part 3's realm ladder sets the ceiling for Part 15's speed tables.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way governance"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 28,
+  "topic": "Part 3 requires a Part 28 authorization or declared variance to break its limits, and points to Part 28's earning structure for showing advancement.",
+  "strength": "SOFT",
+  "nsa_note": "Low — variance authorization reference"
+ },
+ {
+  "dependent_part": 3,
+  "authority_part": 30,
+  "topic": "Part 3 needs Part 30's Phase 1 power ceiling, its bounded exception and the protagonists' schedule to limit what appears on the page.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 5,
+  "authority_part": 4,
+  "topic": "Part 5 needs Part 4's soul technique types and mechanics to apply escalation limits to them in combat.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 5,
+  "authority_part": 25,
+  "topic": "Part 5 refers to Part 25 for the cultural meaning of truce violation, refusal, surrender and gang intervention.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 5,
+  "authority_part": 27,
+  "topic": "Part 5 hands the consequences of illegitimate or harmful combat acts to Part 27 for weighting and outcome.",
+  "strength": "SOFT",
+  "nsa_note": "Low — consequence boundary reference"
+ },
+ {
+  "dependent_part": 5,
+  "authority_part": 31,
+  "topic": "Part 5 needs Part 31's synergy models and limits to apply its combined-force rules to cultivation-technology fighting.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 2,
+  "topic": "Part 6 relies on Part 2's bold-italic formatting mandate to render every Named Move in prose.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 4,
+  "topic": "Part 6 needs Part 4's affinity levels, soul rungs, soul technique types and Heart rules to set move quality, soul move ceilings and success under pressure.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 5,
+  "topic": "Part 6 marks that Part 5 governs the fights its moves are used in and refers to its battlefield constraints and escalation tiers.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 7,
+  "topic": "Part 6 needs Part 7's Fusion Move success rates and fusion stage architecture, which it states are recorded only in Part 7.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 12,
+  "topic": "Part 6 needs Part 12 to mark the boundary between relic or formation architecture and Named Moves on relic-channeled substrates.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 14,
+  "topic": "Part 6 takes the maximum area-effect radius and soul sense range for Named Moves from Part 14.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 16,
+  "topic": "Part 6 needs Part 16's species anatomical development scale and hybrid rules to scale species-innate (S-3) moves.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 24,
+  "topic": "Part 6 refers to Part 24 to govern the theft of technique knowledge and the information security of techniques.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 27,
+  "topic": "Part 6 triggers Part 27 consequence events for high-tier and forbidden Named Moves, with severity graded by Part 27.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 6,
+  "authority_part": 28,
+  "topic": "Part 6 needs Part 28's authorization rule, name checks and DP-9 depth pillar to approve exceptional moves and to name and render Named Moves.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 7,
+  "authority_part": 4,
+  "topic": "Part 7 needs Part 4's 50-type affinity catalogue, affinity levels, soul ladder and Heart levels to set fusion pairings and eligibility.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 7,
+  "authority_part": 6,
+  "topic": "Part 7 needs Part 6's Fusion Move protocol and classification, which govern its technique-level fusion, while Part 7 supplies the path-level architecture those moves express.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way governance"
+ },
+ {
+  "dependent_part": 7,
+  "authority_part": 11,
+  "topic": "Part 7 needs Part 11's CPM substance states and affinity types as the fuel for fusion processes and fusion-powered technology.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 7,
+  "authority_part": 12,
+  "topic": "Part 7 needs Part 12's Soul Bond threshold and fusion relic definitions, since relic integration is impossible below the Soul Bond level.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 3,
+  "topic": "Part 8 points to Part 3 for realm ceilings, core damage, lifespan and breakthroughs as matters that stay in the cultivation domain.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 4,
+  "topic": "Part 8 marks that soul damage, soul properties and consciousness-transfer questions remain under Part 4 and are not replicated by technology.",
+  "strength": "SOFT",
+  "nsa_note": "Low — domain boundary reference"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 5,
+  "topic": "Part 8 needs Part 5's Force Category adjudication framework to classify technology combat output against cultivation power.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 7,
+  "topic": "Part 8 and Part 7 jointly govern cultivation-technology integration, and the achievable model is the lower of Part 7's cultivation-side maximum and Part 8's technology-side maximum.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 9,
+  "topic": "Part 8 points to Part 9 for how technology advances, regresses and recovers, which Part 8 leaves outside its capability classification.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 11,
+  "topic": "Part 8 needs Part 11's CPM substance properties and technology-material grades for its energy interface rules, which the two Parts govern jointly from each side.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 12,
+  "topic": "Part 8 needs Part 12's relic-grade and construction rules for the relic component of a Technology-Relic Hybrid, while Part 8 sets its technology prerequisites.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 13,
+  "topic": "Part 8 needs Part 13's cosmological scale classes, world types and Sacred Ground definitions to place megastructures, terraforming and space technology.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 14,
+  "topic": "Part 8 needs Part 14's Cosmic Measurement Scale and range and lag tables to express technology reach.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 21,
+  "topic": "Part 8 needs Part 21's civilization tier designations for overall classification and tier names, while Part 8 supplies Part 21's Technology Axis input.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 22,
+  "topic": "Part 22 governs the organizational control of technology in Part 8, while Part 8 governs the technology side of Part 22's faction tiers.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way governance"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 28,
+  "topic": "Part 8 points to Part 28 as the authorization route for technology that exceeds its ceilings or tables.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 8,
+  "authority_part": 30,
+  "topic": "Part 8 distinguishes its Technology Ceiling from Part 30's separate Phase narrative ceiling on what appears on the page.",
+  "strength": "SOFT",
+  "nsa_note": "Low — boundary reference"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 4,
+  "topic": "Part 10 needs Part 4's definition of the cultivation soul and its joint governance to classify AI, digital and biosynthetic sentience and CI Technology's qi science.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency (joint governance)"
+ },
+ {
+  "dependent_part": 10,
+  "authority_part": 28,
+  "topic": "Part 10 requires Part 28 authorization before the highest technology tiers and exceptional sentience cases can be treated in detail.",
+  "strength": "SOFT",
+  "nsa_note": "Low — authorization gate reference"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 6,
+  "topic": "Part 11 needs Part 6's Named Move, deployment and fusion rules, which fully govern substance-fueled techniques.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 8,
+  "topic": "Part 11 needs Part 8's CI Technology levels, conversion efficiency and interface architecture for technology use of CPM, while Part 11's substance definitions govern what Part 8 consumes.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 12,
+  "topic": "Part 11 needs Part 12's vessel, containment and relic-construction standards for storing high-grade energy substances and fuel.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 13,
+  "topic": "Part 11 needs Part 13's Formation Zone and Sacred Ground classes, boundaries and collapse rules to say where energy substances form.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 31,
+  "topic": "Part 11's technology material and fuel rules need Part 31's synergy ceilings, technology-side gate and TS% assignment basis.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 32,
+  "topic": "Part 11 jointly governs vehicle fuel with Part 32, whose propulsion categories define how CPM is consumed.",
+  "strength": "HARD",
+  "nsa_note": "High — joint governance of vehicle fuel"
+ },
+ {
+  "dependent_part": 11,
+  "authority_part": 33,
+  "topic": "Part 11 points to Part 33 for weapon use and jointly governed weapon fuel and overcharge failure.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 4,
+  "topic": "Part 12 needs Part 4's affinity types, soul ladder and soul damage types, and Part 4 in turn relies on Part 12's soul healing relics as the treatment for Shattering.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 5,
+  "topic": "Part 12 needs Part 5's force categories, escalation tiers and engagement zone rules to govern combat use and destruction of relics and formations.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 6,
+  "topic": "Part 12 refers to Part 6 for Named Move classification, success rate and formation-function moves at the boundary with relics and formation arrays.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 7,
+  "topic": "Part 12 needs Part 7's fusion process rules to say what fusion relics must support, how they fail and what uplift they give.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 8,
+  "topic": "Part 12 needs Part 8's minimum technology domain levels and CPM interface rules for Technology-Relic Hybrids, while Part 12 governs the relic object layer of those hybrids.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 13,
+  "topic": "Part 12 needs Part 13's Formation Zones, Sacred Ground scale and ambient energy classes to govern where relics form and arrays operate.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 14,
+  "topic": "Part 12 needs Part 14's canonical formation array radius values and ambient range modifiers to state any array's extent.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 15,
+  "topic": "Part 12 needs Part 15's travel rows by Tier to give the speed and range of a Transportation Relic.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 12,
+  "authority_part": 22,
+  "topic": "Part 12 refers to Part 22 for faction ownership, inheritance and disputes over relics.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 13,
+  "authority_part": 7,
+  "topic": "Part 13 needs Part 7's Category B opposed affinity pairings to say which affinities oppose each other in a location.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 13,
+  "authority_part": 11,
+  "topic": "Part 13 needs Part 11's substance yields and formation rates to describe what its Formation Zones produce.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 13,
+  "authority_part": 14,
+  "topic": "Part 13 needs Part 14's CMS units and Ambient Energy Class range steps to size influence zones and place a location within an advancement-rate band.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 13,
+  "authority_part": 28,
+  "topic": "Part 13 needs Part 28's Tier 2 Authorization and retroactive-enrichment rule to deploy Primordium locations and world type changes, while its cosmological hierarchy is locked canon that binds Part 28.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 14,
+  "authority_part": 3,
+  "topic": "Part 14 needs Part 3's realm ladder and spatial footprint rules to calibrate soul sense and technique projection distances.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 14,
+  "authority_part": 5,
+  "topic": "Part 14 feeds distance values into Part 5's battlefield rules and defers contested soul sense in combat and protected zone boundaries to Part 5.",
+  "strength": "SOFT",
+  "nsa_note": "Low — interface reference"
+ },
+ {
+  "dependent_part": 14,
+  "authority_part": 8,
+  "topic": "Part 14 needs Part 8's technology tier names and scales to assign sensor, communication and weapon ranges.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 14,
+  "authority_part": 10,
+  "topic": "Part 14 needs Part 10's FTL physics framework to know what FTL capability exists before applying distances to it.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 14,
+  "authority_part": 12,
+  "topic": "Part 14 needs Part 12's object tiers for formation arrays and storage artifacts, while Part 14 governs how far a formation reaches and Part 12 governs the object.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 14,
+  "authority_part": 15,
+  "topic": "Part 14 marks where Part 15 governs travel and fold mechanics while Part 14 keeps the distances being crossed.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 4,
+  "topic": "Part 16 needs Part 4's affinity types, soul ladder and Heart levels to classify affinity and soul character types.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 6,
+  "topic": "Part 16 refers to Part 6 for the Named Move types, substrate categories and species-cultural move conventions tied to character classifications.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 7,
+  "topic": "Part 16 needs Part 7's cultivation-technology threshold table to classify Integration Model and fusion characters.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 10,
+  "topic": "Part 16 needs Part 10's AI Sentience Scale and knowledge framework to classify AI and academic characters.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 12,
+  "topic": "Part 16 points to Part 12 for relic-based character types, Formation Spirits and relic-bonded hybrids.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 20,
+  "topic": "Part 16 needs Part 20's ideology states and mandatory Ideology Ledger to define what makes a character and how ideology is recorded.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 22,
+  "topic": "Part 16 needs Part 22's faction types, hierarchy and succession law to classify characters by faction membership and command.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 25,
+  "topic": "Part 16 needs Part 25's social class axes and cultural context to determine a character's social position and standing.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 26,
+  "topic": "Part 16 needs Part 26's psychological state and PIS levels as the third governance pillar recorded for every character.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 27,
+  "topic": "Part 16 needs Part 27's consequence arc and CSS baseline to require a consequence record for every character and to weight a child's events.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 29,
+  "topic": "Part 16 notes that Part 29 governs the dialogue register that follows from a character's classification, age band and species.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 16,
+  "authority_part": 39,
+  "topic": "Part 16 relies on Part 39 to set each character's behavioral registration requirement by tier on top of Part 16 classification.",
+  "strength": "SOFT",
+  "nsa_note": "Low — registration layer reference"
+ },
+ {
+  "dependent_part": 17,
+  "authority_part": 3,
+  "topic": "Part 17 applies Part 3's realm, breakthrough, 3-Level and Categorical Impossibility rules to heroes without exemption.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 17,
+  "authority_part": 28,
+  "topic": "Part 17 depends on Part 28 for Locked versus Negotiable Canon on hero matters, variance authorization and the Decision Consultation Gate.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 17,
+  "authority_part": 37,
+  "topic": "Part 17 relies on Part 37 for the Hero Ledger template, its section names and field names.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 17,
+  "authority_part": 39,
+  "topic": "Part 17 needs Part 39, which owns Hero Ledger Sections 11 and 12 and registers the romance gate.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 18,
+  "authority_part": 3,
+  "topic": "Part 18 needs Part 3's realm ladder and Categorical Impossibility Law to govern villain cultivation power.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 18,
+  "authority_part": 17,
+  "topic": "Part 18 needs Part 17's hero rules to jointly govern the villain-hero relationship, hero failure correlation and converted villains who move to hero governance.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 18,
+  "authority_part": 27,
+  "topic": "Part 18 needs Part 27's CSS grades and consequence arc to govern villain atrocities, collapse and ledger triggers.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 18,
+  "authority_part": 37,
+  "topic": "Part 18 needs Part 37's character ledger template and file thresholds to build and maintain the Villain Ledger.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 18,
+  "authority_part": 39,
+  "topic": "Part 18 needs Part 39's behavioral Layers, compact code and ledger Sections 11 and 12 to register villains at each depth tier.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 17,
+  "topic": "Part 19 marks its boundary with Part 17 heroes and shares governance of side characters' ties to them, such as mentors and allies.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 18,
+  "topic": "Part 19 marks its boundary with Part 18 for villains and villain-connected side characters.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 20,
+  "topic": "Part 19 needs Part 20's ideology categories and IE events to govern side characters' ideology and its change.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 26,
+  "topic": "Part 19 needs Part 26's psychological layers, PIS tiers and resolution pathways to govern side character psychology.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 27,
+  "topic": "Part 19 needs Part 27's CSS events and consequence arcs to govern what side characters suffer.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 37,
+  "topic": "Part 19 needs Part 37's side-character ledger template and file threshold to record side characters.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 19,
+  "authority_part": 39,
+  "topic": "Part 19 needs Part 39's registration tiers and value-picking limits to say what behavioral profile a side character carries or does not carry.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 20,
+  "authority_part": 4,
+  "topic": "Part 20 needs Part 4's Cultivation Heart and Heart awakening or Broken Heart events to keep Heart and ideology distinct and to rate the ideology events they cause.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 20,
+  "authority_part": 24,
+  "topic": "Part 20 needs Part 24's manipulation methods and credibility ceiling to govern how manufactured ideology is made and believed.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 3,
+  "topic": "Part 21 needs Part 3's realm ladder and cultivation laws to determine a civilization's Cultivation Axis value.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 8,
+  "topic": "Part 21 needs Part 8's tier definitions and 7-of-14 domain rule to assess the Technology Axis, while Part 8 takes its civilization tier names from Part 21.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 11,
+  "topic": "Part 21 needs Part 11's CPM grades to assess a civilization's Energy Axis.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 14,
+  "topic": "Part 21 needs Part 14's Cosmic Measurement Scale and FTL and communication-lag rules to define the Location Axis.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 25,
+  "topic": "Part 21 refers to Part 25 for cultural expression of civilization tiers and to keep the two differently defined Five Axes apart.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 21,
+  "authority_part": 28,
+  "topic": "Part 21 requires Part 28 authorization for direct participation by apex civilizations and very large tier gaps.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 5,
+  "topic": "Part 22 needs Part 5's combat framework, force legitimacy and escalation tiers to adjudicate faction armed conflict.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 12,
+  "topic": "Part 22 needs Part 12's formation array tiers, containment rules and object classes to set faction vault security and craft faction output.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 13,
+  "topic": "Part 22 needs Part 13's location hierarchy, Sacred Ground and Formation Zone rules to express faction territory and footprint.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 15,
+  "topic": "Part 22 needs Part 15's travel paradigms and travel times to set space force prerequisites, trade range and territorial control.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 23,
+  "topic": "Part 22 needs Part 23's affiliation vocabulary and relational dynamics to govern alliances and conflicts, while Part 22's faction definitions are Part 23's foundation.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 27,
+  "topic": "Part 22 needs Part 27's consequence event and CSS framework to handle faction formation, sentences, scale changes and dissolution.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 22,
+  "authority_part": 28,
+  "topic": "Part 22 requires Part 28 authorization for direct narrative participation by Apex Factions.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 23,
+  "authority_part": 27,
+  "topic": "Part 23 needs Part 27's consequence severity grades and assessment rules to handle major affiliation events.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 3,
+  "topic": "Part 24 needs Part 3's realm and Grade reading limits, Heavenly Scale and lifespan table to set what can be perceived or kept secret.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 4,
+  "topic": "Part 24 needs Part 4's soul rungs and affinity powers to set who can read, extract, transmit or conceal information.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 8,
+  "topic": "Part 24 needs Part 8's Information, AI and Sensory technology levels to set transmission, analysis and surveillance capability.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 10,
+  "topic": "Part 24 needs Part 10's FTL physics prerequisites to decide when faster-than-light communication is available.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 14,
+  "topic": "Part 24 needs Part 14's distance units, communication lag law and sensor and soul sense ranges to set transmission and surveillance limits.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 21,
+  "topic": "Part 24 needs Part 21's CCT tiers and civilization types to set information infrastructure and the starting information ecology.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 23,
+  "topic": "Part 24 needs Part 23's affiliation relationships to govern covert alliance communication and double agents.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 24,
+  "authority_part": 36,
+  "topic": "Part 24 notes that Part 36 requires its dream channel and chooses how the reader meets information that Part 24 owns.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 4,
+  "topic": "Part 25 needs Part 4's affinity catalog entries to derive affinity tribes, their values, expressions and taboos.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 13,
+  "topic": "Part 25 takes its location inputs, such as the cosmological hierarchy, Sacred Grounds and Ruins Worlds, from Part 13 to derive cultures.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 22,
+  "topic": "Part 25 needs Part 22's faction types and judicial model to give each faction type its cultural profile and justice customs.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 23,
+  "topic": "Part 25 needs Part 23's affiliation web and its events to determine a character's A-Class and how it changes.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 25,
+  "authority_part": 28,
+  "topic": "Part 25 requires Part 28 authorization only for apex cultural forms and lets Part 28 invent observances inside its own framework.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 3,
+  "topic": "Part 26 needs Part 3's physical events (Qi Deviation, breakthrough, injury, lifespan) as psychological triggers, while Part 26's states modulate cultivation performance under Part 3.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 4,
+  "topic": "Part 26 needs Part 4's Cultivation Heart states, including the Broken Heart, to define psychological triggers and pathways to them.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 16,
+  "topic": "Part 26 needs Part 16's youth age bands, foundational event rules and character record to apply psychological weight.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 26,
+  "authority_part": 25,
+  "topic": "Part 26 needs Part 25's cultural norms to determine coping mechanisms, psychological expression and cultural grief, which the two govern jointly.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 27,
+  "authority_part": 3,
+  "topic": "Part 27 needs Part 3's realm ladder, 3-Level Rule and physical injury and ceiling mechanics to weigh and carry out cultivation consequences.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 27,
+  "authority_part": 4,
+  "topic": "Part 27 needs Part 4's soul damage, soul technique and Heart mechanics to apply consequences to them.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 27,
+  "authority_part": 5,
+  "topic": "Part 27 needs Part 5's combat legitimacy classifications and escalation tiers to determine consequence profiles.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 27,
+  "authority_part": 22,
+  "topic": "Part 27 needs Part 22's faction mechanics and faction tiers to decide which faction events are consequence events and how they cascade.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 27,
+  "authority_part": 25,
+  "topic": "Part 27 notes that Part 25 cultural norms and taboos modify how consequences are expressed and answered.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 27,
+  "authority_part": 33,
+  "topic": "Part 27 needs Part 33's Weapon Scale Classes and autonomy levels to scale weapon-use consequences.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 5,
+  "topic": "Part 28 needs Part 5's force legitimacy and escalation tiers E1 to E7 to bound tactical variation, while Part 28 governs creative freedom within that structure.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 6,
+  "topic": "Part 28 needs Part 6's move taxonomy as the fixed frame inside which technique names may be freely invented.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 8,
+  "topic": "Part 28 needs Part 8's technology tiers and ceiling to decide which technology deployments are allowed or need authorization.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 13,
+  "topic": "Part 28 needs Part 13's cosmological hierarchy and location requirements as locked canon bounding creative naming, while Part 28's authorization rules govern restricted locations.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 16,
+  "topic": "Part 28 needs Part 16's character classification system to check that creative acts comply, including age bands.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 17,
+  "topic": "Part 28 needs Part 17's Hero Ledger triggers, Survival Protection Rule and age gate to bound creative acts on heroes, while the Hero Ledger tracks that negotiable content.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 19,
+  "topic": "Part 28 needs Part 19's depth tiers and Mentor Death, Ally Cost and Rival Credibility laws to bound creative acts with side characters, while Part 19 profiles track that negotiable content.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 20,
+  "topic": "Part 28 needs Part 20's ideology categories, Ideology Ledger and IE events, within which its behavioral authenticity rules operate.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 21,
+  "topic": "Part 28 needs Part 21's civilization tiers, CCT formula and gap rules to bound creative freedom and authorization thresholds.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 22,
+  "topic": "Part 28 limits free faction and institution invention to Part 22's classification taxonomy and governance archetypes.",
+  "strength": "HARD",
+  "nsa_note": "High — bidirectional dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 23,
+  "topic": "Part 28 requires freely invented alliances to stay consistent with the affiliation positions Part 23 establishes.",
+  "strength": "HARD",
+  "nsa_note": "High — structural constraint"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 25,
+  "topic": "Part 28 needs Part 25's Cultural Paradigm Types so that invented names, customs and events stay consistent with the producing culture.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 26,
+  "topic": "Part 28 needs Part 26's psychological architecture and PIS tiers to bound character behavior and emotional rendering, while Part 28 operationalizes that governance in creative practice.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 29,
+  "topic": "Part 28 needs Part 29's dialogue voice, formality register and quotation rules, which govern all its spoken creative content.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 39,
+  "topic": "Part 28 governs what behavior is permitted, while Part 39 governs how that behavior is specified, recorded and audited.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way governance"
+ },
+ {
+  "dependent_part": 28,
+  "authority_part": 40,
+  "topic": "Part 28 needs Part 40's monster naming rules, which constrain its naming freedom for monster Kinds and Individuals.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 29,
+  "authority_part": 3,
+  "topic": "Part 29 needs Part 3's realm ladder, sensory descriptors and level-reading rule to set speech standards and how levels are made known.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 29,
+  "authority_part": 28,
+  "topic": "Part 29 needs Part 28's Prose Depth law and DP-2 Dialogue Threading to judge dialogue depth, while Part 29's voice and register framework is locked canon that binds Part 28.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 30,
+  "authority_part": 2,
+  "topic": "Part 30 needs Part 2's five-tier hierarchy, including Section anchors and epigraph rules, to lay out its arc map.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 30,
+  "authority_part": 3,
+  "topic": "Part 30 needs Part 3's realm ladder, stage names and breakthrough requirements to state its Phase ceilings and protagonist progression.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 30,
+  "authority_part": 28,
+  "topic": "Part 30 relies on Part 28 to define Locked and Negotiable Canon, the creative space inside each arc and the Contextual Earning test.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 30,
+  "authority_part": 36,
+  "topic": "Part 30 marks that Part 36 governs the thematic quality of Area execution and supplies the finished-Area test, without overriding Part 30's locked end-states.",
+  "strength": "SOFT",
+  "nsa_note": "Low — sovereignty boundary reference"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 4,
+  "topic": "Part 31 needs Part 4's affinity taxonomy, Affinity Advantage value and soul cultivation ladder for affinity-typed outputs and integration thresholds.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 5,
+  "topic": "Part 31 needs Part 5's engagement, escalation and combined-force framework to apply synergy output in combat.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 7,
+  "topic": "Part 31 needs Part 7's cultivation-side thresholds for Integration Models A to D before it can govern synergy output.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 11,
+  "topic": "Part 31 needs Part 11's CPM grades, substance governance and technology material grades to set synergy energy access, fuel floors and relic ranges.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 25,
+  "topic": "Part 31 refers to Part 25 for cultural paradigm classes and the social meaning of integration, as a soft tendency.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 28,
+  "topic": "Part 31 refers to Part 28 to authorize apex cases and exceptions beyond its defined synergy limits.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 31,
+  "authority_part": 37,
+  "topic": "Part 31 needs Part 37's ledger templates and file thresholds to record integration type and CS%/TS% values.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 32,
+  "authority_part": 5,
+  "topic": "Part 32 places all vehicle combat inside Part 5's engagement, legitimacy, escalation-tier and termination rules.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 32,
+  "authority_part": 28,
+  "topic": "Part 32 needs Part 28's authorization before deploying top-band vehicles, while Part 32's vehicle architecture is locked canon that binds Part 28.",
+  "strength": "HARD",
+  "nsa_note": "High — two-way structural dependency"
+ },
+ {
+  "dependent_part": 32,
+  "authority_part": 31,
+  "topic": "Part 32 needs Part 31's integration models, CI Technology thresholds and Sacred Ground step-up to define synergy-class vehicles.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 11,
+  "topic": "Part 33 needs Part 11's CPM substance grades to set weapon fuel grades and the minimum CPM for each weapon tier.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 22,
+  "topic": "Part 33 refers to Part 22 for faction-level weapon authorization, procurement and arms trade.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 25,
+  "topic": "Part 33 defers the social meaning, prestige and gifting culture of weapons to Part 25.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 31,
+  "topic": "Part 33 needs Part 31's Integration Models and synergy output rules to set operators and grades for synergy weapons.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency (joint governance)"
+ },
+ {
+  "dependent_part": 33,
+  "authority_part": 32,
+  "topic": "Part 33 needs Part 32's vehicle configuration codes, scale classes and mounting capacity for vehicle-mounted weapons.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 35,
+  "authority_part": 30,
+  "topic": "Part 35 needs Part 30's Phase 1 Section arc map and story laws to derive its Section category targets, which Part 30 overrides.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 36,
+  "authority_part": 29,
+  "topic": "Part 36 needs Part 29's on-page speech test, speaker registrations and countable dialogue rules, which it chooses forms within and does not waive.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 37,
+  "authority_part": 25,
+  "topic": "Part 37 needs Part 25's Cultural Paradigm Types and cultural conduct norms to fill its cultural ledger fields.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 37,
+  "authority_part": 29,
+  "topic": "Part 37's ledger fields for Voice Register and Prosodic Signatures follow Part 29's definitions and change-logging rules.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency for voice fields"
+ },
+ {
+  "dependent_part": 37,
+  "authority_part": 38,
+  "topic": "Part 37 needs Part 38's rules on what counts as written and which record stands, to decide what enters a ledger.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 37,
+  "authority_part": 43,
+  "topic": "Part 37 needs Part 43's evolution rules for the form of Section 14 and who may rule a change to recorded Baseline values.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 39,
+  "authority_part": 21,
+  "topic": "Part 39 marks that Part 21 owns civilizational institutions and structures, leaving Part 39 only individual behavior within them.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 39,
+  "authority_part": 23,
+  "topic": "Part 39 marks that Part 23 owns formal affiliation bonds and agreements, outside its behavior layers.",
+  "strength": "SOFT",
+  "nsa_note": "Low — informational reference"
+ },
+ {
+  "dependent_part": 39,
+  "authority_part": 31,
+  "topic": "Part 39 notes where behavior options interface with Part 31, which owns synergy values and location-dependent synergy effects.",
+  "strength": "SOFT",
+  "nsa_note": "Low — boundary reference"
+ },
+ {
+  "dependent_part": 39,
+  "authority_part": 38,
+  "topic": "Part 39 depends on Part 38 for chapter-spec structure and lifecycle, which carries the Behavioral Plan block and the signatures-fired records.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
+ },
+ {
+  "dependent_part": 40,
+  "authority_part": 4,
+  "topic": "Part 40 takes affinity, soul, heart and related values and vocabulary for monsters from Part 4 by reference.",
+  "strength": "HARD",
+  "nsa_note": "High — structural dependency"
  }
 ]

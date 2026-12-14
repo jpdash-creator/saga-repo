@@ -89,8 +89,6 @@ Quote: "(the calendar ledger's Current Position reads 1247.2.20 / PD 48)"
 What is wrong: a statement about the ledger's state that is false in the story-start state. `ledger-worlds-calendar/_index.md:62` reads "With no row, nothing is written yet: the story clock stands at Phase Day 1" and the Current Position table (lines 64-65) holds no row. The spec's plan (Area 01 follows Chapter 006's last day, Day 20, by one day) is sound and becomes true once Chapter 006 is written; only the parenthetical about what the ledger reads now is residue of the earlier write. Minor: Gate 1 reads the real Current Position row, so nothing is steered.
 
 **LP03-F11 | Minor | Cat 7 | chapter-007-spec.md:793 | STRUCTURAL: no**
-Quote: "The temp draft `.claude/temp/chapter-007-spec-DRAFT.md` is left in place and is not the spec"
-What is wrong: a pointer to a file that is gone. Glob of `.claude/temp/chapter-007-spec-DRAFT.md` finds nothing, and `.claude/temp/*` holds four files, none of them this draft. Also at line 631 ("the temp copy is left in place and is no longer the spec"). It is spec-build history that steers nothing; Minor.
 
 **LP03-F12 | Minor | Cat 7 | chapter-001-spec.md:482 | STRUCTURAL: no**
 Quote: "The newcomers are named at this build: Ivo Lathram, the palace's night wire clerk at the stair's foot (Area 02)"

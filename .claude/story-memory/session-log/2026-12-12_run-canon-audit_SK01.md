@@ -72,7 +72,6 @@ What is wrong: the Governs sentence names a topic with no dimension in the catal
 
 ## Citation verification tally (relationship accuracy)
 
-- Numbered Rules and Thresholds of other Parts cited in lines 1 to 3190: 21 cited, 21 verified to exist and say what is claimed (Part 29 Rules 29.2.1.1b, 29.2.1.1c, 29.2.1.7, 29.2.1.7a, 29.4.4.1, 29.4.4.2, 29.4.4.4; Part 28 Rule 6.2; Part 19 Rules 19.1.2.4, 19.1.2.6, 19.1.2.7, 19.9.2.1; Part 17 Rules 17.8.6 and 17.8.6.7; Part 16 Rules 16.16.2.1 and 16.16.3.1; Part 3 Rules 1.7.1 and 1.7.3; Part 2 Rule 4.3; Part 37 Thresholds C-1 and C-2).
 - Area-level and section-level citations of other Parts: 65 cited, 65 verified to exist with a heading of the right subject (Parts 2, 3, 4, 5, 16, 17, 18, 19, 20, 25, 26, 27, 28, 29, 30, 36, 37, 40); semantic mismatch found only in the Part 22 oath claim (SK01-F02). Ownership statements about Parts 8, 11, 14, 23, 24 and 31 were checked by Grep of the subject in the cited skill and hold; Part 21 and Part 24 were accepted from their titles.
 - Part 39 internal cross-references into SK02's range: Rules 39.23.1.1 to 39.23.1.5, 39.30.1.1, 39.30.1.2, 39.34.1.1, 39.38.1.1, 39.41.5.2, 39.45.1.3, Standard N39-12, Sections 11.3a, 11.4a and 41.3, Area 43 element list: all exist and say what is claimed.
 

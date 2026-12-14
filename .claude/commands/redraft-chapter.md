@@ -7,6 +7,14 @@ disable-model-invocation: true
 
 # `/redraft-chapter`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+When this run completes a Chapter, also run the changed-files AI pass (section 4 of that guardrail).
+
 Corresponds to canon command `[REDRAFT CHAPTER]` (C-30). Same discipline as `/redraft-area`
 but scoped to the whole named Chapter (the current Chapter when none is named).
 

@@ -1,0 +1,2085 @@
+{
+ "nodes": [
+  {
+   "id": "claude_guardrails_authority_guardrail_prohibited_creative_acts_guardrail",
+   "label": "Guardrail: Prohibited Creative Acts",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_authority_guardrail_prohibited_creative_acts_seven_prohibitions",
+   "label": "The 7 absolute prohibitions (unsupported cultivation, technology, location, affiliation, behavior, information, consequence evasion)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 6"
+  },
+  {
+   "id": "claude_guardrails_authority_guardrail_prohibited_creative_acts_civilization_violation",
+   "label": "Civilization Characteristic Violations prohibited",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 25"
+  },
+  {
+   "id": "claude_guardrails_authority_guardrail_prohibited_creative_acts_forbidden_realm_vocabulary",
+   "label": "Forbidden realm vocabulary (hard block, in-prose correction excepted)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 29"
+  },
+  {
+   "id": "claude_guardrails_authority_guardrail_prohibited_creative_acts_enforcement",
+   "label": "Violation is ALCA Mode A failure and Gate 1 blocking FAIL",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 43"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "label": "Guardrail: Command Law",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_one_area_per_invocation",
+   "label": "One-Area-Per-Invocation",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 13"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_pre_area_read_mandate",
+   "label": "Pre-Area Read Mandate",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 30"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_decision_consultation_gate",
+   "label": "Decision Consultation Gate (Exhaustive Clarity Mandate)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 39"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_gate1_chat_delivery",
+   "label": "Gate 1 Chat Delivery format",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 54",
+   "rationale": "Prose is never replaced by a summary, excerpt, paraphrase or file path"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_confirmation_tokens",
+   "label": "Confirmation tokens (write, spec, chapter)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 79"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_destructive_confirmation",
+   "label": "Destructive-command confirmation via AskUserQuestion",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 90",
+   "rationale": "Scope named in words so a mistyped scope cannot be confirmed by accident"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_human_only_commands",
+   "label": "disable-model-invocation commands are human-invocation only",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 117"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_command_code_table",
+   "label": "Command codes C-1 to C-44",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 127"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_command_law_amendment_token",
+   "label": "[CANON AMENDMENT] token",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 183"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_deprecated_commands_guardrail",
+   "label": "Guardrail: Deprecated Commands",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_deprecated_commands_batching_commands",
+   "label": "Deprecated [WRITE NEXT N AREAS] and [WRITE TO END OF CHAPTER]",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "source_location": "§ line 8",
+   "rationale": "Batching Areas through one gate pass undermines per-Area audit discipline"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_deprecated_commands_export_chapter",
+   "label": "Deprecated /export-chapter",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "source_location": "§ line 48"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "label": "Guardrail: Plan-Then-Auto Execution",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_plan_mode",
+   "label": "Plan Mode",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 30"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_auto_mode",
+   "label": "Auto Mode (never waives mandatory gates)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 45"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_default_model_effort",
+   "label": "Default model and effort for the 5 pipeline agents",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 61"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_parallel_execution",
+   "label": "Mandatory parallel execution",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 68"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_milestone_reporting",
+   "label": "Milestone progress reporting",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 84"
+  },
+  {
+   "id": "claude_guardrails_commands_guardrail_plan_then_auto_execution_naming_not_cost",
+   "label": "Naming is not a cost",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 129"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_guardrail",
+   "label": "Guardrail: Ledger Schema Authority",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "label": "22 active ledger types",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 12"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_monster_ledger",
+   "label": "Monster ledger (Kind and Individual)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 19"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_items_register",
+   "label": "Named-item register",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 29"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_information_ledger",
+   "label": "Society information ledger (documents and agreements)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 39"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_moves_register",
+   "label": "Named-Moves register",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 45"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "label": "Manual Ledger (CSV files, weapon and cultivation axes, one ID scheme)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 51"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_calendar_ledger",
+   "label": "Calendar ledger",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 66"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_creation_thresholds",
+   "label": "Entity Creation Thresholds",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 80"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_character_template",
+   "label": "Fourteen-section character ledger",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 91"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_baseline_vs_living",
+   "label": "Baseline vs Living fields",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 105"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_beats_prose",
+   "label": "Ledger beats prose on conflict",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 135"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_update_law_guardrail",
+   "label": "Guardrail: Ledger Update Law",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_update_law_pre_write_check",
+   "label": "Pre-Write Ledger Check",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 12"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "label": "Post-Write Ledger Update (dual content mandate)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 36"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_update_law_open_tokens",
+   "label": "OPEN-AREA and OPEN-AUTHOR tokens",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 70"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_update_law_evolution_entries",
+   "label": "Evolution entries written at Gate 2",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 152"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_ledger_update_law_whole_chapter_batch",
+   "label": "Whole-built Chapter batched ledger update citing Chapter reference",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 154"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_session_log_not_canon_guardrail",
+   "label": "Guardrail: The Session Log Is Never a Decision Input",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/ledger/guardrail-session-log-not-canon.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_session_log_not_canon_valid_inputs",
+   "label": "Valid canon decision inputs are files on disk only",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-session-log-not-canon.md",
+   "source_location": "§ line 8",
+   "rationale": "Agent memory of discussion drifts; files on disk do not"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_session_log_not_canon_agent_memory",
+   "label": ".claude/agent-memory records technique only, never canon",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-session-log-not-canon.md",
+   "source_location": "§ line 36"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_guardrail",
+   "label": "Guardrail: Story Specification Law",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_spec_chain",
+   "label": "Spec chain (Section, Novel-Part, Chapter Spec)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_chapter_spec",
+   "label": "Chapter Spec (Area blocks, level table, Scene Map)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 23"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_chain_rule",
+   "label": "Chain rule: child spec needs confirmed parents",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 27"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_audit_settlement_notes",
+   "label": "Clean body and Audit and Settlement Notes",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 29"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_authority_order",
+   "label": "Order: Locked Canon > ledger > spec chain > session log never",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 33",
+   "rationale": "A spec is intent, never established canon"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_clarity_mandate",
+   "label": "Spec clarity mandate (definition of done)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 37"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_as_built_sync",
+   "label": "Gate 2 as-built sync",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 47"
+  },
+  {
+   "id": "claude_guardrails_ledger_guardrail_story_spec_law_level_table",
+   "label": "Level-once and the level table Mention answer",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 64"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "label": "Guardrail: Battle Plausibility",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 1",
+   "rationale": "Chapter 3 showed a weak patrol holding a road against a far stronger raiding band"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_battle_plausibility_pairing_bands",
+   "label": "Pairing bands Open, Shut, Barred",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 17"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_battle_plausibility_lawful_offsets",
+   "label": "Lawful priced offsets for a lower side",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 18"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_battle_plausibility_gifted_fighters",
+   "label": "Registered gifted fighters",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 19"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_battle_plausibility_limit_break",
+   "label": "Limit break and striving cost tiers",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 20"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_battle_plausibility_engagement_ledger",
+   "label": "Engagement Ledger",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 22"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "label": "Guardrail: Behavioral Authenticity and Signature Registry",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_behavioral_layers",
+   "label": "36 Behavioral Layers, 291 dimensions",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 18"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_tier_requirements",
+   "label": "Per-tier registration requirement",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 30"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_tier_d_code",
+   "label": "Tier D compact code and no automatic promotion",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 37"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_no_unregistered_actor",
+   "label": "No unregistered actor",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 63"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_demonstrated_not_named",
+   "label": "Behavior demonstrated, never named",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 80"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_distinctness_author",
+   "label": "Distinctness is the author's; no comparison material",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 149"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_behavioral_authenticity_scene_chronicle_rule",
+   "label": "Scene chronicles are not character evidence",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 159"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "label": "Guardrail: Content Density Law (CDL-2)",
+   "file_type": "document",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 1"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_content_density_law_categories",
+   "label": "11 content-density categories",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_content_density_law_anchor_floors",
+   "label": "Universal Anchor Floors 20% (information only)",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 15"
+  },
+  {
+   "id": "claude_guardrails_quality_guardrail_content_density_law_section_tracker",
+   "label": "Section density tracker",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 26"
+  },
+  {
+   "id": "check_8",
+   "label": "Check #8",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 41"
+  },
+  {
+   "id": "check_16",
+   "label": "Check #16",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 67"
+  },
+  {
+   "id": "check_18",
+   "label": "Check #18 Spec Conformance",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 66"
+  },
+  {
+   "id": "check_20",
+   "label": "Check #20 Behavioral Conformance",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 100"
+  },
+  {
+   "id": "check_21",
+   "label": "Check #21 Behavioral Change Detection",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 110"
+  },
+  {
+   "id": "check_23",
+   "label": "Check #23 Battle Plausibility",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 25"
+  },
+  {
+   "id": "part_3",
+   "label": "Part 3 cultivation power and realms",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "part_5",
+   "label": "Part 5 combat and fight law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 10"
+  },
+  {
+   "id": "part_27",
+   "label": "Part 27 consequence law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 21"
+  },
+  {
+   "id": "part_28",
+   "label": "Part 28 Novel Creative Flexibility Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "part_29",
+   "label": "Part 29 dialogue and social interaction law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 68"
+  },
+  {
+   "id": "part_30",
+   "label": "Part 30 macro story law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 25"
+  },
+  {
+   "id": "part_35",
+   "label": "Part 35 Content Density Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "part_36",
+   "label": "Part 36 thematic and living-scene law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 39"
+  },
+  {
+   "id": "part_37",
+   "label": "Part 37 Ledger Schema Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "part_38",
+   "label": "Part 38 Story Specification Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "part_39",
+   "label": "Part 39 Behavioral Synthesis Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "part_40",
+   "label": "Part 40 monster law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 20"
+  },
+  {
+   "id": "part_41",
+   "label": "Part 41 Calendar Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 67"
+  },
+  {
+   "id": "part_42",
+   "label": "Part 42 Manual and Weapon Style Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 51"
+  },
+  {
+   "id": "part_43",
+   "label": "Part 43 Character Evolution Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "source_location": "§ line 123"
+  },
+  {
+   "id": "part_44",
+   "label": "Part 44 Battle Plausibility Law",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "source_location": "§ line 3"
+  },
+  {
+   "id": "agent_area_maker",
+   "label": "Area Maker agent",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 4"
+  },
+  {
+   "id": "agent_continuity_checker",
+   "label": "Continuity Checker agent",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "source_location": "§ line 4"
+  },
+  {
+   "id": "agent_outline_planner",
+   "label": "Outline Planner agent",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "agent_chapter_editor",
+   "label": "Chapter Editor agent",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 8"
+  },
+  {
+   "id": "agent_area_scorer",
+   "label": "Area Scorer agent",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "source_location": "§ line 4"
+  },
+  {
+   "id": "command_next_area",
+   "label": "/next-area",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 13"
+  },
+  {
+   "id": "command_revise_area",
+   "label": "/revise-area",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 15"
+  },
+  {
+   "id": "command_create_chapter",
+   "label": "/create-chapter",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 16"
+  },
+  {
+   "id": "command_revise_chapter",
+   "label": "/revise-chapter",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 17"
+  },
+  {
+   "id": "command_chapter_builder",
+   "label": "/chapter-builder",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 112"
+  },
+  {
+   "id": "command_chapter_spec",
+   "label": "/chapter-spec",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 47"
+  },
+  {
+   "id": "command_section_spec",
+   "label": "/section-spec",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 46"
+  },
+  {
+   "id": "command_part_spec",
+   "label": "/part-spec",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 46"
+  },
+  {
+   "id": "command_force_ledger_audit",
+   "label": "/force-ledger-audit",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 36"
+  },
+  {
+   "id": "command_update_ledger",
+   "label": "/update-ledger",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 117"
+  },
+  {
+   "id": "command_new_character",
+   "label": "/new-character",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 20"
+  },
+  {
+   "id": "command_run_canon_audit",
+   "label": "/run-canon-audit",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "source_location": "§ line 5"
+  },
+  {
+   "id": "command_consequence_audit",
+   "label": "/consequence-audit",
+   "file_type": "concept",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "source_location": "§ line 54"
+  },
+  {
+   "id": "entity_chapter_builder_py",
+   "label": ".claude/tools/chapter_builder.py",
+   "file_type": "code",
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "source_location": "§ line 109"
+  },
+  {
+   "id": "entity_manual_ledger_query_py",
+   "label": "manual_ledger_query.py",
+   "file_type": "code",
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "source_location": "§ line 56"
+  }
+ ],
+ "edges": [
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_guardrail",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_guardrail",
+   "target": "claude_guardrails_authority_guardrail_prohibited_creative_acts_seven_prohibitions",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_guardrail",
+   "target": "claude_guardrails_authority_guardrail_prohibited_creative_acts_civilization_violation",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_guardrail",
+   "target": "claude_guardrails_authority_guardrail_prohibited_creative_acts_forbidden_realm_vocabulary",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_seven_prohibitions",
+   "target": "part_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_seven_prohibitions",
+   "target": "part_27",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_enforcement",
+   "target": "claude_guardrails_authority_guardrail_prohibited_creative_acts_seven_prohibitions",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_authority_guardrail_prohibited_creative_acts_guardrail",
+   "target": "agent_area_maker",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "agent_continuity_checker",
+   "target": "claude_guardrails_authority_guardrail_prohibited_creative_acts_enforcement",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_one_area_per_invocation",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_pre_area_read_mandate",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_decision_consultation_gate",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_gate1_chat_delivery",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_confirmation_tokens",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_destructive_confirmation",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_human_only_commands",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_command_code_table",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_amendment_token",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_next_area",
+   "target": "claude_guardrails_commands_guardrail_command_law_one_area_per_invocation",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_revise_area",
+   "target": "claude_guardrails_commands_guardrail_command_law_one_area_per_invocation",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_create_chapter",
+   "target": "claude_guardrails_commands_guardrail_command_law_confirmation_tokens",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_revise_chapter",
+   "target": "command_create_chapter",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_create_chapter",
+   "target": "entity_chapter_builder_py",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_chapter_builder",
+   "target": "entity_chapter_builder_py",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_chapter_builder",
+   "target": "agent_area_maker",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_chapter_builder",
+   "target": "agent_continuity_checker",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_pre_area_read_mandate",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_decision_consultation_gate",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_section_spec",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_clarity_mandate",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_part_spec",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_clarity_mandate",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_chapter_spec",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_clarity_mandate",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_gate1_chat_delivery",
+   "target": "check_16",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_gate1_chat_delivery",
+   "target": "check_21",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_gate1_chat_delivery",
+   "target": "part_38",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_command_law_amendment_token",
+   "target": "part_30",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_deprecated_commands_guardrail",
+   "target": "claude_guardrails_commands_guardrail_deprecated_commands_batching_commands",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_deprecated_commands_batching_commands",
+   "target": "claude_guardrails_commands_guardrail_command_law_one_area_per_invocation",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_deprecated_commands_guardrail",
+   "target": "claude_guardrails_commands_guardrail_command_law_command_code_table",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_chapter_builder",
+   "target": "claude_guardrails_commands_guardrail_deprecated_commands_export_chapter",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_create_chapter",
+   "target": "claude_guardrails_commands_guardrail_deprecated_commands_batching_commands",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/commands/guardrail-deprecated-commands.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_plan_mode",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_auto_mode",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_default_model_effort",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_parallel_execution",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_milestone_reporting",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_naming_not_cost",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_plan_mode",
+   "target": "claude_guardrails_commands_guardrail_command_law_decision_consultation_gate",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_auto_mode",
+   "target": "claude_guardrails_commands_guardrail_command_law_confirmation_tokens",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_auto_mode",
+   "target": "claude_guardrails_commands_guardrail_command_law_destructive_confirmation",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_guardrail",
+   "target": "command_run_canon_audit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_default_model_effort",
+   "target": "agent_outline_planner",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_default_model_effort",
+   "target": "agent_chapter_editor",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_commands_guardrail_plan_then_auto_execution_naming_not_cost",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_guardrail",
+   "target": "part_37",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_guardrail",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "agent_continuity_checker",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_guardrail",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_monster_ledger",
+   "target": "part_40",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_monster_ledger",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_items_register",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_moves_register",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_calendar_ledger",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_types",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_items_register",
+   "target": "part_28",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_information_ledger",
+   "target": "part_37",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "target": "part_42",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "entity_manual_ledger_query_py",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_moves_register",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_items_register",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_calendar_ledger",
+   "target": "part_41",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_character_template",
+   "target": "part_39",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_baseline_vs_living",
+   "target": "command_update_ledger",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_schema_law_creation_thresholds",
+   "target": "part_37",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-schema-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_guardrail",
+   "target": "claude_guardrails_ledger_guardrail_ledger_update_law_pre_write_check",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_guardrail",
+   "target": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "agent_continuity_checker",
+   "target": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "command_force_ledger_audit",
+   "target": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_pre_write_check",
+   "target": "command_new_character",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_pre_write_check",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_calendar_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_pre_write_check",
+   "target": "part_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_as_built_sync",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_items_register",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_information_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_named_moves_register",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_manual_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_monster_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_calendar_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update",
+   "target": "command_consequence_audit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_open_tokens",
+   "target": "part_37",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_evolution_entries",
+   "target": "part_43",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_ledger_update_law_whole_chapter_batch",
+   "target": "command_create_chapter",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-ledger-update-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_session_log_not_canon_guardrail",
+   "target": "claude_guardrails_ledger_guardrail_session_log_not_canon_valid_inputs",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-session-log-not-canon.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_session_log_not_canon_guardrail",
+   "target": "claude_guardrails_ledger_guardrail_session_log_not_canon_agent_memory",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-session-log-not-canon.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_session_log_not_canon_valid_inputs",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_guardrail",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-session-log-not-canon.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_guardrail",
+   "target": "part_38",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_guardrail",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_spec_chain",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_spec_chain",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_chapter_spec",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_chain_rule",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_spec_chain",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_audit_settlement_notes",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_spec_chain",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_authority_order",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_ledger_beats_prose",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_spec_chain",
+   "target": "part_30",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_as_built_sync",
+   "target": "agent_continuity_checker",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_18",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_chapter_spec",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_ledger_guardrail_story_spec_law_level_table",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_chapter_spec",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "part_44",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_pairing_bands",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_lawful_offsets",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_gifted_fighters",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_limit_break",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_engagement_ledger",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_pairing_bands",
+   "target": "part_3",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_guardrail",
+   "target": "part_5",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_23",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_pairing_bands",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_23",
+   "target": "claude_guardrails_quality_guardrail_battle_plausibility_engagement_ledger",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_23",
+   "target": "check_8",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_23",
+   "target": "check_18",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_battle_plausibility_engagement_ledger",
+   "target": "claude_guardrails_ledger_guardrail_story_spec_law_level_table",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/quality/guardrail-battle-plausibility.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "part_39",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_behavioral_layers",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_tier_requirements",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_tier_d_code",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_demonstrated_not_named",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_distinctness_author",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_scene_chronicle_rule",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_20",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_no_unregistered_actor",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_20",
+   "target": "claude_guardrails_quality_guardrail_behavioral_authenticity_tier_d_code",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_21",
+   "target": "part_43",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "check_21",
+   "target": "check_20",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_guardrail",
+   "target": "part_29",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_behavioral_authenticity_behavioral_layers",
+   "target": "claude_guardrails_ledger_guardrail_ledger_schema_law_character_template",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "target": "part_35",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "target": "claude_guardrails_quality_guardrail_content_density_law_categories",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "target": "claude_guardrails_quality_guardrail_content_density_law_anchor_floors",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "agent_area_scorer",
+   "target": "claude_guardrails_quality_guardrail_content_density_law_section_tracker",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "target": "part_36",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "target": "part_41",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  },
+  {
+   "source": "claude_guardrails_quality_guardrail_content_density_law_guardrail",
+   "target": "claude_guardrails_commands_guardrail_plan_then_auto_execution_default_model_effort",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/quality/guardrail-content-density-law.md",
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "claude_guardrails_two_gate_write_cycle",
+   "label": "Area write cycle: pre-write check, Gate 1 delivery, confirm, post-write update",
+   "nodes": [
+    "claude_guardrails_ledger_guardrail_ledger_update_law_pre_write_check",
+    "claude_guardrails_commands_guardrail_command_law_gate1_chat_delivery",
+    "claude_guardrails_commands_guardrail_command_law_confirmation_tokens",
+    "claude_guardrails_ledger_guardrail_ledger_update_law_post_write_update"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": ".claude/guardrails/commands/guardrail-command-law.md"
+  },
+  {
+   "id": "claude_guardrails_pipeline_agents",
+   "label": "Five pipeline agents",
+   "nodes": [
+    "agent_area_maker",
+    "agent_chapter_editor",
+    "agent_outline_planner",
+    "agent_continuity_checker",
+    "agent_area_scorer"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md"
+  }
+ ],
+ "coverage": {
+  ".claude/guardrails/authority/guardrail-prohibited-creative-acts.md": 47,
+  ".claude/guardrails/commands/guardrail-command-law.md": 197,
+  ".claude/guardrails/commands/guardrail-deprecated-commands.md": 60,
+  ".claude/guardrails/commands/guardrail-plan-then-auto-execution.md": 142,
+  ".claude/guardrails/ledger/guardrail-ledger-schema-law.md": 162,
+  ".claude/guardrails/ledger/guardrail-ledger-update-law.md": 171,
+  ".claude/guardrails/ledger/guardrail-session-log-not-canon.md": 47,
+  ".claude/guardrails/ledger/guardrail-story-spec-law.md": 71,
+  ".claude/guardrails/quality/guardrail-battle-plausibility.md": 49,
+  ".claude/guardrails/quality/guardrail-behavioral-authenticity.md": 175,
+  ".claude/guardrails/quality/guardrail-content-density-law.md": 60
+ }
+}

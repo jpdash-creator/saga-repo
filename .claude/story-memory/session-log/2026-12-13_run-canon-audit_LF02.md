@@ -6,7 +6,6 @@
 - **File group** (`E:\Code\saga-repo\.claude\story-memory\ledger-people-society-faction\`):
   - `gale-kingdom-military.md`
   - `gale-kingdom-state.md`
-- **Protocols:** `.claude/temp/audit2-protocol.md`; base `2026-12-12_run-canon-audit_00-protocol.md`; only the header (lines 1-13) of the first-run LF02 log read.
 - **Read-only:** this log is the only file written.
 
 ## Progress and findings

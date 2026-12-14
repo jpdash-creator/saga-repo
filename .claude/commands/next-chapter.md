@@ -5,6 +5,13 @@ user-invocable: true
 
 # `/next-chapter`
 
+## Canon graph (required)
+
+Per `.claude/guardrails/tools/guardrail-canon-graph.md`: first search `canon-graph/lookup/` for what this run touches, and have every agent you
+launch do the same. If anything in the repository was written, by you or an agent, run
+`python -X utf8 canon-graph/scripts/refresh.py` once after the last write, review its result and
+`canon-graph/unresolved.tsv`, and only then report the work done.
+
 Corresponds to canon command `[NEXT CHAPTER]` (C-6). A new Chapter is the last link of the
 **spec chain** (Part 38 Rule 38.9, Area 9): its Chapter Spec is built from its own **entry in the
 Novel-Part Spec** of the current Novel-Part (Rule 9.1.2), which stands under the Section Spec. This

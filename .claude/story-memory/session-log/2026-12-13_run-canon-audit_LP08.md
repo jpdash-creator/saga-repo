@@ -56,7 +56,6 @@
 - `chapter-006-spec.md:775`: the list of note groups does not name the last group, "Open items deferred to the next /chapter-spec run" (line 987). Header Last Updated 2026-12-13 (line 6) has no note saying what changed that day.
 
 ## For another instance
-- The F01 wording "two to four" also appears once in each of `chapter-003/004/005/007/008/009-spec.md` (part-1) and `part-2/chapter-001-spec.md` (Grep count; lines not audited).
 - `part-1-spec.md:148` lists "the watch and the bell on a post (Chapter 006)" in Chapter 008 Threads in, while line 725 marks the bell and the watch pair lapsed.
 
 ## Counts

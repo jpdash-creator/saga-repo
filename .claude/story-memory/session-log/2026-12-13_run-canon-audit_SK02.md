@@ -66,7 +66,6 @@ Wrong: Part 45 Rule 45.11.3.2 (`cultivation-situational-combat-law/SKILL.md:304`
 - Appendix B: 3,137 catalog rows = 2,851 options + 286 `-99` slots, both as the Index Totals say; the non-10 counts (L01, L14, L30-ANCHOR, L34, L36-CONTRA) match.
 - Appendix A option codes checked against catalog text (all Signature codes and most drift codes); one mismatch (F07). A.7 codes: form, open Layers, order and token count (21) agree with Rules 39.3.5.2 to 39.3.5.5; PSM meanings agree with Part 29.
 - Cross-Part citations verified by heading or rule Grep: about 55 of about 60 distinct citations in the range (Parts 2, 3, 5, 6, 16, 17, 18, 19, 26, 27, 28, 29, 31, 36, 37, 38, 40, 41, 43). Internal Rule 39.x citations pointing outside my range: 22 verified to exist.
-- Commands named by Rule 39.41.6 exist and cite the rollback or superseded table.
 - AL-6: no forbidden realm term anywhere in the file (Grep of the whole file).
 - AL-9: Part 39 entry `area_count` 50, `output_path` right; Areas 23 to 50 anchors match the headings and `line_count` matches for 23 to 49 (row 50 counts to end of file, appendices included). `related` edges sampled on the rows of Areas 41 to 43 and 50 by targeted read; not every edge read (protocol change 3). `dependency-graph.json` Part 39 edges and `domain-map.json` entry agree with Area 50.
 
