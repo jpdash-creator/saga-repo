@@ -14,14 +14,14 @@
 
 **Full Name:** Ironshore
 **Common Name / Aliases:** Not yet established
-**State Type:** Kingdom — delta kingdom
+**State Type:** Kingdom — coastal kingdom (formerly a delta kingdom; Author ruling 2026-12-15 moved it from the Lyraen delta to the south-east coast)
 **Governing Philosophy:** Mixed — water-affinity cultivation integrated with shipbuilding and navigation technology
 **Founding Event:** Not yet established — to be defined in prose
 **Founder:** Not yet established — to be defined in prose
 **Founding Oath / Charter:** Not yet established — to be defined in prose
 **Current Rulers:** Not yet established — to be defined in prose
 **Territorial Extent:** The south-east coast beside Azure Sky, on the sea (`[ASKED]` Author ruling 2026-12-15; earlier the eastern bank of the Lyraen delta, which now lies west of Farrowharbor; `ledger-worlds-location/lyraen-river.md` §5.1 and `ledger-worlds-location/southern-sea.md`). No distance is set. Which stretch of coast Saltmere holds against Saltmarsh and Farrowharbor stays OPEN-AREA (`saltmere.md`)
-**Capital / Seat of Power:** Not yet established — delta kingdom; likely a port or rivermouth settlement
+**Capital / Seat of Power:** Not yet established — coastal kingdom (no longer on the delta, Author ruling 2026-12-15); likely a port settlement
 
 ---
 
@@ -47,7 +47,7 @@
 **Cultivation Force Tier:** Not yet established — water-affinity cultivators confirmed as operational
 **Technology Force Tier:** Not yet established — ironwood shipyard technology is a defining state capability
 **Active Conflicts:** None established at story start
-**Political Posture:** Not yet established — Southern March kingdom; neighbors Saltmere on the Lyraen delta
+**Political Posture:** Not yet established — Southern March kingdom on the south-east coast; which kingdom is its neighbour, and whether Saltmere (now on the delta west of Farrowharbor) is one, is OPEN-AUTHOR (Author ruling 2026-12-15)
 **Who Holds Real Power (versus titled power):** OPEN-AREA
 **Standing Tensions (two lines):** OPEN-AREA
 
@@ -57,7 +57,7 @@
 
 ## Section 4 — Diplomatic Architecture (B/L)
 
-**Active Treaties:** Not yet explicitly established — likely Lyraen River Compact signatory given delta position; to be confirmed in prose
+**Active Treaties:** Not yet explicitly established — signatory status of the Lyraen River Compact is OPEN-AUTHOR (Ironshore is no longer on the delta, Author ruling 2026-12-15); to be confirmed in prose
 **Hostile Relationships:** None yet established
 **Neutral Relationships:** Not yet established
 **Key Diplomatic Events:** None yet established

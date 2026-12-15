@@ -60,11 +60,11 @@ what this particular person does instead, and records it.
 
 ## Hard rules
 
-- **No unregistered actor.** A character may not be drafted into an Area in which they
+- **No unregistered actor.** A named character may not be drafted into an Area in which they
   act or speak until their tier's registration is complete (Rule 39.4.3.1), except a Tier C or
   Tier D person the drafting agent improvises in the Area, who is identified at Gate 1 and
   registered at Gate 2 (Route 2 of that rule). Blocking at
-  Check #20 element 20-1. A character merely named in passing is not "acting".
+  Check #20 element 20-1. A character merely named in passing is not "acting". An unnamed person who speaks needs no registration and no Tier D row and is governed by their type (Part 19 Rule 19.9.1.3, Part 39 Rule 39.4.3.1a; Canon Amendment 2026-12-15).
 - **No prosodic re-registration.** Part 29 Rule 29.4.4.1's nine prosodic determinants are
   Part 29's exclusively and are never restated as Part 39 behavior (Rule 39.2.3.1). A
   character carries both a Prosodic Signatures field and a Section 11 Layer Register, and
@@ -101,7 +101,7 @@ Check #19.
   registration completeness · 20-2 signature conformance · 20-4 signature
   recurrence · 20-5 contradiction and cost presence · 20-6 waiting beat · 20-7 off-register count ·
   20-8 collective code conformance · 20-9 demonstrated-not-named · 20-10 provenance integrity ·
-  20-11 age-band anchors · 20-12 boundary integrity. A FAIL blocks Gate 2.
+  20-11 age-band anchors · 20-12 boundary integrity. A FAIL blocks Gate 2. A dimension tagged `[AUTHOR-PENDING]` (the fourth provenance tag, Part 39 Rule 39.3.3.1) is registered but not addressed; Gate 1 lists such lines for the author and never blocks on them (Canon Amendment 2026-12-15).
   **The count elements are the single list in Part 39 Area 43.3** and follow
   `.claude/guardrails/quality/guardrail-threshold-consultation.md`: the value and the line it crossed are reported
   as information, never a FAIL and never auto-revised. Elements 20-5 (contradiction and cost
@@ -152,9 +152,11 @@ Amendment Protocol, never a drafting convenience.
 will decide each thing through AskUserQuestions."* Characters are derived and designed standalone.
 Overlapping values — identical pairs included — are permitted and need no clearing or named axis.
 Agents never
-generate character-vs-character comparison material; the only cross-character check that remains
-is CANON CONSISTENCY — a choice contradicting an explicit citation in a frozen ledger is surfaced
-to the author once, plainly.
+generate character-vs-character comparison material. The checker compares the speakers inside one
+Area for the blocking sameness fault DF-1 (Part 29 Rule 29.2.4.1, Check #4; Canon Amendment
+2026-12-15), and nothing else is compared across characters. CANON CONSISTENCY also remains: a
+choice contradicting an explicit citation in a frozen ledger is surfaced to the author once,
+plainly.
 
 ## Scene-chronicle evidence rule
 

@@ -1322,9 +1322,9 @@ CMV-ADV-HEA-005-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/adv
 CMV-ADV-HEA-005-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/HEA.csv:44
 CMV-ADV-HEA-006-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/HEA.csv:45
 CMV-ADV-HEA-006-02	referenced-by	.claude/guardrails/tools/guardrail-canon-graph.md:22
-CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:1212
+CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:1214
 CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:199
-CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:84
+CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:85
 CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:308
 CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:525
 CMV-ADV-HEA-006-02	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:591
@@ -1336,12 +1336,12 @@ CMV-ADV-HEA-006-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/adv
 CMV-ADV-HEA-006-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/HEA.csv:49
 CMV-ADV-HEA-006-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/HEA.csv:50
 CMV-ADV-HEA-006-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/HEA.csv:51
-CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:1213
+CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:1215
 CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:199
-CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:901
-CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:96
+CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:903
+CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:97
 CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:591
-CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:862
+CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:863
 CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:200
 CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:772
 CMV-ADV-HEA-006-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:873
@@ -3750,7 +3750,7 @@ CMV-ADV-STR-001-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/adv
 CMV-ADV-STR-001-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/STR.csv:6
 CMV-ADV-STR-001-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/STR.csv:7
 CMV-ADV-STR-001-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/STR.csv:8
-CMV-ADV-STR-001-08	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:145
+CMV-ADV-STR-001-08	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:146
 CMV-ADV-STR-001-08	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-ADV-STR-001-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/STR.csv:9
 CMV-ADV-STR-001-09	row	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/STR.csv:10
@@ -4830,11 +4830,11 @@ CMV-BAS-BAL-004-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/bas
 CMV-BAS-BAL-004-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/BAL.csv:26
 CMV-BAS-BAL-004-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/BAL.csv:27
 CMV-BAS-BAL-004-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/BAL.csv:28
-CMV-BAS-BDY-001-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:87
+CMV-BAS-BDY-001-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:88
 CMV-BAS-BDY-001-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:163
 CMV-BAS-BDY-001-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-BAS-BDY-001-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/BDY.csv:2
-CMV-BAS-BDY-001-02	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:88
+CMV-BAS-BDY-001-02	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:89
 CMV-BAS-BDY-001-02	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:163
 CMV-BAS-BDY-001-02	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-BAS-BDY-001-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/BDY.csv:3
@@ -7110,7 +7110,7 @@ CMV-BAS-STM-008-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/bas
 CMV-BAS-STM-008-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STM.csv:54
 CMV-BAS-STM-008-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STM.csv:55
 CMV-BAS-STM-008-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STM.csv:56
-CMV-BAS-STR-001-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:136
+CMV-BAS-STR-001-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:137
 CMV-BAS-STR-001-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-BAS-STR-001-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:2
 CMV-BAS-STR-001-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:3
@@ -7134,7 +7134,7 @@ CMV-BAS-STR-003-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/bas
 CMV-BAS-STR-004-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:20
 CMV-BAS-STR-004-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:21
 CMV-BAS-STR-004-03	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:22
-CMV-BAS-STR-004-04	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:140
+CMV-BAS-STR-004-04	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:141
 CMV-BAS-STR-004-04	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-BAS-STR-004-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:23
 CMV-BAS-STR-004-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:24
@@ -7633,7 +7633,7 @@ CMV-BAS-WND-001-03	row	.claude/story-memory/ledger-manuals/cultivation/moves/bas
 CMV-BAS-WND-001-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:5
 CMV-BAS-WND-001-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:6
 CMV-BAS-WND-001-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:7
-CMV-BAS-WND-002-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:137
+CMV-BAS-WND-002-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:138
 CMV-BAS-WND-002-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-BAS-WND-002-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:8
 CMV-BAS-WND-002-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:9
@@ -7674,7 +7674,7 @@ CMV-BAS-WND-007-03	row	.claude/story-memory/ledger-manuals/cultivation/moves/bas
 CMV-BAS-WND-007-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:44
 CMV-BAS-WND-007-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:45
 CMV-BAS-WND-007-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:46
-CMV-BAS-WND-008-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:139
+CMV-BAS-WND-008-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:140
 CMV-BAS-WND-008-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-BAS-WND-008-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:47
 CMV-BAS-WND-008-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/basic/WND.csv:48
@@ -17725,7 +17725,7 @@ CMV-INT-BDY-007-03	row	.claude/story-memory/ledger-manuals/cultivation/moves/int
 CMV-INT-BDY-007-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/BDY.csv:54
 CMV-INT-BDY-007-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/BDY.csv:55
 CMV-INT-BDY-007-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/BDY.csv:56
-CMV-INT-BDY-007-07	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:141
+CMV-INT-BDY-007-07	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:142
 CMV-INT-BDY-007-07	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-INT-BDY-007-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/BDY.csv:57
 CMV-INT-BDY-007-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/BDY.csv:58
@@ -20039,7 +20039,7 @@ CMV-INT-STR-006-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/int
 CMV-INT-STR-006-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:47
 CMV-INT-STR-006-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:48
 CMV-INT-STR-006-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:49
-CMV-INT-STR-007-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:144
+CMV-INT-STR-007-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:145
 CMV-INT-STR-007-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-INT-STR-007-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:50
 CMV-INT-STR-007-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:51
@@ -20047,7 +20047,7 @@ CMV-INT-STR-007-03	row	.claude/story-memory/ledger-manuals/cultivation/moves/int
 CMV-INT-STR-007-04	row	.claude/story-memory/ledger-manuals/cultivation/_rename-map/INT-STR.csv:2
 CMV-INT-STR-007-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:54
 CMV-INT-STR-007-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:55
-CMV-INT-STR-007-07	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:138
+CMV-INT-STR-007-07	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:139
 CMV-INT-STR-007-07	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-INT-STR-007-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:56
 CMV-INT-STR-008-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:57
@@ -20541,7 +20541,7 @@ CMV-INT-WND-001-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/int
 CMV-INT-WND-001-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:6
 CMV-INT-WND-001-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:7
 CMV-INT-WND-001-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:8
-CMV-INT-WND-002-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:142
+CMV-INT-WND-002-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:143
 CMV-INT-WND-002-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-INT-WND-002-01	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:9
 CMV-INT-WND-002-02	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:10
@@ -20590,7 +20590,7 @@ CMV-INT-WND-007-03	row	.claude/story-memory/ledger-manuals/cultivation/moves/int
 CMV-INT-WND-007-04	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:52
 CMV-INT-WND-007-05	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:53
 CMV-INT-WND-007-06	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:54
-CMV-INT-WND-007-07	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:143
+CMV-INT-WND-007-07	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:144
 CMV-INT-WND-007-07	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 CMV-INT-WND-007-07	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:55
 CMV-INT-WND-007-08	row	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/WND.csv:56

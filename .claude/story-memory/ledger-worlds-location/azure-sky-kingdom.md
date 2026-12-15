@@ -195,7 +195,7 @@ Azure Sky's architectural grammar: paired structures; polished blue-flecked Sapp
 
 ### 5.14 — Climate and Seasonal Texture (axis 13; Part 13 Area 27)
 
-**The kingdom.** The kingdom occupies a temperate highland plateau (§5.1). Its climate belt, its seasons (number, names, order, length), its storm, wind, rain and drought regimes and the way the seasons govern roads, passes and shipping are **not established** (Part 13 Area 27.2 reads not yet established, author) and stay open for the author (OPEN-AUTHOR). A zone does not inherit a figure from this paragraph.
+**The kingdom.** The kingdom occupies a temperate valley (§5.1; Author ruling 2026-12-15). Its climate belt, its seasons (number, names, order, length), its storm, wind, rain and drought regimes and the way the seasons govern roads, passes and shipping are **not established** (Part 13 Area 27.2 reads not yet established, author) and stay open for the author (OPEN-AUTHOR). A zone does not inherit a figure from this paragraph.
 
 **The Windward Reach** (the northern highland: cultivation academies, monasteries and summer retreats, §5.1). *Established:* it is stepped highland rising toward the Windward Range (§5.1); its upper edge lies above the treeline at the Twinpost, where the road from the Windward Pass begins its descent (`twinpost.md`); the Lyraen headwaters lie in the Windward Range above it; and the air above the passes can be read by experienced cultivators for weather prediction (`windward-range.md`). *Not established:* which months are cold, when snow or cloud closes the pass, how the descent road fares in rain or winter, and the wind regime (OPEN-AREA; a fact a scene establishes is recorded here and holds, Part 13 Area 27.3).
 
@@ -207,7 +207,7 @@ Azure Sky's architectural grammar: paired structures; polished blue-flecked Sapp
 
 ### 5.15 — Hazards and Dangers to a Visitor (axis 14)
 
-**The kingdom.** *Established:* the northern frontier is patrolled together under the Northern Accord and the eastern ridge carries a line of watch-towers (Author ruling 2026-12-15) (§5.8, §5.9), so a visitor to either frontier meets a patrolled or garrisoned line. No kingdom-wide danger to a visitor is otherwise on record.
+**The kingdom.** *Established:* the eastern ridge carries a line of watch-towers (Author ruling 2026-12-15) (§5.8), so a visitor to that frontier meets a garrisoned line. *OPEN-AUTHOR:* a combined patrol of the northern frontier under the Northern Accord, since the passes' place is OPEN-AUTHOR (Author ruling 2026-12-15). No kingdom-wide danger to a visitor is otherwise on record.
 
 **The Windward Reach.** *Established:* the Reach is highland above the Sapphire Basin, reached from the pass by a descent road that begins above the treeline, and the cold at its upper edge is on record (`twinpost.md`); the frontier above it is under combined patrol (`windward-pass.md`). *Not established:* any beast, storm, fall, slide, sickness from altitude or from ambient energy, bandit or other danger to a visitor (OPEN-AREA).
 

@@ -32,7 +32,8 @@ satisfying its own arithmetic. That goal outranks every number below it.
 - **Living-novel primacy.** Where satisfying a number would make the prose mechanical — padding
   to reach a floor, cutting a living beat to clear a ceiling, inserting a quota-filler to
   satisfy a counter — **the number yields.** The prose stands and the reading is recorded as
-  information. Parts 28, 29, and 36 and the confirmed spec chain
+  information. The Area size range and the whole-Chapter word band are structural limits and are not
+  numbers that yield: a count outside either blocks (see the word-count paragraph below; Canon Amendment 2026-12-15). Parts 28, 29, and 36 and the confirmed spec chain
   outrank numeric compliance.
 - **No counting about counting.** This guardrail adds no margin tables, no near-miss bands, no
   iteration limits, and no numeric machinery of its own. A line is crossed or it is not.

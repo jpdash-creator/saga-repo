@@ -262,7 +262,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.10.3.1: A Costly Move Has a Cause in the Moment.** An Advanced or higher move is used because the Situation Frame calls for it: the target is armoured, the line is about to break, the protectee is in the path, the window is the only one. The cause is shown by the scene (not announced). A costly move used with no cause in the moment, and shown with no price, is a Check #24 finding (Area 12).
 
-**Rule 45.10.3.2: The Price Is Shown.** After a costly move the text shows a sign sized to it: a held breath after a Basic or Intermediate move, a shaking hand or a burning chest after an Advanced move, a staggered stance after a heavier one. The price is proportionate; it is not a melodrama.
+**Rule 45.10.3.2: The Price Is Shown.** After a costly move of Advanced grade or higher the text shows a sign sized to it: a shaking hand or a burning chest after an Advanced move, a staggered stance after a heavier one. A Basic or Intermediate move is summarised and needs no price sign of its own (Part 6 Area 11.4; Canon Amendment 2026-12-15). The price is proportionate; it is not a melodrama.
 
 **Rule 45.10.3.3: Options for the Author.** When the author wants options (a named type, or "show me what he could do here"), the planner gives two or three moves of the author's chosen type or any type, each with its Frame reading, its fit, its cost class and its risk, and the author picks. The planner never sets the choice aside.
 
@@ -331,7 +331,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.11.5.1: The Fixed Ladder.** A fight in which a person's moves rise Basic, then Intermediate, then Advanced, in step, with the situation unchanged and no cause given, is a ladder. The ladder is the removed order rule showing through. A fight has no required next grade. The writer breaks the ladder: opens with the move the moment calls for, repeats a Basic move if it is still best, and ends on any type.
 
-**Rule 45.11.5.2: Move-Name Spam.** A run of named moves, a name every sentence, a menu shown for its own sake. A fight shows the moves the moment needs, each with its picture, and fills the space between with plain action, ground and breath. A fight Area shows its moves in proportion to its length and the budget; a named move is a beat of the fight, not its whole substance.
+**Rule 45.11.5.2: Move-Name Spam.** A run of named moves, a name every sentence, a menu shown for its own sake. A fight shows the moves the moment needs, each Advanced or higher move with its picture and each Basic or Intermediate move summarised, and fills the space between with plain action, ground and breath. A fight Area shows its moves in proportion to its length and the budget; a named move is a beat of the fight, not its whole substance.
 
 **Rule 45.11.5.3: Ignoring Posture.** A kick to a head that is not at kick height, a strike at a part the target has turned away, a sweep at an airborne target. The posture table (Rule 45.4.1.2) decides.
 
@@ -343,7 +343,7 @@ Across twelve Areas Part 45 defines: the principles (Area 1); the Situation Fram
 
 **Rule 45.11.5.7: The Protector Who Leaves.** A guard who abandons the line or the protectee for a showy move.
 
-**Rule 45.11.5.8: Name Without the Move's Picture.** A Named Move carries its grade's marking at every mention (Part 42 Rule 42.13.1.1; Canon Amendment 2026-12-15) and is shown by its picture in the same breath, as the Move-Naming and naming rules already require. The name is never used as a label for what the text did not show.
+**Rule 45.11.5.8: Name Without the Move's Picture.** A Named Move carries its grade's marking at every mention (Part 42 Rule 42.13.1.1; Canon Amendment 2026-12-15) and a move of Advanced grade or higher is shown by its picture in the same breath, as the Move-Naming and naming rules already require. A move below Advanced is summarised, not described in full (Part 28 DP-9; Part 6 Area 11.4; Canon Amendment 2026-12-15). The name is never used as a label for what the text did not show at all.
 
 **Rule 45.11.5.9: Narrating the Test.** The prose never lists the readings, the costs or the budget. The reader sees a person who looks at the ground, the foe, the people behind them, and does the thing that fits.
 

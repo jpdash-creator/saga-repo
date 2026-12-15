@@ -1146,6 +1146,8 @@ Cultivation talent is measured by the **Meridian Root** — the quality and stru
 
 **Critical Principle:** Talent governs speed and efficiency of cultivation, not absolute ceiling. With sufficient time, effort, and resources, a low-talent cultivator can theoretically reach the same realm as a high-talent cultivator. In practice, the time required often exceeds even cultivator lifespans, making talent effectively a ceiling in many real-world scenarios — but this is a practical limit, not a theoretical one.
 
+**OPEN-AUTHOR (Canon Amendment 2026-12-15):** The author ruled that the Meridian Root, though determined at birth, CAN be improved. How it is improved is left open for later Phases. No mechanism, rate, cost or ceiling is assumed here or in any ledger until the author rules; a ledger may record that a character's Root is improvable, and nothing more.
+
 ### 5.2 — The Three Spectra
 
 Cultivation talent is organized into three spectra of five roots each, representing the three tiers of attainable human cultivation potential.
@@ -1444,7 +1446,7 @@ Qi permeating the body provides passive reinforcement. Cultivators in this tier 
 
 **Xiantian — Energy Shell Resilience:**
 The body is surrounded by an active qi field that deflects or absorbs incoming force before it reaches tissue.
-- Demigod: physical weapons without qi cannot wound them, and neither can a Mortal Tier 2 qi-infused weapon or technique, except by dantian targeting (Rule 17.3.3a), a Part 12 relic made to cross Major Realms (Rule 17.3.3b) or another exception in Rule 17.3.3; ordinary siege weapons cannot damage them
+- Demigod: physical weapons without qi cannot wound them, and neither can a Mortal Tier 2 qi-infused weapon or technique, except by dantian targeting (Rule 17.3.3a), a Part 12 relic made to cross Major Realms (Rule 17.3.3b) or another exception in Rule 17.3.3; technology weapons are outside this limit and are read from Part 33 Table 4.1 (Canon Amendment 2026-12-15)
 - Void God through Absolute God: progressive immunity to Mortal Tier 2 cultivation-level attacks; only Xiantian-tier force is meaningful
 - Recovery: from hours (Demigod) to near-instant for minor damage (Absolute God); major wounds visible within an hour
 - The cultivator's qi field self-repairs minor damage automatically
@@ -2156,6 +2158,7 @@ When a fight crosses a Major Realm boundary (e.g., Mortal Tier 2 vs Xiantian, Xi
 - Core Realm output cannot harm a Divine Realm cultivator's divine energy structure
 - Mortal Tier 1 to Tier 2 is not a Major Realm boundary for this Law (Mortal is one Major Realm). A Tier 1 fighter's harm to a Senior is judged by the Realm and sub-level comparison of Area 7.1 (Area 7.4 for Tier 1 fighters), not ruled out.
 - This is a physical law, not a rule of luck or skill
+- **Technology weapons are outside this Law (Canon Amendment 2026-12-15).** A technology weapon is not cultivation output, so Area 17.3 does not shield a cultivator from it. Part 33 Rule 33.4.1 and Table 4.1 alone decide what cultivation defence can resist: from Tier 6 a weapon wounds a Xiantian, and above Tier 8 nothing in cultivation defends (Part 33 Rule 33.6.1, Modes A, B and C).
 
 **Rule 17.3.2 — Cross-Major-Realm Combat Proceeds as Unequal Engagement.**
 Part 5's Engagement Recognition and Force Legitimacy rules apply — the technical "combat" may be initiated. But from Part 3's perspective, the outcome of a cross-Major-Realm encounter is determined before the techniques are deployed. The lower realm being is not fighting to win — they are fighting to survive, escape, buy time, or achieve a specific non-defeating objective.
@@ -2507,7 +2510,7 @@ Before any technique is deployed, the cultivator's passive physical capability a
 
 | Realm | Passive Speed | Strike Force Category | Relative Power (Level 1 Low to Level 9 Peak) | Structural Durability | Sensory Acuity | Environmental Mobility |
 | ------- | -------------- | ---------------------- | ------ | ---------------------- | ---------------- | ------------------------ |
-| Demigod | 200–500× | Geological-scale output begins; passive strike exceeds all Mortal force | 100–186× | Physical weapons without qi, and Mortal Tier 2 qi-infused weapons and techniques, fail on contact with the qi field except by dantian targeting (17.3.3a), a Part 12 relic (17.3.3b) or another exception in Rule 17.3.3 | Aura sensing within 100 m; precise Grade and realm detection | Sustained flight; hover; movement through storms unimpeded |
+| Demigod | 200–500× | Geological-scale output begins; passive strike exceeds all Mortal force | 100–186× | Physical weapons without qi, and Mortal Tier 2 qi-infused weapons and techniques, fail on contact with the qi field except by dantian targeting (17.3.3a), a Part 12 relic (17.3.3b) or another exception in Rule 17.3.3; technology weapons are read from Part 33 Table 4.1, not from this column (Canon Amendment 2026-12-15) | Aura sensing within 100 m; precise Grade and realm detection | Sustained flight; hover; movement through storms unimpeded |
 | Void God | 500–1,000× | Can crater stone with passive strikes; force wave from movement alone | 200–375× | All Mortal Tier 2 cultivation-level attacks irrelevant | Detailed sub-realm sensing within 200 m; basic spatial awareness begins | Sustained hypersonic flight (Part 15 Area 4.2); altitude unrestricted; brief spatial shortcuts |
 | True God | 1,000–3,000× | Mountain-scale force passively available | 500–930× | Absolute immunity to below-Xiantian-tier damage | Spatial sense across km range; intent-reading becomes accessible | Storm-speed flight; environmental interaction in transit; travels through weather |
 | Absolute God | 3,000–10,000× | Geological force expressions at will; movement creates wind events | 1,000–1,875× | Xiantian-level attack required for any meaningful harm | Full environmental qi map at range; reality-surface sense begins | Creates atmospheric disturbance in transit; spatial echoes of movement persist |

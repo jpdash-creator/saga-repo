@@ -92,7 +92,7 @@ Every pairing that actually meets falls in one band.
 |---|---|---|---|
 | **Open** | 0 to 2 minor steps | May win. Skill, ground, numbers, weapons and exhaustion can decide. | Any lawful offset. |
 | **Shut** | 3 or more minor steps inside one Major Realm | Cannot win. Part 3 closes a gap of 3 to skill and ground, and above 3 nothing lets the lower side win. The lower fighter can survive, delay, flee or be saved. | The offsets of Area 3 change the engagement, not the fair contest (Rule 44.3.1.2). A registered gifted fighter (Area 4) lifts the fighter's own level by up to 3 steps before the count. |
-| **Barred** | Across a Major Realm | Cannot harm the higher fighter. The lower fights to survive, escape or buy time (Part 3 Rule 17.3.2). | Only the exceptions of Part 3 Rule 17.3.3. |
+| **Barred** | Across a Major Realm | Cannot harm the higher fighter by cultivation output. The lower fights to survive, escape or buy time (Part 3 Rule 17.3.2). | Only the exceptions of Part 3 Rule 17.3.3, and a technology weapon read from its Part 33 tier against Table 4.1, which Part 3 Area 17.3 does not bar (Canon Amendment 2026-12-15). |
 
 **Rule 44.2.4.1: A Fair Contest.** A fair contest is one where both fighters are ready, in the open, one against one or in like numbers, with no trap, surprise, prepared ground or weapon the other cannot meet. Part 3 Area 7.2 speaks of a fair contest, and so does the Shut column above.
 
@@ -112,7 +112,7 @@ Every pairing that actually meets falls in one band.
 - **Hold:** the weaker side keeps a place for as long as the story needs, against the stronger side's line, or against the stronger side's anchor when he is not there. It is paid for in wounded, rotation and exhaustion, and it ends when the price runs out or the anchor arrives.
 - **Beat:** the weaker side wins the pairing or the engagement.
 
-In an Open pairing any reach is lawful. In a Shut pairing a lower fighter cannot beat the higher fighter in a fair contest, so the lawful reaches are Delay and Hold at a price. A lower side beats a Shut pairing only in an unfair contest (a trap, an ambush on the unready, a weapon the stronger fighter cannot meet, a stronger fighter spent by exhaustion), only for as long as that unfairness lasts, and always as a strain item reported to the author (Rule 44.9.2.2). In a Barred pairing the lower side may reach Delay, and may reach Hold only against the anchor's absence. It harms the higher fighter only through Part 3 Rule 17.3.3.
+In an Open pairing any reach is lawful. In a Shut pairing a lower fighter cannot beat the higher fighter in a fair contest, so the lawful reaches are Delay and Hold at a price. A lower side beats a Shut pairing only in an unfair contest (a trap, an ambush on the unready, a weapon the stronger fighter cannot meet, a stronger fighter spent by exhaustion), only for as long as that unfairness lasts, and always as a strain item reported to the author (Rule 44.9.2.2). In a Barred pairing the lower side may reach Delay, and may reach Hold only against the anchor's absence. It harms the higher fighter only through Part 3 Rule 17.3.3, or through a technology weapon whose Part 33 tier Table 4.1 lets wound that fighter (Canon Amendment 2026-12-15).
 
 **Rule 44.3.1.3: Stacking.** One offset in the explanation is plain. Two together are normal. An outcome that leans on several offsets at once, or on one offset to carry a Shut pairing by itself, is a strain item.
 
@@ -132,7 +132,7 @@ In an Open pairing any reach is lawful. In a Shut pairing a lower fighter cannot
 
 **(c) Technology and weapons.**
 - *What it does:* a weapon of Part 33, a siege weapon, a volley, a mine or a machine of Part 32 hurts what a body cannot meet, breaks a formation, drives a force off a road or kills the unready.
-- *Bound:* a weapon helps only as far as its class can wound the target's body under Part 3 Area 8.2; it is read from Parts 8 and 33, not from the wielder's level. It cannot cross a Major Realm (Part 3 Rule 17.3.1; ordinary siege weapons cannot damage a Demigod). A weapon is a resource and does not turn a Shut fair contest into a win. It makes the contest unfair, as (b) does.
+- *Bound:* a weapon helps only as far as its class can wound the target's body under Part 3 Area 8.2; it is read from Parts 8 and 33, not from the wielder's level. A technology weapon is not cultivation output, so Part 3 Rule 17.3.1 does not bar it from a Major Realm; Part 33 Rule 33.4.1 and Table 4.1 alone say what cultivation defence resists (from Tier 6 a weapon wounds a Xiantian; above Tier 8 nothing in cultivation defends; Modes A, B and C of Rule 33.6.1). A weapon below the Table 4.1 threshold for the target's group cannot wound it, and a weapon is a resource that does not by itself turn a Shut fair contest into a win. It makes the contest unfair, as (b) does. (Canon Amendment 2026-12-15)
 - *Price:* ammunition, charge, crew, set-up time, and the operator, who can be killed.
 - *Strain if:* a weapon of a class that cannot wound the target is made to wound it.
 
@@ -148,7 +148,7 @@ In an Open pairing any reach is lawful. In a Shut pairing a lower fighter cannot
 
 ### 3.3: What No Offset Does
 
-**Rule 44.3.3.1.** No offset lifts a Barred pairing without a Part 3 Rule 17.3.3 exception. No offset lets a lower fighter win a fair contest at a Shut gap that remains after every lift. No offset lets a Mortal Tier 1 fighter with no qi stand as a line against fighters who would flatten them (Area 7). No offset exists because a scene needs one.
+**Rule 44.3.3.1.** No offset lifts a Barred pairing without a Part 3 Rule 17.3.3 exception, except a technology weapon, which Part 3 Area 17.3 does not bar and Part 33 Table 4.1 alone governs (Canon Amendment 2026-12-15). No offset lets a lower fighter win a fair contest at a Shut gap that remains after every lift. No offset lets a Mortal Tier 1 fighter with no qi stand as a line against fighters who would flatten them (Area 7). No offset exists because a scene needs one.
 
 ---
 
@@ -276,7 +276,7 @@ Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome
 
 ### 7.2: Tech-Scale Weapons
 
-**Rule 44.7.2.1.** A weapon is read from its Part 33 class and its Part 8 scale, and set against the target's body under Part 3 Area 8.2. Heavy weapons break walls, formations and the unready and do not duel. A barrage can hurt a Warrior and cannot touch a Demigod. Hybrid use follows Part 31. The price is ammunition, crew, set-up time and the operator's life.
+**Rule 44.7.2.1.** A weapon is read from its Part 33 class and its Part 8 scale, and set against the target's body under Part 3 Area 8.2. Heavy weapons break walls, formations and the unready and do not duel. What a barrage can hurt is read from its Part 33 tier against Table 4.1 and Rule 33.6.1, not from a fixed ceiling by realm: a Tier 3 barrage can hurt a Warrior and is Mode A against a Demigod, while a Tier 6 or higher weapon wounds a Xiantian and above Tier 8 nothing in cultivation defends (Canon Amendment 2026-12-15). Hybrid use follows Part 31. The price is ammunition, crew, set-up time and the operator's life.
 
 ### 7.3: Healing
 
@@ -289,7 +289,7 @@ Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome
 - In an Open pairing either side may wound, and may kill if the Area 8.2 lethal threshold allows.
 - A higher fighter in a Shut pairing wounds or kills the lower at will, within the legitimacy limits of Part 5 (pursuit limits, protected status, surrender).
 - A lower fighter in a Shut pairing wounds or kills the higher only through an offset: a strike that can kill and lands on the unready, through a trap, an unfair weapon or a spent opponent. It is a strain item.
-- A lower fighter in a Barred pairing harms the higher one only through Part 3 Rule 17.3.3.
+- A lower fighter in a Barred pairing harms the higher one only through Part 3 Rule 17.3.3, or through a technology weapon of a tier that Part 33 Table 4.1 lets wound the target (Canon Amendment 2026-12-15).
 - The stronger side's anchors wound and kill only those they reach in the time they have. A stronger side's casualties are as likely to be its line as its anchors.
 
 ---
@@ -329,7 +329,7 @@ Role is one of anchor, line, flank, reserve, rear, non-fighter. Expected outcome
 | Element | Reads | Result |
 |---|---|---|
 | 23-1 Anchors and levels | Both sides' anchors and every combatant's level agree with the ledgers and the Chapter Spec | FAIL if unstated, unknown or contradicted |
-| 23-2 Pairings | Each pairing that meets is in its band; the lower side wins no Shut pairing in a fair contest and harms no Barred pairing without Rule 17.3.3 | FAIL on a break |
+| 23-2 Pairings | Each pairing that meets is in its band; the lower side wins no Shut pairing in a fair contest and harms no Barred pairing without Rule 17.3.3 or a Part 33 weapon tier that Table 4.1 lets wound the target (Canon Amendment 2026-12-15) | FAIL on a break |
 | 23-3 Presence and survival | Each fighter can be there and survive at the stated levels | FAIL if a side cannot |
 | 23-4 Offsets | Each offset used is lawful, within its bound and priced in the text; a gifted fighter is registered before the scene; a limit break (Rule 44.3.4) is within its reach and caps and its cost is shown on the page afterwards | FAIL on an unlawful, unbounded, unpriced or unregistered offset, or an unpriced limit break |
 | 23-5 Outcome | The result is not one the levels forbid (wounds, kills, holds, ends) and fits Area 7 and the end class | FAIL if forbidden |
@@ -396,6 +396,7 @@ The following table applies to every Area of Part 44. It is stated once here.
 4. Guardrails, agents, commands, manifest and docs: the Gate 1 count became 23 on 2026-10-17 (it is 24 since Part 45 added Check #24 on 2026-10-19) and Check #23 is wired in (see the session log of 2026-10-17).
 5. Second round, 2026-10-17: story and spec kept apart (Rule 44.5.3, Check #23 element 23-7) and offset (f), limit break and striving, defined in Part 3 Area 7.5 (Rule 44.3.4 keeps only the plausibility checks). Pointers in Part 4 Area 1.2, Part 5 Area 7.8 (the combat rules) and Part 6 Area 1.3. No rule of Part 3, Part 4 or Part 29 is weakened.
 6. Canon Amendment 2026-10-31 (Level-Once Rule): Part 29 Rule 29.12.1.3 now shows a level once and restates it only on change or where the Chapter Spec's level table says Mention (Part 38 Rule 2.4.13); the wording "a level string once for each person in a Chapter" (Rules 44.5.3.2, Do-list) is replaced. Engagement Ledger and gap arithmetic unchanged; no other rule weakened.
+7. Canon Amendment 2026-12-15 (Part 33 stands): technology weapons are not cultivation output, so Part 3 Area 17.3 does not shield a cultivator from them; Area 2.4 (Barred), Area 3.2(c), Rule 44.3.3.1, Rule 44.7.2.1 and Check #23 elements 23-2 and 23-4 now read a weapon from its Part 33 tier against Table 4.1 and Rule 33.4.1 (Rule 33.6.1 Modes A, B and C). No other rule weakened.
 
 ## Appendix A: Cross-References (Applies to All 11 Areas)
 

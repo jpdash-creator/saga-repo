@@ -634,7 +634,7 @@ When a cultivator is struck by a technology weapon and simultaneously uses a def
 1. **Cultivation defense force category comparison first:** Is the weapon's force category below, equal to, or above the cultivator's realm?
 2. **Damage vector assessment:** Which DV vectors does the weapon deliver, and which is the cultivator's defense aligned against?
 3. **WS class vs. cultivation aura spatial footprint:** If the weapon's WS radius exceeds the cultivator's aura radius (Part 3, Area 20 table), the cultivator cannot defend using aura alone.
-4. **Outcome adjudication:** If weapon tier force category exceeds cultivation realm AND WS class exceeds aura footprint → cultivation defense provides no meaningful protection. Otherwise, cultivation defense reduces damage proportionally.
+4. **Outcome adjudication (Canon Amendment 2026-12-15):** Cultivation defense reduces damage only as Table 4.1 and the Rule 33.6.1 modes allow. Mode A (the weapon tier's force category is below the cultivator's realm): cultivation defense protects, and the cultivator withstands WS-I and WS-II hits. Mode B (the force category meets or exceeds the realm): cultivation defense only slows the damage, and at WS-III and above it is largely irrelevant. Mode C (Tier 9 and above): cultivation defense fails entirely and only technology shielding defends. Above Tier 8 nothing in cultivation defends, whatever the aura footprint. The WS class against aura footprint (step 3) can only worsen a Mode A or Mode B result and never restores protection that Table 4.1 withholds.
 
 ---
 

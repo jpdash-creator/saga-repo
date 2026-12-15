@@ -613,7 +613,7 @@ def _parse_inline_formatting(text: str) -> list:
     nested inside *"..."* italic dialogue spans (yields bold+italic, not bold-only).
 
     Priority order:
-        ***text*** → bold=True,  italic=True   (Named Move / cultivation level)
+        ***text*** → bold=True,  italic=True   (Named Move of Advanced grade or higher / cultivation level; Basic and Intermediate moves are plain *text* italic)
         **text**   → bold=True,  italic=False  (non-move bold emphasis)
         *"..."*    → bold=False, italic=True   (dialogue — may contain *** sub-spans)
         *text*     → bold=False, italic=True   (other italic)
@@ -754,7 +754,7 @@ def _append_area_body(doc: Document, area_text: str,
         *Year 1247, ...* = the date line, the first paragraph of the text
         *"..."*      = italic dialogue (the canonical Part 29 form)
         **text**     = bold emphasis (never a Named Move)
-        ***text***   = bold-italic Named Move or cultivation level, in narration and in dialogue
+        ***text***   = bold-italic Named Move of Advanced grade or higher, or cultivation level, in narration and in dialogue (Basic and Intermediate moves are *text* italic; Canon Amendment 2026-12-15)
         blank line   = paragraph break
         * * *        = time-skip mark, rendered as the centered ⁂ ornament (Rule 6.3.5)
 

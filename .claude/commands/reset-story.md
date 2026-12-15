@@ -75,7 +75,9 @@ is owed by this command rather than done for it. Only `[HARD RESET]` deletes spe
    Spec 1.1.1.005", stays). The same pass clears Section 12 of every
    character ledger (Part 39 Rule 39.41.6.2): each Permanent drift's prior value first returns
    to Section 11 from the superseded-behaviors table, and only then are the log, the Deferred
-   table and the superseded-behaviors table emptied to their headers. The same pass returns the
+   table and the superseded-behaviors table emptied to their headers. The same pass removes every
+   Section 14 Evolution Entry of every character ledger, each Reset note line recording the date and
+   the entries removed (Part 39 Rule 39.41.6.2; Canon Amendment 2026-12-15). The same pass returns the
    calendar ledger to its story-start reading (Part 41 Area 9, Resets, rewinds and
    housekeeping): the script has already emptied the recorded tables and the Current Position row
    of `ledger-worlds-calendar/_index.md`, which all sit under "Events Log" headings, and keeps

@@ -220,7 +220,7 @@
      },
      {
       "part": 29,
-      "count": 18
+      "count": 20
      }
     ]
    },
@@ -300,11 +300,16 @@
      },
      {
       "part": 6,
-      "count": 7
+      "count": 8
      },
      {
       "part": 6,
       "area": 2,
+      "count": 1
+     },
+     {
+      "part": 6,
+      "area": 11,
       "count": 1
      },
      {
@@ -317,7 +322,7 @@
      },
      {
       "part": 28,
-      "count": 3
+      "count": 4
      },
      {
       "part": 28,
@@ -1017,7 +1022,7 @@
     "area": 5,
     "title": "Cultivation Talent",
     "anchor": "area-5-cultivation-talent",
-    "line_count": 157,
+    "line_count": 159,
     "related": [
      {
       "consolidated": "narration-novel-book-structure-law",
@@ -1081,7 +1086,7 @@
      }
     ],
     "start_line": 1141,
-    "end_line": 1297,
+    "end_line": 1299,
     "cites": [
      {
       "part": 4,
@@ -1170,8 +1175,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1298,
-    "end_line": 1326,
+    "start_line": 1300,
+    "end_line": 1328,
     "cites": [
      {
       "part": 4,
@@ -1254,8 +1259,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1327,
-    "end_line": 1422,
+    "start_line": 1329,
+    "end_line": 1424,
     "cites": [
      {
       "part": 4,
@@ -1365,8 +1370,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1423,
-    "end_line": 1494,
+    "start_line": 1425,
+    "end_line": 1496,
     "cites": [
      {
       "part": 2,
@@ -1392,6 +1397,10 @@
      {
       "part": 12,
       "count": 2
+     },
+     {
+      "part": 33,
+      "count": 1
      }
     ]
    },
@@ -1462,8 +1471,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1495,
-    "end_line": 1518,
+    "start_line": 1497,
+    "end_line": 1520,
     "cites": [
      {
       "part": 4,
@@ -1543,8 +1552,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1519,
-    "end_line": 1542,
+    "start_line": 1521,
+    "end_line": 1544,
     "cites": [
      {
       "part": 4,
@@ -1624,8 +1633,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1543,
-    "end_line": 1566,
+    "start_line": 1545,
+    "end_line": 1568,
     "cites": [
      {
       "part": 4,
@@ -1705,8 +1714,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1567,
-    "end_line": 1695,
+    "start_line": 1569,
+    "end_line": 1697,
     "cites": [
      {
       "part": 5,
@@ -1794,8 +1803,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1696,
-    "end_line": 1784,
+    "start_line": 1698,
+    "end_line": 1786,
     "cites": [
      {
       "part": 4,
@@ -1892,8 +1901,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1785,
-    "end_line": 1886,
+    "start_line": 1787,
+    "end_line": 1888,
     "cites": [
      {
       "part": 11,
@@ -1990,8 +1999,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 1887,
-    "end_line": 2007,
+    "start_line": 1889,
+    "end_line": 2009,
     "cites": [
      {
       "part": 4,
@@ -2093,8 +2102,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 2008,
-    "end_line": 2104,
+    "start_line": 2010,
+    "end_line": 2106,
     "cites": [
      {
       "part": 4,
@@ -2157,7 +2166,7 @@
     "area": 17,
     "title": "Combat Power Interface: How Realm Governs Combat Outcomes",
     "anchor": "area-17-combat-power-interface-how-realm-governs-combat-outcomes",
-    "line_count": 98,
+    "line_count": 99,
     "related": [
      {
       "consolidated": "narration-novel-book-structure-law",
@@ -2220,8 +2229,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 2105,
-    "end_line": 2202,
+    "start_line": 2107,
+    "end_line": 2205,
     "cites": [
      {
       "part": 4,
@@ -2247,6 +2256,10 @@
      {
       "part": 28,
       "count": 1
+     },
+     {
+      "part": 33,
+      "count": 3
      }
     ]
    },
@@ -2317,8 +2330,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 2203,
-    "end_line": 2311,
+    "start_line": 2206,
+    "end_line": 2314,
     "cites": [
      {
       "part": 4,
@@ -2420,8 +2433,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 2312,
-    "end_line": 2405,
+    "start_line": 2315,
+    "end_line": 2408,
     "cites": [
      {
       "part": 4,
@@ -2631,8 +2644,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 2406,
-    "end_line": 2457,
+    "start_line": 2409,
+    "end_line": 2460,
     "cites": [
      {
       "part": 4,
@@ -2726,8 +2739,8 @@
       "source": "Area depth requires cultivation realm reference for accurate scene-setting"
      }
     ],
-    "start_line": 2458,
-    "end_line": 2607,
+    "start_line": 2461,
+    "end_line": 2610,
     "cites": [
      {
       "part": 2,
@@ -3093,6 +3106,10 @@
      {
       "part": 31,
       "area": 16,
+      "count": 1
+     },
+     {
+      "part": 33,
       "count": 1
      },
      {
@@ -4132,6 +4149,10 @@
      {
       "part": 31,
       "area": 17,
+      "count": 2
+     },
+     {
+      "part": 33,
       "count": 2
      },
      {
@@ -6757,7 +6778,7 @@
     "cites": [
      {
       "part": 2,
-      "count": 6
+      "count": 8
      },
      {
       "part": 3,
@@ -6797,12 +6818,17 @@
      },
      {
       "part": 12,
-      "count": 7
+      "count": 8
      },
      {
       "part": 12,
       "area": 2,
       "count": 1
+     },
+     {
+      "part": 12,
+      "area": 4,
+      "count": 2
      },
      {
       "part": 12,
@@ -11748,7 +11774,7 @@
      },
      {
       "part": 31,
-      "count": 5
+      "count": 6
      },
      {
       "part": 31,
@@ -18343,7 +18369,7 @@
     "area": 19,
     "title": "Civilization Classification Deep Reference",
     "anchor": "area-19-civilization-classification-deep-reference",
-    "line_count": 36,
+    "line_count": 30,
     "related": [
      {
       "consolidated": "cultivation-combat-and-fight-law",
@@ -18827,15 +18853,24 @@
      }
     ],
     "start_line": 1718,
-    "end_line": 1753,
+    "end_line": 1747,
     "cites": [
      {
       "part": 5,
       "count": 1
      },
      {
+      "part": 5,
+      "area": 7,
+      "count": 1
+     },
+     {
       "part": 21,
       "count": 3
+     },
+     {
+      "part": 38,
+      "count": 1
      }
     ]
    },
@@ -19326,8 +19361,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1754,
-    "end_line": 1796,
+    "start_line": 1748,
+    "end_line": 1790,
     "cites": [
      {
       "part": 9,
@@ -19826,8 +19861,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1797,
-    "end_line": 1918,
+    "start_line": 1791,
+    "end_line": 1912,
     "cites": [
      {
       "part": 31,
@@ -20336,8 +20371,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 1919,
-    "end_line": 2010,
+    "start_line": 1913,
+    "end_line": 2004,
     "cites": [
      {
       "part": 25,
@@ -20845,8 +20880,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2011,
-    "end_line": 2025,
+    "start_line": 2005,
+    "end_line": 2019,
     "cites": [
      {
       "part": 13,
@@ -21360,8 +21395,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2026,
-    "end_line": 2057,
+    "start_line": 2020,
+    "end_line": 2051,
     "cites": [
      {
       "part": 3,
@@ -21899,8 +21934,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2058,
-    "end_line": 2095,
+    "start_line": 2052,
+    "end_line": 2089,
     "cites": [
      {
       "part": 22,
@@ -22408,8 +22443,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2096,
-    "end_line": 2141,
+    "start_line": 2090,
+    "end_line": 2135,
     "cites": [
      {
       "part": 7,
@@ -22921,8 +22956,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2142,
-    "end_line": 2197,
+    "start_line": 2136,
+    "end_line": 2191,
     "cites": [
      {
       "part": 3,
@@ -23439,8 +23474,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2198,
-    "end_line": 2254,
+    "start_line": 2192,
+    "end_line": 2248,
     "cites": [
      {
       "part": 5,
@@ -23943,8 +23978,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2255,
-    "end_line": 2282,
+    "start_line": 2249,
+    "end_line": 2276,
     "cites": []
    },
    {
@@ -24434,8 +24469,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2283,
-    "end_line": 2374,
+    "start_line": 2277,
+    "end_line": 2368,
     "cites": [
      {
       "part": 2,
@@ -24951,8 +24986,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2375,
-    "end_line": 2510,
+    "start_line": 2369,
+    "end_line": 2504,
     "cites": [
      {
       "part": 10,
@@ -25456,8 +25491,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2511,
-    "end_line": 2534,
+    "start_line": 2505,
+    "end_line": 2528,
     "cites": [
      {
       "part": 4,
@@ -26000,8 +26035,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2535,
-    "end_line": 2599,
+    "start_line": 2529,
+    "end_line": 2593,
     "cites": [
      {
       "part": 30,
@@ -26496,8 +26531,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2600,
-    "end_line": 2661,
+    "start_line": 2594,
+    "end_line": 2655,
     "cites": [
      {
       "part": 5,
@@ -27005,8 +27040,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2662,
-    "end_line": 2679,
+    "start_line": 2656,
+    "end_line": 2673,
     "cites": []
    },
    {
@@ -27496,8 +27531,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2680,
-    "end_line": 2709,
+    "start_line": 2674,
+    "end_line": 2703,
     "cites": [
      {
       "part": 7,
@@ -28010,8 +28045,8 @@
       "source": "Part 8 cross-Part table, row: Part 8 ↔ Part 24"
      }
     ],
-    "start_line": 2710,
-    "end_line": 2735,
+    "start_line": 2704,
+    "end_line": 2729,
     "cites": []
    }
   ]
@@ -30772,7 +30807,7 @@
      },
      {
       "part": 8,
-      "count": 4
+      "count": 16
      },
      {
       "part": 8,
@@ -31098,7 +31133,7 @@
      },
      {
       "part": 8,
-      "count": 1
+      "count": 2
      },
      {
       "part": 22,
@@ -34058,6 +34093,10 @@
     "end_line": 1042,
     "cites": [
      {
+      "part": 3,
+      "count": 6
+     },
+     {
       "part": 4,
       "count": 2
      },
@@ -34071,8 +34110,12 @@
       "count": 2
      },
      {
+      "part": 33,
+      "count": 5
+     },
+     {
       "part": 40,
-      "count": 2
+      "count": 4
      }
     ]
    },
@@ -34306,12 +34349,12 @@
      },
      {
       "part": 8,
-      "count": 20
+      "count": 21
      },
      {
       "part": 8,
       "area": 6,
-      "count": 6
+      "count": 7
      },
      {
       "part": 9,
@@ -35493,12 +35536,12 @@
      },
      {
       "part": 4,
-      "count": 2
+      "count": 3
      },
      {
       "part": 4,
       "area": 2,
-      "count": 2
+      "count": 3
      },
      {
       "part": 11,
@@ -40991,7 +41034,7 @@
      {
       "part": 24,
       "area": 10,
-      "count": 1
+      "count": 2
      },
      {
       "part": 25,
@@ -43255,7 +43298,12 @@
      },
      {
       "part": 22,
-      "count": 4
+      "count": 5
+     },
+     {
+      "part": 22,
+      "area": 3,
+      "count": 1
      },
      {
       "part": 22,
@@ -43440,6 +43488,11 @@
     "cites": [
      {
       "part": 22,
+      "count": 2
+     },
+     {
+      "part": 22,
+      "area": 3,
       "count": 1
      }
     ]
@@ -44248,7 +44301,7 @@
     "cites": [
      {
       "part": 3,
-      "count": 1
+      "count": 2
      },
      {
       "part": 3,
@@ -44430,6 +44483,15 @@
       "part": 40,
       "area": 1,
       "count": 1
+     },
+     {
+      "part": 44,
+      "count": 1
+     },
+     {
+      "part": 44,
+      "area": 4,
+      "count": 1
      }
     ]
    },
@@ -44505,7 +44567,7 @@
     "cites": [
      {
       "part": 3,
-      "count": 8
+      "count": 12
      },
      {
       "part": 3,
@@ -44584,6 +44646,15 @@
       "part": 41,
       "area": 8,
       "count": 1
+     },
+     {
+      "part": 44,
+      "count": 3
+     },
+     {
+      "part": 44,
+      "area": 4,
+      "count": 2
      }
     ]
    },
@@ -46141,7 +46212,7 @@
     "cites": [
      {
       "part": 2,
-      "count": 1
+      "count": 2
      },
      {
       "part": 3,
@@ -47178,12 +47249,12 @@
     "cites": [
      {
       "part": 3,
-      "count": 4
+      "count": 5
      },
      {
       "part": 3,
       "area": 17,
-      "count": 1
+      "count": 2
      },
      {
       "part": 8,
@@ -47231,6 +47302,10 @@
      {
       "part": 31,
       "count": 1
+     },
+     {
+      "part": 33,
+      "count": 2
      }
     ]
    },
@@ -47908,7 +47983,7 @@
     "cites": [
      {
       "part": 2,
-      "count": 1
+      "count": 2
      },
      {
       "part": 6,
@@ -48325,7 +48400,7 @@
     "cites": [
      {
       "part": 2,
-      "count": 1
+      "count": 2
      },
      {
       "part": 3,
@@ -49407,7 +49482,7 @@
      },
      {
       "part": 39,
-      "count": 2
+      "count": 3
      }
     ]
    },
@@ -50295,7 +50370,20 @@
       "count": 1
      },
      {
+      "part": 17,
+      "count": 1
+     },
+     {
+      "part": 17,
+      "area": 8,
+      "count": 1
+     },
+     {
       "part": 18,
+      "count": 3
+     },
+     {
+      "part": 19,
       "count": 1
      },
      {
@@ -50324,6 +50412,10 @@
      {
       "part": 37,
       "count": 1
+     },
+     {
+      "part": 40,
+      "count": 2
      }
     ]
    },
@@ -67111,7 +67203,7 @@
     "area": 9,
     "title": "Technology-Based Information Infrastructure",
     "anchor": "area-9-technology-based-information-infrastructure",
-    "line_count": 49,
+    "line_count": 51,
     "related": [
      {
       "consolidated": "synergy-cultivation-technology-law",
@@ -67241,7 +67333,7 @@
      }
     ],
     "start_line": 441,
-    "end_line": 489,
+    "end_line": 491,
     "cites": [
      {
       "part": 8,
@@ -67258,12 +67350,12 @@
      },
      {
       "part": 14,
-      "count": 3
+      "count": 4
      },
      {
       "part": 14,
       "area": 5,
-      "count": 2
+      "count": 3
      }
     ]
    },
@@ -67400,8 +67492,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 490,
-    "end_line": 523,
+    "start_line": 492,
+    "end_line": 525,
     "cites": []
    },
    {
@@ -67537,8 +67629,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 524,
-    "end_line": 570,
+    "start_line": 526,
+    "end_line": 572,
     "cites": [
      {
       "part": 3,
@@ -67701,8 +67793,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 571,
-    "end_line": 634,
+    "start_line": 573,
+    "end_line": 636,
     "cites": [
      {
       "part": 21,
@@ -67861,8 +67953,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 635,
-    "end_line": 672,
+    "start_line": 637,
+    "end_line": 674,
     "cites": [
      {
       "part": 8,
@@ -68016,8 +68108,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 673,
-    "end_line": 716,
+    "start_line": 675,
+    "end_line": 718,
     "cites": [
      {
       "part": 5,
@@ -68171,8 +68263,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 717,
-    "end_line": 745,
+    "start_line": 719,
+    "end_line": 747,
     "cites": []
    },
    {
@@ -68308,8 +68400,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 746,
-    "end_line": 768,
+    "start_line": 748,
+    "end_line": 770,
     "cites": []
    },
    {
@@ -68445,8 +68537,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 769,
-    "end_line": 801,
+    "start_line": 771,
+    "end_line": 803,
     "cites": [
      {
       "part": 4,
@@ -68591,8 +68683,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 802,
-    "end_line": 831,
+    "start_line": 804,
+    "end_line": 833,
     "cites": []
    },
    {
@@ -68728,8 +68820,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 832,
-    "end_line": 853,
+    "start_line": 834,
+    "end_line": 855,
     "cites": [
      {
       "part": 23,
@@ -68879,8 +68971,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 854,
-    "end_line": 870,
+    "start_line": 856,
+    "end_line": 872,
     "cites": [
      {
       "part": 25,
@@ -69021,8 +69113,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 871,
-    "end_line": 896,
+    "start_line": 873,
+    "end_line": 898,
     "cites": [
      {
       "part": 22,
@@ -69173,8 +69265,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 897,
-    "end_line": 917,
+    "start_line": 899,
+    "end_line": 919,
     "cites": [
      {
       "part": 8,
@@ -69315,8 +69407,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 918,
-    "end_line": 966,
+    "start_line": 920,
+    "end_line": 968,
     "cites": [
      {
       "part": 26,
@@ -69465,8 +69557,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 967,
-    "end_line": 981,
+    "start_line": 969,
+    "end_line": 983,
     "cites": [
      {
       "part": 28,
@@ -69607,8 +69699,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 982,
-    "end_line": 1016,
+    "start_line": 984,
+    "end_line": 1018,
     "cites": [
      {
       "part": 27,
@@ -69749,8 +69841,8 @@
       "source": "Part 24 cross-Part table, row: Canon-Part 36"
      }
     ],
-    "start_line": 1017,
-    "end_line": 1056,
+    "start_line": 1019,
+    "end_line": 1058,
     "cites": [
      {
       "part": 2,
@@ -79789,7 +79881,7 @@
      },
      {
       "part": 29,
-      "count": 3
+      "count": 4
      },
      {
       "part": 30,
@@ -82669,7 +82761,7 @@
      },
      {
       "part": 3,
-      "count": 30
+      "count": 35
      },
      {
       "part": 3,
@@ -82740,6 +82832,15 @@
      {
       "part": 41,
       "area": 5,
+      "count": 1
+     },
+     {
+      "part": 44,
+      "count": 1
+     },
+     {
+      "part": 44,
+      "area": 4,
       "count": 1
      }
     ]
@@ -82831,7 +82932,7 @@
      },
      {
       "part": 3,
-      "count": 14
+      "count": 16
      },
      {
       "part": 5,
@@ -82906,6 +83007,15 @@
      {
       "part": 41,
       "area": 6,
+      "count": 1
+     },
+     {
+      "part": 44,
+      "count": 1
+     },
+     {
+      "part": 44,
+      "area": 4,
       "count": 1
      }
     ]
@@ -83962,7 +84072,12 @@
      },
      {
       "part": 8,
-      "count": 5
+      "count": 6
+     },
+     {
+      "part": 8,
+      "area": 2,
+      "count": 1
      },
      {
       "part": 8,
@@ -84707,7 +84822,7 @@
     "cites": [
      {
       "part": 3,
-      "count": 4
+      "count": 5
      },
      {
       "part": 3,
@@ -84722,7 +84837,7 @@
      {
       "part": 3,
       "area": 17,
-      "count": 1
+      "count": 2
      },
      {
       "part": 4,
@@ -84735,6 +84850,10 @@
      {
       "part": 8,
       "count": 3
+     },
+     {
+      "part": 33,
+      "count": 2
      }
     ]
    },
@@ -92993,7 +93112,7 @@
      },
      {
       "part": 39,
-      "count": 40
+      "count": 41
      },
      {
       "part": 39,
@@ -93030,7 +93149,7 @@
      },
      {
       "part": 43,
-      "count": 15
+      "count": 16
      }
     ]
    },
@@ -93589,6 +93708,10 @@
      {
       "part": 41,
       "count": 6
+     },
+     {
+      "part": 43,
+      "count": 1
      }
     ]
    },
@@ -96860,9 +96983,9 @@
       "source": "Part 30's locked ages and end-state levels drive the mandatory age-band and power-tier drift entries"
      }
     ],
-    "line_count": 150,
+    "line_count": 152,
     "start_line": 104,
-    "end_line": 253,
+    "end_line": 255,
     "cites": [
      {
       "part": 3,
@@ -96987,7 +97110,7 @@
      },
      {
       "part": 37,
-      "count": 3
+      "count": 4
      },
      {
       "part": 37,
@@ -97010,7 +97133,7 @@
      },
      {
       "part": 43,
-      "count": 4
+      "count": 5
      },
      {
       "part": 43,
@@ -97134,8 +97257,8 @@
      }
     ],
     "line_count": 90,
-    "start_line": 254,
-    "end_line": 343,
+    "start_line": 256,
+    "end_line": 345,
     "cites": [
      {
       "part": 2,
@@ -97156,7 +97279,7 @@
      },
      {
       "part": 19,
-      "count": 24
+      "count": 28
      },
      {
       "part": 19,
@@ -97325,8 +97448,8 @@
      }
     ],
     "line_count": 217,
-    "start_line": 350,
-    "end_line": 566,
+    "start_line": 352,
+    "end_line": 568,
     "cites": [
      {
       "part": 26,
@@ -97479,8 +97602,8 @@
      }
     ],
     "line_count": 150,
-    "start_line": 567,
-    "end_line": 716,
+    "start_line": 569,
+    "end_line": 718,
     "cites": [
      {
       "part": 2,
@@ -97656,8 +97779,8 @@
      }
     ],
     "line_count": 166,
-    "start_line": 717,
-    "end_line": 882,
+    "start_line": 719,
+    "end_line": 884,
     "cites": [
      {
       "part": 3,
@@ -97815,8 +97938,8 @@
      }
     ],
     "line_count": 134,
-    "start_line": 883,
-    "end_line": 1016,
+    "start_line": 885,
+    "end_line": 1018,
     "cites": [
      {
       "part": 3,
@@ -97968,8 +98091,8 @@
      }
     ],
     "line_count": 132,
-    "start_line": 1017,
-    "end_line": 1148,
+    "start_line": 1019,
+    "end_line": 1150,
     "cites": [
      {
       "part": 3,
@@ -98111,8 +98234,8 @@
      }
     ],
     "line_count": 182,
-    "start_line": 1155,
-    "end_line": 1336,
+    "start_line": 1157,
+    "end_line": 1338,
     "cites": [
      {
       "part": 3,
@@ -98270,8 +98393,8 @@
      }
     ],
     "line_count": 166,
-    "start_line": 1337,
-    "end_line": 1502,
+    "start_line": 1339,
+    "end_line": 1504,
     "cites": [
      {
       "part": 2,
@@ -98438,8 +98561,8 @@
      }
     ],
     "line_count": 150,
-    "start_line": 1503,
-    "end_line": 1652,
+    "start_line": 1505,
+    "end_line": 1654,
     "cites": [
      {
       "part": 18,
@@ -98598,8 +98721,8 @@
      }
     ],
     "line_count": 150,
-    "start_line": 1653,
-    "end_line": 1802,
+    "start_line": 1655,
+    "end_line": 1804,
     "cites": [
      {
       "part": 20,
@@ -98764,8 +98887,8 @@
      }
     ],
     "line_count": 202,
-    "start_line": 1809,
-    "end_line": 2010,
+    "start_line": 1811,
+    "end_line": 2012,
     "cites": [
      {
       "part": 29,
@@ -98922,8 +99045,8 @@
      }
     ],
     "line_count": 134,
-    "start_line": 2011,
-    "end_line": 2144,
+    "start_line": 2013,
+    "end_line": 2146,
     "cites": [
      {
       "part": 25,
@@ -99066,8 +99189,8 @@
      }
     ],
     "line_count": 148,
-    "start_line": 2145,
-    "end_line": 2292,
+    "start_line": 2147,
+    "end_line": 2294,
     "cites": [
      {
       "part": 22,
@@ -99227,8 +99350,8 @@
      }
     ],
     "line_count": 198,
-    "start_line": 2299,
-    "end_line": 2496,
+    "start_line": 2301,
+    "end_line": 2498,
     "cites": [
      {
       "part": 21,
@@ -99410,8 +99533,8 @@
      }
     ],
     "line_count": 92,
-    "start_line": 2497,
-    "end_line": 2588,
+    "start_line": 2499,
+    "end_line": 2590,
     "cites": [
      {
       "part": 17,
@@ -99611,8 +99734,8 @@
      }
     ],
     "line_count": 166,
-    "start_line": 2589,
-    "end_line": 2754,
+    "start_line": 2591,
+    "end_line": 2756,
     "cites": [
      {
       "part": 5,
@@ -99785,8 +99908,8 @@
      }
     ],
     "line_count": 152,
-    "start_line": 2755,
-    "end_line": 2906,
+    "start_line": 2757,
+    "end_line": 2908,
     "cites": [
      {
       "part": 16,
@@ -99953,8 +100076,8 @@
      }
     ],
     "line_count": 152,
-    "start_line": 2907,
-    "end_line": 3058,
+    "start_line": 2909,
+    "end_line": 3060,
     "cites": [
      {
       "part": 16,
@@ -100111,8 +100234,8 @@
      }
     ],
     "line_count": 132,
-    "start_line": 3059,
-    "end_line": 3190,
+    "start_line": 3061,
+    "end_line": 3192,
     "cites": [
      {
       "part": 20,
@@ -100256,8 +100379,8 @@
      }
     ],
     "line_count": 172,
-    "start_line": 3197,
-    "end_line": 3368,
+    "start_line": 3199,
+    "end_line": 3370,
     "cites": [
      {
       "part": 13,
@@ -100425,8 +100548,8 @@
      }
     ],
     "line_count": 148,
-    "start_line": 3369,
-    "end_line": 3516,
+    "start_line": 3371,
+    "end_line": 3518,
     "cites": [
      {
       "part": 21,
@@ -100575,8 +100698,8 @@
      }
     ],
     "line_count": 132,
-    "start_line": 3517,
-    "end_line": 3648,
+    "start_line": 3519,
+    "end_line": 3650,
     "cites": [
      {
       "part": 5,
@@ -100718,8 +100841,8 @@
      }
     ],
     "line_count": 148,
-    "start_line": 3649,
-    "end_line": 3796,
+    "start_line": 3651,
+    "end_line": 3798,
     "cites": [
      {
       "part": 3,
@@ -100866,8 +100989,8 @@
      }
     ],
     "line_count": 196,
-    "start_line": 3797,
-    "end_line": 3992,
+    "start_line": 3799,
+    "end_line": 3994,
     "cites": [
      {
       "part": 3,
@@ -101009,8 +101132,8 @@
      }
     ],
     "line_count": 200,
-    "start_line": 3999,
-    "end_line": 4198,
+    "start_line": 4001,
+    "end_line": 4200,
     "cites": [
      {
       "part": 3,
@@ -101163,8 +101286,8 @@
      }
     ],
     "line_count": 280,
-    "start_line": 4199,
-    "end_line": 4478,
+    "start_line": 4201,
+    "end_line": 4480,
     "cites": [
      {
       "part": 2,
@@ -101322,8 +101445,8 @@
      }
     ],
     "line_count": 136,
-    "start_line": 4479,
-    "end_line": 4614,
+    "start_line": 4481,
+    "end_line": 4616,
     "cites": [
      {
       "part": 3,
@@ -101475,8 +101598,8 @@
      }
     ],
     "line_count": 190,
-    "start_line": 4621,
-    "end_line": 4810,
+    "start_line": 4623,
+    "end_line": 4812,
     "cites": [
      {
       "part": 5,
@@ -101616,8 +101739,8 @@
      }
     ],
     "line_count": 168,
-    "start_line": 4811,
-    "end_line": 4978,
+    "start_line": 4813,
+    "end_line": 4980,
     "cites": [
      {
       "part": 5,
@@ -101774,8 +101897,8 @@
      }
     ],
     "line_count": 134,
-    "start_line": 4979,
-    "end_line": 5112,
+    "start_line": 4981,
+    "end_line": 5114,
     "cites": [
      {
       "part": 36,
@@ -101911,8 +102034,8 @@
      }
     ],
     "line_count": 123,
-    "start_line": 5113,
-    "end_line": 5235,
+    "start_line": 5115,
+    "end_line": 5237,
     "cites": [
      {
       "part": 3,
@@ -102089,8 +102212,8 @@
      }
     ],
     "line_count": 136,
-    "start_line": 5236,
-    "end_line": 5371,
+    "start_line": 5238,
+    "end_line": 5373,
     "cites": [
      {
       "part": 17,
@@ -102121,6 +102244,10 @@
      {
       "part": 27,
       "count": 1
+     },
+     {
+      "part": 43,
+      "count": 2
      }
     ]
    },
@@ -102271,8 +102398,8 @@
      }
     ],
     "line_count": 108,
-    "start_line": 5378,
-    "end_line": 5485,
+    "start_line": 5380,
+    "end_line": 5487,
     "cites": [
      {
       "part": 4,
@@ -102458,8 +102585,8 @@
      }
     ],
     "line_count": 106,
-    "start_line": 5486,
-    "end_line": 5591,
+    "start_line": 5488,
+    "end_line": 5593,
     "cites": [
      {
       "part": 2,
@@ -102607,8 +102734,8 @@
      }
     ],
     "line_count": 84,
-    "start_line": 5592,
-    "end_line": 5675,
+    "start_line": 5594,
+    "end_line": 5677,
     "cites": [
      {
       "part": 3,
@@ -102758,8 +102885,8 @@
      }
     ],
     "line_count": 12,
-    "start_line": 5676,
-    "end_line": 5687,
+    "start_line": 5678,
+    "end_line": 5689,
     "cites": [
      {
       "part": 29,
@@ -102884,8 +103011,8 @@
      }
     ],
     "line_count": 113,
-    "start_line": 5688,
-    "end_line": 5800,
+    "start_line": 5690,
+    "end_line": 5802,
     "cites": [
      {
       "part": 28,
@@ -103030,9 +103157,9 @@
       "source": "Part 30's locked ages and end-state levels drive the mandatory age-band and power-tier drift entries"
      }
     ],
-    "line_count": 230,
-    "start_line": 5801,
-    "end_line": 6030,
+    "line_count": 232,
+    "start_line": 5803,
+    "end_line": 6034,
     "cites": [
      {
       "part": 18,
@@ -103067,6 +103194,10 @@
      {
       "part": 40,
       "count": 2
+     },
+     {
+      "part": 43,
+      "count": 5
      }
     ]
    },
@@ -103185,8 +103316,8 @@
      }
     ],
     "line_count": 69,
-    "start_line": 6031,
-    "end_line": 6099,
+    "start_line": 6035,
+    "end_line": 6103,
     "cites": [
      {
       "part": 3,
@@ -103359,8 +103490,8 @@
      }
     ],
     "line_count": 56,
-    "start_line": 6100,
-    "end_line": 6155,
+    "start_line": 6104,
+    "end_line": 6159,
     "cites": [
      {
       "part": 2,
@@ -103377,6 +103508,10 @@
      {
       "part": 6,
       "count": 1
+     },
+     {
+      "part": 19,
+      "count": 2
      },
      {
       "part": 29,
@@ -103516,8 +103651,8 @@
      }
     ],
     "line_count": 82,
-    "start_line": 6156,
-    "end_line": 6237,
+    "start_line": 6160,
+    "end_line": 6241,
     "cites": [
      {
       "part": 17,
@@ -103674,8 +103809,8 @@
      }
     ],
     "line_count": 55,
-    "start_line": 6238,
-    "end_line": 6292,
+    "start_line": 6242,
+    "end_line": 6296,
     "cites": []
    },
    {
@@ -103793,8 +103928,8 @@
      }
     ],
     "line_count": 48,
-    "start_line": 6293,
-    "end_line": 6340,
+    "start_line": 6297,
+    "end_line": 6344,
     "cites": [
      {
       "part": 19,
@@ -103930,8 +104065,8 @@
      }
     ],
     "line_count": 36,
-    "start_line": 6341,
-    "end_line": 6376,
+    "start_line": 6345,
+    "end_line": 6380,
     "cites": [
      {
       "part": 3,
@@ -104080,8 +104215,8 @@
      }
     ],
     "line_count": 28,
-    "start_line": 6377,
-    "end_line": 6404,
+    "start_line": 6381,
+    "end_line": 6408,
     "cites": []
    },
    {
@@ -104199,8 +104334,8 @@
      }
     ],
     "line_count": 23,
-    "start_line": 6405,
-    "end_line": 6427,
+    "start_line": 6409,
+    "end_line": 6431,
     "cites": [
      {
       "part": 37,
@@ -104328,8 +104463,8 @@
      }
     ],
     "line_count": 40,
-    "start_line": 6428,
-    "end_line": 6467,
+    "start_line": 6432,
+    "end_line": 6471,
     "cites": [
      {
       "part": 2,
@@ -111951,7 +112086,7 @@
      },
      {
       "part": 37,
-      "count": 4
+      "count": 5
      },
      {
       "part": 37,
@@ -114040,7 +114175,7 @@
     "area": 6,
     "title": "Reset and the Drift Distinction",
     "anchor": "area-6-reset-and-the-drift-distinction",
-    "line_count": 16,
+    "line_count": 18,
     "related": [
      {
       "consolidated": "character-behavioral-synthesis-law",
@@ -114104,7 +114239,7 @@
      }
     ],
     "start_line": 148,
-    "end_line": 163,
+    "end_line": 165,
     "cites": [
      {
       "part": 39,
@@ -114179,8 +114314,8 @@
       "source": "Part 37: Section 14, Evolution Entries"
      }
     ],
-    "start_line": 164,
-    "end_line": 177,
+    "start_line": 166,
+    "end_line": 179,
     "cites": [
      {
       "part": 17,
@@ -114263,8 +114398,8 @@
       "source": "Part 37: Section 14, Evolution Entries"
      }
     ],
-    "start_line": 178,
-    "end_line": 197,
+    "start_line": 180,
+    "end_line": 199,
     "cites": [
      {
       "part": 16,
@@ -114554,8 +114689,17 @@
       "count": 3
      },
      {
+      "part": 3,
+      "area": 17,
+      "count": 1
+     },
+     {
       "part": 29,
       "count": 2
+     },
+     {
+      "part": 33,
+      "count": 1
      },
      {
       "part": 38,
@@ -114689,6 +114833,11 @@
       "count": 1
      },
      {
+      "part": 3,
+      "area": 17,
+      "count": 1
+     },
+     {
       "part": 5,
       "count": 1
      },
@@ -114719,7 +114868,7 @@
      },
      {
       "part": 33,
-      "count": 1
+      "count": 6
      }
     ]
    },
@@ -115238,7 +115387,7 @@
      },
      {
       "part": 33,
-      "count": 1
+      "count": 4
      }
     ]
    },
@@ -115444,6 +115593,10 @@
     "end_line": 348,
     "cites": [
      {
+      "part": 33,
+      "count": 1
+     },
+     {
       "part": 38,
       "count": 2
      }
@@ -115542,7 +115695,7 @@
     "area": 11,
     "title": "Cross-Part Dependency Master Table and Record of Amendments",
     "anchor": "area-11-cross-part-dependency-master-table-and-record-of-amendments",
-    "line_count": 32,
+    "line_count": 33,
     "related": [
      {
       "consolidated": "cultivation-power-and-lifespan-law",
@@ -115624,16 +115777,21 @@
      }
     ],
     "start_line": 368,
-    "end_line": 399,
+    "end_line": 400,
     "cites": [
      {
       "part": 3,
-      "count": 8
+      "count": 9
      },
      {
       "part": 3,
       "area": 7,
       "count": 2
+     },
+     {
+      "part": 3,
+      "area": 17,
+      "count": 1
      },
      {
       "part": 4,
@@ -115694,6 +115852,10 @@
      {
       "part": 29,
       "count": 4
+     },
+     {
+      "part": 33,
+      "count": 3
      },
      {
       "part": 37,
@@ -116842,7 +117004,7 @@
      },
      {
       "part": 6,
-      "count": 4
+      "count": 5
      },
      {
       "part": 6,
@@ -116853,6 +117015,11 @@
       "part": 6,
       "area": 5,
       "count": 3
+     },
+     {
+      "part": 6,
+      "area": 11,
+      "count": 1
      },
      {
       "part": 28,
@@ -116978,11 +117145,16 @@
      },
      {
       "part": 6,
-      "count": 2
+      "count": 3
      },
      {
       "part": 6,
       "area": 3,
+      "count": 1
+     },
+     {
+      "part": 6,
+      "area": 11,
       "count": 1
      },
      {
@@ -116991,6 +117163,10 @@
      },
      {
       "part": 27,
+      "count": 1
+     },
+     {
+      "part": 28,
       "count": 1
      },
      {

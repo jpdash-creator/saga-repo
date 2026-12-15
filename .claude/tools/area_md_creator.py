@@ -180,7 +180,7 @@ def _md_area_body(area_text: str) -> list:
         *Year 1247, ...*  = the date line, the first paragraph of the text (one italic line)
         *"..."*      = italic dialogue
         **text**     = bold emphasis (never a Named Move)
-        ***text***   = bold-italic Named Move or cultivation level, in narration and in dialogue
+        ***text***   = bold-italic Named Move of Advanced grade or higher, or cultivation level, in narration and in dialogue (Basic and Intermediate moves are *text* italic; Canon Amendment 2026-12-15)
         blank line   = paragraph break
         * * * (also *** or ***SCENE BREAK***) = time-skip mark → "* * *"
 

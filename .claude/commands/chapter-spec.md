@@ -88,8 +88,8 @@ type, scene anchors, **Pacing** (decided here for the Area and carried at writin
 tied to it), carry-over from the previous Area, thread, planned time skips,
 story link and change, setups and payoffs (optional), consequences landing here (optional),
 emotional line, world/setting/people, novel elements carried, optional fight line, the chapter-level **level table** (Mention column and level last shown in, Level-Once rule, 2026-10-31), the optional sensory anchor,
-tone or voice and content lines (each `unset` until the author sets it), Behavioral Plan (Part 38 section 2.2a), beat, the Area's single Viewpoint (a change of
-viewpoint falls between two Areas),
+tone or voice and content lines (each `unset` until the author sets it), Behavioral Plan (Part 38 section 2.2a), beat, the Area's Viewpoint (one viewpoint; a change of
+viewpoint is a new Area, except a planned Dual-POV Area with the Dual-POV Area field set, Part 38 Rules 2.4.7 and 3.2.4, Part 2 Rule 4.3.1; Canon Amendment 2026-12-15),
 entities/debuts, CDL-2 emphasis, status
 `PLANNED`/`DRAFTED`/`WRITTEN`/`DROPPED`) — plus chapter-level **Tier Scope Bracket ranges** (the
 spec is the authoritative backing store for bracket ranges; nothing above Chapter grain is
@@ -348,7 +348,7 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
       plans built from the entry's one-line Area outline (plus SKIP, four options in all, the tool
       maximum), each stating whether the Area is a complete scene or one stretch of a scene that
       continues in the next Area, and the reason (the depth and immersion the beat needs). The
-      The planner proposes the Area's single Viewpoint with the anchors (Part 38 Rule 3.2.4); a change of viewpoint is planned as the next Area's Viewpoint field, never inside one Area. The answer settles the Area's anchors, its beat and its Viewpoint.
+      The planner proposes the Area's Viewpoint with the anchors (Part 38 Rule 3.2.4); a change of viewpoint is planned as the next Area's Viewpoint field, except a planned Dual-POV Area, which the planner proposes only where two leads' simultaneous interiority is the scene's point and the author confirms (Part 38 Rules 2.4.7 and 3.2.4, Part 2 Rule 4.3.1; Canon Amendment 2026-12-15). The answer settles the Area's anchors, its beat and its Viewpoint.
    2. *Opening* — "How should this Area open?" Options are the 2 to 3 opening types that fit
       the scene, with SKIP making four options, the tool maximum (the fixed list is continues directly / time jump / cut to another thread /
       flashback, memory, dream or vision / in medias res / quiet opening; a word given through
@@ -546,7 +546,7 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    output to the checker. The checker audits: Locked-Canon
    conflict scan; P30-L8 forbidden entities + P30-L9 (no sentient monster in Phase 1, save the one narrow artifact-made exception of Canon Amendment 2026-10-19 (Law P30-L9)) + no-Sapphire-Line; Entity Naming Law flags
    (`guardrails/quality/guardrail-entity-naming-law.md`); all seven template sections present, including the Standing Exclusions block and the P30-L5 row; the Behavioral Plan (an
-   acting character without a tier-compliant registration is a blocking finding; a Tier D character planned to speak is not; one planned to act
+   acting named character without a tier-compliant registration is a blocking finding (an unnamed speaker needs none, Part 19 Rule 19.9.1.3, Canon Amendment 2026-12-15); a Tier D character planned to speak is not; one planned to act
    consequentially is flagged to the author, who rules: Part 38 Rule 38.2.2a.1 and Part 39 Rule 39.46.2.3); Part 30 Section-mandate
    coverage; established ledger state (threads in match the prior chapter's close; entities on
    the page exist or are debuts); schema conformance; Tier Scope Bracket range sanity; Area-block connection (Part 38 Rule 3.3.2(f):
@@ -554,7 +554,7 @@ the "nothing further to steer" question; the Step 2 audit precedes presentation;
    accounted for by an opening type; every Area that continues a scene carries the Area-to-Area
    carry-over (opens in motion from the exact state the previous Area left, and ends on live
    tension); no unmarked repeat of an opening type; cliffhangers and
-   cut-aways resolved or returned; each Area's single Viewpoint recorded and time skips listed; cross-references
+   cut-aways resolved or returned; each Area's Viewpoint recorded (one, or two named for an author-confirmed Dual-POV Area, Part 38 Rule 2.4.7) and time skips listed; cross-references
    resolve; every element name in the Part 36 element lookup table; the body free of inline tags and
    every note in the Audit and Settlement Notes well formed and pointing to a plan item); and (g)
    derivation (Rule 3.3.2(g); Rules 9.3.2, 9.3.3 and, for the nesting, 9.3.1): every header field

@@ -265,6 +265,9 @@ waiting beats, where a contradiction or costly behavior is rendered, any anticip
 its trigger and whether the Conditional Drift Map already covers it, any planned off-register
 act and how it is marked.
 
+Read each character's behaviour as the current profile: base Sections 11 and 12 of the Character Ledger plus the Section 14
+Evolution Entries in order (Part 43 Rule 43.4.2.1; an entry never edits Section 11) (Canon Amendment 2026-12-15).
+
 Two hard rules. A planned acting appearance by a character with no tier-compliant Part 39
 registration is recorded as a **blocking item** — the registration is completed before the
 Area is drafted. And anticipated drift is a **plan, not an establishment**: the ledger
@@ -771,8 +774,7 @@ Area Maker can draft from it without re-deciding structure mid-scene.
 If the only way to hit a pacing/structure target would violate Locked Canon or the Phase 1
 lock, stop and ask rather than quietly bending the structure.
 
-A guide post that your own plan's projection shows being crossed at a future point — an Area
-size limit, an Anchor Floor, a Section aggregate target — is information: note it in your
+An Area size is not a guide post: the Area size range (1,280 to 2,400 words) and the whole-Chapter word band are structural limits, and a plan that would put an Area or the Chapter outside them must be changed in the spec (Canon Amendment 2026-12-15). A guide post that your own plan's projection shows being crossed at a future point — an Anchor Floor, a Section aggregate target — is information: note it in your
 handoff so it is no surprise at audit, but do not bend the plan to meet it and do not raise it
 as a question (`guardrails/quality/guardrail-threshold-consultation.md`). The same holds for a suggestion
 in the spec chain's linked setup, payoff and thread registers that the plan leaves unmet (a

@@ -463,15 +463,17 @@ Galactic communication fabric maintains near-zero effective latency across kly-s
 
 ### 9.2 — Surveillance Infrastructure
 
-Surveillance capability scales with Part 8 Type 13 (Sensory/Detection Technology):
+Surveillance capability scales with Part 8 Type 13 (Sensory/Detection Technology, Area 2.14); the sensor ranges are Part 14 Area 5.1 (Canon Amendment 2026-12-15):
 
 | Type 13 Level | Surveillance Capability | Information Output |
 |--------------|------------------------|-------------------|
-| Level 1–3 | Human observers, basic optics | Manual sighting; no real-time synthesis |
-| Level 4–5 | Planet-wide sensor grids | Real-time planetary awareness; individual tracking |
-| Level 6–8 | System-scale sensor networks | Full star system monitoring; ship tracking at AU range |
-| Level 9–11 | Multi-system sensor networks | Interstellar movement tracking; FTL transit detection |
-| Level 12+ | Galactic surveillance fabric | Civilization-scale pattern analysis; civilization intention modeling |
+| Level 1 | Naked Eye: human senses, tracking, signal fires | Manual sighting; binary long-range signal; no synthesis |
+| Level 2 | Lens Craft: optical instruments, scout and messenger networks, signal flags | Human-network intelligence gathered and compiled by hand; no real-time synthesis |
+| Level 3 | Signal Detection: telescopes, early radar and sonar, photography, telegraph-speed intelligence networks (Phase 1's tier) | Radar and sonar contacts at range, photographic record and telegraph-speed reports; compiled by human analysts, so nothing is a continuous real-time picture |
+| Level 4–5 | Satellite and planet-wide sensor grids, national-scale signals intelligence, biometrics | Real-time planetary awareness; individual tracking |
+| Level 6–8 | Inner-system, full star system and interstellar sensor networks | Star system monitoring; ship tracking at AU range; interstellar early warning |
+| Level 9–11 | Multi-star, cluster and galactic sensor networks | Interstellar movement tracking; FTL transit detection |
+| Level 12+ | Intergalactic and wider detection | Civilization-scale pattern analysis; civilization intention modeling |
 
 **Governance Rule P24-Surv-1:** Surveillance capability creates information but does not process it. At high tiers, the volume of surveillance data exceeds all human analytical capacity. AI analysis (Part 8 Type 4) is required to extract actionable intelligence from high-tier surveillance systems. This creates a dependency: a civilization with Level 12 surveillance but Level 8 AI analysis has more data than it can use.
 
@@ -986,7 +988,7 @@ Any information object or transmission system operating at these scales must be 
 1. **What information is moving?** Identify its Tier classification (Area 2.1).
 2. **Through which channel?** Select from ITC-1 through ITC-8 (Area 3.1). What speed, range, and interception risk does this create?
 3. **What is each character's information state?** What does each character know, believe, suspect, and conceal? (P24-10)
-4. **What lag applies?** What is the distance involved, and does it create L1–L4 conditions? (Area 10.1)
+4. **What lag applies?** Which technology and channel carry the information, and which L1–L4 category does that give? Lag follows the technology, with no distance bands (Area 10.1) (Canon Amendment 2026-12-15)
 5. **What are the consequences if this information is exposed?** What Tier I–II information might be at risk, and what Part 27 cascade does its exposure trigger?
 
 ### 25.2 — Quick Reference: Soul Scanning Summary

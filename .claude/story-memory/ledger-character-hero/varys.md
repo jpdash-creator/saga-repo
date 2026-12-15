@@ -139,7 +139,7 @@
 **Technology Tier (Part 8):** Not yet formally established — to be defined in prose; estimated Tier 2–3 given the kingdom's dual-track high integration and Varys's 75% technology affinity
 **Integration Type (Part 31, if applicable):** Not yet established — to be defined in prose
 **Soul Rung (Part 4):** Not yet established — to be defined in prose
-**Meridian Root (Part 4):** Void Root — upper tier of the Refined Spectrum; supports Level 8 Sovereignty affinity at foundation comfort; carries latent capacity for future affinity development and tier progression as Varys's cultivation matures across later Phases (Meridian Root improvable through saga-scale cultivation per Part 4)
+**Meridian Root (Part 4):** Void Root — upper tier of the Refined Spectrum; supports Level 8 Sovereignty affinity at foundation comfort; carries latent capacity for future affinity development; the Meridian Root is determined at birth (Part 3 Area 5.1) and can be improved, but how is `OPEN-AUTHOR` (author ruling 2026-12-15; later Phases; no mechanism assumed)
 **Affinity Type(s) (Part 4):** Sovereignty (ceiling Level 8, open to change later; the current level follows the Part 4 Area 1.4 realm milestones) — the cultivator reigns over the force from above as its master and supreme authority; Varys possesses one Sovereignty affinity at Phase 1 start:
   1. **Sovereignty — Swords** (the cultivator commands and governs the force of Swords at the highest authority tier; ceiling Level 8; Varys's sole Phase 1 affinity, deeply integrated with his cultivation identity and combat practice)
   > *Other affinities reserved for later Phases per formal Canon amendment — organic emergence through Phase-scale arc design*
@@ -156,7 +156,7 @@
 **Cultivation Affinity % (CA):** 80% — strong cultivation integration
 **Technology Affinity % (TA):** 75% — strong technology integration
 **Cultivation Synergy % (CS%) (Part 31 Area 21):** 80% — Varys is deeply integrated with the cultivation paradigm as a Ruler-realm king in a dual-track kingdom; this reflects his personal cultivation depth and paradigm investment
-**Technology Synergy % (TS%) (Part 31 Area 21):** 65% — Varys actively operates within and governs through the technology paradigm at the kingdom level; his 75% TA reflects genuine technology integration beyond casual use
+**Technology Synergy % (TS%) (Part 31 Area 21):** 75% (author ruling, 2026-12-15; the earlier 65% is withdrawn) — Varys actively operates within and governs through the technology paradigm at the kingdom level; his 75% TA reflects genuine technology integration beyond casual use, and TS% matches TA
 
 *[L — Updated at every breakthrough, classification change, rank advancement, or CS%/TS%-triggering event per Part 31 Area 21.4.2]*
 

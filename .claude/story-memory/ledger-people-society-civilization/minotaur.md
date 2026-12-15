@@ -33,7 +33,7 @@
 - The awakening as the founding event of species identity (the Post-Awakening-Evolved inheritance).
 - The existence of non-awakened bovine cousins of the ancestral line as a live cultural fact and species-cultural tension axis (per Area 18.2.5).
 
-**Anatomical Class (Part 16 Area 18.3):** **Augmented-Bipedal (18.3.2)** — already canon: Area 18.3.2 names the Minotaur as its own reference example — human-baseline anatomy augmented with horns, tail, and augmented musculature; the anatomical substrate of the species' S-3 innate moves **Chaprachup** and **Chalakudhaal** (Part 16 Area 18.3.2; Part 6 Area 12.3).
+**Anatomical Class (Part 16 Area 18.3):** **Augmented-Bipedal (18.3.2)** — already canon: Area 18.3.2 names the Minotaur as its own reference example — human-baseline anatomy augmented with horns, tail, and augmented musculature; the anatomical substrate of the species' S-3 innate moves *Chaprachup* and *Chalakudhaal* (Part 16 Area 18.3.2; Part 6 Area 12.3).
 
 **SADS Positioning (Part 16 Area 18.5.1–18.5.2):** The species uses the standard species-agnostic SADS ladder (SADS-1 Juvenile through SADS-5 Legendary) with SADS-3 Mature as full species-typical anatomical maturity and full S-3 baseline output. SADS is orthogonal to cultivation realm (18.5.2). Canon-attested positioning: Bison at SADS-3 Mature (per `bison.md` Innate Moves registration). Species-specific scaling values above SADS-3 (Peak and Legendary expressions) not yet established — to be defined by author ruling.
 
@@ -67,8 +67,8 @@
 *(Author ruling, ruling 2 — this is the fact whose absence formally blocked Bison prose appearances; it is hereby established.)*
 
 - **State of the language:** Ancient and largely lost even among Minotaurs. Daily speech retains only fragments — oaths, exclamations, ritual phrases. It persists as a **martial and ritual register**, not a conversational one.
-- **What survives whole:** The technique-names — because **the name IS the technique**. To learn **Chalakudhaal** is to learn the word; the word cannot be lost while the technique is taught, and the technique cannot be taught without the word. This is why the martial register outlived the conversational language.
-- **Canon-attested technique-names (complete, as of this entry; the startle-fragments are in the next bullet):** **Chaprachup** (tail-strike) and **Chalakudhaal** (horn-charge) — Species-Cultural Proper Names per Part 6 Area 12.3.2, the canonical reference words for Rule 18.18.4.1.
+- **What survives whole:** The technique-names — because **the name IS the technique**. To learn *Chalakudhaal* is to learn the word; the word cannot be lost while the technique is taught, and the technique cannot be taught without the word. This is why the martial register outlived the conversational language.
+- **Canon-attested technique-names (complete, as of this entry; the startle-fragments are in the next bullet):** *Chaprachup* (tail-strike) and *Chalakudhaal* (horn-charge) — Species-Cultural Proper Names per Part 6 Area 12.3.2, the canonical reference words for Rule 18.18.4.1.
 - **Startle-fragments (oath and exclamation register; author ruling, closing open item 11):** **Hrakudh**, **Dhapru**, **Ulchak**, **Orrul** and **Duth**. They are fragments said when startled, not technique-names, and not a vocabulary: no other word, phrase, address form or spelling of the old tongue is on record. Each is printed whole, in italics, untranslated (N16-14), never glossed and never respelled. What each is said to mean is kept in this file's lore for consistency and is never printed.
 - **Naming convention note (grounded in the two attested words, per the glosses in `bison.md`):** Old-tongue technique-names are percussive compounds — they encode the rhythm and physical event of the technique in the word itself (*Chaprachup*: onomatopoeic terminal snap of the tail-whip; *Chalakudhaal*: *chala*, directed force-through-horn, fused with *kudhaal*, the impact-gathering charge — one word naming both windup and delivery). New old-tongue coinages must follow this convention.
 - **The startled oath draws on the startle-fragments above and on nothing else.** A drafting agent does not coin any other oath-word, exclamation, fragment or address form of the old tongue; a new word needs an author ruling and follows the percussive-compound convention above, Part 28 Area 20 and Gate 1 Check #17. The language's proper name is still **NOT established. Do not invent.** In prose the fragment stands as one whole italic word in the character's spoken line. The narration may say how it sounded and what it did to the people who heard it (how loud, how low, whose head turned); it never says what it means (Rule 29.19.3.4) and never repeats it in a second, translated line (Rule 29.19.3.7). The private senses in this file's lore stay in the ledger.
@@ -81,9 +81,9 @@
 
 *(Author ruling, ruling 3.)*
 
-- **The rite:** When a young Minotaur's horns finish growing, they are taken to be taught what the horns are FOR — the **Chalakudhaal** instruction, given by an elder of their own line, **once, never repeated.**
+- **The rite:** When a young Minotaur's horns finish growing, they are taken to be taught what the horns are FOR — the *Chalakudhaal* instruction, given by an elder of their own line, **once, never repeated.**
 - **What the rite means:** It is the moment a Minotaur becomes responsible for their own capacity to kill. It is coming-of-age, technique-transmission, and moral induction in a single event.
-- **Governance position:** The First Horns is the canonical species-cultural transmission protocol that Part 16 Area 18.6.3 anticipates ("a Minotaur receives **Chalakudhaal** instruction at a specific coming-of-age event") — the rite-of-maturity transmission mode, now formally established.
+- **Governance position:** The First Horns is the canonical species-cultural transmission protocol that Part 16 Area 18.6.3 anticipates ("a Minotaur receives *Chalakudhaal* instruction at a specific coming-of-age event") — the rite-of-maturity transmission mode, now formally established.
 - **Bison-specific consequences (cross-ref `bison.md`; ledger facts for his separate registration):** Bison received the First Horns. **Exile bars him from ever GIVING it** — an exiled Minotaur may never stand as the elder of a line and transmit the rite. This is a permanent, structural consequence of the banishment, distinct from and additional to his suppressed cultivation.
 
 ### 4.3 — Species Collective Memory (Rule 18.18.4.3) — CARRIED IN THE BODY, RETAINED
@@ -118,21 +118,21 @@ Prose involving a Minotaur character must render the species-cultural layer alon
 
 *(Catalog seed per Rule 18.18.6.1. The two entries below are already canon — registered in `bison.md` (Part 6 Area 12.10); recorded here at species level, cited not invented.)*
 
-### 6.1 — **Chaprachup** (tail-strike)
+### 6.1 — *Chaprachup* (tail-strike)
 
-- **Move Name:** **Chaprachup** (old-tongue Species-Cultural Proper Name, Part 6 Area 12.3.2)
+- **Move Name:** *Chaprachup* (old-tongue Species-Cultural Proper Name, Part 6 Area 12.3.2; italic only while Intermediate, bold-italic from Advanced up, Part 2 Rule 3.2.1 as amended 2026-12-15)
 - **Anatomical Derivation:** Minotaur tail — dense, muscular, whip-capable combat appendage; force from tail musculature contraction, rotational delivery through spine-to-tail linkage, terminal velocity at tail tip (per `bison.md`)
-- **Canon Mechanics (attested via Bison's registration, Rule 18.18.6.2):** Move Type Intermediate (Part 6 Area 2); Combat Function Attack — Strike; Substrate S-3 Species-Innate (pure); Firmament-Lock immune per Part 6 Area 12.3.4(a); realm-independent — functional at all realms, output scaling by SADS anatomical maturity only; attested exemplar at Mastery grade, SADS-3 Mature (Bison)
+- **Canon Mechanics (attested via Bison's registration, Rule 18.18.6.2):** Move Type: current grade Intermediate in Phase 1, ceiling `OPEN-AUTHOR` (an innate move has no fixed Move Type; its grade follows its current strength and rises with the wielder; Part 6 Area 12.3.3, Canon Amendment 2026-12-15); Combat Function Attack — Strike; Substrate S-3 Species-Innate (pure); Firmament-Lock immune per Part 6 Area 12.3.4(a); realm-independent — functional at all realms, output scaling by SADS anatomical maturity only; attested exemplar at Mastery grade, SADS-3 Mature (Bison)
 - **SADS Availability Profile:** Accessible from SADS-1 at reduced output; full species-typical baseline at SADS-3 Mature; Peak/Legendary scaling not yet established
 - **Species-Cultural Significance:** One of the two words of the old tongue that survive whole — the name is the technique (Section 4.1)
-- **Transmission Protocol (Area 18.6.3 / Area 12.7):** Not yet established — to be defined by author ruling (the First Horns is specifically the **Chalakudhaal** transmission; **Chaprachup**'s protocol is not ruled)
+- **Transmission Protocol (Area 18.6.3 / Area 12.7):** Not yet established — to be defined by author ruling (the First Horns is specifically the *Chalakudhaal* transmission; *Chaprachup*'s protocol is not ruled)
 - **Register row:** `ledger-named-moves/_index.md`, the row for Chaprachup (Part 6 Rule 6.5.2)
 
-### 6.2 — **Chalakudhaal** (horn-charge)
+### 6.2 — *Chalakudhaal* (horn-charge)
 
-- **Move Name:** **Chalakudhaal** (old-tongue Species-Cultural Proper Name, Part 6 Area 12.3.2)
+- **Move Name:** *Chalakudhaal* (old-tongue Species-Cultural Proper Name, Part 6 Area 12.3.2; italic only while Intermediate, bold-italic from Advanced up, Part 2 Rule 3.2.1 as amended 2026-12-15)
 - **Anatomical Derivation:** Minotaur horns paired with neck musculature and charging leg architecture; full-body momentum channeled through shoulder-neck linkage into the horn's impact face (per `bison.md`)
-- **Canon Mechanics (attested via Bison's registration, Rule 18.18.6.2):** Move Type Intermediate (Part 6 Area 2); Combat Function Attack — Penetrating Attack; Substrate S-3 Species-Innate (pure); Firmament-Lock immune per Part 6 Area 12.3.4(a); realm-independent — output scaling by SADS only; attested exemplar at Mastery grade, SADS-3 Mature (Bison)
+- **Canon Mechanics (attested via Bison's registration, Rule 18.18.6.2):** Move Type: current grade Intermediate in Phase 1, ceiling `OPEN-AUTHOR` (an innate move has no fixed Move Type; its grade follows its current strength and rises with the wielder; Part 6 Area 12.3.3, Canon Amendment 2026-12-15); Combat Function Attack — Penetrating Attack; Substrate S-3 Species-Innate (pure); Firmament-Lock immune per Part 6 Area 12.3.4(a); realm-independent — output scaling by SADS only; attested exemplar at Mastery grade, SADS-3 Mature (Bison)
 - **SADS Availability Profile:** Accessible from SADS-1 at reduced output; full species-typical baseline at SADS-3 Mature; Peak/Legendary scaling not yet established
 - **Species-Cultural Significance:** The rite-technique — the word taught once at the First Horns; learning the word and becoming responsible for one's capacity to kill are the same event (Section 4.2)
 - **Transmission Protocol (Area 18.6.3 / Area 12.7):** **The First Horns** — instruction by an elder of the recipient's own line, once, never repeated (author ruling, ruling 3)
@@ -173,7 +173,7 @@ Prose involving a Minotaur character must render the species-cultural layer alon
 **In-group markers:** Fragments of the old tongue in daily speech — oaths, exclamations, the martial register — which outsiders do not carry; recognition by horn-line (which line gave your First Horns) (rulings 2 and 3). Further markers not yet established.
 **Conduct toward outsiders:** Not yet established — to be defined by author ruling (depends on the unruled Rule 18.18.7.1 participation mode).
 **Conduct when the group is criticized:** Not yet established — to be defined by author ruling.
-**Induction conduct:** **The First Horns** — the first thing a Minotaur is formally taught on reaching anatomical maturity is what the horns are FOR: the **Chalakudhaal** instruction, from an elder of their own line, once, never repeated. Induction into adulthood, into the technique, and into responsibility for the capacity to kill are one event (ruling 3).
+**Induction conduct:** **The First Horns** — the first thing a Minotaur is formally taught on reaching anatomical maturity is what the horns are FOR: the *Chalakudhaal* instruction, from an elder of their own line, once, never repeated. Induction into adulthood, into the technique, and into responsibility for the capacity to kill are one event (ruling 3).
 **Enforcement:** Partially established: **exile severs the right to transmit** — an exiled Minotaur may never give the First Horns (ruling 3, Bison consequence). Enforcement mechanisms beyond exile not yet established — to be defined by author ruling.
 
 **Registered deviations by member:**
@@ -210,9 +210,9 @@ The following fields are **explicitly open — flag, do not invent.** Each requi
 | 2 | Homeland / geography | Area 18.7; Part 21 |
 | 3 | Population | Part 21 |
 | 4 | Civilization participation mode (Integrated / Federated / Enclaved / Diasporic / Hidden) — and therefore whether Bison's isolation is personal or diasporic | Rule 18.18.7.1 |
-| 5 | Species-Specific Innate Move Catalog beyond **Chaprachup** and **Chalakudhaal** | Rule 18.18.6.1 |
+| 5 | Species-Specific Innate Move Catalog beyond *Chaprachup* and *Chalakudhaal* | Rule 18.18.6.1 |
 | 6 | Relationship between Minotaur society and the Empire of Gods | Area 18.7; P30-L8 (ledger-only in Phase 1) |
-| 7 | **Chaprachup** transmission protocol | Area 18.6.3 |
+| 7 | *Chaprachup* transmission protocol | Area 18.6.3 |
 | 8 | Political representation form | Rule 18.18.7.2 |
 | 9 | Greeting ritual; conduct toward outsiders; conduct under criticism; enforcement beyond exile (Collective Behavior Code open fields) | Part 39 Area 41.4 |
 | 10 | Script, calendar, economy, technology stance, formal cultivation institutions (Lore axes) | Part 28 Area 17 |

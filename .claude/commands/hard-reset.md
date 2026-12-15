@@ -32,7 +32,7 @@ Area established it does not.
 | All Area files (`chapter-NNN/area-NN.docx` and `area-NN.md`) under `projects/novel-starward-saga/` (the `_archive` folder included) | Phase and Section icon files, and the folders holding them |
 | Every exported file that holds that text: the Chapter files `Chapter NNN - <Chapter Name>.docx` / `.md` in the Novel-Part folders, `phase-N-complete.docx` / `.md`, `starward-saga-complete.docx` / `.md` (Part 2 Rule 5.3.5) | Nothing; `/create-chapter` (a Chapter built whole), `/chapter-builder` (a Chapter built by Area, from new Areas) and `/compile-phase` make them again |
 | Every spec file of all three kinds: `section-N-spec.md`, `part-N-spec.md` (the Novel-Part Spec) and `chapter-NNN-spec.md` (Part 38 Rule 7.1.2) | The specs `_index.md`, emptied to its three registry tables' headers |
-| Every Canon Events Log row in every ledger, and every Section 12 (Behavioral Evolution Log) entry in every character ledger | The Canon Events Log heading and table header; the Section 12 headers; Section 11 as registered |
+| Every Canon Events Log row in every ledger, and every Section 12 (Behavioral Evolution Log) entry and every Section 14 (Evolution Entries) entry in every character ledger | The Canon Events Log heading and table header; the Section 12 headers; the Section 14 headers and Reset note; Section 11 as registered |
 | Every Area-reference citation and anchor field in every ledger | Every descriptive value those citations annotated |
 | Every recorded row of the calendar ledger `ledger-worlds-calendar/_index.md` (its Phase, Section, Novel-Part, Chapter and Area tables and its Current Position row, which all sit under "Events Log" headings, and its `Total Entries` header line, set to 0 by the ledger pass) | The Baseline tables (epoch, months, weekdays and formula, fixed days, birth years) and the Planned windows table; an empty Current Position row is the story-start reading (Part 41 Area 9) |
 | Every file in `.claude/story-memory/session-log/` is deleted | `README.md` of that folder |
@@ -79,7 +79,9 @@ exactly like every other ledger file.
    aggressive script. The same pass clears Section 12 of every character ledger (Part 39 Rule
    39.41.6.2): each Permanent drift's prior value first returns to Section 11 from the
    superseded-behaviors table, and only then are the log, the Deferred table and the
-   superseded-behaviors table emptied to their headers. The same pass confirms the calendar
+   superseded-behaviors table emptied to their headers. The same pass removes every Section 14
+   Evolution Entry of every character ledger, each Reset note line recording the date and the
+   entries removed (Part 39 Rule 39.41.6.2; Canon Amendment 2026-12-15). The same pass confirms the calendar
    ledger's story-start reading (Part 41 Area 9): the script has already emptied the recorded
    tables and the Current Position row of `ledger-worlds-calendar/_index.md` (no script change),
    and an empty Current Position row means no Area is recorded and the story clock stands at

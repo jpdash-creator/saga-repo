@@ -65,6 +65,8 @@ written?** World and plan stay. Written history goes.
 - Behavioral drift entries (Part 39 Rule 39.41.6.2): first return a Permanent drift's prior
   value to Section 11 from the superseded-behaviors table, then empty the Section 12 log, the
   Deferred table and the superseded table to their headers.
+- Section 14 Evolution Entries of every character ledger (Part 39 Rule 39.41.6.2; Canon Amendment 2026-12-15): remove
+  every entry, each Reset note line recording the date and the entries removed.
 
 **Keep**
 

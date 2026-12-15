@@ -31,7 +31,7 @@ PER-AER-01-12	row	.claude/story-memory/ledger-manuals/_rename-map/PER-AER.csv:13
 PER-AER-01-13	row	.claude/story-memory/ledger-manuals/_rename-map/PER-AER.csv:14
 PER-AER-01-14	row	.claude/story-memory/ledger-manuals/_rename-map/PER-AER.csv:15
 PER-BSN-01	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:1115
-PER-BSN-01	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:333
+PER-BSN-01	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:335
 PER-BSN-01	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:10
 PER-BSN-01	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:11
 PER-BSN-01	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:12
@@ -63,7 +63,7 @@ PER-BSN-01-12	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:13
 PER-BSN-01-13	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:14
 PER-BSN-01-14	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:15
 PER-BSN-02	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:1115
-PER-BSN-02	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:333
+PER-BSN-02	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:335
 PER-BSN-02	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:16
 PER-BSN-02	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:17
 PER-BSN-02	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:18
@@ -90,7 +90,7 @@ PER-BSN-02-09	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:24
 PER-BSN-02-10	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:25
 PER-BSN-02-11	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:26
 PER-BSN-02-12	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:27
-PER-BSN-03	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:333
+PER-BSN-03	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:335
 PER-BSN-03	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:28
 PER-BSN-03	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:29
 PER-BSN-03	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:30
@@ -116,7 +116,7 @@ PER-BSN-03-09	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:36
 PER-BSN-03-10	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:37
 PER-BSN-03-11	row	.claude/story-memory/ledger-manuals/_rename-map/PER-BSN.csv:38
 PER-BSN-04	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:1115
-PER-BSN-04	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:333
+PER-BSN-04	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:335
 PER-BSN-04	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:23
 PER-BSN-04	referenced-by	.claude/story-memory/ledger-manuals/personal/bsn-moves.csv:39
 PER-BSN-04	referenced-by	.claude/story-memory/ledger-manuals/personal/bsn-moves.csv:40
@@ -174,6 +174,7 @@ PER-HRC-01-13	row	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC.csv:14
 PER-HRC-01-14	row	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC.csv:15
 PER-HRC-01-15	row	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC.csv:16
 PER-HRC-02	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:1114
+PER-HRC-02	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:1213
 PER-HRC-02	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:274
 PER-HRC-02	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC.csv:17
 PER-HRC-02	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC.csv:18
@@ -227,6 +228,7 @@ PER-HRC-03-09	row	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC-SAB.cs
 PER-HRC-03-10	row	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC-SAB.csv:11
 PER-HRC-03-11	row	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC-SAB.csv:12
 PER-HRC-04	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:1114
+PER-HRC-04	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:1213
 PER-HRC-04	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:274
 PER-HRC-04	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC-HAL.csv:10
 PER-HRC-04	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-HRC-HAL.csv:11
@@ -271,14 +273,14 @@ PER-VRS-01	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-VRS
 PER-VRS-01	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-VRS.csv:8
 PER-VRS-01	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/PER-VRS.csv:9
 PER-VRS-01	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:2
-PER-VRS-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:83
+PER-VRS-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:84
 PER-VRS-01	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:8
 PER-VRS-01	row	.claude/story-memory/ledger-manuals/personal/vrs-manuals.csv:2
 PER-VRS-01-01	referenced-by	.claude/skills/manual-and-weapon-style-law/SKILL.md:1212
 PER-VRS-01-01	referenced-by	.claude/story-memory/ledger-manuals/_index.md:128
 PER-VRS-01-01	referenced-by	.claude/story-memory/ledger-manuals/_index.md:26
 PER-VRS-01-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:29
-PER-VRS-01-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:83
+PER-VRS-01-01	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:84
 PER-VRS-01-01	row	.claude/story-memory/ledger-manuals/_rename-map/PER-VRS.csv:2
 PER-VRS-01-02	row	.claude/story-memory/ledger-manuals/_rename-map/PER-VRS.csv:3
 PER-VRS-01-03	row	.claude/story-memory/ledger-manuals/_rename-map/PER-VRS.csv:4

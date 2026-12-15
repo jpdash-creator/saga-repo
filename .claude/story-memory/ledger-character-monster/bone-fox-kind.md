@@ -152,6 +152,8 @@ Baseline lines (Part 40 Area 5). `[DRAFT-SOURCED]` = section 5.0b of Chapter Spe
 
 ## Section 13 — Current Condition (L)
 
+*(A Kind file holds the Kind level note only; the detailed-form lines of temper, mental, physical and metaphysical state and the wounds table apply to an individual non-sentient monster. Part 37 Area 3.10, Canon Amendment 2026-12-15.)*
+
 **Kind level:** Active. No wound or mark is recorded for the Kind. Psychological, soul and Debts and limits lines: N/A — non-sentient.
 **Last changed:** none recorded at story start
 

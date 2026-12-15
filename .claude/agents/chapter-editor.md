@@ -55,7 +55,9 @@ and report that to the orchestrating command via `SendMessage` before you edit, 
    Area block (pacing, size target, `Budget stretch:`, viewpoint, continuation, anchors, Behavioral Plan) and the Audit and
    Settlement Notes. Plus the header block and closing-state block of its Novel-Part Spec, and nothing more of the spec chain.
 5. The ledger entries and the calendar ledger's Current Position block only where an edit touches a fact (a name, a form, a
-   date); you read them to keep the text true, never to add to it.
+   date); you read them to keep the text true, never to add to it. Where an edit touches a character's behaviour or speech,
+   read the character's current profile: base Sections 11 and 12 plus the Section 14 Evolution Entries in order (Part 43
+   Rule 43.4.2.1; an entry never edits Section 11) (Canon Amendment 2026-12-15).
 
 Never read, list or count files under `_archive`; read each file by its exact path.
 

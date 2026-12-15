@@ -285,13 +285,13 @@ When C-38 identifies a named entity that does not fit any of the twenty-two esta
 
 *[Governed by Part 39 (Character Behavioral Synthesis Law) Area 41.1. The seven blocks below appear in fixed order; 11.3a is the companion of 11.3 and 11.4a the companion of 11.4, not eighth and ninth blocks. Part 39 supplies the content model; this Part governs the structure.]*
 
-**Part 39 Registration Status:** [Complete — 36/36 Layers addressed, N Signatures | Partial — N/36 | Not yet registered]
+**Part 39 Registration Status:** [Complete — 36/36 Layers carry lines, 291/291 dimensions registered (N addressed; M `[AUTHOR-PENDING]` awaiting the author), 12 Signatures | Partial — N/36 | Not yet registered]
 **Registration Date:** [YYYY-MM-DD]
 **Tier Guide (Part 39 Area 4):** Tier A or Tier B — 36 Layers, 12 Signatures
 **Cross-character comparison:** none registered. Each character is registered separately; overlaps with other characters' registered values are permitted and carry no clearing, axis, or swap-test; any distinction the story needs is the author's to decide, case by case, via AskUserQuestion. No collision-axis material is recorded in this file or in the index.
 
 ### 11.1 — Layer Register
-*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason.]*
+*[One line per addressed dimension, grouped by Part 39 Group I–VIII in Layer order. Format: `B39-Lnn-DIM-nn — [value] [ASKED|DERIVED|N-A] [SIGNATURE]`. A DERIVED line cites its evidence inline; an N-A line states its reason. A line the author has not yet settled carries `[AUTHOR-PENDING]` in place of a value tag: it counts as registered, not addressed, and Gate 1 lists it without blocking (Part 39 Rule 39.3.3.1; Canon Amendment 2026-12-15).]*
 
 ### 11.2 — Signature Set (B)
 | # | Code | Behavior | Origin (L34) | Immutable? |
@@ -323,7 +323,7 @@ When C-38 identifies a named entity that does not fit any of the twenty-two esta
 ### 11.7 — Read-By-Others Registry (B/L)
 **Noticed first / Routinely misread as / By rank / By intimates / Reputation gap / Last revised:** [values]
 
-*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event.]*
+*[B — 11.2, 11.3 and 11.6 are Baseline, except the "paid on the page at" field of 11.3, which is Living: it is written when the cost is first rendered on the page (Part 39 Standard N39-13). L — 11.1 non-signature lines, 11.3a, 11.4, 11.4a, 11.5 and 11.7 are Living. Signatures move only through a logged Section 12 drift event or an author-ruled Section 14 Evolution Entry (Part 43); an immutable Signature moves only through the Evolution Entry (Canon Amendment 2026-12-15).]*
 
 ---
 
@@ -1817,7 +1817,7 @@ The following additional ledger folder types are defined by other Parts and take
 - `Entity Name` is the name exactly as the story writes it, in the italic form of Part 28 Rule 20.8.2 (`*Name*`), never with a leading article (the author: "Never part of the name"; the Area writes `the *Name*` with the article in plain type). It is the one cell in the register that is set in italic. Rows are never deleted. The name changes only by Canon Amendment on the author's word; the old name then moves to `Aliases`.
 - `First Area Appearance` reads an Area reference, or `Not yet established`. The value `story start` is allowed only on a row the author has directed to be entered before any Area, for an item the world already holds at the story's start; the reset script returns that cell to `Not yet established`, which says the same thing.
 - `Entity File` points at the home ledger entry when the item has one (`ledger-technology-scale`, `ledger-technology-weapon`, `ledger-technology-vehicle`, `ledger-energy-relics-artifacts` for a relic, artifact, formation array or energy cache). It reads `none — this entry is the item's whole ledger record` when it has none.
-- `Status` is one of: `Active` (it exists and is in use or on hand), `Dormant` (it exists and is out of use), `Lost` (it exists and no one knows where), `Destroyed`, `Withdrawn` (no longer made or used, taken out of service).
+- `Status` is one of: `Active` (it exists and is in use or on hand), `Dormant` (it exists and is out of use), `Lost` (it exists and no one knows where), `Destroyed`, `Withdrawn` (no longer made or used, taken out of service; also a row whose first Area was removed by a rewind, a redraft or a reset, kept for history and ignored by drafting; Canon Amendment 2026-12-15).
 - `One-Line Descriptor` is one line in plain words (`guardrails/quality/guardrail-plain-language.md`) and holds no ledger value.
 - `Naming Checks` records the three Rule 20.3 results that are settled at the time: the register the name follows, the collision scan and its date, and the originality check.
 - B and L marks follow Area 5. The Post-Write Ledger Update writes the row and keeps `Entity File`, `Status` and `Last Updated` current.
@@ -1844,14 +1844,14 @@ The following additional ledger folder types are defined by other Parts and take
 ```markdown
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) | Users (L) | Naming Checks (B) | Aliases (B) |
 |---|---|---|---|---|---|---|---|---|
-| [move name as established, in the Area form] | [the kind] | [Area NN — Title (Ref: P.S.N.CCC.AA) — or "Not yet established"] | [`[ledger]/[name].md` and the section that holds the defining block, for example "§3 Innate Moves"] | [Active / Dormant / Lost / Superseded] | [YYYY-MM-DD] | [every person or group that uses it, each as `[ledger]/[name].md` with the name, separated by semicolons — or "none yet"] | [register: the culture or Part 25 CPT the name follows · collision scan: clear, date · distinctiveness: cleared · move-naming law: met (Part 42 Rule 42.12.2.3), for names made from 2026-10-08 · or "pre-register entry; checks not recorded"] | [other names, separated by semicolons — or "none"] |
+| [move name as established, in the Area form] | [the kind] | [Area NN — Title (Ref: P.S.N.CCC.AA) — or "Not yet established"] | [`[ledger]/[name].md` and the section that holds the defining block, for example "§3 Innate Moves"] | [Active / Dormant / Lost / Superseded / Withdrawn] | [YYYY-MM-DD] | [every person or group that uses it, each as `[ledger]/[name].md` with the name, separated by semicolons — or "none yet"] | [register: the culture or Part 25 CPT the name follows · collision scan: clear, date · distinctiveness: cleared · move-naming law: met (Part 42 Rule 42.12.2.3), for names made from 2026-10-08 · or "pre-register entry; checks not recorded"] | [other names, separated by semicolons — or "none"] |
 ```
 
 **Cell rules.**
 - `Entity Name` is the move's name in the form the Area uses (`*Name*` for Basic and Intermediate, `***Name***` for Advanced and higher; Part 2 Rule 3.2.1; Canon Amendment 2026-12-15). Rows are never deleted. A change of name is a new Named Move (Part 6 Rule 6.4) and gets its own row; the old row keeps the old name and becomes `Superseded` when the move evolved from it.
 - `Entity File` points at the entry that holds the move's defining block: the first user's character-ledger entry (Section 3, `Signature Named Moves` or `Innate Moves`), or the species, faction or school entry that holds a move no single person owns.
 - `Users` lists every person or group that uses the move, each as a pointer to the entry that holds that user's block. The move block in each of those entries ends with a `Register row` line that points back at this row (Part 6 Rule 6.5.2), so the two always point at each other. A Tier C or Tier D person whose whole ledger record is a registry row is pointed at by that row.
-- `Status` is one of: `Active` (the move is known and available to someone), `Dormant` (known, and no one uses it now), `Lost` (no living practitioner is known), `Superseded` (the move has an evolved successor under Part 6 Rule 6.4; the successor has its own row).
+- `Status` is one of: `Active` (the move is known and available to someone), `Dormant` (known, and no one uses it now), `Lost` (no living practitioner is known), `Superseded` (the move has an evolved successor under Part 6 Rule 6.4; the successor has its own row), `Withdrawn` (the Area that first wrote the move was removed by a rewind, a redraft or a reset; the row is kept for history and drafting ignores it; Canon Amendment 2026-12-15).
 - `Naming Checks` records the Part 6 Rule 6.2 checks settled at the time (the register the name follows, the collision scan and its date, distinctiveness) and, for a name made from 2026-10-08, the move-naming law of Part 42 Rule 42.12.2.3 (Canon Amendment 2026-10-08; no name is grandfathered, Part 42 Rule 42.12.2.3(g); Canon Amendment 2026-12-12). A row entered by backfill, before this register existed, reads `pre-register entry; checks not recorded`.
 - The B and L marks follow Area 5. The Post-Write Ledger Update writes the row, and keeps `Entity File`, `Users`, `Status` and `Last Updated` current.
 
@@ -2055,7 +2055,7 @@ The following additional ledger folder types are defined by other Parts and take
 
 ## Section 13 — Current Condition (L)
 
-*[Detailed form, as Area 2.1 Section 13: emotional (temper), mental, psychological, physical, metaphysical and soul state, the wounds table and the `Debts and limits` line. A non-sentient monster has no psychological or soul line to fill and no debt or limit to record: those three lines read `N/A — non-sentient` (Canon Amendment 2026-12-12). Every field reads `none recorded at story start` until an Area changes it.]*
+*[Detailed form, as Area 2.1 Section 13: emotional (temper), mental, psychological, physical, metaphysical and soul state, the wounds table and the `Debts and limits` line. A non-sentient monster has no psychological or soul line to fill and no debt or limit to record: those three lines read `N/A — non-sentient` (Canon Amendment 2026-12-12). Every field reads `none recorded at story start` until an Area changes it. **A Kind file (a species) needs only the Kind level note** (Canon Amendment 2026-12-15): one line giving the Kind's level state and any wound or mark recorded for the whole Kind, with the lines that cannot apply to a non-sentient monster read `N/A — non-sentient`. The detailed-form lines (temper, mental, physical and metaphysical state, the wounds table) apply to an individual non-sentient monster, whose state a Kind cannot hold.]*
 
 **Last changed:** [Area ref]
 
@@ -2293,7 +2293,7 @@ Every field in every schema template above is classified as one of two types:
 
 **Living Information (L):** Updated after every relevant Area. The `[L — Updated at...]` notation in each section's footer defines the trigger condition for that section's Living fields.
 
-**Part 39 Sections 11 and 12.** Section 11.2 (Signature Set), 11.3 (Contradiction and Cost) and 11.6 (Conditional Drift Map) are Baseline (B), except the "paid on the page at" field of 11.3, which is Living (L) because it is written when the cost is first rendered on the page (Part 39 Standard N39-13): a registered Signature moves only through a logged Section 12 drift event with a named trigger, never by editorial revision. Section 11.1's non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living (L). Section 12 is Living and append-only. Unlike every other B field in this Part, a Part 39 Signature has a second lawful path to change besides Canon Amendment — the Part 39 Area 42 drift mechanism — and that second path is the whole purpose of the Section 11/12 pairing.
+**Part 39 Sections 11 and 12.** Section 11.2 (Signature Set), 11.3 (Contradiction and Cost) and 11.6 (Conditional Drift Map) are Baseline (B), except the "paid on the page at" field of 11.3, which is Living (L) because it is written when the cost is first rendered on the page (Part 39 Standard N39-13): a registered Signature moves only through a logged Section 12 drift event with a named trigger or an author-ruled Section 14 Evolution Entry with a recorded reason (Part 43; an immutable only through the entry), never by editorial revision (Canon Amendment 2026-12-15). Section 11.1's non-signature lines, 11.4, 11.4a, 11.5 and 11.7 are Living (L). Section 12 is Living and append-only. Unlike every other B field in this Part, a Part 39 Signature has a second lawful path to change besides Canon Amendment — the Part 39 Area 42 drift mechanism — and that second path is the whole purpose of the Section 11/12 pairing.
 
 **Section 13.** Section 13 Current Condition, and the Current Condition column of a Tier C or Tier D registry row, are Living (L): the Post-Write Ledger Update writes them after every Area that changes a character's state, whoever caused the change.
 

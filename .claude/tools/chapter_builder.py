@@ -12,7 +12,7 @@
 #
 # The Chapter text file, in order:
 #   *Year 1247, ...*        the Chapter's date line, the first paragraph (Part 41 Area 5)
-#   narration paragraphs    blank-line separated; *"..."* dialogue; ***Move*** bold-italic; **text** bold
+#   narration paragraphs    blank-line separated; *"..."* dialogue; ***Move*** bold-italic (Advanced and higher; Basic and Intermediate moves are *italic*); **text** bold
 #   ---                     a scene break (an Area boundary). Nothing else marks an Area boundary: no Area title,
 #                           no reference code. md: a "---" line. docx: a centred "*   *   *" line.
 #   *Year 1247, ...*        directly after a "---": the date line of that scene, present only when the

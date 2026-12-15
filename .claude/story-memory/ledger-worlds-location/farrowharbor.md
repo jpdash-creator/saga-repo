@@ -35,7 +35,7 @@
 
 ## Section 2 — Spatial Data (B/L)
 
-**Position:** **The southern coast of the Azure Sky Kingdom.** `ledger-worlds-location/azure-sky-kingdom.md` §5.1 fixes the southern frontier as **open plain transitioning to the Lyraen lowland basin**; the coast lies beyond that. **The sea it faces is the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `southern-sea.md`), and **the Lyraen delta lies about 200 km east along the coast** (same ruling; `ledger-worlds-distance/_index.md` DIST-015). **The rest of its coastal geography and the distance from Azorion (a SKETCH, DIST-008) are NOT established** and are not inferred.
+**Position:** **The southern coast of the Azure Sky Kingdom.** `ledger-worlds-location/azure-sky-kingdom.md` §5.1 fixes the southern frontier as **open plain transitioning to the Lyraen lowland basin**; the coast lies beyond that. **The sea it faces is the Southern Sea** (`[ASKED]` Author ruling, 2026-10-18 (map consultation); `southern-sea.md`), and **the Lyraen delta lies about 200 km west along the coast** (Author ruling 2026-12-15, which turned the earlier "east" of the 2026-10-18 ruling round; the 200 km is carried and flagged for author confirmation; `ledger-worlds-distance/_index.md` DIST-015). **The rest of its coastal geography and the distance from Azorion (a SKETCH, DIST-008) are NOT established** and are not inferred.
 **Distance from Key Reference Points (Part 14 CMS):** OPEN-AREA
 **Travel Time from Key Points (Part 15):** SKETCH only: see `ledger-worlds-distance/_index.md` DIST-008.
 **Ambient Energy Class (Part 13 Area 2.3):** OPEN-AREA

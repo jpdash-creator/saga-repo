@@ -202,7 +202,7 @@ Phase 1 is Tier 3 (Part 8: 19th to early 20th century). This box gives the knowl
 
 ### 4.1 — Governance Note
 
-Each of the 14 technology domains (Part 8, Area 2) has domain-specific scientific prerequisites for each of its 20 internal development levels. This Area provides the science governance for each domain's critical threshold levels — specifically, the scientific prerequisites for the leap levels of each domain: usually Levels 5, 8, 11, 15, and 20, or the level where Part 8 places the capability when that differs. These are the major leap points where scientific prerequisites represent genuine paradigm-shift events rather than incremental accumulation. Intermediate levels accumulate scientific understanding within the paradigm established at the preceding threshold. Every heading below uses the Part 8 ladder name for that level.
+Each of the 14 technology domains (Part 8, Area 2) has domain-specific scientific prerequisites for each of its 20 internal development levels. This Area provides the science governance for each domain's critical threshold levels — specifically, the scientific prerequisites for the leap levels of each domain: usually Levels 5, 8, 11, 15, and 20, or the level where Part 8 places the capability when that differs (a block sits at the Part 8 level of the capability it names, not at a higher leap level (Canon Amendment 2026-12-15)). These are the major leap points where scientific prerequisites represent genuine paradigm-shift events rather than incremental accumulation. Intermediate levels accumulate scientific understanding within the paradigm established at the preceding threshold. Every heading below uses the Part 8 ladder name for that level.
 
 ### 4.2 — Type 1: Industrial and Manufacturing Science
 
@@ -212,7 +212,9 @@ Each of the 14 technology domains (Part 8, Area 2) has domain-specific scientifi
 
 **Level 5 (Molecular Nexus):** Layer 3–4 quantum mechanics (full quantum theory required for reliable nanoscale manufacturing); Layer 3 molecular engineering (theoretical framework for molecular assembly); Layer 3 AI science (theoretical framework for autonomous manufacturing system design and control).
 
-**Level 8 (Stellar Fabrication):** Layer 4 materials science (predictive-generative understanding of materials at stellar proximity temperatures and pressures); Layer 3 gravitational physics (theoretical framework for manufacturing in non-trivial gravitational environments including microgravity and high-gravity settings); Layer 3 self-replicating systems theory.
+**Level 6 (Orbital Foundry):** Layer 3 gravitational physics (theoretical framework for manufacturing in non-trivial gravitational environments, including microgravity and high-gravity settings; Part 8 places low-gravity and vacuum manufacturing here). (Canon Amendment 2026-12-15)
+
+**Level 8 (Stellar Fabrication):** Layer 4 materials science (predictive-generative understanding of materials at stellar proximity temperatures and pressures).
 
 **Level 20 (Absolute Forge):** Part 28 authorization required; requires Tier 20 science foundational prerequisites.
 
@@ -230,11 +232,9 @@ Each of the 14 technology domains (Part 8, Area 2) has domain-specific scientifi
 
 **Level 5 (Cognitive Circuit):** Layer 3 control theory (theoretical framework for multi-variable feedback control systems); Layer 3 mechanical engineering science (kinematics and dynamics of complex mechanical systems); Layer 2 AI theory (machine learning at empirical level sufficient for adaptive robotic behavior).
 
-**Level 8 (Interstellar Android):** Layer 3 AI science (autonomous decision-making theory); Layer 3 sensor science (theoretical framework for multi-modal sensing with sufficient precision for autonomous operation); Layer 3 materials science for robotics, with self-repair materials at Layer 2.
+**Level 6 (Autonomous Works):** Layer 3–4 quantum mechanics (nanoscale robotic control requires quantum precision); Layer 3 molecular engineering (controlling nano-robot swarms for medicine and molecular-scale manufacturing requires a molecular-scale theoretical framework); Layer 3 AI at Level 5 or above (nano-robot coordination requires capable autonomous intelligence); Layer 3 self-replicating systems theory (theoretical framework for self-replicating construction robots). Part 8 places nano-robot swarms and self-replicating construction robots at Type 3 Level 6. (Canon Amendment 2026-12-15)
 
-**Level 11 (Galactic Circuit):** Layer 3–4 quantum mechanics (nanoscale robotic control requires quantum precision); Layer 3 molecular engineering (controlling nano-robots requires molecular-scale theoretical framework); Layer 3 AI at Level 10+ (nano-robot coordination requires high-capability autonomous intelligence).
-
-**Level 15 (Liminal Circuit):** Layer 3 AI science at Level 13+ (self-designing systems require AI that can specify its own improved designs); Layer 3 evolutionary systems theory (theoretical framework for directed evolutionary design processes at the engineering level). See Area 6 for ontological governance of Level 15+ robotic autonomy.
+**Level 8 (Interstellar Android):** Layer 3 AI science (autonomous decision-making theory); Layer 3 sensor science (theoretical framework for multi-modal sensing with sufficient precision for autonomous operation); Layer 3 materials science for robotics, with self-repair materials at Layer 2. Layer 3 AI science at Level 7 or above (self-designing systems require AI that can specify its own improved designs; Part 8 Type 4 Level 7 designs its own successors); Layer 3 evolutionary systems theory (theoretical framework for directed evolutionary design processes at the engineering level). Part 8 places self-designing robots at Type 3 Level 8. See Area 6 for ontological governance of self-designing robotic autonomy. (Canon Amendment 2026-12-15)
 
 **Level 20 (Absolute Automation):** Part 28 authorization required.
 
@@ -248,19 +248,19 @@ Critical governance note: AI development is the technology domain with the most 
 
 **Level 7 (Stellar Intelligence):** The Level 7 threshold requires that the civilization has resolved the Level 6 governance questions sufficiently to design systems that exceed the Level 6 capability threshold deliberately. Layer 4 cognitive science (predictive-generative understanding of intelligence at scales beyond any individual biological practitioner). The societal implications of ASI are Part 22 (Faction Law) governance; the scientific prerequisites are Part 10; the capability classification is Part 8.
 
-**Level 11 (Galactic Cognition):** Layer 4 AI theory (theoretical framework for AI systems that span multiple physical nodes across light-minute distances while maintaining cognitive coherence); Layer 3 information physics (the fundamental theoretical challenges of cognition at speeds limited by information transmission delays).
+**Level 11 (Galactic Cognition):** Layer 4 AI theory (theoretical framework for AI systems that span multiple physical nodes across galactic distances while maintaining cognitive coherence); Layer 3 information physics (the fundamental theoretical challenges of cognition at speeds limited by information transmission delays).
 
 **Level 20 (Absolute Mind):** Joint governance with Part 4 required. Part 28 authorization required.
 
 ### 4.6 — Type 5: Medical and Biological Science
 
-**Level 5 (Genetic Architecture):** Layer 3 molecular biology (DNA structure, protein synthesis, genetic regulation); Layer 3 biochemistry (metabolic pathway theory; pharmacological mechanism theory); Layer 2 immunology (systematic understanding of immune system function); Layer 2 cellular biology (cell differentiation and tissue organization).
+**Level 5 (Genetic Architecture):** Layer 3 molecular biology (DNA structure, protein synthesis, genetic regulation); Layer 3 biochemistry (metabolic pathway theory; pharmacological mechanism theory); Layer 2 immunology (systematic understanding of immune system function); Layer 2 cellular biology (cell differentiation and tissue organization). Layer 3–4 genetics (theoretical framework for gene editing at base-pair precision); Layer 3 developmental biology (the science of how organisms develop from single cells; required for regenerative medicine and cellular-level regeneration of organs); Layer 3 stem cell biology (pluripotent cell differentiation and directed tissue growth); Layer 2 nanomedicine foundation (early observations of nanoscale material-cell interactions); Layer 3 neuroscience (neural information encoding, synaptic plasticity and neural network organization at sufficient precision for interface design and non-destructive consciousness substrate mapping); Layer 2 consciousness theory (observational-level understanding, so that interventions do not damage consciousness-related processes). Part 8 places precision gene editing, nanomedicine, neural-computer interfaces and consciousness substrate mapping at Type 5 Level 5. (Canon Amendment 2026-12-15)
 
-**Level 8 (Stellar Medicine):** Layer 3–4 genetics (theoretical framework for gene editing at precision sufficient for therapeutic application; Layer 3 developmental biology — the science of how organisms develop from single cells — required for regenerative medicine); Layer 3 stem cell biology (theoretical framework for pluripotent cell differentiation and directed tissue growth); Layer 2 nanomedicine foundation (early observations of nanoscale material-cell interactions).
+**Level 6 (Nanomedicine):** Layer 3 nanomedicine (theoretical framework for nanoscale material-cell interactions, raised from the Level 5 foundation); Layer 3 cognitive science (how cognitive function maps to neural substrate; required for consciousness transfer and backup); Layer 3 consciousness theory (required to govern consciousness continuity across substrate replacement); Layer 3 substrate-independence science (cognition that operates across different substrates). Part 8 places full biological reconstruction and consciousness transfer at Type 5 Level 6. (Canon Amendment 2026-12-15)
 
-**Level 11 (Galactic Cellular):** Layer 3 neuroscience (theoretical framework for neural information encoding, synaptic plasticity, and neural network organization at sufficient precision for interface design); Layer 3 cognitive science (theoretical framework for how cognitive function maps to neural substrate — required for cognitive enhancement applications); Layer 2 consciousness theory (observational-level understanding of consciousness required to ensure interventions do not inadvertently damage consciousness-related processes).
+**Level 7 (Biosynth Grade):** Layer 3–4 aging biology (the mechanisms of biological aging, including telomere theory, senescence and mitochondrial degradation, sufficient to design systematic anti-aging interventions and indefinite control of cellular aging). Part 8 places biological immortality at Type 5 Level 7. (Canon Amendment 2026-12-15)
 
-**Level 15 (Liminal Genetics):** Layer 3–4 aging biology (theoretical framework for the mechanisms of biological aging — telomere theory, senescence, mitochondrial degradation — sufficient to design systematic anti-aging interventions); Layer 3 consciousness theory (required to govern consciousness continuity across biological substrate replacement); Layer 3 substrate-independence science (theoretical framework for cognition that operates across different biological substrates — required for the most advanced life extension technologies).
+**Level 8 (Stellar Medicine):** Layer 4 genetics and developmental biology (predictive-generative understanding sufficient to design new lifeforms from first principles). Part 8 places the redesign of biological life at Type 5 Level 8; this block extends the Level 5 genetics and developmental biology prerequisites and is marked for the author's confirmation. (Canon Amendment 2026-12-15)
 
 **Level 20 (Absolute Biosynth):** Part 28 authorization required; joint governance with Part 4 for questions of soul-biology interaction.
 
@@ -292,11 +292,11 @@ Energy is the most scientifically demanding domain at the highest tiers. Every m
 
 Military science prerequisites are in most cases derivative of prerequisites in other domains — military technology requires the underlying science of whatever physical principles its weapons and defenses employ. The specific scientific prerequisites unique to military science are:
 
-**Level 5 (Electronic Warfare):** Layer 3 ballistics and guided weapons science (theoretical framework for precision guidance systems, terminal ballistics, and area-effect weapons design); Layer 2 electronic warfare science (early observations of electronic signal disruption); Layer 3 directed energy theory (theoretical framework for coherent energy beam propagation, atmospheric interaction, and targeting through turbulent media); Layer 3 materials science for energy absorption/reflection (theoretical framework for armor and shielding against directed energy weapons).
+**Level 5 (Electronic Warfare):** Layer 3 ballistics and guided weapons science (theoretical framework for precision guidance systems, terminal ballistics, and area-effect weapons design); Layer 2 electronic warfare science (early observations of electronic signal disruption); Layer 3 directed energy theory (theoretical framework for coherent energy beam propagation, atmospheric interaction, and targeting through turbulent media); Layer 3 materials science for energy absorption/reflection (theoretical framework for armor and shielding against directed energy weapons). Layer 3 AI science at Level 5 (required for autonomous weapons systems and battlefield AI; Part 8 places them at Type 8 Level 5). (Canon Amendment 2026-12-15)
 
 **Level 8 (Interstellar Corps):** Layer 4 stellar physics (required to design weapons that harness stellar energies or target stellar systems); Layer 3 planetary engineering science (required to design and defend against planetary-scale weapons).
 
-**Level 9 (Multi-Star Defense):** Layer 3 AI science at Level 9+ (required for autonomous tactical systems); Layer 3 network warfare theory (theoretical framework for attacks on information infrastructure at civilization scale).
+**Level 9 (Multi-Star Defense):** Layer 3 network warfare theory (theoretical framework for attacks on information infrastructure at civilization scale).
 
 **Level 20 (Absolute Defense):** Part 28 authorization required.
 
@@ -328,9 +328,9 @@ Military science prerequisites are in most cases derivative of prerequisites in 
 
 **Level 5 (Planetary Shaping):** Layer 3 atmospheric science (theoretical framework for planetary atmosphere chemistry, dynamics, and energy balance — required for managing human environments on a planetary scale); Layer 3 ecological science (theoretical framework for ecological systems as functional infrastructure — required for managing food production, water cycles, and biological resource systems); Layer 3 climate science (theoretical framework for planetary energy balance and the engineering of it).
 
-**Level 8 (Multi-World Shaping):** Layer 3–4 planetary science (theoretical framework for planetary atmospheric modification — the science of what happens when you deliberately change a planet's atmospheric composition, pressure, and energy balance over centuries); Layer 3 bioengineering ecology (theoretical framework for introducing biological systems to new planetary environments and managing their spread and evolution deliberately).
+**Level 6 (Geoformed World):** Layer 3–4 planetary science (theoretical framework for planetary atmospheric modification: the science of what happens when you deliberately change a planet's atmospheric composition, pressure and energy balance over centuries); Layer 3 bioengineering ecology (introducing biological systems to new planetary environments and managing their spread and evolution deliberately). Part 8 places full planetary terraforming at Type 11 Level 6. (Canon Amendment 2026-12-15)
 
-**Level 11 (Spiral Arm Shaping):** Layer 4 planetary science (predictive-generative understanding of planetary system dynamics at sufficient precision to plan terraforming of multiple worlds with known interaction effects); Layer 3 large-scale biological engineering (theoretical framework for directing ecosphere development across multiple worlds simultaneously).
+**Level 8 (Multi-World Shaping):** Layer 4 planetary science (predictive-generative understanding of planetary system dynamics at sufficient precision to plan terraforming of multiple worlds with known interaction effects); Layer 3 large-scale biological engineering (directing ecosphere development across multiple worlds simultaneously). Part 8 places biosphere design across multiple planetary systems at Type 11 Level 8. (Canon Amendment 2026-12-15)
 
 **Level 15 (Liminal Ecology):** Layer 4 stellar physics (understanding star-system evolution as an engineering problem); Layer 3 megastructure environmental science (theoretical framework for managing the thermal and radiative environment of a stellar system under active megastructure construction).
 
@@ -352,9 +352,9 @@ CI Technology (Type 12) is the only domain where scientific prerequisites are in
 
 ### 4.14 — Type 13: Sensory and Detection Science
 
-**Level 5 (Deep Sonar):** Layer 3 electromagnetic spectrum science (theoretical framework for all bands of the electromagnetic spectrum and their interaction with matter — enabling the design of detectors across the full spectrum); Layer 3 signal processing science (theoretical framework for extracting information from weak or noisy signals).
+**Level 5 (Deep Sonar):** Layer 3 electromagnetic spectrum science (theoretical framework for all bands of the electromagnetic spectrum and their interaction with matter — enabling the design of detectors across the full spectrum); Layer 3 signal processing science (theoretical framework for extracting information from weak or noisy signals). Layer 3–4 quantum mechanics (theoretical framework for quantum-limited sensing, using quantum systems to detect phenomena at or near the Heisenberg limit; Part 8 places quantum sensing at extreme precision at Type 13 Level 5). (Canon Amendment 2026-12-15)
 
-**Level 8 (Interstellar Detection):** Layer 3–4 quantum mechanics (theoretical framework for quantum-limited sensing — using quantum systems to detect phenomena at or near the Heisenberg limit); Layer 3 gravitational wave science (theoretical framework for gravitational wave detection and interpretation — required for detecting gravity-wave-emitting events such as stellar mergers and black hole collisions).
+**Level 8 (Interstellar Detection):** Layer 3 gravitational wave science (theoretical framework for gravitational wave detection and interpretation — required for detecting gravity-wave-emitting events such as stellar mergers and black hole collisions).
 
 **Level 11 (Galactic Detection):** Layer 3 quantum field theory (detecting vacuum fluctuations and quantum field properties requires Layer 3 QFT); Layer 2 dark matter detection science (early observations of dark matter's detectable interactions with ordinary matter).
 
@@ -484,9 +484,9 @@ A theoretical class — the transfer of not just cognitive patterns but the cult
 **Type DC-3 — Digital Cultivation:**
 The theoretical possibility of a DC-1 copy that initiates cultivation development independently. Canonical determination: DC-1 copies can develop cultivation over time IF they exist in a cultivation-sufficient environment and the cognitive patterns transferred include the practitioner's cultivation insight (Cultivation Heart, Part 4, Area 3). The cultivation progress begins from zero — the copy does not inherit the original's cultivation realm. The soul that develops is a new soul, not a continuation of the original. This is canonical and does not require Part 28 authorization.
 
-### 6.4 — Robotic Ontology at Levels 15–20
+### 6.4 — Robotic Ontology at Levels 8–20
 
-High-level autonomous robotic systems (Automation Type 3, Levels 15–20) that develop self-designing and self-modifying capability do not acquire cultivation soul properties through technological development alone, regardless of capability level. The canonical determination: robotic systems are not cultivation soul candidates unless cultivation soul foundation has been explicitly provided through cultivation-technology integration at Type 12 Level 15+ with Part 28 authorization. For Type 3 Level 19–20 autonomous systems that reach what their civilization classifies as genuine self-determination: they are classified as S4 under AI ontology governance (Area 6.2) rather than as cultivation equivalents.
+High-level autonomous robotic systems (Automation Type 3, Levels 8–20; Part 8 places self-designing robots at Level 8) (Canon Amendment 2026-12-15) that develop self-designing and self-modifying capability do not acquire cultivation soul properties through technological development alone, regardless of capability level. The canonical determination: robotic systems are not cultivation soul candidates unless cultivation soul foundation has been explicitly provided through cultivation-technology integration at Type 12 Level 15+ with Part 28 authorization. For Type 3 Level 19–20 autonomous systems that reach what their civilization classifies as genuine self-determination: they are classified as S4 under AI ontology governance (Area 6.2) rather than as cultivation equivalents.
 
 ### Cross-References (Area 6 — Area-Specific)
 
@@ -557,7 +557,7 @@ Cultivation lineages have independently developed sophisticated scientific under
 **Examples of Cultivation Knowledge that constitutes Part 10 scientific prerequisites:**
 - The qi flow mechanics developed by Formation Array design traditions contain genuine fluid dynamics and geometric physics applicable to Energy domain Level 8–12 prerequisites
 - Soul sense-based materials assessment traditions (used in relic crafting) contain empirical materials science that contributes to Type 14 Level 6–10 prerequisites
-- Cultivation medicine's understanding of biological qi flow maps onto circulatory and neural system science at Type 5 Level 8–11 prerequisites
+- Cultivation medicine's understanding of biological qi flow maps onto circulatory and neural system science at Type 5 Level 5–6 prerequisites (Canon Amendment 2026-12-15)
 
 The canonical principle: cultivation knowledge is science. It is not mysticism. A civilization that has extensively developed cultivation knowledge has, in the process, developed genuine scientific prerequisites in the overlapping domains — whether or not it also has technology science in those domains.
 

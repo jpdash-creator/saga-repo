@@ -20,16 +20,18 @@ Corresponds to canon command `[NEXT PHASE]` (C-9). The total phase count for the
 explicitly undetermined ("TBD") per canon — this is a major, rare transition, not a
 routine navigation step, hence explicit-invocation-only.
 
-**Note.** The Phase 2 spec chain (Section Spec, Novel-Part Spec, Chapter Spec) waits until Part 30 is expanded for Phase 2: no Phase Spec exists, `/section-spec` refuses a Section that Part 30 has no entry for, and Step 4's Chapter Spec build below is refused by the chain rule (Part 38 Rules 9.1.1 and 9.1.4) until the incoming Section Spec and Novel-Part Spec exist. This command closes Section 8 itself: it runs the Section-close reviews and asks the three completion confirmations once each, in the order Chapter, then Novel-Part, then Section (Part 38 Rule 9.7.3). A completion the author already made with `/part-spec complete` or `/section-spec complete` is not asked again.
+**Note.** The Phase 2 spec chain (Section Spec, Novel-Part Spec, Chapter Spec) waits until Part 30 is expanded for Phase 2: no Phase Spec exists, `/section-spec` refuses a Section that Part 30 has no entry for, and Step 4's Chapter Spec build below is refused by the chain rule (Part 38 Rules 9.1.1 and 9.1.4) until the incoming Section Spec and Novel-Part Spec exist. The missing incoming specs do not stop this command (author ruling, Canon Amendment 2026-12-15): it checks only that the incoming Phase exists in Part 30, does everything it can, and closes by telling the author that the new Phase's specs still need to be built with `/section-spec` (then `/part-spec` and `/chapter-spec`) before any writing. This command closes Section 8 itself: it runs the Section-close reviews and asks the three completion confirmations once each, in the order Chapter, then Novel-Part, then Section (Part 38 Rule 9.7.3). A completion the author already made with `/part-spec complete` or `/section-spec complete` is not asked again.
 
 ## Sequence
 
 1. Confirm all 8 Sections of the current Phase are complete and audited clean. The chain check
    (reads only, as `/next-chapter`, `/next-part` and `/next-section` do): the closing Section's
    Section Spec, its current Novel-Part Spec and its current Chapter Spec are each `CONFIRMED` or
-   `COMPLETED`, and the incoming Phase's Section 1 Section Spec and first Novel-Part Spec exist
-   (Step 5 reads Section 1's Epigraph from that Section Spec); a missing or `DRAFT` link stops the
-   command and names the command to run. Then run the Section-close reviews of the Phase's final
+   `COMPLETED`; a missing or `DRAFT` link in the closing Section's chain stops the
+   command and names the command to run. The incoming Phase's specs are not checked here: this step
+   checks only that the incoming Phase exists in Part 30 (a Phase with no Part 30 entry stops the command),
+   and a missing Section 1 Section Spec or first Novel-Part Spec does not stop it (author ruling, Canon Amendment 2026-12-15;
+   Steps 4 and 5 below say what then happens). Then run the Section-close reviews of the Phase's final
    Section by reference to `/next-section` steps 2 (CDL-2 running aggregate), 2a (Check #21
    Section-close behavior review, POV report, Owed Beats line and chain report), 2b (session-end
    FCIA + ALCA Mode B audit chain) and 2c (independent reader pass), launched together as
@@ -52,7 +54,11 @@ routine navigation step, hence explicit-invocation-only.
    then Novel-Part, then Section (the `/chapter-spec`, `/part-spec` and `/section-spec`
    **complete** flows: their checks, their questions and the author's confirmation, and the
    drafted summaries; nothing is written yet; one already `COMPLETED` is skipped). The Chapter
-   questions come first, then the Novel-Part's, then "Has this Section finished?". Then build the incoming Chapter's spec via the
+   questions come first, then the Novel-Part's, then "Has this Section finished?". **If the incoming
+   Section 1 Section Spec or first Novel-Part Spec does not exist**, the Chapter Spec build is refused by the chain
+   rule: do not stop. On the author's confirmation of the three completions, write them (what `complete`
+   writes) as their own write step, refresh the Coverage cells, and go to the closing message below Step 5 without running Step 5.
+   Otherwise build the incoming Chapter's spec via the
    `/chapter-spec` **build** flow — full consultation through `[CONFIRM SPEC]`,
    establishing the Chapter's title, purpose, Area breakdown and each Area's block
    (Part 38 section 2.4: its size target of 1,600, 1,800 or 2,000 words (in a `whole` Chapter the standing 3,000 with its 0.72 stretch, Rule 2.3.9, unless the author states another), its pacing, whether it is
@@ -67,7 +73,7 @@ routine navigation step, hence explicit-invocation-only.
    written at that `[CONFIRM SPEC]`, in the same write step. A Phase advance opens a new Chapter as surely as
    `/next-chapter` does, so the same obligation binds here (Part 38 Story Specification
    Law; `.claude/guardrails/ledger/guardrail-story-spec-law.md`).
-5. Run the writer that the incoming Chapter Spec's Build mode names. By default (Build mode `whole`,
+5. Only when the incoming Chapter Spec exists and is confirmed, run the writer that the incoming Chapter Spec's Build mode names. By default (Build mode `whole`,
    the default for a new spec) run `/create-chapter` for the new Phase's opening Chapter, with
    `--first-of-phase` and `--first-of-section` for `chapter_builder.py`. Run `/next-area` for the opening
    Area, with `--first-of-phase`, `--first-of-section` and `--first-of-chapter` (the writers'
@@ -80,6 +86,13 @@ routine navigation step, hence explicit-invocation-only.
    10.3.1). The size targets and pacing are carried from the Chapter Spec and are not asked again. The
    new Section 1's CDL-2 tracker does not exist yet: area-scorer creates it from its template at the
    first scored Chapter or Area.
+
+## Closing message when the incoming specs are missing
+
+When the incoming Phase's Section 1 Section Spec or first Novel-Part Spec was missing, finish by telling the author
+that the new Phase's specs still need to be built before anything is written: run `/section-spec` for Section 1 of the new Phase,
+then `/part-spec`, then `/chapter-spec`, and then the writer (`/create-chapter` or `/next-area`). The Title Page epigraph
+lines are read at that time, when the specs exist. Nothing of the incoming Phase is written by this command in that case.
 
 ## Failure/abort
 

@@ -110,4 +110,4 @@ This governs numeric compliance too. Where satisfying a number would make the pr
 — padding to reach a floor, cutting a living beat to clear a ceiling, inserting a quota-filler
 to satisfy a counter — **the number yields**: the prose stands and the reading is recorded as
 information under `.claude/guardrails/quality/guardrail-threshold-consultation.md`, never resolved in the number's
-favour by default.
+favour by default. The Area size range and the whole-Chapter word band are structural limits, not numbers that yield: a count outside either blocks (Canon Amendment 2026-12-15).

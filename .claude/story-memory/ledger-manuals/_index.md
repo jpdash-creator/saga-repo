@@ -108,7 +108,7 @@ Kingdom rows: a Common manual has an Azorion row and a Gale row (and may have a 
 - `cultivation/kits.csv`: the `character-kits.csv` header (cultivation axis: `CMAN-` and `PCM-` manual IDs only)
 - `cultivation/characters-ext.csv` (not written yet): `char_id,soul_rung,soul_types,heart_level,healer`
 
-Values: `origin` is `Common`, `Azorion`, `Gale`, `Brackenhold`, `Personal` or `Olympus`. `realm_band` is `M1 M2 XT CF DV` (Mortal Tier 1, Mortal Tier 2, Xiantian, Core, Divine). `move_type` is `Basic Intermediate Advanced Elite Signature Fusion Catastrophic Mythic`. `status` is `Active Dormant Lost Superseded`. `first_area` reads `Not yet established` until an Area writes the name. `assign_status` is `ASKED` or `DERIVED`. CSV cells hold plain text with no bold or italic marks; prose adds them (manual title italic, move name bold-italic).
+Values: `origin` is `Common`, `Azorion`, `Gale`, `Brackenhold`, `Personal` or `Olympus`. `realm_band` is `M1 M2 XT CF DV` (Mortal Tier 1, Mortal Tier 2, Xiantian, Core, Divine). `move_type` is `Basic Intermediate Advanced Elite Signature Fusion Catastrophic Mythic`. `status` is `Active Dormant Lost Superseded`. `first_area` reads `Not yet established` until an Area writes the name. `assign_status` is `ASKED` or `DERIVED`. CSV cells hold plain text with no bold or italic marks; prose adds them (manual title italic, move name by grade: Basic and Intermediate italic, Advanced and higher bold-italic).
 
 ## Composition and move counts
 

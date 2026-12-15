@@ -123,7 +123,9 @@ Chapter before); the earlier Area is read, never batched.
    non-canonical (Living fields that only the archived Areas established roll back, and so
    does a behavioral drift whose Area is archived, under Part 39 Rule 39.41.6.1: its
    Section 12 entry is marked `rolled back`, never deleted, and a Permanent drift's prior
-   value returns to Section 11 from the superseded-behaviors table; the Chapter's calendar rows
+   value returns to Section 11 from the superseded-behaviors table; the Section 14 Evolution
+   Entries recorded from the archived Areas are removed, with a line on the Reset note, and entries
+   from earlier kept Areas stay (Part 39 Rule 39.41.6.1 step 5; Canon Amendment 2026-12-15); the Chapter's calendar rows
    (its Chapter row and Area rows) are removed, the Novel-Part, Section and
    Phase rollups and the Current Position block (the Open Chapter and the Open Chapter's recorded
    window, First to Latest) of `ledger-worlds-calendar/_index.md` are

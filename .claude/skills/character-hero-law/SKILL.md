@@ -585,7 +585,7 @@ Every hero develops a distinctive **combat signature** — a recognizable style 
 - **Primary Approach:** Aggressive pressure / reactive counter / ambush and concealment / endurance attrition / battlefield control
 - **Technique Philosophy:** Power-first / technique-first / soul-combined / affinity-expressive / body-primary
 - **Combat Emotional State:** Cold and calculating / intensely passionate / dissociated and mechanical / joyful and expressive / grimly efficient
-- **Signature Moves (Part 6):** The Named Moves that define the hero's combat expression — bolded per Part 2 formatting mandate
+- **Signature Moves (Part 6):** The Named Moves that define the hero's combat expression — marked by grade per Part 2 Rule 3.2.1 (Basic and Intermediate italic only, Advanced and higher bold-italic; Canon Amendment 2026-12-15)
 
 ### 10.3 — Hero Combat Growth
 

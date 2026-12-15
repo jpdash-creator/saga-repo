@@ -9,7 +9,7 @@
 faction, guild, event, institution, or any other entity type — **MUST be named in that same
 Area** if ANY of the 5 prongs holds:
 
-1. it **speaks**;
+1. ~~it speaks~~ (removed, Canon Amendment 2026-12-15): speech alone never requires a name; an unnamed person who speaks needs no ledger row and no Tier D row and is governed by their type (Part 19 Rule 19.9.1.3; Part 28 Rule 20.2 prong 1; Part 39 Rule 39.4.3.1a). A named character who speaks still needs a registration. The prong stays numbered so the other four keep their numbers;
 2. it **acts with story-state consequence**;
 3. it **recurs** and the story makes it matter (a sign among others, Part 28 Rule 20.2 prong 3; the name is given at the recurrence and is never a revision of the earlier unit; Canon Amendment 2026-12-12);
 4. an **IE/CSS/PIS event, relationship bond, or ledger obligation attaches** to it;
@@ -171,7 +171,7 @@ A Named Move is not a named item (it is always named: Basic and Intermediate in 
 - **Where it is checked.** Gate 1 Check #17(b) reads each new move name in a draft against the law as the
   entity-type convention for moves, in the Area 20.3 sequence, and a departure blocks like any naming departure. The
   Part 6 Area 6.2 patterns and their three-word-and-longer examples are illustrations and set no minimum length.
-- **Nothing is grandfathered.** The one name written before the amendment that did not meet the law was renamed by the author's decision of 2026-12-11: Varys's personal move now reads ***Lustrous Foible***, a name that meets the law (Canon Amendment 2026-12-12).
+- **Nothing is grandfathered.** The one name written before the amendment that did not meet the law was renamed by the author's decision of 2026-12-11: Varys's personal move now reads *Lustrous Foible*, a name that meets the law (Canon Amendment 2026-12-12).
   Its former name is not kept. A name already
   written in a confirmed Area is never replaced (Rule 20.3 and Area 3.4).
 - **Naming is not a cost** (Rule 20.9) applies to moves as to every entity: the register row, the collision scan and

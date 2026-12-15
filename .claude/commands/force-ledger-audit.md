@@ -149,7 +149,8 @@ writes a Section Spec or a Novel-Part Spec. Its steps:
    **Manual Ledger** (Part 42 Rules 42.12.5.1 and 42.11.8.1): for a manual-borne move name the Area first
    writes, set `first_area` in its CSV row and add its full row to `ledger-named-moves/_index.md`; for a manual
    title first written, set `first_area` in the manual's CSV row and add its pointer row to
-   `ledger-named-items/_index.md`; keep `character-kits.csv` and `characters.csv` to what the Area shows;
+   `ledger-named-items/_index.md`; keep `character-kits.csv`, `cultivation/kits.csv` (a cultivation manual, `CMAN-` or `PCM-`) and `characters.csv` to what the Area shows
+   (Rules 42.10.10.1 and 42.11.8.1; Canon Amendment 2026-12-15);
    then run `validate` (Rule 42.10.10.2).
 3. **Section 10 row.** Add the Canon Events Log row for the Area to each entity it changed.
 4. **Section 12.** Append the drift entry for each behavioral drift the Area executed, and edit
@@ -189,7 +190,8 @@ Section whose spec returns from `COMPLETED` to `CONFIRMED` is reopened there (it
 `OPEN`); the Baseline tables are not touched. The same pass rolls the Manual Ledger back (Part 42 Rule
 42.10.10.3): on the rows the archived or deleted Areas (or the old text of a revised Area) first wrote,
 `first_area` returns to `Not yet established`, and the rows that text added to `ledger-named-moves` and
-`ledger-named-items` for them are removed; `/restore-archive` reverses this. The rollback carries the
+`ledger-named-items` for them are marked `Withdrawn` and never deleted (kept for history, ignored by drafting;
+Canon Amendment 2026-12-15); `/restore-archive` reverses this. The rollback carries the
 `COMPLETED` rule (Part 38 Rule 9.8.1): a `COMPLETED` Chapter Spec whose rows roll back returns to
 `CONFIRMED`; a `COMPLETED` Novel-Part Spec returns to `CONFIRMED` when any Chapter Spec of it is no
 longer `COMPLETED`, and a `COMPLETED` Section Spec likewise when any Novel-Part Spec of it is no longer

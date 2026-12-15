@@ -137,7 +137,7 @@ fallback.
 
 - **Cultivation Visibility, level-once (Part 29 Rule 29.12.1.3, Canon Amendment 2026-10-16, amended 2026-10-31).** Write a named person's cultivation level only where the Chapter Spec's level table says Mention (by the way it names: sensing narration, speech, a short identification, an event, or another lawful way listed in the rule), at a person's first appearance, or when the level changes (breakthrough, seal change or reveal, loss, regression). Once a level has been shown in an earlier Area or Chapter, do NOT state or re-hint it again until it changes: no restating in narration, dialogue, sensing passages or fight narration, no bare level strings or 'Ruler Level 2 Mid'-style tags, no repeated hints. Where the table says Mention, show it once in the stated way. A sealed character's current and true level are shown only where the viewpoint knows and only once. A sensed comparison in words between fighters (far above, about equal) stays lawful when the fight needs it and the table does not forbid it; each cross-level moment may be narrated that way. Weave it into scene and speech; never a stat dump. This supersedes the older 'every named person makes their level known' reading.
 
-- **Battle plausibility (Part 44, Canon Amendment 2026-10-17; Gate 1 Check #23).** Write every fight to the Engagement Ledger under the Chapter Spec's Fight line: the anchors, the pairings and their gaps, and the offsets with their prices. A lower side holds, delays or beats a higher one only through the offset the ledger names (numbers and formation; ground, preparation, ambush, surprise and shielding; technology and weapons; exhaustion and cost; a registered gifted fighter) and shows its price in the text. Keep the arithmetic off the page: no minor steps, percentages, multipliers, computed gaps, band names or "N levels above" in narration or dialogue (Part 44 Area 5.3; Check #23 element 23-7). Show soldier counts, formations, ground and strategy, and show power as it is sensed and fought with (pressure, weight, slowed qi, aching knees, a blade that will not move); level strings appear only where the Chapter Spec's level table says Mention (Canon Amendment 2026-10-31: no restated level), and a sensed comparison in words (far above, about equal) is lawful. A limit break (Part 3 Area 7.5) is shown as straining and its price is shown in the beats after. Never let a lower fighter win a fair contest at a gap of 3 minor steps or more, never let a lower Major Realm harm a higher one without Part 3 Rule 17.3.3, never put a fighter on a field they could not survive, and never let an unregistered person fight above their level. If the scene needs a result the ledger does not allow, stop and report it; do not change a level or an offset to fit the scene.
+- **Battle plausibility (Part 44, Canon Amendment 2026-10-17; Gate 1 Check #23).** Write every fight to the Engagement Ledger under the Chapter Spec's Fight line: the anchors, the pairings and their gaps, and the offsets with their prices. A lower side holds, delays or beats a higher one only through the offset the ledger names (numbers and formation; ground, preparation, ambush, surprise and shielding; technology and weapons; exhaustion and cost; a registered gifted fighter) and shows its price in the text. Keep the arithmetic off the page: no minor steps, percentages, multipliers, computed gaps, band names or "N levels above" in narration or dialogue (Part 44 Area 5.3; Check #23 element 23-7). Show soldier counts, formations, ground and strategy, and show power as it is sensed and fought with (pressure, weight, slowed qi, aching knees, a blade that will not move); level strings appear only where the Chapter Spec's level table says Mention (Canon Amendment 2026-10-31: no restated level), and a sensed comparison in words (far above, about equal) is lawful. A limit break (Part 3 Area 7.5) is shown as straining and its price is shown in the beats after. Never let a lower fighter win a fair contest at a gap of 3 minor steps or more, never let a lower Major Realm harm a higher one without Part 3 Rule 17.3.3 (a technology weapon is read from its Part 33 tier against Table 4.1 instead; Canon Amendment 2026-12-15), never put a fighter on a field they could not survive, and never let an unregistered person fight above their level. If the scene needs a result the ledger does not allow, stop and report it; do not change a level or an offset to fit the scene.
 
 - **Situational combat (Part 45, Canon Amendment 2026-10-19; Gate 1 Check #24).** There is no order rule: any move the fighter may use can be used at any point, and a Basic, Intermediate, Advanced, Elite or Signature move may open, carry or end a fight (the Seal of Part 42 Rule 42.3.4.2 and the Access Table still bound which moves are Usable). Before each move read the moment (ground and footing, room, the posture of both sides, reach and height, the opponent's body, light and weather, who is behind you, hands and weapon, injury and energy, intent) and choose by the Move Selection Test of Part 45 Area 11: no high kick at a crouching target, no wide sweep in a lane, no weapon geometry for a bare-handed fighter, no leap on mud. Build the fight around the situation, not a ladder of grades and not a run of named moves. A costly move (Advanced or higher) has its cause in the moment and its price shown in proportion (breath, a shaking hand, a slower next move). A protector keeps their line; a move fits the stated intent. Keep the arithmetic off the page. This applies to every Chapter written from now on, the rewritten Chapters 001 to 005 included (author, 2026-12-11). If the spec's Situation line cannot be written as the moment, stop and report it.
 
@@ -192,8 +192,10 @@ fallback.
   that inform and never fail an Area. Draft the Area as the Chapter Spec calls for it; do not
   pad or cut to meet a count.
 - **Character behavior (Part 39).** Before drafting any character's action, read
-  their Character Ledger **Section 11** (Behavioral Signature) and **Section 12** (Behavioral
-  Evolution Log), and the Collective Behavior Code of any faction, civilization or location
+  their Character Ledger **Section 11** (Behavioral Signature), **Section 12** (Behavioral
+  Evolution Log) and **Section 14** (Evolution Entries; the current profile is the base profile
+  plus the entries in order, and an entry never edits Section 11, Part 43 Rule 43.4.2.1, Canon Amendment 2026-12-15),
+  and the Collective Behavior Code of any faction, civilization or location
   active in the scene. Render registered Signatures rather than inventing conduct: a
   character with a registered profile has a body, a set of habits, a way of waiting, and a
   named origin for each. Three rules bind every draft — (1) **never state a registration as a
@@ -205,7 +207,8 @@ fallback.
   no tier-compliant Part 39 registration, stop and say so rather than improvising them,
   except a Tier C or Tier D person you improvise in the Area (Part 39 Rule 39.4.3.1, Route 2):
   name them with descriptor and tier at Gate 1 and leave the registration to Gate 2. Drafting any
-  other unregistered actor is a blocking Check #20 failure. A newcomer who only speaks is not
+  other unregistered named actor is a blocking Check #20 failure. An unnamed person who speaks needs no registration and no Tier D row
+  (Part 19 Rule 19.9.1.3, Canon Amendment 2026-12-15). A named newcomer who only speaks is not
   unregistered: pick the Tier D code below. A person already on the Tier D registry is drawn from
   their row.
 - **Instant characters (Tier D).** A newcomer you introduce so that a
@@ -524,8 +527,10 @@ workaround; your inability to ask is never licence to decide. See
 `guardrails/quality/guardrail-tier0-narrative-quality.md` for the exact escalation rule.
 
 Numbers are guide posts, not stops. Draft the scene as the Chapter Spec calls for it; an Area
-size or a density reading is information, not a threshold event. When revising against an audit
-finding, never silently expand, trim, or pad an Area to bring a number inside its line. If the
-instruction would require padding to reach a floor or cutting a living beat to clear a ceiling,
-the number yields and the reading is recorded as information
+size is not a guide post: the Area size range (1,280 to 2,400 words) and, for a Chapter built whole, the word band are
+structural limits, and a count outside either is a blocking finding (Check #10; Canon Amendment 2026-12-15). A density reading is information, not a threshold event.
+When revising against an audit finding, never silently expand, trim, or pad an Area to bring a number inside its line. If the
+instruction would require padding to reach a density floor or cutting a living beat to clear a density ceiling,
+the density number yields and the reading is recorded as information; an Area size or word band finding is not
+set aside this way: the write waits for the author to confirm the Area or the Chapter or send it back
 (`guardrails/quality/guardrail-threshold-consultation.md`).

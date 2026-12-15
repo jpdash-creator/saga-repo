@@ -40,7 +40,9 @@ Phase's Area files (all its Sections/Novel-Parts/Chapters, `chapter-NNN/area-NN.
    against the now-shorter written record. A behavioral drift whose Area was deleted is undone
    the same way (Part 39 Rule 39.41.6.1): its Section 12 entry is marked `rolled back`, never
    deleted, and a Permanent drift's prior value returns to Section 11 from the
-   superseded-behaviors table. The calendar ledger rolls back with it (Part 41 Area 9, The
+   superseded-behaviors table. The Section 14 Evolution Entries recorded from the deleted Areas
+   are removed, with a line on the Reset note, and entries from earlier kept Areas stay (Part 39
+   Rule 39.41.6.1 step 5; Canon Amendment 2026-12-15). The calendar ledger rolls back with it (Part 41 Area 9, The
    calendar ledger, resets and rewinds): every recorded row of the Phase in
    `ledger-worlds-calendar/_index.md` (its Section, Novel-Part, Chapter and Area rows)
    is removed, the Phase row is recomputed, and the Current Position block is rewritten from the

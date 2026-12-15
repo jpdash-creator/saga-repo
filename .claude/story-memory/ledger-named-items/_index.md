@@ -41,7 +41,7 @@
 > | What the story names | Form in the prose | Where it is recorded |
 > |---|---|---|
 > | A named item (this register) | italic | this register, plus its home entry where it has one (below) |
-> | A Named Move, Technique or Cultivation Practice | bold-italic (Part 2 Rule 3.2.1) | `ledger-named-moves` (the one generic register of Named Moves, Part 6 Rule 6.5), and the user's own character-ledger entry (Section 3) or the species entry's innate move catalog |
+> | A Named Move, Technique or Cultivation Practice | by grade: Basic and Intermediate italic only, Advanced and higher bold-italic (Part 2 Rule 3.2.1, as amended 2026-12-15) | `ledger-named-moves` (the one generic register of Named Moves, Part 6 Rule 6.5), and the user's own character-ledger entry (Section 3) or the species entry's innate move catalog |
 > | A cultivation level designation | bold-italic (Part 2 Rule 3.2.1a) | not a name; recorded as a level in the character ledger |
 > | A Named Relic, Named Artifact, formation array or energy resource cache | italic (Part 12 Rule 2.2.3) | this register (Types relic or artifact, formation array, energy cache), plus its home entry in `ledger-energy-relics-artifacts` |
 > | A person | as written today | the character ledgers |
@@ -86,9 +86,9 @@
 > - `Dormant`: the item exists and is out of use.
 > - `Lost`: the item exists and no one knows where it is.
 > - `Destroyed`: the item no longer exists.
-> - `Withdrawn`: the item is no longer made or used; it has been taken out of service.
+> - `Withdrawn`: the item is no longer made or used; it has been taken out of service. The word also marks a row whose first Area was removed by a rewind, a redraft or a reset: the row is kept for history and drafting ignores it (the Pre-Write Ledger Check does not treat it as a registered item); if a later Area writes the name again, that Area's pass sets the row back to `Active` and fills its First Area Appearance, and adds no duplicate row. `/restore-archive` returns the row to the status the archived Area wrote (Canon Amendment 2026-12-15).
 >
-> A row is never deleted. When the Area that first wrote an item is removed by a rewind, a redraft or a reset, the reconciliation returns that row's First Area Appearance to `Not yet established` and keeps the row, as every other ledger keeps its entities (the reset script does the same to the cell). A name changes only by Canon Amendment on the author's word (Part 28 Rule 20.8.2(d)); the old name then moves to Aliases.
+> A row is never deleted. When the Area that first wrote an item is removed by a rewind, a redraft or a reset, the reconciliation returns that row's First Area Appearance to `Not yet established`, sets its Status to `Withdrawn` and keeps the row, as every other ledger keeps its entities (the reset script does the same to the cell). A name changes only by Canon Amendment on the author's word (Part 28 Rule 20.8.2(d)); the old name then moves to Aliases.
 
 > **Update Protocol:** Per `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 Threshold O-4 and Part 28 Rule 20.8.4:
 > - **New Row Trigger:** any Area that writes a named item, including a name that appears once and a name that appears only in speech, requires a new row at Gate 2, made by the Post-Write Ledger Update after `[CONFIRM WRITE]`. There is no significance test. A name that exists only in a spec, or in a draft discarded by `[SKIP WRITE]`, is not entered.
@@ -103,7 +103,7 @@
 > - A status change: lost, found, destroyed, withdrawn, back in use
 > - A new alias used in an Area
 > - A Canon Amendment of a name (old name to Aliases)
-> - A rewind, redraft or reset that removes the Area that first wrote an item (First Area Appearance returns to `Not yet established`)
+> - A rewind, redraft or reset that removes the Area that first wrote an item (First Area Appearance returns to `Not yet established`; Status becomes `Withdrawn`)
 
 > **Not entered here:**
 > - A name that appears only in a spec. Specs never establish canon (Part 38 Rule 1.3.2); a name proposed in a spec is a proposal, tagged `proposed` in a Chapter Spec and a working label above Chapter grain, and it enters this register at the Gate 2 of the Area that first writes it.

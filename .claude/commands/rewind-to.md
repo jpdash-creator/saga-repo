@@ -48,14 +48,17 @@ Corresponds to canon command `[REWIND TO: ref]` (C-16).
    of the actual story. A behavioral drift whose Area is now archived is undone the same way
    (Part 39 Rule 39.41.6.1): its Section 12 entry is marked `rolled back` and never deleted,
    and a Permanent drift's prior value returns to Section 11 from the superseded-behaviors
-   table. The calendar ledger rolls back the same way (Part 41 Area 9, The calendar ledger,
+   table. The Section 14 Evolution Entries recorded from the archived Areas are removed, with a
+   line on the Reset note, and entries from earlier kept Areas stay (Part 39 Rule 39.41.6.1
+   step 5; Canon Amendment 2026-12-15). The calendar ledger rolls back the same way (Part 41 Area 9, The calendar ledger,
    resets and rewinds): the Area rows of the archived Areas are removed, the
    Chapter, Novel-Part, Section and Phase rows are recomputed from the rows that remain, and
    the Current Position block is rewritten from the last surviving Area, its date and its Phase
    Day; the Baseline tables (epoch, months, weekdays, fixed days, birth years, planned windows)
    are not touched. The Manual Ledger rolls back too (Part 42 Rule 42.10.10.3): on the rows the
    archived text first wrote, `first_area` returns to `Not yet established`, and the rows it added to
-   `ledger-named-moves` and `ledger-named-items` for them are removed; `/restore-archive` reverses
+   `ledger-named-moves` and `ledger-named-items` for them are marked `Withdrawn` and never deleted (kept for
+   history, ignored by drafting; Canon Amendment 2026-12-15); `/restore-archive` reverses
    this. The same reconcile step also performs the Part 38 spec rollback: every spec,
    of all three kinds (Section Spec, Novel-Part Spec and Chapter Spec), **survives** the rewind,
    and every Area block of a Chapter Spec after the target reference rolls back to match the

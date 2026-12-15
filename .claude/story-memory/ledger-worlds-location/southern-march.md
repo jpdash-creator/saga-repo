@@ -48,7 +48,7 @@
 - Saltmere — mouth of the Lyraen delta (cross-ref: ledger-worlds-kingdom-state/saltmere.md)
 - Ironshore — south-east coast beside Azure Sky (Author ruling 2026-12-15; cross-ref: ledger-worlds-kingdom-state/ironshore.md)
 - Additional Southern March kingdoms — numerous; not yet named
-- Azure Sky Kingdom's southern coast — Farrowharbor (fleet home port) and Saltmarsh (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.1). It meets the Southern March in one continuous southern shoreline from the Tide March east to Saltmere and the delta (`[ASKED]` Author ruling, 2026-10-18 (map consultation): "The Tide March coast and Saltmere share one southern shoreline on the Southern Sea."). Where that coast begins and ends is not established and is not inferred here
+- Azure Sky Kingdom's southern coast — Farrowharbor (fleet home port) and Saltmarsh (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.1). It meets the Southern March in one continuous southern shoreline from the Tide March to Saltmere and the delta, which lie west of Farrowharbor (Author ruling 2026-12-15; `lyraen-river.md`, `ledger-worlds-distance/_index.md` DIST-015; the earlier "east" no longer holds) (`[ASKED]` Author ruling, 2026-10-18 (map consultation): "The Tide March coast and Saltmere share one southern shoreline on the Southern Sea."). Where that coast begins and ends is not established and is not inferred here
 
 **Contested Status:** Border region between multiple kingdoms; specific contested zones not yet established in prose
 **Known Characters Present:** None of the eight Co-Equal heroes; to be established in prose

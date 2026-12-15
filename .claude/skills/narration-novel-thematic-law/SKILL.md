@@ -568,7 +568,7 @@ The writer follows the scene, not the number; the value and the line it crossed 
 
 ### 15.1 — Part 36 vs. Part 28
 
-**Part 28 (Novel Creative Flexibility Law)** governs: what creative acts are permitted and prohibited; the Ten Depth Pillars (what must be structurally present in prose at the depth the Area's pacing calls for); the Prohibition on Thin Prose; the Narration Standards N28-1 through N28-17 (typographical and register rules including the em-dash prohibition, the contraction rule (barred in narration and dialogue), dialogue format); the Contextual Earning Law; the Flexibility Audit Protocol.
+**Part 28 (Novel Creative Flexibility Law)** governs: what creative acts are permitted and prohibited; the Ten Depth Pillars (what must be structurally present in prose at the depth the Area's pacing calls for); the Prohibition on Thin Prose; the Narration Standards N28-1 through N28-17 (typographical and register rules including the em-dash prohibition, the contraction rule (barred in narration only; dialogue may contract, Canon Amendment 2026-12-15), dialogue format); the Contextual Earning Law; the Flexibility Audit Protocol.
 
 **Part 36 (Narration Novel Thematic Law)** governs: how the required structural content feels; the thematic identity of the novel as a cultivation and technology story; the Eight Cardinal Sins against Living Prose; the Exposition Ceiling Law; Narrative Rhythm; Combat Texture; Technology Texture; Cultivation Breakthrough Thematic Law; Sensory Palette; Dual-Track Identity; World-Building Texture; Tone Register; DCG Thematic Preview; Conflict Resolution.
 

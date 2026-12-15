@@ -971,17 +971,17 @@ The technology-side interface for Condensed Power Material (Part 11) requires mi
 |---|---|---|---|---|---|
 | Power Crystal | Level 3 | Level 4 | 20% | 20–40% | Basic extraction possible; significant qi quality loss at minimum; approaching 40% with refinement |
 | Gem | Level 4 | Level 5 | 40% | 40–55% | Energy density requires advanced shielding to avoid system damage |
-| Shard | Level 5 | Level 6 | 55% | 55–70% | Molecular-level precision required for safe handling |
-| Core | Level 8 | Level 9 | 70% | 70–85% | Atomic-scale precision required; Core energy density damages Level 5–7 systems |
+| Shard | Level 5 | Level 7 | 55% | 55–70% | Molecular-level precision required for safe handling |
+| Core | Level 8 | Level 10 | 70% | 70–85% | Atomic-scale precision required; Core energy density damages Level 5–7 systems |
 | Divine Liquid | Level 11 | Level 12 | 85% | 85–95% | Divine Liquid energy properties interact with spacetime at micro-scale; Level 10 and below containment fails |
 
 The levels above are the Grade 1 entry level for each state; the grade ladder for higher Common grades is Part 31, Table 9.1 (Area 9.1). (Canon Amendment 2026-12-15)
 
 **Rule 6.4.1 — Attempting Higher-Grade CPM with Insufficient Technology:** Technology cannot safely convert CPM at grades above what its CI Technology level allows. Attempting higher-grade CPM in insufficient systems causes conversion failure with energy release proportional to the CPM grade — potentially catastrophic for the surrounding environment and all nearby cultivators.
 
-**Rule 6.4.2 — Affinity Preservation and CI Level:** Maintaining the affinity character of CPM through conversion requires CI Technology at least one level above the minimum for the CPM state. At the minimum level, conversion produces generic qi-power output; the affinity character is lost. Affinity-preserving conversion enables the affinity-specific outputs described in Part 31 Area 9.3.
+**Rule 6.4.2 — Affinity Preservation and CI Level:** Maintaining the affinity character of CPM through conversion requires CI Technology at least one level above the minimum for the CPM state, with one exception: a Rare Shard and a Rare Core (the Grade 9 levels, Rule 6.4.3) preserve affinity at Level 7 and Level 10 respectively, the same levels that handle them, so for these two grades handling and preservation coincide. Every other grade keeps the one-level-above-minimum rule. (Canon Amendment 2026-12-15) At the minimum level, conversion produces generic qi-power output; the affinity character is lost. Affinity-preserving conversion enables the affinity-specific outputs described in Part 31 Area 9.3.
 
-**Rule 6.4.3 — Rare and Higher Substances; Technology Materials:** A Rare, Epic, Legendary, Ancient or Mythic substance needs one CI Technology level above the minimum for its state, so a Rare Gem needs Level 5 (Part 11, Area 13.5). The lowest fuel that drives each CI level is in Part 31, Table 9.1. The grade scale for technology materials and its effect on Technology Synergy are in Part 11, Areas 13.3 and 13.4. The fuel rules for technology are in Part 11, Area 13.5.
+**Rule 6.4.3 — Rare and Higher Substances; Technology Materials:** A Rare, Epic, Legendary, Ancient or Mythic substance needs the CI Technology level that serves Grade 9 of its state (Part 31, Table 9.1), so a Rare Gem needs Level 5, a Rare Shard Level 7 and a Rare Core Level 10 (Part 11, Area 13.5). (Canon Amendment 2026-12-15) The lowest fuel that drives each CI level is in Part 31, Table 9.1. The grade scale for technology materials and its effect on Technology Synergy are in Part 11, Areas 13.3 and 13.4. The fuel rules for technology are in Part 11, Area 13.5.
 
 ---
 
@@ -1741,13 +1741,7 @@ When comparing two civilizations with different technology tiers, the following 
 
 **Three-or-More-Tier Gap:** A three-tier gap is civilizationally overwhelming. The higher-tier civilization is playing a different game entirely. The lower-tier civilization may have individuals of remarkable cultivation talent, but the institutional, strategic, and technical advantages of the higher-tier civilization are too comprehensive to overcome through individual excellence alone. Three-tier gaps are narrative events that redefine the lower-tier civilization's situation.
 
-**The Technology-Cultivation Compensation Rule:** Cultivation power can partially compensate for technology tier disadvantage, but the compensation is bounded:
-- One tier gap: Upper cultivation realms can fully compensate for the technology gap in individual and small-group contexts
-- Two-tier gap: Only peak cultivation realms (top stages of major realms) can meaningfully compensate
-- Three-tier gap: Even the highest known cultivation realms struggle to compensate in civilizational-scale conflicts
-- Four+ tier gap: Individual cultivation excellence cannot meaningfully compensate for civilizational-scale technology dominance
-
-This is Part 5's adjudication framework for individual combat in technology-present environments (Area 8.2).
+**Mixed-Force Outcomes:** A tier gap does not decide a fight between cultivation and technology. Part 8 holds no compensation formula. Each kind of force is read at its own Part 8 output (Table 8.2, Area 8.2; Rule 8.2.1: technology never changes a cultivation tier), and what happens when they meet follows Part 5 Area 7.7 (Combined Force) and Part 8 Rule 8.2.2: the Chapter Spec (Part 38) decides who wins (Canon Amendment 2026-12-15).
 
 ---
 
@@ -1885,7 +1879,7 @@ This table provides the per-tier threat capability summary for use by authors wh
 
 *Each level is the Grade 1 entry level; the grade ladder is Part 31, Table 9.1. (Canon Amendment 2026-12-15) Area 6.4 owns this table. This copy is a quick reference, and Part 31 Area 9.1 holds a second copy; if a copy differs from Area 6.4, Area 6.4 governs.*
 
-Rare to Mythic specimens need one CI Technology level above the minimum shown (Area 6.4).
+Rare to Mythic specimens need the CI Technology level that serves Grade 9 of their state, shown in Area 6.4 (Level 7 for a Shard, Level 10 for a Core). (Canon Amendment 2026-12-15)
 
 **Energy Density Scaling:** Each CPM state transition represents approximately a 100–1,000× increase in energy density per unit mass. This is why higher-grade CPM requires dramatically higher CI Technology levels — the energy density increase overwhelms lower-level systems physically, not merely in capacity.
 
@@ -2351,7 +2345,7 @@ A combined reference integrating technology tier, civilization tier, population 
 | Level 10 | Model C–D (transition) | Core | See Area 6.4 |
 | Level 11–20 | Model D | Divine Liquid | See Area 6.4 |
 
-In the rows above, each state's entry level serves its Grade 1; higher Common grades follow the grade ladder in Part 31, Table 9.1, and a Rare to Mythic specimen needs one CI Technology level above the entry level for its state (Area 6.4, Rule 6.4.3). (Canon Amendment 2026-12-15)
+In the rows above, each state's entry level serves its Grade 1; higher Common grades follow the grade ladder in Part 31, Table 9.1, and a Rare to Mythic specimen needs the CI Technology level that serves Grade 9 of its state (Area 6.4, Rule 6.4.3). (Canon Amendment 2026-12-15)
 
 *For CPM interface minimums (Core = CI Level 8, Divine Liquid = CI Level 11), affinity-typed outputs, and full synergy capability per level: **Part 31, Area 9**.*
 

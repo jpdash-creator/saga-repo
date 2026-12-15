@@ -94,7 +94,7 @@ before any file is written. **Auto Mode** is the write and the verification.
 5. **Verify**: every section is present; every Baseline (B) field is an author answer, a canon
    value with its source cited, or marked `OPEN-AREA`; the `_index.md` row matches the file.
 6. **Point onward**: tell the author to run `/character-behavior <name>` next. Part 39 Rule
-   39.4.3.1 requires the registration before the person acts or speaks in an Area (Rule 39.4.3.4
+   39.4.3.1 requires the registration before the named person acts or speaks in an Area (Rule 39.4.3.4
    sets when a villain's registration is due). For a non-sentient monster nothing further is owed: its
    twelve traits and Signature Traits are already written (Part 40 Area 5). For a sentient monster the
    full Part 39 registration is owed, as for a character (Part 40 Rule 40.11.6.1).
