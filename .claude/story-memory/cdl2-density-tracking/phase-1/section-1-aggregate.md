@@ -87,41 +87,41 @@ The method used for every figure in this file is stated so a second pass can be 
 
 ## Section 1 running aggregate
 
-**PROVISIONAL** (1 whole-built Chapter scored: `1.1.1.001`, 4 Area blocks, 6,751 words). Until the first Chapter of Section 1 has closed, the Section running aggregate is provisional and information only: figures and target ranges are shown with no `ON TRACK` or `WARN` mark and no Anchor Floor trend noted (Part 35 Area 4.1).
+One completed whole-built Chapter scored: `1.1.1.001` (4 Area blocks, 6,751 words). Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
 
 **Enforcement grain.** Part 35's pyramid puts **Level 2 (Area) at record-and-display with no
 enforcement**, and **CDL2-P3** frees individual Areas from carrying any specific percentage.
 **No level fails a Section. At Level 4, at Section-close, a floor category below 20% is shown
 as below the reference line.**
 
-**Anchor Floor status (the flat ≥20%, per CDL2-P4 — PROVISIONAL, figures only):**
+**Anchor Floor readings (flat ≥20%, per CDL2-P4; information only):**
 
 | ★ Floor category | Aggregate | ≥20% floor | Margin | Status at this grain |
 |---|---|---|---|---|
-| ★ COMBAT | 8% (8.48%) | 20% | -12 | PROVISIONAL (information only; no mark before first Chapter closes) |
-| ★ CULTIVATION GROWTH | 11% (11.05%) | 20% | -9 | PROVISIONAL (information only; no mark before first Chapter closes) |
-| ★ DIALOGUE & SOCIAL | 37% (37.21%) | 20% | +17 | PROVISIONAL (information only; no mark before first Chapter closes) |
-| ★ LORE & WORLD-BUILDING | 67% (66.58%) | 20% | +47 | PROVISIONAL (information only; no mark before first Chapter closes) |
+| ★ COMBAT | 8% (8.48%) | 20% | -12 | Below reference (Chapter-level note) |
+| ★ CULTIVATION GROWTH | 11% (11.05%) | 20% | -9 | Below reference (Chapter-level note) |
+| ★ DIALOGUE & SOCIAL | 37% (37.21%) | 20% | +17 | At or above reference |
+| ★ LORE & WORLD-BUILDING | 67% (66.58%) | 20% | +47 | At or above reference |
 
 *The Anchor Floor line is the flat ≥20% and that is what the table uses.*
 
-**Running aggregate, all eleven categories** (information only — PROVISIONAL, figures only). Aggregate is the
+**Running aggregate, all eleven categories** (information only). Aggregate is the
 word-count-weighted figure of Part 35 Area 2.2. Low, Anchor and High are the
 Section 1 targets of Part 35 Area 3.2. Status marks begin once the first Chapter of Section 1 has closed.
 
 | Category | Aggregate | Low | Anchor | High | Status (ON TRACK or WARN) |
 |---|---|---|---|---|---|
-| ★ COMBAT | 8% | 30% | 42% | 55% | PROVISIONAL (no mark) |
-| NAMED MOVES & TECHNIQUES | 5% | 10% | 18% | 28% | PROVISIONAL (no mark) |
-| ★ CULTIVATION GROWTH | 11% | 25% | 35% | 45% | PROVISIONAL (no mark) |
-| TECHNOLOGY | 17% | 12% | 22% | 32% | PROVISIONAL (no mark) |
-| ★ LORE & WORLD-BUILDING | 67% | 42% | 55% | 65% | PROVISIONAL (no mark) |
-| ★ DIALOGUE & SOCIAL | 37% | 45% | 58% | 68% | PROVISIONAL (no mark) |
-| INFORMATION & INTRIGUE | 9% | 12% | 22% | 32% | PROVISIONAL (no mark) |
-| EMOTIONS | 27% | 18% | 28% | 38% | PROVISIONAL (no mark) |
-| CHARACTER DEVELOPMENT | 9% | 18% | 28% | 38% | PROVISIONAL (no mark) |
-| TRAVEL & DISCOVERY | 2% | 8% | 15% | 25% | PROVISIONAL (no mark) |
-| POLITICAL & FACTION | 21% | 18% | 28% | 38% | PROVISIONAL (no mark) |
+| ★ COMBAT | 8% | 30% | 42% | 55% | WARN (below Low) |
+| NAMED MOVES & TECHNIQUES | 5% | 10% | 18% | 28% | WARN (below Low) |
+| ★ CULTIVATION GROWTH | 11% | 25% | 35% | 45% | WARN (below Low) |
+| TECHNOLOGY | 17% | 12% | 22% | 32% | ON TRACK |
+| ★ LORE & WORLD-BUILDING | 67% | 42% | 55% | 65% | WARN (above High) |
+| ★ DIALOGUE & SOCIAL | 37% | 45% | 58% | 68% | WARN (below Low) |
+| INFORMATION & INTRIGUE | 9% | 12% | 22% | 32% | WARN (below Low) |
+| EMOTIONS | 27% | 18% | 28% | 38% | ON TRACK |
+| CHARACTER DEVELOPMENT | 9% | 18% | 28% | 38% | WARN (below Low) |
+| TRAVEL & DISCOVERY | 2% | 8% | 15% | 25% | WARN (below Low) |
+| POLITICAL & FACTION | 21% | 18% | 28% | 38% | ON TRACK |
 
 ---
 
