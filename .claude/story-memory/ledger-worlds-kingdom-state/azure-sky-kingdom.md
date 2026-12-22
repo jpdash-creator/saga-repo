@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 30, 31
 **State Type:** Kingdom — Balanced (dual cultivation + technology)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 ---
@@ -148,6 +148,7 @@ Most domains (Types 1, 2, 3, 5, 6, 7, 8, 9, 12, 13 and 14) are at Level 3, which
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | In the Sword Court Varys gives the paired acknowledgement and hears Garth’s cultivation petition in full. He asks the farmer’s leave for the practice field on behalf of the crown without command, then personally asks Ruan to eat. No permission, order about the fence or gate, dual signature or official record is shown. See the ruling-state faction ledger’s collective ADD. | 22, 29, 39, 43 | 8 |
 
 ---
 

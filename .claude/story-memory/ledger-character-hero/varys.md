@@ -2,10 +2,10 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 16 — Relational Address and Respect Law)**, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
-**First Area Appearance:** Not yet established — to be defined in prose
-**First On-Page Appearance:** Not yet established — to be defined in prose
+**First Area Appearance:** 1.1.1.001
+**First On-Page Appearance:** 1.1.1.001
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -171,7 +171,7 @@
 **Innate Moves (Part 6 Area 12):**
 - (none registered — character is non-species-innate type) — Varys's Section 1 species classification is **Human** (baseline, no hybrid or bipedal-sentient-species lineage recorded). Per Part 6 Area 12.3.1 (Anatomical-Derivation Test) and Part 16 Area 18 (Bipedal Sentient Species Governance), no S-3 Species-Innate move can be registered because there is no non-baseline anatomical substrate to derive from. This subsection is declared an empty slot under Part 37 Area 2.3 schema uniformity; it remains fixed under the Establishment Threshold (Part 28 Area 17.5) and will only be opened by a future formal Canon amendment if Varys's species classification materially changes.
 
-**Manual Kit (Part 42):** PER-VRS-01;MAN-SIG-STS-004;MAN-SIG-JIA-004;MAN-SIG-SAB-004;MAN-SIG-FAL-004. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit VRS`.
+**Manual Kit (Part 42):** PER-VRS-01;MAN-SIG-STS-004;MAN-SIG-JIA-004;MAN-SIG-SAB-004;MAN-SIG-FAL-004. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit VRS`. First written use: [*Burnished Envelop*](../ledger-named-moves/_index.md#register--named-moves), 1.1.1.001.
 
 **Cultivation Practice Anchor:** Varys uses swords as his weapon during cultivation practice — the sword is not only his combat instrument but also his cultivation anchor; his daily practice routine integrates sword form and cultivation breathing, which reinforces the intrinsic sword-focus of his thought patterns (cross-ref: Heart Level — Very Close to Ember Heart)
 
@@ -278,7 +278,7 @@
 **Significant Others:** OPEN-AREA
 **Relationship History:** OPEN-AREA
 **Notable NPCs in Relational Web:** Tier D rows of `ledger-character-side/_tier-d.md`. Ivo Lathram, the palace's night wire clerk, unawakened, who addresses Varys as "Sire", the Locked palette's term for a trusted clerk on ordinary business. Nessa Pryor, the Sword Court's floor clerk, who has no qi and reads in a flat, even voice that carries by breath and long practice. Garth Maddock, a miller of the low road, unawakened, who calls him "Your Majesty", the Locked palette's term for public gatherings and formal occasions. Ruan Fenner, a young man of the lane who woke his qi last winter (a Senior of the lowest sort, by the miller's word), and the miller's wife, Orla, unawakened by her husband's word.
-**Aeries and Aegon:** Varys knows Aeries's voice well, from having sat across a table from it often. Aegon lodges in Varys's house at Azorion for the school term as a guest of the house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1).
+**Aeries and Aegon:** Varys knows Aeries's voice well, from having sat across a table from it often. Aegon lodges in Varys's house at Azorion for the school term as a guest of the house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1). Confirmed in Aeries’s notice (1.1.1.001).
 **The Court:** Ossian Kade (the Grand Marshal) and Yun Ashvale (the Grandmaster) address him as "Sire", the Locked palette's term for long-serving officials in an informal-formal working court register (the author ruled on 2026-10-17 that office forms of address are used in court). A senior officer on ordinary state business says "Sire", and the form he uses to an officer is the military register's own and is not written here (`azure-sky-military.md`; A16.5). *(author-permitted correction, 2026-12-12)*
 
 ---
@@ -555,6 +555,8 @@ He receives **"Uncle Varys"** in private and **"King Varys"** in public — **CA
 
 ## Section 9 — Narrative Role and Arc Status (B/L)
 
+**First Chapter record (1.1.1.001):** Keeps his solitary pre-dawn hour on the west platform: holds and releases Burnished Envelop against no opponent and checks the free point. At the stair he receives the corrected ford slip and Aeries’s notice; nothing more came about Aegon. He folds the private notice inside his coat. He stops for a worker with a tray, glimpses Valia and Varya, and checks his reach at the final latch. Later he hears Garth’s full petition from the floor and gives the finding once: a nonbinding crown request for the farmer’s leave and a personal request that Ruan eat. There is no dual signature or record on the page.
+
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Not yet established — to be defined in prose
 **Narrative Function:** OPEN-AREA
@@ -611,6 +613,7 @@ He receives **"Uncle Varys"** in private and **"King Varys"** in public — **CA
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | Keeps his solitary pre-dawn hour on the west platform: holds and releases Burnished Envelop against no opponent and checks the free point. At the stair he receives the corrected ford slip and Aeries’s notice; nothing more came about Aegon. He folds the private notice inside his coat. He stops for a worker with a tray, glimpses Valia and Varya, and checks his reach at the final latch. Later he hears Garth’s full petition from the floor and gives the finding once: a nonbinding crown request for the farmer’s leave and a personal request that Ruan eat. There is no dual signature or record on the page. | 3, 6, 29, 39, 42, 43 | 3, 7, 9, 13 |
 
 
 ---
@@ -1173,7 +1176,7 @@ He over-invests in other people's breakthroughs — resources, attention, unreas
 *[Detailed form (Part 37 Area 2.1). Every field reads `none recorded at story start` until an Area changes it.]*
 
 **Emotional state:** none recorded at story start
-**Mental state:** none recorded at story start
+**Mental state:** The want beneath the defended hour remains unspoken. He knows what Aeries wrote about Aegon and that no further notice came; he has not heard the farmer’s response to the finding (1.1.1.001).
 **Psychological state:** none recorded at story start
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
@@ -1185,7 +1188,7 @@ He over-invests in other people's breakthroughs — resources, attention, unreas
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** recorded in 1.1.1.001 (Year 1247, Ilovany, Orvil, Day 1)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 

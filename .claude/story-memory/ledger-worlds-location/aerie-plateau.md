@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Highland Plateau (within Gale Kingdom, Central Highlands)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.4
 
 ---
@@ -46,7 +46,7 @@
 
 **Controlling Faction(s):** Gale Kingdom — sovereign territory; Aerie Plateau Governor (direct appointee of the King)
 **Contested Status:** Not contested at story start
-**Known Characters Present:** King Aeries (Aerie Palace), Queen Aalia (Aerie Palace); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house for the school term, coming home for visits and holidays. The people of the palace are listed at `aerie-palace.md` Section 3; the terrace farmers Ottar Haug and Knut Dahl and the old woman Hallgerd Vorn live on the plateau (cross-ref: `ledger-character-side/_index.md`; her stair is recorded at `highgale.md` §5.3).
+**Known Characters Present:** King Aeries (Aerie Palace), Queen Aalia (Aerie Palace); Prince Aegon, whose home is the Aerie Palace and who lodges in Azorion as a guest of the house for the school term, coming home for visits and holidays. The people of the palace are listed at `aerie-palace.md` Section 3; the terrace farmers Ottar Haug and Knut Dahl and the old woman Hallgerd Vorn live on the plateau (cross-ref: `ledger-character-side/_index.md`; her stair is recorded at `highgale.md` §5.3). School-term guest lodging confirmed by Aeries’s notice (1.1.1.001).
 
 *[L — Updated at every control change, character arrival/departure, or battle event]*
 

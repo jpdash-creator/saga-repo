@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13):** Sub-World — Continental Mountain System (contained within Nine Suns Continent)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.1
 
 ---
@@ -61,6 +61,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | First seen as the dark edge at the limit of Varys’s pre-dawn view from the palace platform; no compass bearing from the platform is stated. | 13, 28 | 1, 4 |
 
 ---
 

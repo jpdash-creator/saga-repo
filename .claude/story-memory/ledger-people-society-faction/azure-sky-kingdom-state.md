@@ -4,8 +4,8 @@
 **Faction Type (Part 22 Area 4):** Sovereign Kingdom — Ruling State / Political Governance Body
 **Scale Code (Part 22):** Kingdom-scale; sub-continental; single-world
 **FPT (Faction Power Tier):** As recorded in `ledger-worlds-kingdom-state/azure-sky-kingdom.md` Section 2 (single owner)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** 10.0
 
 ---
@@ -323,6 +323,10 @@ Instances of conduct, never a custom beyond what the Collective Behavior Code be
 - **The military orders' codes are not written here.** The Skysworn and the Azure Guard are §7.4 subsections of this file, and Kade, Farrow and Crowe each register order-level conformance in their own §11.5 against those canon descriptions. Whether either order carries a distinct code of its own is **not established and is not decided here**; nothing above claims to be that code.
 
 *[L — updated when membership, leadership or circumstance changes the code.]*
+
+**Evolution Entries (L)**
+
+> **Collective Code Evolution — THE FORMS ARE KEPT, official register (ADD).** Story date: Year 1247, Ilovany, Orvil, Day 1. Author ruling: 2026-12-22, `[EVOLVE]`. On-page reference: Chapter 1.1.1.001. **Was:** the required audience forms stood, and the court's official register made an office's finding recognizable as a finding; the code did not specify how to separate a crown request from a personal request when both are spoken in one finding. **Becomes:** the Sword Court keeps the required forms and makes those two capacities explicit when both occur in the same finding. Varys names the crown as the source of the request for the farmer's leave and says that the farmer is under no command; he then speaks in the first person when asking Ruan to eat. **Reason:** the author ruled that the court's practice changes at this hearing; the distinction lets the petitioner hear what the crown asks, what it does not order, and what the ruler asks personally. It does not change the paired acknowledgment, the requirement to hear the whole petition, or the later dual signature and record.
 
 ---
 
@@ -681,7 +685,7 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 
 **Becomes immutable at first Area use** (Part 28 Establishment Threshold; Rules P29-13.5, P29-13.7.2) — the **exact spoken wording of each of the four spoken style elements**; the **office-title forms of A16.4** tagged `[DERIVED]`; **"Your Majesties"**; the **clerk-of-record forms**; the **co-sovereign public form**; and the **pre-introduction "my lord" / "my lady"** default.
 
-**Forms on record:** the paired acknowledgement's form, as the court's form under THE FORMS ARE KEPT; the trade word "miller" for Garth Maddock (A16.4a); "Healer" plus the name, as the children call the healers of Aster House; and the everyday palette words ("Madam" to Queen Valia, "Sire" to King Varys) and the office forms of A16.4, each held in its own entry. The exact spoken wording of the four spoken style elements is not fixed; open items 1 and 9 stay open.
+**Forms on record:** the paired acknowledgement's form, as the court's form under THE FORMS ARE KEPT; the trade word "miller" for Garth Maddock (A16.4a); "Healer" plus the name, as the children call the healers of Aster House; and the everyday palette words ("Madam" to Queen Valia, "Sire" to King Varys) and the office forms of A16.4, each held in its own entry. The exact spoken wording of the four spoken style elements is not fixed; open items 1 and 9 stay open. The paired acknowledgement is fixed at its first written use (1.1.1.001): open right hand to upper then lower lintel strip; left shoulder rises and pauses, the right meets it, and both drop together. No return acknowledgement is shown.
 
 **Open, and may NOT be filled by invention** — every row of A16.8, plus the whole of A16.5's military scope. **A drafting agent that needs one of these must stop and say so** (`ledger-character-side/_index.md` drafting bar; Part 28 Area 20 Entity Naming Law).
 

@@ -2,10 +2,10 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, 29, 30, 31, 37 (Area 2.3), **39 (Behavioral Synthesis — Sections 11–12)**
 **Ledger Type:** Hero — Co-Equal Protagonist
-**First Area Appearance:** Not yet established — to be defined in prose
-**First On-Page Appearance:** Not yet established — to be defined in prose
+**First Area Appearance:** 1.1.1.001
+**First On-Page Appearance:** 1.1.1.001
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -512,6 +512,8 @@ She does not tend to coin maxims, balanced antitheses, polished closing lines or
 
 ## Section 9 — Narrative Role and Arc Status (B/L)
 
+**First Chapter record (1.1.1.001):** Silent glimpse at her table in the Peg Room; eight and unawakened. The pieces of her unnamed mechanism still do not fit. She takes her long cloak when the cold strikes and returns to the work. Varys watches from the threshold without asking about the mechanism or establishing permission.
+
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Initial State — Arc Archetype TBD (to be defined in prose)
 **Current Narrative Struggle Tier (Part 17):** Not yet established — to be defined in prose; begins at the most fundamental level (Unawakened child)
@@ -577,6 +579,7 @@ She does not tend to coin maxims, balanced antitheses, polished closing lines or
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | Silent glimpse at her table in the Peg Room; eight and unawakened. The pieces of her unnamed mechanism still do not fit. She takes her long cloak when the cold strikes and returns to the work. Varys watches from the threshold without asking about the mechanism or establishing permission. | 3, 13, 39 | 9, 13 |
 
 ---
 
@@ -1106,7 +1109,7 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 **Emotional state:** none recorded at story start
 **Mental state:** none recorded at story start
 **Psychological state:** none recorded at story start
-**Physical state:** none recorded at story start
+**Physical state:** Cold at first light drove her to put on her long cloak; she resumed work. No injury shown (1.1.1.001).
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
 **Debts and limits:** OPEN-AREA (author-permitted correction, 2026-12-12)
@@ -1116,7 +1119,7 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** recorded in 1.1.1.001 (Year 1247, Ilovany, Orvil, Day 1)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 

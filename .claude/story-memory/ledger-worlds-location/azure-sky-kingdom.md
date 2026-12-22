@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Balanced Kingdom type (dual-track: high-level cultivation + high-level technology integration, ruled by Varys)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 ---
@@ -91,6 +91,7 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | The pre-dawn view crosses the kingdom’s plain below the Windward Range. At the capital’s Sword Court Garth asks for room to practise and hears the crown ask, not order, the farmer to allow the field’s use. | 13, 28, 39 | 1, 4 |
 
 ---
 

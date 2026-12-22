@@ -4,7 +4,7 @@
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 13 (Location Law), Part 22 (Faction Law), Part 31 (Synergy Law)
 **Template:** Part 37 Area 2.5 — Schema Template: Kingdom-State Ledger
 **Folder:** `ledger-worlds-kingdom-state/`
-**Last Updated:** 2026-12-13
+**Last Updated:** 2026-12-23
 **Index Version:** 10.0
 **Total Entries:** 6 (plus one placeholder row with no file: the unnamed third kingdom)
 
@@ -34,7 +34,7 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | Entity File (L) | Status (L) | Last Updated (L) |
 |---|---|---|---|---|---|
-| Azure Sky Kingdom | Kingdom — Balanced | Not yet established -- to be defined in prose | ledger-worlds-kingdom-state/azure-sky-kingdom.md | Active | 2026-12-11 |
+| Azure Sky Kingdom | Kingdom — Balanced | 1.1.1.001 | ledger-worlds-kingdom-state/azure-sky-kingdom.md | Active | 2026-12-23 |
 | Gale Kingdom | Kingdom — Cultivation-Dominant | Not yet established | ledger-worlds-kingdom-state/gale-kingdom.md | Active | 2026-12-13 |
 | Saltmere | Kingdom | Not yet established -- to be defined in prose | ledger-worlds-kingdom-state/saltmere.md | Active | 2026-12-12 |
 | Ironshore | Kingdom | Not yet established | ledger-worlds-kingdom-state/ironshore.md | Active — on the south-east coast beside Azure Sky (Author ruling 2026-12-15; Section 9 of the file) | 2026-12-12 |

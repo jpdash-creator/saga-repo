@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Cultivation-Dominant Kingdom type (high cultivation focus, technology secondary; cultivation-dominant dual-track; CA and TA values are owned by aeries.md and aalia.md)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 ---
@@ -66,7 +66,7 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 **Known Characters Present (cross-ref: character ledgers):**
 - **Aeries** — King of Gale Kingdom; resident (cross-ref: aeries.md)
 - **Aalia** — Queen of Gale Kingdom; resident (cross-ref: aalia.md)
-- **Aegon** — Prince/son of Aeries and Aalia; his home is here, and for the school term he lodges in Azorion as a guest of the house, coming home for visits and holidays (cross-ref: aegon.md)
+- **Aegon** — Prince/son of Aeries and Aalia; his home is here, and for the school term he lodges in Azorion as a guest of the house, coming home for visits and holidays (cross-ref: aegon.md) School-term guest lodging confirmed by Aeries’s notice (1.1.1.001).
 - **Gunnar Stavik** — Commander of the Twinpost detachment of the Wing, a man of Gale who was born in Highgale; **Magnus Dalsen** — the Windward Host Marshal (cross-ref: ledger-character-side/_index.md, Tier B).
 
 **Notable Sub-Locations within Gale Kingdom (B — partial):**
