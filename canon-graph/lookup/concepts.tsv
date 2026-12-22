@@ -6192,7 +6192,6 @@ CLA, CA, TA, CS%, TS% left OPEN-AUTHOR; nothing inferred	cites Part 16 What is a
 CLA, CA, TA, CS%, TS% left OPEN-AUTHOR; nothing inferred	cites Part 31 Cultivation-Technology Synergy Law	.claude/story-memory/ledger-character-side/magnus-dalsen.md:53
 CLA, CA, TA, CS%, TS% left OPEN-AUTHOR; nothing inferred	cites Part 44 Battle Plausibility Law	.claude/story-memory/ledger-character-side/magnus-dalsen.md:53
 CLA, CA, TA, CS%, TS% left OPEN-AUTHOR; nothing inferred	stated-at	.claude/story-memory/ledger-character-side/magnus-dalsen.md:53
-CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS = 75	stated-at	.claude/settings.local.json:6
 CMAN-ADV-HEA-006 Azorion Advanced Healing manual	references Named move Practised Hand (CMV-ADV-HEA-006-02)	.claude/story-memory/ledger-named-moves/_index.md
 CMAN-ADV-HEA-006 Azorion Advanced Healing manual	references Named move Watchful Restoration (CMV-ADV-HEA-006-08)	.claude/story-memory/ledger-named-moves/_index.md
 CMAN-ADV-HEA-006 Azorion Advanced Healing manual	stated-at	.claude/story-memory/ledger-named-moves/_index.md
@@ -30948,8 +30947,6 @@ saga_image_creator.py	stated-at	.claude/tools/requirements.txt:4
 sapphire-ascent-academy.md location file	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:102
 sapphire-ascent-foundation-yard.md location file	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:254
 session-log	stated-at	.claude/commands/chapter-spec.md:621
-settings.local.json: empty permission allow list	references CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS = 75	.claude/settings.local.json:2
-settings.local.json: empty permission allow list	stated-at	.claude/settings.local.json:2
 skyvein-forest.md location ledger	stated-at	.claude/story-memory/ledger-named-items/_index.md:125
 sol-star-system.md Layered Suppression Model	stated-at	.claude/story-memory/ledger-named-items/_index.md:132
 sol-star-system.md section 2 Layered Suppression Model	references Firmament Lock (Special Zone)	.claude/story-memory/ledger-worlds-location/sol-star-system.md:55
