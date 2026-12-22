@@ -30,7 +30,7 @@ a lookup, then opens the hit at its line (Read with `offset` and `limit`) and ta
 it. Search the wider repository only when the lookups give nothing, and read a whole file only where a
 rule asks for it. Each command names the lookup to start from.
 
-`graph.json` is the full graph. It is not committed and not searchable by text; a tool with graphify
+`graph.json` is the full graph. It is committed through Git LFS and is not searchable by text; a tool with graphify
 installed may also use `graphify query`, `path` or `explain` on it.
 
 ## 2. The graph points; the files decide

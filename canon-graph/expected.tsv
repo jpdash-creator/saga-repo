@@ -188,7 +188,6 @@ file	line	reference
 .codex/agents/chapter-editor.toml	4	canon-graph/scripts/refresh.py
 .codex/agents/continuity-checker.toml	4	canon-graph/scripts/refresh.py
 .codex/agents/outline-planner.toml	4	canon-graph/scripts/refresh.py
+.gitattributes	2	canon-graph/graph.json
 .github/copilot-instructions.md	15	canon-graph/scripts/refresh.py
-.gitignore	2	canon-graph/scripts/canon_linker.py
-.gitignore	3	canon-graph/graph.json
 AGENTS.md	26	canon-graph/scripts/refresh.py

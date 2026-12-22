@@ -11,6 +11,9 @@ file	line	reference
 .claude/story-memory/session-log/2026-12-14_run-canon-audit_SK01.md	3	canon-graph/scripts/update_index.py
 .claude/story-memory/session-log/2026-12-14_run-canon-audit_SK08.md	3	canon-graph/scripts/update_index.py
 .claude/story-memory/session-log/2026-12-14_run-canon-audit_SK14.md	3	canon-graph/scripts/update_index.py
+.claude/story-memory/session-log/2026-12-14_run-canon-audit_TL01.md	4	temp/saga-ch001-review-candidate.md
+.claude/story-memory/session-log/2026-12-14_run-canon-audit_TL02.md	3	temp/chapter-001-the-capital-waking.md
+.claude/story-memory/session-log/2026-12-14_run-canon-audit_TL02.md	3	temp/saga-ch001-review-candidate.md
 .claude/story-memory/session-log/2026-12-14_run-canon-audit_TL03.md	3	canon-graph/scripts/update_index.py
 .claude/story-memory/session-log/2026-12-14_run-canon-audit_TL03.md	4	canon-graph/scripts/ai_delta.py
 .claude/story-memory/session-log/2026-12-14_run-canon-audit_TL03.md	5	canon-graph/scripts/ai_delta.py
@@ -26,6 +29,8 @@ file	line	reference
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_LG09.md	5	Rule 39.45.2
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_MD01.md	2	canon-graph/report.json
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_MD01.md	14	canon-graph/README.md
+.claude/story-memory/session-log/2026-12-15_run-canon-audit_TL02.md	4	temp/chapter-001-the-capital-waking.md
+.claude/story-memory/session-log/2026-12-15_run-canon-audit_TL02.md	4	temp/saga-ch001-review-candidate.md
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_TL03.md	3	delta/plan.json
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_TL03.md	4	canon-graph/scripts/ai_delta.py
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_TL03.md	5	canon-graph/scripts/canon_linker.py

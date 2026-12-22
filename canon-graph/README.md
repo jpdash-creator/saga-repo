@@ -4,7 +4,7 @@ A generated lookup aid. It is not canon: when it disagrees with a file, the file
 
 | File | What it is |
 |---|---|
-| `graph.json` | The graph, in graphify's format. Not committed (about 265 MB). |
+| `graph.json` | The graph, in graphify's format. Committed through Git LFS (about 270 MB); run `git lfs pull` if it is only a small pointer file. |
 | `report.json` | Counts from the last build. |
 | `unresolved.tsv` | References in live files that lead nowhere: file, line, reference. |
 | `history.tsv` | The same, for session logs and agent memory. |
