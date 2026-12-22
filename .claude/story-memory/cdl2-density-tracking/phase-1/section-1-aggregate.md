@@ -64,6 +64,16 @@ The method used for every figure in this file is stated so a second pass can be 
      rhythm of a grounded scene counts at half; description of the world counts zero.
    - **CDL2-P9 floor:** a category counts as meaningful content when a distinct passage of about
      100 words (about 5% of a 2,000-word Area) engages it.
+   - **Added at 1.1.1.001 (whole-built Chapter, 2026-12-23):** Scored as one Chapter-level unit
+     (6,751 words across 113 narrative paragraphs in 4 Area blocks: A01 1,729; A02 1,680;
+     A03 1,680; A04 1,662; date line, headers, horizontal rules and `<!-- AREA NN -->` markers
+     excluded, matching `chapter_builder.py` `_words`). Solo sword-work in A01 follows the
+     partial-weight convention above; Ruan Fenner's reported qi cut and yard drills in A04
+     count lightly under COMBAT and CULTIVATION GROWTH; Valia's *Practised Hand* in A03 counts
+     under NAMED MOVES & TECHNIQUES and CULTIVATION GROWTH with minor COMBAT weight (0.15) for
+     closing a small household hurt; Varya's unfinished mechanism in the Peg Room (A03) counts
+     under TECHNOLOGY (0.75) and LORE & WORLD-BUILDING (0.80). COMBAT (572.2 / 6,751 = 8.48%)
+     sits 0.02 below the 8.50 rounding line and records as 8%.
 
 ---
 
@@ -71,46 +81,47 @@ The method used for every figure in this file is stated so a second pass can be 
 
 | Area | Chapter | Words | Combat | Named Moves | Cultivation Growth | Technology | Lore & World-Building | Dialogue & Social | Information & Intrigue | Emotions | Character Development | Travel & Discovery | Political & Faction | P9 floor | Named-Move run | Date scored | Revised (Y or N) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1.1.1.001 | 6,751 | 8% | 5% | 11% | 17% | 67% | 37% | 9% | 27% | 9% | 2% | 21% | AT OR ABOVE (10 meaningful; primary Lore 67%) | 0 (2 distinct) | 2026-12-23 | N |
 
 ---
 
 ## Section 1 running aggregate
 
-*No scored units yet.*
+**PROVISIONAL** (1 whole-built Chapter scored: `1.1.1.001`, 4 Area blocks, 6,751 words). Until the first Chapter of Section 1 has closed, the Section running aggregate is provisional and information only: figures and target ranges are shown with no `ON TRACK` or `WARN` mark and no Anchor Floor trend noted (Part 35 Area 4.1).
 
 **Enforcement grain.** Part 35's pyramid puts **Level 2 (Area) at record-and-display with no
 enforcement**, and **CDL2-P3** frees individual Areas from carrying any specific percentage.
 **No level fails a Section. At Level 4, at Section-close, a floor category below 20% is shown
 as below the reference line.**
 
-**Anchor Floor status (the flat ≥20%, per CDL2-P4):**
+**Anchor Floor status (the flat ≥20%, per CDL2-P4 — PROVISIONAL, figures only):**
 
 | ★ Floor category | Aggregate | ≥20% floor | Margin | Status at this grain |
 |---|---|---|---|---|
-| ★ COMBAT | ? | 20% | ? | ? |
-| ★ CULTIVATION GROWTH | ? | 20% | ? | ? |
-| ★ DIALOGUE & SOCIAL | ? | 20% | ? | ? |
-| ★ LORE & WORLD-BUILDING | ? | 20% | ? | ? |
+| ★ COMBAT | 8% (8.48%) | 20% | -12 | PROVISIONAL (information only; no mark before first Chapter closes) |
+| ★ CULTIVATION GROWTH | 11% (11.05%) | 20% | -9 | PROVISIONAL (information only; no mark before first Chapter closes) |
+| ★ DIALOGUE & SOCIAL | 37% (37.21%) | 20% | +17 | PROVISIONAL (information only; no mark before first Chapter closes) |
+| ★ LORE & WORLD-BUILDING | 67% (66.58%) | 20% | +47 | PROVISIONAL (information only; no mark before first Chapter closes) |
 
 *The Anchor Floor line is the flat ≥20% and that is what the table uses.*
 
-**Running aggregate, all eleven categories** (information only). Aggregate is the
+**Running aggregate, all eleven categories** (information only — PROVISIONAL, figures only). Aggregate is the
 word-count-weighted figure of Part 35 Area 2.2. Low, Anchor and High are the
-Section 1 targets of Part 35 Area 3.2. Status is recorded when eligible scores exist.
+Section 1 targets of Part 35 Area 3.2. Status marks begin once the first Chapter of Section 1 has closed.
 
 | Category | Aggregate | Low | Anchor | High | Status (ON TRACK or WARN) |
 |---|---|---|---|---|---|
-| ★ COMBAT | ? | 30% | 42% | 55% | ? |
-| NAMED MOVES & TECHNIQUES | ? | 10% | 18% | 28% | ? |
-| ★ CULTIVATION GROWTH | ? | 25% | 35% | 45% | ? |
-| TECHNOLOGY | ? | 12% | 22% | 32% | ? |
-| ★ LORE & WORLD-BUILDING | ? | 42% | 55% | 65% | ? |
-| ★ DIALOGUE & SOCIAL | ? | 45% | 58% | 68% | ? |
-| INFORMATION & INTRIGUE | ? | 12% | 22% | 32% | ? |
-| EMOTIONS | ? | 18% | 28% | 38% | ? |
-| CHARACTER DEVELOPMENT | ? | 18% | 28% | 38% | ? |
-| TRAVEL & DISCOVERY | ? | 8% | 15% | 25% | ? |
-| POLITICAL & FACTION | ? | 18% | 28% | 38% | ? |
+| ★ COMBAT | 8% | 30% | 42% | 55% | PROVISIONAL (no mark) |
+| NAMED MOVES & TECHNIQUES | 5% | 10% | 18% | 28% | PROVISIONAL (no mark) |
+| ★ CULTIVATION GROWTH | 11% | 25% | 35% | 45% | PROVISIONAL (no mark) |
+| TECHNOLOGY | 17% | 12% | 22% | 32% | PROVISIONAL (no mark) |
+| ★ LORE & WORLD-BUILDING | 67% | 42% | 55% | 65% | PROVISIONAL (no mark) |
+| ★ DIALOGUE & SOCIAL | 37% | 45% | 58% | 68% | PROVISIONAL (no mark) |
+| INFORMATION & INTRIGUE | 9% | 12% | 22% | 32% | PROVISIONAL (no mark) |
+| EMOTIONS | 27% | 18% | 28% | 38% | PROVISIONAL (no mark) |
+| CHARACTER DEVELOPMENT | 9% | 18% | 28% | 38% | PROVISIONAL (no mark) |
+| TRAVEL & DISCOVERY | 2% | 8% | 15% | 25% | PROVISIONAL (no mark) |
+| POLITICAL & FACTION | 21% | 18% | 28% | 38% | PROVISIONAL (no mark) |
 
 ---
 
@@ -157,3 +168,4 @@ projected figures show direction, not fact.
 
 | Date | Area added | Areas scored | Section words | Note |
 |---|---|---|---|---|
+| 2026-12-23 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1 unit (4 Area blocks) | 6,751 | First scored Chapter of Section 1 (provisional aggregate); A01 1,729 / A02 1,680 / A03 1,680 / A04 1,662; 2 distinct Named Moves (*Burnished Envelop*, *Practised Hand*); COMBAT 8.48% rounds to 8%. |
