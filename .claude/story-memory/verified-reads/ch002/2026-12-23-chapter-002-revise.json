@@ -1,0 +1,1629 @@
+{
+  "chapter": "1.1.1.002",
+  "session": "2026-12-23-chapter-002-revise",
+  "date": "2026-12-23",
+  "baseline": "a4f7b470b39679ae32daca9c0f03d34900ebf3c7",
+  "status": "complete",
+  "session_log_path": ".claude/story-memory/session-log/2026-12-23_revise-chapter_1.1.1.002.md",
+  "author_rulings": [
+    {
+      "scope": "Revision scope",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Fix the second-bucket handoff and repeated cart release."
+    },
+    {
+      "scope": "Plan Mode",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Proceed with both plans and one combined Gate 1 recheck."
+    },
+    {
+      "scope": "Write",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+    }
+  ],
+  "gate1_reports": [
+    {
+      "path": "/home/ubuntu/attachments/0381653e-2e38-4d7c-a98f-db83f1d424e5/ch002-revision-gate1-24-check-report.md",
+      "blob_sha": "91c8bb95a426f15d783affb048876f504d292923",
+      "line_count": 133,
+      "verdict": "PASS",
+      "archive_name": "ch002-revision-gate1-24-check-report.md"
+    },
+    {
+      "path": "/home/ubuntu/attachments/05be3bf3-d1d7-4e98-a3ef-833a3562303c/ch002-revision-gate1-16j-flow-report.md",
+      "blob_sha": "14fe79cb40536482e22c4249858edde474b80fe2",
+      "line_count": 95,
+      "verdict": "PASS",
+      "archive_name": "ch002-revision-gate1-16j-flow-report.md"
+    }
+  ],
+  "gate2_changed_ledger_paths": [],
+  "records": [
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "7cc181399fe6e1165df830622ea9e7f7a8cef2b8",
+      "ranges": [
+        [
+          1,
+          310
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "batch": ".claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json"
+      },
+      "needs_reread": true,
+      "replacement_blob_sha": "ec5e63e100b6d95005dce70bb215b3b778172c34",
+      "changed_ranges": [
+        [
+          72,
+          72
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          230,
+          230
+        ]
+      ],
+      "new_blob_sha": "ec5e63e100b6d95005dce70bb215b3b778172c34",
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.docx",
+      "blob_sha": "388e0e473a780e21e354cdf66a46722e77b6dc43",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "batch": ".claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json"
+      },
+      "needs_reread": true,
+      "replacement_blob_sha": "1b49259d2d89814e2589ce73c84d7ed7315db29f",
+      "changed_ranges": [],
+      "new_blob_sha": "1b49259d2d89814e2589ce73c84d7ed7315db29f",
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "ranges": [
+        [
+          1,
+          131
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "batch": ".claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json"
+      },
+      "needs_reread": true,
+      "replacement_blob_sha": "c5f71304ed6048f26a1e3191cb4af60ff2d5fa6f",
+      "changed_ranges": [
+        [
+          6,
+          6
+        ],
+        [
+          494,
+          494
+        ],
+        [
+          514,
+          514
+        ]
+      ],
+      "new_blob_sha": "c5f71304ed6048f26a1e3191cb4af60ff2d5fa6f",
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "ec5e63e100b6d95005dce70bb215b3b778172c34",
+      "ranges": [
+        [
+          1,
+          310
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+          "lines": [
+            [
+              70,
+              90
+            ],
+            [
+              102,
+              114
+            ]
+          ],
+          "finding": "Second bucket returns before Hercules shoulders the yoke; bakery payoff retains both buckets."
+        },
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+          "lines": [
+            [
+              222,
+              234
+            ]
+          ],
+          "finding": "Hercules does not release the cart twice."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "mode": "direct",
+        "stage_is_byte_identical_to_written": true,
+        "reports": [
+          {
+            "path": "/home/ubuntu/attachments/0381653e-2e38-4d7c-a98f-db83f1d424e5/ch002-revision-gate1-24-check-report.md",
+            "blob_sha": "91c8bb95a426f15d783affb048876f504d292923",
+            "line_count": 133,
+            "verdict": "PASS"
+          },
+          {
+            "path": "/home/ubuntu/attachments/05be3bf3-d1d7-4e98-a3ef-833a3562303c/ch002-revision-gate1-16j-flow-report.md",
+            "blob_sha": "14fe79cb40536482e22c4249858edde474b80fe2",
+            "line_count": 95,
+            "verdict": "PASS"
+          }
+        ],
+        "unclipped_read_attestation": "Both Gate 1 reviewers attest a complete direct read of staging lines 1–310; Chapter Builder check also read back the written pair."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "c5f71304ed6048f26a1e3191cb4af60ff2d5fa6f",
+      "ranges": [
+        [
+          1,
+          8
+        ],
+        [
+          492,
+          516
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              4,
+              6
+            ],
+            [
+              494,
+              494
+            ],
+            [
+              514,
+              514
+            ]
+          ],
+          "finding": "Status and version unchanged; measured words and continuity fixes are logged."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "mode": "direct",
+        "lane": "orchestrator",
+        "unclipped_read_attestation": "Read the header and Completion Record/settlement range; only changed lines and nearby as-built context claimed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.docx",
+      "blob_sha": "1b49259d2d89814e2589ce73c84d7ed7315db29f",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "reference_only",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "mode": "direct",
+        "lane": "post-write-audit",
+        "note": "Direct OOXML inspection: 153 paragraph elements, 151 non-empty, zero content mismatches; no text-line ranges or visual rendering.",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 76
+      },
+      "inspection_unit": "word/document.xml",
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "7cc181399fe6e1165df830622ea9e7f7a8cef2b8",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "reference_only",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "mode": "archive byte identity",
+        "note": "Exact HEAD bytes; no new direct read of archive path claimed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.docx",
+      "blob_sha": "388e0e473a780e21e354cdf66a46722e77b6dc43",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "reference_only",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "mode": "archive byte identity",
+        "note": "Exact HEAD bytes; no new direct read of archive path claimed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "blob_sha": "5b518341f93c4aa28ebf7f30de73efe53c6a6bfc",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": 6,
+        "note": "Lane explicitly updated the tracker; writing it is not a read attestation."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "e5f14e8a4e10abc4f221eeecdc0ca2d84c82a196",
+      "replacement_blob_sha": "e5f14e8a4e10abc4f221eeecdc0ca2d84c82a196",
+      "changed_ranges": [
+        [
+          77,
+          80
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          184,
+          184
+        ]
+      ],
+      "original_batch": ".claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json",
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "blob_sha": "5b518341f93c4aa28ebf7f30de73efe53c6a6bfc",
+      "ranges": [
+        [
+          77,
+          87
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          113,
+          116
+        ],
+        [
+          126,
+          132
+        ],
+        [
+          134,
+          136
+        ],
+        [
+          184,
+          184
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+          "lines": [
+            [
+              77,
+              87
+            ],
+            [
+              96,
+              96
+            ],
+            [
+              102,
+              102
+            ],
+            [
+              113,
+              116
+            ],
+            [
+              126,
+              132
+            ],
+            [
+              134,
+              136
+            ],
+            [
+              184,
+              184
+            ]
+          ],
+          "finding": "Orchestrator read the complete ae4104f diff; tracker has one Chapter 002 row and the recomputed Section aggregate."
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-tracker-diff",
+        "mode": "direct",
+        "report": "gate2-tracker-diff",
+        "report_line": null,
+        "note": "Orchestrator read the complete ae4104f diff; tracker has one Chapter 002 row and the recomputed Section aggregate.",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "e5f14e8a4e10abc4f221eeecdc0ca2d84c82a196",
+      "replacement_blob_sha": "e5f14e8a4e10abc4f221eeecdc0ca2d84c82a196",
+      "changed_ranges": [
+        [
+          77,
+          80
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          184,
+          184
+        ]
+      ],
+      "original_batch": ".claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json",
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "ec5e63e100b6d95005dce70bb215b3b778172c34",
+      "ranges": [
+        [
+          1,
+          310
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+          "lines": [
+            [
+              1,
+              310
+            ]
+          ],
+          "finding": "Active revised Markdown; exact match to approved staged blob; lines 72, 80, 230 verified; 5 markers, 3 date lines, 3 internal `---` breaks, 8,594 words."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 61,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "c5f71304ed6048f26a1e3191cb4af60ff2d5fa6f",
+      "ranges": [
+        [
+          1,
+          100
+        ],
+        [
+          470,
+          553
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              100
+            ],
+            [
+              470,
+              553
+            ]
+          ],
+          "finding": "`COMPLETED` status, `Last Sync: Gate 2 of 1.1.1.002 (revision)`, §6 Completion Record (8,594 words), §7 2026-12-23 continuity revision note verified."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 62,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "blob_sha": "544112ed3799ac7ac86e8588bac4643d1012fb11",
+      "ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+          "lines": [
+            [
+              1,
+              116
+            ]
+          ],
+          "finding": "Spec chain in force: `1.1` CONFIRMED, `1.1.1` CONFIRMED, `1.1.1.002` COMPLETED (`5/5 Areas`)."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 63,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+          "lines": [
+            [
+              1,
+              80
+            ]
+          ],
+          "finding": "Current Position `Year 1247, Ilovany, Yevil, Day 3` (`1.1.1.002`, `1247.1.1 / PD 1 to 1247.1.3 / PD 3`) verified."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 64,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/commands/revise-chapter.md",
+      "blob_sha": "c8ef9118cbb445504b2b5493ec61a684935db59f",
+      "ranges": [
+        [
+          1,
+          220
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/commands/revise-chapter.md",
+          "lines": [
+            [
+              1,
+              220
+            ]
+          ],
+          "finding": "Step 4–5 post-write audit, archive, readback, and ledger-sync requirements."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 65,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/agents/continuity-checker.md",
+      "blob_sha": "8ee50c0ba9fa043449b3d17605634800626df4c1",
+      "ranges": [
+        [
+          1,
+          120
+        ],
+        [
+          555,
+          624
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/agents/continuity-checker.md",
+          "lines": [
+            [
+              1,
+              120
+            ],
+            [
+              555,
+              624
+            ]
+          ],
+          "finding": "Gate 2 Post-Write Audit, Block A/B, and forced-read discipline rules."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 66,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "blob_sha": "fe0d6b1efb6bab0a7698729110a15d5de11aaa38",
+      "ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+          "lines": [
+            [
+              1,
+              217
+            ]
+          ],
+          "finding": "Live manifest read and verified-read cache eligibility/invalidation rules."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 67,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "blob_sha": "4ca81a6fb1cf37572797e6ad12b1b8dbde66419e",
+      "ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+          "lines": [
+            [
+              1,
+              114
+            ]
+          ],
+          "finding": "24-check definitions, Check #18(a), Check #21, and Gate 2 requirements."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 68,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/canon-manifest/domain-map.json",
+      "blob_sha": "036233a8f39c684e6f8b190839f171135ec563a8",
+      "ranges": [
+        [
+          1,
+          272
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/domain-map.json",
+          "lines": [
+            [
+              1,
+              272
+            ]
+          ],
+          "finding": "Live manifest Part domain ownership verified."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 69,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/canon-manifest/ledger-architecture-map.json",
+      "blob_sha": "ab07f4c179e75e50cec60d9cb6ae6f2f8a86f94b",
+      "ranges": [
+        [
+          1,
+          163
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/ledger-architecture-map.json",
+          "lines": [
+            [
+              1,
+              163
+            ]
+          ],
+          "finding": "Live manifest 22-folder ledger architecture verified."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "post-write-audit",
+        "mode": "direct",
+        "report": "ch002-revision-gate2-post-write-audit.md",
+        "report_line": 70,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "ec5e63e100b6d95005dce70bb215b3b778172c34",
+      "ranges": [
+        [
+          1,
+          310
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+          "lines": [
+            [
+              1,
+              310
+            ]
+          ],
+          "finding": "Independent whole-chapter scoring at 8,594 words."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": null,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "c5f71304ed6048f26a1e3191cb4af60ff2d5fa6f",
+      "ranges": [
+        [
+          1,
+          131
+        ],
+        [
+          455,
+          489
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              131
+            ],
+            [
+              455,
+              489
+            ]
+          ],
+          "finding": "Only continuous precise spans; no coverage claimed for additional targeted lookups."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": null,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/skills/narration-content-density-law/SKILL.md",
+      "blob_sha": "00280b0efa728d029c15d42b2debd8b2f867e3b5",
+      "ranges": [
+        [
+          1,
+          116
+        ],
+        [
+          350,
+          548
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-content-density-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              116
+            ],
+            [
+              350,
+              548
+            ]
+          ],
+          "finding": "Whole-chapter CDL-2 scoring rules."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": null,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    },
+    {
+      "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "blob_sha": "e5f14e8a4e10abc4f221eeecdc0ca2d84c82a196",
+      "ranges": [
+        [
+          77,
+          80
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          184,
+          184
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+          "lines": [
+            [
+              77,
+              80
+            ],
+            [
+              96,
+              96
+            ],
+            [
+              102,
+              102
+            ],
+            [
+              184,
+              184
+            ]
+          ],
+          "finding": "Read modified lines after the patch: one revised row at 8,594 words; Section total 15,345."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Revision scope",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Fix the second-bucket handoff and repeated cart release."
+        },
+        {
+          "scope": "Plan Mode",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Proceed with both plans and one combined Gate 1 recheck."
+        },
+        {
+          "scope": "Write",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "[CONFIRM WRITE] the staged revision and update PR #5."
+        }
+      ],
+      "provenance": {
+        "lane": "orchestrator-post-patch-read",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": null,
+        "unclipped_read_attestation": "Complete for the exact ranges listed."
+      },
+      "chapter": "1.1.1.002",
+      "session": "2026-12-23-chapter-002-revise",
+      "date": "2026-12-23"
+    }
+  ],
+  "evidence_base": "11a19138d778cca11898aa08f9a853defe5fb5b6",
+  "cdl2_commit": "579eae97f08de567779789ad0d79ca3fa8627dff",
+  "gate2_reports": [
+    {
+      "path": "/home/ubuntu/attachments/0917d714-b2c0-47a8-8d29-b0d8acc891ff/ch002-revision-gate2-post-write-audit.md",
+      "archive_name": "ch002-revision-gate2-post-write-audit.md",
+      "blob_sha": "199c5e2c41968b171f75c05a4a26fbfa860c4dca",
+      "line_count": 85,
+      "lane": "post-write-audit",
+      "verdict": "PASS",
+      "fails": 0,
+      "check_21": "silent"
+    },
+    {
+      "path": "/home/ubuntu/attachments/d0187b2d-0a24-4876-a152-562587566bd9/chapter-002-cdl2-score-report.md",
+      "archive_name": "chapter-002-cdl2-score-report.md",
+      "blob_sha": "bd3c0d62947c7ecb7da787b5363f0e8a65c21758",
+      "line_count": 135,
+      "lane": "cdl2",
+      "chapter_words": 8594,
+      "section_words": 15345
+    }
+  ],
+  "changed_files_ai_pass": {
+    "pinned_commit": "11a19138d778cca11898aa08f9a853defe5fb5b6",
+    "chunks": [
+      {
+        "chunk": "0094",
+        "result_path": "canon-graph/ai-extract/delta/0094.json",
+        "result_blob_sha": "12d3316882ae325d5e4f354fd1c697c21143bdc0",
+        "counts": {
+          "nodes": 80,
+          "edges": 99,
+          "hyperedges": 2
+        },
+        "coverage": {
+          ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md": 122,
+          ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md": 278,
+          "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": 5
+        },
+        "source_blobs": {
+          ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md": "e5f14e8a4e10abc4f221eeecdc0ca2d84c82a196",
+          ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md": "c5f71304ed6048f26a1e3191cb4af60ff2d5fa6f",
+          "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": "7cc181399fe6e1165df830622ea9e7f7a8cef2b8"
+        },
+        "physical_ranges": {
+          ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md": [
+            [
+              24,
+              90
+            ],
+            [
+              91,
+              99
+            ],
+            [
+              100,
+              139
+            ],
+            [
+              179,
+              184
+            ]
+          ],
+          ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md": [
+            [
+              1,
+              11
+            ],
+            [
+              492,
+              506
+            ],
+            [
+              507,
+              758
+            ]
+          ],
+          "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        "terminal_split_entries": [
+          {
+            "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+            "line": 185
+          },
+          {
+            "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+            "line": 759
+          }
+        ]
+      },
+      {
+        "chunk": "0095",
+        "result_path": "canon-graph/ai-extract/delta/0095.json",
+        "result_blob_sha": "cfbc9b9e60ac5691bb54fb9bae6763230cdc8a40",
+        "counts": {
+          "nodes": 52,
+          "edges": 93,
+          "hyperedges": 3
+        },
+        "coverage": {
+          "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": 305,
+          "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": 305
+        },
+        "source_blobs": {
+          "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": "7cc181399fe6e1165df830622ea9e7f7a8cef2b8",
+          "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": "ec5e63e100b6d95005dce70bb215b3b778172c34"
+        },
+        "physical_ranges": {
+          "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": [
+            [
+              6,
+              310
+            ]
+          ],
+          "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": [
+            [
+              6,
+              310
+            ]
+          ]
+        },
+        "terminal_split_entries": [
+          {
+            "path": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+            "line": 311
+          },
+          {
+            "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+            "line": 311
+          }
+        ]
+      }
+    ]
+  }
+}

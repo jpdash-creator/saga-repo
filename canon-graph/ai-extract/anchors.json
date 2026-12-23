@@ -93,6 +93,8 @@
 "delta/0091.json",
 "delta/0092.json",
 "delta/0093.json",
+"delta/0094.json",
+"delta/0095.json",
 "out/001.json",
 "out/002.json",
 "out/003.json",
@@ -29780,6 +29782,22 @@
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "eb49844fe219"
 ],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_category_density": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"07b5be869f32"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_cdl2_p9_floor": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"f2de3c616fcb"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_ch001_score_record": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"5d55628a3197"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_ch002_score_record": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"cf887710ce27"
+],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "6d2855f9f075"
@@ -29800,6 +29818,10 @@
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "8b2e216a6dc2"
 ],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_history": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"8fae654d7443"
+],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_no_level_fails": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "a08ba5af1687"
@@ -29818,7 +29840,7 @@
 ],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
-"9f01b6aa92f0"
+"6598d22db5a6"
 ],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_section_aggregate": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
@@ -29832,7 +29854,15 @@
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "de01b704f752"
 ],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_weighted_formula": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"53c62aa4f62c"
+],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_word_count_method": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"5f4d74c2a690"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_word_count_rule": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "5f4d74c2a690"
 ],
@@ -57884,6 +57914,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "72b8a4b1afd7"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_behavioral_plan_cleanup": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"72b8a4b1afd7"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_behavioral_plan_cut": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "1890eaa63af9"
@@ -58004,6 +58038,14 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "c0916b497c7c"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_completion_record": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"caf0bd864c38"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_continuity_rulings_2026_12_23": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"d454f0ab3913"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_correction_pass": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "40d6d11d202d"
@@ -58076,6 +58118,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "b203f2714a86"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_gate2_as_built": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"aaaad3a5c894"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_gate2_as_built_record": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "aaaad3a5c894"
@@ -58087,6 +58133,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_gate2_owed": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "766fafcf4757"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_header": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"ef2c2e54b7a0"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_hercules_arc_cells": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
@@ -58208,6 +58258,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "f306a880ea32"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_scene_map_four_scenes": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"d74d61e3e889"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_scene_map_s4_s7": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "d74d61e3e889"
@@ -58219,6 +58273,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_size_budget": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "63b85be6c918"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_skyvein_fifteen_trees": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"8c44350ae2a2"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_small_care": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
@@ -58235,6 +58293,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_speech_evolve_ruling": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "f26db1ab2d00"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_standing_exclusions": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"f6f405f9b280"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_002_spec_standing_exclusions_audit": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
@@ -72957,8 +73019,8 @@
 "711b87a3b5fe"
 ],
 "entity_burnished_envelop": [
-"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
-"3352969b163e"
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"53f8dd4a0cf3"
 ],
 "entity_bwv_2_war_galleon": [
 ".claude/skills/technology-vehicle-law/SKILL.md",
@@ -73089,12 +73151,12 @@
 "b59871ed54de"
 ],
 "entity_chapter_1_1_1_001": [
-".claude/story-memory/ledger-character-side/_tier-d.md",
-"255f91de5164"
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"5d55628a3197"
 ],
 "entity_chapter_1_1_1_002": [
-".claude/story-memory/ledger-character-side/_tier-d.md",
-"833c4f4b5ed6"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+"ef2c2e54b7a0"
 ],
 "entity_chapter_1_1_1_004": [
 ".claude/story-memory/ledger-character-side/max-pryce.md",
@@ -77128,6 +77190,42 @@
 ".claude/story-memory/ledger-character-side/bramwell-cog.md",
 "4ac355b00ad8"
 ],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002___the_well_at_first_light_header": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"633308077a45"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"a5599418d9b0"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"6d6b0ad19d38"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"b36d5d40f8e8"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"e8cbf2fb6e8c"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"3864f7380c2e"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"80bb4aa87648"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_cart_hands_release": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"ea63a19339bd"
+],
+"projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_yoke_both_handles": [
+"projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"82f3ab509beb"
+],
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_001_the_capital_waking": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
 "3d2afd109126"
@@ -77252,9 +77350,17 @@
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "3864f7380c2e"
 ],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_bakery_tub_test": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"329cfcbde13a"
+],
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_bison_water_avoidance_and_wind": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "cbc294a1cc0b"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_carter_rope_lashing": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"61a2c857c118"
 ],
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
@@ -77276,6 +77382,10 @@
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "c5476b4995d4"
 ],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_markers": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"b1c60fbb4093"
+],
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_red_markers": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "b1c60fbb4093"
@@ -77283,6 +77393,14 @@
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_hercules_bound_strength": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "513aef58787c"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_inn_yard_cask_lift": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"d84b7ab23ed2"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"1e63ad5257ed"
 ],
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_part_1_the_two_mornings": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
@@ -77295,6 +77413,10 @@
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_section_1_azure_sky_and_gale": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "9ac673b73894"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_sowing_cadence": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"13e3bb381db0"
 ],
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_starward_saga_title": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
@@ -77311,6 +77433,14 @@
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_incident": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "1e63ad5257ed"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"fbde5e6994b2"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_yoke_bucket_handoff": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+"45e11ba46010"
 ],
 "rule_29_2_1_1c": [
 ".claude/story-memory/ledger-character-hero/bison.md",

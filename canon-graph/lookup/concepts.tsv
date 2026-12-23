@@ -2011,6 +2011,7 @@
 3(c) asks what the officer will do and waits (menu item 4, author-locked)	references Voice element 3: orders as problems set	.claude/story-memory/ledger-character-side/bastion-crowe.md
 3(c) asks what the officer will do and waits (menu item 4, author-locked)	stated-at	.claude/story-memory/ledger-character-side/bastion-crowe.md
 3,000 words per Area at 72% stretch ruling	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:733
+3,000 words per Area at 72% stretch ruling	references Four-Scene Whole-Build Map (S4-S7, PD 1-3)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:733
 3,000 words per Area at 72% stretch ruling	references Scene Map S4 to S7	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:733
 3,000 words per Area at 72% stretch ruling	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:733
 3,000 words per Area with Budget stretch 0.72	implements Part 38 Rule 3.5.2 light amendment exception	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:928
@@ -3619,6 +3620,9 @@ Ally voice: building for someone, not passive support	stated-at	.claude/story-me
 Alternative: King as Supreme Commander (open item 4c)	references Aeries	.claude/story-memory/ledger-people-society-faction/gale-kingdom-military.md:88
 Alternative: King as Supreme Commander (open item 4c)	references Windward Host Marshal	.claude/story-memory/ledger-people-society-faction/gale-kingdom-military.md:88
 Alternative: King as Supreme Commander (open item 4c)	stated-at	.claude/story-memory/ledger-people-society-faction/gale-kingdom-military.md:88
+Alun Tredinnick's Sowing Cadence	references Alun Tredinnick	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:296
+Alun Tredinnick's Sowing Cadence	references Hercules	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:296
+Alun Tredinnick's Sowing Cadence	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:296
 Always-Forbidden Terms (Nascent Soul, Golden Core etc.)	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/ledger-character-hero/hercules.md:256
 Always-Forbidden Terms (Nascent Soul, Golden Core etc.)	stated-at	.claude/story-memory/ledger-character-hero/hercules.md:256
 Always-available SKIP option	stated-at	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1414
@@ -3955,6 +3959,28 @@ Archive old area pair then write with --overwrite	stated-at	.claude/commands/rev
 Archive old pair, write with --overwrite, read back with check	cites guardrail-authorized-scripts-only.md (inferred)	.claude/commands/revise-chapter.md:143
 Archive old pair, write with --overwrite, read back with check	references chapter_builder.py measure script	.claude/commands/revise-chapter.md:143
 Archive old pair, write with --overwrite, read back with check	stated-at	.claude/commands/revise-chapter.md:143
+Archived Area 01 — Hedge Well (2026-12-23_0855)	references Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
+Archived Area 01 — Hedge Well (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
+Archived Area 02 — Bakery and Inn Yard (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
+Archived Area 03 — Grist Mill (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
+Archived Area 04 — Lane Cart Slide (2026-12-23_0855)	references Archived-Only Event: Delayed Cart Hands Release at Line 230	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
+Archived Area 04 — Lane Cart Slide (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
+Archived Area 05 — Far Field Sowing (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
+Archived Chapter 002 Header (Superseded 2026-12-23_0855 Original)	cites Part 28 Area 18 Structural Naming Mandate (Novel-Part / Chapter / Area Names)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:1
+Archived Chapter 002 Header (Superseded 2026-12-23_0855 Original)	conceptually_related_to Chapter 1.1.1.002 (inferred)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:1
+Archived Chapter 002 Header (Superseded 2026-12-23_0855 Original)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:1
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	cites Part 28 Area 18 Structural Naming Mandate (Novel-Part / Chapter / Area Names)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 01 — Hedge Well (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 02 — Bakery and Inn Yard (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 03 — Grist Mill (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 04 — Lane Cart Slide (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 05 — Far Field Sowing (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	semantically_similar_to Chapter 2 — The Well at First Light (inferred)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
+Archived-Only Event: Delayed Cart Hands Release at Line 230	references Hercules	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:230
+Archived-Only Event: Delayed Cart Hands Release at Line 230	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:230
+Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return	references Hercules	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
+Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
 Archiving prose is a plain file move	conceptually_related_to Creating an additional script is a Tier 0 Critical Violation	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:63
 Archiving prose is a plain file move	stated-at	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:63
 Are the elders the hall masters of the delegation model (open item 14)	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:180
@@ -4133,9 +4159,11 @@ Area 01 — Drawing Water at the Hedge Well	references Greenhollow Cross	project
 Area 01 — Drawing Water at the Hedge Well	references Hedge Well	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — Drawing Water at the Hedge Well	references Hedge Well Rope and Hook Adjustment	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — Drawing Water at the Hedge Well	references Hercules	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
+Area 01 — Drawing Water at the Hedge Well	references Kitto Hale	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — Drawing Water at the Hedge Well	references Lowen Wray	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — Drawing Water at the Hedge Well	references Skyvein Forest	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — Drawing Water at the Hedge Well	references Year 1247, Ilovany, Orvil, Day 1	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
+Area 01 — Drawing Water at the Hedge Well	references Yoke and Bucket Handoff at Hedge Well	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — Drawing Water at the Hedge Well	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
 Area 01 — The Round Before the Bell	implements Cultivation World Introduction function	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:160
 Area 01 — The Round Before the Bell	references B39-L02-BEAUTY-99 — crossing from cannot to nearly	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:160
@@ -4408,6 +4436,8 @@ Area 02 The Yard Gives Way	references ledger-character-villain	.claude/story-mem
 Area 02 The Yard Gives Way	references ledger-technology-scale	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:290
 Area 02 The Yard Gives Way	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:290
 Area 02 — Bakery Delivery and Inn Yard Cask	references Alder Bridge	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
+Area 02 — Bakery Delivery and Inn Yard Cask	references Bakery Tub Water Pour	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
+Area 02 — Bakery Delivery and Inn Yard Cask	references Inn Yard Cask Lift and Rising Heat	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
 Area 02 — Bakery Delivery and Inn Yard Cask	references Kitto Hale	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
 Area 02 — Bakery Delivery and Inn Yard Cask	references Longsaw Mill	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
 Area 02 — Bakery Delivery and Inn Yard Cask	references Pasco Cobb	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
@@ -4674,6 +4704,7 @@ Area 03 work gloves [EVOLVE] ADD	stated-at	.claude/story-memory/phase-section-pa
 Area 03 — Grist Mill Loading and Crane Jam	references Cador Roskilly	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
 Area 03 — Grist Mill Loading and Crane Jam	references Grist Mill Crane Block Jam Repair	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
 Area 03 — Grist Mill Loading and Crane Jam	references Jowan Angove	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
+Area 03 — Grist Mill Loading and Crane Jam	references Loose-End Rope Lashing	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
 Area 03 — Grist Mill Loading and Crane Jam	references Neot Hosken	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
 Area 03 — Grist Mill Loading and Crane Jam	references Senara Polglase	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
 Area 03 — Grist Mill Loading and Crane Jam	references Year 1247, Ilovany, Nuvil, Day 2	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
@@ -4921,7 +4952,9 @@ Area 04 flat procedural question	references The Promise thread	.claude/story-mem
 Area 04 flat procedural question	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:640
 Area 04 — Lane Cart Slide and Worn Axle	references Ebrel Tangye	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
 Area 04 — Lane Cart Slide and Worn Axle	references Enyd Carrow	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
+Area 04 — Lane Cart Slide and Worn Axle	references Low Cart Slide and Ebrel Tangye Rescue	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
 Area 04 — Lane Cart Slide and Worn Axle	references Newlyn Pengelly	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
+Area 04 — Lane Cart Slide and Worn Axle	references Worn Axle Verdict Clearing Neot Hosken	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
 Area 04 — Lane Cart Slide and Worn Axle	references Worn Cart Axle and Exoneration of Neot Hosken	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
 Area 04 — Lane Cart Slide and Worn Axle	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
 Area 04 — Only the Air	implements Credit for the makers (queen, Grand Artificer, Iron Dawn)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:385
@@ -5180,9 +5213,11 @@ Area 05 — Corin approaches Azorion (Slow)	references Stonemill Crossing	.claud
 Area 05 — Corin approaches Azorion (Slow)	references Wenna Tarr	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1046
 Area 05 — Corin approaches Azorion (Slow)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1046
 Area 05 — Sowing the Far Field by Skyvein Forest	references Alun Tredinnick	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
+Area 05 — Sowing the Far Field by Skyvein Forest	references Alun Tredinnick's Sowing Cadence	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
 Area 05 — Sowing the Far Field by Skyvein Forest	references Forest-Edge Red Posts and Felling Rings	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
 Area 05 — Sowing the Far Field by Skyvein Forest	references Skyvein Forest	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
 Area 05 — Sowing the Far Field by Skyvein Forest	references Thornweft	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
+Area 05 — Sowing the Far Field by Skyvein Forest	references Three Red Posts, Felling Rings, and Unseen Axe Stroke	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
 Area 05 — Sowing the Far Field by Skyvein Forest	references Unseen Axe Stroke in Skyvein Forest	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
 Area 05 — Sowing the Far Field by Skyvein Forest	references Uthno Nancarrow	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
 Area 05 — Sowing the Far Field by Skyvein Forest	references Year 1247, Ilovany, Yevil, Day 3	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
@@ -9555,6 +9590,8 @@ Back-dated raid on the Bluecleft caravan (Phase Day -19)	references Wulfric Rask
 Back-dated raid on the Bluecleft caravan (Phase Day -19)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:71
 Backup question, dry-run and scope-naming confirmation	cites guardrail-command-law	.claude/commands/hard-reset.md:48
 Backup question, dry-run and scope-naming confirmation	stated-at	.claude/commands/hard-reset.md:48
+Bakery Tub Water Pour	references Lowen Wray	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:46
+Bakery Tub Water Pour	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:46
 Balanced Civilizations as Narrative Model	conceptually_related_to Equalizer Effect	.claude/skills/synergy-cultivation-technology-law/SKILL.md:1159
 Balanced Civilizations as Narrative Model	conceptually_related_to Integrated Practitioner	.claude/skills/synergy-cultivation-technology-law/SKILL.md:1159
 Balanced Civilizations as Narrative Model	stated-at	.claude/skills/synergy-cultivation-technology-law/SKILL.md:1159
@@ -9804,6 +9841,9 @@ Behavioral Plan (registered characters and codes)	implements Part 39 Character B
 Behavioral Plan (registered characters and codes)	references Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:629
 Behavioral Plan (registered characters and codes)	references Hercules	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:629
 Behavioral Plan (registered characters and codes)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:629
+Behavioral Plan 19-Row Sync Removal and N39-3 Anchor Cap	implements Part 39 Character Behavioral Synthesis Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
+Behavioral Plan 19-Row Sync Removal and N39-3 Anchor Cap	references Gate 1 Check #20 (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
+Behavioral Plan 19-Row Sync Removal and N39-3 Anchor Cap	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
 Behavioral Plan Cleanup (19 Gate 2 Sync Rows Removed, 31 Kept)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
 Behavioral Plan Cleanup (19 Gate 2 Sync Rows Removed, 31 Kept)	references Part 39 Character Behavioral Synthesis Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
 Behavioral Plan Cleanup (19 Gate 2 Sync Rows Removed, 31 Kept)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
@@ -10027,6 +10067,8 @@ Bison's first named move: a Wind move	cites Part 30 Novel Macro Story Law	.claud
 Bison's first named move: a Wind move	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:708
 Bison's first named move: a Wind move	references Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:708
 Bison's first named move: a Wind move	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:708
+Bison's look ruling (man's face, no horns/tail)	cites Part 40 Monster Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:580
+Bison's look ruling (man's face, no horns/tail)	references /part-spec	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:580
 Bison's look ruling (man's face, no horns/tail)	references Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:580
 Bison's look ruling (man's face, no horns/tail)	references Minotaur	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:580
 Bison's look ruling (man's face, no horns/tail)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:580
@@ -10665,18 +10707,18 @@ Built-against stamp: story start, pre-draft ledger step	references Windward Rang
 Built-against stamp: story start, pre-draft ledger step	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:8
 Bull Rush (CMV-INT-BDY-007-01)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:47
 Burn pit	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:47
-Burnished Envelop	cites Manual Ledger move PER-VRS-01-04	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	cites Part 42 Manual and Weapon Style Law	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references Chapter Spec 1.1.1.001	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references Chapter Spec 1.1.1.001 entry	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references Manual Ledger	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references Manual Ledger (ledger-manuals)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references Part 42 Manual and Weapon Style Law	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references Varys	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	references ledger-named-moves/_index.md register	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	shares_data_with Manual move PER-VRS-01-04	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	shares_data_with ledger-named-moves register	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
-Burnished Envelop	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:48
+Burnished Envelop	cites Manual Ledger move PER-VRS-01-04	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	cites Part 42 Manual and Weapon Style Law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references Chapter Spec 1.1.1.001	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references Chapter Spec 1.1.1.001 entry	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references Manual Ledger	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references Manual Ledger (ledger-manuals)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references Part 42 Manual and Weapon Style Law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references Varys	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	references ledger-named-moves/_index.md register	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	shares_data_with Manual move PER-VRS-01-04	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	shares_data_with ledger-named-moves register	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
+Burnished Envelop	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
 Burst Defense Note: no individual cultivation defense absorbs WS-V+ burst	references T-BURST Detonation Burst Type (CIC-III)	.claude/skills/technology-weapon-law/SKILL.md:177
 Burst Defense Note: no individual cultivation defense absorbs WS-V+ burst	references Weapon Scale Class WS-I to WS-VII	.claude/skills/technology-weapon-law/SKILL.md:177
 Burst Defense Note: no individual cultivation defense absorbs WS-V+ burst	stated-at	.claude/skills/technology-weapon-law/SKILL.md:177
@@ -10992,23 +11034,26 @@ CDL-2 Area Score block (4.1a)	stated-at	.claude/skills/narration-content-density
 CDL-2 Chapter-Level Aggregate Block (4.2)	references CDL-2 Area Score block (4.1a)	.claude/skills/narration-content-density-law/SKILL.md:356
 CDL-2 Chapter-Level Aggregate Block (4.2)	references Section Running Aggregate — provisional through first Chapter completion	.claude/skills/narration-content-density-law/SKILL.md:356
 CDL-2 Chapter-Level Aggregate Block (4.2)	stated-at	.claude/skills/narration-content-density-law/SKILL.md:356
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-content-density-law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-threshold-consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	implements Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Advisory notes table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references CDL2-P9 floor: about 100 words makes a category meaningful	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Category density: eleven categories as lenses, not buckets (CDL2-P2/P5)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Every number is a guide post, not a physical law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Findings routed to orchestrating command for author consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Fixed reading conventions for category definitions	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references No level fails a Section; Area level is record-and-display	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Per-Area scores table (empty)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word count method: narrative body tokens only	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word-count-weighted Section aggregate formula	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:1
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites Part 35 Area 3 Phase 1 Section × Category Content Density Target Table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-content-density-law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-threshold-consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	implements Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Advisory notes table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references CDL2-P9 floor: about 100 words makes a category meaningful	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Category density: eleven categories as lenses, not buckets (CDL2-P2/P5)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Every number is a guide post, not a physical law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Findings routed to orchestrating command for author consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Fixed reading conventions for category definitions	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references No level fails a Section; Area level is record-and-display	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Per-Area scores table (empty)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word count method: narrative body tokens only	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word-count-weighted Section aggregate formula	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:100
 CDL-2 Section Override Protocol	shares_data_with Section Tracker file (cdl2-density-tracking)	.claude/skills/narration-content-density-law/SKILL.md:236
 CDL-2 Section Override Protocol	stated-at	.claude/skills/narration-content-density-law/SKILL.md:236
 CDL-2 Section aggregate and Anchor Floor as guide posts	cites guardrail-threshold-consultation	.claude/commands/status.md:76
@@ -11036,6 +11081,10 @@ CDL-2 tracker returned to empty template by area-scorer	shares_data_with CDL-2 d
 CDL-2 tracker returned to empty template by area-scorer	stated-at	.claude/commands/reset-story.md:66
 CDL2 counting method — narrative body only	cites Part 35 Area 2.1 — category density scoring	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
 CDL2 counting method — narrative body only	cites Part 35 Area 2.2 — word-count weighted aggregate	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
+CDL2 counting method — narrative body only	references CDL2-P9 Meaningful Content Floor	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
+CDL2 counting method — narrative body only	references Category Density (CDL2-P2/P5 Lenses)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
+CDL2 counting method — narrative body only	references Narrative Body Word Count Rule	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
+CDL2 counting method — narrative body only	references Section Aggregate Weighted Formula	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
 CDL2 counting method — narrative body only	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:24
 CDL2-L1 — Section Aggregate Supremacy; reports are non-blocking	stated-at	.claude/skills/narration-content-density-law/SKILL.md:519
 CDL2-L1/L2 Section aggregate supremacy; anchor lines inform only	references CDL2-P4 Four Universal Anchor Floors at 20 percent	.claude/skills/narration-content-density-law/SKILL.md:519
@@ -11082,6 +11131,7 @@ CDL2-P6 AI self-assessment by word-count proportion with evidence line	stated-at
 CDL2-P8 Section targets are Locked Canon guide posts	cites Part 28 Novel Creative Flexibility Law	.claude/skills/narration-content-density-law/SKILL.md:53
 CDL2-P8 Section targets are Locked Canon guide posts	references Phase 1 Section x Category Low-Anchor-High target table	.claude/skills/narration-content-density-law/SKILL.md:53
 CDL2-P8 Section targets are Locked Canon guide posts	stated-at	.claude/skills/narration-content-density-law/SKILL.md:53
+CDL2-P9 Meaningful Content Floor	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:65
 CDL2-P9 No dead weight content floor	cites Part 30 Novel Macro Story Law	.claude/skills/narration-content-density-law/SKILL.md:56
 CDL2-P9 No dead weight content floor	stated-at	.claude/skills/narration-content-density-law/SKILL.md:56
 CDL2-P9 floor: about 100 words makes a category meaningful	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:65
@@ -12096,6 +12146,8 @@ Category B Defensive Relics and Passive Ward	stated-at	.claude/skills/energy-rel
 Category B: Opposed pairing	stated-at	.claude/skills/cultivation-fusion-law/SKILL.md:1004
 Category C Utility Relics	implements Eight Functional Categories (Area 5)	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:368
 Category C Utility Relics	stated-at	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:368
+Category Density (CDL2-P2/P5 Lenses)	implements Part 35 Area 2 Scoring Methodology and Enforcement Architecture	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
+Category Density (CDL2-P2/P5 Lenses)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
 Category I Scientific Knowledge Prerequisites	cites Part 10 Technology and Science Law	.claude/skills/technology-growth-law/SKILL.md:252
 Category I Scientific Knowledge Prerequisites	stated-at	.claude/skills/technology-growth-law/SKILL.md:252
 Category II Resource Prerequisites	cites Part 11 Energy Substance Law	.claude/skills/technology-growth-law/SKILL.md:255
@@ -12311,6 +12363,30 @@ Chapter 002 (1.1.1.002)	references The Promise	.claude/story-memory/phase-sectio
 Chapter 002 (1.1.1.002)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:27
 Chapter 002 Calendar Window (Phase Day 1–3: Orvil, Nuvil, Yevil)	cites Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:511
 Chapter 002 Calendar Window (Phase Day 1–3: Orvil, Nuvil, Yevil)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:511
+Chapter 002 Completion Record (Section 6)	references Alder Bridge	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Alun Tredinnick	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Cador Roskilly	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Chapter 1.1.1.002	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Ebrel Tangye	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Enyd Carrow	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Greenhollow Cross	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Hedge Well	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Hercules	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Jowan Angove	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Kitto Hale	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Longsaw Mill	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Lowen Wray	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Neot Hosken	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Newlyn Pengelly	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Pasco Cobb	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Rowantree Inn	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Senara Polglase	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Skyvein Forest	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Thornweft	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	references Uthno Nancarrow	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	shares_data_with Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words) (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
+Chapter 002 Completion Record (Section 6)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:492
 Chapter 002 Digest (1.1.1.002)	conceptually_related_to Chapter 002 Section 6 — Completion Record	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:498
 Chapter 002 Digest (1.1.1.002)	references Alder Bridge	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:498
 Chapter 002 Digest (1.1.1.002)	references Cador Roskilly	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:498
@@ -12373,6 +12449,10 @@ Chapter 002 Spec: The Well at First Light (1.1.1.002)	references Olympus Suppres
 Chapter 002 Spec: The Well at First Light (1.1.1.002)	references One Sky thread	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
 Chapter 002 Spec: The Well at First Light (1.1.1.002)	references The Promise thread	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
 Chapter 002 Spec: The Well at First Light (1.1.1.002)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter 002 Standing Exclusions and Forest Guards	cites Part 30 Novel Macro Story Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:632
+Chapter 002 Standing Exclusions and Forest Guards	references Redhaft Vanguard	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:632
+Chapter 002 Standing Exclusions and Forest Guards	references Skyvein Forest	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:632
+Chapter 002 Standing Exclusions and Forest Guards	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:632
 Chapter 002 The Well at First Light	cites Chapter 001 The Capital Waking	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:126
 Chapter 002 The Well at First Light	cites Novel-Part Spec 1.1.1	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:126
 Chapter 002 The Well at First Light	cites Section Spec 1.1	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:126
@@ -13091,8 +13171,15 @@ Chapter 009 entry: The Pass Holds (budget 24,000, draft at 72 percent)	reference
 Chapter 009 entry: The Pass Holds (budget 24,000, draft at 72 percent)	references Varys	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:161
 Chapter 009 entry: The Pass Holds (budget 24,000, draft at 72 percent)	references Wulfric Rask	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:161
 Chapter 009 entry: The Pass Holds (budget 24,000, draft at 72 percent)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:161
-Chapter 1.1.1.001	stated-at	.claude/story-memory/ledger-character-side/_tier-d.md:24
+Chapter 1.1.1.001	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
 Chapter 1.1.1.001 (first Peg Room appearance)	stated-at	.claude/story-memory/ledger-worlds-location/peg-room.md:5
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	references Burnished Envelop	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	references Chapter 1.1.1.001	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	references Practised Hand	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	references Ruan Fenner	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	references Valia	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	references Varya	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
+Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
 Chapter 1.1.1.001 The Capital Waking	conceptually_related_to Novel-Part Spec 1.1.1 (inferred)	.claude/story-memory/ledger-worlds-location/windward-range.md:5
 Chapter 1.1.1.001 The Capital Waking	references Varys	.claude/story-memory/ledger-worlds-location/windward-range.md:5
 Chapter 1.1.1.001 The Capital Waking	stated-at	.claude/story-memory/ledger-worlds-location/windward-range.md:5
@@ -13104,7 +13191,10 @@ Chapter 1.1.1.001 — Valia's first written appearance and healing	references Pr
 Chapter 1.1.1.001 — Valia's first written appearance and healing	references Valia	.claude/story-memory/ledger-character-hero/valia.md:199
 Chapter 1.1.1.001 — Valia's first written appearance and healing	references Valia's starting realm — Ruler Level 1 Mid	.claude/story-memory/ledger-character-hero/valia.md:199
 Chapter 1.1.1.001 — Valia's first written appearance and healing	stated-at	.claude/story-memory/ledger-character-hero/valia.md:199
-Chapter 1.1.1.002	stated-at	.claude/story-memory/ledger-character-side/_tier-d.md:29
+Chapter 1.1.1.002	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	references Chapter 1.1.1.002	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:77
+Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	references Olympus Suppression Seal	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:77
+Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:77
 Chapter 1.1.1.009 — The Pass Holds	stated-at	.claude/story-memory/ledger-character-side/corin-vale.md:14
 Chapter 1.1.2.001	stated-at	.claude/story-memory/ledger-character-side/magnus-dalsen.md:500
 Chapter 1.1.2.002 (joint practice)	stated-at	.claude/story-memory/ledger-character-side/magnus-dalsen.md:500
@@ -13347,6 +13437,18 @@ Chapter Spec 1.1.1.002 (name and forest-edge planning)	stated-at	.claude/story-m
 Chapter Spec 1.1.1.002 v1.2 Confirmation (2026-12-23)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
 Chapter Spec 1.1.1.002 v1.2 Confirmation (2026-12-23)	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
 Chapter Spec 1.1.1.002 v1.2 Confirmation (2026-12-23)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	cites Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references /chapter-spec	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references /redraft-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references Aegon	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references Chapter 1.1.1.001	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references Chapter 1.1.1.002	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references Nine Suns Continent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references One Sky thread	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references The Promise thread	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	references Varys	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
+Chapter Spec 1.1.1.002 v1.2 Header (COMPLETED)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:1
 Chapter Spec 1.1.1.002 — The Well at First Light	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:281
 Chapter Spec 1.1.1.002 — The Well at First Light	references One Sky Thread	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:281
 Chapter Spec 1.1.1.002 — The Well at First Light	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:281
@@ -15381,6 +15483,12 @@ Continuity Checker working notes (no shell)	stated-at	.claude/agents/continuity-
 Continuity Checker writes approved collective code before drafting; spec does not write ledger	references /create-chapter	.claude/commands/chapter-spec.md:287
 Continuity Checker writes approved collective code before drafting; spec does not write ledger	references continuity-checker	.claude/commands/chapter-spec.md:287
 Continuity Checker writes approved collective code before drafting; spec does not write ledger	stated-at	.claude/commands/chapter-spec.md:287
+Continuity-Review Rulings (2026-12-23, v1.2)	references Jowan Angove	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:749
+Continuity-Review Rulings (2026-12-23, v1.2)	references Kitto Hale	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:749
+Continuity-Review Rulings (2026-12-23, v1.2)	references Lowen Wray	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:749
+Continuity-Review Rulings (2026-12-23, v1.2)	references Neot Hosken	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:749
+Continuity-Review Rulings (2026-12-23, v1.2)	references Newlyn Pengelly	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:749
+Continuity-Review Rulings (2026-12-23, v1.2)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:749
 Continuous Canon Integrity Audit (CCIA)	stated-at	.claude/guardrails/_index.md:97
 Contraction habit	stated-at	.claude/story-memory/ledger-character-hero/varys.md:32
 Contraction habit (Canon Amendment 2026-12-15)	references Evolution Entry 1: PSM-1/5/6 speech wording become tendencies (2026-12-15)	.claude/story-memory/ledger-character-side/gunnar-stavik.md:29
@@ -16104,6 +16212,7 @@ Cultivation Use Consequences (forbidden technique, Qi Deviation harm, over-escal
 Cultivation Visibility & Header Level Table Ruling	cites Part 29 Dialogue and Social Interaction Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:717
 Cultivation Visibility & Header Level Table Ruling	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:717
 Cultivation Visibility & Header Level Table Ruling	references Enyd Carrow	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:717
+Cultivation Visibility & Header Level Table Ruling	references Talan Yeo	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:717
 Cultivation Visibility & Header Level Table Ruling	references Uthno Nancarrow	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:717
 Cultivation Visibility & Header Level Table Ruling	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:717
 Cultivation Visibility (Part 29 Rule 29.12.1.3)	cites Canon Amendment 2026-10-16	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:103
@@ -20970,6 +21079,9 @@ Four-Layer Knowledge Stack	stated-at	.claude/skills/technology-science-law/SKILL
 Four-Layer Knowledge Stack and Knowledge Accumulation Architecture	stated-at	.agents/skills/technology-science-law/SKILL.md:3
 Four-Layer Psychological Architecture	references Part 26 Area 1 Foundational Principle and Psychological Architecture	.claude/skills/character-psychological-law/SKILL.md:27
 Four-Layer Psychological Architecture	stated-at	.claude/skills/character-psychological-law/SKILL.md:27
+Four-Scene Whole-Build Map (S4-S7, PD 1-3)	implements Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:659
+Four-Scene Whole-Build Map (S4-S7, PD 1-3)	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:659
+Four-Scene Whole-Build Map (S4-S7, PD 1-3)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:659
 Four-phase technology cultural disruption	cites Part 9 Technology Growth Law	.claude/skills/society-culture-and-social-law/SKILL.md:738
 Four-phase technology cultural disruption	stated-at	.claude/skills/society-culture-and-social-law/SKILL.md:738
 Four-step Area scoring protocol at Gate 2	references Part 35 Area 2 Scoring Methodology and Enforcement Architecture	.claude/skills/narration-content-density-law/SKILL.md:193
@@ -21820,6 +21932,9 @@ Gate 2	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phas
 Gate 2	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:752
 Gate 2 As-Built Record (1.1.1.002, 2026-12-23)	references Chapter 002 Calendar Window (Phase Day 1–3: Orvil, Nuvil, Yevil)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:509
 Gate 2 As-Built Record (1.1.1.002, 2026-12-23)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:509
+Gate 2 As-Built Record (2026-12-23, Revision)	references Chapter 002 Completion Record (Section 6)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:509
+Gate 2 As-Built Record (2026-12-23, Revision)	references Four-Scene Whole-Build Map (S4-S7, PD 1-3)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:509
+Gate 2 As-Built Record (2026-12-23, Revision)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:509
 Gate 2 Audit Pass Checkpoint	stated-at	.claude/agents/continuity-checker.md:100
 Gate 2 Post-Write Audit	conceptually_related_to Post-Write Ledger Update (inferred)	.claude/agents/continuity-checker.md:561
 Gate 2 Post-Write Audit	implements Rule 29.2.1.1b — Em-dashes prohibited throughout the Area body	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:73
@@ -23672,6 +23787,10 @@ Initiation during protected periods is assault or assassination	references FC-3 
 Initiation during protected periods is assault or assassination	stated-at	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:192
 Injury Consequence Cascade	cites Part 3 Cultivation, Power, and Lifespan Law	.claude/skills/character-consequence-law/SKILL.md:91
 Injury Consequence Cascade	stated-at	.claude/skills/character-consequence-law/SKILL.md:91
+Inn Yard Cask Lift and Rising Heat	references Hercules	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:118
+Inn Yard Cask Lift and Rising Heat	references Kitto Hale	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:118
+Inn Yard Cask Lift and Rising Heat	references Rowantree Inn	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:118
+Inn Yard Cask Lift and Rising Heat	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:118
 Innate Moves schema-open (S-3 capable, none registered)	references Part 16 Area 17 Hybrid Sentient Character Governance Law	.claude/story-memory/ledger-character-hero/aalia.md:176
 Innate Moves schema-open (S-3 capable, none registered)	references Part 6 Area 12 Move Substrate Taxonomy Law	.claude/story-memory/ledger-character-hero/aalia.md:176
 Innate Moves schema-open (S-3 capable, none registered)	stated-at	.claude/story-memory/ledger-character-hero/aalia.md:176
@@ -26831,6 +26950,9 @@ Loop Revises New Area Only	references /redraft-area	.claude/guardrails/audit/gua
 Loop Revises New Area Only	references /redraft-chapter	.claude/guardrails/audit/guardrail-audit-gate-law.md:234
 Loop Revises New Area Only	references /revise-area	.claude/guardrails/audit/guardrail-audit-gate-law.md:234
 Loop Revises New Area Only	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:234
+Loose-End Rope Lashing	references Hercules	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:164
+Loose-End Rope Lashing	references Jowan Angove	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:164
+Loose-End Rope Lashing	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:164
 Lore Section Compliance Registry	references Alder Bridge	.claude/story-memory/ledger-worlds-travel/_index.md:125
 Lore Section Compliance Registry	references Gullrock	.claude/story-memory/ledger-worlds-travel/_index.md:125
 Lore Section Compliance Registry	stated-at	.claude/story-memory/ledger-worlds-travel/_index.md:125
@@ -26873,6 +26995,10 @@ Loss of the Varya bond drift	references L32-SOCIAL-03 unrecognized kinship oblig
 Loss of the Varya bond drift	references Varya	.claude/story-memory/ledger-character-hero/aegon.md:1105
 Loss of the Varya bond drift	stated-at	.claude/story-memory/ledger-character-hero/aegon.md:1105
 Loud floor with quiet rooms, and the guard line against shaming pace	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:250
+Low Cart Slide and Ebrel Tangye Rescue	references Bison	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
+Low Cart Slide and Ebrel Tangye Rescue	references Ebrel Tangye	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
+Low Cart Slide and Ebrel Tangye Rescue	references Hercules	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
+Low Cart Slide and Ebrel Tangye Rescue	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
 Low fragment tolerance	cites Rule 29.4.1.2 — governed voice drift and consistency	.claude/story-memory/ledger-character-hero/valia.md:107
 Low fragment tolerance	stated-at	.claude/story-memory/ledger-character-hero/valia.md:107
 Low-Density, Void and Hostile Energy Environments	references Ambient Energy Density Classification (Class 0 Void to Class 7 Sacred Ground)	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1830
@@ -29313,6 +29439,7 @@ Narration standards N40-1 through N40-8	references Difference is structural; tra
 Narration standards N40-1 through N40-8	stated-at	.claude/skills/character-monster-law/SKILL.md:447
 Narration-only dated flashback: 1246 Ulenor 8 (PD -19)	shares_data_with World calendar ledger	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:150
 Narration-only dated flashback: 1246 Ulenor 8 (PD -19)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:150
+Narrative Body Word Count Rule	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:28
 Narrative Introduction Sequence (Area 14.1)	semantically_similar_to Part 11 Energy Substance Law	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:912
 Narrative Introduction Sequence (Area 14.1)	stated-at	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:912
 Narrative Introduction Sequence Rule	references Gate 1 Part 11 named result	.claude/skills/energy-substance-law/SKILL.md:114
@@ -40950,6 +41077,8 @@ Sect-held Moon affinity is a ledger-only reference forbidden in Phase 1	referenc
 Sect-held Moon affinity is a ledger-only reference forbidden in Phase 1	stated-at	.claude/story-memory/ledger-worlds-location/northern-frozen-marches.md:35
 Section & Phase Epigraph Consultation	references Part 30 Novel Macro Story Law	.claude/commands/section-spec.md:470
 Section & Phase Epigraph Consultation	stated-at	.claude/commands/section-spec.md:470
+Section 1 Aggregate History	shares_data_with CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:179
+Section 1 Aggregate History	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:179
 Section 1 Azure Sky and Gale	references Azure Sky Kingdom	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
 Section 1 Azure Sky and Gale	references Border village (Greenhollow Cross)	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
 Section 1 Azure Sky and Gale	references First Awakening at Section 1 to 2 boundary (Skin Stage)	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
@@ -42364,6 +42493,9 @@ Section 9 narrative role: head of Gale army; Active	stated-at	.claude/story-memo
 Section 9: Corin's frontier counterpart, future recurrence	references Brannic Ost	.claude/story-memory/ledger-character-side/brannic-ost.md:374
 Section 9: Corin's frontier counterpart, future recurrence	references Corin Vale	.claude/story-memory/ledger-character-side/brannic-ost.md:374
 Section 9: Corin's frontier counterpart, future recurrence	stated-at	.claude/story-memory/ledger-character-side/brannic-ost.md:374
+Section Aggregate Weighted Formula	cites Part 35 Area 4 Completeness Indicator Format	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
+Section Aggregate Weighted Formula	implements Part 35 Area 2 Scoring Methodology and Enforcement Architecture	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
+Section Aggregate Weighted Formula	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Section Arc Summary Table	references Phase 1 Section 5 - Guilds, Quests, and the World's Edge	.claude/skills/narration-novel-macro-story-law/SKILL.md:811
 Section Arc Summary Table	references Phase 1 Section 6 - The Seven World Trees	.claude/skills/narration-novel-macro-story-law/SKILL.md:811
 Section Arc Summary Table	references Phase 1 Section 7 - The World Tree's Trials and the Final War	.claude/skills/narration-novel-macro-story-law/SKILL.md:811
@@ -43385,6 +43517,9 @@ Skysworn picket: Captain Tregear and eight picked Warriors	stated-at	.claude/sto
 Skyvein Forest Events Log	references Skyvein Forest	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:65
 Skyvein Forest Events Log	references Thornweft	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:65
 Skyvein Forest Events Log	stated-at	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:65
+Skyvein Forest Fifteen Named Trees	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:610
+Skyvein Forest Fifteen Named Trees	references Skyvein Forest	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:610
+Skyvein Forest Fifteen Named Trees	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:610
 Skyvein forest lion-kind Monster King (artifact-made exception)	cites Canon Amendment 2026-10-19 (Law P30-L9 artifact exception)	.claude/skills/character-monster-law/SKILL.md:373
 Skyvein forest lion-kind Monster King (artifact-made exception)	references Phase 1 gate: no sentient monsters (Rule 40.11.3.1)	.claude/skills/character-monster-law/SKILL.md:373
 Skyvein forest lion-kind Monster King (artifact-made exception)	stated-at	.claude/skills/character-monster-law/SKILL.md:373
@@ -46718,6 +46853,10 @@ Three Moon Sects (Phase 2+ only)	stated-at	.claude/story-memory/phase-section-pa
 Three Red Posts	conceptually_related_to Thornweft	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:429
 Three Red Posts	references Chapter 006	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:429
 Three Red Posts	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:429
+Three Red Posts, Felling Rings, and Unseen Axe Stroke	references Skyvein Forest	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:284
+Three Red Posts, Felling Rings, and Unseen Axe Stroke	references Thornweft	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:284
+Three Red Posts, Felling Rings, and Unseen Axe Stroke	references Uthno Nancarrow	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:284
+Three Red Posts, Felling Rings, and Unseen Axe Stroke	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:284
 Three Registers of Culture: Common, Azorion, Gale (Brackenhold neutral)	references Part 28 Novel Creative Flexibility Law	.claude/skills/manual-and-weapon-style-law/SKILL.md:1220
 Three Registers of Culture: Common, Azorion, Gale (Brackenhold neutral)	stated-at	.claude/skills/manual-and-weapon-style-law/SKILL.md:1220
 Three World-Building Texture Laws and the Order of New Things	references Rule 11.2.4 — One New Thing at a Time	.claude/skills/narration-novel-thematic-law/SKILL.md:445
@@ -50416,6 +50555,11 @@ Worlds and Locations Ledger Index	references Part 15 Travel Law	.claude/story-me
 Worlds and Locations Ledger Index	references guardrail-ledger-update-law.md	.claude/story-memory/ledger-worlds-location/_index.md:1
 Worlds and Locations Ledger Index	stated-at	.claude/story-memory/ledger-worlds-location/_index.md:1
 Wormhole technology (Tier 13)	stated-at	.claude/skills/worlds-travel-law/SKILL.md:613
+Worn Axle Verdict Clearing Neot Hosken	rationale_for Low Cart Slide and Ebrel Tangye Rescue	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:244
+Worn Axle Verdict Clearing Neot Hosken	references Jowan Angove	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:244
+Worn Axle Verdict Clearing Neot Hosken	references Neot Hosken	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:244
+Worn Axle Verdict Clearing Neot Hosken	references Newlyn Pengelly	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:244
+Worn Axle Verdict Clearing Neot Hosken	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:244
 Worn Cart Axle and Exoneration of Neot Hosken	references Bison	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
 Worn Cart Axle and Exoneration of Neot Hosken	references Ebrel Tangye	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
 Worn Cart Axle and Exoneration of Neot Hosken	references Enyd Carrow	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:208
@@ -50571,6 +50715,9 @@ Yestin's hold at the lane mouth	references Yestin Hocking	.claude/story-memory/p
 Yestin's hold at the lane mouth	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:238
 Yevil	references Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:459
 Yevil	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:459
+Yoke and Bucket Handoff at Hedge Well	references Bison	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
+Yoke and Bucket Handoff at Hedge Well	references Hercules	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
+Yoke and Bucket Handoff at Hedge Well	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
 Young Character Age Bands YC-1, YC-2, YC-3	cites Part 30 Novel Macro Story Law	.claude/skills/character-what-is-a-character-law/SKILL.md:647
 Young Character Age Bands YC-1, YC-2, YC-3	stated-at	.claude/skills/character-what-is-a-character-law/SKILL.md:647
 Young protagonists (as a class)	stated-at	.claude/story-memory/ledger-character-hero/hercules.md:748

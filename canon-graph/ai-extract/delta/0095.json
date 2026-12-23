@@ -1,0 +1,1263 @@
+{
+  "nodes": [
+    {
+      "id": "part_28_area_18",
+      "label": "Part 28 Area 18 (Mandatory Chapter Heading Rule)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 6"
+    },
+    {
+      "id": "entity_hercules",
+      "label": "Hercules",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_bison",
+      "label": "Bison",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 28"
+    },
+    {
+      "id": "entity_lowen_wray",
+      "label": "Lowen Wray",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 60"
+    },
+    {
+      "id": "entity_kitto_hale",
+      "label": "Kitto Hale",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "entity_pasco_cobb",
+      "label": "Pasco Cobb",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "entity_senara_polglase",
+      "label": "Senara Polglase",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 156"
+    },
+    {
+      "id": "entity_jowan_angove",
+      "label": "Jowan Angove",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 162"
+    },
+    {
+      "id": "entity_neot_hosken",
+      "label": "Neot Hosken",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 162"
+    },
+    {
+      "id": "entity_cador_roskilly",
+      "label": "Cador Roskilly",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 176"
+    },
+    {
+      "id": "entity_ebrel_tangye",
+      "label": "Ebrel Tangye",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 210"
+    },
+    {
+      "id": "entity_enyd_carrow",
+      "label": "Enyd Carrow",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 234"
+    },
+    {
+      "id": "entity_newlyn_pengelly",
+      "label": "Newlyn Pengelly",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 248"
+    },
+    {
+      "id": "entity_uthno_nancarrow",
+      "label": "Uthno Nancarrow",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 290"
+    },
+    {
+      "id": "entity_alun_tredinnick",
+      "label": "Alun Tredinnick",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 296"
+    },
+    {
+      "id": "entity_hedge_well",
+      "label": "Hedge Well",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_greenhollow_cross",
+      "label": "Greenhollow Cross",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_skyvein_forest",
+      "label": "Skyvein Forest",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 22"
+    },
+    {
+      "id": "entity_alder_bridge",
+      "label": "Alder Bridge",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "entity_rowantree_inn",
+      "label": "Rowantree Inn",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "entity_longsaw_mill",
+      "label": "Longsaw Mill",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "entity_thornweft",
+      "label": "Thornweft",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 284"
+    },
+    {
+      "id": "entity_qi",
+      "label": "Qi",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 32"
+    },
+    {
+      "id": "entity_champion_level_8_high",
+      "label": "Champion Level 8 High",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 26"
+    },
+    {
+      "id": "entity_senior_level_1_low",
+      "label": "Senior Level 1 Low",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 234"
+    },
+    {
+      "id": "entity_unawakened",
+      "label": "Unawakened",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 62"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "label": "Chapter 2 — The Well at First Light (Live)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 6"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "label": "Area 01 — Drawing Water at the Hedge Well",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 10"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "label": "Area 02 — Alder Bridge, Bakery Tub, and Inn Yard Cask",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "label": "Area 03 — Grist Mill Loading and Crane Block Repair",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 146"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "label": "Area 04 — Low Cart Slide and Worn Axle Verdict",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 204"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "label": "Area 05 — Sowing the Far Field by Skyvein Forest",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 264"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_date_day_1",
+      "label": "Year 1247, Ilovany, Orvil, Day 1",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 12"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_date_day_2",
+      "label": "Year 1247, Ilovany, Nuvil, Day 2",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 150"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_date_day_3",
+      "label": "Year 1247, Ilovany, Yevil, Day 3",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 268"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_yoke_bucket_handoff",
+      "label": "Yoke and Bucket Handoff at Hedge Well",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 72",
+      "rationale": "Hercules hooks the remaining bucket onto the yoke while Bison holds the other bucket, then Bison brings the second bucket back so Hercules hooks it on and shoulders the yoke."
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_bakery_tub_test",
+      "label": "Bakery Tub Water Pour",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 46"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_inn_yard_cask_lift",
+      "label": "Inn Yard Cask Lift and Rising Heat",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 118"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_carter_rope_lashing",
+      "label": "Loose-End Rope Lashing",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 164"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_crane_block_jam",
+      "label": "Grist Mill Crane Block Jam and Pin Repair",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 176"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide",
+      "label": "Low Cart Slide and Ebrel Tangye Rescue",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 208"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict",
+      "label": "Worn Axle Verdict Clearing Neot Hosken",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 244"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_markers",
+      "label": "Three Red Posts, Felling Rings, and Unseen Axe Stroke",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 284"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_sowing_cadence",
+      "label": "Alun Tredinnick's Sowing Cadence",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 296"
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "label": "Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 6",
+      "rationale": "Superseded original draft archived at 2026-12-23_0855 prior to continuity revision."
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "label": "Archived Area 01 — Hedge Well (2026-12-23_0855)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 10"
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "label": "Archived Area 02 — Bakery and Inn Yard (2026-12-23_0855)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "label": "Archived Area 03 — Grist Mill (2026-12-23_0855)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 146"
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "label": "Archived Area 04 — Lane Cart Slide (2026-12-23_0855)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 204"
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "label": "Archived Area 05 — Far Field Sowing (2026-12-23_0855)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 264"
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_yoke_both_handles",
+      "label": "Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 72",
+      "rationale": "Superseded original text on lines 72 and 80 where Hercules puts both ends of the yoke over handles and shoulders it without Bison returning the second bucket."
+    },
+    {
+      "id": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_cart_hands_release",
+      "label": "Archived-Only Event: Delayed Cart Hands Release at Line 230",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "source_location": "§ line 230",
+      "rationale": "Superseded original text on line 230 stating Hercules took his hands from the cart after he had already stepped away on line 224."
+    }
+  ],
+  "edges": [
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "target": "part_28_area_18",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_date_day_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_lowen_wray",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_kitto_hale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_hedge_well",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_greenhollow_cross",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "entity_skyvein_forest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_yoke_bucket_handoff",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "target": "entity_alder_bridge",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "target": "entity_pasco_cobb",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "target": "entity_rowantree_inn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "target": "entity_longsaw_mill",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_bakery_tub_test",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_inn_yard_cask_lift",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_date_day_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "entity_senara_polglase",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "entity_jowan_angove",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "entity_neot_hosken",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "entity_cador_roskilly",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_carter_rope_lashing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_crane_block_jam",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "target": "entity_ebrel_tangye",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "target": "entity_enyd_carrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "target": "entity_newlyn_pengelly",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_date_day_3",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "target": "entity_thornweft",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "target": "entity_uthno_nancarrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "target": "entity_alun_tredinnick",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_markers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_sowing_cadence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hercules",
+      "target": "entity_champion_level_8_high",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bison",
+      "target": "entity_champion_level_8_high",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bison",
+      "target": "entity_qi",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_enyd_carrow",
+      "target": "entity_senior_level_1_low",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_uthno_nancarrow",
+      "target": "entity_senior_level_1_low",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lowen_wray",
+      "target": "entity_unawakened",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_pasco_cobb",
+      "target": "entity_unawakened",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "entity_kitto_hale",
+      "target": "entity_unawakened",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "entity_senara_polglase",
+      "target": "entity_unawakened",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "entity_ebrel_tangye",
+      "target": "entity_unawakened",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "entity_newlyn_pengelly",
+      "target": "entity_unawakened",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "entity_alun_tredinnick",
+      "target": "entity_unawakened",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "entity_champion_level_8_high",
+      "target": "entity_qi",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_senior_level_1_low",
+      "target": "entity_qi",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hedge_well",
+      "target": "entity_greenhollow_cross",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_skyvein_forest",
+      "target": "entity_greenhollow_cross",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_alder_bridge",
+      "target": "entity_greenhollow_cross",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_rowantree_inn",
+      "target": "entity_greenhollow_cross",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_longsaw_mill",
+      "target": "entity_greenhollow_cross",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_thornweft",
+      "target": "entity_skyvein_forest",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_yoke_bucket_handoff",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_yoke_bucket_handoff",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_bakery_tub_test",
+      "target": "entity_lowen_wray",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_inn_yard_cask_lift",
+      "target": "entity_kitto_hale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_inn_yard_cask_lift",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_inn_yard_cask_lift",
+      "target": "entity_rowantree_inn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_carter_rope_lashing",
+      "target": "entity_jowan_angove",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_carter_rope_lashing",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_crane_block_jam",
+      "target": "entity_cador_roskilly",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_crane_block_jam",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_crane_block_jam",
+      "target": "entity_neot_hosken",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide",
+      "target": "entity_ebrel_tangye",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict",
+      "target": "entity_newlyn_pengelly",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict",
+      "target": "entity_neot_hosken",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict",
+      "target": "entity_jowan_angove",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_worn_axle_verdict",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_lane_cart_slide",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_markers",
+      "target": "entity_skyvein_forest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_markers",
+      "target": "entity_thornweft",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_forest_edge_markers",
+      "target": "entity_uthno_nancarrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_sowing_cadence",
+      "target": "entity_alun_tredinnick",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_sowing_cadence",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "part_28_area_18",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 0.95
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_02",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_03",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_chapter_002_archive",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_05",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_01",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_yoke_both_handles",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_area_04",
+      "target": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_cart_hands_release",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_yoke_both_handles",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga__archive_2026_12_23_0855_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_old_cart_hands_release",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "chapter_002_hedge_well_morning_work",
+      "label": "Hedge Well Morning Water Draw and Delivery",
+      "nodes": [
+        "entity_hercules",
+        "entity_bison",
+        "entity_lowen_wray",
+        "entity_hedge_well"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md"
+    },
+    {
+      "id": "chapter_002_lane_cart_rescue_and_axle_inquiry",
+      "label": "Lane Cart Slide Rescue and Worn Axle Inquiry",
+      "nodes": [
+        "entity_hercules",
+        "entity_bison",
+        "entity_ebrel_tangye",
+        "entity_neot_hosken",
+        "entity_jowan_angove",
+        "entity_newlyn_pengelly"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md"
+    },
+    {
+      "id": "chapter_002_skyvein_forest_edge_sowing",
+      "label": "Far Field Sowing Along Skyvein Forest Boundary",
+      "nodes": [
+        "entity_hercules",
+        "entity_bison",
+        "entity_uthno_nancarrow",
+        "entity_alun_tredinnick",
+        "entity_skyvein_forest",
+        "entity_thornweft"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md"
+    }
+  ],
+  "coverage": {
+    "projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": 305,
+    "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md": 305
+  }
+}
