@@ -142,7 +142,7 @@ serially. This binding is absolute, not a suggestion to weigh against convenienc
   fix touches a seam; the loop starts no fresh instance and repeats no grounding.
 - **Steps 6 and 7:** after the authorized scripts have written the files, launch three parallel
   agents in a single message: (1) **continuity-checker** for the Gate 2 **Post-Write Audit** only,
-  with its own independent fresh forced-read (checkpoint 3 of 3), verification against the manifest,
+  with its own independent manifest read and source coverage (checkpoint 3 of 3), verification against the manifest,
   and the Completeness Indicator (Block A) and Tier Scope Brackets (Block B); this instance is
   read/report-only and writes nothing to disk; (2) a second, separate **continuity-checker**
   instance for the **Post-Write Ledger Update** only
@@ -169,6 +169,11 @@ drafting; the Gate 1 audit precedes the confirmation prompt; `[CONFIRM WRITE]` p
 write or ledger update; exactly one Area per invocation throughout.
 
 ## Sequence
+
+Use the verified-read rule in `guardrails/audit/guardrail-forced-read-discipline.md` at Gate 1 and the
+independent Gate 2 audit. Pass the checker prior routing, blob checks and the last Gate 2 ledger changes;
+read live inputs and full-source escalations directly. After Gate 2 lanes return, append direct read
+evidence and invalidations to the tracked batch before graph refresh; do not publish on an incomplete gate.
 
 0. **Decision Consultation Gate** (`narration-novel-creative-flexibility-law` Area 19, Exhaustive
    Clarity Mandate): before any planning or drafting, run the consultation. The Area's pacing and

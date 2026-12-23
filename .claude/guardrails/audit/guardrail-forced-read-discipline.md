@@ -25,7 +25,7 @@ re-read from disk, never from memory:
   searching the file in that turn.
 - At checkpoints 1 and 2, canon skills and ledgers are read by the routed rule of
   "Gate 1 source reads" below. At checkpoint 3 (Gate 2), every Part skill and every ledger it
-  checks is still read in full.
+  checks still needs full coverage. The verified-read rule below governs how that coverage may count.
 - At Gate 1 the read belongs to the 24-check instance. The Area flow review instance
   (Check #16 dimension 16-J) checks no cross-Part edge and makes no manifest re-read.
 - **Spec reads are not part of this manifest rule, and one exception to the read-in-full rule
@@ -48,8 +48,8 @@ eliminate (see the "skill grain" decision — the same principle, applied to the
 
 This section owns what the Gate 1 checker reads, at checkpoints 1 and 2, in the Area pipeline, in
 the Whole-Chapter Gate 1 and in every re-audit. It replaces the older "every Part skill and every
-ledger is read in full" for Gate 1 only. It does not change what a drafting, editing, scoring,
-planning, spec-audit, Gate 2 or canon-audit pass reads.
+ledger is read in full" for Gate 1 only. The verified-read rule below changes how Gate 1 and
+Gate 2 satisfy source coverage, not the required scope of any pass.
 
 ### Kept in every Gate 1
 
@@ -129,6 +129,78 @@ read for it (`skill §Area N`), the ledger records read, and one line for every 
 (records read, or not used). Every expansion is highlighted on its own line, above the map, as
 `**EXPANDED:** <document>: <reason 1, 2 or 3>: <what was found>`; when there was none, say
 `Expansions: none`. A source not in the map was not read, and no result may rest on it.
+
+## Verified-read cache (Canon Amendment 2026-12-23)
+
+### Eligibility at Gate 1 and Gate 2
+
+- Route and run each check afresh. At the continuity checker's Gate 1 and Gate 2 checkpoints
+  a prior completed read may satisfy a source obligation only under this rule. At Gate 1 a
+  complete routed read counts for that exact range or a subset; at Gate 2 a whole-file
+  obligation still needs certified coverage from line 1 through EOF. Neither a partial read
+  nor a prior PASS, WARN or ruling counts as a new audit.
+- Read the live manifest at every checkpoint as above; use the live spec, text, preceding
+  Chapter (or its written Areas) and current source map to route. Always read directly the
+  active Chapter Spec in full, the draft or written text under audit, preceding Chapter and
+  any additional preceding prose required by the command, the guardrails defining the checks,
+  newly routed files and complete newly routed Areas, current calendar position, and the ledger
+  lines changed at the last Gate 2. Keep Gate 1 and Gate 2 independent: Gate 2 cannot
+  use the current invocation's Gate 1 notes as its prior completed cache.
+- The orchestrator supplies the last completed Gate 2's changed ledger ranges, the prior
+  completed routing evidence and the identity/coverage checks for every proposed hit. Use
+  repository history plus the recorded post-write set; include uncommitted changes when
+  checking live files. If the previous routing, Gate 2 changes, or a file's identity cannot
+  be established, read the affected source directly. The checker uses the current route even
+  when a source was not previously recorded.
+- A hit requires the same exact repository-relative path, the same Git blob as recorded, and
+  complete coverage of every inclusive line of the required range in an eligible record. Verify the tracked
+  `HEAD:<path>` blob with `git rev-parse` and the actual on-disk bytes with
+  `git hash-object --no-filters -- <path>`; both must match the record. Check the Git index too:
+  a staged change also disqualifies a hit, even when the worktree bytes match HEAD. A missing, untracked,
+  renamed, edited, staged-but-uncommitted, or otherwise unverifiable file cannot be a hit.
+  Never carry an old certification to a new blob, even for unchanged lines in that file.
+  If the blob changed, read the currently required ranges (including all relevant changed
+  lines) directly; read the whole file wherever the route or an expansion requires it.
+- A possible FAIL or a possible Check #21 author question forces a direct **whole-source
+  reread** of every implicated document, including any ledger, registry, spec or guardrail.
+  Rerun the affected checks before deciding what to report or asking the author. This also
+  applies when prior findings or rulings are what raise the question. Existing whole-source
+  expansions still apply; a record cannot suppress them.
+- Name collisions, registry searches, live ledger comparisons and writer readback are current
+  checks, not cached results. If the evidence does not answer what a check needs, open the
+  source. The record is proof of coverage, never an authority. The source text decides.
+
+### Record, invalidation and closeout
+
+- Keep JSON records under `.claude/story-memory/verified-reads/ch<NNN>/`, separate from
+  `ledger-*/` and the session log. Name each batch by date and unique session identifier;
+  append a new batch rather than rewriting the historical evidence.
+  Each batch has `chapter`, `session`, `date`, and `records`. Each record has `path`,
+  `blob_sha` (the bytes actually read), `ranges` (sorted disjoint 1-based inclusive
+  `[start,end]` pairs), `coverage` (`full` or `routed`), `completion` (`complete`,
+  `partial`, or `not_recorded`), `status` (`eligible`, `invalidated`, or
+  `reference_only`), `findings` (with source path and line citations), and
+  `author_rulings` (scope, author, date and decision; empty if none). A covering record
+  must attest that all its certified lines were read without clipping. A record may also
+  include provenance, original read date/session, or a reason it cannot be used.
+- A blob change invalidates prior coverage for that path, including in Bot memory. Keep the
+  old blob and evidence for history; record invalidation or replacement with the new batch.
+  Capture Gate 2's changed ledger paths and inclusive post-write line ranges in the batch,
+  retaining paths for deletions and old/new blob IDs for comparison. On a changed record use
+  `needs_reread: true`, and record the new blob and changed ranges separately from the blob
+  and ranges actually read. A write is not proof of
+  a read: publish a replacement only after a direct read of the new bytes, and only claim
+  ranges actually read. A cache hit never manufactures a fresh read record.
+- Each checker returns its evidence with the Source Map as direct or verified reuse, with
+  path, blob, exact ranges and record provenance. After the Gate 2 lanes return, the
+  orchestrating command appends the direct read evidence and invalidations to the batch
+  before the final graph refresh. If no verification is possible, record the miss and read
+  directly; never promote partial evidence. Do not publish a completed batch on discard
+  or incomplete Gate 2; if required graph review fails, do not treat the batch as completed.
+  In Area-built Chapters persist each completed Area Gate 2 batch;
+  after every Chapter completes Gate 2, also archive the Chapter's verified reads in Bot
+  memory under `files/verified-reads/ch<NNN>/`. The memory copy may help find records, but
+  only current source verification against the tracked record counts at either gate.
 
 ## Hard rules
 

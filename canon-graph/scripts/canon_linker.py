@@ -510,7 +510,8 @@ EXPECTED = re.compile(r'found/found-|characters-ext\.csv|azure-sky-address\.md|i
                       r'|chapter-001/area-\d|REPO_ROOT/|canon-graph/|graphify-work/|chapter-004-build-plan-names|(?:part|section)-N')
 sorted_refs = [[], [], []]
 for key in sorted(unresolved):
-    old = '/session-log/' in key[0] or '/agent-memory/' in key[0]
+    old = ('/session-log/' in key[0] or '/agent-memory/' in key[0]
+           or key[0].startswith('.claude/story-memory/verified-reads/'))
     sorted_refs[1 if old else 2 if EXPECTED.search(key[2]) else 0].append(key)
 report = {
     'files': len(files), 'csv_files': len(csv_files), 'sentence_units': len(units),

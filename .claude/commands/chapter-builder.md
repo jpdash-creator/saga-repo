@@ -53,6 +53,11 @@ The file pair is written **only** by `.claude/tools/chapter_builder.py` (authori
 
 ## Sequence
 
+This command condenses Areas that already passed their gates. It does not run either gate or append
+a cache batch for the assembly; the verified-read rule does not replace reading its Area inputs.
+For the final Area's Gate 2 batch see `/next-area` or `/revise-area`; for new whole-Chapter prose and
+its Gate 1 and Gate 2 records, use `/create-chapter`.
+
 1. **Resolve the Chapter.** Defaults come from `/status`. Read the Chapter Spec (`.claude/story-memory/phase-section-part-chapter-area-specs/phase-P/section-S/part-N/chapter-NNN-spec.md`).
    **Refuse a whole-built Chapter:** if its Build mode is `whole` and its Area rows read
    `WRITTEN(P.S.N.CCC)` (the Chapter file already exists and no `area-NN` files do), stop and say: "Chapter

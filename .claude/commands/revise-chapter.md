@@ -75,6 +75,11 @@ text; the affected Gate 2 lanes in Step 5 run in parallel in one message. Editin
 
 ## Sequence
 
+Use the verified-read rule in `guardrails/audit/guardrail-forced-read-discipline.md` at Gate 1 and the
+independent Gate 2 audit. Pass the checker prior routing, blob checks and the last Gate 2 ledger changes;
+read live inputs and full-source escalations directly. After Gate 2 lanes return, append direct read
+evidence and invalidations to the tracked batch before graph refresh; do not publish on an incomplete gate.
+
 0. **Collective and location codes.** If the change request brings in a collective whose members appear
    together, or a location where two or more named people act, that is not in the written Chapter and whose
    Collective Behavior Code block reads `Not yet registered` or is missing, stop: it follows the step

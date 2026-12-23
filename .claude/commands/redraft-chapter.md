@@ -33,6 +33,10 @@ but scoped to the whole named Chapter (the current Chapter when none is named).
 
 ## Whole-built Chapters
 
+The delegated writing command owns both gates and the verified-read batch. Archiving or restoring
+files does not turn an old read into current evidence; use the live path, blob and routing checks
+in `guardrails/audit/guardrail-forced-read-discipline.md`.
+
 **What Step 2 archives, in every case.** Step 2 moves to `_archive` whatever files the Chapter has at that
 moment, whichever Build mode it had or now has: its `area-NN` files, and its Chapter file pair
 (`Chapter NNN - <Name>.md` and `.docx` in the Novel-Part folder), whether that pair was built whole or
