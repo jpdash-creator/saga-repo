@@ -3,9 +3,9 @@
 **Ledger Domain:** World Systems — The Calendar and the Story Clock (the date of every Phase, Section, Novel-Part, Chapter and Area, in the Nine Suns calendar)
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 41 (Calendar Law)
 **Template:** Part 37 Area 3.11 — Schema Template: Calendar Ledger
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-23
 **Index Version:** 10.0
-**Total Entries:** 0 (Phase rows: 0; Section rows: 0; Novel-Part rows: 0; Chapter rows: 0; Area-table rows: 0; the baseline tables below are not counted)
+**Total Entries:** 5 (Phase rows: 1; Section rows: 1; Novel-Part rows: 1; Chapter rows: 1; Area-table rows: 1; the baseline tables below are not counted)
 
 > **Purpose:** This folder is the one place that records when every Phase, Section, Novel-Part, Chapter and Area of the Starward Saga happens, as dates in the Nine Suns calendar. The author asked for a calendar ledger that records the time of every tier, kept as `_index.md` and kept simple; all five tiers are covered. The ledger holds three things: the calendar's baseline (the epoch, the months, the weekdays, the fixed days, the eight heroes' birth years and the planned Phase and Section windows), the recorded dates (one row per Area, rolled up to its Chapter, Novel-Part, Section and Phase), and the Current Position (the story clock). It is a register of dates and has no lore of its own.
 
@@ -63,6 +63,7 @@ Read this first. The one row holds six fields: the story clock (the latest prese
 
 | Story clock | Last written Area | Its date and Phase Day | Open Chapter | Open Chapter's recorded window (First to Latest) | Weekday of Ilovany, Day 1 this Year |
 |---|---|---|---|---|---|
+| Year 1247, Ilovany, Orvil, Day 1 | 1.1.1.001 | 1247.1.1 / PD 1 | 1.1.1.001 | 1247.1.1 / PD 1 to 1247.1.1 / PD 1 | Orvil |
 
 ---
 
@@ -190,6 +191,7 @@ One row per Phase, written at Gate 2. First and Latest are dates, `Y.M.D / PD N`
 
 | Ref | First | Latest |
 |---|---|---|
+| 1 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 |
 
 ---
 
@@ -199,6 +201,7 @@ One row per Section, written at Gate 2. First and Latest are dates, `Y.M.D / PD 
 
 | Ref | First | Latest | Status |
 |---|---|---|---|
+| 1.1 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | OPEN |
 
 ---
 
@@ -208,6 +211,7 @@ One row per Novel-Part, written at Gate 2. First and Latest are dates, `Y.M.D / 
 
 | Ref | First | Latest |
 |---|---|---|
+| 1.1.1 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 |
 
 ---
 
@@ -217,6 +221,7 @@ One row per Chapter, written at Gate 2. First and Latest are dates, `Y.M.D / PD 
 
 | Ref | First | Latest |
 |---|---|---|
+| 1.1.1.001 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 |
 
 ---
 
@@ -226,6 +231,7 @@ One row per Area, written at Gate 2. First and Latest are dates, `Y.M.D / PD N`.
 
 | Ref | First | Latest | Kind |
 |---|---|---|---|
+| 1.1.1.001 (date segment 1) | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 | present |
 
 
 ---

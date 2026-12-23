@@ -3,7 +3,7 @@
 **Ledger Domain:** Technology — Named Technology Systems and Institutions
 **Governed By:** `guardrails/ledger/guardrail-ledger-update-law.md`, Part 37 (Ledger Schema Law), Part 8 (Technology Scale Law)
 **Template:** Part 37 Area 3.5 — Schema Template: Technology-Scale Ledger
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-23
 **Index Version:** 10.0
 **Total Entries:** 0 (Named Technology Systems: 0; Named Technology Institutions: 0)
 
@@ -51,6 +51,8 @@
 - **Ambient arrays** — bilateral cultivation energy monitoring infrastructure at the Windward Range corridor; Azure Sky northern perimeter arrays (`ledger-worlds-kingdom-state/azure-sky-kingdom.md` Section 5, Information Services) and Gale Kingdom northern perimeter monitoring station (`ledger-worlds-kingdom-state/gale-kingdom.md` Section 5, Information Services). Tier: consistent with Azure Sky Tier 3 (Azure Sky side) and Gale Tier 2 (Gale side). Will receive a standalone entry if a proper name is assigned in prose.
 - **Northern Accord corridor relay infrastructure** — bilateral signal relay network commissioned under the Second Bilateral Infrastructure Accord (a pre-story historical treaty; cross-ref: northern-accord.md). Signal propagation characteristics are not yet established; no propagation figure is canon. Will receive a standalone entry if a proper name is assigned in prose.
 - **The old wire (the guild-run telegraph)** — the Azure Sky guild-run telegraph of `ledger-worlds-location/nine-suns-continent.md` §5.6 (Telegraph row: short notices carried between Azorion, the Windward Reach and the Riverside March in hours; nothing that binds travels by wire). The key is worked by hand, in short, dry strokes with a longer gap where a word ends; in the last dark hour it is heard from the palace platform at Azorion as coming from below the platform, and it thins and stops as the dark begins to thin. The palace's night wire clerk, Ivo Lathram, copies the night's notices to slips in pencil as the strokes come off the wire; a notice broken on the line is sent again by the next relay after the small hours and mended from the repeat; the corridor post puts Gale's courier-flight notices on the wire in the small hours. The wire room is not placed. Will receive a standalone entry if a proper name is assigned in prose.
+
+  First described use (1.1.1.001): Ivo shows the garbled toll-keeper slip about the lower ford and the corrected one copied from the next relay’s repeat. A separate unsealed notice in Aeries’s words goes by courier flight from Gale to the post and then by wire to Azorion. No binding instrument or named system is introduced.
 
 **Named Entities Not Yet Written (pending activation in an Area — no standalone files yet; each is filed on first described use):**
 - **The Paired Forges** — Azure Sky twin-furnace metallurgy producing blue-steel alloys that accept both cultivation inscription and technology lamination (ledger-worlds-location/azure-sky-kingdom.md §5.6); file on first described use

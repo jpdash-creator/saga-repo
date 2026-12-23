@@ -2,10 +2,10 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
-**First Area Appearance:** Not yet established — to be defined in prose
-**First On-Page Appearance:** Not yet established — to be defined in prose
+**First Area Appearance:** 1.1.1.001
+**First On-Page Appearance:** 1.1.1.001
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -196,7 +196,7 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 
 **Manual Kit (Part 42):** MAN-SIG-KAT-001;MAN-SIG-KAT-002;MAN-SIG-KAT-003;MAN-SIG-KAT-004. The Manual Ledger owns the values of every manual-borne move; this line is a pointer. Query: `manual_ledger_query.py kit VLA`.
 
-**Cultivation Manual Kit (Part 42 Area 16):** CMAN-ADV-HEA-006 `[DERIVED]`: the Azorion Advanced manual of the Healing discipline (HEA), held by the Skysworn (channel ORG, access MEMBER, copy control LENDING; Azorion row `CAZ-ADV-HEA-006`). Her named moves from it are *Practised Hand* (`CMV-ADV-HEA-006-02`, Basic type, Support:Heal, unlock Warrior L1 Low; Section 14, Evolution Entry 1) and ***Watchful Restoration*** (`CMV-ADV-HEA-006-08`, Advanced type, Support:Heal, CHANNELED, MODERATE cost, unlock Champion L1 Low; Section 14, Evolution Entry 2). Her realm (Ruler Level 1 Mid) meets the manual's `min_realm` (Ruler L1 Low) and her recorded Sovereignty — Healing meets `sovereignty_req` SOV-C; the other requirement codes (`energy_req` QI-MOD, `affinity_req` A2 and the cultivation link codes) are for the eligibility test to read and were not assessed here (Part 42 Rule 42.11.6.4). The Manual Ledger owns every value of the moves, so no move block is written here (Part 42 Rule 42.12.4.3). Register rows: `ledger-named-moves/_index.md` (Part 6 Rule 6.5.2). **Kit row (author ruling, 2026-10-18):** `cultivation/kits.csv` row for `VLA` and `CMAN-ADV-HEA-006`, learned via L-1 from an unnamed master (none is invented), mastery Adept (derived; the ruling named the teacher, not the grade), DERIVED.
+**Cultivation Manual Kit (Part 42 Area 16):** CMAN-ADV-HEA-006 `[DERIVED]`: the Azorion Advanced manual of the Healing discipline (HEA), held by the Skysworn (channel ORG, access MEMBER, copy control LENDING; Azorion row `CAZ-ADV-HEA-006`). Her named moves from it are *Practised Hand* (`CMV-ADV-HEA-006-02`, Basic type, Support:Heal, unlock Warrior L1 Low; Section 14, Evolution Entry 1) and ***Watchful Restoration*** (`CMV-ADV-HEA-006-08`, Advanced type, Support:Heal, CHANNELED, MODERATE cost, unlock Champion L1 Low; Section 14, Evolution Entry 2). Her realm (Ruler Level 1 Mid) meets the manual's `min_realm` (Ruler L1 Low) and her recorded Sovereignty — Healing meets `sovereignty_req` SOV-C; the other requirement codes (`energy_req` QI-MOD, `affinity_req` A2 and the cultivation link codes) are for the eligibility test to read and were not assessed here (Part 42 Rule 42.11.6.4). The Manual Ledger owns every value of the moves, so no move block is written here (Part 42 Rule 42.12.4.3). Register rows: `ledger-named-moves/_index.md` (Part 6 Rule 6.5.2). **Kit row (author ruling, 2026-10-18):** `cultivation/kits.csv` row for `VLA` and `CMAN-ADV-HEA-006`, learned via L-1 from an unnamed master (none is invented), mastery Adept (derived; the ruling named the teacher, not the grade), DERIVED. First written use: [*Practised Hand*](../ledger-named-moves/_index.md#register--named-moves), 1.1.1.001.
 
 **Known Weapon Systems (Part 33, if applicable):** Primary weapon class: Swords (canonical); Valia's extreme technology interest (92% TA) suggests her swords may incorporate technology-enhanced modifications; specific sword name(s), grade, and stats to be defined in prose; specific weapon type `[DERIVED]` from the Manual Kit (Part 42, author may override): Katana (KAT)
 **Vehicle/Transport Access (Part 32, if applicable):** Not yet established — to be defined in prose
@@ -399,7 +399,7 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 - **⚠️ THE FICTIVE-KIN FORM RUNS ONE WAY ONLY, AND THE REVERSE IS AN INVENTION.** `[DERIVED]` **§13.4's CAT-2 designates the CHILD's form for the ADULT** — *Rule P29-13.4.1*, *"Uncle Aeries" is the canonical private-register form for Varya addressing Aeries.* **Area 16 registers no reciprocal kinship form for the adult to speak downward**, and the kingdom's A16.2 CAT-2 records **no Azure Sky fictive-kinship designation of its own.** **Her form toward him is CAT-6's, not a mirrored CAT-2, and no niece-or-nephew-class word exists to be used.** **Rule P29-13.4.4** makes the relational-mapping error **the most common in the whole Area** and it is restated as a live warning: **Aegon's father is King Aeries; she is his fictive aunt and not his parent, and she takes no parental form from him and offers none.**
 - **The affectionate modifier slot** of **Rule P29-13.8.1** is likewise **open, Negotiable Canon, and NOT filled here.** `[AUTHOR-PENDING]`
 - **Consistency check.** §11.4a's *Valia → Aegon* cell registers `L14-TRIGGER-02` as *eight years of "Aunt Valia" (§7 Locked address)* — **cited, untouched, and the inbound half of what this table states outbound.** `[DERIVED]`
-- **Lodging in the king's house.** Aegon lodges in Azorion, in the king's house at the Azure Sky Palace, for the school term as a guest of the house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1; the notice that first shows it says only that he is lying "in your house"). That makes her the queen of the house he lodges in and changes nothing in this table: her forms toward him stay CAT-6's, he is a guest of the house and is never called a ward, no guardianship relation to her is registered, and she takes no parental form from him and offers none (Rule P29-13.4.4, restated above).
+- **Lodging in the king's house.** Aegon lodges in Azorion, in the king's house at the Azure Sky Palace, for the school term as a guest of the house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1; the notice that first shows it says only that he is lying "in your house"). That makes her the queen of the house he lodges in and changes nothing in this table: her forms toward him stay CAT-6's, he is a guest of the house and is never called a ward, no guardianship relation to her is registered, and she takes no parental form from him and offers none (Rule P29-13.4.4, restated above). Confirmed in Aeries’s notice (1.1.1.001).
 
 ---
 
@@ -537,6 +537,8 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 
 ## Section 9 — Narrative Role and Arc Status (B/L)
 
+**First Chapter record (1.1.1.001):** Silent glimpse on the household side at first light. Without breaking stride, she closes an unnamed man’s small open wrist hurt with one sweep of Practised Hand and goes to the shut door, with the queue still in place. Ruler Level 1 Mid is sensed; no realm change.
+
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Not yet established — to be defined in prose
 **Narrative Function:** OPEN-AREA
@@ -590,6 +592,7 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | Silent glimpse on the household side at first light. Without breaking stride, she closes an unnamed man’s small open wrist hurt with one sweep of Practised Hand and goes to the shut door, with the queue still in place. Ruler Level 1 Mid is sensed; no realm change. | 3, 6, 39, 42 | 3, 7, 9 |
 
 ---
 

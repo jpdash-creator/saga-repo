@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13 Area 2.1):** Tier 4 — Capital (within Sapphire Basin, Azure Sky Kingdom)
 **Part 13 Classification:** Dual-track capital settlement; seat of the Royal Palace of Twin Courts
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.2
 
 ---
@@ -81,6 +81,7 @@ This is a MAJOR entity per Part 28 Area 20.4(e) (Section-scale recurring — Pha
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | Haze lies low under the roofs and chimneys at first light; the Windward Range is a dark edge in the distance with no bearing given. The paired morning bells have already opened the Courts hours before Varys reaches the Sword Court. | 13, 28, 41 | 1, 4, 5 |
 
 ---
 

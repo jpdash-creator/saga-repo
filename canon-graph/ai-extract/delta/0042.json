@@ -1,0 +1,2651 @@
+{
+  "nodes": [
+    {
+      "id": "entity_isolde_farrow",
+      "label": "Isolde Farrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 13"
+    },
+    {
+      "id": "entity_azure_guard",
+      "label": "Azure Guard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_skysworn",
+      "label": "Skysworn",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_bastion_crowe",
+      "label": "Bastion Crowe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_ossian_kade",
+      "label": "Grand Marshal Ossian Kade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_ember_reach",
+      "label": "Ember Reach",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "entity_varys",
+      "label": "King Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 186"
+    },
+    {
+      "id": "entity_edran_voss",
+      "label": "Vice Chancellor Edran Voss",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "entity_signet_court",
+      "label": "Signet Court",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 542"
+    },
+    {
+      "id": "entity_ember_reach_watch",
+      "label": "Ember Reach Watch",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 755"
+    },
+    {
+      "id": "entity_empire_of_gods",
+      "label": "Empire of Gods",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "entity_three_moon_sects",
+      "label": "Three Moon Sects",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "part_3",
+      "label": "Part 3 — Cultivation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "part_3_area_7",
+      "label": "Part 3 Area 7 — Level advantage",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "part_8",
+      "label": "Part 8 — Technology tiers",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 104"
+    },
+    {
+      "id": "part_16_area_2",
+      "label": "Part 16 Area 2 — CC-Class classification table",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 103"
+    },
+    {
+      "id": "part_28_area_20",
+      "label": "Part 28 Area 20 — Entity Naming Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 15"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29 — Voice, speech and address",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 21"
+    },
+    {
+      "id": "part_29_area_4",
+      "label": "Part 29 Area 4 — Voice register and prosodic signatures",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "part_29_area_10",
+      "label": "Part 29 Area 10 — PIS-driven speech at drafting time",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "part_29_area_12",
+      "label": "Part 29 Area 12 — Cultivation and technology diction",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "part_29_area_16",
+      "label": "Part 29 Area 16 — Relational Address Standards",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 184"
+    },
+    {
+      "id": "part_31_area_21",
+      "label": "Part 31 Area 21 — CS% and TS% governance",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 110"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 — Character Behavioral Synthesis",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "part_39_area_42",
+      "label": "Part 39 Area 42 — Conditional drift",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 765"
+    },
+    {
+      "id": "part_43",
+      "label": "Part 43 — Character Evolution Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 845"
+    },
+    {
+      "id": "part_44_area_4",
+      "label": "Part 44 Area 4 — Registered gifted fighter's lift",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "check_20",
+      "label": "Check 20 — Part 39 conduct and sensory-POV audit",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "check_21",
+      "label": "Check 21 — Author confirmation and drift detection",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "agent_continuity_checker",
+      "label": "Continuity Checker",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 854"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "label": "Azure Guard Marshal-Lieutenancy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "label": "Isolde Farrow's registered Tier A voice",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 21"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_two_selves",
+      "label": "Two Selves at the Doorway",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_cold_procedure",
+      "label": "The Cold Procedure — B39-L03-ANGER-99 / B39-L27-RAGE-02",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 46",
+      "rationale": "Anger produces service formality, rather than greater volume or a lexical default."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_honest_slow",
+      "label": "The Honest Slow — B39-L06-SPEED-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 53"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_work_trigger",
+      "label": "Rule 29.4.4.1a — Cast-wide working-conversation trigger and individual drop-depth",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 63",
+      "rationale": "The nature of the exchange switches the technical register, not subject, setting or audience."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "label": "Isolde's partial technical-register drop (proposed)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 66",
+      "rationale": "Service naming, blindness to ornament and foreign-country courtesy support a lighter density without complete loss of the service frame."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_open_lexicon",
+      "label": "Isolde's unresolved ON lexicon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 68",
+      "rationale": "Plain and concrete speech and the posting-and-season field lexicon remain candidates; the latter is established only as sensory POV."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_unregistered_items",
+      "label": "Isolde's menu items 2, 4, 8 and 9 intentionally unregistered",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 73"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "label": "Rule 39.2.3.1 — Prosody versus conduct",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_inner_state_boundary",
+      "label": "Rule 39.2.3.2 — No classification or inner-state derivation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_p30_l8",
+      "label": "Law P30-L8 — Phase 1 forbidden entities",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_speech_tendencies",
+      "label": "Rules 29.4.4.5–29.4.4.8 — Speech as tendencies with break conditions",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 89"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "label": "Isolde classification — Ruler Level 1 Mid; CA 80%, TA 65%",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_stratum_2",
+      "label": "CC-Class Stratum 2",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 103"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_tech_ceiling",
+      "label": "P8-2 — Technology Ceiling",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 104"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_three_level_rule",
+      "label": "3-Level Rule — Three minor steps within a realm, with registered exceptions",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_synergy_unset",
+      "label": "Isolde CS% and TS% not established",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 110",
+      "rationale": "Reference bands are calibration only; no canonical activity, access, or use history supports individual figures."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "label": "Isolde's Relational Address Standards",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 184"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_layer_1",
+      "label": "CAT-5 Layer 1 — Everyday palette without style",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 190"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_layer_2",
+      "label": "CAT-5 Layer 2 — Ceremonial opening style, once",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 190"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_moderate_depth",
+      "label": "Isolde's derived MODERATE depth — first style element only",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 192"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_high_depth_conditional",
+      "label": "Conditional HIGH depth for new service",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 193",
+      "rationale": "Palace tenure is not established, so elements 1 and 3 would apply only if newness is established."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_military_address_register",
+      "label": "Military Address Register MA.1–MA.14",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 209"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_trade_is_title",
+      "label": "Author ruling — The trade is the title",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 211",
+      "rationale": "An existing common trade noun fills the Government Body role-title slot without coining a term, granting office or extending into military address."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_court_service_forms",
+      "label": "Ruling — Farrow's crown-court and service address use the same words",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 228"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "label": "Isolde's 291-dimension Layer Register",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 312"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_catalog_recoding",
+      "label": "Rules 39.3.2.1 and 39.3.2.3 — December 15 option recoding",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 315",
+      "rationale": "Unmatched options take -99 without changing recorded value text."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_seat_that_sees_the_door",
+      "label": "The Seat That Sees the Door — B39-L01-ENTRY-99 (immutable)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 327"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_posting_season_pov",
+      "label": "Posting-and-season sensory POV — B39-L02-DEFORM-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 334"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_missing_sound",
+      "label": "The Missing Sound — B39-L02-THREAT-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 338"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "label": "Isolde's Field System (author-locked)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 367"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_naming_habit",
+      "label": "Isolde's rank-and-surname naming habit — B39-L10-NAME-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 423"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_foreign_country_courtesy",
+      "label": "The Foreign-Country Courtesy — B39-L13-STRANGER-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 446"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_whole_report",
+      "label": "The Whole Report — B39-L15-RECV-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 470"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_two_masters",
+      "label": "Two-masters geometry — Marshal's line and Queen's table",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 495"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "label": "Isolde's collective code binding",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 503"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_twin_oath",
+      "label": "Twin Oath doctrine",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 503"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_new_posting",
+      "label": "The New Posting — B39-L19-PLACE-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 513"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_urgent_line",
+      "label": "The Urgent Line — B39-L20-URGENT-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 519"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_against_flow",
+      "label": "Against the Flow — B39-L21-PANIC-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 529"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_complete_waking",
+      "label": "The Complete Waking — B39-L23-SLEEP-99 (second immutable; flagged)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 541"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_cold_yardstick",
+      "label": "The Cold Yardstick — B39-L27-FEAR-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 596"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_room_is_safe",
+      "label": "The Room Is Safe — first PIS-5 (T-5)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 602",
+      "rationale": "The one lapse in field watching is momentary; trust in her own safe-room judgment does not return unaided."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_sentrys_wait",
+      "label": "The Sentry's Wait — B39-L29-WAIT-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 615"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_field_never_left",
+      "label": "The Field Never Left Her — B39-L36-COST-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 662",
+      "rationale": "The court misreads her frontier manner as coldness and poor form, capping her standing and advancement."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_room_only_meeting",
+      "label": "The Room That Was Only a Meeting — B39-L36-SUBOPT-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 664"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_line_veteran_in_marble",
+      "label": "The Line Veteran in Marble",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 692"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_weatherproof_and_ease",
+      "label": "CP-1 — The Weatherproof and the Ease",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 694"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "label": "CP-2 — The Door and the Season",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 698"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "label": "Isolde's open owed beats — unobserved conduct, mask both sides, oath at cost, costly behavior",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 710"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_context_modulation",
+      "label": "Isolde Context Modulation Table",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 724"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "label": "Isolde Conditional Drift Map",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 763"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_first_kill",
+      "label": "First kill (T-1) — provisional, no kill history canonized",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 769"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_ground_rewalked",
+      "label": "The Ground Re-Walked — First significant defeat (T-1)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 770"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_chain_goes_silent",
+      "label": "The Chain Goes Silent — Loss of Ossian Kade (T-2)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 774",
+      "rationale": "Without the Marshal, she would have to adjudicate conflicting obligations herself."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_unmapped_triggers",
+      "label": "D-2 — Unmapped drift triggers go to the author",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 776"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_read_by_others",
+      "label": "Isolde's Read-By-Others Registry (L33)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 781"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_entries",
+      "label": "Section 14 — Append-only Evolution Entries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 843"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_1",
+      "label": "Isolde Evolution Entry 1 — 2026-12-15 speech rewrite",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 851",
+      "rationale": "Realistic speech habits are breakable tendencies."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_2",
+      "label": "Isolde Evolution Entry 2 — 2026-12-15 cleanup",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 852",
+      "rationale": "Finish removing formulaic speech wording, update code citations, and state both 3-Level Rule exceptions."
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Kellan Rothe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 13"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "check_19",
+      "label": "Check 19 — Part 29 prosody audit",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 91"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_head_elder",
+      "label": "Head Elder of the Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_elders_ruling",
+      "label": "2026-10-17 ruling — Nine Halls elders and Head Elder",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "label": "Kellan Rothe's registered Tier B voice",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 22"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_tier_b_full_depth",
+      "label": "Tier B at full depth (author lock 1)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 28",
+      "rationale": "Full depth addresses all nine menu items and fully handles the conduct boundary without granting Tier A status or broader scope."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_classification",
+      "label": "Kellan classification — Ruler Level 1 High; CA 80%, TA 55%",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_nobody_forced_across",
+      "label": "Nobody Is Forced Across — Nine Halls Collective Behavior Code",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_shown_not_told",
+      "label": "Shown, Not Told — withdrawn Nine Halls code element",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 33",
+      "rationale": "Wordless demonstration is Rothe's trait; he sometimes explains, so the institution's code is not independent corroboration."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_mentor_voice",
+      "label": "Mentor Voice (non-leading-question variant) proposed for Kellan",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 37"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_reaching",
+      "label": "The Reaching — Give the student the next practice task, not permission",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 46"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_empty_hall",
+      "label": "The Empty Hall — B39-L16-DEPFAIL-99 (immutable)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 47"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_cultivation_authority",
+      "label": "Grandmaster as sole cultivation authority",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 50"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_narrates_his_hands",
+      "label": "He Narrates His Own Hands — Spoken form on the training floor",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 53"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_demonstration",
+      "label": "The Demonstration — B39-L10-CRIT-08, conduct rather than speech register",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 54"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_managing_mode",
+      "label": "Managing Mode — B39-L09-TELL-99",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_short_plain",
+      "label": "Short and Plain — Hedge only about his own capability",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 63"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_year_he_was_last",
+      "label": "The Year He Was Last (author-locked)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_succession_fence",
+      "label": "Unspoken Succession (author lock 2)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 73",
+      "rationale": "He knows he is a chosen successor and does not want it, but the subject is never spoken of and this preserves the institutional misreading of patience as ambition."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_movement_lexicon",
+      "label": "Kellan's item 7 — Movement rather than theory",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_kellan_rothe_succession_open",
+      "label": "Author lock 9 — Grandmaster's understanding of the cost of succession unresolved",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "source_location": "§ line 95"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_12_1_2",
+      "label": "Rule 39.12.1.2 — Show unobserved conduct above Tier C",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 715"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_17_1_1",
+      "label": "Rule 39.17.1.1 — Show both sides of the mask",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 716"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_22_1_1",
+      "label": "Rule 39.22.1.1 — Render the oath at its cost",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 717"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_40_2_2",
+      "label": "Rule 39.40.2.2 — Render costly behavior",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "source_location": "§ line 718"
+    }
+  ],
+  "edges": [
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_line_veteran_in_marble",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_context_modulation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_read_by_others",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_entries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "target": "entity_azure_guard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "target": "entity_ember_reach",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "target": "entity_ossian_kade",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "part_29",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "part_29_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_two_selves",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_cold_procedure",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_honest_slow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_unregistered_items",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_inner_state_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "part_29_area_10",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_two_selves",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_new_posting",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_two_selves",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_foreign_country_courtesy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_cold_procedure",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_cold_procedure",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_open_lexicon",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_work_trigger",
+      "target": "part_29_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_work_trigger",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "target": "part_29_area_12",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_naming_habit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_foreign_country_courtesy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_drop_depth",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_open_lexicon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_open_lexicon",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_posting_season_pov",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_open_lexicon",
+      "target": "check_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_unregistered_items",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_whole_report",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_unregistered_items",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "target": "part_29_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "target": "check_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_inner_state_boundary",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_p30_l8",
+      "target": "entity_empire_of_gods",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_p30_l8",
+      "target": "entity_three_moon_sects",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_isolde_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_p30_l8",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "target": "part_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_stratum_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_tech_ceiling",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_three_level_rule",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_classification",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_synergy_unset",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_stratum_2",
+      "target": "part_16_area_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_tech_ceiling",
+      "target": "part_8",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_tech_ceiling",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_three_level_rule",
+      "target": "part_3_area_7",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_three_level_rule",
+      "target": "part_44_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_synergy_unset",
+      "target": "part_31_area_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "part_29_area_16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_military_address_register",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_trade_is_title",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_court_service_forms",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "entity_edran_voss",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "entity_kellan_rothe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_moderate_depth",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_layer_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_high_depth_conditional",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_layer_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_court_service_forms",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_military_address_register",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_court_service_forms",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "part_39",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_catalog_recoding",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_naming_habit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_posting_season_pov",
+      "target": "check_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_seat_that_sees_the_door",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_missing_sound",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_complete_waking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_cold_yardstick",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_sentrys_wait",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_complete_waking",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_naming_habit",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_whole_report",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_urgent_line",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_whole_report",
+      "target": "check_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "target": "entity_azure_guard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "target": "entity_ember_reach_watch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "target": "entity_ossian_kade",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_collective_binding",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_twin_oath",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_ember_reach_watch",
+      "target": "entity_ember_reach",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_context_modulation",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_whole_report",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_context_modulation",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_honest_slow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_context_modulation",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_urgent_line",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_context_modulation",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_against_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_new_posting",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_layer_register",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_two_masters",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_line_veteran_in_marble",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_weatherproof_and_ease",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_line_veteran_in_marble",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_line_veteran_in_marble",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_field_never_left",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_weatherproof_and_ease",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_cold_yardstick",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_weatherproof_and_ease",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_seat_that_sees_the_door",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_new_posting",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_foreign_country_courtesy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_room_is_safe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_room_only_meeting",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_field_never_left",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "target": "part_39_area_42",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_first_kill",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_ground_rewalked",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_room_is_safe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_chain_goes_silent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_drift_map",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_unmapped_triggers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_first_kill",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_ground_rewalked",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_ground_rewalked",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_new_posting",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_room_is_safe",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_room_is_safe",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_seat_that_sees_the_door",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_chain_goes_silent",
+      "target": "entity_ossian_kade",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_chain_goes_silent",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_two_masters",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_chain_goes_silent",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_unmapped_triggers",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_read_by_others",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_field_never_left",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_entries",
+      "target": "part_43",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_entries",
+      "target": "agent_continuity_checker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_1",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_speech_tendencies",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_1",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_two_selves",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_1",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_cold_procedure",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_2",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_speech_tendencies",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_2",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_catalog_recoding",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_evolution_2",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_three_level_rule",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_head_elder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_classification",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_head_elder",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_elders_ruling",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_elders_ruling",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_elders_ruling",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_elders_ruling",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "part_29",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "part_29_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_tier_b_full_depth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_mentor_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_reaching",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_narrates_his_hands",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_short_plain",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_movement_lexicon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_inner_state_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "check_19",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_tier_b_full_depth",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_tier_b_full_depth",
+      "target": "part_29_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_classification",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_inner_state_boundary",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_nobody_forced_across",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_shown_not_told",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_shown_not_told",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_demonstration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_mentor_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_demonstration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_reaching",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_empty_hall",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_reaching",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_cultivation_authority",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_reaching",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_succession_fence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_cultivation_authority",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_narrates_his_hands",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_demonstration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_narrates_his_hands",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_prosody_conduct_boundary",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_narrates_his_hands",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_managing_mode",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_narrates_his_hands",
+      "target": "part_29_area_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_demonstration",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_managing_mode",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_short_plain",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_short_plain",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_year_he_was_last",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_short_plain",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_succession_fence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_succession_fence",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_succession_fence",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_succession_open",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_movement_lexicon",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "check_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_kellan_rothe_kellan_voice",
+      "target": "claude_story_memory_ledger_character_side_kellan_rothe_nobody_forced_across",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/kellan-rothe.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_12_1_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_17_1_1",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_22_1_1",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_owed_beats",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_rule_39_40_2_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_layer_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_layer_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_moderate_depth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_relational_address",
+      "target": "claude_story_memory_ledger_character_side_isolde_farrow_high_depth_conditional",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_isolde_farrow_azure_guard_marshal_lieutenancy",
+      "target": "entity_skysworn",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    },
+    {
+      "source": "entity_skysworn",
+      "target": "entity_bastion_crowe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md",
+      "weight": 1
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_field_system_carriers",
+      "label": "Field System: vigilance and readiness",
+      "nodes": [
+        "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+        "claude_story_memory_ledger_character_side_isolde_farrow_seat_that_sees_the_door",
+        "claude_story_memory_ledger_character_side_isolde_farrow_missing_sound",
+        "claude_story_memory_ledger_character_side_isolde_farrow_complete_waking",
+        "claude_story_memory_ledger_character_side_isolde_farrow_sentrys_wait"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season_collision",
+      "label": "Settling collides with the field watch",
+      "nodes": [
+        "claude_story_memory_ledger_character_side_isolde_farrow_door_and_season",
+        "claude_story_memory_ledger_character_side_isolde_farrow_field_system",
+        "claude_story_memory_ledger_character_side_isolde_farrow_new_posting",
+        "claude_story_memory_ledger_character_side_isolde_farrow_room_is_safe",
+        "claude_story_memory_ledger_character_side_isolde_farrow_room_only_meeting"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".claude/story-memory/ledger-character-side/isolde-farrow.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-character-side/isolde-farrow.md": 642,
+    ".claude/story-memory/ledger-character-side/kellan-rothe.md": 96
+  }
+}

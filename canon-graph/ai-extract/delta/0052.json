@@ -1,0 +1,1688 @@
+{
+  "nodes": [
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "label": "Named-Move Register (ledger-named-moves)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 1",
+      "rationale": "Generic register of every Named Move, Named Technique and Named Cultivation Practice with pointers to character/species/faction/manual entries; holds no move values of its own."
+    },
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_move_naming_law",
+      "label": "Move-Naming Law (Canon Amendment 2026-10-08)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 29"
+    },
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_named_move_form",
+      "label": "Named Move Grade Formatting Rule",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 31"
+    },
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_manual_borne_moves",
+      "label": "Manual-Borne Moves Integration",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_manual_ledger_query_py",
+      "label": "manual_ledger_query.py",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "part_6",
+      "label": "Part 6 — Cultivation Move Taxonomy Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37 — Ledger Schema Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_2_area_3",
+      "label": "Part 2 Area 3 — Combat and Move Rules",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_42",
+      "label": "Part 42 — Manual Ledger Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "part_28_area_17",
+      "label": "Part 28 Area 17 — Lore Creation Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 54"
+    },
+    {
+      "id": "part_28_area_20",
+      "label": "Part 28 Area 20 — Entity Naming Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "part_16_area_18",
+      "label": "Part 16 Area 18 — Species Classification and Lore",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 31"
+    },
+    {
+      "id": "part_22",
+      "label": "Part 22 — Faction Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_22_area_5",
+      "label": "Part 22 Area 5 — Military Internal Hierarchy Archetype",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_23",
+      "label": "Part 23 — Affiliation Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_29_area_16",
+      "label": "Part 29 Area 16 — Address Register",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "part_30",
+      "label": "Part 30 — Phase Law (P30-L8)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "part_31",
+      "label": "Part 31 — CS%/TS% Synergy Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 — Behavioral Signature and Collective Behavior Code (Layer L19)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 158"
+    },
+    {
+      "id": "command_restore_archive",
+      "label": "/restore-archive",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 52"
+    },
+    {
+      "id": "command_new_character",
+      "label": "/new-character",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 57"
+    },
+    {
+      "id": "command_update_ledger",
+      "label": "/update-ledger",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 57"
+    },
+    {
+      "id": "command_run_canon_audit",
+      "label": "[RUN CANON AUDIT] (C-10)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "command_status",
+      "label": "[STATUS] (C-13)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "command_consequence_audit",
+      "label": "[CONSEQUENCE AUDIT] (C-18)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "check_17",
+      "label": "Gate 1 Check #17",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 242"
+    },
+    {
+      "id": "entity_chaprachup",
+      "label": "Chaprachup (Minotaur Innate Tail-Strike)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "entity_chalakudhaal",
+      "label": "Chalakudhaal (Minotaur Innate Horn-Charge)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "entity_lustrous_foible",
+      "label": "Lustrous Foible (PER-VRS-01-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand (CMV-ADV-HEA-006-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "entity_burnished_envelop",
+      "label": "Burnished Envelop (PER-VRS-01-04)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "entity_watchful_restoration",
+      "label": "Watchful Restoration (CMV-ADV-HEA-006-08)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "entity_axefall_decree",
+      "label": "Axefall Decree (MV-SIG-HAL-013-10)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 95"
+    },
+    {
+      "id": "entity_staggering_blow",
+      "label": "Staggering Blow (CMV-ADV-STR-001-08)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 147"
+    },
+    {
+      "id": "entity_bison",
+      "label": "Bison",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "entity_varys",
+      "label": "King Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Princess Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 139"
+    },
+    {
+      "id": "entity_hercules",
+      "label": "Hercules",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 90"
+    },
+    {
+      "id": "entity_aeries",
+      "label": "Aeries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 136"
+    },
+    {
+      "id": "entity_aalia",
+      "label": "Aalia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 137"
+    },
+    {
+      "id": "entity_wulfric_rask",
+      "label": "Wulfric Rask",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "entity_corin_vale",
+      "label": "Sword-Sergeant Corin Vale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 127"
+    },
+    {
+      "id": "entity_gunnar_stavik",
+      "label": "Gunnar Stavik",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 134"
+    },
+    {
+      "id": "entity_ossian_kade",
+      "label": "Grand Marshal Ossian Kade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 136"
+    },
+    {
+      "id": "entity_maren_cole",
+      "label": "Chancellor Maren Cole",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_bramwell_cog",
+      "label": "Grand Artificer Bramwell Cog",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_selene_marrow",
+      "label": "Vice Artificer Selene Marrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_doran_fell",
+      "label": "Doran Fell",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_isolde_farrow",
+      "label": "Marshal-Lieutenant Isolde Farrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_bastion_crowe",
+      "label": "Bastion Crowe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_tamsin_holt",
+      "label": "Tamsin Holt",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_edran_voss",
+      "label": "Vice Chancellor Edran Voss",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 246"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Elder Kellan Rothe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_nandi",
+      "label": "Nandi",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 163"
+    },
+    {
+      "id": "entity_lyraen_river_compact",
+      "label": "Lyraen River Compact",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "source_location": "§ line 32"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom (Ruling State)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_gale_kingdom",
+      "label": "Gale Kingdom (Ruling State)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "entity_saltmere",
+      "label": "Saltmere",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_ironshore",
+      "label": "Ironshore",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_minotaur",
+      "label": "Minotaur Civilization",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 29"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_civilization_minotaur_origin_archetype",
+      "label": "Minotaur Combined Origin Archetype (Ancestral-Divergent + Post-Awakening-Evolved)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 31",
+      "rationale": "Personhood was achieved through species-level cultivation awakening rather than granted by an external agent."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_civilization_minotaur_old_tongue",
+      "label": "Minotaur Old Tongue (Martial and Ritual Register)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_civilization_minotaur_startle_fragments",
+      "label": "Old-Tongue Startle-Fragments (Hrakudh, Dhapru, Ulchak, Orrul, Duth)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 72"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_civilization_minotaur_the_first_horns",
+      "label": "The First Horns (Minotaur Coming-of-Age Rite)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 80",
+      "rationale": "Once-in-a-lifetime Chalakudhaal instruction by an elder of one's own line; coming-of-age, technique-transmission, and moral induction in one event."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_civilization_minotaur_collective_behavior_code",
+      "label": "Minotaur Collective Behavior Code (Layer L19)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 158"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_civilization_minotaur_open_canon_items",
+      "label": "Minotaur Open Canon Items Register",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "source_location": "§ line 203"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "label": "Faction Ledger Index (ledger-people-society-faction)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction__index_lore_schema_faction",
+      "label": "Faction Domain Lore Section Schema (Part 28 Area 17)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 54"
+    },
+    {
+      "id": "entity_azure_crafters_concord",
+      "label": "Azure Crafters' Concord",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "entity_the_nine_halls",
+      "label": "The Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 37"
+    },
+    {
+      "id": "entity_aster_house",
+      "label": "Aster House",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_azure_sky_military",
+      "label": "The Azure Sky Military",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_gale_kingdom_military",
+      "label": "The Gale Kingdom Military",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_northern_accord_expeditionary_wing",
+      "label": "Northern Accord Expeditionary Wing",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 42"
+    },
+    {
+      "id": "entity_redhaft_vanguard",
+      "label": "The Redhaft Vanguard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_fallen_moon_sect",
+      "label": "Fallen Moon Sect",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "entity_full_moon_sect",
+      "label": "Full Moon Sect",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "entity_dark_moon_sect",
+      "label": "Dark Moon Sect",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 46"
+    },
+    {
+      "id": "entity_the_skysworn",
+      "label": "The Skysworn (Cultivation-Side Military Order)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 134"
+    },
+    {
+      "id": "entity_the_azure_guard",
+      "label": "The Azure Guard (Technology-Side Military Order)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 135"
+    },
+    {
+      "id": "entity_the_twin_host",
+      "label": "The Twin Host (Combined-Arms Reserve Formation)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 137"
+    },
+    {
+      "id": "entity_ember_reach_watch",
+      "label": "Ember Reach Watch",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 141"
+    },
+    {
+      "id": "entity_the_ninth",
+      "label": "The Ninth (Expeditionary Wing Squad)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 141"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "label": "Azure Sky Kingdom Collective Behavior Code (Layer L19)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 240"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_readiness",
+      "label": "THE READINESS (Azure Sky Code Provision 1)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 251"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_kit_never_used",
+      "label": "THE KIT THAT IS NEVER USED (Azure Sky Code Provision 2)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 253"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_balance",
+      "label": "THE BALANCE (Azure Sky Code Provisions 3 & 4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 255"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_forms_are_kept",
+      "label": "THE FORMS ARE KEPT (Azure Sky Code Provision 5)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 259"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_and_if_it_came_tomorrow",
+      "label": "Rank-Blind Question: 'and if it came tomorrow'",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 272"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_a16_7_establishment_threshold",
+      "label": "Azure Sky Address Register Establishment Threshold (A16.7)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 676"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "label": "Azure Sky Military Ten Binding Author Rulings",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 13",
+      "rationale": "Fixes standard unit rung words, company-scale Expeditionary Wing, divergent kingdom strengths, Lt-Col at regiment, paired Ember Reach Watch, Azure Sky cultivation bands, and military address register."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_military_rung_vs_proper_name",
+      "label": "Rung Names vs Proper Names Distinction",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 25",
+      "rationale": "Standardizes unit size words (retiring 'pairfile') while preserving proper formation names."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_military_cultivation_bands",
+      "label": "Azure Sky Command-Tier Cultivation Bands",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "part_6",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "part_37",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "part_2_area_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_manual_borne_moves",
+      "target": "part_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_manual_borne_moves",
+      "target": "claude_story_memory_ledger_named_moves__index_manual_ledger_query_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_move_naming_law",
+      "target": "part_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_move_naming_law",
+      "target": "entity_lustrous_foible",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_move_form",
+      "target": "part_2_area_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "command_restore_archive",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "command_new_character",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "command_update_ledger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chaprachup",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chaprachup",
+      "target": "entity_minotaur",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chalakudhaal",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chalakudhaal",
+      "target": "entity_minotaur",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lustrous_foible",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_burnished_envelop",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_practised_hand",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_watchful_restoration",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_axefall_decree",
+      "target": "entity_wulfric_rask",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_staggering_blow",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "entity_aeries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "entity_aalia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "entity_corin_vale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "entity_gunnar_stavik",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_moves_register",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lyraen_river_compact",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lyraen_river_compact",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lyraen_river_compact",
+      "target": "entity_saltmere",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lyraen_river_compact",
+      "target": "entity_ironshore",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_minotaur",
+      "target": "claude_story_memory_ledger_people_society_civilization_minotaur_origin_archetype",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_origin_archetype",
+      "target": "part_16_area_18",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_minotaur",
+      "target": "claude_story_memory_ledger_people_society_civilization_minotaur_old_tongue",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_old_tongue",
+      "target": "entity_chaprachup",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_old_tongue",
+      "target": "entity_chalakudhaal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_old_tongue",
+      "target": "claude_story_memory_ledger_people_society_civilization_minotaur_startle_fragments",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_startle_fragments",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_startle_fragments",
+      "target": "check_17",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_the_first_horns",
+      "target": "entity_chalakudhaal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_the_first_horns",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_collective_behavior_code",
+      "target": "part_39",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_collective_behavior_code",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_collective_behavior_code",
+      "target": "entity_nandi",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_civilization_minotaur_open_canon_items",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "part_37",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "part_22",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "part_23",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "part_31",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "command_run_canon_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "command_status",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "command_consequence_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_lore_schema_faction",
+      "target": "part_28_area_17",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_azure_crafters_concord",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_the_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_gale_kingdom_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_ledger_index",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_fallen_moon_sect",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_full_moon_sect",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_dark_moon_sect",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_military",
+      "target": "entity_the_skysworn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_military",
+      "target": "entity_the_azure_guard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_military",
+      "target": "entity_the_twin_host",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_military",
+      "target": "entity_ember_reach_watch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_northern_accord_expeditionary_wing",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_northern_accord_expeditionary_wing",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_the_ninth",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "entity_the_ninth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "part_39",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_readiness",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_kit_never_used",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_balance",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_forms_are_kept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_and_if_it_came_tomorrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_forms_are_kept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_maren_cole",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_selene_marrow",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bastion_crowe",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_readiness",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_tamsin_holt",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_the_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_the_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_a16_7_establishment_threshold",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_forms_are_kept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_a16_7_establishment_threshold",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_military",
+      "target": "part_22_area_5",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "target": "part_29_area_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_military_rung_vs_proper_name",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_military_cultivation_bands",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings",
+      "target": "entity_ember_reach_watch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_azure_sky_collective_code_provisions",
+      "label": "Five Provisions of the Azure Sky Kingdom Collective Behavior Code",
+      "nodes": [
+        "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_readiness",
+        "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_kit_never_used",
+        "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_balance",
+        "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_the_forms_are_kept"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md"
+    },
+    {
+      "id": "hyperedge_minotaur_martial_language_complex",
+      "label": "Minotaur Old Tongue, Innate Moves, and First Horns Rite",
+      "nodes": [
+        "claude_story_memory_ledger_people_society_civilization_minotaur_old_tongue",
+        "entity_chaprachup",
+        "entity_chalakudhaal",
+        "claude_story_memory_ledger_people_society_civilization_minotaur_the_first_horns"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-civilization/minotaur.md"
+    },
+    {
+      "id": "hyperedge_moon_sects_phase2_forbidden",
+      "label": "Phase 2+ Forbidden Moon Sects (P30-L8)",
+      "nodes": [
+        "entity_fallen_moon_sect",
+        "entity_full_moon_sect",
+        "entity_dark_moon_sect"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-named-moves/_index.md": 160,
+    ".claude/story-memory/ledger-people-society-affiliation/lyraen-river-compact.md": 12,
+    ".claude/story-memory/ledger-people-society-civilization/minotaur.md": 116,
+    ".claude/story-memory/ledger-people-society-faction/_index.md": 79,
+    ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md": 143,
+    ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md": 52
+  }
+}

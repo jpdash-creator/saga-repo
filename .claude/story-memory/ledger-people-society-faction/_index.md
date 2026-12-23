@@ -3,7 +3,7 @@
 **Ledger Domain:** People, Society — Faction State
 **Governed By:** Part 37 (Ledger Schema Law), Part 22 (Faction Law), Part 23 (Affiliation Law)
 **Template:** Part 37 Area 2.6 — Schema Template: Faction Ledger
-**Last Updated:** 2026-12-13
+**Last Updated:** 2026-12-23
 **Index Version:** 10.0
 **Total Entries:** 12 (11 before `aster-house.md`, the author-directed faction file made on 2026-10-17)
 
@@ -32,7 +32,7 @@
 
 | Entity Name (B) | Classification (B/L) | First Area Appearance (B) | First needed (Part 30 Section) (B) | Entity File (L) | Status (L) | Last Updated (L) | FPT | CS% | TS% | Ledger Ver. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Azure Sky Kingdom (Ruling State) | Sovereign Kingdom — Dual-Track | Not yet established | Section 1 | azure-sky-kingdom-state.md | Active; see azure-sky-kingdom-state.md. | 2026-12-13 | FPT-5 (approximate; Area 21.1 formula not yet run) | 70% | 70% | 10.0 |
+| Azure Sky Kingdom (Ruling State) | Sovereign Kingdom — Dual-Track | 1.1.1.001 | Section 1 | azure-sky-kingdom-state.md | Active; see azure-sky-kingdom-state.md. | 2026-12-23 | FPT-5 (approximate; Area 21.1 formula not yet run) | 70% | 70% | 10.0 |
 | Azure Crafters' Concord | Guild — craft/trade concord (weapons, armor, dual-purpose combat implements) | Not yet established | Section 1 | azure-crafters-concord.md | Active — chartered counterparty of the crown, not an organ of it; see azure-crafters-concord.md §6.2 | 2026-12-12 | Not yet established | Not yet established | Not yet established | 10.0 |
 | The Nine Halls | Subordinate crown institution — Azure Sky cultivation training halls (**not** an independent faction) | Not yet established | Section 1 | nine-halls.md | Active; crown institution overseeing three cultivation academies. | 2026-12-13 | Not yet established | Not yet established | Not yet established | 10.0 |
 | Aster House | The Azure Sky healing house of Azorion, the kingdom's hospital — Part 22 category **OPEN-AUTHOR**; **author-directed file** (Part 37 Area 1.4, made before drafting; the kingdom hospital becomes it) | Not yet established | Section 1 (the Chapter that plants it; the house sits in Azorion, the capital) | aster-house.md | Active; the healing house of Azorion, led by Queen Valia. | 2026-12-13 | Not yet established | Not yet established | Not yet established | v1.0 |
