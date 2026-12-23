@@ -17,8 +17,7 @@ nodes, links, seen_links = {}, [], set()
 
 def node(i, label, ftype='concept', src='', loc=None):
     if i not in nodes:
-        nodes[i] = {'id': i, 'label': label.replace('_archive/', '_archive directory / '),
-                    'file_type': ftype, 'source_file': src, 'source_location': loc}
+        nodes[i] = {'id': i, 'label': label, 'file_type': ftype, 'source_file': src, 'source_location': loc}
     return i
 
 
