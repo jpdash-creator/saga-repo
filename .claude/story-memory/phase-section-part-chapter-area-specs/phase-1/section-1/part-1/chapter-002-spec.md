@@ -1,9 +1,9 @@
 # Chapter Spec — Chapter 002: The Well at First Light (Ref: 1.1.1.002)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** CONFIRMED
+**Spec Status:** COMPLETED
 **Spec Version:** v1.2 | **Confirmed:** v1.2 on 2026-12-23 via [CONFIRM SPEC] (v1.1 and v1.0 confirmed 2026-10-07)
-**Last Updated:** 2026-12-23 | **Last Sync:** none
+**Last Updated:** 2026-12-23 | **Last Sync:** Gate 2 of 1.1.1.002
 **Light Continuity Audit:** PASS 2026-12-23 on v1.2 at `8fae859` (Part 38 Rule 3.3.1; zero blocking findings; see Section 7).
 **Built-against stamp:** `1.1.1.001` (latest completed Chapter; calendar 1247.1.1 / PD 1), 2026-12-23. Ledger entries the Chapter leans on, by name only: the two hero files `hercules` and `bison` and the hero index; the species entry `minotaur`; the place entries `azure-sky-kingdom`, `nine-suns-continent`, `greenhollow-cross` and `skyvein-forest` and the location index; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves` (the item register holds the tree entries it already covers; no Named Move row is used here); the monster index `ledger-character-monster` (a person of any species is not entered there: the Minotaur is a species and Bison a hero); the side-character index; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
 
@@ -33,7 +33,7 @@ Year 1247, Ilovany, Day 1 (Phase Day 1) to Year 1247, Ilovany, Day 3 (Phase Day 
 
 **Opening hook:** First light at the well of Greenhollow Cross in seed time, and two men already at their small work.
 **Closing beat:** The forest at the edge of sight, handed on to Chapter 006 and the later Sections.
-**New named things met by the reader this Chapter** (planned): Hercules, Bison, the Hedge Well, Greenhollow Cross, Skyvein Forest and Lowen Wray (Area 01); Alder Bridge, Pasco Cobb, Rowantree Inn, Longsaw Mill, Kitto Hale and Talan Yeo if used (Area 02); the calendar name Nuvil, Senara Polglase, Jowan Angove, Neot Hosken and Cador Roskilly (Area 03); Ebrel Tangye, Enyd Carrow and Newlyn Pengelly (Area 04); the calendar name Yevil, Uthno Nancarrow, Alun Tredinnick and *Thornweft* and up to two other trees from the author's fifteen, named in plain italics (Area 05). Information only; nothing is counted.
+**New named things met by the reader this Chapter** (as built): see the Completion Record in §6.
 **Build mode:** whole
 **Chapter pacing:** Medium (the Areas run Slow, Medium, Medium, Medium, Slow; most beats are talk, craft and helping, and the two Slow Areas open and close the Chapter)
 **Chapter size target (words):** 15,000 (the sum of the five Area size targets, 3,000 each; each Area draft is written at no more than 72 percent of its target, about 2,160 words, so the finished Chapter lands at or a little under 10,800 words and not below 8,250; 72 percent is the cap and not the aim, and an Area over its cap blocks at Gate 1, so the writer aims a little under 2,160 words for each Area. A scene is paced by cutting other material, never by trimming speech to fit the size)
@@ -55,21 +55,21 @@ Year 1247, Ilovany, Day 1 (Phase Day 1) to Year 1247, Ilovany, Day 3 (Phase Day 
 
 | Person (ledger ref) | Current level | Level last shown in | Mention | Note |
 |---|---|---|---|---|
-| Hercules (`hercules`) | Mortal Tier 2 — Champion Level 8 High (effective); Xiantian Realm — Demigod Level 1 Mid (true) | never shown | Mention once | Area 01: his own assessment; effective rank only. |
-| Bison (`bison`) | Mortal Tier 2 — Champion Level 8 High (effective); Xiantian Realm — Demigod Level 1 Mid (true) | never shown | Mention once | Area 01: Hercules senses his effective rank only. |
-| Lowen Wray (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 01: absence of qi; explain qi in one clause. |
-| Pasco Cobb (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 02: no qi under his counting. |
-| Kitto Hale (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 02: no qi in his working arms. |
+| Hercules (`hercules`) | Mortal Tier 2 — Champion Level 8 High (effective); Xiantian Realm — Demigod Level 1 Mid (true) | 1.1.1.002 | Mention once | Area 01: his own assessment; effective rank only. |
+| Bison (`bison`) | Mortal Tier 2 — Champion Level 8 High (effective); Xiantian Realm — Demigod Level 1 Mid (true) | 1.1.1.002 | Mention once | Area 01: Hercules senses his effective rank only. |
+| Lowen Wray (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 01: absence of qi; explain qi in one clause. |
+| Pasco Cobb (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 02: no qi under his counting. |
+| Kitto Hale (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 02: no qi in his working arms. |
 | Talan Yeo (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 02: only if he appears: read him once as absence. |
-| Senara Polglase (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 03: the yard’s first sweep. |
-| Jowan Angove (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 03: the yard’s first sweep. |
-| Neot Hosken (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 03: the yard’s first sweep; do not repeat in Area 04. |
-| Cador Roskilly (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 03: no qi in his pointing finger. |
-| Ebrel Tangye (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 04: no qi; only a small fast heart. |
-| Enyd Carrow (`ledger-character-side/_tier-d`) | Senior Level 1 Low | never shown | Mention once | Area 04: Hercules senses the faint trace and identifies it as Senior Level 1 Low once. |
-| Newlyn Pengelly (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 04: no qi under the wheelwright’s touch. |
-| Uthno Nancarrow (`ledger-character-side/_tier-d`) | Senior Level 1 Low | never shown | Mention once | Area 05: a faint trace; his quiet boots are craft. |
-| Alun Tredinnick (`ledger-character-side/_tier-d`) | Unawakened | never shown | Mention once | Area 05: no qi in his hands or swing. |
+| Senara Polglase (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 03: the yard’s first sweep. |
+| Jowan Angove (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 03: the yard’s first sweep. |
+| Neot Hosken (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 03: the yard’s first sweep; do not repeat in Area 04. |
+| Cador Roskilly (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 03: no qi in his pointing finger. |
+| Ebrel Tangye (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 04: no qi; only a small fast heart. |
+| Enyd Carrow (`ledger-character-side/_tier-d`) | Senior Level 1 Low | 1.1.1.002 | Mention once | Area 04: Hercules senses the faint trace and identifies it as Senior Level 1 Low once. |
+| Newlyn Pengelly (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 04: no qi under the wheelwright’s touch. |
+| Uthno Nancarrow (`ledger-character-side/_tier-d`) | Senior Level 1 Low | 1.1.1.002 | Mention once | Area 05: a faint trace; his quiet boots are craft. |
+| Alun Tredinnick (`ledger-character-side/_tier-d`) | Unawakened | 1.1.1.002 | Mention once | Area 05: no qi in his hands or swing. |
 
 ## 2 — Chapter-Level Tier Scope Bracket Range (authoritative backing store — Part 38 Rule 38.5)
 
@@ -123,7 +123,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Hercules wants the first heavy work of the day done clean and early, before the village wakes, because heavy work is how he gets through the early hours. The cover stands in the way: he may draw only what a very strong man could, and he keeps to it even with no one near. The stake is the cover itself, the one ordinary morning the two men have made, and Bison's place beside him. Planned turn: the first villager comes to the well, the cover takes over from the quiet, and her request for the heavy end of something sends him toward the crossing. Planned outcome: win, with something left unsaid.
 **Viewpoint:** Hercules
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.002)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area opens the Chapter and the second line, is the first full rendering of the village and is the first on-page appearance of two major characters (the Part 2 anchor-type defaults)
@@ -175,14 +175,14 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L02-LEAD-99` (dimension), with `B39-L02-FIRST-99` (dimension) | anchor 1: the narration is carried by what his sight reaches first, hands and loads (the rope, the bucket, the man on the open side), and by who is struggling and what is being done | first Area in which they fire | — |
-| Hercules | `B39-L04-WEATHER-99` (dimension), with `B39-L01-HANDS-99` (dimension) | anchor 2: the frost reaches him a beat late; his unoccupied hands find work, the rope coiled before the day asks | first Area in which they fire | — |
-| Hercules | `B39-L14-PHYSICAL` (dimension, the Bison row of 11.4a) | anchor 3: he checks where Bison stands before anything else and never says so | first Area in which it fires | — |
-| Bison | `B39-L32-SOCIAL-99` (Signature) | anchor 3: the folded-away self shows only as one small care, that he keeps well back from the well's mouth and its still water, with no word on why | first Area in which it fires | — |
-| Bison | `B39-L19-PLACE-99` (Signature, immutable), with `B39-L13-LOYAL-01` (Signature, immutable) | anchor 4: he takes the open side of the well and works outside, facing the moving air, and is simply there at the edge of where Hercules is | first Area in which they fire | — |
-| Hercules | `B39-L10-FILLER-99` (dimension) | anchor 4: in the gaps of the talk he fills the silence with small work and not with sound | first Area in which it fires | — |
-| Bison | `B39-L10-FILLER-04` (dimension), with `B39-L10-NAME-05` (dimension) | anchor 5: when the villager greets him he answers with a task begun and uses no name | first Area in which they fire | — |
-| Hercules | `B39-L10-TURN-99` (dimension) | anchor 5: he yields the turn and answers short and flat | first Area in which it fires | — |
+| Hercules | `B39-L02-LEAD-99` (dimension), with `B39-L02-FIRST-99` (dimension) | anchor 1: the narration is carried by what his sight reaches first, hands and loads (the rope, the bucket, the man on the open side), and by who is struggling and what is being done | first Area in which they fire | 1.1.1.002 |
+| Hercules | `B39-L04-WEATHER-99` (dimension), with `B39-L01-HANDS-99` (dimension) | anchor 2: the frost reaches him a beat late; his unoccupied hands find work, the rope coiled before the day asks | first Area in which they fire | 1.1.1.002 |
+| Hercules | `B39-L14-PHYSICAL` (dimension, the Bison row of 11.4a) | anchor 3: he checks where Bison stands before anything else and never says so | first Area in which it fires | 1.1.1.002 |
+| Bison | `B39-L32-SOCIAL-99` (Signature) | anchor 3: the folded-away self shows only as one small care, that he keeps well back from the well's mouth and its still water, with no word on why | first Area in which it fires | 1.1.1.002 |
+| Bison | `B39-L19-PLACE-99` (Signature, immutable), with `B39-L13-LOYAL-01` (Signature, immutable) | anchor 4: he takes the open side of the well and works outside, facing the moving air, and is simply there at the edge of where Hercules is | first Area in which they fire | 1.1.1.002 |
+| Hercules | `B39-L10-FILLER-99` (dimension) | anchor 4: in the gaps of the talk he fills the silence with small work and not with sound | first Area in which it fires | 1.1.1.002 |
+| Bison | `B39-L10-FILLER-04` (dimension), with `B39-L10-NAME-05` (dimension) | anchor 5: when the villager greets him he answers with a task begun and uses no name | first Area in which they fire | 1.1.1.002 |
+| Hercules | `B39-L10-TURN-99` (dimension) | anchor 5: he yields the turn and answers short and flat | first Area in which it fires | 1.1.1.002 |
 
 **Waiting beats planned (L29):** Bison waits for Hercules before he begins (`B39-L05-RITUAL-04`, at anchor 3), the only waiting row; Hercules's waiting at the rope is part of his work; the Tier D villager owes none
 **Contradiction or cost rendered:** Bison, the cost of the cover (`B39-L32-SOCIAL-99`: the species self folded away because there is nobody to be it for) shown at survivable scale as the one small care. `B39-L33-FIRST-99` and `B39-L03-LEAK-99` stay registered as written and are not rendered: no horn, tail or bull head is shown in this Chapter, and the ledger wins. None other in this Area; Contradiction Pair CP-3 (the load against the ceiling) is first planted in Area 02.
@@ -199,7 +199,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Hercules wants to get through the crossing's morning press with the day's first loads carried and the cover kept easy. The press of people, a dozen greetings to answer and the pressure rising in him stand in the way. The stake is the cover at its busiest hour (a moment of stillness read the wrong way) and the village's small trust. Planned turn: the pressure peaks and he goes still for the length of one breath; the village does not mark it and Bison does. Planned outcome: win.
 **Viewpoint:** Hercules
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.002)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a social beat of short exchanges built around one inward pressure beat (the Part 2 anchor-type defaults)
@@ -251,12 +251,12 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L21-STREET-99` (dimension), with `B39-L21-CROWD-99` (dimension) | anchor 1: slow circuits, door by door, watching hands and greeting people by their burdens; he moves through the crossing like a man wading among children | first Area in which they fire | — |
-| Bison | `B39-L19-PLACE-99` (Signature, immutable) | anchor 1: at the margin, on the open side of the bridge, where the moving air reaches him | second Area in which it fires | — |
-| Hercules | `B39-L11-RECV-99` (dimension), with `B39-L05-FOOD-99` (dimension) | anchor 2: the village jokes about his table and he takes it without defence and pays for it in a load | first Area in which they fire | — |
-| Bison | `B39-L23-DRESS-99` (Signature) | anchor 2: the long coat, cut as only he has cut it, stays on and closed in the warming sun, the second small care, with no word on why | first Area in which it fires | — |
-| Hercules | `B39-L04-CHRONIC-99` (Signature), with `B39-L24-PLATEAU-99` (Signature) | anchor 3: the heat and the stillness rise and he manages them with breath and with the heaviest honest load; the pressure and the appetite for the heavy work are shown together, as the one system the ledger registers | first Area in which they fire | — |
-| Bison | `B39-L13-LOYAL-01` (Signature, immutable), with `B39-L02-RANGE-06` (dimension) | anchor 4: one channel of his attention stays on where Hercules is, and across the bridge his look finds him | second Area in which LOYAL-01 fires; first for RANGE-06 | — |
+| Hercules | `B39-L21-STREET-99` (dimension), with `B39-L21-CROWD-99` (dimension) | anchor 1: slow circuits, door by door, watching hands and greeting people by their burdens; he moves through the crossing like a man wading among children | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L19-PLACE-99` (Signature, immutable) | anchor 1: at the margin, on the open side of the bridge, where the moving air reaches him | second Area in which it fires | 1.1.1.002 |
+| Hercules | `B39-L11-RECV-99` (dimension), with `B39-L05-FOOD-99` (dimension) | anchor 2: the village jokes about his table and he takes it without defence and pays for it in a load | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L23-DRESS-99` (Signature) | anchor 2: the long coat, cut as only he has cut it, stays on and closed in the warming sun, the second small care, with no word on why | first Area in which it fires | 1.1.1.002 |
+| Hercules | `B39-L04-CHRONIC-99` (Signature), with `B39-L24-PLATEAU-99` (Signature) | anchor 3: the heat and the stillness rise and he manages them with breath and with the heaviest honest load; the pressure and the appetite for the heavy work are shown together, as the one system the ledger registers | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L13-LOYAL-01` (Signature, immutable), with `B39-L02-RANGE-06` (dimension) | anchor 4: one channel of his attention stays on where Hercules is, and across the bridge his look finds him | second Area in which LOYAL-01 fires; first for RANGE-06 | 1.1.1.002 |
 
 **Waiting beats planned (L29):** none claimed; both men are walking or working throughout, and the Tier D speakers owe none
 **Contradiction or cost rendered:** Hercules, Contradiction Pair CP-3 (the load against the ceiling) planted at survivable scale: the heaviest honest load is his relief, and it is taken at a strong man's size and no more (anchor 3). None other in this Area.
@@ -273,7 +273,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Hercules wants the day's first seed carried clean and the work done well in front of him, because watching work done well is the one rest he allows himself. The cover stands in the way: in a yard where people count what a man can lift, he may lift only what a very strong man could, with the holds he copied from the yard. The stake is the cover and the morning's seed, which must be in the fields while the frost is out. Planned turn: Bison's repair runs true and the credit goes elsewhere, which Hercules sees and does not remark. Planned outcome: win.
 **Viewpoint:** Hercules
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.002)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a work-and-craft beat of short exchanges around one repair (the Part 2 anchor-type defaults)
@@ -325,10 +325,10 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L01-OBJ-99` (dimension) | anchor 1: everything local is fragile to his body, so he handles each sack with the copied local hold, done as one demonstration taught it, at a strong man's size | first Area in which it fires | — |
-| Hercules | `B39-L06-INFO-99` (Signature, immutable), with `B39-L29-WATCH-99` (Signature) | anchor 2: he watches the carter's hands and learns the lashing one demonstration behind, then does it right from then on; he attends to skilled work for longer than the task needs, with plain pleasure | first Area in which they fire | — |
-| Bison | `B39-L23-OFFDUTY-99` (Signature), with `B39-L23-DRESS-99` (Signature) | anchor 3: anything broken within reach gets mended, unasked and unpaid; his hands stay covered, in plain work gloves, even for the fine part of the work, the third small care, with no word on why | first Area in which OFFDUTY-99 fires; second for DRESS-99 | — |
-| Bison | `B39-L13-MASK-99` (Signature), with `B39-L27-WIN-01` (dimension) | anchor 4: he answers below his understanding and lets Cador Roskilly explain the crane to him; the credit goes to Neot Hosken for spotting the jam | first Area in which they fire | — |
+| Hercules | `B39-L01-OBJ-99` (dimension) | anchor 1: everything local is fragile to his body, so he handles each sack with the copied local hold, done as one demonstration taught it, at a strong man's size | first Area in which it fires | 1.1.1.002 |
+| Hercules | `B39-L06-INFO-99` (Signature, immutable), with `B39-L29-WATCH-99` (Signature) | anchor 2: he watches the carter's hands and learns the lashing one demonstration behind, then does it right from then on; he attends to skilled work for longer than the task needs, with plain pleasure | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L23-OFFDUTY-99` (Signature), with `B39-L23-DRESS-99` (Signature) | anchor 3: anything broken within reach gets mended, unasked and unpaid; his hands stay covered, in plain work gloves, even for the fine part of the work, the third small care, with no word on why | first Area in which OFFDUTY-99 fires; second for DRESS-99 | 1.1.1.002 |
+| Bison | `B39-L13-MASK-99` (Signature), with `B39-L27-WIN-01` (dimension) | anchor 4: he answers below his understanding and lets Cador Roskilly explain the crane to him; the credit goes to Neot Hosken for spotting the jam | first Area in which they fire | 1.1.1.002 |
 
 **Waiting beats planned (L29):** none claimed as a separate row; Hercules's long watching of the craft is `B39-L29-WATCH-99` (anchor 2); the Tier D speakers owe none
 **Contradiction or cost rendered:** Hercules, Contradiction Pair CP-2 (learning against belonging) planted lightly: the yard's fondness for its silent watcher is taken without a word. Bison, Contradiction Pair CP-1 (fixing against freedom) planted at survivable scale: a mended thing roots him a little deeper in the village while the open air is a step away; the giveaway half of his costly behavior (`B39-L36-COST-99`: time and hands spent unasked and unpaid) is shown at survivable scale, and the rupture half is not planned.
@@ -345,7 +345,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Hercules wants nobody hurt and the lad given a fair hearing. His strength stands in the way: he must stop the cart without showing what he could do, and the carter's anger is already looking for someone to land on. The stake is the lad, the cover (the two men's, tested by a scramble) and the ease the village keeps with him. Planned turn: the question turns the lane from the lad to the axle. Planned outcome: win at a cost (the lane's eyes stay on him a beat too long).
 **Viewpoint:** Hercules
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.002)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, as set by the author's Area plan, because the danger is brief and the Area's weight lies in the held cart, the blame and the one question
@@ -397,13 +397,13 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L08-REFLEX-99` (Signature, immutable), with `B39-L25-ESCAL-99` (Signature) | anchor 2: he puts his body between the cart and the child it would fall on and takes the weight one careful step at a time, adding exactly what is proven necessary and never more than a strong man could; no fight is planned, so the audited steps are applied to a load | first Area in which they fire | — |
-| Bison | `B39-L21-PANIC-04` (dimension), with `B39-L27-POWERLESS-01` (Signature) | anchor 2: while the lane scatters he holds his position and becomes a fixed point; he finds the smallest thing in reach that he can control, the wedge under the wheel, and sets it thoroughly | first Area in which they fire | — |
-| Hercules | `B39-L03-UNFAKE-99` (dimension), with `B39-L13-CONFLICT-99` (dimension) | anchor 3: he cannot perform indifference to an accusation landing in his hearing; he moves to stand beside the lad, and the standing is all of his argument | first Area in which they fire | — |
-| Bison | `B39-L36-SUBOPT-99` (sub-optimal tendency) | anchor 3: the cart is stopped and the blame stands while he mends the small thing at the wheel (the wrong-problem error shown once, at survivable scale) | first Area in which it fires | — |
-| Hercules | `B39-L08-POWERLESS-99` (Signature), with `B39-L10-SILENCE-99` (dimension) | anchor 4: one flat question to the whole lane about the axle, procedural and put once; then his silence, which does the work, until somebody else has spoken | first Area in which they fire | — |
-| Bison | `B39-L13-MASK-99` (Signature), with `B39-L27-WIN-01` (dimension) | anchor 5: he hands the answer over: he leaves the worn part where Newlyn Pengelly will see it and says nothing; Newlyn examines it, gives the finding that clears Neot and receives the credit | second Area in which they fire | — |
-| Hercules | `B39-L09-TELL-99` (dimension), with `B39-L36-COST-99` (costly behavior) | anchor 5: the lane's eyes stay on him a beat too long and he answers the nearness with work; the cost of the loads that are not his is first paid at survivable scale | first Area in which they fire | — |
+| Hercules | `B39-L08-REFLEX-99` (Signature, immutable), with `B39-L25-ESCAL-99` (Signature) | anchor 2: he puts his body between the cart and the child it would fall on and takes the weight one careful step at a time, adding exactly what is proven necessary and never more than a strong man could; no fight is planned, so the audited steps are applied to a load | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L21-PANIC-04` (dimension), with `B39-L27-POWERLESS-01` (Signature) | anchor 2: while the lane scatters he holds his position and becomes a fixed point; he finds the smallest thing in reach that he can control, the wedge under the wheel, and sets it thoroughly | first Area in which they fire | 1.1.1.002 |
+| Hercules | `B39-L03-UNFAKE-99` (dimension), with `B39-L13-CONFLICT-99` (dimension) | anchor 3: he cannot perform indifference to an accusation landing in his hearing; he moves to stand beside the lad, and the standing is all of his argument | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L36-SUBOPT-99` (sub-optimal tendency) | anchor 3: the cart is stopped and the blame stands while he mends the small thing at the wheel (the wrong-problem error shown once, at survivable scale) | first Area in which it fires | 1.1.1.002 |
+| Hercules | `B39-L08-POWERLESS-99` (Signature), with `B39-L10-SILENCE-99` (dimension) | anchor 4: one flat question to the whole lane about the axle, procedural and put once; then his silence, which does the work, until somebody else has spoken | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L13-MASK-99` (Signature), with `B39-L27-WIN-01` (dimension) | anchor 5: he hands the answer over: he leaves the worn part where Newlyn Pengelly will see it and says nothing; Newlyn examines it, gives the finding that clears Neot and receives the credit | second Area in which they fire | 1.1.1.002 |
+| Hercules | `B39-L09-TELL-99` (dimension), with `B39-L36-COST-99` (costly behavior) | anchor 5: the lane's eyes stay on him a beat too long and he answers the nearness with work; the cost of the loads that are not his is first paid at survivable scale | first Area in which they fire | 1.1.1.002 |
 
 **Waiting beats planned (L29):** Hercules waits standing and planted after the question (`B39-L29-WAIT-99`), which is the same silence as `B39-L10-SILENCE-99` and not a second row; the Tier D speakers owe none
 **Contradiction or cost rendered:** Hercules, Contradiction Pair CP-1 (stepping forward against staying hidden) at survivable scale: stepping in between makes him memorable and spends what the cover keeps for the hardest moments. His costly behavior (`B39-L36-COST-99`, the loads that are not his) is paid for the first time on the page, at survivable scale, as the lane's eyes stay on him (anchor 5); the ledger's first payment falls due in the Area where the attention lands on him and stays. Bison, none.
@@ -420,7 +420,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Hercules wants the day's work well begun and the village's seed in the ground by dark, with the weight he carries kept where he can bear it. The forest's edge and the farmers' eyes stand in the way: he works close to a boundary the village keeps and under the looks of people who saw him take a cart's weight the day before. The stake is the village's day, the ordinary ease he has made in it and, for Bison out in the open on the high ground, the cover. Planned turn: none; a quiet opening of the day's work, ending on the forest. Planned outcome: win.
 **Viewpoint:** Hercules
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.002)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the forest's only full rendering in the Chapter and the Chapter's closing image (the Part 2 anchor-type defaults for world establishment)
@@ -472,12 +472,12 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hercules | `B39-L01-GAIT-99` (dimension), with `B39-L13-GROUP-99` (dimension) | anchor 1: slow, complete strides, walking last in the line of carriers where the stragglers are; he takes the outer edge of the field and becomes the group's anchor without a word | first Area in which they fire | — |
-| Bison | `B39-L32-SOCIAL-99` (Signature) | anchor 2: the folded-away self shows only as one small care, that he keeps well back from the ditch's standing water, with no word on why | second Area in which it fires | — |
-| Hercules | `B39-L29-WATCH-99` (Signature) | anchor 3: he watches the sowers' hands for a while, with plain pleasure | second Area in which it fires | — |
-| Bison | `B39-L19-PLACE-99` (Signature, immutable), with `B39-L02-LEAD-09` (Signature) | anchor 4: he goes up to the high ground and stands in the moving air and says nothing; the village thinks he likes the view. What the wind tells him is off-page context, not knowledge Hercules narrates | third Area in which PLACE-99 fires; first for LEAD-09 | — |
-| Hercules | `B39-L14-PHYSICAL` (dimension, the Bison row of 11.4a) | anchor 4: he checks where Bison stands | second Area in which it fires | — |
-| Hercules | `B39-L03-CHANNEL-99` (Signature) | anchor 5: what he feels at the day's start goes straight into labor; he takes up the heaviest thing in reach and begins, and his state is read from what his hands do | first Area in which it fires | — |
+| Hercules | `B39-L01-GAIT-99` (dimension), with `B39-L13-GROUP-99` (dimension) | anchor 1: slow, complete strides, walking last in the line of carriers where the stragglers are; he takes the outer edge of the field and becomes the group's anchor without a word | first Area in which they fire | 1.1.1.002 |
+| Bison | `B39-L32-SOCIAL-99` (Signature) | anchor 2: the folded-away self shows only as one small care, that he keeps well back from the ditch's standing water, with no word on why | second Area in which it fires | 1.1.1.002 |
+| Hercules | `B39-L29-WATCH-99` (Signature) | anchor 3: he watches the sowers' hands for a while, with plain pleasure | second Area in which it fires | 1.1.1.002 |
+| Bison | `B39-L19-PLACE-99` (Signature, immutable), with `B39-L02-LEAD-09` (Signature) | anchor 4: he goes up to the high ground and stands in the moving air and says nothing; the village thinks he likes the view. What the wind tells him is off-page context, not knowledge Hercules narrates | third Area in which PLACE-99 fires; first for LEAD-09 | 1.1.1.002 |
+| Hercules | `B39-L14-PHYSICAL` (dimension, the Bison row of 11.4a) | anchor 4: he checks where Bison stands | second Area in which it fires | 1.1.1.002 |
+| Hercules | `B39-L03-CHANNEL-99` (Signature) | anchor 5: what he feels at the day's start goes straight into labor; he takes up the heaviest thing in reach and begins, and his state is read from what his hands do | first Area in which it fires | 1.1.1.002 |
 
 **Waiting beats planned (L29):** none claimed; the Tier D speakers owe none
 **Contradiction or cost rendered:** none in this Area; the closing image is a quiet one and Contradiction Pair CP-3 stays at the day's level
@@ -491,9 +491,26 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 ## 6 — Completion Record
 
-not yet written
+**Final Variance Summary:** Five Areas and four scenes across the three planned present dates; 8,601 words (band 8,250–10,800). Areas 01–05 count 1,829, 1,711, 1,697, 1,686 and 1,678 words respectively. Area 01 uses the permitted stretch. The author accepted the Area 03 closing emphasis and retained the flow review's reported phrasing as written.
+
+**Reader now knows (1.1.1.002):** Hercules and Bison work in Greenhollow Cross and keep their strength within what the village expects. Both show Champion Level 8 High once; the pressure Hercules carries and Bison's quiet precautions remain unexplained. Village work takes the seed from the mill yard to the fields. A stopped cart becomes a fair hearing for the blamed lad, and the forest is seen from the field without anyone going in.
+
+**Chapter digest (1.1.1.002):**
+- **Area 01:** On Orvil, Hercules and Bison draw water at the Hedge Well. Lowen Wray asks Hercules to take the heavy end of a cask after delivering the water.
+- **Area 02:** The same walk continues to Alder Bridge. Hercules takes the cask's weight, Bison frees the handcart, and their look across the crossing is left unanswered.
+- **Area 03:** On Nuvil, Hercules copies a lashing; Neot spots the jam, Bison mends it, Cador explains the crane, and Neot takes the first successful pull. The loaded cart leaves.
+- **Area 04:** Later on Nuvil, Hercules and Bison save Ebrel from the slipping cart. Jowan blames Neot; Hercules asks one question about the axle. Newlyn shows the wear and clears Neot.
+- **Area 05:** On Yevil, seed goes out by hand. From the fields Hercules sees the plank, red posts and *Thornweft* curtain. Bison stands in the wind on the high ground, and Hercules ends looking toward the forest.
+
+**New named things met by the reader (1.1.1.002):** Hercules; Bison; Greenhollow Cross; the Hedge Well; Skyvein Forest; Alder Bridge; Rowantree Inn; Longsaw Mill; Lowen Wray; Pasco Cobb; Kitto Hale; Senara Polglase; Jowan Angove; Neot Hosken; Cador Roskilly; Ebrel Tangye; Enyd Carrow; Newlyn Pengelly; Uthno Nancarrow; Alun Tredinnick; Nuvil; Yevil; *Thornweft*.
 
 ## 7 — Audit and Settlement Notes
+
+**Gate 2 as-built record — 2026-12-23, 1.1.1.002**
+
+- **Calendar and Scene Map** — As built: Orvil, Day 1 (PD 1) covers Areas 01–02 without a visible seam; Nuvil, Day 2 (PD 2) covers Areas 03–04 with a break but no repeated date; Yevil, Day 3 (PD 3) covers Area 05. Three printed date segments; the same-day cut from Chapter 001 is unchanged.
+- **Area 03 ending** — Variance accepted by the author's `[CONFIRM WRITE]`: the first successful lift is shown, then the scene closes on the loaded cart's departure rather than on the first sack. Both planned beats are present.
+- **Areas 01, 02 and 05, wind phrasing** — Flow reported the repeated use of facing the wind as non-blocking. The author ordered the audited draft written unchanged; no optional rewrite was applied.
 
 This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain list, kept in the order the notes were made within each group, each note beginning with the plan item it concerns. The body above is plain plan text. Dates are ISO. A note about the author's answers carries the date of those answers, 2026-10-06 or 2026-10-07, and reads "answered" with that date; a note about the draft itself carries 2026-10-07, the day it was assembled, rebuilt and redrafted. An Inherited note carries the date of the answer or deferral it brings down and the date it was carried here. The groups of v1.0 (confirmed 2026-10-07) stand first and are kept as history. The groups headed Revision of 2026-10-07, together called the Revision group in the notes, hold the amendment log, the new Settled notes, the replaced-note record and the departures; where a note there replaces an earlier one, the earlier one stays and the replaced-note record says so. Step 0 of /create-chapter records the author's answers of 2026-10-07 that opened the whole build, and the later groups hold the author's later rulings and the variances from the upper specs.
 

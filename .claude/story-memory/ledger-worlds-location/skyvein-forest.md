@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 40
 **Location Tier (Part 13 Area 2.1):** Sub-World Region — forest (ancient, tall-growth, dense-canopy). A landform not listed in Part 13 Area 2.6 is recorded as a Sub-World Region and names its kind (Part 13 Area 2.6). Region and placement were left open by the author until the author's ruling of 2026-10-18 (map consultation), which places the forest (Section 1 Immediate Parent; §5.1).
 **Part 13 Classification:** OPEN-AREA — a forest has no class table; its kind is named here and in the registry. **MAJOR entity per Part 28 Area 20.4(e)** — author-given name and author-authored description, `consulted` 2026-10-06
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.002
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 > **Depth standard.** The author's own description of 2026-10-06 is adopted as this place's canon description and is carried word for word in Section 1 and in §5.1 to §5.8 and §5.12; it replaces the compact Settled summary in Chapter Spec 1.1.1.002 (the ledger governs from here). The author's status line stands: **named and described only; not yet placed on any map, and no Area has been written in it.** Every axis that has not been set is recorded as not established rather than filled. **Nothing here is inferred.** **Update, 2026-10-18 (`[ASKED]` Author ruling, 2026-10-18 (map consultation)):** the forest is now placed (Section 1 Immediate Parent; §5.1); the author's status line above is kept as written, and no line of the author's own description was touched.
@@ -66,6 +66,7 @@ The rest of the author's description is carried in §5.3 to §5.8.
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.002 | First seen from the well and the field: pale bark lines, pigs under the outer trees, red felling rings and an axe heard without a clear direction. The field-side view shows the plank at the hedge gap, three red posts past the slide and the barbed curtain of Thornweft. No one enters and the posts and lines are not explained. | 13, 28, 37, 41 | Header; §§4, 5.5, 5.9 |
 
 ---
 
@@ -110,7 +111,7 @@ The mix of tall giants, slender companions and tangled understory gives the fore
 6. *Lanternbough*: Broad-limbed tree whose branches carry pods that glow faintly after dusk.
 7. *Ironhush*: Dense, heavy-grained tree with bark so thick that axes glance off it.
 8. *Mistcrown*: Giant whose crown sits permanently in cloud, so its top is never seen from the ground.
-9. *Thornweft*: Barbed climbing tree that weaves between trunks into near-impassable curtains.
+9. *Thornweft*: Barbed climbing tree that weaves between trunks into near-impassable curtains. First seen from the field behind the three red posts in 1.1.1.002.
 10. *Emberleaf*: Tree with red-gold leaves that warm to the touch and drop like small coals in autumn.
 11. *Hollowheart*: Ancient tree with a wide, empty trunk that creatures and travelers shelter inside.
 12. *Sapphire Larch*: Blue-needled conifer that shimmers in the glow of the sap-lines and grows in quiet groves. (The author's own flag: the first word is shared with the Sapphire Basin and with an author-removed concept named in the Standing Exclusions of Chapter Spec 1.1.1.002; the name is renamed if a checker objects; it is kept as the author gave it and is not used in any Area so far. The checker's ruling is reserved for the Gate 1 of the Area that first writes it.)
