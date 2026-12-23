@@ -307,6 +307,7 @@ continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/the
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/the-veiled-party.md:508
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/the-veiled-party.md:9
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/wulfric-rask.md:555
+continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:774
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:208
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:781
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:846
@@ -418,9 +419,9 @@ outline-planner	cites_agent	.claude/skills/spec-story-specification-law/SKILL.md
 outline-planner	cites_agent	.claude/skills/worlds-calendar-law/SKILL.md:255
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:744
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
-outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:665
-outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:824
-outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:846
+outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:691
+outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:855
+outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:877
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:698
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:672
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:778

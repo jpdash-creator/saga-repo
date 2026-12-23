@@ -2662,7 +2662,8 @@
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/ledger-worlds-location/signet-court.md:50
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/ledger-worlds-location/signet-court.md:54
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/ledger-worlds-location/sol-star-system.md:145
-.claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:759
+.claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:60
+.claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:787
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:62
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/tools/reset_story.py:173
 .claude/story-memory/ledger-character-hero/varya.md	cites_file	.claude/skills/ledger-schema-law/SKILL.md:2094
@@ -2817,7 +2818,8 @@
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/ledger-worlds-location/nine-suns-continent.md:63
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/ledger-worlds-location/saha.md:80
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/ledger-worlds-location/sol-star-system.md:144
-.claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:759
+.claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:67
+.claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:787
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:64
 .claude/story-memory/ledger-character-monster/_index.md	cites_file	.claude/agents/area-maker.md:102
 .claude/story-memory/ledger-character-monster/_index.md	cites_file	.claude/agents/continuity-checker.md:345
@@ -2930,6 +2932,9 @@
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/ledger-worlds-location/twinpost.md:47
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/ledger-worlds-location/whistledeep-mine.md:50
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/ledger-worlds-location/windward-pass.md:49
+.claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:52
+.claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:56
+.claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:59
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:673
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/agents/area-maker.md:228
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/guardrails/ledger/guardrail-ledger-update-law.md:87
@@ -3020,11 +3025,11 @@
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:718
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:729
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:755
-.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:216
-.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:308
-.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:403
-.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:473
-.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:870
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:238
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:332
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:429
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:499
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:901
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:281
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:374
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:466
@@ -3092,6 +3097,7 @@
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:82
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:867
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:877
+.claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:66
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:115
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:208
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:258
@@ -3105,6 +3111,7 @@
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:37
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:55
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md:141
+.claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:62
 .claude/story-memory/ledger-character-side/brannic-ost.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:122
 .claude/story-memory/ledger-character-side/brannic-ost.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:146
 .claude/story-memory/ledger-character-side/brannic-ost.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:209
@@ -3227,6 +3234,7 @@
 .claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:867
 .claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:877
 .claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/ledger-worlds-location/signet-court.md:57
+.claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:61
 .claude/story-memory/ledger-character-side/kellan-rothe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:125
 .claude/story-memory/ledger-character-side/kellan-rothe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:215
 .claude/story-memory/ledger-character-side/kellan-rothe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:268
@@ -3344,6 +3352,7 @@
 .claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:877
 .claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md:138
 .claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md:72
+.claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:65
 .claude/story-memory/ledger-character-side/selene-marrow.md	cites_file	.claude/story-memory/ledger-character-hero/valia.md:299
 .claude/story-memory/ledger-character-side/selene-marrow.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:120
 .claude/story-memory/ledger-character-side/selene-marrow.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:220
@@ -3371,6 +3380,7 @@
 .claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:246
 .claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:300
 .claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/ledger-worlds-location/signet-court.md:58
+.claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:63
 .claude/story-memory/ledger-character-side/vaneth.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:123
 .claude/story-memory/ledger-character-side/vaneth.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:147
 .claude/story-memory/ledger-character-side/vaneth.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:222
@@ -3436,6 +3446,7 @@
 .claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md:151
 .claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:50
 .claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:92
+.claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:64
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/commands/character-behavior.md:104
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/commands/new-character.md:67
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/skills/character-behavioral-synthesis-law/SKILL.md:236
@@ -3462,9 +3473,10 @@
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/ledger-named-moves/_index.md:93
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md:46
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md:95
-.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:257
-.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:315
-.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:838
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:279
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:339
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:57
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:869
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:236
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:333
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:812
@@ -3547,9 +3559,10 @@
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md:88
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md:95
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md:95
-.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:308
-.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:315
-.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:870
+.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:332
+.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:339
+.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:58
+.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:901
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:333
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:695
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:701
@@ -3675,10 +3688,10 @@
 .claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/ledger-manuals/_index.md:43
 .claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/ledger-manuals/_index.md:83
 .claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/ledger-manuals/eligibility-rules.md:60
-.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:308
-.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:730
-.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:766
-.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:803
+.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:332
+.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:758
+.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:794
+.claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:834
 .claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:844
 .claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:876
 .claude/story-memory/ledger-manuals/characters.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:906
@@ -3841,8 +3854,8 @@
 .claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md:105
 .claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md:56
 .claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md:46
-.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:743
-.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:870
+.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:771
+.claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:901
 .claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:827
 .claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:733
 .claude/story-memory/ledger-manuals/kingdoms/brackenhold.csv	cites_file	.claude/tools/manual_ledger_query.py:2668
@@ -3960,7 +3973,7 @@
 .claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/story-memory/ledger-manuals/_index.md:48
 .claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/story-memory/ledger-manuals/_index.md:64
 .claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/story-memory/ledger-manuals/_index.md:95
-.claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:763
+.claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:791
 .claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/tools/manual_ledger_query.py:1196
 .claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/tools/manual_ledger_query.py:2498
 .claude/story-memory/ledger-manuals/weapons.csv	cites_file	.claude/tools/manual_ledger_query.py:2641
@@ -4657,6 +4670,7 @@
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/ledger-worlds-location/farrowharbor.md:54
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/ledger-worlds-location/farrowharbor.md:84
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md:105
+.claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:437
 .claude/story-memory/ledger-people-society-faction/dark-moon-sect.md	cites_file	.claude/story-memory/ledger-people-society-faction/_index.md:46
 .claude/story-memory/ledger-people-society-faction/dark-moon-sect.md	cites_file	.claude/story-memory/ledger-people-society-faction/_index.md:95
 .claude/story-memory/ledger-people-society-faction/dark-moon-sect.md	cites_file	.claude/story-memory/ledger-people-society-faction/fallen-moon-sect.md:86
@@ -5048,6 +5062,7 @@
 .claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:48
 .claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:81
 .claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:90
+.claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:895
 .claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md	cites_file	.claude/skills/reference-military-organization-and-rank/SKILL.md:598
 .claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md	cites_file	.claude/skills/reference-military-organization-and-rank/SKILL.md:620
 .claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md	cites_file	.claude/story-memory/ledger-character-hero/_index.md:120
@@ -5358,7 +5373,7 @@
 .claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/ledger-worlds-location/greenhollow-cross.md:231
 .claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/ledger-worlds-location/lower-road.md:79
 .claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/ledger-worlds-location/nine-suns-continent.md:126
-.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:316
+.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:340
 .claude/story-memory/ledger-worlds-kingdom-state/cindervast.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/_index.md:41
 .claude/story-memory/ledger-worlds-kingdom-state/cindervast.md	cites_file	.claude/story-memory/ledger-worlds-location/ember-reach.md:48
 .claude/story-memory/ledger-worlds-kingdom-state/cindervast.md	cites_file	.claude/story-memory/ledger-worlds-location/ember-reach.md:73
@@ -5432,11 +5447,11 @@
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:616
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:670
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:671
-.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:216
-.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:308
-.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:473
-.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:549
-.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:623
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:238
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:332
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:499
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:575
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:649
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:200
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:8
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:876
@@ -6030,7 +6045,7 @@
 .claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:180
 .claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:24
 .claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/ledger-worlds-location/stirrup-ford.md:4
-.claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:212
+.claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:234
 .claude/story-memory/ledger-worlds-location/lyraen-river.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/ironshore.md:23
 .claude/story-memory/ledger-worlds-location/lyraen-river.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/saltmere.md:22
 .claude/story-memory/ledger-worlds-location/lyraen-river.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:115
@@ -6323,6 +6338,7 @@
 .claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:240
 .claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:72
 .claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/ledger-worlds-location/azure-sky-palace.md:114
+.claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:805
 .claude/story-memory/ledger-worlds-location/skyvein-forest.md	cites_file	.claude/story-memory/ledger-character-monster/_index.md:73
 .claude/story-memory/ledger-worlds-location/skyvein-forest.md	cites_file	.claude/story-memory/ledger-character-monster/bone-fox-kind.md:110
 .claude/story-memory/ledger-worlds-location/skyvein-forest.md	cites_file	.claude/story-memory/ledger-character-monster/crag-buck-kind.md:110
@@ -6868,8 +6884,7 @@
 .claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/ledger-manuals/_design-cultivation-axis.md:3
 .claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/ledger-manuals/_index.md:22
 .claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/ledger-named-moves/_index.md:14
-.claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:743
-.claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:778
+.claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:771
 .claude/tools/manual_ledger_query.py	cites_file	.claude/tools/manual_ledger_query.py:2
 .claude/tools/manual_ledger_query.py	cites_file	.claude/tools/manual_ledger_query.py:2690
 .claude/tools/manual_ledger_query.py	cites_file	.claude/tools/requirements.txt:4
