@@ -223,7 +223,7 @@
 .claude/guardrails/_index.md	cites_file	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:9
 .claude/guardrails/_index.md	cites_file	.claude/guardrails/ledger/guardrail-story-spec-law.md:13
 .claude/guardrails/_index.md	cites_file	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:62
-.claude/guardrails/_index.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:81
+.claude/guardrails/_index.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:82
 .claude/guardrails/_index.md	cites_file	.claude/skills/character-behavioral-synthesis-law/SKILL.md:239
 .claude/guardrails/_index.md	cites_file	.claude/skills/character-behavioral-synthesis-law/SKILL.md:269
 .claude/guardrails/_index.md	cites_file	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5974
@@ -6917,8 +6917,8 @@
 .claude/tools/saga_image_creator.py	cites_file	.claude/tools/requirements.txt:4
 .claude/tools/saga_image_creator.py	cites_file	.claude/tools/saga_image_creator.py:20
 .claude/tools/saga_image_creator.py	cites_file	.claude/tools/saga_image_creator.py:23
-.github/copilot-instructions.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:99
-AGENTS.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:99
+.github/copilot-instructions.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:100
+AGENTS.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:100
 AGENTS.md	cites_file	.github/copilot-instructions.md:3
 powerlevels.csv	cites_file	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:69
 powerlevels.csv	cites_file	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:268

@@ -1,8 +1,13 @@
 import os
+
+from graph_scope import is_project_archive
+
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace('\\','/'); W=ROOT+'/canon-graph/ai-extract'; CAP=140_000
 files=[]
 for r,dirs,fs in os.walk(ROOT):
-    dirs[:]=sorted(d for d in dirs if d not in {'.git','__pycache__','node_modules','canon-manifest','canon-graph','graphify-out'})
+    relative = os.path.relpath(r, ROOT)
+    dirs[:]=sorted(d for d in dirs if d not in {'.git','__pycache__','node_modules','canon-manifest','canon-graph','graphify-out'}
+                   and not is_project_archive(os.path.join(relative, d)))
     for f in sorted(fs):
         p=os.path.relpath(os.path.join(r,f),ROOT).replace('\\','/')
         if os.path.splitext(f)[1].lower() in ('.csv','.png','.svg','.py','.pyc','.stackdump') or f=='names.json': continue

@@ -153,10 +153,10 @@ file	line	reference
 .claude/commands/update-ledger.md	16	canon-graph/scripts/refresh.py
 .claude/commands/update-ledger.md	62	canon-graph/scripts/refresh.py
 .claude/guardrails/audit/guardrail-forced-read-discipline.md	95	canon-graph/graph.json
-.claude/guardrails/tools/guardrail-canon-graph.md	54	canon-graph/scripts/refresh.py
-.claude/guardrails/tools/guardrail-canon-graph.md	89	canon-graph/scripts/ai_delta.py
-.claude/guardrails/tools/guardrail-canon-graph.md	91	canon-graph/scripts/prompt_delta.md
-.claude/guardrails/tools/guardrail-canon-graph.md	92	canon-graph/scripts/ai_delta.py
+.claude/guardrails/tools/guardrail-canon-graph.md	55	canon-graph/scripts/refresh.py
+.claude/guardrails/tools/guardrail-canon-graph.md	90	canon-graph/scripts/ai_delta.py
+.claude/guardrails/tools/guardrail-canon-graph.md	92	canon-graph/scripts/prompt_delta.md
+.claude/guardrails/tools/guardrail-canon-graph.md	93	canon-graph/scripts/ai_delta.py
 .claude/skills/manual-and-weapon-style-law/SKILL.md	1035	cultivation/characters-ext.csv
 .claude/skills/narration-novel-book-structure-law/SKILL.md	593	novel-starward-saga/phase-1/section-1/part-1/chapter-001/area-01.md
 .claude/skills/narration-novel-book-structure-law/SKILL.md	595	novel-starward-saga/phase-2/section-1/part-1/chapter-001/area-01.md

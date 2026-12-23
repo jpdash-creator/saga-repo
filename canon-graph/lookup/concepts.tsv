@@ -3959,28 +3959,6 @@ Archive old area pair then write with --overwrite	stated-at	.claude/commands/rev
 Archive old pair, write with --overwrite, read back with check	cites guardrail-authorized-scripts-only.md (inferred)	.claude/commands/revise-chapter.md:143
 Archive old pair, write with --overwrite, read back with check	references chapter_builder.py measure script	.claude/commands/revise-chapter.md:143
 Archive old pair, write with --overwrite, read back with check	stated-at	.claude/commands/revise-chapter.md:143
-Archived Area 01 — Hedge Well (2026-12-23_0855)	references Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
-Archived Area 01 — Hedge Well (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:10
-Archived Area 02 — Bakery and Inn Yard (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:84
-Archived Area 03 — Grist Mill (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:146
-Archived Area 04 — Lane Cart Slide (2026-12-23_0855)	references Archived-Only Event: Delayed Cart Hands Release at Line 230	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
-Archived Area 04 — Lane Cart Slide (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:204
-Archived Area 05 — Far Field Sowing (2026-12-23_0855)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:264
-Archived Chapter 002 Header (Superseded 2026-12-23_0855 Original)	cites Part 28 Area 18 Structural Naming Mandate (Novel-Part / Chapter / Area Names)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:1
-Archived Chapter 002 Header (Superseded 2026-12-23_0855 Original)	conceptually_related_to Chapter 1.1.1.002 (inferred)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:1
-Archived Chapter 002 Header (Superseded 2026-12-23_0855 Original)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:1
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	cites Part 28 Area 18 Structural Naming Mandate (Novel-Part / Chapter / Area Names)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 01 — Hedge Well (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 02 — Bakery and Inn Yard (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 03 — Grist Mill (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 04 — Lane Cart Slide (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	references Archived Area 05 — Far Field Sowing (2026-12-23_0855)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	semantically_similar_to Chapter 2 — The Well at First Light (inferred)	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived Chapter 2 — The Well at First Light (2026-12-23_0855, Superseded)	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:6
-Archived-Only Event: Delayed Cart Hands Release at Line 230	references Hercules	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:230
-Archived-Only Event: Delayed Cart Hands Release at Line 230	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:230
-Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return	references Hercules	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
-Archived-Only Event: Yoke Hooked Over Both Handles Without Bucket Return	stated-at	projects/novel-starward-saga/_archive/2026-12-23_0855/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:72
 Archiving prose is a plain file move	conceptually_related_to Creating an additional script is a Tier 0 Critical Violation	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:63
 Archiving prose is a plain file move	stated-at	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:63
 Are the elders the hall masters of the delegation model (open item 14)	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:180
@@ -11975,14 +11953,14 @@ Canon graph graph.json	stated-at	.claude/guardrails/tools/guardrail-canon-graph.
 Canon graph lookup-first rule	references Canon graph graph.json	.claude/guardrails/tools/guardrail-canon-graph.md:7
 Canon graph lookup-first rule	references Canon graph text lookup schema	.claude/guardrails/tools/guardrail-canon-graph.md:7
 Canon graph lookup-first rule	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:7
-Canon graph refresh.py	references Canon graph unresolved.tsv	.claude/guardrails/tools/guardrail-canon-graph.md:77
-Canon graph refresh.py	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:77
+Canon graph refresh.py	references Canon graph unresolved.tsv	.claude/guardrails/tools/guardrail-canon-graph.md:78
+Canon graph refresh.py	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:78
 Canon graph text lookup schema	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:13
-Canon graph unresolved.tsv	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:78
-Canon graph update and review points	references Canon graph refresh.py	.claude/guardrails/tools/guardrail-canon-graph.md:63
-Canon graph update and review points	references Canon graph text lookup schema	.claude/guardrails/tools/guardrail-canon-graph.md:63
-Canon graph update and review points	references Canon graph unresolved.tsv	.claude/guardrails/tools/guardrail-canon-graph.md:63
-Canon graph update and review points	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:63
+Canon graph unresolved.tsv	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:79
+Canon graph update and review points	references Canon graph refresh.py	.claude/guardrails/tools/guardrail-canon-graph.md:64
+Canon graph update and review points	references Canon graph text lookup schema	.claude/guardrails/tools/guardrail-canon-graph.md:64
+Canon graph update and review points	references Canon graph unresolved.tsv	.claude/guardrails/tools/guardrail-canon-graph.md:64
+Canon graph update and review points	stated-at	.claude/guardrails/tools/guardrail-canon-graph.md:64
 Canon layer	stated-at	.agents/skills/source-command-reset-story/SKILL.md:3
 Canon manifest	stated-at	.agents/skills/source-command-load-canon/SKILL.md:3
 Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	stated-at	.claude/agents/continuity-checker.md:102

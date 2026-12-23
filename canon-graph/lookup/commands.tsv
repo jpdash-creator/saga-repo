@@ -86,8 +86,8 @@
 /chapter-builder	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:74
 /chapter-builder	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:79
 /chapter-builder	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:8
-/chapter-builder	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
-/chapter-builder	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:85
+/chapter-builder	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:72
+/chapter-builder	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:86
 /chapter-builder	cites_command	.claude/skills/manual-and-weapon-style-law/SKILL.md:1526
 /chapter-builder	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:1078
 /chapter-builder	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:1100
@@ -769,8 +769,8 @@
 /create-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:27
 /create-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:74
 /create-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:79
-/create-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
-/create-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:85
+/create-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:72
+/create-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:86
 /create-chapter	cites_command	.claude/skills/ledger-schema-law/SKILL.md:26
 /create-chapter	cites_command	.claude/skills/narration-content-density-law/SKILL.md:356
 /create-chapter	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:1141
@@ -917,7 +917,7 @@
 /force-ledger-audit	cites_command	.claude/guardrails/commands/guardrail-deprecated-commands.md:44
 /force-ledger-audit	cites_command	.claude/guardrails/ledger/guardrail-ledger-update-law.md:36
 /force-ledger-audit	cites_command	.claude/guardrails/ledger/guardrail-story-spec-law.md:46
-/force-ledger-audit	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:70
+/force-ledger-audit	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
 /force-ledger-audit	cites_command	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6029
 /force-ledger-audit	cites_command	.claude/skills/ledger-schema-law/SKILL.md:2207
 /force-ledger-audit	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:628
@@ -1145,8 +1145,8 @@
 /next-area	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:74
 /next-area	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:81
 /next-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:24
-/next-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
-/next-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:86
+/next-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:72
+/next-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:87
 /next-area	cites_command	.claude/skills/manual-and-weapon-style-law/SKILL.md:986
 /next-area	cites_command	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:781
 /next-area	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:1094
@@ -1221,7 +1221,7 @@
 /next-chapter	cites_command	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 /next-chapter	cites_command	.claude/guardrails/ledger/guardrail-story-spec-law.md:46
 /next-chapter	cites_command	.claude/guardrails/ledger/guardrail-story-spec-law.md:62
-/next-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:73
+/next-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:74
 /next-chapter	cites_command	.claude/skills/manual-and-weapon-style-law/SKILL.md:153
 /next-chapter	cites_command	.claude/skills/manual-and-weapon-style-law/SKILL.md:988
 /next-chapter	cites_command	.claude/skills/narration-content-density-law/SKILL.md:496
@@ -1729,7 +1729,7 @@
 /redraft-chapter	cites_command	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:145
 /redraft-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:21
 /redraft-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:69
-/redraft-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:86
+/redraft-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:87
 /redraft-chapter	cites_command	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6021
 /redraft-chapter	cites_command	.claude/skills/character-evolution-law/SKILL.md:156
 /redraft-chapter	cites_command	.claude/skills/manual-and-weapon-style-law/SKILL.md:1033
@@ -1993,7 +1993,7 @@
 /revise-area	cites_command	.claude/guardrails/ledger/guardrail-story-spec-law.md:59
 /revise-area	cites_command	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:123
 /revise-area	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:69
-/revise-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
+/revise-area	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:72
 /revise-area	cites_command	.claude/skills/character-evolution-law/SKILL.md:134
 /revise-area	cites_command	.claude/skills/character-evolution-law/SKILL.md:140
 /revise-area	cites_command	.claude/skills/character-evolution-law/SKILL.md:154
@@ -2096,8 +2096,8 @@
 /revise-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:27
 /revise-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:69
 /revise-chapter	cites_command	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:74
-/revise-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
-/revise-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:86
+/revise-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:72
+/revise-chapter	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:87
 /revise-chapter	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:1141
 /revise-chapter	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:1296
 /revise-chapter	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:639
@@ -2185,7 +2185,7 @@
 /run-canon-audit	cites_command	.claude/guardrails/ledger/guardrail-story-spec-law.md:70
 /run-canon-audit	cites_command	.claude/guardrails/quality/guardrail-battle-plausibility.md:48
 /run-canon-audit	cites_command	.claude/guardrails/quality/guardrail-situational-combat-selection.md:51
-/run-canon-audit	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:69
+/run-canon-audit	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:70
 /run-canon-audit	cites_command	.claude/skills/character-consequence-law/SKILL.md:811
 /run-canon-audit	cites_command	.claude/skills/character-consequence-law/SKILL.md:906
 /run-canon-audit	cites_command	.claude/skills/character-evolution-law/SKILL.md:214
@@ -2613,7 +2613,7 @@
 /update-ledger	cites_command	.claude/guardrails/commands/guardrail-deprecated-commands.md:39
 /update-ledger	cites_command	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:117
 /update-ledger	cites_command	.claude/guardrails/ledger/guardrail-ledger-update-law.md:138
-/update-ledger	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:70
+/update-ledger	cites_command	.claude/guardrails/tools/guardrail-canon-graph.md:71
 /update-ledger	cites_command	.claude/skills/character-hero-law/SKILL.md:408
 /update-ledger	cites_command	.claude/skills/character-hero-law/SKILL.md:718
 /update-ledger	cites_command	.claude/skills/character-monster-law/SKILL.md:167

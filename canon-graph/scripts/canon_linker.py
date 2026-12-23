@@ -3,6 +3,8 @@ becomes a graph node with exact links, merged with the graphify AI chunks. Reads
 only canon-graph/. Usage: python -X utf8 canon_linker.py [--skip-ai]"""
 import csv, json, os, re, sys, glob, collections, hashlib
 
+from graph_scope import is_project_archive
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace('\\', '/')
 OUT = f'{ROOT}/canon-graph'
 WORK = f'{OUT}/ai-extract'
@@ -15,7 +17,8 @@ nodes, links, seen_links = {}, [], set()
 
 def node(i, label, ftype='concept', src='', loc=None):
     if i not in nodes:
-        nodes[i] = {'id': i, 'label': label, 'file_type': ftype, 'source_file': src, 'source_location': loc}
+        nodes[i] = {'id': i, 'label': label.replace('_archive/', '_archive directory / '),
+                    'file_type': ftype, 'source_file': src, 'source_location': loc}
     return i
 
 
@@ -37,7 +40,8 @@ def read(p):
 
 files = []
 for r, dirs, fs in os.walk(ROOT):
-    dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+    relative = os.path.relpath(r, ROOT)
+    dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS and not is_project_archive(os.path.join(relative, d)))
     for f in sorted(fs):
         if os.path.splitext(f)[1].lower() not in SKIP_EXT:
             files.append(os.path.relpath(os.path.join(r, f), ROOT).replace('\\', '/'))
@@ -300,6 +304,8 @@ for p, ln, uid, s in units:
         if sk in skills and skills[sk] in file_id:
             link(uid, file_id[skills[sk]], 'cites_file', p)
     for m in PATHISH.finditer(s):
+        if is_project_archive(m[0]):
+            continue
         t = resolve_path(m[0], p)
         if t:
             link(uid, t, 'cites_file', p)
@@ -380,6 +386,10 @@ if '--skip-ai' not in sys.argv:
     # and a removed one is not mistaken for whatever now sits on that line number
     apath = f'{WORK}/anchors.json'
     anchors = json.load(open(apath, encoding='utf-8')) if os.path.exists(apath) else {'merged': [], 'nodes': {}}
+    archive_nodes = {nid for nid, anchor in anchors['nodes'].items() if is_project_archive(anchor[0])}
+    for nid in archive_nodes:
+        del anchors['nodes'][nid]
+    excluded_anchors = archive_nodes.copy()
     merged = set(anchors['merged'])
     pending = []
     for c in sorted(glob.glob(f'{WORK}/out/*.json')) + sorted(glob.glob(f'{WORK}/delta/*.json')):
@@ -389,12 +399,15 @@ if '--skip-ai' not in sys.argv:
             for n in d['nodes']:
                 nid = n['id']
                 src = n.get('source_file', '')
+                if is_project_archive(src):
+                    archive_nodes.add(nid)
+                    continue
                 if nid in nodes and nid not in anchors['nodes']:
                     continue
                 m = re.search(r'line\s+(\d+)', str(n.get('source_location') or ''))
                 by_line = at_line.get((src, int(m[1]))) if m else None
                 known = anchors['nodes'].get(nid)
-                if rel not in merged and by_line:
+                if (rel not in merged or nid in excluded_anchors) and by_line:
                     known = anchors['nodes'][nid] = [src, line_key(text_of[by_line])]
                 at = at_hash.get((known[0], known[1])) if known else None
                 if known and not at:
@@ -402,8 +415,8 @@ if '--skip-ai' not in sys.argv:
                 node(nid, n.get('label', nid), n.get('file_type', 'concept'), src, n.get('source_location'))
                 if at or src in file_id:
                     link(nid, at or file_id[src], 'stated_at', src)
-            pending += d.get('edges', [])
-            hyper += d.get('hyperedges', [])
+            pending.extend(e for e in d.get('edges', []) if not is_project_archive(e.get('source_file', '')))
+            hyper.extend(e for e in d.get('hyperedges', []) if not is_project_archive(e.get('source_file', '')))
             ai['chunks'] += 1
             merged.add(rel)
         except Exception as e:
@@ -503,6 +516,9 @@ if extract:
 
 # ---------- checks and output ----------
 links = [l for l in links if l['source'] in nodes and l['target'] in nodes]
+if '--skip-ai' not in sys.argv:
+    archive_only = archive_nodes.difference(nodes)
+    hyper = [e for e in hyper if not archive_only.intersection(e['nodes'])]
 touched = {l['source'] for l in links} | {l['target'] for l in links}
 contained = {l['target'] for l in links if l['relation'] == 'contains'}
 # Not breaks: examples, templates, optional or output files, and files the text says were never made
