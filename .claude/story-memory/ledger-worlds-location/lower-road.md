@@ -111,4 +111,4 @@ One kind of traffic is on record: the Bluecleft mine's file. On 1246.12.8 / PD -
 
 ## Collective Behavior Code (Part 39 Layer L19) (B/L)
 
-**Code Status:** Not yet registered (stub). Whether the road needs a block of its own is OPEN-AUTHOR (Part 37 Area 2.4 addendum). No conduct imposed by the road is established.
+**Code Status:** None, by the author's ruling. No conduct imposed by the road is established.
