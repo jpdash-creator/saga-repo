@@ -1503,9 +1503,10 @@
       {
         "chunk": "0094",
         "result_path": "canon-graph/ai-extract/delta/0094.json",
-        "result_blob_sha": "12d3316882ae325d5e4f354fd1c697c21143bdc0",
+        "result_blob_sha": "45b152a6a3bab9068f71e7409a1daf7a1e381eb4",
+        "original_result_blob_sha": "12d3316882ae325d5e4f354fd1c697c21143bdc0",
         "counts": {
-          "nodes": 80,
+          "nodes": 79,
           "edges": 99,
           "hyperedges": 2
         },
