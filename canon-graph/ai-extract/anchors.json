@@ -95,6 +95,15 @@
 "delta/0093.json",
 "delta/0094.json",
 "delta/0095.json",
+"delta/0096.json",
+"delta/0097.json",
+"delta/0098.json",
+"delta/0099.json",
+"delta/0100.json",
+"delta/0101.json",
+"delta/0102.json",
+"delta/0103.json",
+"delta/0104.json",
 "out/001.json",
 "out/002.json",
 "out/003.json",
@@ -7134,6 +7143,10 @@
 ".claude/guardrails/tools/guardrail-authorized-scripts-only.md",
 "274d15e566e1"
 ],
+"claude_guardrails_tools_guardrail_canon_graph_archive_exclusion": [
+".claude/guardrails/tools/guardrail-canon-graph.md",
+"66683c4203b5"
+],
 "claude_guardrails_tools_guardrail_canon_graph_graph_json": [
 ".claude/guardrails/tools/guardrail-canon-graph.md",
 "e3c95f66d97d"
@@ -7142,6 +7155,10 @@
 ".claude/guardrails/tools/guardrail-canon-graph.md",
 "19435baf6cc6"
 ],
+"claude_guardrails_tools_guardrail_canon_graph_look_up_first": [
+".claude/guardrails/tools/guardrail-canon-graph.md",
+"2de330e01525"
+],
 "claude_guardrails_tools_guardrail_canon_graph_lookup_first": [
 ".claude/guardrails/tools/guardrail-canon-graph.md",
 "2de330e01525"
@@ -7149,6 +7166,14 @@
 "claude_guardrails_tools_guardrail_canon_graph_lookup_schema": [
 ".claude/guardrails/tools/guardrail-canon-graph.md",
 "bf9edc2525b8"
+],
+"claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files": [
+".claude/guardrails/tools/guardrail-canon-graph.md",
+"bf9edc2525b8"
+],
+"claude_guardrails_tools_guardrail_canon_graph_read_by_line": [
+".claude/guardrails/tools/guardrail-canon-graph.md",
+"d1cf04945630"
 ],
 "claude_guardrails_tools_guardrail_canon_graph_refresh_py": [
 ".claude/guardrails/tools/guardrail-canon-graph.md",
@@ -29798,6 +29823,18 @@
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "cf887710ce27"
 ],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"5d55628a3197"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_002": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"cf887710ce27"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"8d701025c9b7"
+],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "6d2855f9f075"
@@ -29821,6 +29858,10 @@
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_history": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "8fae654d7443"
+],
+"claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_lenses_not_buckets": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"5b54a780a4bf"
 ],
 "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_no_level_fails": [
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
@@ -35126,6 +35167,10 @@
 ".claude/story-memory/ledger-character-hero/valia.md",
 "03b33d3f85c8"
 ],
+"claude_story_memory_ledger_character_hero_valia_ch003_record": [
+".claude/story-memory/ledger-character-hero/valia.md",
+"f6e0561b1f69"
+],
 "claude_story_memory_ledger_character_hero_valia_chapter001": [
 ".claude/story-memory/ledger-character-hero/valia.md",
 "4e9cb79cf89c"
@@ -35182,6 +35227,10 @@
 ".claude/story-memory/ledger-character-hero/valia.md",
 "c0f034ffeedc"
 ],
+"claude_story_memory_ledger_character_hero_valia_contradiction_and_cost": [
+".claude/story-memory/ledger-character-hero/valia.md",
+"bf887a8c1209"
+],
 "claude_story_memory_ledger_character_hero_valia_contradiction_pairs": [
 ".claude/story-memory/ledger-character-hero/valia.md",
 "4e5401d6a2a0"
@@ -35217,6 +35266,10 @@
 "claude_story_memory_ledger_character_hero_valia_cult_kit": [
 ".claude/story-memory/ledger-character-hero/valia.md",
 "4e9cb79cf89c"
+],
+"claude_story_memory_ledger_character_hero_valia_current_condition": [
+".claude/story-memory/ledger-character-hero/valia.md",
+"370dc6384e0c"
 ],
 "claude_story_memory_ledger_character_hero_valia_d_age": [
 ".claude/story-memory/ledger-character-hero/valia.md",
@@ -35761,6 +35814,10 @@
 "claude_story_memory_ledger_character_hero_valia_outbound_address": [
 ".claude/story-memory/ledger-character-hero/valia.md",
 "0ab75e91209e"
+],
+"claude_story_memory_ledger_character_hero_valia_owed_beats": [
+".claude/story-memory/ledger-character-hero/valia.md",
+"9fc60ef3f4f3"
 ],
 "claude_story_memory_ledger_character_hero_valia_owed_rule": [
 ".claude/story-memory/ledger-character-hero/valia.md",
@@ -37290,6 +37347,10 @@
 ".claude/story-memory/ledger-character-hero/varys.md",
 "33029e7bd928"
 ],
+"claude_story_memory_ledger_character_hero_varys_ch003_record": [
+".claude/story-memory/ledger-character-hero/varys.md",
+"ff5e29673228"
+],
 "claude_story_memory_ledger_character_hero_varys_classification": [
 ".claude/story-memory/ledger-character-hero/varys.md",
 "9920923b8819"
@@ -38094,6 +38155,10 @@
 ".claude/story-memory/ledger-character-side/_index.md",
 "0d015b4b3cf3"
 ],
+"claude_story_memory_ledger_character_side__index_drafting_bar": [
+".claude/story-memory/ledger-character-side/_index.md",
+"ee8842406c92"
+],
 "claude_story_memory_ledger_character_side__index_drafting_status": [
 ".claude/story-memory/ledger-character-side/_index.md",
 "5505471f413a"
@@ -38121,6 +38186,10 @@
 "claude_story_memory_ledger_character_side__index_part39_registration": [
 ".claude/story-memory/ledger-character-side/_index.md",
 "d66a83b9657e"
+],
+"claude_story_memory_ledger_character_side__index_pending_author_confirmations": [
+".claude/story-memory/ledger-character-side/_index.md",
+"b88f5671047d"
 ],
 "claude_story_memory_ledger_character_side__index_registration_status_registry": [
 ".claude/story-memory/ledger-character-side/_index.md",
@@ -38206,6 +38275,14 @@
 ".claude/story-memory/ledger-character-side/_tier-d.md",
 "2a1506b8a3c1"
 ],
+"claude_story_memory_ledger_character_side__tier_d_cultivation_visibility_amendment": [
+".claude/story-memory/ledger-character-side/_tier-d.md",
+"2a1506b8a3c1"
+],
+"claude_story_memory_ledger_character_side__tier_d_nine_dead_ruling": [
+".claude/story-memory/ledger-character-side/_tier-d.md",
+"d9c91988741e"
+],
 "claude_story_memory_ledger_character_side__tier_d_nine_named_dead_no_rows": [
 ".claude/story-memory/ledger-character-side/_tier-d.md",
 "d9c91988741e"
@@ -38217,6 +38294,10 @@
 "claude_story_memory_ledger_character_side__tier_d_plan_baseline_ninth": [
 ".claude/story-memory/ledger-character-side/_tier-d.md",
 "8120dbf17baf"
+],
+"claude_story_memory_ledger_character_side__tier_d_registry": [
+".claude/story-memory/ledger-character-side/_tier-d.md",
+"53f465abc608"
 ],
 "claude_story_memory_ledger_character_side__tier_d_row_annotations": [
 ".claude/story-memory/ledger-character-side/_tier-d.md",
@@ -38249,6 +38330,14 @@
 "claude_story_memory_ledger_character_side__tier_d_tier_d_registry": [
 ".claude/story-memory/ledger-character-side/_tier-d.md",
 "53f465abc608"
+],
+"claude_story_memory_ledger_character_side__tier_d_unnamed_speakers": [
+".claude/story-memory/ledger-character-side/_tier-d.md",
+"d09ec8cce437"
+],
+"claude_story_memory_ledger_character_side__tier_d_withdrawn_names": [
+".claude/story-memory/ledger-character-side/_tier-d.md",
+"c121a2e537c6"
 ],
 "claude_story_memory_ledger_character_side__tier_d_withdrawn_working_names": [
 ".claude/story-memory/ledger-character-side/_tier-d.md",
@@ -38582,6 +38671,10 @@
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "7986631188dc"
 ],
+"claude_story_memory_ledger_character_side_bastion_crowe_ch003_record": [
+".claude/story-memory/ledger-character-side/bastion-crowe.md",
+"5ec78d9e34b8"
+],
 "claude_story_memory_ledger_character_side_bastion_crowe_chapter_spec_003": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "8c2d3b261eb3"
@@ -38610,17 +38703,25 @@
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "bf887a8c1209"
 ],
+"claude_story_memory_ledger_character_side_bastion_crowe_cost_99": [
+".claude/story-memory/ledger-character-side/bastion-crowe.md",
+"a13025ed68b5"
+],
 "claude_story_memory_ledger_character_side_bastion_crowe_coverage_tally": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "60a68ef5623f"
 ],
 "claude_story_memory_ledger_character_side_bastion_crowe_cp1_cheer_vs_ledger": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
-"ebe83479229f"
+"b7c6f7fbb015"
 ],
 "claude_story_memory_ledger_character_side_bastion_crowe_cp2_invented_vs_real": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "ebe83479229f"
+],
+"claude_story_memory_ledger_character_side_bastion_crowe_cp2_invented_vs_real_war": [
+".claude/story-memory/ledger-character-side/bastion-crowe.md",
+"4f7ddd7887cf"
 ],
 "claude_story_memory_ledger_character_side_bastion_crowe_cp_1": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
@@ -38717,6 +38818,10 @@
 "claude_story_memory_ledger_character_side_bastion_crowe_epigram_zero": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "0bb871b6d2db"
+],
+"claude_story_memory_ledger_character_side_bastion_crowe_evolution_entry_3": [
+".claude/story-memory/ledger-character-side/bastion-crowe.md",
+"c2d578a29291"
 ],
 "claude_story_memory_ledger_character_side_bastion_crowe_four_epigram_traps": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
@@ -39122,6 +39227,10 @@
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "65cfc55dcb7e"
 ],
+"claude_story_memory_ledger_character_side_bastion_crowe_voice_evolution_1_2": [
+".claude/story-memory/ledger-character-side/bastion-crowe.md",
+"e8a55bb13eb8"
+],
 "claude_story_memory_ledger_character_side_bastion_crowe_voice_evolution_entry_1": [
 ".claude/story-memory/ledger-character-side/bastion-crowe.md",
 "e8a55bb13eb8"
@@ -39473,6 +39582,10 @@
 "claude_story_memory_ledger_character_side_bramwell_cog_cat5_layers": [
 ".claude/story-memory/ledger-character-side/bramwell-cog.md",
 "c6667bca9ddb"
+],
+"claude_story_memory_ledger_character_side_bramwell_cog_ch003_record": [
+".claude/story-memory/ledger-character-side/bramwell-cog.md",
+"4a068dafcff8"
 ],
 "claude_story_memory_ledger_character_side_bramwell_cog_classification": [
 ".claude/story-memory/ledger-character-side/bramwell-cog.md",
@@ -44114,6 +44227,10 @@
 ".claude/story-memory/ledger-character-side/isolde-farrow.md",
 "6e833f9950fa"
 ],
+"claude_story_memory_ledger_character_side_isolde_farrow_ch003_record": [
+".claude/story-memory/ledger-character-side/isolde-farrow.md",
+"0a12d0ca3c23"
+],
 "claude_story_memory_ledger_character_side_isolde_farrow_chain_goes_silent": [
 ".claude/story-memory/ledger-character-side/isolde-farrow.md",
 "1016c9148f15"
@@ -47278,6 +47395,10 @@
 ".claude/story-memory/ledger-character-side/ossian-kade.md",
 "5fb15399d38e"
 ],
+"claude_story_memory_ledger_character_side_ossian_kade_ch003_record": [
+".claude/story-memory/ledger-character-side/ossian-kade.md",
+"cce68ad8115c"
+],
 "claude_story_memory_ledger_character_side_ossian_kade_chapter_spec_1_1_1_009": [
 ".claude/story-memory/ledger-character-side/ossian-kade.md",
 "11fdff2f84d0"
@@ -49137,6 +49258,10 @@
 "claude_story_memory_ledger_character_side_tamsin_holt_cat_5_layer": [
 ".claude/story-memory/ledger-character-side/tamsin-holt.md",
 "2109ec46fec9"
+],
+"claude_story_memory_ledger_character_side_tamsin_holt_ch003_record": [
+".claude/story-memory/ledger-character-side/tamsin-holt.md",
+"ac0c4c62fca2"
 ],
 "claude_story_memory_ledger_character_side_tamsin_holt_classification": [
 ".claude/story-memory/ledger-character-side/tamsin-holt.md",
@@ -51030,6 +51155,10 @@
 ".claude/story-memory/ledger-character-side/yun-ashvale.md",
 "90152d2a5fac"
 ],
+"claude_story_memory_ledger_character_side_yun_ashvale_ch003_record": [
+".claude/story-memory/ledger-character-side/yun-ashvale.md",
+"6279078f3f7e"
+],
 "claude_story_memory_ledger_character_side_yun_ashvale_choice_is_never_hers": [
 ".claude/story-memory/ledger-character-side/yun-ashvale.md",
 "7c88ffa61a90"
@@ -51626,6 +51755,10 @@
 ".claude/story-memory/ledger-character-villain/osgar-brack.md",
 "7388d7c5f0fb"
 ],
+"claude_story_memory_ledger_character_villain_osgar_brack_ideology_profile": [
+".claude/story-memory/ledger-character-villain/osgar-brack.md",
+"9a522295d974"
+],
 "claude_story_memory_ledger_character_villain_osgar_brack_lighter_file": [
 ".claude/story-memory/ledger-character-villain/osgar-brack.md",
 "808de56cd773"
@@ -51926,6 +52059,10 @@
 ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
 "d560eeb62dfa"
 ],
+"claude_story_memory_ledger_character_villain_wulfric_rask_current_condition": [
+".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+"370dc6384e0c"
+],
 "claude_story_memory_ledger_character_villain_wulfric_rask_drift_map": [
 ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
 "55864168eaf2"
@@ -51947,6 +52084,10 @@
 "4f31f3abdc88"
 ],
 "claude_story_memory_ledger_character_villain_wulfric_rask_ideology_lbi_omi": [
+".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+"e0322774adcd"
+],
+"claude_story_memory_ledger_character_villain_wulfric_rask_ideology_profile": [
 ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
 "e0322774adcd"
 ],
@@ -52666,6 +52807,10 @@
 ".claude/story-memory/ledger-named-moves/_index.md",
 "ff77f072c1c1"
 ],
+"claude_story_memory_ledger_named_moves__index_named_move_register": [
+".claude/story-memory/ledger-named-moves/_index.md",
+"e6ff83673e96"
+],
 "claude_story_memory_ledger_named_moves__index_named_moves_register": [
 ".claude/story-memory/ledger-named-moves/_index.md",
 "e6ff83673e96"
@@ -52990,6 +53135,10 @@
 ".claude/story-memory/ledger-people-society-faction/_index.md",
 "b1ba67a304a9"
 ],
+"claude_story_memory_ledger_people_society_faction__index_faction_registry": [
+".claude/story-memory/ledger-people-society-faction/_index.md",
+"b1ba67a304a9"
+],
 "claude_story_memory_ledger_people_society_faction__index_first_needed": [
 ".claude/story-memory/ledger-people-society-faction/_index.md",
 "b599a5349788"
@@ -53146,9 +53295,17 @@
 ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
 "bc6557f09499"
 ],
+"claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_first_blood_evolution": [
+".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+"4697079a6eee"
+],
 "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_forms_are_kept": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
 "c062ff1e6793"
+],
+"claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_forms_are_kept_evolution": [
+".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+"b25a4d10e49b"
 ],
 "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_four_exclusions": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
@@ -53951,6 +54108,10 @@
 "a181e22d0a9c"
 ],
 "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_author_rulings": [
+".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+"b49482e73e5c"
+],
+"claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_rulings": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
 "b49482e73e5c"
 ],
@@ -55262,6 +55423,10 @@
 ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
 "fe8a13a86855"
 ],
+"claude_story_memory_ledger_people_society_faction_nine_halls_amendments": [
+".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+"acb2b13a26a8"
+],
 "claude_story_memory_ledger_people_society_faction_nine_halls_candidate_options": [
 ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
 "9a63928611b8"
@@ -55466,6 +55631,10 @@
 ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
 "ba199a98a5a5"
 ],
+"claude_story_memory_ledger_people_society_faction_redhaft_vanguard_raid_1_1_1_003": [
+".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+"ffd298691cae"
+],
 "claude_story_memory_ledger_people_society_faction_redhaft_vanguard_sign_is_leaders": [
 ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
 "6338509f2e5e"
@@ -55642,6 +55811,10 @@
 ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
 "272c362d70dd"
 ],
+"claude_story_memory_ledger_worlds_calendar__index_area_1_1_1_003_flashback": [
+".claude/story-memory/ledger-worlds-calendar/_index.md",
+"ea19f9dc9b23"
+],
 "claude_story_memory_ledger_worlds_calendar__index_area_date_line": [
 ".claude/story-memory/ledger-worlds-calendar/_index.md",
 "237773b99931"
@@ -55661,6 +55834,18 @@
 "claude_story_memory_ledger_worlds_calendar__index_calendar_rollups": [
 ".claude/story-memory/ledger-worlds-calendar/_index.md",
 "a719e900e856"
+],
+"claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_001": [
+".claude/story-memory/ledger-worlds-calendar/_index.md",
+"9fdea5d1de54"
+],
+"claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_002": [
+".claude/story-memory/ledger-worlds-calendar/_index.md",
+"9880c36df31c"
+],
+"claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_003": [
+".claude/story-memory/ledger-worlds-calendar/_index.md",
+"aec5a719e2e7"
 ],
 "claude_story_memory_ledger_worlds_calendar__index_chapter_events": [
 ".claude/story-memory/ledger-worlds-calendar/_index.md",
@@ -55957,6 +56142,10 @@
 "claude_story_memory_ledger_worlds_kingdom_state_azure_sky_kingdom_twin_oath": [
 ".claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md",
 "173fff34ec4b"
+],
+"claude_story_memory_ledger_worlds_kingdom_state_brackenhold_event_1_1_1_003": [
+".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+"cb1809b95ed2"
 ],
 "claude_story_memory_ledger_worlds_kingdom_state_brackenhold_ledger": [
 ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
@@ -56298,6 +56487,10 @@
 ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
 "1d89173872c0"
 ],
+"claude_story_memory_ledger_worlds_location_azure_sky_kingdom_event_1_1_1_003": [
+".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+"a373dae9ced3"
+],
 "claude_story_memory_ledger_worlds_location_azure_sky_kingdom_exports": [
 ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
 "96b6abe8a7d8"
@@ -56369,6 +56562,10 @@
 "claude_story_memory_ledger_worlds_location_azure_sky_palace_dual_signature_ratification": [
 ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
 "39049d799a0f"
+],
+"claude_story_memory_ledger_worlds_location_azure_sky_palace_event_1_1_1_003": [
+".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+"1ec2fa9211db"
 ],
 "claude_story_memory_ledger_worlds_location_azure_sky_palace_household_side": [
 ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
@@ -56445,6 +56642,10 @@
 "claude_story_memory_ledger_worlds_location_bluecleft_mine": [
 ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
 "f7549627ecd1"
+],
+"claude_story_memory_ledger_worlds_location_bluecleft_mine_event_1_1_1_003": [
+".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+"da05b7fc4f18"
 ],
 "claude_story_memory_ledger_worlds_location_bluecleft_mine_raid": [
 ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
@@ -56762,6 +56963,14 @@
 ".claude/story-memory/ledger-worlds-location/long-coast.md",
 "cae9a0a235c0"
 ],
+"claude_story_memory_ledger_worlds_location_lower_road_cbc_none": [
+".claude/story-memory/ledger-worlds-location/lower-road.md",
+"323efb364579"
+],
+"claude_story_memory_ledger_worlds_location_lower_road_event_1_1_1_003": [
+".claude/story-memory/ledger-worlds-location/lower-road.md",
+"9f9255766d68"
+],
 "claude_story_memory_ledger_worlds_location_lower_road_last_toll_house": [
 ".claude/story-memory/ledger-worlds-location/lower-road.md",
 "24b132421595"
@@ -57045,6 +57254,10 @@
 "claude_story_memory_ledger_worlds_location_signet_court_court_greeting": [
 ".claude/story-memory/ledger-worlds-location/signet-court.md",
 "5a7aad1789ae"
+],
+"claude_story_memory_ledger_worlds_location_signet_court_event_1_1_1_003": [
+".claude/story-memory/ledger-worlds-location/signet-court.md",
+"a8fe70c01705"
 ],
 "claude_story_memory_ledger_worlds_location_signet_court_paired_legitimacy": [
 ".claude/story-memory/ledger-worlds-location/signet-court.md",
@@ -57373,6 +57586,30 @@
 "claude_story_memory_phase_section_part_chapter_area_specs__index": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
 "50436c4f8ab3"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_001_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+"7c63b3572147"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_002_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+"72db6f827e91"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_003_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+"71c82e1b4a0e"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+"18e3f725fd0d"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs__index_part_2_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+"91dc995b3245"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+"cef2db87cbe7"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs__index_spec_registry": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
@@ -58478,9 +58715,13 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "3a93be8b47e6"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_audit_settlement_notes": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"dfa61cf6d6ed"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_author_held_card": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"46bf2bc1b0ec"
+"6b184c8c6a38"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_azure_sky_ruling_state_code": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58501,6 +58742,14 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_brackenhold_manuals": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "2c3813d7dfe9"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_brackenhold_manuals_waivers": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"2c3813d7dfe9"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_brackenhold_reader_only_knowledge": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"c765d4ed838a"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_brackenhold_rival_ruling": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58536,7 +58785,7 @@
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_calendar_window": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"27d5adab8412"
+"190814cec096"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_chapter_001_area_02": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58545,6 +58794,14 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_chapter_003": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "dca743ffef2c"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_chapter_003_spec": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"dca743ffef2c"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_chapter_004_variance": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"554d25a1037f"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_chapter_purpose": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58590,6 +58847,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "f9ee297cfcfa"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_crowe_cost_and_drift": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"8d0cf5a86d0e"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_cultivation_visibility": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "0ce5009aad89"
@@ -58627,6 +58888,10 @@
 "5dd91d70e008"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_engagement_ledger": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"6f90105dc20b"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_engagement_ledger_e2": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "6f90105dc20b"
 ],
@@ -58689,6 +58954,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_gale_not_told": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "36870818a208"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_gate2_as_built_sync": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"a91ff7959835"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_header": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58757,6 +59026,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_level_swipe_open": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "4f6def930da5"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_lone_banner": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"36870818a208"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_lone_banner_thread": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58842,9 +59115,21 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "0b61fd3ee825"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_p30_l8_forbidden_entities": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"ecf44ce5f984"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_p30_l9_sentient_monsters": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"c008030faecf"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_pacing": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "726980c02309"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_pair_is_smallest_body": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"625b5eaa54a4"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_paired_banner": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58865,6 +59150,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_picked_unit_ruling": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "38b4377a7424"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_picket_relevelling_v1_2": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"bdb8416da6cd"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_plain_clothes_rule": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58968,11 +59257,19 @@
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_ruling_state_code": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"ebc94bd62eb5"
+"55d5a0bb6f50"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_ruling_state_code_question": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"0df9d6780388"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_s8": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "01f1ff3fb4c2"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_sapphire_line_exclusion": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"4cc745ba5a52"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_scene_map": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -58982,7 +59279,23 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "7aa2c7254eec"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_scene_s10": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"01f1aab3d20e"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_scene_s8": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"74f1aa9c5d11"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_scene_s9": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"db7315c87078"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_sealed_cards": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"80eb910e579a"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_sealed_cards_exclusion": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "80eb910e579a"
 ],
@@ -59046,6 +59359,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "d012de2e312a"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_soul_sense_ruling": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"d012de2e312a"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_spec": [
 ".claude/story-memory/session-log/2026-12-12_canon-fix_FP10.md",
 "53dcefb6419c"
@@ -59106,6 +59423,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "f61f59f21dfb"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_tier_d_roles_ruling": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"d5bc2be47735"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_tier_d_rule": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "8ea2b1a3576b"
@@ -59156,7 +59477,7 @@
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_wire_clamp": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"dc5a7126999e"
+"36870818a208"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_wire_clamp_relay_hut": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -59169,6 +59490,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_word_band_audit": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "1dabdc0c3584"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_word_budget_ruling": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"87adb55b56f2"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_chapter_003_spec_work_owed_before_draft": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
@@ -65262,6 +65587,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "2cc452e536b9"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_audit_correction_pass": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"2cc452e536b9"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_audit_status": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "e938854c22bb"
@@ -65522,6 +65851,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "8de64804f1e5"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_day_on_the_floor_amendment": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"1f16ed8c29e0"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_deferred_heldback_pupil": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "c62eec5d8c22"
@@ -65549,6 +65882,14 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_early_raid_phase_day_9": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "53890c9bb2ee"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_edge_of_the_forest_amendment": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"3103807ccd05"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_end_of_part_settlements": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"760fe4de8df7"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_escort": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
@@ -65634,6 +65975,14 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "e3ee4217884f"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_hour_nobody_watches_amendment": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"118ebab77313"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_house_with_no_walls_amendment": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"b725f620c601"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_kade_line": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "d3214be5abc5"
@@ -65690,9 +66039,21 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "b65cb043fb1c"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_measure_of_a_gift_amendment": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"37f4d653ce4d"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_mend": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "a96a148b9f87"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_mending_and_training_thread": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"8a8adfc8e8da"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_messages_between_kingdoms_thread": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"6a60faf9288e"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_move_name_italics": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
@@ -65982,13 +66343,29 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "6a60faf9288e"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_the_alliance_thread": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"117f6c95e24f"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_the_leak": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "5377f884be1c"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_the_lone_banner_rework": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"a366e42c7774"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_the_lone_banner_thread": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "02273595031b"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_the_pass_holds_amendment": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"3a49521f429c"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_the_promise_thread": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"82a08ce1a3f2"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_thread_alliance": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
@@ -66021,6 +66398,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_threads": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "9a1512258924"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_tier_d_names_variance": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"76252b8bf8c1"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_part_1_part_1_spec_tierd": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
@@ -66838,6 +67219,14 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "83c8a949540a"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_audit_pass_2026_12_12": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"8de47e6e11b3"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_audit_settlement_notes": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"83c8a949540a"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_awakening": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "406aa889f58e"
@@ -67230,7 +67619,19 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "5bc319116651"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_10_np2": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"5bc319116651"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_2_brackenhold": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"64c358843240"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_3": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"d4c6ba3cc9a6"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_3_ch004": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "d4c6ba3cc9a6"
 ],
@@ -67238,9 +67639,33 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "f7341e356e8d"
 ],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_4_early_raid": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"f7341e356e8d"
+],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_5": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "602aeb941467"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_5_cleanup": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"602aeb941467"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_6_ch006": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"aafdcdbd89ec"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_7_ch007": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"da1f0ff917e2"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_8_ch008": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"bca191dde30f"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_rev_v1_9_ch009": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"00e02b4a5f97"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_reveal_timing": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
@@ -67361,6 +67786,10 @@
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_unawakened_intake": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
 "b3026664d6e0"
+],
+"claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_var_ch003_tier_d": [
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"76252b8bf8c1"
 ],
 "claude_story_memory_phase_section_part_chapter_area_specs_phase_1_section_1_section_1_spec_variance_captain": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
@@ -72435,8 +72864,8 @@
 "ac60f7df33b3"
 ],
 "entity_accord_hall": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md",
-"0b9f27d355da"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"8d7e3e01a796"
 ],
 "entity_accord_signet": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
@@ -72607,12 +73036,12 @@
 "345067f7e882"
 ],
 "entity_azure_guard": [
-".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
-"8c16459ac8b2"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"5373372fe0b7"
 ],
 "entity_azure_sky": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md",
-"b2e96c9f1b8b"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"9ac673b73894"
 ],
 "entity_azure_sky_annals": [
 ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
@@ -72986,13 +73415,17 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "37f07cc9d880"
 ],
+"entity_bluecleft_shard": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"8b9a98ff1d09"
+],
 "entity_bluecleft_shard_caravan": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "5b9e3488df00"
 ],
 "entity_bluecleft_shard_mine": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"921a58b179ee"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"bcc93347c1b1"
 ],
 "entity_border_kingdoms_of_the_southern_march": [
 ".claude/story-memory/ledger-worlds-location/lyraen-river.md",
@@ -73019,8 +73452,8 @@
 "711b87a3b5fe"
 ],
 "entity_burnished_envelop": [
-"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
-"3352969b163e"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"fe8892f57411"
 ],
 "entity_bwv_2_war_galleon": [
 ".claude/skills/technology-vehicle-law/SKILL.md",
@@ -73069,6 +73502,10 @@
 "entity_cardinal_sins": [
 ".claude/story-memory/session-log/2026-12-12_run-canon-audit_SK18.md",
 "3c9d6f0b77e3"
+],
+"entity_carters_slip": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"8b9a98ff1d09"
 ],
 "entity_carvethwack": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md",
@@ -73864,7 +74301,7 @@
 ],
 "entity_ember_reach_watch": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
-"dcd7260d43ae"
+"e99ba6f6bdc0"
 ],
 "entity_empire": [
 ".claude/story-memory/ledger-character-hero/bison.md",
@@ -73999,8 +74436,8 @@
 "4aca7c43e786"
 ],
 "entity_gale": [
-"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
-"0539b0879849"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"9ac673b73894"
 ],
 "entity_gale_ascent": [
 ".claude/story-memory/ledger-character-hero/aeries.md",
@@ -74099,8 +74536,8 @@
 "403b060d6053"
 ],
 "entity_grayseed": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md",
-"617e17df2b11"
+".claude/story-memory/ledger-character-villain/_index.md",
+"b9d2cd644d34"
 ],
 "entity_greenhollow_cross_meeting_hall": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md",
@@ -74318,6 +74755,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
 "f1ca22287acc"
 ],
+"entity_holt": [
+".claude/story-memory/ledger-worlds-location/signet-court.md",
+"a8fe70c01705"
+],
 "entity_ideology_ledger": [
 ".claude/skills/society-faction-law/SKILL.md",
 "343d6263fca3"
@@ -74339,8 +74780,8 @@
 "23c5bc3b6f42"
 ],
 "entity_iron_dawn": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
-"04a9b610d552"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"48a357fcbd35"
 ],
 "entity_ironhull_freight_train": [
 ".claude/skills/technology-vehicle-law/SKILL.md",
@@ -74387,16 +74828,16 @@
 "5bdfb88c1242"
 ],
 "entity_king_osgar_brack": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md",
-"528dde6c8012"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"631c8670c673"
 ],
 "entity_king_varys": [
 ".claude/story-memory/ledger-character-side/ossian-kade.md",
 "1888b4a89641"
 ],
 "entity_kingdom_hospital": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"13335efd0d74"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"71b45c5bebd0"
 ],
 "entity_kingdom_state_ledger": [
 ".claude/skills/society-faction-law/SKILL.md",
@@ -74415,16 +74856,16 @@
 "078e52dd7dc6"
 ],
 "entity_last_toll_house": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"5b9e3488df00"
+".claude/story-memory/ledger-worlds-location/_index.md",
+"5b78493ed13d"
 ],
 "entity_law_p30_l8": [
-".claude/commands/part-spec.md",
-"c037278e950c"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"36eef1193dfc"
 ],
 "entity_law_p30_l9": [
-".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
-"2d037183f47e"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"991ef79152eb"
 ],
 "entity_leather_case": [
 ".claude/story-memory/ledger-character-hero/valia.md",
@@ -74567,8 +75008,8 @@
 "33399368f79b"
 ],
 "entity_level_swipe": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"de2c1291cb64"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"8074ab7eab1b"
 ],
 "entity_library": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md",
@@ -74591,8 +75032,8 @@
 "f1ca22287acc"
 ],
 "entity_lone_banner": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md",
-"965ba248914c"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"87a5c7dbea15"
 ],
 "entity_long_coast_academy": [
 ".claude/story-memory/ledger-people-society-faction/gale-kingdom-state.md",
@@ -74623,8 +75064,8 @@
 "485cfda69405"
 ],
 "entity_lower_ford": [
-"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
-"13c40b445d8a"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"1e59ca71c21f"
 ],
 "entity_lower_treasure_hall": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md",
@@ -74659,8 +75100,8 @@
 "c982d8f5315b"
 ],
 "entity_lyraen_heights": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
-"cc392e3a5f54"
+".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+"9121ebd0eb02"
 ],
 "entity_lyraen_heights_academy": [
 ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
@@ -74776,7 +75217,7 @@
 ],
 "entity_man_sig_hal_013": [
 ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
-"c8c6ac5b6f81"
+"4d41a5c839fb"
 ],
 "entity_man_sig_hero_kits": [
 ".claude/story-memory/session-log/2026-12-12_run-canon-audit_LH03.md",
@@ -74888,7 +75329,7 @@
 ],
 "entity_monster_king": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
-"d5ad51534a29"
+"5297d446ee15"
 ],
 "entity_monster_ledger": [
 ".claude/commands/force-ledger-audit.md",
@@ -75318,9 +75759,13 @@
 ".claude/story-memory/ledger-character-side/corin-vale.md",
 "80a15bd91eea"
 ],
+"entity_paired_banner": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"1e59ca71c21f"
+],
 "entity_paired_banners": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
-"5a5dc5491f4f"
+"de30c6a452af"
 ],
 "entity_paired_banners_plaza": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md",
@@ -75598,6 +76043,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
 "dc5a7126999e"
 ],
+"entity_relay_hut_lower_ford": [
+".claude/story-memory/ledger-worlds-location/_index.md",
+"c0ade69d108b"
+],
 "entity_reset_story_py": [
 ".claude/commands/reset-ledgers.md",
 "d14907c92c00"
@@ -75767,8 +76216,8 @@
 "7b6cda5fee52"
 ],
 "entity_sapphire_ascent": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
-"04c1e7fae8e2"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"815a023c9e51"
 ],
 "entity_sapphire_larch": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
@@ -75779,8 +76228,8 @@
 "6f9e57d72b71"
 ],
 "entity_sapphire_road": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md",
-"80a15ca65cff"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"d3fc458be491"
 ],
 "entity_seal": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md",
@@ -75875,8 +76324,8 @@
 "7bcd655acdd5"
 ],
 "entity_skysworn": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md",
-"b2e96c9f1b8b"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"cadfa8733f0d"
 ],
 "entity_skysworn_patrol": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
@@ -75994,6 +76443,10 @@
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
 "11150f2268ac"
 ],
+"entity_stoll": [
+".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+"cb1809b95ed2"
+],
 "entity_stone_bank": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md",
 "70fd43716418"
@@ -76071,8 +76524,8 @@
 "c8c6ac5b6f81"
 ],
 "entity_sword_court": [
-".claude/story-memory/ledger-character-side/_tier-d.md",
-"16abfce9c435"
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"6731c84a0fcf"
 ],
 "entity_sword_sergeant": [
 ".claude/story-memory/ledger-character-side/corin-vale.md",
@@ -76195,8 +76648,8 @@
 "b2e96c9f1b8b"
 ],
 "entity_the_seal": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
-"1e5f3818819b"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"59ff5b9b3c4c"
 ],
 "entity_the_skysworn": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
@@ -76307,16 +76760,16 @@
 "16354a1df927"
 ],
 "entity_twin_courts_bridge": [
-"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
-"2422a564f094"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+"e22c6de3d903"
 ],
 "entity_twin_host": [
 ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
-"033290bb5eeb"
+"e99ba6f6bdc0"
 ],
 "entity_twin_oath": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md",
-"438af8d9ac4b"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"5d568ad1245e"
 ],
 "entity_twin_oath_compact": [
 ".claude/story-memory/ledger-character-side/kellan-rothe.md",
@@ -76511,8 +76964,8 @@
 "83d5dbf5acbe"
 ],
 "entity_windward_host": [
-".claude/story-memory/ledger-character-side/_tier-d.md",
-"0f676b2d4c64"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+"c978079d3bed"
 ],
 "entity_windward_host_marshal": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
@@ -76523,8 +76976,8 @@
 "8ba5e82922d9"
 ],
 "entity_windward_reach": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md",
-"5ab302a9e2d7"
+".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+"9121ebd0eb02"
 ],
 "entity_windward_reach_academy": [
 ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
@@ -76795,8 +77248,8 @@
 "606944f8919e"
 ],
 "part_14_area_4_1": [
-".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md",
-"cc90c213a25e"
+".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+"d012de2e312a"
 ],
 "part_14_area_5_3": [
 ".claude/skills/worlds-distance-law/SKILL.md",
@@ -76877,6 +77330,10 @@
 "part_22_area_22_1": [
 ".claude/skills/society-faction-law/SKILL.md",
 "d17bc0014ad5"
+],
+"part_22_area_2_1": [
+".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+"68f5bec53b37"
 ],
 "part_22_area_5_2": [
 ".claude/story-memory/ledger-people-society-faction/gale-kingdom-military.md",
@@ -77030,6 +77487,14 @@
 ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
 "53c62aa4f62c"
 ],
+"part_35_area_3_2": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"a6da840f2637"
+],
+"part_35_area_4_1a": [
+".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+"135fd6c65e4f"
+],
 "part_36_area_17_2": [
 ".claude/story-memory/calibration/README.md",
 "5056bbe67f84"
@@ -77039,16 +77504,16 @@
 "5056bbe67f84"
 ],
 "part_37_area_2_1": [
-".claude/story-memory/ledger-character-hero/bison.md",
+".claude/story-memory/ledger-character-hero/valia.md",
 "3d873d7d8aab"
 ],
 "part_37_area_2_11": [
-".claude/story-memory/ledger-character-side/_tier-d.md",
-"8c6a75c9a3d5"
+".claude/story-memory/ledger-character-side/_index.md",
+"d7d68b2fb6a0"
 ],
 "part_37_area_2_3": [
-".claude/story-memory/ledger-character-hero/_index.md",
-"94b21a067d4f"
+".claude/story-memory/ledger-character-hero/valia.md",
+"6dd6876c53e9"
 ],
 "part_37_area_2_4": [
 ".claude/story-memory/ledger-worlds-location/_index.md",
@@ -77074,6 +77539,10 @@
 ".claude/story-memory/ledger-character-hero/valia.md",
 "b044ff7d1eb9"
 ],
+"part_39_area_41_3": [
+".claude/story-memory/ledger-character-side/_index.md",
+"8706fbfdcba5"
+],
 "part_39_area_41_4": [
 ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
 "5c6eb7fe97c4"
@@ -77081,6 +77550,10 @@
 "part_39_area_43_3": [
 ".claude/guardrails/audit/guardrail-audit-gate-law.md",
 "5d011fb2f8d5"
+],
+"part_39_area_44_2": [
+".claude/story-memory/ledger-character-side/_index.md",
+"e06b55f58dae"
 ],
 "part_39_rule_39_12_1_2": [
 ".claude/story-memory/ledger-character-side/bramwell-cog.md",
@@ -77405,6 +77878,70 @@
 "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_002_the_well_at_first_light_yoke_bucket_handoff": [
 "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
 "45e11ba46010"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_area_01": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"a5599418d9b0"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_area_02": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"6d6b0ad19d38"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_area_03": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"b36d5d40f8e8"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_area_04": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"e8cbf2fb6e8c"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_area_05": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"3864f7380c2e"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_area_06": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"b46410d92cb9"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_chapter_3": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"cab11f7e1c98"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_dual_signature_law": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"05feef1a6796"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_fourth_width_decision": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"3599ddd6c873"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_gale_withhold_decision": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"995167c16514"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_hidden_red_armband": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"631c8670c673"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_lone_banner_mourning": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"832c0e19cd03"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_lower_road_escort_measures": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"a887e26df293"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_man_in_dark_coat": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"952831b672e6"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_standing_question": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"ec44f070f5f6"
+],
+"projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_wire_clamp": [
+"projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+"f4026ec2ddb8"
 ],
 "rule_29_2_1_1c": [
 ".claude/story-memory/ledger-character-hero/bison.md",

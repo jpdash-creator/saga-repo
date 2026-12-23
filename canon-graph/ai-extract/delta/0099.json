@@ -1,0 +1,1255 @@
+{
+  "nodes": [
+    {
+      "id": "entity_redhaft_vanguard",
+      "label": "The Redhaft Vanguard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "source_location": "§ line 1",
+      "rationale": "Author-directed faction file created before drafting under Part 37 Threshold F-1 because Chapter Spec 1.1.1.003 puts ~20 members on the page together and Part 39 Rule 39.23.1.5 requires a registered Collective Behavior Code."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_redhaft_vanguard_raid_1_1_1_003",
+      "label": "Redhaft Vanguard Raid on Bluecleft Caravan (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "source_location": "§ line 69"
+    },
+    {
+      "id": "part_22",
+      "label": "Part 22",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_22_area_2_1",
+      "label": "Part 22 Area 2.1 (MSF Faction Category)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37 (Ledger Schema Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_38",
+      "label": "Part 38 (Spec Planning Rules)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "source_location": "§ line 9"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 (Collective Behavior & Behavioral Signature)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_41",
+      "label": "Part 41 (Calendar Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_13",
+      "label": "Part 13 (World & Location Tiers)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28 (Naming & Entity Consultation)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_30",
+      "label": "Part 30 (Phase Day & Timeline)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 12"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "label": "Nine Suns Calendar Ledger",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 1",
+      "rationale": "Single register of dates for every Phase, Section, Novel-Part, Chapter, and Area in the Nine Suns calendar, with Current Position as the story clock."
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_current_position",
+      "label": "Story Clock Current Position (1247.1.3 / PD 3)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 60"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_001",
+      "label": "Chapter 1.1.1.001 Calendar Row (1247.1.1 / PD 1)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 224"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_002",
+      "label": "Chapter 1.1.1.002 Calendar Row (1247.1.1 to 1247.1.3)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 225"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_003",
+      "label": "Chapter 1.1.1.003 Calendar Row (1247.1.2 / PD 2)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 226"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_area_1_1_1_003_flashback",
+      "label": "Chapter 1.1.1.003 Date Segment 1 Flashback (1246.12.8 / PD -19)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 240",
+      "rationale": "Flashback rows remain in the Area table and are excluded from rollups because the story clock does not move at a flashback."
+    },
+    {
+      "id": "command_force_ledger_audit",
+      "label": "/force-ledger-audit",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "command_reset_story",
+      "label": "/reset-story",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Princess Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 17"
+    },
+    {
+      "id": "entity_aegon",
+      "label": "Aegon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 17"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "source_location": "§ line 37"
+    },
+    {
+      "id": "entity_gale_kingdom",
+      "label": "Gale Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_saltmere",
+      "label": "Saltmere",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_ironshore",
+      "label": "Ironshore",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "entity_cindervast",
+      "label": "Cindervast",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_brackenhold",
+      "label": "Brackenhold",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_osgar_brack",
+      "label": "King Osgar Brack",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "source_location": "§ line 9"
+    },
+    {
+      "id": "entity_stoll",
+      "label": "Stoll",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "source_location": "§ line 105"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_kingdom_state_brackenhold_event_1_1_1_003",
+      "label": "Brackenhold Attribution Event (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "source_location": "§ line 105"
+    },
+    {
+      "id": "entity_sol_star_system",
+      "label": "Sol Star System",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_saha",
+      "label": "Saha",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_moon_of_saha",
+      "label": "Moon of Saha",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "entity_nivalis",
+      "label": "Nivalis",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_nine_suns_continent",
+      "label": "Nine Suns Continent",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 42"
+    },
+    {
+      "id": "entity_azorion",
+      "label": "Azorion",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "entity_sapphire_basin",
+      "label": "Sapphire Basin",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "entity_lyraen_river",
+      "label": "Lyraen River",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 62"
+    },
+    {
+      "id": "entity_the_azor",
+      "label": "The Azor",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 63"
+    },
+    {
+      "id": "entity_windward_range",
+      "label": "Windward Range",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "entity_aerie_plateau",
+      "label": "Aerie Plateau",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "entity_aerie_palace",
+      "label": "Aerie Palace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 67"
+    },
+    {
+      "id": "entity_highgale",
+      "label": "Highgale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "entity_azure_sky_palace",
+      "label": "Azure Sky Palace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 69"
+    },
+    {
+      "id": "entity_sword_court",
+      "label": "The Sword Court",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 70"
+    },
+    {
+      "id": "entity_twin_courts_bridge",
+      "label": "The Twin Courts Bridge",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "entity_signet_court",
+      "label": "The Signet Court",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_peg_room",
+      "label": "The Peg Room",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 73"
+    },
+    {
+      "id": "entity_greenhollow_cross",
+      "label": "Greenhollow Cross",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "entity_skyvein_forest",
+      "label": "Skyvein Forest",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_lower_road",
+      "label": "The Lower Road",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_lower_ford",
+      "label": "The Lower Ford",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 90"
+    },
+    {
+      "id": "entity_last_toll_house",
+      "label": "The Last Toll-House",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 91"
+    },
+    {
+      "id": "entity_relay_hut_lower_ford",
+      "label": "The Relay Hut at the Lower Ford",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_bluecleft_mine",
+      "label": "Bluecleft Mine",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_kingdom_hospital",
+      "label": "The Kingdom Hospital (Aster House Ward)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 99"
+    },
+    {
+      "id": "entity_whistledeep",
+      "label": "Whistledeep Mine",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 109"
+    },
+    {
+      "id": "entity_seam_road",
+      "label": "The Seam Road",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 110"
+    },
+    {
+      "id": "entity_gullrock",
+      "label": "Gullrock (Hourline Relay Post)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 115"
+    },
+    {
+      "id": "entity_varys",
+      "label": "King Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+      "source_location": "§ line 96"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+      "source_location": "§ line 97"
+    },
+    {
+      "id": "entity_ansel_roke",
+      "label": "Ansel Roke",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "source_location": "§ line 60"
+    },
+    {
+      "id": "entity_holt",
+      "label": "Holt",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_location_azure_sky_kingdom_event_1_1_1_003",
+      "label": "Bluecleft Caravan Banner Torn Down (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "source_location": "§ line 95"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_location_azure_sky_palace_event_1_1_1_003",
+      "label": "Azure Sky Palace Signet Court & Hospital Departure (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+      "source_location": "§ line 97"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_location_bluecleft_mine_event_1_1_1_003",
+      "label": "Bluecleft Caravan Raid & Casualties (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "source_location": "§ line 60"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_location_lower_road_event_1_1_1_003",
+      "label": "Lower Road Narrow Attack & Wire Clamp (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "source_location": "§ line 60"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_location_lower_road_cbc_none",
+      "label": "Lower Road Collective Behavior Code (None)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "source_location": "§ line 113"
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_location_signet_court_event_1_1_1_003",
+      "label": "Signet Court Session & Decision Not to Tell Gale (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "label": "Section 1 Spec (1.1 — CONFIRMED v1.10)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "label": "Novel-Part 1 Spec (1.1.1 — CONFIRMED v1.11)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 100"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_2_spec",
+      "label": "Novel-Part 2 Spec (1.1.2 — CONFIRMED v1.0)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_001_spec",
+      "label": "Chapter 001 Spec (1.1.1.001 — COMPLETED)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_002_spec",
+      "label": "Chapter 002 Spec (1.1.1.002 — COMPLETED)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 108"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_003_spec",
+      "label": "Chapter 003 Spec (1.1.1.003 — COMPLETED)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 109"
+    }
+  ],
+  "edges": [
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "part_22_area_2_1",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "part_37",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "part_38",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_redhaft_vanguard_raid_1_1_1_003",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_redhaft_vanguard_raid_1_1_1_003",
+      "target": "entity_bluecleft_mine",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "part_37",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "part_41",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "part_30",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "command_force_ledger_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_calendar_ledger",
+      "target": "command_reset_story",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_current_position",
+      "target": "claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_003",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_area_1_1_1_003_flashback",
+      "target": "claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_003",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brackenhold",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brackenhold",
+      "target": "entity_greenhollow_cross",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brackenhold",
+      "target": "entity_gale_kingdom",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brackenhold",
+      "target": "entity_osgar_brack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brackenhold",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_kingdom_state_brackenhold_event_1_1_1_003",
+      "target": "entity_stoll",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_kingdom_state_brackenhold_event_1_1_1_003",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_kingdom_state_brackenhold_event_1_1_1_003",
+      "target": "entity_osgar_brack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_saha",
+      "target": "entity_sol_star_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_moon_of_saha",
+      "target": "entity_sol_star_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nivalis",
+      "target": "entity_sol_star_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_suns_continent",
+      "target": "entity_saha",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gale_kingdom",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "entity_sapphire_basin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_basin",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_palace",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sword_court",
+      "target": "entity_azure_sky_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_twin_courts_bridge",
+      "target": "entity_azure_sky_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_signet_court",
+      "target": "entity_azure_sky_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_peg_room",
+      "target": "entity_azure_sky_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aerie_palace",
+      "target": "entity_aerie_plateau",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_highgale",
+      "target": "entity_aerie_plateau",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_greenhollow_cross",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_skyvein_forest",
+      "target": "entity_greenhollow_cross",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lower_ford",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_last_toll_house",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_relay_hut_lower_ford",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bluecleft_mine",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bluecleft_mine",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_academy",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_whistledeep",
+      "target": "entity_seam_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gullrock",
+      "target": "entity_lyraen_river",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_the_azor",
+      "target": "entity_lyraen_river",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_azure_sky_kingdom_event_1_1_1_003",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_azure_sky_kingdom_event_1_1_1_003",
+      "target": "entity_bluecleft_mine",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_azure_sky_palace_event_1_1_1_003",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_azure_sky_palace_event_1_1_1_003",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_azure_sky_palace_event_1_1_1_003",
+      "target": "entity_kingdom_hospital",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_bluecleft_mine_event_1_1_1_003",
+      "target": "entity_bluecleft_mine",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_bluecleft_mine_event_1_1_1_003",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_bluecleft_mine_event_1_1_1_003",
+      "target": "entity_kingdom_hospital",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_lower_road_event_1_1_1_003",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_lower_road_event_1_1_1_003",
+      "target": "entity_lower_ford",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_lower_road_event_1_1_1_003",
+      "target": "entity_relay_hut_lower_ford",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_lower_road_cbc_none",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_lower_road_cbc_none",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_signet_court_event_1_1_1_003",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_signet_court_event_1_1_1_003",
+      "target": "entity_holt",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_location_signet_court_event_1_1_1_003",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/signet-court.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_2_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_001_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_002_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_003_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_chapter_003_spec",
+      "target": "claude_story_memory_ledger_worlds_calendar__index_chapter_1_1_1_003",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_bluecleft_raid_1_1_1_003",
+      "label": "Bluecleft Caravan Raid on the Lower Road (1.1.1.003)",
+      "nodes": [
+        "entity_redhaft_vanguard",
+        "entity_bluecleft_mine",
+        "entity_lower_road",
+        "entity_brackenhold"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/lower-road.md"
+    },
+    {
+      "id": "hyperedge_twin_courts_palace",
+      "label": "Azure Sky Palace Twin Courts Complex",
+      "nodes": [
+        "entity_azure_sky_palace",
+        "entity_sword_court",
+        "entity_twin_courts_bridge",
+        "entity_signet_court"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md"
+    },
+    {
+      "id": "hyperedge_tri_kingdom_border",
+      "label": "Tri-Kingdom Border at Greenhollow Cross",
+      "nodes": [
+        "entity_azure_sky_kingdom",
+        "entity_gale_kingdom",
+        "entity_brackenhold",
+        "entity_greenhollow_cross"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md": 19,
+    ".claude/story-memory/ledger-worlds-calendar/_index.md": 97,
+    ".claude/story-memory/ledger-worlds-kingdom-state/_index.md": 11,
+    ".claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md": 20,
+    ".claude/story-memory/ledger-worlds-location/_index.md": 96,
+    ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md": 9,
+    ".claude/story-memory/ledger-worlds-location/azure-sky-palace.md": 9,
+    ".claude/story-memory/ledger-worlds-location/bluecleft-mine.md": 20,
+    ".claude/story-memory/ledger-worlds-location/lower-road.md": 23,
+    ".claude/story-memory/ledger-worlds-location/signet-court.md": 19,
+    ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md": 27
+  }
+}

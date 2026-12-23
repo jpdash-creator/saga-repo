@@ -1,3 +1,4 @@
+.agents/skills/source-command-create-chapter/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:22
 .claude/agent-memory/area-maker/feedback_directness_rule.md	cites_file	.claude/agents/area-maker.md:187
 .claude/agent-memory/area-maker/reference_counting_without_shell.md	cites_file	.claude/agents/area-maker.md:514
 .claude/agent-memory/area-scorer/reference_word_count_and_lookups.md	cites_file	.claude/agents/area-scorer.md:240
@@ -6,6 +7,7 @@
 .claude/agent-memory/chapter-editor/reference_word_count_and_band.md	cites_file	.claude/agents/chapter-editor.md:160
 .claude/agents/area-maker.md	cites_file	.claude/commands/new-character.md:185
 .claude/agents/area-maker.md	cites_file	.codex/agents/area-maker.toml:4
+.claude/agents/area-scorer.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:73
 .claude/agents/area-scorer.md	cites_file	.codex/agents/area-scorer.toml:4
 .claude/agents/chapter-editor.md	cites_file	.codex/agents/chapter-editor.toml:4
 .claude/agents/continuity-checker.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:1596
@@ -16,6 +18,7 @@
 .claude/agents/continuity-checker.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:409
 .claude/agents/continuity-checker.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:934
 .claude/agents/continuity-checker.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:951
+.claude/agents/continuity-checker.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:23
 .claude/agents/continuity-checker.md	cites_file	.codex/agents/continuity-checker.toml:4
 .claude/agents/outline-planner.md	cites_file	.codex/agents/outline-planner.toml:4
 .claude/canon-manifest/dependency-graph.json	cites_file	.claude/agents/continuity-checker.md:102
@@ -34,6 +37,7 @@
 .claude/canon-manifest/dependency-graph.json	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:18
 .claude/canon-manifest/dependency-graph.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5393
 .claude/canon-manifest/dependency-graph.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5406
+.claude/canon-manifest/dependency-graph.json	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:24
 .claude/canon-manifest/domain-map.json	cites_file	.claude/agents/continuity-checker.md:102
 .claude/canon-manifest/domain-map.json	cites_file	.claude/guardrails/audit/guardrail-forced-read-discipline.md:209
 .claude/canon-manifest/domain-map.json	cites_file	.claude/guardrails/audit/guardrail-forced-read-discipline.md:22
@@ -49,6 +53,7 @@
 .claude/canon-manifest/domain-map.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:545
 .claude/canon-manifest/domain-map.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1107
 .claude/canon-manifest/domain-map.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1120
+.claude/canon-manifest/domain-map.json	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:25
 .claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/agents/continuity-checker.md:103
 .claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/commands/review-ledger.md:24
 .claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/guardrails/audit/guardrail-forced-read-discipline.md:22
@@ -68,6 +73,7 @@
 .claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:579
 .claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1162
 .claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1175
+.claude/canon-manifest/ledger-architecture-map.json	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:26
 .claude/canon-manifest/skill-index.json	cites_file	.claude/agents/area-maker.md:124
 .claude/canon-manifest/skill-index.json	cites_file	.claude/agents/area-maker.md:129
 .claude/canon-manifest/skill-index.json	cites_file	.claude/agents/area-scorer.md:57
@@ -95,6 +101,7 @@
 .claude/canon-manifest/skill-index.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3924
 .claude/canon-manifest/skill-index.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5495
 .claude/canon-manifest/skill-index.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5508
+.claude/canon-manifest/skill-index.json	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:27
 .claude/canon-manifest/skill-index.json	cites_file	AGENTS.md:14
 .claude/commands/area-history.md	cites_file	.agents/skills/source-command-area-history/SKILL.md:8
 .claude/commands/canon-check.md	cites_file	.agents/skills/source-command-canon-check/SKILL.md:8
@@ -126,6 +133,7 @@
 .claude/commands/create-chapter.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:511
 .claude/commands/create-chapter.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5291
 .claude/commands/create-chapter.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5304
+.claude/commands/create-chapter.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:28
 .claude/commands/create-image-phase.md	cites_file	.agents/skills/source-command-create-image-phase/SKILL.md:8
 .claude/commands/create-image-section.md	cites_file	.agents/skills/source-command-create-image-section/SKILL.md:8
 .claude/commands/find.md	cites_file	.agents/skills/source-command-find/SKILL.md:8
@@ -324,6 +332,7 @@
 .claude/guardrails/_index.md	cites_file	.claude/story-memory/ledger-worlds-calendar/_index.md:12
 .claude/guardrails/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:869
 .claude/guardrails/_index.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:31
+.claude/guardrails/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:29
 .claude/guardrails/_index.md	cites_file	.claude/tools/reset_story.py:390
 .claude/guardrails/_index.md	cites_file	.claude/tools/reset_story.py:397
 .claude/guardrails/_index.md	cites_file	.claude/tools/reset_story.py:40
@@ -623,6 +632,7 @@
 .claude/guardrails/audit/guardrail-audit-gate-law.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5338
 .claude/guardrails/audit/guardrail-audit-gate-law.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1052
 .claude/guardrails/audit/guardrail-audit-gate-law.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1065
+.claude/guardrails/audit/guardrail-audit-gate-law.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:30
 .claude/guardrails/audit/guardrail-canon-scorecard.md	cites_file	.claude/agents/continuity-checker.md:581
 .claude/guardrails/audit/guardrail-canon-scorecard.md	cites_file	.claude/commands/run-canon-audit.md:40
 .claude/guardrails/audit/guardrail-canon-scorecard.md	cites_file	.claude/commands/run-canon-audit.md:64
@@ -691,6 +701,7 @@
 .claude/guardrails/audit/guardrail-forced-read-discipline.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5372
 .claude/guardrails/audit/guardrail-forced-read-discipline.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1010
 .claude/guardrails/audit/guardrail-forced-read-discipline.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:997
+.claude/guardrails/audit/guardrail-forced-read-discipline.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:31
 .claude/guardrails/authority/guardrail-authority-tier-system.md	cites_file	.claude/agents/outline-planner.md:65
 .claude/guardrails/authority/guardrail-authority-tier-system.md	cites_file	.claude/guardrails/_index.md:91
 .claude/guardrails/authority/guardrail-authority-tier-system.md	cites_file	.claude/skills/character-consequence-law/SKILL.md:9
@@ -890,6 +901,7 @@
 .claude/guardrails/commands/guardrail-plan-then-auto-execution.md	cites_file	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6246
 .claude/guardrails/commands/guardrail-plan-then-auto-execution.md	cites_file	.claude/skills/spec-story-specification-law/SKILL.md:744
 .claude/guardrails/commands/guardrail-plan-then-auto-execution.md	cites_file	.claude/skills/spec-story-specification-law/SKILL.md:951
+.claude/guardrails/commands/guardrail-plan-then-auto-execution.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:32
 .claude/guardrails/ledger/guardrail-ledger-schema-law.md	cites_file	.claude/commands/force-ledger-audit.md:111
 .claude/guardrails/ledger/guardrail-ledger-schema-law.md	cites_file	.claude/commands/force-ledger-audit.md:91
 .claude/guardrails/ledger/guardrail-ledger-schema-law.md	cites_file	.claude/commands/review-ledger.md:27
@@ -1057,6 +1069,7 @@
 .claude/guardrails/ledger/guardrail-story-spec-law.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:4
 .claude/guardrails/ledger/guardrail-story-spec-law.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4262
 .claude/guardrails/ledger/guardrail-story-spec-law.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4275
+.claude/guardrails/ledger/guardrail-story-spec-law.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:33
 .claude/guardrails/quality/guardrail-battle-plausibility.md	cites_file	.claude/agents/continuity-checker.md:455
 .claude/guardrails/quality/guardrail-battle-plausibility.md	cites_file	.claude/commands/next-area.md:328
 .claude/guardrails/quality/guardrail-battle-plausibility.md	cites_file	.claude/guardrails/_index.md:117
@@ -1080,6 +1093,7 @@
 .claude/guardrails/quality/guardrail-content-density-law.md	cites_file	.claude/guardrails/_index.md:113
 .claude/guardrails/quality/guardrail-content-density-law.md	cites_file	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:12
 .claude/guardrails/quality/guardrail-content-density-law.md	cites_file	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:4
+.claude/guardrails/quality/guardrail-content-density-law.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:74
 .claude/guardrails/quality/guardrail-entity-naming-law.md	cites_file	.claude/agents/area-maker.md:313
 .claude/guardrails/quality/guardrail-entity-naming-law.md	cites_file	.claude/agents/area-maker.md:66
 .claude/guardrails/quality/guardrail-entity-naming-law.md	cites_file	.claude/agents/outline-planner.md:725
@@ -1225,6 +1239,7 @@
 .claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/skills/narration-novel-book-structure-law/SKILL.md:1458
 .claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/skills/worlds-calendar-law/SKILL.md:430
 .claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/story-memory/ledger-manuals/_index.md:4
+.claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:34
 .claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/tools/area_docx_creator.py:1507
 .claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/tools/area_docx_creator.py:7
 .claude/guardrails/tools/guardrail-authorized-scripts-only.md	cites_file	.claude/tools/area_md_creator.py:396
@@ -1394,6 +1409,8 @@
 .claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:43
 .claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2456
 .claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2469
+.claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:11
+.claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:35
 .claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.codex/agents/area-maker.toml:4
 .claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.codex/agents/area-scorer.toml:4
 .claude/guardrails/tools/guardrail-canon-graph.md	cites_file	.codex/agents/chapter-editor.toml:4
@@ -1426,6 +1443,7 @@
 .claude/skills/character-behavioral-synthesis-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:31
 .claude/skills/character-behavioral-synthesis-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2310
 .claude/skills/character-behavioral-synthesis-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2363
+.claude/skills/character-behavioral-synthesis-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:36
 .claude/skills/character-consequence-law/SKILL.md	cites_file	.agents/skills/character-consequence-law/SKILL.md:2
 .claude/skills/character-consequence-law/SKILL.md	cites_file	.agents/skills/character-consequence-law/SKILL.md:6
 .claude/skills/character-consequence-law/SKILL.md	cites_file	.agents/skills/character-consequence-law/SKILL.md:8
@@ -1440,6 +1458,7 @@
 .claude/skills/character-evolution-law/SKILL.md	cites_file	.claude/guardrails/authority/guardrail-consolidated-skill-reading.md:44
 .claude/skills/character-evolution-law/SKILL.md	cites_file	.claude/skills/character-evolution-law/SKILL.md:2
 .claude/skills/character-evolution-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:33
+.claude/skills/character-evolution-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:37
 .claude/skills/character-hero-law/SKILL.md	cites_file	.agents/skills/character-hero-law/SKILL.md:2
 .claude/skills/character-hero-law/SKILL.md	cites_file	.agents/skills/character-hero-law/SKILL.md:6
 .claude/skills/character-hero-law/SKILL.md	cites_file	.agents/skills/character-hero-law/SKILL.md:8
@@ -1937,6 +1956,8 @@
 .claude/skills/narration-content-density-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5170
 .claude/skills/narration-content-density-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1335
 .claude/skills/narration-content-density-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:1352
+.claude/skills/narration-content-density-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:38
+.claude/skills/narration-content-density-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:75
 .claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md	cites_file	.agents/skills/narration-dialogue-and-social-interaction-law/SKILL.md:2
 .claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md	cites_file	.agents/skills/narration-dialogue-and-social-interaction-law/SKILL.md:6
 .claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md	cites_file	.agents/skills/narration-dialogue-and-social-interaction-law/SKILL.md:8
@@ -1982,6 +2003,7 @@
 .claude/skills/narration-novel-book-structure-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:44
 .claude/skills/narration-novel-book-structure-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4756
 .claude/skills/narration-novel-book-structure-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4773
+.claude/skills/narration-novel-book-structure-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:39
 .claude/skills/narration-novel-creative-flexibility-law/SKILL.md	cites_file	.agents/skills/narration-novel-creative-flexibility-law/SKILL.md:2
 .claude/skills/narration-novel-creative-flexibility-law/SKILL.md	cites_file	.agents/skills/narration-novel-creative-flexibility-law/SKILL.md:6
 .claude/skills/narration-novel-creative-flexibility-law/SKILL.md	cites_file	.agents/skills/narration-novel-creative-flexibility-law/SKILL.md:8
@@ -2033,6 +2055,7 @@
 .claude/skills/narration-novel-macro-story-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:46
 .claude/skills/narration-novel-macro-story-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4723
 .claude/skills/narration-novel-macro-story-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4736
+.claude/skills/narration-novel-macro-story-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:40
 .claude/skills/narration-novel-thematic-law/SKILL.md	cites_file	.agents/skills/narration-novel-thematic-law/SKILL.md:2
 .claude/skills/narration-novel-thematic-law/SKILL.md	cites_file	.agents/skills/narration-novel-thematic-law/SKILL.md:6
 .claude/skills/narration-novel-thematic-law/SKILL.md	cites_file	.agents/skills/narration-novel-thematic-law/SKILL.md:8
@@ -2157,6 +2180,7 @@
 .claude/skills/spec-story-specification-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:52
 .claude/skills/spec-story-specification-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4911
 .claude/skills/spec-story-specification-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4932
+.claude/skills/spec-story-specification-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:41
 .claude/skills/synergy-cultivation-technology-law/SKILL.md	cites_file	.agents/skills/synergy-cultivation-technology-law/SKILL.md:2
 .claude/skills/synergy-cultivation-technology-law/SKILL.md	cites_file	.agents/skills/synergy-cultivation-technology-law/SKILL.md:6
 .claude/skills/synergy-cultivation-technology-law/SKILL.md	cites_file	.agents/skills/synergy-cultivation-technology-law/SKILL.md:8
@@ -2230,6 +2254,7 @@
 .claude/skills/worlds-calendar-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:55
 .claude/skills/worlds-calendar-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4960
 .claude/skills/worlds-calendar-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4977
+.claude/skills/worlds-calendar-law/SKILL.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:42
 .claude/skills/worlds-distance-law/SKILL.md	cites_file	.agents/skills/worlds-distance-law/SKILL.md:2
 .claude/skills/worlds-distance-law/SKILL.md	cites_file	.agents/skills/worlds-distance-law/SKILL.md:6
 .claude/skills/worlds-distance-law/SKILL.md	cites_file	.agents/skills/worlds-distance-law/SKILL.md:8
@@ -2271,6 +2296,9 @@
 .claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:502
 .claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:544
 .claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:581
+.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:11
+.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:76
+.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:84
 .claude/story-memory/editorial-reviews/2026-12-15_narration-and-dialogue-review.md	cites_file	.claude/story-memory/editorial-reviews/2026-12-15_author-rulings.md:3
 .claude/story-memory/ledger-character-hero/_index.md	cites_file	.claude/skills/ledger-schema-law/SKILL.md:1192
 .claude/story-memory/ledger-character-hero/_index.md	cites_file	.claude/story-memory/ledger-character-hero/_index.md:16
@@ -2665,6 +2693,8 @@
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:60
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:801
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:62
+.claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:11
+.claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:85
 .claude/story-memory/ledger-character-hero/valia.md	cites_file	.claude/tools/reset_story.py:173
 .claude/story-memory/ledger-character-hero/varya.md	cites_file	.claude/skills/ledger-schema-law/SKILL.md:2094
 .claude/story-memory/ledger-character-hero/varya.md	cites_file	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1357
@@ -2821,6 +2851,8 @@
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:67
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:801
 .claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:64
+.claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:11
+.claude/story-memory/ledger-character-hero/varys.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:86
 .claude/story-memory/ledger-character-monster/_index.md	cites_file	.claude/agents/area-maker.md:102
 .claude/story-memory/ledger-character-monster/_index.md	cites_file	.claude/agents/continuity-checker.md:345
 .claude/story-memory/ledger-character-monster/_index.md	cites_file	.claude/agents/continuity-checker.md:654
@@ -2937,6 +2969,9 @@
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:56
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:59
 .claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:673
+.claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:11
+.claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:70
+.claude/story-memory/ledger-character-side/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:87
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/agents/area-maker.md:228
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/guardrails/ledger/guardrail-ledger-update-law.md:87
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:35
@@ -3082,6 +3117,8 @@
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:6572
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:943
 .claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:956
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/_tier-d.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:88
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:124
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:208
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:268
@@ -3099,6 +3136,9 @@
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:868
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:878
 .claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:66
+.claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:69
+.claude/story-memory/ledger-character-side/bastion-crowe.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:89
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:115
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:209
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:259
@@ -3113,6 +3153,8 @@
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:55
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md:141
 .claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:62
+.claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/bramwell-cog.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:90
 .claude/story-memory/ledger-character-side/brannic-ost.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:122
 .claude/story-memory/ledger-character-side/brannic-ost.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:146
 .claude/story-memory/ledger-character-side/brannic-ost.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:210
@@ -3236,6 +3278,8 @@
 .claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:878
 .claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/ledger-worlds-location/signet-court.md:57
 .claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:61
+.claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/isolde-farrow.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:91
 .claude/story-memory/ledger-character-side/kellan-rothe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:125
 .claude/story-memory/ledger-character-side/kellan-rothe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:216
 .claude/story-memory/ledger-character-side/kellan-rothe.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:269
@@ -3354,6 +3398,8 @@
 .claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md:138
 .claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md:72
 .claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:65
+.claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/ossian-kade.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:92
 .claude/story-memory/ledger-character-side/selene-marrow.md	cites_file	.claude/story-memory/ledger-character-hero/valia.md:301
 .claude/story-memory/ledger-character-side/selene-marrow.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:120
 .claude/story-memory/ledger-character-side/selene-marrow.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:221
@@ -3382,6 +3428,8 @@
 .claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:303
 .claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/ledger-worlds-location/signet-court.md:58
 .claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:63
+.claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/tamsin-holt.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:93
 .claude/story-memory/ledger-character-side/vaneth.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:123
 .claude/story-memory/ledger-character-side/vaneth.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:147
 .claude/story-memory/ledger-character-side/vaneth.md	cites_file	.claude/story-memory/ledger-character-side/_index.md:223
@@ -3448,6 +3496,8 @@
 .claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:50
 .claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:92
 .claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:64
+.claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-side/yun-ashvale.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:94
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/commands/character-behavior.md:104
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/commands/new-character.md:67
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/skills/character-behavioral-synthesis-law/SKILL.md:236
@@ -3487,6 +3537,9 @@
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:197
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:368
 .claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:477
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:12
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
+.claude/story-memory/ledger-character-villain/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:95
 .claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/ledger-character-villain/_index.md:105
 .claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/ledger-character-villain/_index.md:176
 .claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/ledger-character-villain/_index.md:53
@@ -3504,6 +3557,8 @@
 .claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md:22
 .claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md:9
 .claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md:94
+.claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
+.claude/story-memory/ledger-character-villain/osgar-brack.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:96
 .claude/story-memory/ledger-character-villain/the-man.md	cites_file	.claude/skills/narration-novel-macro-story-law/SKILL.md:464
 .claude/story-memory/ledger-character-villain/the-man.md	cites_file	.claude/skills/narration-novel-macro-story-law/SKILL.md:555
 .claude/story-memory/ledger-character-villain/the-man.md	cites_file	.claude/skills/narration-novel-macro-story-law/SKILL.md:557
@@ -3568,6 +3623,8 @@
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:695
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:701
 .claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:853
+.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
+.claude/story-memory/ledger-character-villain/wulfric-rask.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:97
 .claude/story-memory/ledger-energy-relics-artifacts/_index.md	cites_file	.claude/guardrails/ledger/guardrail-ledger-update-law.md:50
 .claude/story-memory/ledger-energy-relics-artifacts/_index.md	cites_file	.claude/story-memory/ledger-character-monster/_index.md:110
 .claude/story-memory/ledger-energy-relics-artifacts/_index.md	cites_file	.claude/story-memory/ledger-character-villain/_index.md:43
@@ -3802,6 +3859,7 @@
 .claude/story-memory/ledger-manuals/cultivation/moves/advanced/STR.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:148
 .claude/story-memory/ledger-manuals/cultivation/moves/basic/BDY.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:89
 .claude/story-memory/ledger-manuals/cultivation/moves/basic/BDY.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:90
+.claude/story-memory/ledger-manuals/cultivation/moves/basic/BDY.csv	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:98
 .claude/story-memory/ledger-manuals/cultivation/moves/basic/HEA.csv	cites_file	.claude/story-memory/ledger-manuals/_design-cultivation-axis.md:98
 .claude/story-memory/ledger-manuals/cultivation/moves/basic/HEA.csv	cites_file	.claude/story-memory/ledger-manuals/_index.md:64
 .claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:139
@@ -3886,6 +3944,7 @@
 .claude/story-memory/ledger-manuals/moves/basic/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:153
 .claude/story-memory/ledger-manuals/moves/basic/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:97
 .claude/story-memory/ledger-manuals/moves/basic/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:98
+.claude/story-memory/ledger-manuals/moves/basic/SAB.csv	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:99
 .claude/story-memory/ledger-manuals/moves/basic/STS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:100
 .claude/story-memory/ledger-manuals/moves/basic/STS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:101
 .claude/story-memory/ledger-manuals/moves/basic/STS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:102
@@ -3908,6 +3967,7 @@
 .claude/story-memory/ledger-manuals/moves/intermediate/HAL.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:91
 .claude/story-memory/ledger-manuals/moves/intermediate/HAL.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:92
 .claude/story-memory/ledger-manuals/moves/intermediate/HAL.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:93
+.claude/story-memory/ledger-manuals/moves/intermediate/HAL.csv	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:100
 .claude/story-memory/ledger-manuals/moves/intermediate/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:121
 .claude/story-memory/ledger-manuals/moves/intermediate/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:124
 .claude/story-memory/ledger-manuals/moves/intermediate/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:128
@@ -3918,6 +3978,7 @@
 .claude/story-memory/ledger-manuals/moves/intermediate/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:151
 .claude/story-memory/ledger-manuals/moves/intermediate/SAB.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:154
 .claude/story-memory/ledger-manuals/moves/intermediate/SHD.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:96
+.claude/story-memory/ledger-manuals/moves/intermediate/SHD.csv	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:101
 .claude/story-memory/ledger-manuals/moves/intermediate/STS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:113
 .claude/story-memory/ledger-manuals/moves/intermediate/STS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:114
 .claude/story-memory/ledger-manuals/moves/intermediate/STS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:115
@@ -3928,6 +3989,7 @@
 .claude/story-memory/ledger-manuals/moves/signature/GRS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:137
 .claude/story-memory/ledger-manuals/moves/signature/HAL.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:94
 .claude/story-memory/ledger-manuals/moves/signature/HAL.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:95
+.claude/story-memory/ledger-manuals/moves/signature/HAL.csv	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:102
 .claude/story-memory/ledger-manuals/moves/signature/SHS.csv	cites_file	.claude/story-memory/ledger-named-moves/_index.md:138
 .claude/story-memory/ledger-manuals/names.json	cites_file	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:23
 .claude/story-memory/ledger-manuals/names.json	cites_file	.claude/skills/manual-and-weapon-style-law/SKILL.md:1023
@@ -4023,6 +4085,8 @@
 .claude/story-memory/ledger-named-items/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5958
 .claude/story-memory/ledger-named-items/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:5971
 .claude/story-memory/ledger-named-items/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:989
+.claude/story-memory/ledger-named-items/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:103
+.claude/story-memory/ledger-named-items/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
 .claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/agents/area-maker.md:371
 .claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/agents/continuity-checker.md:640
 .claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/agents/outline-planner.md:106
@@ -4068,6 +4132,9 @@
 .claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:74
 .claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3272
 .claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3285
+.claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:104
+.claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
+.claude/story-memory/ledger-named-moves/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:72
 .claude/story-memory/ledger-people-society-affiliation/_index.md	cites_file	.claude/skills/ledger-schema-law/SKILL.md:1194
 .claude/story-memory/ledger-people-society-affiliation/_index.md	cites_file	.claude/story-memory/ledger-people-society-affiliation/northern-accord.md:106
 .claude/story-memory/ledger-people-society-affiliation/_index.md	cites_file	.claude/story-memory/ledger-people-society-affiliation/northern-accord.md:13
@@ -4186,6 +4253,8 @@
 .claude/story-memory/ledger-people-society-faction/_index.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:75
 .claude/story-memory/ledger-people-society-faction/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3132
 .claude/story-memory/ledger-people-society-faction/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3145
+.claude/story-memory/ledger-people-society-faction/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:105
+.claude/story-memory/ledger-people-society-faction/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
 .claude/story-memory/ledger-people-society-faction/aster-house.md	cites_file	.claude/story-memory/ledger-character-hero/valia.md:1128
 .claude/story-memory/ledger-people-society-faction/aster-house.md	cites_file	.claude/story-memory/ledger-character-hero/valia.md:283
 .claude/story-memory/ledger-people-society-faction/aster-house.md	cites_file	.claude/story-memory/ledger-people-society-faction/_index.md:22
@@ -4557,6 +4626,9 @@
 .claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:76
 .claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3165
 .claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3178
+.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:106
+.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
+.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:71
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/skills/manual-and-weapon-style-law/SKILL.md:576
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/skills/reference-military-organization-and-rank/SKILL.md:598
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/skills/reference-military-organization-and-rank/SKILL.md:613
@@ -4676,6 +4748,8 @@
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/ledger-worlds-location/farrowharbor.md:84
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md:105
 .claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:437
+.claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:107
+.claude/story-memory/ledger-people-society-faction/azure-sky-military.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
 .claude/story-memory/ledger-people-society-faction/dark-moon-sect.md	cites_file	.claude/story-memory/ledger-people-society-faction/_index.md:46
 .claude/story-memory/ledger-people-society-faction/dark-moon-sect.md	cites_file	.claude/story-memory/ledger-people-society-faction/_index.md:95
 .claude/story-memory/ledger-people-society-faction/dark-moon-sect.md	cites_file	.claude/story-memory/ledger-people-society-faction/fallen-moon-sect.md:86
@@ -5068,6 +5142,8 @@
 .claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:81
 .claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:90
 .claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:909
+.claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:108
+.claude/story-memory/ledger-people-society-faction/nine-halls.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:13
 .claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md	cites_file	.claude/skills/reference-military-organization-and-rank/SKILL.md:598
 .claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md	cites_file	.claude/skills/reference-military-organization-and-rank/SKILL.md:620
 .claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md	cites_file	.claude/story-memory/ledger-character-hero/_index.md:120
@@ -5168,6 +5244,8 @@
 .claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md	cites_file	.claude/story-memory/ledger-worlds-location/bluecleft-mine.md:49
 .claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md	cites_file	.claude/story-memory/ledger-worlds-location/lower-road.md:50
 .claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md	cites_file	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:59
+.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:109
+.claude/story-memory/ledger-people-society-faction/redhaft-vanguard.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-society-information/_index.md	cites_file	.claude/agents/continuity-checker.md:635
 .claude/story-memory/ledger-society-information/_index.md	cites_file	.claude/commands/force-ledger-audit.md:140
 .claude/story-memory/ledger-society-information/_index.md	cites_file	.claude/commands/next-area.md:360
@@ -5290,6 +5368,9 @@
 .claude/story-memory/ledger-worlds-calendar/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:894
 .claude/story-memory/ledger-worlds-calendar/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:824
 .claude/story-memory/ledger-worlds-calendar/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:837
+.claude/story-memory/ledger-worlds-calendar/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:110
+.claude/story-memory/ledger-worlds-calendar/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
+.claude/story-memory/ledger-worlds-calendar/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:43
 .claude/story-memory/ledger-worlds-distance/_index.md	cites_file	.claude/skills/worlds-distance-law/SKILL.md:662
 .claude/story-memory/ledger-worlds-distance/_index.md	cites_file	.claude/story-memory/ledger-worlds-location/aerie-palace.md:33
 .claude/story-memory/ledger-worlds-distance/_index.md	cites_file	.claude/story-memory/ledger-worlds-location/aerie-plateau.md:88
@@ -5327,6 +5408,8 @@
 .claude/story-memory/ledger-worlds-kingdom-state/_index.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:80
 .claude/story-memory/ledger-worlds-kingdom-state/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2914
 .claude/story-memory/ledger-worlds-kingdom-state/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2927
+.claude/story-memory/ledger-worlds-kingdom-state/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:111
+.claude/story-memory/ledger-worlds-kingdom-state/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md	cites_file	.claude/skills/ledger-schema-law/SKILL.md:554
 .claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md	cites_file	.claude/story-memory/ledger-character-side/bastion-crowe.md:180
 .claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md	cites_file	.claude/story-memory/ledger-character-side/bramwell-cog.md:195
@@ -5379,6 +5462,8 @@
 .claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/ledger-worlds-location/lower-road.md:80
 .claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/ledger-worlds-location/nine-suns-continent.md:126
 .claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:340
+.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:112
+.claude/story-memory/ledger-worlds-kingdom-state/brackenhold.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-kingdom-state/cindervast.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/_index.md:41
 .claude/story-memory/ledger-worlds-kingdom-state/cindervast.md	cites_file	.claude/story-memory/ledger-worlds-location/ember-reach.md:48
 .claude/story-memory/ledger-worlds-kingdom-state/cindervast.md	cites_file	.claude/story-memory/ledger-worlds-location/ember-reach.md:73
@@ -5470,6 +5555,8 @@
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:6034
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:6051
 .claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:6704
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:113
+.claude/story-memory/ledger-worlds-location/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-location/aerie-palace.md	cites_file	.claude/story-memory/ledger-character-hero/aalia.md:895
 .claude/story-memory/ledger-worlds-location/aerie-palace.md	cites_file	.claude/story-memory/ledger-character-hero/aalia.md:984
 .claude/story-memory/ledger-worlds-location/aerie-palace.md	cites_file	.claude/story-memory/ledger-character-hero/aalia.md:991
@@ -5759,6 +5846,8 @@
 .claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:86
 .claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2848
 .claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2861
+.claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:114
+.claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/ledger-character-hero/valia.md:1112
 .claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/ledger-character-hero/valia.md:831
 .claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/ledger-character-hero/varya.md:1037
@@ -5827,6 +5916,8 @@
 .claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:40
 .claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:57
 .claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:87
+.claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:115
+.claude/story-memory/ledger-worlds-location/azure-sky-palace.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-location/barley-halt.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:117
 .claude/story-memory/ledger-worlds-location/barley-halt.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:261
 .claude/story-memory/ledger-worlds-location/barley-halt.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:8
@@ -5851,6 +5942,8 @@
 .claude/story-memory/ledger-worlds-location/bluecleft-mine.md	cites_file	.claude/story-memory/ledger-worlds-location/lower-road.md:33
 .claude/story-memory/ledger-worlds-location/bluecleft-mine.md	cites_file	.claude/story-memory/ledger-worlds-location/lower-road.md:92
 .claude/story-memory/ledger-worlds-location/bluecleft-mine.md	cites_file	.claude/story-memory/ledger-worlds-location/whistledeep-mine.md:4
+.claude/story-memory/ledger-worlds-location/bluecleft-mine.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:116
+.claude/story-memory/ledger-worlds-location/bluecleft-mine.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-location/central-highlands.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:225
 .claude/story-memory/ledger-worlds-location/central-highlands.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:53
 .claude/story-memory/ledger-worlds-location/central-highlands.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:66
@@ -6051,6 +6144,9 @@
 .claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/ledger-worlds-location/skyvein-forest.md:24
 .claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/ledger-worlds-location/stirrup-ford.md:4
 .claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:234
+.claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:117
+.claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
+.claude/story-memory/ledger-worlds-location/lower-road.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:44
 .claude/story-memory/ledger-worlds-location/lyraen-river.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/ironshore.md:23
 .claude/story-memory/ledger-worlds-location/lyraen-river.md	cites_file	.claude/story-memory/ledger-worlds-kingdom-state/saltmere.md:22
 .claude/story-memory/ledger-worlds-location/lyraen-river.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:115
@@ -6344,6 +6440,8 @@
 .claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/ledger-worlds-location/_index.md:72
 .claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/ledger-worlds-location/azure-sky-palace.md:115
 .claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:819
+.claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:118
+.claude/story-memory/ledger-worlds-location/signet-court.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
 .claude/story-memory/ledger-worlds-location/skyvein-forest.md	cites_file	.claude/story-memory/ledger-character-monster/_index.md:73
 .claude/story-memory/ledger-worlds-location/skyvein-forest.md	cites_file	.claude/story-memory/ledger-character-monster/bone-fox-kind.md:110
 .claude/story-memory/ledger-worlds-location/skyvein-forest.md	cites_file	.claude/story-memory/ledger-character-monster/crag-buck-kind.md:110
@@ -6662,6 +6760,9 @@
 .claude/story-memory/phase-section-part-chapter-area-specs/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:6757
 .claude/story-memory/phase-section-part-chapter-area-specs/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:769
 .claude/story-memory/phase-section-part-chapter-area-specs/_index.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:782
+.claude/story-memory/phase-section-part-chapter-area-specs/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:119
+.claude/story-memory/phase-section-part-chapter-area-specs/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:14
+.claude/story-memory/phase-section-part-chapter-area-specs/_index.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:45
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md	cites_file	.claude/commands/start-story.md:97
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:107
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:87
@@ -6693,6 +6794,11 @@
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:706
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:723
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:109
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:120
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:16
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:17
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:46
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:77
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md	cites_file	.claude/story-memory/ledger-people-society-faction/aster-house.md:146
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:110
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:111
@@ -6709,6 +6815,9 @@
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4481
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:650
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:667
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:18
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:47
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:78
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:116
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:101
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md	cites_file	.claude/commands/start-story.md:76
@@ -6719,6 +6828,8 @@
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:52
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4414
 .claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4435
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:15
+.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:48
 .claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2297
 .claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2306
 .claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2410
@@ -6737,6 +6848,7 @@
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:538
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:645
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json	cites_file	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:80
+.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:49
 .claude/tools/area_docx_creator.py	cites_file	.claude/commands/compile-novel.md:31
 .claude/tools/area_docx_creator.py	cites_file	.claude/commands/compile-novel.md:32
 .claude/tools/area_docx_creator.py	cites_file	.claude/commands/compile-phase.md:34
@@ -6763,6 +6875,7 @@
 .claude/tools/area_docx_creator.py	cites_file	.claude/skills/narration-novel-book-structure-law/SKILL.md:918
 .claude/tools/area_docx_creator.py	cites_file	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1618
 .claude/tools/area_docx_creator.py	cites_file	.claude/skills/worlds-calendar-law/SKILL.md:430
+.claude/tools/area_docx_creator.py	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:50
 .claude/tools/area_docx_creator.py	cites_file	.claude/tools/area_docx_creator.py:1505
 .claude/tools/area_docx_creator.py	cites_file	.claude/tools/area_docx_creator.py:6
 .claude/tools/area_docx_creator.py	cites_file	.claude/tools/area_docx_creator.py:88
@@ -6789,6 +6902,7 @@
 .claude/tools/area_md_creator.py	cites_file	.claude/skills/narration-novel-book-structure-law/SKILL.md:944
 .claude/tools/area_md_creator.py	cites_file	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1618
 .claude/tools/area_md_creator.py	cites_file	.claude/skills/worlds-calendar-law/SKILL.md:430
+.claude/tools/area_md_creator.py	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:51
 .claude/tools/area_md_creator.py	cites_file	.claude/tools/area_md_creator.py:395
 .claude/tools/area_md_creator.py	cites_file	.claude/tools/area_md_creator.py:56
 .claude/tools/area_md_creator.py	cites_file	.claude/tools/area_md_creator.py:7
@@ -6830,6 +6944,7 @@
 .claude/tools/chapter_builder.py	cites_file	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1618
 .claude/tools/chapter_builder.py	cites_file	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:998
 .claude/tools/chapter_builder.py	cites_file	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:70
+.claude/tools/chapter_builder.py	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:52
 .claude/tools/chapter_builder.py	cites_file	.claude/tools/area_docx_creator.py:12
 .claude/tools/chapter_builder.py	cites_file	.claude/tools/chapter_builder.py:50
 .claude/tools/chapter_builder.py	cites_file	.claude/tools/chapter_builder.py:51
@@ -6890,12 +7005,14 @@
 .claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/ledger-manuals/_index.md:22
 .claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/ledger-named-moves/_index.md:14
 .claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:785
+.claude/tools/manual_ledger_query.py	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:53
 .claude/tools/manual_ledger_query.py	cites_file	.claude/tools/manual_ledger_query.py:2
 .claude/tools/manual_ledger_query.py	cites_file	.claude/tools/manual_ledger_query.py:2690
 .claude/tools/manual_ledger_query.py	cites_file	.claude/tools/requirements.txt:4
 .claude/tools/requirements.txt	cites_file	.claude/commands/create-chapter.md:86
 .claude/tools/requirements.txt	cites_file	.claude/commands/start-story.md:39
 .claude/tools/requirements.txt	cites_file	.claude/skills/narration-novel-book-structure-law/SKILL.md:828
+.claude/tools/requirements.txt	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:54
 .claude/tools/reset_story.py	cites_file	.agents/skills/source-command-reset-ledgers/SKILL.md:3
 .claude/tools/reset_story.py	cites_file	.agents/skills/source-command-reset-story/SKILL.md:3
 .claude/tools/reset_story.py	cites_file	.claude/commands/clean-slate.md:22
@@ -6939,6 +7056,7 @@
 .claude/tools/saga_image_creator.py	cites_file	.claude/tools/saga_image_creator.py:23
 .github/copilot-instructions.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:100
 AGENTS.md	cites_file	.claude/guardrails/tools/guardrail-canon-graph.md:100
+AGENTS.md	cites_file	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:55
 AGENTS.md	cites_file	.github/copilot-instructions.md:3
 powerlevels.csv	cites_file	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:69
 powerlevels.csv	cites_file	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:268

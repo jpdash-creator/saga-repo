@@ -4837,6 +4837,7 @@ Part 2	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/pha
 Part 2	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:59
 Part 2	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:63
 Part 2	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:77
+Part 2	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:39
 Part 2	cites_part	.claude/tools/area_docx_creator.py:117
 Part 2	cites_part	.claude/tools/area_docx_creator.py:156
 Part 2	cites_part	.claude/tools/area_docx_creator.py:16
@@ -13346,6 +13347,7 @@ Part 30	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/ph
 Part 30	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:97
 Part 30	cites_part	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4450
 Part 30	cites_part	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4459
+Part 30	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:40
 Part 30	cites_part	.claude/tools/area_docx_creator.py:1521
 Part 30	cites_part	.claude/tools/area_docx_creator.py:1568
 Part 30	cites_part	.claude/tools/area_docx_creator.py:25
@@ -14500,6 +14502,7 @@ Part 35	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/ph
 Part 35	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:381
 Part 35	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:451
 Part 35	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:546
+Part 35	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:38
 Part 35	defines	.claude/skills/narration-content-density-law/SKILL.md
 Part 35	depends_on_hard Part 2	.claude/skills/narration-content-density-law/SKILL.md
 Part 35	depends_on_hard Part 30	.claude/skills/narration-content-density-law/SKILL.md
@@ -16609,6 +16612,8 @@ Part 38	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/ph
 Part 38	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:579
 Part 38	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:580
 Part 38	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:583
+Part 38	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:41
+Part 38	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:78
 Part 38	cites_part	.claude/tools/area_docx_creator.py:30
 Part 38	cites_part	.claude/tools/area_docx_creator.py:939
 Part 38	cites_part	.claude/tools/area_md_creator.py:21
@@ -18252,6 +18257,7 @@ Part 39	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/ph
 Part 39	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:399
 Part 39	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:335
 Part 39	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:359
+Part 39	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:36
 Part 39	cites_part	.claude/tools/reset_story.py:70
 Part 39	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39	depends_on_hard Part 16	.claude/skills/character-behavioral-synthesis-law/SKILL.md
@@ -19721,6 +19727,7 @@ Part 41	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/ph
 Part 41	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:59
 Part 41	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:8
 Part 41	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:81
+Part 41	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:42
 Part 41	cites_part	.claude/tools/area_docx_creator.py:51
 Part 41	cites_part	.claude/tools/area_docx_creator.py:60
 Part 41	cites_part	.claude/tools/chapter_builder.py:14
@@ -20356,6 +20363,7 @@ Part 43	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/ph
 Part 43	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:296
 Part 43	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:305
 Part 43	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:551
+Part 43	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:37
 Part 43	defines	.claude/skills/character-evolution-law/SKILL.md
 Part 43	depends_on_hard Part 17	.claude/skills/character-evolution-law/SKILL.md
 Part 43	depends_on_hard Part 18	.claude/skills/character-evolution-law/SKILL.md
