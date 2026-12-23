@@ -74,10 +74,10 @@ The method used for every figure in this file is stated so a second pass can be 
      closing a small household hurt; Varya's unfinished mechanism in the Peg Room (A03) counts
      under TECHNOLOGY (0.75) and LORE & WORLD-BUILDING (0.80). COMBAT (572.2 / 6,751 = 8.48%)
      sits 0.02 below the 8.50 rounding line and records as 8%.
-   - **Added at 1.1.1.002 (whole-built Chapter, 2026-12-23):** Scored as one Chapter-level unit
-     (8,601 words across 140 narrative paragraphs in 5 Area blocks: A01 1,829; A02 1,711;
-     A03 1,697; A04 1,686; A05 1,678; title block, date lines, horizontal rules and
-     `<!-- AREA NN -->` markers excluded). No combat or Named Moves occur (COMBAT 1% from
+   - **Added at 1.1.1.002 (whole-built Chapter, revised 2026-12-23):** Scored as one Chapter-level unit
+     (8,594 words across 140 narrative paragraphs in 5 Area blocks: A01 1,839; A02 1,711;
+     A03 1,697; A04 1,669; A05 1,678; title block, date lines, horizontal rules and
+     `<!-- AREA NN -->` markers excluded; replaces prior 8,601-word pass). No combat or Named Moves occur (COMBAT 1% from
      brief power-state checks, physical cart-hazard intervention in A04 and forest-edge
      caution in A05; NAMED MOVES & TECHNIQUES 0%, 0 distinct). CULTIVATION GROWTH (6%)
      captures the Level-Once qi readings and the felt Olympus Suppression Seal pressure
@@ -93,13 +93,13 @@ The method used for every figure in this file is stated so a second pass can be 
 | Area | Chapter | Words | Combat | Named Moves | Cultivation Growth | Technology | Lore & World-Building | Dialogue & Social | Information & Intrigue | Emotions | Character Development | Travel & Discovery | Political & Faction | P9 floor | Named-Move run | Date scored | Revised (Y or N) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1.1.1.001 | 6,751 | 8% | 5% | 11% | 17% | 67% | 37% | 9% | 27% | 9% | 2% | 21% | AT OR ABOVE (10 meaningful; primary Lore 67%) | 0 (2 distinct) | 2026-12-23 | N |
-| 1.1.1.002 (whole-built Chapter, 5 Area blocks) | 1.1.1.002 | 8,601 | 1% | 0% | 6% | 13% | 59% | 38% | 10% | 27% | 16% | 4% | 2% | AT OR ABOVE (7 meaningful; primary Lore 59%) | 1 (0 distinct) | 2026-12-23 | N |
+| 1.1.1.002 (whole-built Chapter, 5 Area blocks) | 1.1.1.002 | 8,594 | 1% | 0% | 6% | 13% | 59% | 38% | 10% | 27% | 16% | 4% | 2% | AT OR ABOVE (7 meaningful; primary Lore 59%) | 1 (0 distinct) | 2026-12-23 | Y |
 
 ---
 
 ## Section 1 running aggregate
 
-Two completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words) and `1.1.1.002` (5 Area blocks, 8,601 words) — 15,352 words total across 9 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
+Two completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words) and `1.1.1.002` (5 Area blocks, 8,594 words, revised) — 15,345 words total across 9 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
 
 **Enforcement grain.** Part 35's pyramid puts **Level 2 (Area) at record-and-display with no
 enforcement**, and **CDL2-P3** frees individual Areas from carrying any specific percentage.
@@ -181,4 +181,4 @@ projected figures show direction, not fact.
 | Date | Area added | Areas scored | Section words | Note |
 |---|---|---|---|---|
 | 2026-12-23 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1 unit (4 Area blocks) | 6,751 | First scored Chapter of Section 1 (provisional aggregate); A01 1,729 / A02 1,680 / A03 1,680 / A04 1,662; 2 distinct Named Moves (*Burnished Envelop*, *Practised Hand*); COMBAT 8.48% rounds to 8%. |
-| 2026-12-23 | 1.1.1.002 (whole-built Chapter, 5 Area blocks) | 2 units (9 Area blocks) | 15,352 | Second scored Chapter of Section 1 (non-provisional aggregate); A01 1,829 / A02 1,711 / A03 1,697 / A04 1,686 / A05 1,678; 0 distinct Named Moves (run = 1); Lore & World-Building moves to ON TRACK (63%). |
+| 2026-12-23 | 1.1.1.002 (whole-built Chapter, 5 Area blocks, revised) | 2 units (9 Area blocks) | 15,345 | Revised second scored Chapter of Section 1 (replaces prior 8,601-word pass; non-provisional aggregate); A01 1,839 / A02 1,711 / A03 1,697 / A04 1,669 / A05 1,678; 0 distinct Named Moves (run = 1); Lore & World-Building ON TRACK (63%). |
