@@ -72,6 +72,11 @@ does not fan out; it runs in parallel with the audit and scorer lanes, as `/next
 
 ## Sequence
 
+In Gate 2 mode, return direct read evidence and changed ledger ranges to the command that owns the
+gate, per `guardrails/audit/guardrail-forced-read-discipline.md`. In standalone mode, including when
+repairing an incomplete Gate 2, return reconciliation evidence without publishing a completed
+Chapter read batch: ledger repair alone does not complete the other Gate 2 lanes.
+
 Steps 1 to 5 are standalone mode; Gate 2 mode follows them.
 
 1. Invoke **continuity-checker** to read every `.claude/story-memory/ledger-*/` folder and

@@ -46,13 +46,15 @@ Your required reads are extensive, and the guardrail files, canon-manifest files
 consolidated skills, ledger entity files and written Area files have no dependency between
 them: batch them into a single message with multiple Read/Grep/Glob calls, per
 `guardrails/commands/guardrail-plan-then-auto-execution.md`, which owns the parallel-execution
-mandate. Every mandatory read — including all three forced-read checkpoints — still happens,
-from disk (the manifest read is the targeted read defined below). **At Gate 1, canon skills and
+mandate. All three manifest checkpoints still read from disk (the targeted read defined below).
+**At Gate 1, canon skills and
 ledgers are read by the routed rule** (`guardrails/audit/guardrail-forced-read-discipline.md`,
 section "Gate 1 source reads", Author ruling, 2026-12-14): the manifest and index route each scene
 and check to the governing sections and ledger records, whole documents are read only on the three
 expansion triggers, and the report carries the Source Map. At Gate 2, every Part skill and every
-ledger checked is read in full.
+ledger checked needs full-file coverage. At Gate 1 and Gate 2 count prior coverage only under the
+verified-read rule in `guardrails/audit/guardrail-forced-read-discipline.md`; record direct reads and
+verified reuse in the Source Map and return both to the orchestrator.
 
 **Stop rule.** No mandatory read (for Gate 1, the routed sections, records and expansions) is
 skipped or cut down to make room. If your reads do not fit, stop and report
@@ -101,7 +103,8 @@ Each checkpoint read is **targeted**: `dependency-graph.json`, `domain-map.json`
 `ledger-architecture-map.json` in full (about 4300 lines together), and `skill-index.json`
 only for the Part and Area rows the Area touches. It is still a real re-read from disk every
 time, never from memory. Skills and ledgers follow "Gate 1 source reads" at checkpoints 1 and 2,
-and are read in full at checkpoint 3 (Gate 2).
+and need whole-file coverage at checkpoint 3 (Gate 2). The verified-read rule applies only at the
+two gates, not to the direct manifest read or the Pre-Area checkpoint.
 
 Skipping any of these three, or substituting memory for a fresh read, is itself a blocking
 Critical Violation — not a shortcut you're permitted to take because "nothing's changed

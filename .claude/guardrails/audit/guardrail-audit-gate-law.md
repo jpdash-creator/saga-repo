@@ -193,7 +193,9 @@ after the files and every Gate 2 lane, the orchestrating command updates and rev
   that affects the chapter, and reports a Source Map with every expansion highlighted. The rule is owned
   by `.claude/guardrails/audit/guardrail-forced-read-discipline.md`, "Gate 1 source reads". The
   orchestrating command passes the checker the list of canon files changed since the Chapter Spec's
-  `Confirmed` date, as that section sets out.
+  `Confirmed` date, as that section sets out. At either gate, a prior source read counts only under
+  that guardrail's verified-read rule; manifests, live inputs, and full-source escalations stay direct.
+  After completed Gate 2 lanes, the orchestrator appends the verified-read batch before graph refresh.
 - **Full-Canon Named-Result Check.** Every audit pass evaluates all applicable Parts
   (currently 2–33 and 35–45 (Part 45 registered, 2026-10-19)) by name — Triggered / Not Triggered / N/A. Silent omission of any Part is itself a POST-AUDIT
   FAIL. (Author ruling, 2026-10-18) The pass that names every Part is the first full audit of a draft and any full re-run; a re-audit after fixes names the checks it re-ran and carries the others from the first full audit (section "Re-audit after fixes").

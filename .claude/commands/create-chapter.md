@@ -164,6 +164,11 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
 
 ## Sequence
 
+Use the verified-read rule in `guardrails/audit/guardrail-forced-read-discipline.md` at Gate 1 and the
+independent Gate 2 audit. Pass the checker prior routing, blob checks and the last Gate 2 ledger changes;
+read live inputs and full-source escalations directly. After Gate 2 lanes return, append direct read
+evidence and invalidations to the tracked batch before graph refresh; do not publish on an incomplete gate.
+
 0. **Decision Consultation Gate** (`narration-novel-creative-flexibility-law` Area 19, Exhaustive Clarity
    Mandate) and the **build-plan confirmation.** Before any drafting, run the consultation across the whole
    Chapter:
@@ -369,7 +374,7 @@ drafting precedes editing; editing precedes measuring; the Gate 1 audit precedes
    with `refused:` when the pair is not found). Hand the printed result to the Step 8 audit lane, which holds
    no shell.
 8. **Gate 2 (three parallel lanes, one message).**
-   - **Post-Write Audit** (continuity-checker, independent fresh forced-read, checkpoint 3 of 3): Completeness
+   - **Post-Write Audit** (continuity-checker, independent manifest read and source coverage, checkpoint 3 of 3): Completeness
      Indicator (Block A) and Tier Scope Brackets (Block B); checks the printed path against the Chapter's
      position (`.../phase-P/section-S/part-N/Chapter NNN - <Chapter Name>.md` and `.docx`, and no Area file
      exists for it), the opening date line of the written `.md` against the date line confirmed at Gate 1,

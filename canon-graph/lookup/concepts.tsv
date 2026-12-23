@@ -21,8 +21,8 @@
 /find search scope: Areas, whole-built Chapters and ledgers	cites Part 2 Novel Book Structure Law	.claude/commands/find.md:24
 /find search scope: Areas, whole-built Chapters and ledgers	references Archive folder	.claude/commands/find.md:24
 /find search scope: Areas, whole-built Chapters and ledgers	stated-at	.claude/commands/find.md:24
-/next-area cycles strictly sequential, never batched	references /next-area	.claude/commands/redraft-chapter.md:77
-/next-area cycles strictly sequential, never batched	stated-at	.claude/commands/redraft-chapter.md:77
+/next-area cycles strictly sequential, never batched	references /next-area	.claude/commands/redraft-chapter.md:81
+/next-area cycles strictly sequential, never batched	stated-at	.claude/commands/redraft-chapter.md:81
 1(a) Prediction, then proof	cites L28-HUMIL The Dying Demonstration (Signature)	.claude/story-memory/ledger-character-side/bramwell-cog.md:64
 1(a) Prediction, then proof	stated-at	.claude/story-memory/ledger-character-side/bramwell-cog.md:64
 1(b) Sentences are captions on present objects	references Abstract scenes (funeral, judgement, refusal) route to author ruling	.claude/story-memory/ledger-character-side/bramwell-cog.md
@@ -1678,9 +1678,9 @@ ALCA Mode B lane (AL-1 to AL-10)	implements guardrail-alca.md	.claude/commands/r
 ALCA Mode B lane (AL-1 to AL-10)	stated-at	.claude/commands/run-canon-audit.md:60
 ALCA audit	stated-at	.agents/skills/source-command-run-canon-audit/SKILL.md:3
 ALCA dimension AL-10 Lore Completeness	stated-at	.claude/story-memory/ledger-worlds-location/gale-kingdom.md:93
-ALCA ledger/rule correctness audit	cites guardrail-alca.md	.claude/agents/continuity-checker.md:572
-ALCA ledger/rule correctness audit	shares_data_with ledger-worlds-calendar index (Threshold D-1)	.claude/agents/continuity-checker.md:572
-ALCA ledger/rule correctness audit	stated-at	.claude/agents/continuity-checker.md:572
+ALCA ledger/rule correctness audit	cites guardrail-alca.md	.claude/agents/continuity-checker.md:575
+ALCA ledger/rule correctness audit	shares_data_with ledger-worlds-calendar index (Threshold D-1)	.claude/agents/continuity-checker.md:575
+ALCA ledger/rule correctness audit	stated-at	.claude/agents/continuity-checker.md:575
 ALCA: Action-Law / Ledger Correctness Audit	references /force-ledger-audit	.claude/guardrails/audit/guardrail-alca.md:1
 ALCA: Action-Law / Ledger Correctness Audit	references 10 ALCA dimensions AL-1 to AL-10	.claude/guardrails/audit/guardrail-alca.md:1
 ALCA: Action-Law / Ledger Correctness Audit	references ALCA Mode A reactive and Mode B Section-end	.claude/guardrails/audit/guardrail-alca.md:1
@@ -2051,10 +2051,10 @@ Aerion the First-Winged (Gale founder)	rationale_for Gale Ascent and Festival (M
 Aerion the First-Winged (Gale founder)	references Gale Oath-Binding (oral Founding Oath)	.claude/story-memory/ledger-worlds-location/gale-kingdom.md:106
 Aerion the First-Winged (Gale founder)	stated-at	.claude/story-memory/ledger-worlds-location/gale-kingdom.md:106
 Aerion's Landing Stone	stated-at	.claude/story-memory/ledger-worlds-location/aerie-palace.md:76
-Affected Gate 2 lanes (audit, reconciliation, scorer)	cites Part 38 Story Specification Law	.claude/commands/revise-chapter.md:155
-Affected Gate 2 lanes (audit, reconciliation, scorer)	references /force-ledger-audit	.claude/commands/revise-chapter.md:155
-Affected Gate 2 lanes (audit, reconciliation, scorer)	references area-scorer	.claude/commands/revise-chapter.md:155
-Affected Gate 2 lanes (audit, reconciliation, scorer)	stated-at	.claude/commands/revise-chapter.md:155
+Affected Gate 2 lanes (audit, reconciliation, scorer)	cites Part 38 Story Specification Law	.claude/commands/revise-chapter.md:160
+Affected Gate 2 lanes (audit, reconciliation, scorer)	references /force-ledger-audit	.claude/commands/revise-chapter.md:160
+Affected Gate 2 lanes (audit, reconciliation, scorer)	references area-scorer	.claude/commands/revise-chapter.md:160
+Affected Gate 2 lanes (audit, reconciliation, scorer)	stated-at	.claude/commands/revise-chapter.md:160
 Affiliation Agreement Ledger template	cites Part 23 Affiliation Law	.claude/skills/ledger-schema-law/SKILL.md:1396
 Affiliation Agreement Ledger template	stated-at	.claude/skills/ledger-schema-law/SKILL.md:1396
 Affiliation CSS consequence triggers and long-tail effects	cites Part 27 Character Consequence Law	.claude/skills/society-affiliation-law/SKILL.md:1256
@@ -2194,7 +2194,7 @@ Age-band crossing YC-1 to YC-2	references Five child anchors (hunger, kite, lite
 Age-band crossing YC-1 to YC-2	references The storm-kite	.claude/story-memory/ledger-character-hero/aegon.md:1103
 Age-band crossing YC-1 to YC-2	stated-at	.claude/story-memory/ledger-character-hero/aegon.md:1103
 Agent memory	stated-at	.agents/skills/source-command-hard-reset/SKILL.md:3
-Agent memory hygiene (.claude/agent-memory/continuity-checker/)	stated-at	.claude/agents/continuity-checker.md:803
+Agent memory hygiene (.claude/agent-memory/continuity-checker/)	stated-at	.claude/agents/continuity-checker.md:806
 Agents assign Tier C and D; A, B and sentient built with author	references Route 1 and Route 2 registration (Rule 40.6.3.1)	.claude/skills/character-monster-law/SKILL.md:231
 Agents assign Tier C and D; A, B and sentient built with author	stated-at	.claude/skills/character-monster-law/SKILL.md:231
 Agents hold no AskUserQuestion; route to orchestrating command	references area-maker (inferred)	.claude/guardrails/quality/guardrail-threshold-consultation.md:44
@@ -2380,7 +2380,7 @@ Apex Factions (FPT-15+)	stated-at	.claude/skills/society-faction-law/SKILL.md:92
 Apex and Primordial affiliation (Rule 24.1.1)	cites Part 22 Faction Law	.claude/skills/society-affiliation-law/SKILL.md:1345
 Apex and Primordial affiliation (Rule 24.1.1)	cites Part 28 Novel Creative Flexibility Law	.claude/skills/society-affiliation-law/SKILL.md:1345
 Apex and Primordial affiliation (Rule 24.1.1)	stated-at	.claude/skills/society-affiliation-law/SKILL.md:1345
-Append-only drift log: Character Ledger Sections 11 and 12	stated-at	.claude/agents/continuity-checker.md:596
+Append-only drift log: Character Ledger Sections 11 and 12	stated-at	.claude/agents/continuity-checker.md:599
 Appendix A - Cross-References	cites guardrails/audit/guardrail-audit-gate-law.md	.claude/skills/narration-novel-macro-story-law/SKILL.md:872
 Appendix A - Cross-References	cites ledger-schema-law (SOFT cross-reference)	.claude/skills/narration-novel-macro-story-law/SKILL.md:872
 Appendix A - Cross-References	cites worlds-calendar-law (HARD cross-reference)	.claude/skills/narration-novel-macro-story-law/SKILL.md:872
@@ -2530,22 +2530,22 @@ Archive later files as non-canonical, never delete	cites Part 2 Novel Book Struc
 Archive later files as non-canonical, never delete	references /chapter-builder	.claude/commands/rewind-to.md:36
 Archive later files as non-canonical, never delete	references /restore-archive	.claude/commands/rewind-to.md:36
 Archive later files as non-canonical, never delete	stated-at	.claude/commands/rewind-to.md:36
-Archive old area pair then write with --overwrite	cites Part 2 Novel Book Structure Law	.claude/commands/revise-area.md:134
-Archive old area pair then write with --overwrite	references area_docx_creator.py assemble	.claude/commands/revise-area.md:134
-Archive old area pair then write with --overwrite	references area_md_creator.py	.claude/commands/revise-area.md:134
-Archive old area pair then write with --overwrite	shares_data_with Section and Phase epigraph lines, author-only	.claude/commands/revise-area.md:134
-Archive old area pair then write with --overwrite	stated-at	.claude/commands/revise-area.md:134
-Archive old pair, write with --overwrite, read back with check	cites guardrail-authorized-scripts-only.md (inferred)	.claude/commands/revise-chapter.md:138
-Archive old pair, write with --overwrite, read back with check	references chapter_builder.py measure script	.claude/commands/revise-chapter.md:138
-Archive old pair, write with --overwrite, read back with check	stated-at	.claude/commands/revise-chapter.md:138
+Archive old area pair then write with --overwrite	cites Part 2 Novel Book Structure Law	.claude/commands/revise-area.md:139
+Archive old area pair then write with --overwrite	references area_docx_creator.py assemble	.claude/commands/revise-area.md:139
+Archive old area pair then write with --overwrite	references area_md_creator.py	.claude/commands/revise-area.md:139
+Archive old area pair then write with --overwrite	shares_data_with Section and Phase epigraph lines, author-only	.claude/commands/revise-area.md:139
+Archive old area pair then write with --overwrite	stated-at	.claude/commands/revise-area.md:139
+Archive old pair, write with --overwrite, read back with check	cites guardrail-authorized-scripts-only.md (inferred)	.claude/commands/revise-chapter.md:143
+Archive old pair, write with --overwrite, read back with check	references chapter_builder.py measure script	.claude/commands/revise-chapter.md:143
+Archive old pair, write with --overwrite, read back with check	stated-at	.claude/commands/revise-chapter.md:143
 Archiving prose is a plain file move	conceptually_related_to Creating an additional script is a Tier 0 Critical Violation	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:63
 Archiving prose is a plain file move	stated-at	.claude/guardrails/tools/guardrail-authorized-scripts-only.md:63
 Are the elders the hall masters of the delegation model (open item 14)	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:180
 Area (the written unit)	stated-at	.agents/skills/source-command-next-area/SKILL.md:3
-Area / Chapter flow review instance (Check 16-J)	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:135
-Area / Chapter flow review instance (Check 16-J)	implements Gate 1 Check #16	.claude/agents/continuity-checker.md:135
-Area / Chapter flow review instance (Check 16-J)	references /revise-area	.claude/agents/continuity-checker.md:135
-Area / Chapter flow review instance (Check 16-J)	stated-at	.claude/agents/continuity-checker.md:135
+Area / Chapter flow review instance (Check 16-J)	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:138
+Area / Chapter flow review instance (Check 16-J)	implements Gate 1 Check #16	.claude/agents/continuity-checker.md:138
+Area / Chapter flow review instance (Check 16-J)	references /revise-area	.claude/agents/continuity-checker.md:138
+Area / Chapter flow review instance (Check 16-J)	stated-at	.claude/agents/continuity-checker.md:138
 Area 01 Behavioral Plan	references B39-L04-CHRONIC-99 heat and stillness	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:212
 Area 01 Behavioral Plan	references B39-L13-LOYAL-01 the presence (immutable)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:212
 Area 01 Behavioral Plan	references B39-L19-PLACE-99 the open air (immutable)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:212
@@ -3410,7 +3410,7 @@ Area breakdown (Areas 01 to 06)	references Area 04: Hands at the Yard Door	.clau
 Area breakdown (Areas 01 to 06)	references Area 05: The Round at Mid-Morning	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:678
 Area breakdown (Areas 01 to 06)	references Area 06: What the Marshal Brought	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:678
 Area breakdown (Areas 01 to 06)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:678
-Area date line	stated-at	.claude/commands/next-area.md:325
+Area date line	stated-at	.claude/commands/next-area.md:330
 Area draft cap: 72 percent of 3,000-word target	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:56
 Area flow review (16-J)	references Gate 1 Check #16	.claude/guardrails/quality/guardrail-tier0-narrative-quality.md:76
 Area flow review (16-J)	stated-at	.claude/guardrails/quality/guardrail-tier0-narrative-quality.md:76
@@ -3423,8 +3423,8 @@ Area size 1600/1800/2000, passing 1280 to 2400 words	cites guardrail-threshold-c
 Area size 1600/1800/2000, passing 1280 to 2400 words	stated-at	.claude/commands/next-area.md:86
 Area size range	conceptually_related_to Area as the written unit (a scene or one portion of a scene)	.agents/skills/narration-novel-book-structure-law/SKILL.md:3
 Area size range	stated-at	.agents/skills/narration-novel-book-structure-law/SKILL.md:3
-Area size range 1,280 to 2,400 words (blocking outside)	cites guardrail-threshold-consultation	.claude/commands/revise-area.md:69
-Area size range 1,280 to 2,400 words (blocking outside)	stated-at	.claude/commands/revise-area.md:69
+Area size range 1,280 to 2,400 words (blocking outside)	cites guardrail-threshold-consultation	.claude/commands/revise-area.md:74
+Area size range 1,280 to 2,400 words (blocking outside)	stated-at	.claude/commands/revise-area.md:74
 Area size range 1,280 to 2,400 words (blocking)	cites Part 2 Novel Book Structure Law	.claude/skills/narration-novel-thematic-law/SKILL.md:142
 Area size range 1,280 to 2,400 words (blocking)	cites guardrail-threshold-consultation	.claude/skills/narration-novel-thematic-law/SKILL.md:142
 Area size range 1,280 to 2,400 words (blocking)	stated-at	.claude/skills/narration-novel-thematic-law/SKILL.md:142
@@ -3447,8 +3447,8 @@ Area window (Part 2 Rule P2-Area-1)	stated-at	.claude/commands/load-canon.md:76
 Area-block consultation: anchors, opening, closing, pacing, size, stretch	cites Part 2 Novel Book Structure Law	.claude/commands/chapter-spec.md:338
 Area-block consultation: anchors, opening, closing, pacing, size, stretch	references Opening and closing type fixed lists	.claude/commands/chapter-spec.md:338
 Area-block consultation: anchors, opening, closing, pacing, size, stretch	stated-at	.claude/commands/chapter-spec.md:338
-Area-to-Area carry-over (Rule P2-Area-2)	references Area / Chapter flow review instance (Check 16-J)	.claude/agents/continuity-checker.md:503
-Area-to-Area carry-over (Rule P2-Area-2)	stated-at	.claude/agents/continuity-checker.md:503
+Area-to-Area carry-over (Rule P2-Area-2)	references Area / Chapter flow review instance (Check 16-J)	.claude/agents/continuity-checker.md:506
+Area-to-Area carry-over (Rule P2-Area-2)	stated-at	.claude/agents/continuity-checker.md:506
 Area-to-Area carry-over and varied openings	conceptually_related_to AREA PLAN block template (inferred)	.claude/agents/outline-planner.md:197
 Area-to-Area carry-over and varied openings	stated-at	.claude/agents/outline-planner.md:197
 Area-to-Area carry-over rule	cites Part 2 Novel Book Structure Law	.claude/agents/area-maker.md:250
@@ -3630,8 +3630,8 @@ Author address ruling of 2026-10-18 (no acknowledgment, wind-names or office-nou
 Author address ruling of 2026-10-18 (no acknowledgment, wind-names or office-noun vocatives)	stated-at	.claude/story-memory/ledger-character-hero/_index.md:84
 Author approves and owns the calibration set	stated-at	.claude/story-memory/calibration/README.md:32
 Author choice per departure: amend the plan or leave original as baseline	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:1429
-Author confirms in words before writing to Novel-Part folder	semantically_similar_to [CONFIRM SPEC] / [REVISE SPEC] / [SKIP SPEC]; planner never self-confirms (inferred)	.claude/commands/chapter-builder.md:78
-Author confirms in words before writing to Novel-Part folder	stated-at	.claude/commands/chapter-builder.md:78
+Author confirms in words before writing to Novel-Part folder	semantically_similar_to [CONFIRM SPEC] / [REVISE SPEC] / [SKIP SPEC]; planner never self-confirms (inferred)	.claude/commands/chapter-builder.md:83
+Author confirms in words before writing to Novel-Part folder	stated-at	.claude/commands/chapter-builder.md:83
 Author direction: slowly learns stillness as he gains power	rationale_for L01-STILL-02 never entirely still (Signature)	.claude/story-memory/ledger-character-hero/aegon.md:1004
 Author direction: slowly learns stillness as he gains power	stated-at	.claude/story-memory/ledger-character-hero/aegon.md:1004
 Author directive 2026-10-16: no contractions, full sentences, levels known	cites Part 29 Dialogue and Social Interaction Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:497
@@ -5816,9 +5816,9 @@ Brannic Ost Side Character Ledger v1.0	stated-at	.claude/story-memory/ledger-cha
 Brawnhaft (MV-INT-HAL-011-01)	references MAN-INT-HAL-011	.claude/story-memory/ledger-named-moves/_index.md
 Brawnhaft (MV-INT-HAL-011-01)	shares_data_with moves/<grade>/<WPN>.csv	.claude/story-memory/ledger-named-moves/_index.md
 Brawnhaft (MV-INT-HAL-011-01)	stated-at	.claude/story-memory/ledger-named-moves/_index.md
-Break rule and date lines	references Gate 1 Check #11	.claude/agents/continuity-checker.md:163
-Break rule and date lines	references Gate 1 Check #12	.claude/agents/continuity-checker.md:163
-Break rule and date lines	stated-at	.claude/agents/continuity-checker.md:163
+Break rule and date lines	references Gate 1 Check #11	.claude/agents/continuity-checker.md:166
+Break rule and date lines	references Gate 1 Check #12	.claude/agents/continuity-checker.md:166
+Break rule and date lines	stated-at	.claude/agents/continuity-checker.md:166
 Breakthrough Amplification (16.6)	references Part 3 Area 4 Realm Transition	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:2096
 Breakthrough Amplification (16.6)	references Part 3 Area 7 Power Comparison	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:2096
 Breakthrough Amplification (16.6)	stated-at	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:2096
@@ -5839,8 +5839,8 @@ Broad, unhurried, spine of long drill; wind stirs dust at his steps	stated-at	.c
 Broken Oath	cites Part 25 Culture and Social Law	.claude/skills/character-consequence-law/SKILL.md:223
 Broken Oath	stated-at	.claude/skills/character-consequence-law/SKILL.md:223
 Build mode by-area	stated-at	.agents/skills/source-command-next-chapter/SKILL.md:3
-Build mode whole redraft via one /create-chapter run	references /create-chapter	.claude/commands/redraft-chapter.md:47
-Build mode whole redraft via one /create-chapter run	stated-at	.claude/commands/redraft-chapter.md:47
+Build mode whole redraft via one /create-chapter run	references /create-chapter	.claude/commands/redraft-chapter.md:51
+Build mode whole redraft via one /create-chapter run	stated-at	.claude/commands/redraft-chapter.md:51
 Build mode whole, Chapter pacing Medium	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:639
 Build mode whole, Chapter pacing Medium	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:639
 Build mode whole; pacing Medium; size target 24,000 words, 72 percent cap	conceptually_related_to Chapter Spec 009: The Pass Holds (1.1.1.009, CONFIRMED v1.0)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:48
@@ -6068,8 +6068,8 @@ CC-Class Stratum 2	stated-at	.claude/story-memory/ledger-character-side/maren-co
 CC-Class Stratum 2 (derived)	cites Part 16 What is a Character Law	.claude/story-memory/ledger-character-side/magnus-dalsen.md:49
 CC-Class Stratum 2 (derived)	stated-at	.claude/story-memory/ledger-character-side/magnus-dalsen.md:49
 CCIA audit	stated-at	.agents/skills/source-command-run-canon-audit/SKILL.md:3
-CCIA governance audit	cites guardrail-ccia.md	.claude/agents/continuity-checker.md:567
-CCIA governance audit	stated-at	.claude/agents/continuity-checker.md:567
+CCIA governance audit	cites guardrail-ccia.md	.claude/agents/continuity-checker.md:570
+CCIA governance audit	stated-at	.claude/agents/continuity-checker.md:570
 CCIA lane (governance, docs-page check)	implements guardrail-ccia.md	.claude/commands/run-canon-audit.md:52
 CCIA lane (governance, docs-page check)	stated-at	.claude/commands/run-canon-audit.md:52
 CCIA: audits the governance system, 7 dimensions, docs page check	references /run-canon-audit	.claude/guardrails/audit/guardrail-ccia.md:6
@@ -6545,8 +6545,8 @@ Calendar containment by spec hierarchy	references Part 38 Story Specification La
 Calendar containment by spec hierarchy	references The date line (Part 41 Area 5)	.claude/skills/narration-novel-macro-story-law/SKILL.md:274
 Calendar containment by spec hierarchy	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:274
 Calendar ledger	cites Part 41 Calendar Law	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:66
-Calendar ledger	conceptually_related_to Nine Suns calendar (Year 1247, Phase Day 1 = Ilovany, Orvil, Day 1; 365 Saha days of 26 hours) (inferred)	.claude/commands/force-ledger-audit.md:95
-Calendar ledger	stated-at	.claude/commands/force-ledger-audit.md:95
+Calendar ledger	conceptually_related_to Nine Suns calendar (Year 1247, Phase Day 1 = Ilovany, Orvil, Day 1; 365 Saha days of 26 hours) (inferred)	.claude/commands/force-ledger-audit.md:100
+Calendar ledger	stated-at	.claude/commands/force-ledger-audit.md:100
 Calendar ledger	stated-at	.claude/guardrails/ledger/guardrail-ledger-schema-law.md:66
 Calendar ledger Total Entries set to 0 by hand	shares_data_with Calendar ledger Current Position block	.claude/commands/reset-ledgers.md:56
 Calendar ledger Total Entries set to 0 by hand	stated-at	.claude/commands/reset-ledgers.md:56
@@ -6560,9 +6560,9 @@ Calendar ledger ledger-worlds-calendar/_index.md, 21st folder (Rules 41.9.1.1-2)
 Calendar ledger ledger-worlds-calendar/_index.md, 21st folder (Rules 41.9.1.1-2)	references Planned windows table, Phase and Section only (Rule 41.9.3.1)	.claude/skills/worlds-calendar-law/SKILL.md:376
 Calendar ledger ledger-worlds-calendar/_index.md, 21st folder (Rules 41.9.1.1-2)	references Recorded Events Log tables, Y.M.D / PD N (Rules 41.9.2.1-3)	.claude/skills/worlds-calendar-law/SKILL.md:376
 Calendar ledger ledger-worlds-calendar/_index.md, 21st folder (Rules 41.9.1.1-2)	stated-at	.claude/skills/worlds-calendar-law/SKILL.md:376
-Calendar ledger rebuild from date lines	cites Part 41 Calendar Law	.claude/commands/force-ledger-audit.md:95
-Calendar ledger rebuild from date lines	shares_data_with Area date line	.claude/commands/force-ledger-audit.md:95
-Calendar ledger rebuild from date lines	stated-at	.claude/commands/force-ledger-audit.md:95
+Calendar ledger rebuild from date lines	cites Part 41 Calendar Law	.claude/commands/force-ledger-audit.md:100
+Calendar ledger rebuild from date lines	shares_data_with Area date line	.claude/commands/force-ledger-audit.md:100
+Calendar ledger rebuild from date lines	stated-at	.claude/commands/force-ledger-audit.md:100
 Calendar one-owner rule: ledger owns recorded dates	cites Part 38 Story Specification Law	.claude/skills/ledger-schema-law/SKILL.md:1825
 Calendar one-owner rule: ledger owns recorded dates	implements One owner for a fact held in two places	.claude/skills/ledger-schema-law/SKILL.md:1825
 Calendar one-owner rule: ledger owns recorded dates	stated-at	.claude/skills/ledger-schema-law/SKILL.md:1825
@@ -6573,8 +6573,8 @@ Calendar rewind on archived or revised Area	stated-at	.claude/skills/ledger-sche
 Calendar rollback on archived or revised Area (Rule 41.9.5.2)	references /revise-area	.claude/skills/worlds-calendar-law/SKILL.md:416
 Calendar rollback on archived or revised Area (Rule 41.9.5.2)	references /rewind-to	.claude/skills/worlds-calendar-law/SKILL.md:416
 Calendar rollback on archived or revised Area (Rule 41.9.5.2)	stated-at	.claude/skills/worlds-calendar-law/SKILL.md:416
-Calendar rules R1-R6 per date segment	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:167
-Calendar rules R1-R6 per date segment	stated-at	.claude/agents/continuity-checker.md:167
+Calendar rules R1-R6 per date segment	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:170
+Calendar rules R1-R6 per date segment	stated-at	.claude/agents/continuity-checker.md:170
 Calendar update protocol (new row at Gate 2 after CONFIRM WRITE)	cites Part 38 Story Specification Law	.claude/story-memory/ledger-worlds-calendar/_index.md:35
 Calendar update protocol (new row at Gate 2 after CONFIRM WRITE)	references /force-ledger-audit	.claude/story-memory/ledger-worlds-calendar/_index.md:35
 Calendar update protocol (new row at Gate 2 after CONFIRM WRITE)	references /reset-story	.claude/story-memory/ledger-worlds-calendar/_index.md:35
@@ -6596,11 +6596,11 @@ Calendar window: Phase Day 9, 12, 14 of Year 1247	cites Part 41 Calendar Law	.cl
 Calendar window: Phase Day 9, 12, 14 of Year 1247	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:24
 Calendar window: Year 1247 Ilovany Day 1 to Day 3	implements Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:24
 Calendar window: Year 1247 Ilovany Day 1 to Day 3	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:24
-Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	cites Part 40 Monster Law	.claude/commands/next-area.md:331
-Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	shares_data_with Calendar ledger	.claude/commands/next-area.md:331
-Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	shares_data_with ledger-named-items register	.claude/commands/next-area.md:331
-Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	shares_data_with ledger-named-moves register	.claude/commands/next-area.md:331
-Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	stated-at	.claude/commands/next-area.md:331
+Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	cites Part 40 Monster Law	.claude/commands/next-area.md:336
+Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	shares_data_with Calendar ledger	.claude/commands/next-area.md:336
+Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	shares_data_with ledger-named-items register	.claude/commands/next-area.md:336
+Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	shares_data_with ledger-named-moves register	.claude/commands/next-area.md:336
+Calendar, Tier D, Named items, Named Moves and Monsters hand-offs	stated-at	.claude/commands/next-area.md:336
 Calendar: flashback Phase Day -19; Court day Phase Day 2	cites Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:791
 Calendar: flashback Phase Day -19; Court day Phase Day 2	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:791
 Calibration Passages folder (checker test set)	references Author approves and owns the calibration set	.claude/story-memory/calibration/README.md:3
@@ -6747,7 +6747,7 @@ Canon decisions: has killed; hour predates crown; Valia knows all but the words	
 Canon decisions: has killed; hour predates crown; Valia knows all but the words	stated-at	.claude/story-memory/ledger-character-hero/varys.md:631
 Canon layer	stated-at	.agents/skills/source-command-reset-story/SKILL.md:3
 Canon manifest	stated-at	.agents/skills/source-command-load-canon/SKILL.md:3
-Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	stated-at	.claude/agents/continuity-checker.md:100
+Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	stated-at	.claude/agents/continuity-checker.md:102
 Canon manifest: dependency-graph.json, domain-map.json, ledger-architecture-map.json, skill-index.json	stated-at	.claude/guardrails/audit/guardrail-forced-read-discipline.md:22
 Canon scorecard coverage inventory: every .claude file in one weighted category	references /run-canon-audit	.claude/guardrails/audit/guardrail-canon-scorecard.md:11
 Canon scorecard coverage inventory: every .claude file in one weighted category	references ALCA: Action-Law / Ledger Correctness Audit	.claude/guardrails/audit/guardrail-canon-scorecard.md:11
@@ -7530,9 +7530,9 @@ Chapter Spec P1 S1 Part1 Ch008 The Hour Nobody Watches	stated-at	.claude/story-m
 Chapter Spec Phase 1 Section 1 Part 1 Chapter 001	stated-at	.claude/story-memory/ledger-character-hero/varya.md:1038
 Chapter Spec asks per person whether to mention the level	shares_data_with Chapter Spec level table (Mention and level-last-shown columns)	.claude/guardrails/quality/guardrail-level-once.md:20
 Chapter Spec asks per person whether to mention the level	stated-at	.claude/guardrails/quality/guardrail-level-once.md:20
-Chapter Spec audit scope	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:713
-Chapter Spec audit scope	references Engagement Ledger (anchors, pairings, Open/Shut/Barred bands, offsets)	.claude/agents/continuity-checker.md:713
-Chapter Spec audit scope	stated-at	.claude/agents/continuity-checker.md:713
+Chapter Spec audit scope	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:716
+Chapter Spec audit scope	references Engagement Ledger (anchors, pairings, Open/Shut/Barred bands, offsets)	.claude/agents/continuity-checker.md:716
+Chapter Spec audit scope	stated-at	.claude/agents/continuity-checker.md:716
 Chapter Spec completion	shares_data_with Chapter digest	.claude/commands/chapter-spec.md:649
 Chapter Spec completion	stated-at	.claude/commands/chapter-spec.md:649
 Chapter Spec level table (Mention and level-last-shown columns)	stated-at	.claude/guardrails/quality/guardrail-level-once.md:21
@@ -7548,8 +7548,8 @@ Chapter built EITHER by Area OR whole, never both	references /next-area	.claude/
 Chapter built EITHER by Area OR whole, never both	stated-at	.claude/commands/create-chapter.md:29
 Chapter condensation 50-60 percent of characters	implements /chapter-builder	.claude/agents/area-maker.md:497
 Chapter condensation 50-60 percent of characters	stated-at	.claude/agents/area-maker.md:497
-Chapter condensation audit	references /chapter-builder	.claude/agents/continuity-checker.md:120
-Chapter condensation audit	stated-at	.claude/agents/continuity-checker.md:120
+Chapter condensation audit	references /chapter-builder	.claude/agents/continuity-checker.md:123
+Chapter condensation audit	stated-at	.claude/agents/continuity-checker.md:123
 Chapter digest	cites Part 38 Story Specification Law	.claude/commands/chapter-summary.md:57
 Chapter digest	stated-at	.claude/commands/chapter-summary.md:57
 Chapter entries block with Scene Map across Chapters	stated-at	.claude/commands/part-spec.md:86
@@ -7715,7 +7715,7 @@ Check #8 element 8-V (level not restated)	stated-at	.claude/guardrails/quality/g
 Check 16 Blocking FAIL Protocol (24-check re-run)	references Gate 1 Check #22	.claude/skills/narration-novel-thematic-law/SKILL.md:995
 Check 16 Blocking FAIL Protocol (24-check re-run)	stated-at	.claude/skills/narration-novel-thematic-law/SKILL.md:995
 Check 16 Gate 2 carry-forward verification	stated-at	.claude/skills/narration-novel-thematic-law/SKILL.md:841
-Check 18(a): the spec chain is in force	stated-at	.claude/agents/continuity-checker.md:356
+Check 18(a): the spec chain is in force	stated-at	.claude/agents/continuity-checker.md:359
 Check 21 items of Varys and Valia carried to Gate 1	implements Gate 1 Check #21	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:608
 Check 21 items of Varys and Valia carried to Gate 1	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:608
 Check 21 ruling 2026-10-22 KEEP PROFILE: every yes to the queen is fast	references Gate 1 Check #21	.claude/story-memory/ledger-character-hero/aeries.md:1043
@@ -7729,14 +7729,14 @@ Check Before the Act Rule	stated-at	.claude/skills/narration-novel-creative-flex
 Checker (light audit)	references Chapter Spec 1.1.1.003 The Lone Banner (CONFIRMED v1.2)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:847
 Checker Tier C/D rulings written with reason	references continuity-checker	.claude/skills/character-evolution-law/SKILL.md:63
 Checker Tier C/D rulings written with reason	stated-at	.claude/skills/character-evolution-law/SKILL.md:63
-Checkpoint 1: Pre-Area Read	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:73
-Checkpoint 1: Pre-Area Read	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:73
-Checkpoint 1: Pre-Area Read	cites guardrail-story-spec-law.md	.claude/agents/continuity-checker.md:73
-Checkpoint 1: Pre-Area Read	shares_data_with ledger-worlds-calendar index (Threshold D-1)	.claude/agents/continuity-checker.md:73
-Checkpoint 1: Pre-Area Read	stated-at	.claude/agents/continuity-checker.md:73
-Checkpoint 2: Gate 1 Audit Pass	stated-at	.claude/agents/continuity-checker.md:94
-Checkpoint 3: Gate 2 Audit Pass (full reads)	stated-at	.claude/agents/continuity-checker.md:98
-Checks instance (24 checks)	stated-at	.claude/agents/continuity-checker.md:134
+Checkpoint 1: Pre-Area Read	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:75
+Checkpoint 1: Pre-Area Read	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:75
+Checkpoint 1: Pre-Area Read	cites guardrail-story-spec-law.md	.claude/agents/continuity-checker.md:75
+Checkpoint 1: Pre-Area Read	shares_data_with ledger-worlds-calendar index (Threshold D-1)	.claude/agents/continuity-checker.md:75
+Checkpoint 1: Pre-Area Read	stated-at	.claude/agents/continuity-checker.md:75
+Checkpoint 2: Gate 1 Audit Pass	stated-at	.claude/agents/continuity-checker.md:96
+Checkpoint 3: Gate 2 Audit Pass (full reads)	stated-at	.claude/agents/continuity-checker.md:100
+Checks instance (24 checks)	stated-at	.claude/agents/continuity-checker.md:137
 Chief rules that what was seen stays in the village	cites Part 19 Side Character Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:552
 Chief rules that what was seen stays in the village	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:552
 Child-Anchor Requirement (five anchor types)	references Prodigy Modifier (PM)	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1269
@@ -7767,9 +7767,9 @@ Chronological page order (Day 27 Azorion, Day 28 Highgale)	stated-at	.claude/sto
 Cinderheave (MV-INT-HAL-005-09)	references MAN-INT-HAL-005	.claude/story-memory/ledger-named-moves/_index.md
 Cinderheave (MV-INT-HAL-005-09)	shares_data_with moves/<grade>/<WPN>.csv	.claude/story-memory/ledger-named-moves/_index.md
 Cinderheave (MV-INT-HAL-005-09)	stated-at	.claude/story-memory/ledger-named-moves/_index.md
-Cite Chapter reference P.S.N.CCC only	stated-at	.claude/commands/create-chapter.md:385
-Cite every Part, skill and ledger checked	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:771
-Cite every Part, skill and ledger checked	stated-at	.claude/agents/continuity-checker.md:771
+Cite Chapter reference P.S.N.CCC only	stated-at	.claude/commands/create-chapter.md:390
+Cite every Part, skill and ledger checked	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:774
+Cite every Part, skill and ledger checked	stated-at	.claude/agents/continuity-checker.md:774
 Civil War (CW-1 to CW-3)	stated-at	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:1047
 Civilization CCT limits (Rules 20.1.1, 20.2.1)	cites Part 21 Civilization Law	.claude/skills/society-affiliation-law/SKILL.md:1180
 Civilization CCT limits (Rules 20.1.1, 20.2.1)	stated-at	.claude/skills/society-affiliation-law/SKILL.md:1180
@@ -8076,10 +8076,10 @@ Collective Behavior provision THE FORMS ARE KEPT	references Azure Sky Kingdom	.c
 Collective Behavior provision THE FORMS ARE KEPT	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:390
 Collective and location behavior codes (author confirmed)	cites Part 39 Character Behavioral Synthesis Law	.claude/agents/outline-planner.md:288
 Collective and location behavior codes (author confirmed)	stated-at	.claude/agents/outline-planner.md:288
-Collective and location code registration (Part 39 Rule 39.23.1.5)	cites Part 39 Character Behavioral Synthesis Law	.claude/agents/continuity-checker.md:587
-Collective and location code registration (Part 39 Rule 39.23.1.5)	references /create-chapter	.claude/agents/continuity-checker.md:587
-Collective and location code registration (Part 39 Rule 39.23.1.5)	references /next-area	.claude/agents/continuity-checker.md:587
-Collective and location code registration (Part 39 Rule 39.23.1.5)	stated-at	.claude/agents/continuity-checker.md:587
+Collective and location code registration (Part 39 Rule 39.23.1.5)	cites Part 39 Character Behavioral Synthesis Law	.claude/agents/continuity-checker.md:590
+Collective and location code registration (Part 39 Rule 39.23.1.5)	references /create-chapter	.claude/agents/continuity-checker.md:590
+Collective and location code registration (Part 39 Rule 39.23.1.5)	references /next-area	.claude/agents/continuity-checker.md:590
+Collective and location code registration (Part 39 Rule 39.23.1.5)	stated-at	.claude/agents/continuity-checker.md:590
 Collective and location codes (Part 39 Rule 39.23.1.5)	implements Part 39 Character Behavioral Synthesis Law	.claude/commands/chapter-spec.md:280
 Collective and location codes (Part 39 Rule 39.23.1.5)	stated-at	.claude/commands/chapter-spec.md:280
 Collective behavior codes for Redhaft Vanguard and Skysworn patrol	cites Part 39 Character Behavioral Synthesis Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:485
@@ -8615,7 +8615,7 @@ Corin Vale roll-book seam: lawful outcome, no records provision	rationale_for Ru
 Corin Vale roll-book seam: lawful outcome, no records provision	stated-at	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:302
 Corps (40,000-90,000), Lieutenant General	references Field army (100,000-300,000)	.claude/skills/reference-military-organization-and-rank/SKILL.md:205
 Corps (40,000-90,000), Lieutenant General	stated-at	.claude/skills/reference-military-organization-and-rank/SKILL.md:205
-Correction Protocol: Acknowledge, Prioritize, Revise, Re-Audit, Iterate	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:213
+Correction Protocol: Acknowledge, Prioritize, Revise, Re-Audit, Iterate	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:215
 Cosmic Force Affinities (Space, Time, Gravity, Light, Darkness, Celestial, Moon, Sun)	stated-at	.claude/skills/cultivation-affinity-heart-and-soul-law/SKILL.md:187
 Cosmic Measurement Scale, CMS Tiers 0-15	stated-at	.agents/skills/worlds-distance-law/SKILL.md:3
 Cost and fatigue of higher-grade moves	stated-at	.claude/guardrails/quality/guardrail-situational-combat-selection.md:20
@@ -9243,11 +9243,11 @@ Date form Y.M.D / PD N and reference forms	references Calendar recorded Events L
 Date form Y.M.D / PD N and reference forms	stated-at	.claude/skills/ledger-schema-law/SKILL.md:2195
 Date line (Rules 6.3.2b, 7.2.2b)	cites Part 41 Calendar Law	.claude/skills/narration-novel-book-structure-law/SKILL.md:771
 Date line (Rules 6.3.2b, 7.2.2b)	stated-at	.claude/skills/narration-novel-book-structure-law/SKILL.md:771
-Date line and calendar rules R1-R6 (Part 41)	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:480
-Date line and calendar rules R1-R6 (Part 41)	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:480
-Date line and calendar rules R1-R6 (Part 41)	references Gate 1 Check #11	.claude/agents/continuity-checker.md:480
-Date line and calendar rules R1-R6 (Part 41)	references Gate 1 Check #12	.claude/agents/continuity-checker.md:480
-Date line and calendar rules R1-R6 (Part 41)	stated-at	.claude/agents/continuity-checker.md:480
+Date line and calendar rules R1-R6 (Part 41)	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:483
+Date line and calendar rules R1-R6 (Part 41)	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:483
+Date line and calendar rules R1-R6 (Part 41)	references Gate 1 Check #11	.claude/agents/continuity-checker.md:483
+Date line and calendar rules R1-R6 (Part 41)	references Gate 1 Check #12	.claude/agents/continuity-checker.md:483
+Date line and calendar rules R1-R6 (Part 41)	stated-at	.claude/agents/continuity-checker.md:483
 Date line as first line of each written Area	stated-at	.claude/commands/timeline.md:92
 Date line at top of every Area (Rule 41.5.2.1 D-2)	cites Part 2 Novel Book Structure Law	.claude/skills/worlds-calendar-law/SKILL.md:239
 Date line at top of every Area (Rule 41.5.2.1 D-2)	cites Two scoped allowances for Parts 30 and 2 (Rule 41.10.2.1)	.claude/skills/worlds-calendar-law/SKILL.md:239
@@ -9304,10 +9304,10 @@ Deceptive Affiliation Types and multi-stage schemes	stated-at	.claude/skills/soc
 Decision Consultation Gate (Exhaustive Clarity Mandate)	cites Part 28 Novel Creative Flexibility Law	.claude/guardrails/commands/guardrail-command-law.md:39
 Decision Consultation Gate (Exhaustive Clarity Mandate)	stated-at	.claude/guardrails/commands/guardrail-command-law.md:39
 Decision Consultation Gate (names and major entities go to the author)	stated-at	.claude/skills/society-culture-and-social-law/SKILL.md:1296
-Decision Consultation Gate and build plan	cites Part 28 Novel Creative Flexibility Law	.claude/commands/create-chapter.md:167
-Decision Consultation Gate and build plan	references Confirmed spec settling power	.claude/commands/create-chapter.md:167
-Decision Consultation Gate and build plan	semantically_similar_to Collective and location codes (Part 39 Rule 39.23.1.5) (inferred)	.claude/commands/create-chapter.md:167
-Decision Consultation Gate and build plan	stated-at	.claude/commands/create-chapter.md:167
+Decision Consultation Gate and build plan	cites Part 28 Novel Creative Flexibility Law	.claude/commands/create-chapter.md:172
+Decision Consultation Gate and build plan	references Confirmed spec settling power	.claude/commands/create-chapter.md:172
+Decision Consultation Gate and build plan	semantically_similar_to Collective and location codes (Part 39 Rule 39.23.1.5) (inferred)	.claude/commands/create-chapter.md:172
+Decision Consultation Gate and build plan	stated-at	.claude/commands/create-chapter.md:172
 Decision Paralysis and Secrecy Burden	cites Part 24 Information and Secrecy Law	.claude/skills/character-psychological-law/SKILL.md:346
 Decision Paralysis and Secrecy Burden	references Part 26 Area 4 Technology-Specific Psychological Impacts	.claude/skills/character-psychological-law/SKILL.md:346
 Decision Paralysis and Secrecy Burden	stated-at	.claude/skills/character-psychological-law/SKILL.md:346
@@ -9453,8 +9453,8 @@ Design record: Manual Ledger cultivation axis	stated-at	.claude/story-memory/led
 Designed standalone, compared with no one (Rule 40.1.3.4)	stated-at	.claude/skills/character-monster-law/SKILL.md:69
 Destroyed versus kept table	stated-at	.claude/commands/hard-reset.md:30
 Destructive-command confirmation via AskUserQuestion	stated-at	.claude/guardrails/commands/guardrail-command-law.md:90
-Destructive/rewind status rollback and COMPLETED rule	shares_data_with Story-spec registry _index.md	.claude/commands/force-ledger-audit.md:182
-Destructive/rewind status rollback and COMPLETED rule	stated-at	.claude/commands/force-ledger-audit.md:182
+Destructive/rewind status rollback and COMPLETED rule	shares_data_with Story-spec registry _index.md	.claude/commands/force-ledger-audit.md:187
+Destructive/rewind status rollback and COMPLETED rule	stated-at	.claude/commands/force-ledger-audit.md:187
 Destructive; human invocation only	rationale_for Clears written Chapters, session log, density scores and scrubs written history from ledgers and specs (inferred)	.agents/skills/source-command-clean-slate/SKILL.md:8
 Destructive; human invocation only	stated-at	.agents/skills/source-command-clean-slate/SKILL.md:8
 Detachment at the post below the Twinpost	stated-at	.claude/story-memory/ledger-character-side/_tier-d.md
@@ -10609,7 +10609,7 @@ Enforcement: sequence and office, pace not enforced	references Hard voice follow
 Enforcement: sequence and office, pace not enforced	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:270
 Engagement Ledger	shares_data_with Level-once and the level table Mention answer (inferred)	.claude/guardrails/quality/guardrail-battle-plausibility.md:22
 Engagement Ledger	stated-at	.claude/guardrails/quality/guardrail-battle-plausibility.md:22
-Engagement Ledger (anchors, pairings, Open/Shut/Barred bands, offsets)	stated-at	.claude/agents/continuity-checker.md:454
+Engagement Ledger (anchors, pairings, Open/Shut/Barred bands, offsets)	stated-at	.claude/agents/continuity-checker.md:457
 Engagement Ledger (required format)	cites Part 38 Story Specification Law	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:199
 Engagement Ledger (required format)	stated-at	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:199
 Engagement Ledger Area 01 (first rank vs guard, Shut)	implements Part 44 Battle Plausibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:164
@@ -10865,8 +10865,8 @@ Error list for drafting him (CRITICAL and MAJOR)	stated-at	.claude/story-memory/
 Error: coining a rank vocative (Area 20 breach)	cites Part 28 Area 20 Entity Naming Law	.claude/story-memory/ledger-character-side/corin-vale.md:366
 Error: coining a rank vocative (Area 20 breach)	references Registered forms Sword-Sergeant, Sword-Sergeant Vale, Sergeant	.claude/story-memory/ledger-character-side/corin-vale.md:366
 Error: coining a rank vocative (Area 20 breach)	stated-at	.claude/story-memory/ledger-character-side/corin-vale.md:366
-Escalate irreconcilable conflicts to the orchestrating command	cites guardrail-threshold-consultation	.claude/agents/continuity-checker.md:807
-Escalate irreconcilable conflicts to the orchestrating command	stated-at	.claude/agents/continuity-checker.md:807
+Escalate irreconcilable conflicts to the orchestrating command	cites guardrail-threshold-consultation	.claude/agents/continuity-checker.md:810
+Escalate irreconcilable conflicts to the orchestrating command	stated-at	.claude/agents/continuity-checker.md:810
 Escalation Scale Reference table by Phase	cites Part 30 Area 1 Founding Principles of the Novel Macro Story Law	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:1185
 Escalation Scale Reference table by Phase	stated-at	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:1185
 Escalation Should Be Earned principle	rationale_for IP-8 Tier coherent with in-world scale (advisory) (inferred)	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:1230
@@ -11224,10 +11224,10 @@ F4 to F1 formality ladder (F5 Degraded excluded)	stated-at	.claude/story-memory/
 F4 unoccupied and F5 unreached	stated-at	.claude/story-memory/ledger-character-side/isolde-farrow.md
 FA-C Faction Axis	references Part 25 Area 5 Faction Axis (FA-C): Culture by Faction Type	.claude/skills/society-culture-and-social-law/SKILL.md:84
 FA-C Faction Axis	stated-at	.claude/skills/society-culture-and-social-law/SKILL.md:84
-FAIL loop and local re-audit	references Gate 1 Post-Draft Audit (whole Chapter)	.claude/commands/create-chapter.md:298
-FAIL loop and local re-audit	stated-at	.claude/commands/create-chapter.md:298
-FAIL loop: fixes only plus regression sweep	cites guardrail-audit-gate-law.md	.claude/commands/revise-chapter.md:119
-FAIL loop: fixes only plus regression sweep	stated-at	.claude/commands/revise-chapter.md:119
+FAIL loop and local re-audit	references Gate 1 Post-Draft Audit (whole Chapter)	.claude/commands/create-chapter.md:303
+FAIL loop and local re-audit	stated-at	.claude/commands/create-chapter.md:303
+FAIL loop: fixes only plus regression sweep	cites guardrail-audit-gate-law.md	.claude/commands/revise-chapter.md:124
+FAIL loop: fixes only plus regression sweep	stated-at	.claude/commands/revise-chapter.md:124
 FAQ: Primordial relic is not interchangeable with Tier 20 technology	cites Part 12 Energy, Relics, and Artifacts Law	.claude/skills/technology-scale-law/SKILL.md:2524
 FAQ: Primordial relic is not interchangeable with Tier 20 technology	references Part 7 Fusion Law	.claude/skills/technology-scale-law/SKILL.md:2524
 FAQ: Primordial relic is not interchangeable with Tier 20 technology	stated-at	.claude/skills/technology-scale-law/SKILL.md:2524
@@ -11265,9 +11265,9 @@ FCIA audit	stated-at	.agents/skills/source-command-run-canon-audit/SKILL.md:3
 FCIA hooks FC-4 and FC-8, ALCA AL-8	stated-at	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:826
 FCIA lane (written Areas and Chapter files)	implements guardrail-fcia.md	.claude/commands/run-canon-audit.md:56
 FCIA lane (written Areas and Chapter files)	stated-at	.claude/commands/run-canon-audit.md:56
-FCIA narrative content audit (16 dimensions)	cites guardrail-fcia.md	.claude/agents/continuity-checker.md:570
-FCIA narrative content audit (16 dimensions)	references Gate 1 Check #16	.claude/agents/continuity-checker.md:570
-FCIA narrative content audit (16 dimensions)	stated-at	.claude/agents/continuity-checker.md:570
+FCIA narrative content audit (16 dimensions)	cites guardrail-fcia.md	.claude/agents/continuity-checker.md:573
+FCIA narrative content audit (16 dimensions)	references Gate 1 Check #16	.claude/agents/continuity-checker.md:573
+FCIA narrative content audit (16 dimensions)	stated-at	.claude/agents/continuity-checker.md:573
 FCIA: Full Content Integrity Audit, FC-1 to FC-16	cites Part 28 Novel Creative Flexibility Law	.claude/guardrails/audit/guardrail-fcia.md:8
 FCIA: Full Content Integrity Audit, FC-1 to FC-16	references /next-phase	.claude/guardrails/audit/guardrail-fcia.md:8
 FCIA: Full Content Integrity Audit, FC-1 to FC-16	references /next-section	.claude/guardrails/audit/guardrail-fcia.md:8
@@ -11312,7 +11312,7 @@ FTL interdiction (Tier 9+)	references Rule 14.3.1 No FTL within interdiction fie
 FTL interdiction (Tier 9+)	stated-at	.claude/skills/worlds-travel-law/SKILL.md:689
 FTL navigation precision by tier	conceptually_related_to FTL drive architectures: warp, hyperspace, jump, fold, gate transit (inferred)	.claude/skills/worlds-travel-law/SKILL.md:676
 FTL navigation precision by tier	stated-at	.claude/skills/worlds-travel-law/SKILL.md:676
-FULL RE-RUN NEEDED verdict	stated-at	.claude/agents/continuity-checker.md:224
+FULL RE-RUN NEEDED verdict	stated-at	.claude/agents/continuity-checker.md:227
 Fact precedence: Locked Canon over ledger over spec	stated-at	.claude/agents/area-maker.md:113
 Faction Collapse as Consequence Cascade	stated-at	.claude/skills/character-consequence-law/SKILL.md:249
 Faction Consequence and Reputation	stated-at	.claude/skills/character-consequence-law/SKILL.md:236
@@ -11365,8 +11365,8 @@ Faction-Level Information Architecture	stated-at	.claude/skills/society-informat
 Factional Technology Advancement	cites Part 8 Rule 5.1.1 Leading-edge domain limit	.claude/skills/technology-growth-law/SKILL.md:661
 Factional Technology Advancement	stated-at	.claude/skills/technology-growth-law/SKILL.md:661
 Factor 4 Institutional Incentive Structures	stated-at	.claude/skills/technology-science-law/SKILL.md:116
-Failed write restores archived pair	references Archive old pair, write with --overwrite, read back with check	.claude/commands/revise-chapter.md:201
-Failed write restores archived pair	stated-at	.claude/commands/revise-chapter.md:201
+Failed write restores archived pair	references Archive old pair, write with --overwrite, read back with check	.claude/commands/revise-chapter.md:206
+Failed write restores archived pair	stated-at	.claude/commands/revise-chapter.md:206
 Failure Narration by Move Type (Type 2-8)	references Part 6 Area 2 Move Type Classification	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1051
 Failure Narration by Move Type (Type 2-8)	stated-at	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1051
 Failure state: deleted, not reconciled	stated-at	.claude/commands/reset-chapter.md:81
@@ -11701,12 +11701,12 @@ Five-tier ladder: Tier I Sovereign Secret to Tier V Common Intelligence	stated-a
 Fixed reading conventions for category definitions	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:44
 Fixed rounding rule (Rule 42.2.3.1)	rationale_for Composition table N=5..15 (Rule 42.2.3.2)	.claude/skills/manual-and-weapon-style-law/SKILL.md:132
 Fixed rounding rule (Rule 42.2.3.1)	stated-at	.claude/skills/manual-and-weapon-style-law/SKILL.md:132
-Fixes-only procedure with regression sweep	references Gate 1 Check #10	.claude/agents/continuity-checker.md:226
-Fixes-only procedure with regression sweep	references Gate 1 Check #17	.claude/agents/continuity-checker.md:226
-Fixes-only procedure with regression sweep	references Gate 1 Check #3	.claude/agents/continuity-checker.md:226
-Fixes-only procedure with regression sweep	references Gate 1 Check #4	.claude/agents/continuity-checker.md:226
-Fixes-only procedure with regression sweep	references Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	.claude/agents/continuity-checker.md:226
-Fixes-only procedure with regression sweep	stated-at	.claude/agents/continuity-checker.md:226
+Fixes-only procedure with regression sweep	references Gate 1 Check #10	.claude/agents/continuity-checker.md:229
+Fixes-only procedure with regression sweep	references Gate 1 Check #17	.claude/agents/continuity-checker.md:229
+Fixes-only procedure with regression sweep	references Gate 1 Check #3	.claude/agents/continuity-checker.md:229
+Fixes-only procedure with regression sweep	references Gate 1 Check #4	.claude/agents/continuity-checker.md:229
+Fixes-only procedure with regression sweep	references Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	.claude/agents/continuity-checker.md:229
+Fixes-only procedure with regression sweep	stated-at	.claude/agents/continuity-checker.md:229
 Flag, do not invent	cites Part 28 Area 17 Lore Creation Law	.claude/story-memory/ledger-people-society-civilization/_index.md:25
 Flag, do not invent	cites Part 28 Area 20 Entity Naming Law	.claude/story-memory/ledger-people-society-civilization/_index.md:25
 Flag, do not invent	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/ledger-character-side/_index.md:33
@@ -11783,12 +11783,12 @@ Forced-read discipline: canon manifest re-read from disk at 3 checkpoints	cites 
 Forced-read discipline: canon manifest re-read from disk at 3 checkpoints	references Canon manifest: dependency-graph.json, domain-map.json, ledger-architecture-map.json, skill-index.json	.claude/guardrails/audit/guardrail-forced-read-discipline.md:8
 Forced-read discipline: canon manifest re-read from disk at 3 checkpoints	references continuity-checker	.claude/guardrails/audit/guardrail-forced-read-discipline.md:8
 Forced-read discipline: canon manifest re-read from disk at 3 checkpoints	stated-at	.claude/guardrails/audit/guardrail-forced-read-discipline.md:8
-Forced-read discipline: re-read canon manifest from disk at three checkpoints	cites guardrail-forced-read-discipline.md	.claude/agents/continuity-checker.md:67
-Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	.claude/agents/continuity-checker.md:67
-Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Checkpoint 1: Pre-Area Read	.claude/agents/continuity-checker.md:67
-Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Checkpoint 2: Gate 1 Audit Pass	.claude/agents/continuity-checker.md:67
-Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Checkpoint 3: Gate 2 Audit Pass (full reads)	.claude/agents/continuity-checker.md:67
-Forced-read discipline: re-read canon manifest from disk at three checkpoints	stated-at	.claude/agents/continuity-checker.md:67
+Forced-read discipline: re-read canon manifest from disk at three checkpoints	cites guardrail-forced-read-discipline.md	.claude/agents/continuity-checker.md:69
+Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	.claude/agents/continuity-checker.md:69
+Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Checkpoint 1: Pre-Area Read	.claude/agents/continuity-checker.md:69
+Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Checkpoint 2: Gate 1 Audit Pass	.claude/agents/continuity-checker.md:69
+Forced-read discipline: re-read canon manifest from disk at three checkpoints	references Checkpoint 3: Gate 2 Audit Pass (full reads)	.claude/agents/continuity-checker.md:69
+Forced-read discipline: re-read canon manifest from disk at three checkpoints	stated-at	.claude/agents/continuity-checker.md:69
 Ford parts: shale ledge, draw, gravel bar, cutting	stated-at	.claude/story-memory/ledger-worlds-location/stirrup-ford.md:71
 Forest guard: seen never entered; pale lines given no meaning	references Skyvein Forest (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:627
 Forest guard: seen never entered; pale lines given no meaning	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:627
@@ -12359,24 +12359,24 @@ Gate 1 Phase 1 Framework (P30) result line	stated-at	.claude/skills/narration-no
 Gate 1 Position Header Block (chat-only)	cites Part 41 Calendar Law	.claude/skills/narration-novel-book-structure-law/SKILL.md:897
 Gate 1 Position Header Block (chat-only)	cites guardrail-command-law	.claude/skills/narration-novel-book-structure-law/SKILL.md:897
 Gate 1 Position Header Block (chat-only)	stated-at	.claude/skills/narration-novel-book-structure-law/SKILL.md:897
-Gate 1 Post-Draft Audit (24 checks)	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #16	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #20	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #23	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #24	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #8	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (24 checks)	stated-at	.claude/agents/continuity-checker.md:260
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #16	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #18	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #21	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #22	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #23	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #24	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #8	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references continuity-checker	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references guardrail-audit-gate-law.md	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	references manual_ledger_query.py find-name	.claude/commands/create-chapter.md:251
-Gate 1 Post-Draft Audit (whole Chapter)	stated-at	.claude/commands/create-chapter.md:251
+Gate 1 Post-Draft Audit (24 checks)	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #16	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #20	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #23	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #24	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (24 checks)	references Gate 1 Check #8	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (24 checks)	stated-at	.claude/agents/continuity-checker.md:263
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #16	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #18	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #21	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #22	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #23	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #24	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references Gate 1 Check #8	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references continuity-checker	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references guardrail-audit-gate-law.md	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	references manual_ledger_query.py find-name	.claude/commands/create-chapter.md:256
+Gate 1 Post-Draft Audit (whole Chapter)	stated-at	.claude/commands/create-chapter.md:256
 Gate 1 Post-Draft Audit: mandatory 24-check sequence	references Correction Protocol: Acknowledge, Prioritize, Revise, Re-Audit, Iterate	.claude/guardrails/audit/guardrail-audit-gate-law.md:23
 Gate 1 Post-Draft Audit: mandatory 24-check sequence	references Gate 1 Check #10	.claude/guardrails/audit/guardrail-audit-gate-law.md:23
 Gate 1 Post-Draft Audit: mandatory 24-check sequence	references Gate 1 Check #11	.claude/guardrails/audit/guardrail-audit-gate-law.md:23
@@ -12398,30 +12398,30 @@ Gate 1 Post-Draft Audit: mandatory 24-check sequence	stated-at	.claude/guardrail
 Gate 1 audit	stated-at	.agents/skills/source-command-revise-chapter/SKILL.md:3
 Gate 1 audit and confirm	conceptually_related_to Gate 2 write with one batched ledger update	.agents/skills/source-command-create-chapter/SKILL.md:3
 Gate 1 audit and confirm	stated-at	.agents/skills/source-command-create-chapter/SKILL.md:3
-Gate 1 audit: 24 checks plus Area flow review	cites guardrail-audit-gate-law.md	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #11	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #16	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #17	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #18	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #19	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #20	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #21	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #22	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #23	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #24	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #8	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	references continuity-checker	.claude/commands/next-area.md:242
-Gate 1 audit: 24 checks plus Area flow review	stated-at	.claude/commands/next-area.md:242
-Gate 1 presentation and CONFIRM WRITE tokens	stated-at	.claude/commands/next-area.md:371
-Gate 1 routed source reads and Source Map (ruling 2026-12-14)	cites guardrail-forced-read-discipline.md	.claude/agents/continuity-checker.md:50
-Gate 1 routed source reads and Source Map (ruling 2026-12-14)	stated-at	.claude/agents/continuity-checker.md:50
+Gate 1 audit: 24 checks plus Area flow review	cites guardrail-audit-gate-law.md	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #11	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #16	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #17	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #18	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #19	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #20	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #21	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #22	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #23	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #24	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references Gate 1 Check #8	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	references continuity-checker	.claude/commands/next-area.md:247
+Gate 1 audit: 24 checks plus Area flow review	stated-at	.claude/commands/next-area.md:247
+Gate 1 presentation and CONFIRM WRITE tokens	stated-at	.claude/commands/next-area.md:376
+Gate 1 routed source reads and Source Map (ruling 2026-12-14)	cites guardrail-forced-read-discipline.md	.claude/agents/continuity-checker.md
+Gate 1 routed source reads and Source Map (ruling 2026-12-14)	stated-at	.claude/agents/continuity-checker.md
 Gate 1 routed source reads with expansion triggers and Source Map	shares_data_with Canon manifest: dependency-graph.json, domain-map.json, ledger-architecture-map.json, skill-index.json	.claude/guardrails/audit/guardrail-forced-read-discipline.md:47
 Gate 1 routed source reads with expansion triggers and Source Map	stated-at	.claude/guardrails/audit/guardrail-forced-read-discipline.md:47
 Gate 1, Inter-Gate Confirmation, Gate 2 ([CONFIRM WRITE]/[REVISE AREA]/[SKIP WRITE])	implements guardrail-audit-gate-law.md	.claude/skills/narration-novel-book-structure-law/SKILL.md:523
 Gate 1, Inter-Gate Confirmation, Gate 2 ([CONFIRM WRITE]/[REVISE AREA]/[SKIP WRITE])	stated-at	.claude/skills/narration-novel-book-structure-law/SKILL.md:523
-Gate 2 Post-Write Audit: Completeness Indicator and Tier Scope Brackets	cites guardrail-authorized-scripts-only.md	.claude/agents/continuity-checker.md:558
-Gate 2 Post-Write Audit: Completeness Indicator and Tier Scope Brackets	conceptually_related_to Checkpoint 3: Gate 2 Audit Pass (full reads) (inferred)	.claude/agents/continuity-checker.md:558
-Gate 2 Post-Write Audit: Completeness Indicator and Tier Scope Brackets	stated-at	.claude/agents/continuity-checker.md:558
+Gate 2 Post-Write Audit: Completeness Indicator and Tier Scope Brackets	cites guardrail-authorized-scripts-only.md	.claude/agents/continuity-checker.md:561
+Gate 2 Post-Write Audit: Completeness Indicator and Tier Scope Brackets	conceptually_related_to Checkpoint 3: Gate 2 Audit Pass (full reads) (inferred)	.claude/agents/continuity-checker.md:561
+Gate 2 Post-Write Audit: Completeness Indicator and Tier Scope Brackets	stated-at	.claude/agents/continuity-checker.md:561
 Gate 2 Post-Write Audit: authorized scripts write coupled docx/md pair; Blocks A and B	references area-scorer	.claude/guardrails/audit/guardrail-audit-gate-law.md:142
 Gate 2 Post-Write Audit: authorized scripts write coupled docx/md pair; Blocks A and B	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:142
 Gate 2 as-built sync	references continuity-checker	.claude/guardrails/ledger/guardrail-story-spec-law.md:47
@@ -12430,29 +12430,29 @@ Gate 2 ledger update and Part 38 as-built Chapter Spec sync	cites Part 38 Story 
 Gate 2 ledger update and Part 38 as-built Chapter Spec sync	references /force-ledger-audit	.claude/guardrails/audit/guardrail-audit-gate-law.md:165
 Gate 2 ledger update and Part 38 as-built Chapter Spec sync	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:165
 Gate 2 ledger update plan	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:229
-Gate 2 mode: Post-Write Ledger Update	cites Part 37 Ledger Schema Law	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	cites guardrail-ledger-update-law.md	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	references Part 38 as-built spec sync	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	shares_data_with Calendar ledger	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	shares_data_with ledger-character-monster	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	shares_data_with ledger-named-items register	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	shares_data_with ledger-named-moves register	.claude/commands/force-ledger-audit.md:118
-Gate 2 mode: Post-Write Ledger Update	stated-at	.claude/commands/force-ledger-audit.md:118
+Gate 2 mode: Post-Write Ledger Update	cites Part 37 Ledger Schema Law	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	cites guardrail-ledger-update-law.md	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	references Part 38 as-built spec sync	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	shares_data_with Calendar ledger	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	shares_data_with ledger-character-monster	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	shares_data_with ledger-named-items register	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	shares_data_with ledger-named-moves register	.claude/commands/force-ledger-audit.md:123
+Gate 2 mode: Post-Write Ledger Update	stated-at	.claude/commands/force-ledger-audit.md:123
 Gate 2 presents and writes every evolution	references /revise-area	.claude/skills/character-evolution-law/SKILL.md:61
 Gate 2 presents and writes every evolution	stated-at	.claude/skills/character-evolution-law/SKILL.md:61
 Gate 2 three lanes: audit, ledger update, scorer	conceptually_related_to Gate 2 mode: Post-Write Ledger Update (inferred)	.claude/commands/next-area.md:143
 Gate 2 three lanes: audit, ledger update, scorer	references area-scorer	.claude/commands/next-area.md:143
 Gate 2 three lanes: audit, ledger update, scorer	stated-at	.claude/commands/next-area.md:143
-Gate 2 three parallel lanes	implements Chapter Spec completion (inferred)	.claude/commands/create-chapter.md:371
-Gate 2 three parallel lanes	references Cite Chapter reference P.S.N.CCC only	.claude/commands/create-chapter.md:371
-Gate 2 three parallel lanes	references area-scorer	.claude/commands/create-chapter.md:371
-Gate 2 three parallel lanes	references continuity-checker	.claude/commands/create-chapter.md:371
-Gate 2 three parallel lanes	references guardrail-ledger-update-law.md	.claude/commands/create-chapter.md:371
-Gate 2 three parallel lanes	stated-at	.claude/commands/create-chapter.md:371
-Gate 2 three-way parallel split for a revision	references /force-ledger-audit	.claude/commands/revise-area.md:150
-Gate 2 three-way parallel split for a revision	references area-scorer	.claude/commands/revise-area.md:150
-Gate 2 three-way parallel split for a revision	references continuity-checker	.claude/commands/revise-area.md:150
-Gate 2 three-way parallel split for a revision	stated-at	.claude/commands/revise-area.md:150
+Gate 2 three parallel lanes	implements Chapter Spec completion (inferred)	.claude/commands/create-chapter.md:376
+Gate 2 three parallel lanes	references Cite Chapter reference P.S.N.CCC only	.claude/commands/create-chapter.md:376
+Gate 2 three parallel lanes	references area-scorer	.claude/commands/create-chapter.md:376
+Gate 2 three parallel lanes	references continuity-checker	.claude/commands/create-chapter.md:376
+Gate 2 three parallel lanes	references guardrail-ledger-update-law.md	.claude/commands/create-chapter.md:376
+Gate 2 three parallel lanes	stated-at	.claude/commands/create-chapter.md:376
+Gate 2 three-way parallel split for a revision	references /force-ledger-audit	.claude/commands/revise-area.md:155
+Gate 2 three-way parallel split for a revision	references area-scorer	.claude/commands/revise-area.md:155
+Gate 2 three-way parallel split for a revision	references continuity-checker	.claude/commands/revise-area.md:155
+Gate 2 three-way parallel split for a revision	stated-at	.claude/commands/revise-area.md:155
 Gate 2 write	stated-at	.agents/skills/source-command-next-area/SKILL.md:3
 Gate 2 write with one batched ledger update	conceptually_related_to CDL-2 score	.agents/skills/source-command-create-chapter/SKILL.md:3
 Gate 2 write with one batched ledger update	stated-at	.agents/skills/source-command-create-chapter/SKILL.md:3
@@ -12906,9 +12906,9 @@ Hallucination Effects and emotional amplification	stated-at	.claude/skills/energ
 Hammer Fist (CMV-BAS-STR-003-01)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:355
 Hand axe (HAX)	stated-at	.claude/story-memory/ledger-character-hero/bison.md:339
 Hand behind the attacks known to reader alone	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:481
-Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	shares_data_with Gate 1 Check #21	.claude/agents/continuity-checker.md:172
-Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	shares_data_with area-maker (inferred)	.claude/agents/continuity-checker.md:172
-Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	stated-at	.claude/agents/continuity-checker.md:172
+Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	shares_data_with Gate 1 Check #21	.claude/agents/continuity-checker.md:175
+Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	shares_data_with area-maker (inferred)	.claude/agents/continuity-checker.md:175
+Hand-off blocks: STRANGER PASS, BEHAVIOUR CHANGES, TIER D, NAMED ITEMS, NAMED MOVES, MONSTERS, CALENDAR	stated-at	.claude/agents/continuity-checker.md:175
 Hand-off to Novel-Part 2: alliance, first exchange between courts, Ninth and corridor, Gale's end of Hourline; opens Phase Day 92	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:250
 Handbook of Binding the Blade (MAN-INT-STS-003)	references Part 42 Manual and Weapon Style Law (inferred)	.claude/story-memory/ledger-named-moves/_index.md
 Handbook of Binding the Blade (MAN-INT-STS-003)	stated-at	.claude/story-memory/ledger-named-moves/_index.md
@@ -13170,7 +13170,7 @@ Heroes' kit rows for Common manuals	references Hercules	.claude/story-memory/pha
 Heroes' kit rows for Common manuals	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:977
 Heroism Consequence	stated-at	.claude/skills/character-consequence-law/SKILL.md:636
 Hidden AREA NN markers (md only)	stated-at	.claude/commands/create-chapter.md:34
-Hidden AREA NN markers coverage	stated-at	.claude/agents/continuity-checker.md:147
+Hidden AREA NN markers coverage	stated-at	.claude/agents/continuity-checker.md:150
 Hidden AREA NN markers shown as labels; open Chapter note	stated-at	.claude/commands/preview-chapter.md:24
 Hidden Affiliation Layer (compartments, discovery risk, cascade)	cites Part 24 Information and Secrecy Law	.claude/skills/society-affiliation-law/SKILL.md:431
 Hidden Affiliation Layer (compartments, discovery risk, cascade)	stated-at	.claude/skills/society-affiliation-law/SKILL.md:431
@@ -13535,7 +13535,7 @@ Independence Principle	stated-at	.claude/skills/technology-scale-law/SKILL.md:26
 Independent Cultivator: unprotected, vulnerable, free to move	references Affiliation Law Experience by Character Position	.claude/skills/society-affiliation-law/SKILL.md:1453
 Independent Cultivator: unprotected, vulnerable, free to move	stated-at	.claude/skills/society-affiliation-law/SKILL.md:1453
 Index Totals: 36 Layers, 291 dimensions, 2851 options	stated-at	.claude/skills/character-behavioral-synthesis-law/SKILL.md:7140
-Index-only rows are kept	stated-at	.claude/commands/force-ledger-audit.md:90
+Index-only rows are kept	stated-at	.claude/commands/force-ledger-audit.md:95
 Indicative Price Bands (Area 12.2)	cites Part 11 Energy Substance Law	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:863
 Indicative Price Bands (Area 12.2)	references Five Origin Classes (Contemporary, Imprinted, Ancient, Unknown, Primordial)	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:863
 Indicative Price Bands (Area 12.2)	stated-at	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:863
@@ -15532,8 +15532,8 @@ Level-Once Rule (Canon Amendment 2026-10-31)	references Part 29 Dialogue and Soc
 Level-Once Rule (Canon Amendment 2026-10-31)	stated-at	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:60
 Level-mention consultation and level table (Level-Once)	cites guardrail-level-once	.claude/commands/chapter-spec.md:447
 Level-mention consultation and level table (Level-Once)	stated-at	.claude/commands/chapter-spec.md:447
-Level-once amendment 2026-10-31	references Gate 1 Check #8	.claude/agents/continuity-checker.md:269
-Level-once amendment 2026-10-31	stated-at	.claude/agents/continuity-checker.md:269
+Level-once amendment 2026-10-31	references Gate 1 Check #8	.claude/agents/continuity-checker.md:272
+Level-once amendment 2026-10-31	stated-at	.claude/agents/continuity-checker.md:272
 Level-once amendment with Mention column	references Cultivation Visibility table per Chapter Spec	.claude/agents/outline-planner.md:676
 Level-once amendment with Mention column	stated-at	.claude/agents/outline-planner.md:676
 Level-once and the level table Mention answer	references Chapter Spec (Area blocks, level table, Scene Map)	.claude/guardrails/ledger/guardrail-story-spec-law.md:64
@@ -15617,12 +15617,12 @@ Light continuity-checker audit with blocking findings	stated-at	.claude/commands
 Light reading of traits by Check #20 elements 20-2 and 20-9 (Rule 40.5.4.1)	implements Gate 1 Check #20	.claude/skills/character-monster-law/SKILL.md:212
 Light reading of traits by Check #20 elements 20-2 and 20-9 (Rule 40.5.4.1)	references Twelve tracked behaviour traits (Rule 40.5.1.1)	.claude/skills/character-monster-law/SKILL.md:212
 Light reading of traits by Check #20 elements 20-2 and 20-9 (Rule 40.5.4.1)	stated-at	.claude/skills/character-monster-law/SKILL.md:212
-Light spec audit before CONFIRM SPEC	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:677
-Light spec audit before CONFIRM SPEC	references Chapter Spec audit scope	.claude/agents/continuity-checker.md:677
-Light spec audit before CONFIRM SPEC	references Novel-Part Spec audit scope	.claude/agents/continuity-checker.md:677
-Light spec audit before CONFIRM SPEC	references Section Spec audit scope and blocking findings	.claude/agents/continuity-checker.md:677
-Light spec audit before CONFIRM SPEC	references Spec final sweep (Part 38 Rule 38.13)	.claude/agents/continuity-checker.md:677
-Light spec audit before CONFIRM SPEC	stated-at	.claude/agents/continuity-checker.md:677
+Light spec audit before CONFIRM SPEC	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:680
+Light spec audit before CONFIRM SPEC	references Chapter Spec audit scope	.claude/agents/continuity-checker.md:680
+Light spec audit before CONFIRM SPEC	references Novel-Part Spec audit scope	.claude/agents/continuity-checker.md:680
+Light spec audit before CONFIRM SPEC	references Section Spec audit scope and blocking findings	.claude/agents/continuity-checker.md:680
+Light spec audit before CONFIRM SPEC	references Spec final sweep (Part 38 Rule 38.13)	.claude/agents/continuity-checker.md:680
+Light spec audit before CONFIRM SPEC	stated-at	.claude/agents/continuity-checker.md:680
 Lighter routes for Tier B and C	references Tier requirements for registration	.claude/commands/character-behavior.md:113
 Lighter routes for Tier B and C	stated-at	.claude/commands/character-behavior.md:113
 Lighter villain file ruling (2026-10-08)	cites Part 18 Villain Law	.claude/story-memory/ledger-character-villain/osgar-brack.md:9
@@ -16749,7 +16749,7 @@ Move-Naming Law (Canon Amendment 2026-10-08)	references validate check C-13 (dup
 Move-Naming Law (Canon Amendment 2026-10-08)	references validate check C-30 (cultivation move name word count)	.claude/story-memory/ledger-manuals/_index.md:26
 Move-Naming Law (Canon Amendment 2026-10-08)	stated-at	.claude/story-memory/ledger-manuals/_index.md:26
 Move-Naming Law (Part 42 Rule 42.12.2.3)	cites Part 42 Manual and Weapon Style Law	.claude/guardrails/quality/guardrail-entity-naming-law.md:159
-Move-Naming Law (Part 42 Rule 42.12.2.3)	stated-at	.claude/agents/continuity-checker.md:319
+Move-Naming Law (Part 42 Rule 42.12.2.3)	stated-at	.claude/agents/continuity-checker.md:322
 Move-Naming Law (Part 42 Rule 42.12.2.3)	stated-at	.claude/guardrails/quality/guardrail-entity-naming-law.md:159
 Move-Naming Law (Rule 42.12.2.3)	cites Part 42 Manual and Weapon Style Law	.claude/agents/area-maker.md:287
 Move-Naming Law (Rule 42.12.2.3)	cites Part 6 Cultivation Move Taxonomy Law	.claude/skills/manual-and-weapon-style-law/SKILL.md:1214
@@ -17100,7 +17100,7 @@ N6-13 Firmament-Lock Scene Truthfulness	implements 12.3.4 S-3 Exemption from Fir
 N6-13 Firmament-Lock Scene Truthfulness	stated-at	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1315
 N6-14 Species-Cultural Name Rendering	implements 12.3.2 Species-Cultural Proper Name convention	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1318
 N6-14 Species-Cultural Name Rendering	stated-at	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1318
-NEW ENTITY TYPE stop	stated-at	.claude/commands/force-ledger-audit.md:104
+NEW ENTITY TYPE stop	stated-at	.claude/commands/force-ledger-audit.md:109
 NINE-TENTHS SUBMERGED (B39-L13-MASK-99)	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:557
 NNN numbering order: Common, Azorion, Gale, Brackenhold	conceptually_related_to Manual Ledger ID scheme (MAN, MV, AZ, GA, BR, PER, CMAN, CMV, CAZ, CGA, PCM) (inferred)	.claude/story-memory/ledger-manuals/_index.md:85
 NNN numbering order: Common, Azorion, Gale, Brackenhold	stated-at	.claude/story-memory/ledger-manuals/_index.md:85
@@ -17114,10 +17114,10 @@ NP3 chapter list: The Gale Ascent to Smoke at the Edge	stated-at	.claude/story-m
 NP4 chapter list: What the Children Overhear to When the Sky Turns	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:67
 Name Immutability	implements Negotiable Canon Establishment Rule and Threshold (inferred)	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:204
 Name Immutability	stated-at	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:204
-Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	cites Part 42 Manual and Weapon Style Law	.claude/commands/revise-area.md:77
-Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	references manual_ledger_query.py find-name	.claude/commands/revise-area.md:77
-Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	shares_data_with Gate 1 Check #17	.claude/commands/revise-area.md:77
-Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	stated-at	.claude/commands/revise-area.md:77
+Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	cites Part 42 Manual and Weapon Style Law	.claude/commands/revise-area.md:82
+Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	references manual_ledger_query.py find-name	.claude/commands/revise-area.md:82
+Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	shares_data_with Gate 1 Check #17	.claude/commands/revise-area.md:82
+Name lookup via manual_ledger_query.py (Rule 42.12.6.1)	stated-at	.claude/commands/revise-area.md:82
 Name provenance: author-given name; naming scan found no hit	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/ledger-character-side/magnus-dalsen.md:19
 Name provenance: author-given name; naming scan found no hit	references Maren Cole	.claude/story-memory/ledger-character-side/magnus-dalsen.md:19
 Name provenance: author-given name; naming scan found no hit	references Max Pryce	.claude/story-memory/ledger-character-side/magnus-dalsen.md:19
@@ -17178,8 +17178,8 @@ Named item definition and fourteen Types	stated-at	.claude/story-memory/ledger-n
 Named item definition and italic form (Rule 20.8)	references Gate 1 Check #12	.claude/guardrails/quality/guardrail-entity-naming-law.md:89
 Named item definition and italic form (Rule 20.8)	shares_data_with Named-item register (ledger-named-items/_index.md)	.claude/guardrails/quality/guardrail-entity-naming-law.md:89
 Named item definition and italic form (Rule 20.8)	stated-at	.claude/guardrails/quality/guardrail-entity-naming-law.md:89
-Named item form and register (Part 28 Rule 20.8)	cites Part 28 Novel Creative Flexibility Law	.claude/agents/continuity-checker.md:324
-Named item form and register (Part 28 Rule 20.8)	stated-at	.claude/agents/continuity-checker.md:324
+Named item form and register (Part 28 Rule 20.8)	cites Part 28 Novel Creative Flexibility Law	.claude/agents/continuity-checker.md:327
+Named item form and register (Part 28 Rule 20.8)	stated-at	.claude/agents/continuity-checker.md:327
 Named items and Named Moves typography rule	cites Part 42 Manual and Weapon Style Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md
 Named items and Named Moves typography rule	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md
 Named items and Named Moves: Seal in italic, no Named Move	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:101
@@ -17384,10 +17384,10 @@ Naming is not a cost	cites Part 28 Novel Creative Flexibility Law	.claude/agents
 Naming is not a cost	cites Part 28 Novel Creative Flexibility Law	.claude/guardrails/commands/guardrail-plan-then-auto-execution.md:129
 Naming is not a cost	stated-at	.claude/agents/outline-planner.md:630
 Naming is not a cost	stated-at	.claude/guardrails/commands/guardrail-plan-then-auto-execution.md:129
-Naming is not a cost (Part 28 Rule 20.9)	cites Part 28 Novel Creative Flexibility Law	.claude/agents/continuity-checker.md:784
+Naming is not a cost (Part 28 Rule 20.9)	cites Part 28 Novel Creative Flexibility Law	.claude/agents/continuity-checker.md:787
 Naming is not a cost (Part 28 Rule 20.9)	cites Part 28 Novel Creative Flexibility Law	.claude/guardrails/quality/guardrail-entity-naming-law.md:70
 Naming is not a cost (Part 28 Rule 20.9)	conceptually_related_to Narrative-Significance Test (5 prongs)	.claude/guardrails/quality/guardrail-entity-naming-law.md:70
-Naming is not a cost (Part 28 Rule 20.9)	stated-at	.claude/agents/continuity-checker.md:784
+Naming is not a cost (Part 28 Rule 20.9)	stated-at	.claude/agents/continuity-checker.md:787
 Naming is not a cost (Part 28 Rule 20.9)	stated-at	.claude/guardrails/quality/guardrail-entity-naming-law.md:70
 Naming patterns 1-5 and invalid names	stated-at	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:752
 Naming upward costs standing, never authority	stated-at	.claude/story-memory/ledger-character-side/kellan-rothe.md:308
@@ -17455,11 +17455,11 @@ Negotiable Canon Establishment Rule and Threshold	references Negotiable Canon	.c
 Negotiable Canon Establishment Rule and Threshold	stated-at	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:151
 Negotiable Canon: free creative territory	conceptually_related_to Locked Canon: never improvised or contradicted	.claude/guardrails/authority/guardrail-locked-vs-negotiable-canon.md:20
 Negotiable Canon: free creative territory	stated-at	.claude/guardrails/authority/guardrail-locked-vs-negotiable-canon.md:20
-Neighbour check (Area flow review, Check #16 16-J)	cites Part 41 Calendar Law	.claude/commands/revise-area.md:99
-Neighbour check (Area flow review, Check #16 16-J)	implements Gate 1 Check #16	.claude/commands/revise-area.md:99
-Neighbour check (Area flow review, Check #16 16-J)	references Gate 1 Check #11	.claude/commands/revise-area.md:99
-Neighbour check (Area flow review, Check #16 16-J)	references Gate 1 Check #12	.claude/commands/revise-area.md:99
-Neighbour check (Area flow review, Check #16 16-J)	stated-at	.claude/commands/revise-area.md:99
+Neighbour check (Area flow review, Check #16 16-J)	cites Part 41 Calendar Law	.claude/commands/revise-area.md:104
+Neighbour check (Area flow review, Check #16 16-J)	implements Gate 1 Check #16	.claude/commands/revise-area.md:104
+Neighbour check (Area flow review, Check #16 16-J)	references Gate 1 Check #11	.claude/commands/revise-area.md:104
+Neighbour check (Area flow review, Check #16 16-J)	references Gate 1 Check #12	.claude/commands/revise-area.md:104
+Neighbour check (Area flow review, Check #16 16-J)	stated-at	.claude/commands/revise-area.md:104
 Neither court learns the raiders were Brackenhold's in this part	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:228
 Nested calendar windows (dates plus Phase Day)	cites Part 41 Calendar Law	.claude/agents/outline-planner.md:372
 Nested calendar windows (dates plus Phase Day)	stated-at	.claude/agents/outline-planner.md:372
@@ -17471,7 +17471,7 @@ Never does the foundation form in a hall (L23-SUPER-99)	rationale_for THE FOUNDA
 Never does the foundation form in a hall (L23-SUPER-99)	stated-at	.claude/story-memory/ledger-character-side/kellan-rothe.md:747
 Never holds tone, pacing by Area, counts, Area names	cites Part 36 Novel Thematic Law	.claude/commands/section-spec.md:149
 Never holds tone, pacing by Area, counts, Area names	stated-at	.claude/commands/section-spec.md:149
-Never resolve a conflict alone; surface it	stated-at	.claude/agents/continuity-checker.md:773
+Never resolve a conflict alone; surface it	stated-at	.claude/agents/continuity-checker.md:776
 Never silently contradict a Baseline field	references Baseline (B) field	.claude/commands/update-ledger.md:72
 Never silently contradict a Baseline field	stated-at	.claude/commands/update-ledger.md:72
 Never unhelpful, only unrevealing	references Mechanism 1(b): substituted actionable help (name, introduction, route)	.claude/story-memory/ledger-character-side/tamsin-holt.md
@@ -17962,8 +17962,8 @@ Novel-Part Spec Block 3: threads, setups and payoffs (guide, never a block)	shar
 Novel-Part Spec Block 3: threads, setups and payoffs (guide, never a block)	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:1398
 Novel-Part Spec Chapter entry	shares_data_with Chapter Spec	.claude/skills/spec-story-specification-law/SKILL.md:1413
 Novel-Part Spec Chapter entry	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:1413
-Novel-Part Spec audit scope	references Section Spec audit scope and blocking findings (inferred)	.claude/agents/continuity-checker.md:702
-Novel-Part Spec audit scope	stated-at	.claude/agents/continuity-checker.md:702
+Novel-Part Spec audit scope	references Section Spec audit scope and blocking findings (inferred)	.claude/agents/continuity-checker.md:705
+Novel-Part Spec audit scope	stated-at	.claude/agents/continuity-checker.md:705
 Novel-Part Spec template blocks 0-11	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:141
 Novel-Part closing state and hand-off to Novel-Part 3	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:219
 Novelty Mandate	stated-at	.claude/skills/cultivation-fusion-law/SKILL.md:814
@@ -17971,9 +17971,9 @@ Numbers are guide posts, not stops	cites guardrail-threshold-consultation	.claud
 Numbers are guide posts, not stops	stated-at	.claude/agents/area-maker.md:529
 Numbers inform: floors and budgets are guide posts, only size blocks	references Area size targets 1600/1800/2000 words; passes 1280 to 2400; size is the one blocking number	.claude/guardrails/_index.md:34
 Numbers inform: floors and budgets are guide posts, only size blocks	stated-at	.claude/guardrails/_index.md:34
-Numeric readings are information, not revise loops	cites guardrail-threshold-consultation	.claude/agents/continuity-checker.md:774
-Numeric readings are information, not revise loops	references Gate 1 Check #10	.claude/agents/continuity-checker.md:774
-Numeric readings are information, not revise loops	stated-at	.claude/agents/continuity-checker.md:774
+Numeric readings are information, not revise loops	cites guardrail-threshold-consultation	.claude/agents/continuity-checker.md:777
+Numeric readings are information, not revise loops	references Gate 1 Check #10	.claude/agents/continuity-checker.md:777
+Numeric readings are information, not revise loops	stated-at	.claude/agents/continuity-checker.md:777
 OMI Order-Maintaining Ideology	implements Part 20 Area 2 The Ideology Taxonomy	.claude/skills/character-ideology-law/SKILL.md:171
 OMI Order-Maintaining Ideology	stated-at	.claude/skills/character-ideology-law/SKILL.md:171
 OMI primary, LBI secondary, Communal, Polarity-3, IS-1	cites Part 20 Area 3 The Ideology Ledger	.claude/story-memory/ledger-character-side/magnus-dalsen.md:83
@@ -18102,9 +18102,9 @@ One Record, Not Two	stated-at	.claude/skills/cultivation-battle-plausibility-law
 One Skill Per Part	cites guardrail-consolidated-skill-reading	.claude/agents/area-maker.md:127
 One Skill Per Part	references skill-index.json canon manifest	.claude/agents/area-maker.md:127
 One Skill Per Part	stated-at	.claude/agents/area-maker.md:127
-One Skill Per Part (43 Parts plus one reference skill, 44 folders)	cites guardrail-consolidated-skill-reading	.claude/agents/continuity-checker.md:507
-One Skill Per Part (43 Parts plus one reference skill, 44 folders)	references Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	.claude/agents/continuity-checker.md:507
-One Skill Per Part (43 Parts plus one reference skill, 44 folders)	stated-at	.claude/agents/continuity-checker.md:507
+One Skill Per Part (43 Parts plus one reference skill, 44 folders)	cites guardrail-consolidated-skill-reading	.claude/agents/continuity-checker.md:510
+One Skill Per Part (43 Parts plus one reference skill, 44 folders)	references Canon manifest: dependency-graph, domain-map, ledger-architecture-map, skill-index JSON	.claude/agents/continuity-checker.md:510
+One Skill Per Part (43 Parts plus one reference skill, 44 folders)	stated-at	.claude/agents/continuity-checker.md:510
 One Skill Per Part: 43 Part skills plus one reference skill, no per-Area files	references Canon manifest: dependency-graph.json, domain-map.json, ledger-architecture-map.json, skill-index.json	.claude/guardrails/authority/guardrail-consolidated-skill-reading.md:8
 One Skill Per Part: 43 Part skills plus one reference skill, no per-Area files	references Gate 1 routed source reads with expansion triggers and Source Map	.claude/guardrails/authority/guardrail-consolidated-skill-reading.md:8
 One Skill Per Part: 43 Part skills plus one reference skill, no per-Area files	references reference-military-organization-and-rank skill	.claude/guardrails/authority/guardrail-consolidated-skill-reading.md:8
@@ -18382,8 +18382,8 @@ Other Sentient Beings (non-bipedal, incorporeal, hive, planar, elemental)	refere
 Other Sentient Beings (non-bipedal, incorporeal, hive, planar, elemental)	stated-at	.claude/skills/character-what-is-a-character-law/SKILL.md:941
 Other elders of the Nine Halls (class, each holds a subject)	stated-at	.claude/story-memory/ledger-character-side/kellan-rothe.md:201
 Other relationships: none established (N-A)	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:849
-Out-of-band count needs explicit confirm (--accept-out-of-band)	references Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	.claude/commands/revise-chapter.md:130
-Out-of-band count needs explicit confirm (--accept-out-of-band)	stated-at	.claude/commands/revise-chapter.md:130
+Out-of-band count needs explicit confirm (--accept-out-of-band)	references Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	.claude/commands/revise-chapter.md:135
+Out-of-band count needs explicit confirm (--accept-out-of-band)	stated-at	.claude/commands/revise-chapter.md:135
 Outcome TT-1 escort, TT-4 company, VC-1 (Part 5 Area 12)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:295
 Outcome TT-6 Mutual Disengagement (VC-5 Pyrrhic Victory, DC-3 Tactical Defeat)	cites Part 5 Area 12 Combat Termination & Victory Conditions	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:546
 Outcome TT-6 Mutual Disengagement (VC-5 Pyrrhic Victory, DC-3 Tactical Defeat)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:546
@@ -19251,13 +19251,13 @@ Part 38 Rules 2.4.8, 2.4.9, 2.4.10 (Area block fields)	cites Part 38 Story Speci
 Part 38 Rules 2.4.8, 2.4.9, 2.4.10 (Area block fields)	stated-at	.claude/commands/timeline.md:37
 Part 38 Rules 9.3.1, 9.3.2, 10.3.1 (window latitude and baseline)	cites Part 38 Story Specification Law	.claude/commands/timeline.md:60
 Part 38 Rules 9.3.1, 9.3.2, 10.3.1 (window latitude and baseline)	stated-at	.claude/commands/timeline.md:60
-Part 38 as-built spec sync	cites Part 38 Story Specification Law	.claude/commands/force-ledger-audit.md:177
-Part 38 as-built spec sync	shares_data_with Chapter Spec	.claude/commands/force-ledger-audit.md:177
-Part 38 as-built spec sync	stated-at	.claude/commands/force-ledger-audit.md:177
-Part 38 as-built sync on Area spec block (Rule 3.6.1)	cites Part 37 Ledger Schema Law	.claude/commands/revise-area.md:158
-Part 38 as-built sync on Area spec block (Rule 3.6.1)	cites Part 38 Story Specification Law	.claude/commands/revise-area.md:158
-Part 38 as-built sync on Area spec block (Rule 3.6.1)	cites Part 40 Monster Law	.claude/commands/revise-area.md:158
-Part 38 as-built sync on Area spec block (Rule 3.6.1)	stated-at	.claude/commands/revise-area.md:158
+Part 38 as-built spec sync	cites Part 38 Story Specification Law	.claude/commands/force-ledger-audit.md:182
+Part 38 as-built spec sync	shares_data_with Chapter Spec	.claude/commands/force-ledger-audit.md:182
+Part 38 as-built spec sync	stated-at	.claude/commands/force-ledger-audit.md:182
+Part 38 as-built sync on Area spec block (Rule 3.6.1)	cites Part 37 Ledger Schema Law	.claude/commands/revise-area.md:163
+Part 38 as-built sync on Area spec block (Rule 3.6.1)	cites Part 38 Story Specification Law	.claude/commands/revise-area.md:163
+Part 38 as-built sync on Area spec block (Rule 3.6.1)	cites Part 40 Monster Law	.claude/commands/revise-area.md:163
+Part 38 as-built sync on Area spec block (Rule 3.6.1)	stated-at	.claude/commands/revise-area.md:163
 Part 38 chapter-spec Behavioral Plan (Area 46)	stated-at	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Behavioral Signature (partial, 92 of 291)	implements Part 39 Character Behavioral Synthesis Law	.claude/story-memory/ledger-character-villain/wulfric-rask.md:209
 Part 39 Behavioral Signature (partial, 92 of 291)	references B39-L01-GAIT-01 one speed only	.claude/story-memory/ledger-character-villain/wulfric-rask.md:209
@@ -19848,9 +19848,9 @@ Plan place names open to change (Lee Halt, Gullrock, Barley Halt, Mule Stair)	st
 Plan the date inside the Chapter window	cites Part 41 Calendar Law	.claude/agents/outline-planner.md:243
 Plan the date inside the Chapter window	shares_data_with Calendar ledger Current Position block	.claude/agents/outline-planner.md:243
 Plan the date inside the Chapter window	stated-at	.claude/agents/outline-planner.md:243
-Plan-versus-written list (core items block)	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/revise-area.md:87
-Plan-versus-written list (core items block)	implements Gate 1 Check #18	.claude/commands/revise-area.md:87
-Plan-versus-written list (core items block)	stated-at	.claude/commands/revise-area.md:87
+Plan-versus-written list (core items block)	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/revise-area.md:92
+Plan-versus-written list (core items block)	implements Gate 1 Check #18	.claude/commands/revise-area.md:92
+Plan-versus-written list (core items block)	stated-at	.claude/commands/revise-area.md:92
 Planned Phase and Section windows	references Part 30 Novel Macro Story Law	.claude/story-memory/ledger-worlds-calendar/_index.md:169
 Planned Phase and Section windows	stated-at	.claude/story-memory/ledger-worlds-calendar/_index.md:169
 Planned evolution: The friendship made by crisis (other party unnamed)	conceptually_related_to CP-2 Nobody Knows Her	.claude/story-memory/ledger-character-side/maren-cole.md:863
@@ -19891,10 +19891,10 @@ Plateau treated as home, three unreconciled faces	conceptually_related_to THE FO
 Plateau treated as home, three unreconciled faces	stated-at	.claude/story-memory/ledger-character-side/kellan-rothe.md:760
 Platoon (US 30-42, UK 27-36), first officer command	references Company (100-200): US Captain, UK Major	.claude/skills/reference-military-organization-and-rank/SKILL.md:193
 Platoon (US 30-42, UK 27-36), first officer command	stated-at	.claude/skills/reference-military-organization-and-rank/SKILL.md:193
-Policy A plain vocabulary elements	stated-at	.claude/agents/continuity-checker.md:443
-Policy B: who rules character evolution	cites Part 43 Character Evolution Law	.claude/agents/continuity-checker.md:416
-Policy B: who rules character evolution	references Registered immutables always go to the author	.claude/agents/continuity-checker.md:416
-Policy B: who rules character evolution	stated-at	.claude/agents/continuity-checker.md:416
+Policy A plain vocabulary elements	stated-at	.claude/agents/continuity-checker.md:446
+Policy B: who rules character evolution	cites Part 43 Character Evolution Law	.claude/agents/continuity-checker.md:419
+Policy B: who rules character evolution	references Registered immutables always go to the author	.claude/agents/continuity-checker.md:419
+Policy B: who rules character evolution	stated-at	.claude/agents/continuity-checker.md:419
 Political race for World Tree access	rationale_for World Tree discovery (inferred)	.claude/skills/narration-novel-macro-story-law/SKILL.md:680
 Political race for World Tree access	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:680
 Polity Scale Territory Extent table (Kingdom, Empire, World)	implements Part 14 Area 3 Canonical Distance Thresholds by Cosmological Scale	.claude/skills/worlds-distance-law/SKILL.md:326
@@ -19977,16 +19977,16 @@ Pre-Write Ledger Check	stated-at	.claude/story-memory/ledger-character-side/bram
 Pre-Write Ledger Check	stated-at	.claude/story-memory/ledger-character-side/isolde-farrow.md:839
 Pre-Write Ledger Check	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:941
 Pre-Write Ledger Check	stated-at	.claude/story-memory/ledger-character-side/vaneth.md:1046
-Pre-Write Ledger Check and Post-Write Ledger Update	cites guardrail-ledger-update-law.md	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	references Append-only drift log: Character Ledger Sections 11 and 12	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	references Spec as-built sync (Area status flips, variances, COMPLETED)	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	references Tier D row writing (Part 19 Rule 19.1.2.7)	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-character-monster index and Kind Registry	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-named-items index (Threshold O-4)	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-named-moves index and Named Moves registry (Threshold O-5)	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-society-information index (documents, agreements)	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-worlds-calendar index (Threshold D-1)	.claude/agents/continuity-checker.md:582
-Pre-Write Ledger Check and Post-Write Ledger Update	stated-at	.claude/agents/continuity-checker.md:582
+Pre-Write Ledger Check and Post-Write Ledger Update	cites guardrail-ledger-update-law.md	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	references Append-only drift log: Character Ledger Sections 11 and 12	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	references Spec as-built sync (Area status flips, variances, COMPLETED)	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	references Tier D row writing (Part 19 Rule 19.1.2.7)	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-character-monster index and Kind Registry	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-named-items index (Threshold O-4)	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-named-moves index and Named Moves registry (Threshold O-5)	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-society-information index (documents, agreements)	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	shares_data_with ledger-worlds-calendar index (Threshold D-1)	.claude/agents/continuity-checker.md:585
+Pre-Write Ledger Check and Post-Write Ledger Update	stated-at	.claude/agents/continuity-checker.md:585
 Pre-Write Ledger Check and Post-Write Ledger Update protocol	shares_data_with Pending author confirmations table	.claude/story-memory/ledger-character-side/_index.md:26
 Pre-Write Ledger Check and Post-Write Ledger Update protocol	stated-at	.claude/story-memory/ledger-character-side/_index.md:26
 Pre-Write Ledger Check reads Current Position (Rule 41.9.4.2)	references Current Position block, six fields (Rule 41.9.4.3)	.claude/skills/worlds-calendar-law/SKILL.md:406
@@ -20031,7 +20031,7 @@ Presence: Rulers hold qi drawn in	cites Part 44 Battle Plausibility Law	.claude/
 Presence: Rulers hold qi drawn in	references Aalia	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:97
 Presence: Rulers hold qi drawn in	references Aeries	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:97
 Presence: Rulers hold qi drawn in	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:97
-Present full revised text and confirm token	stated-at	.claude/commands/revise-area.md:122
+Present full revised text and confirm token	stated-at	.claude/commands/revise-area.md:127
 Pressure System (Heat and Stillness + Hunger for the Ceiling)	references Olympus Suppression Seal	.claude/story-memory/ledger-character-hero/hercules.md:637
 Pressure System (Heat and Stillness + Hunger for the Ceiling)	stated-at	.claude/story-memory/ledger-character-hero/hercules.md:637
 Pressure increases figures, never volume or collapse	cites Layer L03 emotion: feeling into precision, inward anger	.claude/story-memory/ledger-character-side/vaneth.md:184
@@ -20043,8 +20043,8 @@ Pressure override: load collapses length to tower minimum	conceptually_related_t
 Pressure override: load collapses length to tower minimum	stated-at	.claude/story-memory/ledger-character-side/isolde-farrow.md
 Pressure rule: toward procedure and formality, never volume	references Element 1: The name before the task (absolute)	.claude/story-memory/ledger-character-side/corin-vale.md
 Pressure rule: toward procedure and formality, never volume	stated-at	.claude/story-memory/ledger-character-side/corin-vale.md
-Preview and confirm with empty-diff second pass	cites guardrail-command-law	.claude/commands/force-ledger-audit.md:107
-Preview and confirm with empty-diff second pass	stated-at	.claude/commands/force-ledger-audit.md:107
+Preview and confirm with empty-diff second pass	cites guardrail-command-law	.claude/commands/force-ledger-audit.md:112
+Preview and confirm with empty-diff second pass	stated-at	.claude/commands/force-ledger-audit.md:112
 Priced limited strike: Corin spares the leader for his men	cites Part 44 Battle Plausibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:159
 Priced limited strike: Corin spares the leader for his men	references Corin Vale	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:159
 Priced limited strike: Corin spares the leader for his men	references Wulfric Rask (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:159
@@ -20730,16 +20730,16 @@ Rare: Qi-conducting	references Rule 13.3.4 Rare to Mythic add synergy properties
 Rare: Qi-conducting	stated-at	.claude/skills/energy-substance-law/SKILL.md:1220
 Rask (Warrior Level 9 Peak raider leader)	stated-at	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:351
 Re-Advancement Timeline Multiplier	stated-at	.claude/skills/technology-growth-law/SKILL.md:626
-Re-audit after fixes (Author ruling 2026-10-18)	stated-at	.claude/commands/next-area.md:256
-Re-audit after fixes (ruling 2026-10-18)	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:201
-Re-audit after fixes (ruling 2026-10-18)	references /revise-area	.claude/agents/continuity-checker.md:201
-Re-audit after fixes (ruling 2026-10-18)	references FULL RE-RUN NEEDED verdict	.claude/agents/continuity-checker.md:201
-Re-audit after fixes (ruling 2026-10-18)	references Fixes-only procedure with regression sweep	.claude/agents/continuity-checker.md:201
-Re-audit after fixes (ruling 2026-10-18)	shares_data_with area-maker	.claude/agents/continuity-checker.md:201
-Re-audit after fixes (ruling 2026-10-18)	shares_data_with chapter-editor	.claude/agents/continuity-checker.md:201
-Re-audit after fixes (ruling 2026-10-18)	stated-at	.claude/agents/continuity-checker.md:201
-Re-audit after fixes: fixes-only sweep or affected checks in full	references Correction Protocol: Acknowledge, Prioritize, Revise, Re-Audit, Iterate	.claude/guardrails/audit/guardrail-audit-gate-law.md:249
-Re-audit after fixes: fixes-only sweep or affected checks in full	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:249
+Re-audit after fixes (Author ruling 2026-10-18)	stated-at	.claude/commands/next-area.md:261
+Re-audit after fixes (ruling 2026-10-18)	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:204
+Re-audit after fixes (ruling 2026-10-18)	references /revise-area	.claude/agents/continuity-checker.md:204
+Re-audit after fixes (ruling 2026-10-18)	references FULL RE-RUN NEEDED verdict	.claude/agents/continuity-checker.md:204
+Re-audit after fixes (ruling 2026-10-18)	references Fixes-only procedure with regression sweep	.claude/agents/continuity-checker.md:204
+Re-audit after fixes (ruling 2026-10-18)	shares_data_with area-maker	.claude/agents/continuity-checker.md:204
+Re-audit after fixes (ruling 2026-10-18)	shares_data_with chapter-editor	.claude/agents/continuity-checker.md:204
+Re-audit after fixes (ruling 2026-10-18)	stated-at	.claude/agents/continuity-checker.md:204
+Re-audit after fixes: fixes-only sweep or affected checks in full	references Correction Protocol: Acknowledge, Prioritize, Revise, Re-Audit, Iterate	.claude/guardrails/audit/guardrail-audit-gate-law.md:251
+Re-audit after fixes: fixes-only sweep or affected checks in full	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:251
 Re-derive windows, do not copy (Rule 41.4.2.3)	references Twelve Months table, 25-40 days (Rules 41.2.2.1-2)	.claude/skills/worlds-calendar-law/SKILL.md:211
 Re-derive windows, do not copy (Rule 41.4.2.3)	stated-at	.claude/skills/worlds-calendar-law/SKILL.md:211
 Reach by affinity left unspent	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:788
@@ -20812,14 +20812,14 @@ Realm-neutral zone for L24-L26 values	cites Selene Marrow	.claude/story-memory/l
 Realm-neutral zone for L24-L26 values	references Classification: Ruler Level 1 High, CA 65%, TA 75%, Heavenly Scale Grade 4	.claude/story-memory/ledger-character-side/maren-cole.md:627
 Realm-neutral zone for L24-L26 values	stated-at	.claude/story-memory/ledger-character-side/maren-cole.md:627
 Realm-unclassified discipline (no inference from unset fields)	stated-at	.claude/story-memory/ledger-character-side/ossian-kade.md:173
-Rebuild Living fields from Canon Events Log	shares_data_with Gate 1 Check #14	.claude/commands/revise-area.md:115
-Rebuild Living fields from Canon Events Log	stated-at	.claude/commands/revise-area.md:115
+Rebuild Living fields from Canon Events Log	shares_data_with Gate 1 Check #14	.claude/commands/revise-area.md:120
+Rebuild Living fields from Canon Events Log	stated-at	.claude/commands/revise-area.md:120
 Receiving road traffic (L15-RECV-99, L20-URGENT-99)	references THE URGENT LINE (B39-L20-URGENT-99)	.claude/story-memory/ledger-character-side/isolde-farrow.md:730
 Receiving road traffic (L15-RECV-99, L20-URGENT-99)	stated-at	.claude/story-memory/ledger-character-side/isolde-farrow.md:730
-Reconciliation rollback of ledgers, calendar, drift and spec blocks	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/redraft-chapter.md:116
-Reconciliation rollback of ledgers, calendar, drift and spec blocks	references area-scorer	.claude/commands/redraft-chapter.md:116
-Reconciliation rollback of ledgers, calendar, drift and spec blocks	shares_data_with Calendar ledger Current Position block	.claude/commands/redraft-chapter.md:116
-Reconciliation rollback of ledgers, calendar, drift and spec blocks	stated-at	.claude/commands/redraft-chapter.md:116
+Reconciliation rollback of ledgers, calendar, drift and spec blocks	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/redraft-chapter.md:120
+Reconciliation rollback of ledgers, calendar, drift and spec blocks	references area-scorer	.claude/commands/redraft-chapter.md:120
+Reconciliation rollback of ledgers, calendar, drift and spec blocks	shares_data_with Calendar ledger Current Position block	.claude/commands/redraft-chapter.md:120
+Reconciliation rollback of ledgers, calendar, drift and spec blocks	stated-at	.claude/commands/redraft-chapter.md:120
 Reconciliations of element 2 against Section 11 collisions	references Element 2: He tells his superior afterwards, unprompted	.claude/story-memory/ledger-character-side/corin-vale.md:198
 Reconciliations of element 2 against Section 11 collisions	references L09-DISCLOSE-04 full downward, minimal upward	.claude/story-memory/ledger-character-side/corin-vale.md:198
 Reconciliations of element 2 against Section 11 collisions	references L19-SEAM-99 The Unregulation Book	.claude/story-memory/ledger-character-side/corin-vale.md:198
@@ -20837,7 +20837,7 @@ Recorder's picks flagged for author confirmation	references B39-L11-MECH-10 no h
 Recorder's picks flagged for author confirmation	references B39-L24-AFFIN-08 affinity as responsibility	.claude/story-memory/ledger-character-side/magnus-dalsen.md:342
 Recorder's picks flagged for author confirmation	references Gate 1 Check #21	.claude/story-memory/ledger-character-side/magnus-dalsen.md:342
 Recorder's picks flagged for author confirmation	stated-at	.claude/story-memory/ledger-character-side/magnus-dalsen.md:342
-Records cite P.S.N.CCC only	stated-at	.claude/commands/revise-chapter.md:213
+Records cite P.S.N.CCC only	stated-at	.claude/commands/revise-chapter.md:218
 Recovery trajectories	cites Part 9 Technology Growth Law	.claude/skills/society-civilization-law/SKILL.md:1008
 Recovery trajectories	stated-at	.claude/skills/society-civilization-law/SKILL.md:1008
 Recovery versus Resolution	references Part 26 Area 9 Psychological Recovery and Resolution Pathways	.claude/skills/character-psychological-law/SKILL.md:577
@@ -20876,9 +20876,9 @@ Refuse a whole-built Chapter	stated-at	.claude/commands/next-area.md:56
 Refuse a whole-built Chapter	stated-at	.claude/commands/redraft-area.md:32
 Refuse whole-built Chapter in revise-area	references /revise-chapter	.claude/commands/revise-area.md:43
 Refuse whole-built Chapter in revise-area	stated-at	.claude/commands/revise-area.md:43
-Refuses whole-built Chapters and unfinished Areas	references /redraft-chapter	.claude/commands/chapter-builder.md:57
-Refuses whole-built Chapters and unfinished Areas	references /revise-chapter	.claude/commands/chapter-builder.md:57
-Refuses whole-built Chapters and unfinished Areas	stated-at	.claude/commands/chapter-builder.md:57
+Refuses whole-built Chapters and unfinished Areas	references /redraft-chapter	.claude/commands/chapter-builder.md:62
+Refuses whole-built Chapters and unfinished Areas	references /revise-chapter	.claude/commands/chapter-builder.md:62
+Refuses whole-built Chapters and unfinished Areas	stated-at	.claude/commands/chapter-builder.md:62
 Register Break: The Unwatched Hour (asks, length opens, old words)	implements The Bison System (Unwatched Hour + Unbearable Subject)	.claude/story-memory/ledger-character-hero/hercules.md:81
 Register Break: The Unwatched Hour (asks, length opens, old words)	references Bison	.claude/story-memory/ledger-character-hero/hercules.md:81
 Register Break: The Unwatched Hour (asks, length opens, old words)	stated-at	.claude/story-memory/ledger-character-hero/hercules.md:81
@@ -20895,8 +20895,8 @@ Register break: with Aalia the pause disappears	implements L17-AFFECT-99 The Roo
 Register break: with Aalia the pause disappears	references Aalia	.claude/story-memory/ledger-character-hero/aeries.md:108
 Register break: with Aalia the pause disappears	references L18-WEIGHT-99 The Pause Before the Promise (immutable)	.claude/story-memory/ledger-character-hero/aeries.md:108
 Register break: with Aalia the pause disappears	stated-at	.claude/story-memory/ledger-character-hero/aeries.md:108
-Register collective and location behavior codes before drafting	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/next-area.md:195
-Register collective and location behavior codes before drafting	stated-at	.claude/commands/next-area.md:195
+Register collective and location behavior codes before drafting	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/next-area.md:200
+Register collective and location behavior codes before drafting	stated-at	.claude/commands/next-area.md:200
 Register coverage 291/291 dimensions	implements Part 39 Character Behavioral Synthesis Law (inferred)	.claude/story-memory/ledger-character-hero/hercules.md:962
 Register coverage 291/291 dimensions	stated-at	.claude/story-memory/ledger-character-hero/hercules.md:962
 Register coverage tally 291/291 (ASKED 10, DERIVED 244, N-A 37)	cites Part 39 Area 39 Layer L35: Behavioral Distinctness Law (inferred)	.claude/story-memory/ledger-character-side/bastion-crowe.md:769
@@ -20951,9 +20951,9 @@ Registered concept: the hungry swordsman inside the crown	stated-at	.claude/stor
 Registered forms Sword-Sergeant, Sword-Sergeant Vale, Sergeant	cites azure-sky-military.md Military Address Register	.claude/story-memory/ledger-character-side/corin-vale.md:371
 Registered forms Sword-Sergeant, Sword-Sergeant Vale, Sergeant	stated-at	.claude/story-memory/ledger-character-side/corin-vale.md:371
 Registered gifted fighters	stated-at	.claude/guardrails/quality/guardrail-battle-plausibility.md:19
-Registered immutables always go to the author	references Valia	.claude/agents/continuity-checker.md:423
-Registered immutables always go to the author	references Varya	.claude/agents/continuity-checker.md:423
-Registered immutables always go to the author	stated-at	.claude/agents/continuity-checker.md:423
+Registered immutables always go to the author	references Valia	.claude/agents/continuity-checker.md:426
+Registered immutables always go to the author	references Varya	.claude/agents/continuity-checker.md:426
+Registered immutables always go to the author	stated-at	.claude/agents/continuity-checker.md:426
 Registered specs: Section 1.1, Novel-Parts 1.1.1 and 1.1.2, Chapter specs	implements Spec chain: Section, Novel-Part, Chapter specs	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:90
 Registered specs: Section 1.1, Novel-Parts 1.1.1 and 1.1.2, Chapter specs	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:90
 Registered theme: the line veteran in marble	stated-at	.claude/story-memory/ledger-character-side/isolde-farrow.md:692
@@ -21328,7 +21328,7 @@ Resonate and Nullify Soul	stated-at	.claude/skills/cultivation-affinity-heart-an
 Resting Belly (MV-BAS-SAB-005-03)	references MAN-BAS-SAB-005	.claude/story-memory/ledger-named-moves/_index.md
 Resting Belly (MV-BAS-SAB-005-03)	shares_data_with moves/<grade>/<WPN>.csv	.claude/story-memory/ledger-named-moves/_index.md
 Resting Belly (MV-BAS-SAB-005-03)	stated-at	.claude/story-memory/ledger-named-moves/_index.md
-Restore re-sync to WRITTEN	stated-at	.claude/commands/force-ledger-audit.md:204
+Restore re-sync to WRITTEN	stated-at	.claude/commands/force-ledger-audit.md:209
 Restored files get modified time now	stated-at	.claude/commands/restore-archive.md:44
 Restricted Weapons list	references Autonomy Tiers AT-1 to AT-4	.claude/skills/technology-weapon-law/SKILL.md:674
 Restricted Weapons list	references Ecosystem Eradicator (Tier 7-8)	.claude/skills/technology-weapon-law/SKILL.md:674
@@ -21390,8 +21390,8 @@ Revision 2026-10-31 (Novel-Part 2, Where the Edges Begin to Show)	references Nov
 Revision 2026-10-31 (Novel-Part 2, Where the Edges Begin to Show)	references Novel-Part Spec 1.1.2	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:543
 Revision 2026-10-31 (Novel-Part 2, Where the Edges Begin to Show)	references Small attack on an Azure Sky border checkpost, Phase Day 136	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:543
 Revision 2026-10-31 (Novel-Part 2, Where the Edges Begin to Show)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:543
-Revision failing Gate 1 is re-audited like a fresh draft	cites guardrail-audit-gate-law.md	.claude/commands/revise-area.md:198
-Revision failing Gate 1 is re-audited like a fresh draft	stated-at	.claude/commands/revise-area.md:198
+Revision failing Gate 1 is re-audited like a fresh draft	cites guardrail-audit-gate-law.md	.claude/commands/revise-area.md:203
+Revision failing Gate 1 is re-audited like a fresh draft	stated-at	.claude/commands/revise-area.md:203
 Revision of 2026-10-07: v1.1 whole-build redraft amendment	implements Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:636
 Revision of 2026-10-07: v1.1 whole-build redraft amendment	references /chapter-spec	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:636
 Revision of 2026-10-07: v1.1 whole-build redraft amendment	references /redraft-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:636
@@ -24612,7 +24612,7 @@ SHOWN, NOT TOLD dropped altogether	cites sapphire-ascent-foundation-yard.md loca
 SHOWN, NOT TOLD dropped altogether	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:254
 SKETCH value rule (guides, never binds)	references Distance Ledger Index	.claude/story-memory/ledger-worlds-distance/_index.md:77
 SKETCH value rule (guides, never binds)	stated-at	.claude/story-memory/ledger-worlds-distance/_index.md:77
-SKIP WRITE and failed Gate 2 write handling	stated-at	.claude/commands/next-area.md:484
+SKIP WRITE and failed Gate 2 write handling	stated-at	.claude/commands/next-area.md:489
 SPOKEN INTO THE WIND (nothing binding is written)	conceptually_related_to Gale Collective Behavior Code (L19)	.claude/story-memory/ledger-people-society-faction/gale-kingdom-state.md:166
 SPOKEN INTO THE WIND (nothing binding is written)	rationale_for Queen's counter-sign as a second voice	.claude/story-memory/ledger-people-society-faction/gale-kingdom-state.md:166
 SPOKEN INTO THE WIND (nothing binding is written)	stated-at	.claude/story-memory/ledger-people-society-faction/gale-kingdom-military.md:406
@@ -25952,8 +25952,8 @@ Section Spec 1.1: Azure Sky and Gale	references Variance of 2026-10-18 (Chapter 
 Section Spec 1.1: Azure Sky and Gale	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:405
 Section Spec Note cell wording on the one battle seen	references Section Spec 1.1 (Azure Sky and Gale)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:535
 Section Spec Note cell wording on the one battle seen	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:535
-Section Spec audit scope and blocking findings	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:687
-Section Spec audit scope and blocking findings	stated-at	.claude/agents/continuity-checker.md:687
+Section Spec audit scope and blocking findings	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:690
+Section Spec audit scope and blocking findings	stated-at	.claude/agents/continuity-checker.md:690
 Section Spec failure and abort rules	references /hard-reset	.claude/commands/section-spec.md:626
 Section Spec failure and abort rules	stated-at	.claude/commands/section-spec.md:626
 Section Spec parallel planner grounding and checker pre-read	references /next-section	.claude/commands/section-spec.md:223
@@ -26000,10 +26000,10 @@ Section window anchor with plus-or-minus two-month latitude	references Section-b
 Section window anchor with plus-or-minus two-month latitude	stated-at	.claude/commands/timeline.md:41
 Section-by-Section Time Allocation Map (Part 30 1.3.2a)	references Part 30 Novel Macro Story Law	.claude/commands/timeline.md:40
 Section-by-Section Time Allocation Map (Part 30 1.3.2a)	stated-at	.claude/commands/timeline.md:40
-Section-close POV report	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:546
-Section-close POV report	cites Part 39 Character Behavioral Synthesis Law	.claude/agents/continuity-checker.md:546
-Section-close POV report	references /next-section	.claude/agents/continuity-checker.md:546
-Section-close POV report	stated-at	.claude/agents/continuity-checker.md:546
+Section-close POV report	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:549
+Section-close POV report	cites Part 39 Character Behavioral Synthesis Law	.claude/agents/continuity-checker.md:549
+Section-close POV report	references /next-section	.claude/agents/continuity-checker.md:549
+Section-close POV report	stated-at	.claude/agents/continuity-checker.md:549
 Section-close band (Locked, Part 30 1.3.2)	cites Part 30 Novel Macro Story Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:193
 Section-close band (Locked, Part 30 1.3.2)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:193
 Section-close reviews of the Phase's final Section	references /next-section	.claude/commands/next-phase.md:31
@@ -26072,8 +26072,8 @@ Sentient monster homes not decided, OPEN-AUTHOR (Rule 40.11.4.1)	stated-at	.clau
 Sentient monster: Cultivated Beast (Awakened) (Rule 40.11.1.1)	cites Part 16 What is a Character Law	.claude/skills/character-monster-law/SKILL.md:365
 Sentient monster: Cultivated Beast (Awakened) (Rule 40.11.1.1)	cites Part 20 Ideology Law	.claude/skills/character-monster-law/SKILL.md:365
 Sentient monster: Cultivated Beast (Awakened) (Rule 40.11.1.1)	stated-at	.claude/skills/character-monster-law/SKILL.md:365
-Sentient monsters barred from Phase 1 (Law P30-L9)	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:336
-Sentient monsters barred from Phase 1 (Law P30-L9)	stated-at	.claude/agents/continuity-checker.md:336
+Sentient monsters barred from Phase 1 (Law P30-L9)	cites Part 30 Novel Macro Story Law	.claude/agents/continuity-checker.md:339
+Sentient monsters barred from Phase 1 (Law P30-L9)	stated-at	.claude/agents/continuity-checker.md:339
 Sentient monsters reserved (Law P30-L9)	references Veinmane	.claude/story-memory/ledger-character-monster/_index.md:22
 Sentient monsters reserved (Law P30-L9)	stated-at	.claude/story-memory/ledger-character-monster/_index.md:22
 Sentient registration in full; never Tier D (Rule 40.11.6.1)	cites Part 26 Character Psychological Law	.claude/skills/character-monster-law/SKILL.md:391
@@ -26087,7 +26087,7 @@ Sergeant / Sword-Sergeant rank (squad command)	stated-at	.claude/story-memory/le
 Series Throughline: how far will the sky let you go	references Three registers: Power, Identity, Relationship	.claude/skills/narration-novel-macro-story-law/SKILL.md:83
 Series Throughline: how far will the sky let you go	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:83
 Series throughline in Power, Identity and Relationship registers	stated-at	.agents/skills/narration-novel-macro-story-law/SKILL.md:3
-Session log for traceability only, never a decision input	stated-at	.claude/agents/continuity-checker.md:790
+Session log for traceability only, never a decision input	stated-at	.claude/agents/continuity-checker.md:793
 Settled (lapsed): payment of B39-L36-COST, Aegon's 'how long yet', wire clamp	cites Novel-Part Spec 1.1.1	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:875
 Settled (lapsed): payment of B39-L36-COST, Aegon's 'how long yet', wire clamp	conceptually_related_to Settled: every Open, Deferred and unpaid item is carried forward	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:875
 Settled (lapsed): payment of B39-L36-COST, Aegon's 'how long yet', wire clamp	references Aegon's 'how long yet' (lapsed)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:875
@@ -26339,8 +26339,8 @@ Sin 7 Mechanical Inventory Writing	stated-at	.claude/skills/narration-novel-them
 Sin 8 Tone Vacuum	references Part 36 Area 12 Narrative Tone Register Law	.claude/skills/narration-novel-thematic-law/SKILL.md:111
 Sin 8 Tone Vacuum	stated-at	.claude/skills/narration-novel-thematic-law/SKILL.md:111
 Single Named-Move register (Rule 6.5.1, 6.5.2)	stated-at	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1244
-Single chapter-editor pass on staged copy, hidden AREA markers kept	references Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	.claude/commands/revise-chapter.md:84
-Single chapter-editor pass on staged copy, hidden AREA markers kept	stated-at	.claude/commands/revise-chapter.md:84
+Single chapter-editor pass on staged copy, hidden AREA markers kept	references Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	.claude/commands/revise-chapter.md:89
+Single chapter-editor pass on staged copy, hidden AREA markers kept	stated-at	.claude/commands/revise-chapter.md:89
 Single-Area Scope of the Gate	cites guardrails/commands/guardrail-command-law.md	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1426
 Single-Area Scope of the Gate	stated-at	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1426
 Single-Area planning read exception (per-Area agent)	cites Part 38 Area 9 The Spec Chain	.claude/agents/outline-planner.md:53
@@ -26772,9 +26772,9 @@ Spec Situation line is a menu, not a ladder	implements No order rule between mov
 Spec Situation line is a menu, not a ladder	stated-at	.claude/guardrails/quality/guardrail-situational-combat-selection.md:22
 Spec and Area status vocabulary	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:69
 Spec and Area status vocabulary	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:69
-Spec as-built sync (Area status flips, variances, COMPLETED)	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:602
-Spec as-built sync (Area status flips, variances, COMPLETED)	references /next-chapter	.claude/agents/continuity-checker.md:602
-Spec as-built sync (Area status flips, variances, COMPLETED)	stated-at	.claude/agents/continuity-checker.md:602
+Spec as-built sync (Area status flips, variances, COMPLETED)	cites Part 38 Story Specification Law	.claude/agents/continuity-checker.md:605
+Spec as-built sync (Area status flips, variances, COMPLETED)	references /next-chapter	.claude/agents/continuity-checker.md:605
+Spec as-built sync (Area status flips, variances, COMPLETED)	stated-at	.claude/agents/continuity-checker.md:605
 Spec authority and precedence (Rule 38.3)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:37
 Spec authority and precedence (Rule 38.3)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:37
 Spec chain (Section, Novel-Part, Chapter Spec)	cites Part 30 Novel Macro Story Law	.claude/guardrails/ledger/guardrail-story-spec-law.md:8
@@ -26823,14 +26823,14 @@ Spec chain: Section, Novel-Part, Chapter Spec	stated-at	.claude/commands/section
 Spec chain: Section, Novel-Part, Chapter specs	references Section Spec	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:10
 Spec chain: Section, Novel-Part, Chapter specs	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:10
 Spec clarity mandate (definition of done)	stated-at	.claude/guardrails/ledger/guardrail-story-spec-law.md:37
-Spec clean-body rule: notes only in Audit and Settlement Notes	references Part 38 Story Specification Law (inferred)	.claude/agents/continuity-checker.md:112
-Spec clean-body rule: notes only in Audit and Settlement Notes	stated-at	.claude/agents/continuity-checker.md:112
+Spec clean-body rule: notes only in Audit and Settlement Notes	references Part 38 Story Specification Law (inferred)	.claude/agents/continuity-checker.md:115
+Spec clean-body rule: notes only in Audit and Settlement Notes	stated-at	.claude/agents/continuity-checker.md:115
 Spec date is a plan until Area is written; ledger date stands	cites Part 38 Rule 3.6.1 item 2 (as-built mirrors ledger)	.claude/commands/timeline.md:48
 Spec date is a plan until Area is written; ledger date stands	references Calendar ledger ledger-worlds-calendar/_index.md	.claude/commands/timeline.md:48
 Spec date is a plan until Area is written; ledger date stands	stated-at	.claude/commands/timeline.md:48
 Spec drafts kept in .claude/temp until confirm	stated-at	.claude/agents/outline-planner.md:748
-Spec final sweep (Part 38 Rule 38.13)	shares_data_with outline-planner	.claude/agents/continuity-checker.md:756
-Spec final sweep (Part 38 Rule 38.13)	stated-at	.claude/agents/continuity-checker.md:756
+Spec final sweep (Part 38 Rule 38.13)	shares_data_with outline-planner	.claude/agents/continuity-checker.md:759
+Spec final sweep (Part 38 Rule 38.13)	stated-at	.claude/agents/continuity-checker.md:759
 Spec names no Tier D person unless ruled by name	references Open items deferred to next /chapter-spec run	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1148
 Spec names no Tier D person unless ruled by name	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1148
 Spec read set (Part 38 Rule 9.9.2)	cites Part 38 Story Specification Law	.claude/agents/area-maker.md:114
@@ -27076,9 +27076,9 @@ Stavik Voice Register (Tier B: office and craft)	implements Part 29 Dialogue and
 Stavik Voice Register (Tier B: office and craft)	stated-at	.claude/story-memory/ledger-character-side/gunnar-stavik.md:25
 Stellar Igniter (Tier 9-10)	references T-BURST Detonation Burst Type (CIC-III)	.claude/skills/technology-weapon-law/SKILL.md:173
 Stellar Igniter (Tier 9-10)	stated-at	.claude/skills/technology-weapon-law/SKILL.md:173
-Step 0 Decision Consultation Gate	cites Part 28 Novel Creative Flexibility Law	.claude/commands/next-area.md:173
-Step 0 Decision Consultation Gate	references Register collective and location behavior codes before drafting	.claude/commands/next-area.md:173
-Step 0 Decision Consultation Gate	stated-at	.claude/commands/next-area.md:173
+Step 0 Decision Consultation Gate	cites Part 28 Novel Creative Flexibility Law	.claude/commands/next-area.md:178
+Step 0 Decision Consultation Gate	references Register collective and location behavior codes before drafting	.claude/commands/next-area.md:178
+Step 0 Decision Consultation Gate	stated-at	.claude/commands/next-area.md:178
 Step 0 Tier D names (Jowan Angove, Neot Hosken, Senara Polglase, Cador Roskilly, Enyd Carrow, Newlyn Pengelly, Ebrel Tangye, Alun Tredinnick, Uthno Nancarrow)	conceptually_related_to Tier D speakers Lowen Wray, Pasco Cobb, Kitto Hale, Talan Yeo (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:689
 Step 0 Tier D names (Jowan Angove, Neot Hosken, Senara Polglase, Cador Roskilly, Enyd Carrow, Newlyn Pengelly, Ebrel Tangye, Alun Tredinnick, Uthno Nancarrow)	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:689
 Step 0 Tier D names (Jowan Angove, Neot Hosken, Senara Polglase, Cador Roskilly, Enyd Carrow, Newlyn Pengelly, Ebrel Tangye, Alun Tredinnick, Uthno Nancarrow)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:689
@@ -27091,11 +27091,11 @@ Step 0 iterative consultation (Plan Mode)	references Area-block consultation: an
 Step 0 iterative consultation (Plan Mode)	references Build mode, Chapter pacing and word budget consultation	.claude/commands/chapter-spec.md:273
 Step 0 iterative consultation (Plan Mode)	references outline-planner	.claude/commands/chapter-spec.md:273
 Step 0 iterative consultation (Plan Mode)	stated-at	.claude/commands/chapter-spec.md:273
-Step 0: register new collective and location codes	cites /create-chapter	.claude/commands/revise-chapter.md:78
-Step 0: register new collective and location codes	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/revise-chapter.md:78
-Step 0: register new collective and location codes	references outline-planner	.claude/commands/revise-chapter.md:78
-Step 0: register new collective and location codes	stated-at	.claude/commands/revise-chapter.md:78
-Step 2 archives every file set the Chapter has	stated-at	.claude/commands/redraft-chapter.md:36
+Step 0: register new collective and location codes	cites /create-chapter	.claude/commands/revise-chapter.md:83
+Step 0: register new collective and location codes	cites Part 39 Character Behavioral Synthesis Law	.claude/commands/revise-chapter.md:83
+Step 0: register new collective and location codes	references outline-planner	.claude/commands/revise-chapter.md:83
+Step 0: register new collective and location codes	stated-at	.claude/commands/revise-chapter.md:83
+Step 2 archives every file set the Chapter has	stated-at	.claude/commands/redraft-chapter.md:40
 Step 2 confirm change: enrichment vs contradiction	cites guardrail-ledger-schema-law.md	.claude/commands/update-ledger.md:37
 Step 2 confirm change: enrichment vs contradiction	conceptually_related_to Plan Mode to Auto Mode execution shape	.claude/commands/update-ledger.md:37
 Step 2 confirm change: enrichment vs contradiction	references Baseline (B) field	.claude/commands/update-ledger.md:37
@@ -27134,8 +27134,8 @@ Stop conditions	references Scene Map consultation (section 5.0)	.claude/commands
 Stop conditions	semantically_similar_to Chain in force precondition (Rule 9.1.1) (inferred)	.claude/commands/create-chapter.md:54
 Stop conditions	stated-at	.claude/commands/create-chapter.md:54
 Stop rule: mandatory reads stay in full	stated-at	.claude/agents/area-maker.md:43
-Stop rule: never audit from a partial read	references Gate 1 routed source reads and Source Map (ruling 2026-12-14)	.claude/agents/continuity-checker.md:57
-Stop rule: never audit from a partial read	stated-at	.claude/agents/continuity-checker.md:57
+Stop rule: never audit from a partial read	references Gate 1 routed source reads and Source Map (ruling 2026-12-14)	.claude/agents/continuity-checker.md:59
+Stop rule: never audit from a partial read	stated-at	.claude/agents/continuity-checker.md:59
 Storage Substrate Hierarchy ISS-1 to ISS-10	references Part 24 Area 5 Information Storage Substrates	.claude/skills/society-information-and-secrecy-law/SKILL.md:246
 Storage Substrate Hierarchy ISS-1 to ISS-10	stated-at	.claude/skills/society-information-and-secrecy-law/SKILL.md:246
 Storm front double meaning for the two raids	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:46
@@ -28678,7 +28678,7 @@ Tier D Registry (ledger-character-side)	implements Part 37 Ledger Schema Law	.cl
 Tier D Registry (ledger-character-side)	references Part 28 Novel Creative Flexibility Law	.claude/story-memory/ledger-character-side/_tier-d.md:1
 Tier D Registry (ledger-character-side)	references Part 39 Character Behavioral Synthesis Law	.claude/story-memory/ledger-character-side/_tier-d.md:1
 Tier D Registry (ledger-character-side)	stated-at	.claude/story-memory/ledger-character-side/_tier-d.md:1
-Tier D code validation V1-V9	stated-at	.claude/agents/continuity-checker.md:387
+Tier D code validation V1-V9	stated-at	.claude/agents/continuity-checker.md:390
 Tier D compact code and no automatic promotion	stated-at	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:37
 Tier D exception for five spec-named persons (note on 19.1.2.1)	references Ben Morris	.claude/story-memory/ledger-character-side/_tier-d.md:225
 Tier D exception for five spec-named persons (note on 19.1.2.1)	references Eseld Quintrell	.claude/story-memory/ledger-character-side/_tier-d.md:225
@@ -28720,8 +28720,8 @@ Tier D registry row (name, descriptor, first Area, Code, pair-senior, Current Co
 Tier D registry row (name, descriptor, first Area, Code, pair-senior, Current Condition)	references ledger-character-side/_tier-d.md Tier D registry	.claude/skills/character-side-character-law/SKILL.md:64
 Tier D registry row (name, descriptor, first Area, Code, pair-senior, Current Condition)	stated-at	.claude/skills/character-side-character-law/SKILL.md:64
 Tier D registry row Code cell (F token and two PSM tokens)	stated-at	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:366
-Tier D row writing (Part 19 Rule 19.1.2.7)	shares_data_with Tier D code validation V1-V9	.claude/agents/continuity-checker.md:618
-Tier D row writing (Part 19 Rule 19.1.2.7)	stated-at	.claude/agents/continuity-checker.md:618
+Tier D row writing (Part 19 Rule 19.1.2.7)	shares_data_with Tier D code validation V1-V9	.claude/agents/continuity-checker.md:621
+Tier D row writing (Part 19 Rule 19.1.2.7)	stated-at	.claude/agents/continuity-checker.md:621
 Tier D rows and realms (R7, R8)	references Ewan Mabry	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1059
 Tier D rows and realms (R7, R8)	references Hadric Stoll	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1059
 Tier D rows and realms (R7, R8)	references Marta Kell	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1059
@@ -30157,30 +30157,30 @@ Whole Chapter written in one cycle from the confirmed Spec, no per-Area files (o
 Whole build, 18000 words, 0.72 budget stretch	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:689
 Whole build, 18000 words, 0.72 budget stretch	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:689
 Whole build; 15,000-word target with 72 percent draft cap per Area	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:39
-Whole-Chapter Gate 1	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	references Area / Chapter flow review instance (Check 16-J)	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	references Checks instance (24 checks)	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	references Gate 1 Check #18	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	references Hidden AREA NN markers coverage	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	references Word-band check (55-60% per block, 0.55T-0.72T total)	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	shares_data_with chapter-editor	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1	stated-at	.claude/agents/continuity-checker.md:127
-Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references /create-chapter	.claude/guardrails/audit/guardrail-audit-gate-law.md:319
-Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references /revise-chapter	.claude/guardrails/audit/guardrail-audit-gate-law.md:319
-Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	.claude/guardrails/audit/guardrail-audit-gate-law.md:319
-Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references chapter-editor	.claude/guardrails/audit/guardrail-audit-gate-law.md:319
-Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:319
-Whole-Chapter Gate 2: written md/docx pair and single ledger update	references Hidden AREA NN markers coverage	.claude/agents/continuity-checker.md:190
-Whole-Chapter Gate 2: written md/docx pair and single ledger update	references Spec as-built sync (Area status flips, variances, COMPLETED)	.claude/agents/continuity-checker.md:190
-Whole-Chapter Gate 2: written md/docx pair and single ledger update	stated-at	.claude/agents/continuity-checker.md:190
+Whole-Chapter Gate 1	cites guardrail-audit-gate-law.md	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	references Area / Chapter flow review instance (Check 16-J)	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	references Checks instance (24 checks)	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	references Gate 1 Check #18	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	references Hidden AREA NN markers coverage	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	references Word-band check (55-60% per block, 0.55T-0.72T total)	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	shares_data_with chapter-editor	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1	stated-at	.claude/agents/continuity-checker.md:130
+Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references /create-chapter	.claude/guardrails/audit/guardrail-audit-gate-law.md:321
+Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references /revise-chapter	.claude/guardrails/audit/guardrail-audit-gate-law.md:321
+Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	.claude/guardrails/audit/guardrail-audit-gate-law.md:321
+Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	references chapter-editor	.claude/guardrails/audit/guardrail-audit-gate-law.md:321
+Whole-Chapter Gate 1 and Gate 2 for whole-built Chapters	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:321
+Whole-Chapter Gate 2: written md/docx pair and single ledger update	references Hidden AREA NN markers coverage	.claude/agents/continuity-checker.md:193
+Whole-Chapter Gate 2: written md/docx pair and single ledger update	references Spec as-built sync (Area status flips, variances, COMPLETED)	.claude/agents/continuity-checker.md:193
+Whole-Chapter Gate 2: written md/docx pair and single ledger update	stated-at	.claude/agents/continuity-checker.md:193
 Whole-Chapter build path: spec settles everything at spec time	references /create-chapter	.claude/agents/outline-planner.md:688
 Whole-Chapter build path: spec settles everything at spec time	references area-maker	.claude/agents/outline-planner.md:688
 Whole-Chapter build path: spec settles everything at spec time	references chapter-editor	.claude/agents/outline-planner.md:688
 Whole-Chapter build path: spec settles everything at spec time	stated-at	.claude/agents/outline-planner.md:688
 Whole-Chapter read set	stated-at	.claude/commands/create-chapter.md:97
 Whole-Chapter word band 55%-60%, stretch to 72%	stated-at	.claude/skills/narration-novel-book-structure-law/SKILL.md:789
-Whole-built Chapter batched ledger update	references /create-chapter	.claude/commands/force-ledger-audit.md:223
-Whole-built Chapter batched ledger update	stated-at	.claude/commands/force-ledger-audit.md:223
+Whole-built Chapter batched ledger update	references /create-chapter	.claude/commands/force-ledger-audit.md:228
+Whole-built Chapter batched ledger update	stated-at	.claude/commands/force-ledger-audit.md:228
 Whole-built Chapter batched ledger update citing Chapter reference	references /create-chapter	.claude/guardrails/ledger/guardrail-ledger-update-law.md:154
 Whole-built Chapter batched ledger update citing Chapter reference	stated-at	.claude/guardrails/ledger/guardrail-ledger-update-law.md:154
 Whole-built Chapter requirement	references /revise-area	.claude/commands/revise-chapter.md:32
@@ -30327,15 +30327,15 @@ Word band 0.55 T to 0.72 T	shares_data_with Build mode, Chapter pacing and word 
 Word band 0.55 T to 0.72 T	stated-at	.claude/commands/create-chapter.md:106
 Word band, marker coverage and break rule	shares_data_with Whole-mode word band 55-60 percent, stretch 72	.claude/agents/chapter-editor.md:117
 Word band, marker coverage and break rule	stated-at	.claude/agents/chapter-editor.md:117
-Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	conceptually_related_to Gate 1 Check #10	.claude/commands/revise-chapter.md:90
-Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	references chapter_builder.py measure script	.claude/commands/revise-chapter.md:90
-Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	stated-at	.claude/commands/revise-chapter.md:90
+Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	conceptually_related_to Gate 1 Check #10	.claude/commands/revise-chapter.md:95
+Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	references chapter_builder.py measure script	.claude/commands/revise-chapter.md:95
+Word band: Area block 55-60 percent (72 stretch), total 0.55T-0.72T	stated-at	.claude/commands/revise-chapter.md:95
 Word count method: narrative body tokens only	shares_data_with Word-count-weighted Section aggregate formula (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:28
 Word count method: narrative body tokens only	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:28
-Word-band check (55-60% per block, 0.55T-0.72T total)	conceptually_related_to Gate 1 Check #10	.claude/agents/continuity-checker.md:151
-Word-band check (55-60% per block, 0.55T-0.72T total)	stated-at	.claude/agents/continuity-checker.md:151
-Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	conceptually_related_to Gate 1 Check #10	.claude/guardrails/audit/guardrail-audit-gate-law.md:331
-Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:331
+Word-band check (55-60% per block, 0.55T-0.72T total)	conceptually_related_to Gate 1 Check #10	.claude/agents/continuity-checker.md:154
+Word-band check (55-60% per block, 0.55T-0.72T total)	stated-at	.claude/agents/continuity-checker.md:154
+Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	conceptually_related_to Gate 1 Check #10	.claude/guardrails/audit/guardrail-audit-gate-law.md:333
+Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:333
 Word-count-weighted Section aggregate formula	cites Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Word-count-weighted Section aggregate formula	shares_data_with Per-Area scores table (empty) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Word-count-weighted Section aggregate formula	stated-at	.claude/skills/narration-content-density-law/SKILL.md:207
@@ -30395,8 +30395,8 @@ Working notes from Chapters 001 to 003	cites Gate 1 Check #21	.claude/agents/out
 Working notes from Chapters 001 to 003	references Spec drafts kept in .claude/temp until confirm	.claude/agents/outline-planner.md:736
 Working notes from Chapters 001 to 003	references manual_ledger_query.py find-name	.claude/agents/outline-planner.md:736
 Working notes from Chapters 001 to 003	stated-at	.claude/agents/outline-planner.md:736
-Working notes: counting words with Grep, no shell	conceptually_related_to Word-band check (55-60% per block, 0.55T-0.72T total) (inferred)	.claude/agents/continuity-checker.md:795
-Working notes: counting words with Grep, no shell	stated-at	.claude/agents/continuity-checker.md:795
+Working notes: counting words with Grep, no shell	conceptually_related_to Word-band check (55-60% per block, 0.55T-0.72T total) (inferred)	.claude/agents/continuity-checker.md:798
+Working notes: counting words with Grep, no shell	stated-at	.claude/agents/continuity-checker.md:798
 Workroom objects: long cloak, tools, unnamed mechanism	stated-at	.claude/story-memory/ledger-character-hero/varya.md:505
 Works in-group plain-name seam (open)	cites L19-INGROUP title disappears inside the works	.claude/story-memory/ledger-character-side/bramwell-cog.md:326
 Works in-group plain-name seam (open)	stated-at	.claude/story-memory/ledger-character-side/bramwell-cog.md:326
@@ -30578,8 +30578,8 @@ Zeus as Standard	stated-at	.claude/story-memory/ledger-character-hero/hercules.m
 [CONFIRM SPEC] and top-down write step of 2026-10-22	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1127
 [CONFIRM SPEC] not accepted until Novel-Part Spec is in force	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:672
 [CONFIRM SPEC] not accepted until Novel-Part Spec is in force	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:672
-[CONFIRM WRITE] / [REVISE CHAPTER] / [SKIP WRITE]	references chapter_builder.py measure script	.claude/commands/create-chapter.md:316
-[CONFIRM WRITE] / [REVISE CHAPTER] / [SKIP WRITE]	stated-at	.claude/commands/create-chapter.md:316
+[CONFIRM WRITE] / [REVISE CHAPTER] / [SKIP WRITE]	references chapter_builder.py measure script	.claude/commands/create-chapter.md:321
+[CONFIRM WRITE] / [REVISE CHAPTER] / [SKIP WRITE]	stated-at	.claude/commands/create-chapter.md:321
 [CONSEQUENCE AUDIT] C-18	shares_data_with Character Ledger Section 5 (Psychological Profile)	.claude/skills/character-psychological-law/SKILL.md:945
 [CONSEQUENCE AUDIT] C-18	stated-at	.claude/skills/character-psychological-law/SKILL.md:945
 [EVOLVE] rulings of 2026-11-03 (second voice, banter register, gestures)	references Aalia	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:735
@@ -30604,8 +30604,8 @@ Zeus as Standard	stated-at	.claude/story-memory/ledger-character-hero/hercules.m
 [SENSORY ANCHOR REQUIRED] tag	stated-at	.claude/skills/narration-novel-thematic-law/SKILL.md:409
 [SKIP SPEC] saves DRAFT and stops the chain	stated-at	.claude/commands/next-section.md:233
 [UPDATE LEDGER: entity] canon command C-15	stated-at	.claude/commands/update-ledger.md:19
-_archive folder: move, never delete	cites Part 2 Novel Book Structure Law	.claude/commands/redraft-chapter.md:117
-_archive folder: move, never delete	stated-at	.claude/commands/redraft-chapter.md:117
+_archive folder: move, never delete	cites Part 2 Novel Book Structure Law	.claude/commands/redraft-chapter.md:121
+_archive folder: move, never delete	stated-at	.claude/commands/redraft-chapter.md:121
 _design-cultivation-axis.md	stated-at	.claude/story-memory/ledger-manuals/_index.md:46
 _index.md registries under Area 2.11 Abbreviated Registry Entry	references Area 4 Ledger Folder Registry (22 folders)	.claude/skills/ledger-schema-law/SKILL.md:2283
 _index.md registries under Area 2.11 Abbreviated Registry Entry	stated-at	.claude/skills/ledger-schema-law/SKILL.md:2283
@@ -30785,8 +30785,8 @@ guardrails/ledger/guardrail-ledger-update-law.md	stated-at	.claude/skills/techno
 guardrails/quality/guardrail-entity-naming-law.md	stated-at	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1563
 highgale.md 5.3-5.4 (drill on Muster Field)	references Muster Field	.claude/story-memory/ledger-character-side/magnus-dalsen.md:325
 highgale.md 5.3-5.4 (drill on Muster Field)	stated-at	.claude/story-memory/ledger-character-side/magnus-dalsen.md:325
-incomplete Gate 2 state repair	references /status	.claude/commands/force-ledger-audit.md:217
-incomplete Gate 2 state repair	stated-at	.claude/commands/force-ledger-audit.md:217
+incomplete Gate 2 state repair	references /status	.claude/commands/force-ledger-audit.md:222
+incomplete Gate 2 state repair	stated-at	.claude/commands/force-ledger-audit.md:222
 kellan-rothe.md character ledger	stated-at	.claude/story-memory/ledger-people-society-faction/nine-halls.md:51
 kingdoms/azorion.csv	shares_data_with manuals/<grade>/<WPN>.csv	.claude/story-memory/ledger-manuals/_index.md:38
 kingdoms/azorion.csv	stated-at	.claude/story-memory/ledger-manuals/_index.md:38
@@ -30798,11 +30798,11 @@ ledger gale-kingdom-military	stated-at	.claude/story-memory/ledger-character-sid
 ledger gale-kingdom-state	stated-at	.claude/story-memory/ledger-character-side/brannic-ost.md:40
 ledger northern-accord-expeditionary-wing	stated-at	.claude/story-memory/ledger-character-side/brannic-ost.md:222
 ledger-character-hero folder	stated-at	.claude/skills/character-hero-law/SKILL.md:100
-ledger-character-monster	stated-at	.claude/commands/force-ledger-audit.md:87
+ledger-character-monster	stated-at	.claude/commands/force-ledger-audit.md:92
 ledger-character-monster folder	cites Part 37 Ledger Schema Law	.claude/skills/society-faction-law/SKILL.md:1401
 ledger-character-monster folder	stated-at	.claude/skills/society-faction-law/SKILL.md:1401
-ledger-character-monster index and Kind Registry	cites Part 40 Monster Law	.claude/agents/continuity-checker.md:649
-ledger-character-monster index and Kind Registry	stated-at	.claude/agents/continuity-checker.md:649
+ledger-character-monster index and Kind Registry	cites Part 40 Monster Law	.claude/agents/continuity-checker.md:652
+ledger-character-monster index and Kind Registry	stated-at	.claude/agents/continuity-checker.md:652
 ledger-character-side/_index.md registry	stated-at	.claude/skills/character-side-character-law/SKILL.md:456
 ledger-character-side/_tier-d.md	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:235
 ledger-character-side/_tier-d.md Tier D registry	stated-at	.claude/skills/character-side-character-law/SKILL.md:148
@@ -30820,11 +30820,11 @@ ledger-manuals/characters.csv row owed, not written	stated-at	.claude/story-memo
 ledger-manuals/cultivation/kits.csv	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:925
 ledger-manuals/eligibility-rules.md	stated-at	.claude/story-memory/ledger-character-side/yun-ashvale.md:199
 ledger-named-items	stated-at	.claude/skills/energy-substance-law/SKILL.md:536
-ledger-named-items index (Threshold O-4)	stated-at	.claude/agents/continuity-checker.md:625
-ledger-named-items register	stated-at	.claude/commands/force-ledger-audit.md:131
+ledger-named-items index (Threshold O-4)	stated-at	.claude/agents/continuity-checker.md:628
+ledger-named-items register	stated-at	.claude/commands/force-ledger-audit.md:136
 ledger-named-items register	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:8
-ledger-named-moves index and Named Moves registry (Threshold O-5)	references Move-Naming Law (Part 42 Rule 42.12.2.3)	.claude/agents/continuity-checker.md:635
-ledger-named-moves index and Named Moves registry (Threshold O-5)	stated-at	.claude/agents/continuity-checker.md:635
+ledger-named-moves index and Named Moves registry (Threshold O-5)	references Move-Naming Law (Part 42 Rule 42.12.2.3)	.claude/agents/continuity-checker.md:638
+ledger-named-moves index and Named Moves registry (Threshold O-5)	stated-at	.claude/agents/continuity-checker.md:638
 ledger-named-moves/_index.md	stated-at	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:803
 ledger-named-moves/_index.md register	stated-at	.claude/story-memory/ledger-character-monster/hart-bear-kind.md:47
 ledger-people-society-affiliation	implements Part 23 Affiliation Law	.claude/skills/society-affiliation-law/SKILL.md:304
@@ -30844,7 +30844,7 @@ ledger-society-information folder (information state, document and agreement reg
 ledger-society-information folder (information state, document and agreement register)	references guardrail-ledger-update-law.md	.claude/skills/society-information-and-secrecy-law/SKILL.md:1023
 ledger-society-information folder (information state, document and agreement register)	references ledger-architecture-map.json	.claude/skills/society-information-and-secrecy-law/SKILL.md:1023
 ledger-society-information folder (information state, document and agreement register)	stated-at	.claude/skills/society-information-and-secrecy-law/SKILL.md:1023
-ledger-society-information index (documents, agreements)	stated-at	.claude/agents/continuity-checker.md:632
+ledger-society-information index (documents, agreements)	stated-at	.claude/agents/continuity-checker.md:635
 ledger-technology-growth	implements Part 9 Technology Growth Law	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1189
 ledger-technology-growth	stated-at	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1189
 ledger-technology-scale	implements Part 8 Technology Scale Law	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1177
@@ -30862,8 +30862,8 @@ ledger-technology-weapon folder for named canonical weapons	stated-at	.claude/sk
 ledger-worlds-calendar	implements Part 41 Calendar Law	.claude/skills/worlds-distance-law/SKILL.md:283
 ledger-worlds-calendar	stated-at	.claude/skills/worlds-distance-law/SKILL.md:283
 ledger-worlds-calendar (calendar ledger)	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:858
-ledger-worlds-calendar index (Threshold D-1)	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:663
-ledger-worlds-calendar index (Threshold D-1)	stated-at	.claude/agents/continuity-checker.md:663
+ledger-worlds-calendar index (Threshold D-1)	cites Part 41 Calendar Law	.claude/agents/continuity-checker.md:666
+ledger-worlds-calendar index (Threshold D-1)	stated-at	.claude/agents/continuity-checker.md:666
 ledger-worlds-distance	implements Part 14 World Systems Distance Law	.claude/skills/worlds-distance-law/SKILL.md:662
 ledger-worlds-distance	stated-at	.claude/skills/worlds-distance-law/SKILL.md:662
 ledger-worlds-kingdom-state/azure-sky-kingdom.md (governance structure)	stated-at	.claude/story-memory/ledger-manuals/_index.md:136
