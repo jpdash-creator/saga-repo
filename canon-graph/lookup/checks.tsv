@@ -448,6 +448,8 @@ Check 18	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/
 Check 18	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:849
 Check 18	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1142
 Check 18	cites_check	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:52
+Check 18	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4947
+Check 18	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4956
 Check 19	cites_check	.claude/agents/area-maker.md:189
 Check 19	cites_check	.claude/agents/continuity-checker.md:181
 Check 19	cites_check	.claude/agents/continuity-checker.md:183
@@ -1655,6 +1657,8 @@ Check 21	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/
 Check 21	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:710
 Check 21	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:716
 Check 21	cites_check	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:717
+Check 21	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2410
+Check 21	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2419
 Check 22	cites_check	.claude/agents/area-maker.md:187
 Check 22	cites_check	.claude/agents/area-maker.md:344
 Check 22	cites_check	.claude/agents/chapter-editor.md:96
@@ -1719,6 +1723,8 @@ Check 22	cites_check	.claude/skills/worlds-calendar-law/SKILL.md:263
 Check 22	cites_check	.claude/story-memory/ledger-character-side/_index.md:234
 Check 22	cites_check	.claude/story-memory/ledger-character-villain/_index.md:116
 Check 22	cites_check	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:43
+Check 22	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4350
+Check 22	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4359
 Check 23	cites_check	.claude/agents/area-maker.md:140
 Check 23	cites_check	.claude/agents/chapter-editor.md:152
 Check 23	cites_check	.claude/agents/chapter-editor.md:154
@@ -1914,6 +1920,8 @@ Check 8	cites_check	.claude/skills/cultivation-situational-combat-law/SKILL.md:3
 Check 8	cites_check	.claude/skills/narration-novel-thematic-law/SKILL.md:624
 Check 8	cites_check	.claude/skills/narration-novel-thematic-law/SKILL.md:663
 Check 8	cites_check	.claude/skills/spec-story-specification-law/SKILL.md:432
+Check 8	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4316
+Check 8	cites_check	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4325
 Check 9	cites_check	.claude/guardrails/audit/guardrail-audit-gate-law.md:27
 Check 9	cites_check	.claude/guardrails/audit/guardrail-audit-gate-law.md:358
 Check 9	cites_check	.claude/skills/narration-novel-thematic-law/SKILL.md:645

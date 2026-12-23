@@ -319,6 +319,12 @@ continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-a
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:563
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:148
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:154
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:1596
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:1613
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3670
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3683
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:396
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:409
 continuity-checker	cites_agent	.claude/tools/reset_story.py:735
 continuity-checker	cites_agent	.codex/agents/continuity-checker.toml:1
 continuity-checker	cites_agent	.codex/agents/continuity-checker.toml:4

@@ -1832,10 +1832,10 @@ chapter_ref 1.1.1.001	cites_chapter_ref	.claude/commands/start-story.md:96
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/skills/ledger-schema-law/SKILL.md:2181
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/skills/ledger-schema-law/SKILL.md:2196
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/skills/spec-story-specification-law/SKILL.md:791
-chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:171
+chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:102
+chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:183
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:67
-chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:84
-chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:90
+chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:95
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/ledger-character-hero/_index.md:31
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/ledger-character-hero/_index.md:32
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/ledger-character-hero/_index.md:33
@@ -2042,6 +2042,10 @@ chapter_ref 1.1.1.002	cites_chapter_ref	.claude/skills/ledger-schema-law/SKILL.m
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/skills/narration-novel-book-structure-law/SKILL.md:793
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/skills/spec-story-specification-law/SKILL.md:142
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/skills/spec-story-specification-law/SKILL.md:338
+chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:102
+chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:184
+chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:77
+chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:96
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/ledger-character-hero/_index.md:37
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/ledger-character-hero/_index.md:38
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/ledger-character-hero/bison.md:1294
@@ -2199,6 +2203,7 @@ chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/phase-section-part-
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:287
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:431
 chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:466
+chapter_ref 1.1.1.002	cites_chapter_ref	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2
 chapter_ref 1.1.1.002.01	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:186
 chapter_ref 1.1.1.002.01	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:291
 chapter_ref 1.1.1.002.01	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:649
@@ -3383,6 +3388,8 @@ element 8-V	cites_element	.claude/guardrails/quality/guardrail-situational-comba
 element 8-V	cites_element	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:384
 element 8-V	cites_element	.claude/skills/cultivation-situational-combat-law/SKILL.md:377
 element 8-V	cites_element	.claude/skills/spec-story-specification-law/SKILL.md:432
+element 8-V	cites_element	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4316
+element 8-V	cites_element	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:4325
 law CDL2-L1	cites_law	.claude/skills/narration-content-density-law/SKILL.md:10
 law CDL2-L1	cites_law	.claude/skills/narration-content-density-law/SKILL.md:20
 law CDL2-L1	cites_law	.claude/skills/narration-content-density-law/SKILL.md:232
@@ -25136,6 +25143,8 @@ layer L29	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs
 layer L29	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:575
 layer L29	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:650
 layer L29	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:653
+layer L29	cites_layer	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:963
+layer L29	cites_layer	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:972
 layer L30	cites_layer	.claude/agents/area-maker.md:222
 layer L30	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:174
 layer L30	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:194
