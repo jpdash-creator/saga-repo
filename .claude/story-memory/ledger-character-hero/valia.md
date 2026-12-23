@@ -1051,7 +1051,7 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 **Collides:** threats to Varya are coming, and each one forces the choice between the containment that defines her and the line that overrides it. The interior face is registered at `L07-FORBID-99` and `L26-FEAR-99` — the triage question with Varya in it, never allowed to complete.
 
 **Costly Behavior — `B39-L36-COST-99`, THE UNBILLED HOURS.** `[ASKED]`
-She cannot not treat. The queue never ends; the crown pays for the miracle in her hours, and she has never billed it (`L08-COST-99`, `L21-AFTER-99`, `L23-SLEEP-99` are its daily instruments). **Costs her:** the hours — the one currency the far dates need most, spent daily into the queue; and the ledger of faces is the interest, compounding privately for years. **Paid on the page at:** not yet.
+She cannot not treat. The queue never ends; the crown pays for the miracle in her hours, and she has never billed it (`L08-COST-99`, `L21-AFTER-99`, `L23-SLEEP-99` are its daily instruments). **Costs her:** the hours — the one currency the far dates need most, spent daily into the queue; and the ledger of faces is the interest, compounding privately for years. **Paid on the page at:** 1.1.1.003.
 
 **Cost shown (1.1.1.003):** Valia gives the morning to the queue and bench across the three time skips; no exhaustion or new wound is established.
 
