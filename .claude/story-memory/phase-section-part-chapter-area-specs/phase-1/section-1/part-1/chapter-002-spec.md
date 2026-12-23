@@ -3,7 +3,7 @@
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
 **Spec Status:** COMPLETED
 **Spec Version:** v1.2 | **Confirmed:** v1.2 on 2026-12-23 via [CONFIRM SPEC] (v1.1 and v1.0 confirmed 2026-10-07)
-**Last Updated:** 2026-12-23 | **Last Sync:** Gate 2 of 1.1.1.002
+**Last Updated:** 2026-12-23 | **Last Sync:** Gate 2 of 1.1.1.002 (revision)
 **Light Continuity Audit:** PASS 2026-12-23 on v1.2 at `8fae859` (Part 38 Rule 3.3.1; zero blocking findings; see Section 7).
 **Built-against stamp:** `1.1.1.001` (latest completed Chapter; calendar 1247.1.1 / PD 1), 2026-12-23. Ledger entries the Chapter leans on, by name only: the two hero files `hercules` and `bison` and the hero index; the species entry `minotaur`; the place entries `azure-sky-kingdom`, `nine-suns-continent`, `greenhollow-cross` and `skyvein-forest` and the location index; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves` (the item register holds the tree entries it already covers; no Named Move row is used here); the monster index `ledger-character-monster` (a person of any species is not entered there: the Minotaur is a species and Bison a hero); the side-character index; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
 
@@ -491,7 +491,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 ## 6 — Completion Record
 
-**Final Variance Summary:** Five Areas and four scenes across the three planned present dates; 8,601 words (band 8,250–10,800). Areas 01–05 count 1,829, 1,711, 1,697, 1,686 and 1,678 words respectively. Area 01 uses the permitted stretch. The author accepted the Area 03 closing emphasis and retained the flow review's reported phrasing as written.
+**Final Variance Summary:** Five Areas and four scenes across the three planned present dates; 8,594 words (band 8,250–10,800). Areas 01–05 count 1,839, 1,711, 1,697, 1,669 and 1,678 words respectively. Area 01 uses the permitted stretch. The author accepted the Area 03 closing emphasis and retained the flow review's reported phrasing as written.
 
 **Reader now knows (1.1.1.002):** Hercules and Bison work in Greenhollow Cross and keep their strength within what the village expects. Both show Champion Level 8 High once; the pressure Hercules carries and Bison's quiet precautions remain unexplained. Village work takes the seed from the mill yard to the fields. A stopped cart becomes a fair hearing for the blamed lad, and the forest is seen from the field without anyone going in.
 
@@ -511,6 +511,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Calendar and Scene Map** — As built: Orvil, Day 1 (PD 1) covers Areas 01–02 without a visible seam; Nuvil, Day 2 (PD 2) covers Areas 03–04 with a break but no repeated date; Yevil, Day 3 (PD 3) covers Area 05. Three printed date segments; the same-day cut from Chapter 001 is unchanged.
 - **Area 03 ending** — Variance accepted by the author's `[CONFIRM WRITE]`: the first successful lift is shown, then the scene closes on the loaded cart's departure rather than on the first sack. Both planned beats are present.
 - **Areas 01, 02 and 05, wind phrasing** — Flow reported the repeated use of facing the wind as non-blocking. The author ordered the audited draft written unchanged; no optional rewrite was applied.
+- **Areas 01 and 04, continuity revision (2026-12-23)** — As built: Bison returns the second bucket before Hercules shoulders the yoke. After the rescue, Hercules's fingers straighten without a second release of the cart. Both corrections passed the combined Gate 1 continuity and flow rechecks and were accepted with `[CONFIRM WRITE]`. The scene map, date segments, Signatures fired and Completion digest are unchanged.
 
 This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain list, kept in the order the notes were made within each group, each note beginning with the plan item it concerns. The body above is plain plan text. Dates are ISO. A note about the author's answers carries the date of those answers, 2026-10-06 or 2026-10-07, and reads "answered" with that date; a note about the draft itself carries 2026-10-07, the day it was assembled, rebuilt and redrafted. An Inherited note carries the date of the answer or deferral it brings down and the date it was carried here. The groups of v1.0 (confirmed 2026-10-07) stand first and are kept as history. The groups headed Revision of 2026-10-07, together called the Revision group in the notes, hold the amendment log, the new Settled notes, the replaced-note record and the departures; where a note there replaces an earlier one, the earlier one stays and the replaced-note record says so. Step 0 of /create-chapter records the author's answers of 2026-10-07 that opened the whole build, and the later groups hold the author's later rulings and the variances from the upper specs.
 

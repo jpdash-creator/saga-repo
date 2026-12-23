@@ -69,7 +69,7 @@ Lowen took her hands out of her sleeves. There was flour on one and a patch of s
 
 Bison lifted the loose strap clear of Hercules's sleeve and took the bucket that stood farthest from the path. Lowen stepped to let him through. Up close he took up most of the dry paving, but she held her sleeve clear of the bucket as she would for any other man going past with water.
 
-Hercules put one end of the yoke over a handle, then the other. Lowen did not go back down when he had it ready. She had got what she had come for and still stood with the toes of her shoes turned toward the roofs. He left the yoke on the stones a moment longer.
+Hercules hooked the remaining bucket onto the yoke and steadied it on the stones. Lowen did not go back down when he had it ready. She had got what she had come for and still stood with the toes of her shoes turned toward the roofs. He left the yoke on the stones a moment longer.
 
 *"There's Kitto Hale as well,"* she said. *"He's got a full cask in the inn yard, and the cart's there for it. He's got hold of one end and can't get the other off the ground. Could you take the heavy side when you're done with the water? It won't wait for him to grow another pair of hands."*
 
@@ -77,7 +77,7 @@ Hercules looked down where the path met the cart road. There was no one to be se
 
 *"Tell him to keep it on the ground till I come. I'll leave the water first. It won't take long if the tub holds."*
 
-Lowen started down ahead of him to free the bakery door. He took the yoke on his shoulders and came a little forward until the two buckets hung evenly. Some water rose against the rims, then dropped back. The path between the roofs had enough light on it now for him to see where the first stones were wet.
+Lowen started down ahead of him to free the bakery door. Bison brought the other bucket back. Hercules hooked it on, took the yoke on his shoulders and came a little forward until the two buckets hung evenly. Some water rose against the rims, then dropped back. The path between the roofs had enough light on it now for him to see where the first stones were wet.
 
 On the other side of the well Bison had his face to the moving air. The question Hercules had nearly put to him was still there. He took the first step down the path with the water instead. Bison came off the paving onto the open ground beside it as the light reached the foot of the trees.
 
@@ -227,7 +227,7 @@ Farther up the lane Jowan had got the horse quiet. He put the reins over his arm
 
 *"That's the lad's doing,"* Jowan said to the people on the verge. His voice reached the far side of the ditch before anyone there had asked him a thing. *"Neot Hosken was there by the brake when the load went over. He could see what I couldn't from the other end. Now look at it."*
 
-Hercules took his hands from the cart. The load was not on them anymore, but it took a moment for his fingers to straighten. Jowan had one hand closed around the reins even though the horse stood with its head down. Hercules looked past the hand to the wheel. From above the wedge he could not see how the wheel sat on the axle.
+Hercules's fingers took a moment to straighten. Jowan had one hand closed around the reins even though the horse stood with its head down. Hercules looked past the hand to the wheel. From above the wedge he could not see how the wheel sat on the axle.
 
 The people who had come up nearest were looking at the lad. One of them had picked up a loose basket and not gone any farther with it. Ebrel stood among them, both shoes still on the grass. Hercules looked long enough to see the child take a step without limping. He could turn back to the cart then.
 
