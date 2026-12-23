@@ -7,7 +7,7 @@ A generated lookup aid. It is not canon: when it disagrees with a file, the file
 | `graph.json` | The graph, in graphify's format. Committed through Git LFS (about 270 MB); run `git lfs pull` if it is only a small pointer file. |
 | `report.json` | Counts from the last build. |
 | `unresolved.tsv` | References in live files that lead nowhere: file, line, reference. |
-| `history.tsv` | The same, for session logs and agent memory. |
+| `history.tsv` | The same, for session logs, agent memory and verified-read records. |
 | `expected.tsv` | Examples, templates, optional and output files: not breaks. |
 | `scripts/` | The linker, the index updater, the checker and the AI pass prompt. |
 | `ai-extract/` | The saved graphify AI results and the chunk lists. |
