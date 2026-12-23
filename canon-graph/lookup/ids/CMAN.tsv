@@ -4671,7 +4671,7 @@ CMAN-ADV-STM-009	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-ADV-STM-009	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/advanced/STM.csv:83
 CMAN-ADV-STM-009	row	.claude/story-memory/ledger-manuals/cultivation/manuals/advanced/STM.csv:10
 CMAN-ADV-STR-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:276
-CMAN-ADV-STR-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:867
+CMAN-ADV-STR-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:870
 CMAN-ADV-STR-001	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:19
 CMAN-ADV-STR-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:1366
 CMAN-ADV-STR-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/gale.csv:1366
@@ -6036,7 +6036,7 @@ CMAN-BAS-BAL-004	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-BAS-BAL-004	row	.claude/story-memory/ledger-manuals/cultivation/manuals/basic/BAL.csv:5
 CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-character-hero/bison.md:337
 CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:276
-CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:867
+CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:870
 CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:19
 CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:23
 CMAN-BAS-BDY-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:19
@@ -9399,7 +9399,7 @@ CMAN-BAS-STM-008	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-BAS-STM-008	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STM.csv:56
 CMAN-BAS-STM-008	row	.claude/story-memory/ledger-manuals/cultivation/manuals/basic/STM.csv:9
 CMAN-BAS-STR-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:276
-CMAN-BAS-STR-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:867
+CMAN-BAS-STR-001	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:870
 CMAN-BAS-STR-001	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:19
 CMAN-BAS-STR-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:1348
 CMAN-BAS-STR-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/gale.csv:1348
@@ -9422,7 +9422,7 @@ CMAN-BAS-STR-002	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-BAS-STR-002	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:9
 CMAN-BAS-STR-002	row	.claude/story-memory/ledger-manuals/cultivation/manuals/basic/STR.csv:3
 CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:276
-CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:867
+CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:870
 CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:19
 CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:1350
 CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/gale.csv:1350
@@ -9433,7 +9433,7 @@ CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-BAS-STR-003	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/basic/STR.csv:19
 CMAN-BAS-STR-003	row	.claude/story-memory/ledger-manuals/cultivation/manuals/basic/STR.csv:4
 CMAN-BAS-STR-004	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:276
-CMAN-BAS-STR-004	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:867
+CMAN-BAS-STR-004	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:870
 CMAN-BAS-STR-004	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:19
 CMAN-BAS-STR-004	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:1351
 CMAN-BAS-STR-004	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/gale.csv:1351
@@ -25100,7 +25100,7 @@ CMAN-INT-STR-006	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-INT-STR-006	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/intermediate/STR.csv:49
 CMAN-INT-STR-006	row	.claude/story-memory/ledger-manuals/cultivation/manuals/intermediate/STR.csv:7
 CMAN-INT-STR-007	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:276
-CMAN-INT-STR-007	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:867
+CMAN-INT-STR-007	referenced-by	.claude/story-memory/ledger-character-hero/hercules.md:870
 CMAN-INT-STR-007	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:19
 CMAN-INT-STR-007	referenced-by	.claude/story-memory/ledger-manuals/cultivation/_rename-map/INT-STR.csv:2
 CMAN-INT-STR-007	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:1364
