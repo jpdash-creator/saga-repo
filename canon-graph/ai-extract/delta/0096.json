@@ -1,0 +1,1572 @@
+{
+  "nodes": [
+    {
+      "id": "claude_guardrails_tools_guardrail_canon_graph_look_up_first",
+      "label": "Look up first (required first step)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 7",
+      "rationale": "Search canon-graph/lookup/ before any canon skill or ledger read to reach information quickly without reading whole files."
+    },
+    {
+      "id": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "label": "canon-graph/lookup/ TSV lookup files",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 13"
+    },
+    {
+      "id": "claude_guardrails_tools_guardrail_canon_graph_read_by_line",
+      "label": "Read by line",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 28"
+    },
+    {
+      "id": "claude_guardrails_tools_guardrail_canon_graph_graph_json",
+      "label": "graph.json (Git LFS full graph)",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "claude_guardrails_tools_guardrail_canon_graph_archive_exclusion",
+      "label": "Projects _archive exclusion rule",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "check_23",
+      "label": "Check 23",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 24"
+    },
+    {
+      "id": "command_next_area",
+      "label": "/next-area",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 24"
+    },
+    {
+      "id": "part_44",
+      "label": "Part 44",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_44_area_4",
+      "label": "Part 44 Area 4",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "source_location": "§ line 19"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method",
+      "label": "CDL-2 Section 1 Counting Method",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 24",
+      "rationale": "Stated so a second pass can be compared and figures stay comparable pass to pass."
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_lenses_not_buckets",
+      "label": "CDL2-P2/P5 Lenses Not Buckets",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_cdl2_p9_floor",
+      "label": "CDL2-P9 Floor (100 words / 5%)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_anchor_floor",
+      "label": "Anchor Floor (>=20% per CDL2-P4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 122"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001",
+      "label": "Chapter 1.1.1.001 CDL-2 Score (6,751 words)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 67"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_002",
+      "label": "Chapter 1.1.1.002 CDL-2 Score (8,594 words, revised)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 77"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "label": "Chapter 1.1.1.003 CDL-2 Score (10,364 words)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate",
+      "label": "Section 1 Running Aggregate (25,709 words)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 113"
+    },
+    {
+      "id": "part_35",
+      "label": "Part 35",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "part_35_area_2_1",
+      "label": "Part 35 Area 2.1",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "part_35_area_2_2",
+      "label": "Part 35 Area 2.2",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "part_35_area_3_2",
+      "label": "Part 35 Area 3.2",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 135"
+    },
+    {
+      "id": "part_35_area_4_1a",
+      "label": "Part 35 Area 4.1a",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_olympus_suppression_seal",
+      "label": "Olympus Suppression Seal",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "entity_ruan_fenner",
+      "label": "Ruan Fenner",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 72"
+    },
+    {
+      "id": "entity_burnished_envelop",
+      "label": "Burnished Envelop",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 196"
+    },
+    {
+      "id": "entity_axefall_decree",
+      "label": "Axefall Decree",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 95"
+    },
+    {
+      "id": "entity_brackenhold",
+      "label": "Brackenhold",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_signet_court",
+      "label": "Signet Court",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "source_location": "§ line 99"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 1051"
+    },
+    {
+      "id": "entity_aalia",
+      "label": "Aalia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "label": "Valia Chapter 003 Record (1.1.1.003)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_valia_contradiction_and_cost",
+      "label": "Valia Contradiction and Cost (CP-1 to CP-4, B39-L36-COST-99)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 1033"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_valia_owed_beats",
+      "label": "Valia Owed Beats (11.3a)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 1063"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_valia_current_condition",
+      "label": "Valia Current Condition (1247.1.2)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 1191"
+    },
+    {
+      "id": "entity_varys",
+      "label": "Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_gale",
+      "label": "Gale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_aegon",
+      "label": "Aegon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 618"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_varys_ch003_record",
+      "label": "Varys Chapter 003 Record (1.1.1.003)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_varys_current_condition",
+      "label": "Varys Current Condition (1247.1.2)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 1177"
+    },
+    {
+      "id": "part_18",
+      "label": "Part 18",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "part_19",
+      "label": "Part 19",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 598"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_29_area_4",
+      "label": "Part 29 Area 4 (Character Voice Architecture)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_29_area_16",
+      "label": "Part 29 Area 16 (Relational Address and Respect Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_37_area_2_1",
+      "label": "Part 37 Area 2.1",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 1193"
+    },
+    {
+      "id": "part_37_area_2_3",
+      "label": "Part 37 Area 2.3",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_37_area_2_11",
+      "label": "Part 37 Area 2.11",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "part_38",
+      "label": "Part 38",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 177"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 (Behavioral Synthesis Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_39_area_41_3",
+      "label": "Part 39 Area 41.3",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 169"
+    },
+    {
+      "id": "part_39_area_44_2",
+      "label": "Part 39 Area 44.2",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 203"
+    },
+    {
+      "id": "part_42",
+      "label": "Part 42",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 81"
+    },
+    {
+      "id": "check_20",
+      "label": "Check 20",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 177"
+    },
+    {
+      "id": "check_21",
+      "label": "Check 21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 81"
+    },
+    {
+      "id": "command_status",
+      "label": "/status",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 203"
+    },
+    {
+      "id": "entity_ossian_kade",
+      "label": "Ossian Kade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_maren_cole",
+      "label": "Maren Cole",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 42"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Yun Ashvale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_bramwell_cog",
+      "label": "Bramwell Cog",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "entity_doran_fell",
+      "label": "Doran Fell",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "entity_edran_voss",
+      "label": "Edran Voss",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 46"
+    },
+    {
+      "id": "entity_isolde_farrow",
+      "label": "Isolde Farrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 47"
+    },
+    {
+      "id": "entity_tamsin_holt",
+      "label": "Tamsin Holt",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 48"
+    },
+    {
+      "id": "entity_selene_marrow",
+      "label": "Selene Marrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 49"
+    },
+    {
+      "id": "entity_corin_vale",
+      "label": "Corin Vale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "entity_bastion_crowe",
+      "label": "Bastion Crowe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 62"
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Kellan Rothe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 63"
+    },
+    {
+      "id": "entity_wulfric_rask",
+      "label": "Wulfric Rask",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "entity_max_pryce",
+      "label": "Max Pryce",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "entity_gunnar_stavik",
+      "label": "Gunnar Stavik",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "entity_magnus_dalsen",
+      "label": "Magnus Dalsen",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 67"
+    },
+    {
+      "id": "entity_wenna_tarr",
+      "label": "Wenna Tarr",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 143"
+    },
+    {
+      "id": "entity_halric_mear",
+      "label": "Halric Mear",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 144"
+    },
+    {
+      "id": "entity_brya_tull",
+      "label": "Brya Tull",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 145"
+    },
+    {
+      "id": "entity_brannic_ost",
+      "label": "Brannic Ost",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 146"
+    },
+    {
+      "id": "entity_vaneth",
+      "label": "Vaneth",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 147"
+    },
+    {
+      "id": "entity_ansel_roke",
+      "label": "Ansel Roke",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 148"
+    },
+    {
+      "id": "entity_hadric_stoll",
+      "label": "Hadric Stoll",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 149"
+    },
+    {
+      "id": "entity_elowen_tregear",
+      "label": "Elowen Tregear",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 150"
+    },
+    {
+      "id": "entity_kerra_tonkin",
+      "label": "Kerra Tonkin",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 151"
+    },
+    {
+      "id": "entity_bennet_kestle",
+      "label": "Bennet Kestle",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 152"
+    },
+    {
+      "id": "entity_skysworn",
+      "label": "Skysworn",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_azure_guard",
+      "label": "Azure Guard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_iron_dawn",
+      "label": "Iron Dawn",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "entity_redhaft_vanguard",
+      "label": "Redhaft Vanguard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "entity_northern_accord_expeditionary_wing",
+      "label": "Northern Accord Expeditionary Wing",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "entity_windward_host",
+      "label": "Windward Host",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "entity_level_swipe",
+      "label": "Level Swipe (MV-BAS-SAB-012-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 161"
+    },
+    {
+      "id": "entity_unmoving_backbrace",
+      "label": "Unmoving Backbrace (MV-INT-SHD-004-03)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 161"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side__index_drafting_bar",
+      "label": "Relational Address Drafting Bar",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 133",
+      "rationale": "No address form, title or honorific may be coined to fill a gap; a drafting agent that needs one must stop and say so."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side__index_pending_author_confirmations",
+      "label": "Pending Author Confirmations Table",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "source_location": "§ line 201"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_look_up_first",
+      "target": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_read_by_line",
+      "target": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "target": "part_44",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "target": "part_44_area_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "target": "check_23",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "target": "command_next_area",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_lookup_tsv_files",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_tools_guardrail_canon_graph_graph_json",
+      "target": "claude_guardrails_tools_guardrail_canon_graph_archive_exclusion",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method",
+      "target": "part_35_area_2_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method",
+      "target": "part_35_area_2_2",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method",
+      "target": "part_35_area_4_1a",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method",
+      "target": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_lenses_not_buckets",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_counting_method",
+      "target": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_cdl2_p9_floor",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate",
+      "target": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate",
+      "target": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_002",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate",
+      "target": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate",
+      "target": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_anchor_floor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_running_aggregate",
+      "target": "part_35_area_3_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001",
+      "target": "entity_ruan_fenner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001",
+      "target": "entity_practised_hand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001",
+      "target": "entity_burnished_envelop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_001",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_002",
+      "target": "entity_olympus_suppression_seal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "target": "entity_axefall_decree",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "target": "entity_practised_hand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_cdl2_density_tracking_phase_1_section_1_aggregate_chapter_1_1_1_003",
+      "target": "entity_gale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "part_37_area_2_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "part_39",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "target": "entity_practised_hand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "target": "entity_bramwell_cog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "target": "entity_aalia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_ch003_record",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_contradiction_and_cost",
+      "target": "entity_valia",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_contradiction_and_cost",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_owed_beats",
+      "target": "claude_story_memory_ledger_character_hero_valia_contradiction_and_cost",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_owed_beats",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_current_condition",
+      "target": "part_37_area_2_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_valia_current_condition",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/valia.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "part_29_area_4",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "part_29_area_16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "part_37_area_2_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "part_39",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "entity_burnished_envelop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_varys_ch003_record",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_varys_ch003_record",
+      "target": "entity_gale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_varys_ch003_record",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_varys_current_condition",
+      "target": "part_37_area_2_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_varys_current_condition",
+      "target": "entity_gale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/varys.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "entity_skysworn",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "entity_azure_guard",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_nine_halls",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "entity_iron_dawn",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "entity_varys",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "entity_maren_cole",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "entity_ossian_kade",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "entity_signet_court",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_tamsin_holt",
+      "target": "entity_signet_court",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_selene_marrow",
+      "target": "entity_bramwell_cog",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bastion_crowe",
+      "target": "entity_skysworn",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_nine_halls",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_redhaft_vanguard",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "part_18",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "part_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gunnar_stavik",
+      "target": "entity_windward_host",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gunnar_stavik",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_magnus_dalsen",
+      "target": "entity_windward_host",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brannic_ost",
+      "target": "entity_vaneth",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ansel_roke",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_redhaft_vanguard",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "part_18",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "entity_skysworn",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "entity_level_swipe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "entity_unmoving_backbrace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "check_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bennet_kestle",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side__index_drafting_bar",
+      "target": "part_29_area_16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side__index_pending_author_confirmations",
+      "target": "part_39_area_44_2",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side__index_pending_author_confirmations",
+      "target": "command_status",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "part_37_area_2_11",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wenna_tarr",
+      "target": "part_39_area_41_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_halric_mear",
+      "target": "part_39_area_41_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brya_tull",
+      "target": "part_39_area_41_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ansel_roke",
+      "target": "part_38",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "part_19",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "ch003_brackenhold_raid_court_response",
+      "label": "Chapter 003 Brackenhold Raid and Court Response",
+      "nodes": [
+        "entity_valia",
+        "entity_varys",
+        "entity_ansel_roke",
+        "entity_elowen_tregear",
+        "entity_brackenhold"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md"
+    },
+    {
+      "id": "azure_sky_great_officers",
+      "label": "Azure Sky Great Officers of the Crown",
+      "nodes": [
+        "entity_ossian_kade",
+        "entity_maren_cole",
+        "entity_yun_ashvale",
+        "entity_bramwell_cog"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/_index.md"
+    }
+  ],
+  "coverage": {
+    ".claude/guardrails/tools/guardrail-canon-graph.md": 30,
+    ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md": 136,
+    ".claude/story-memory/ledger-character-hero/valia.md": 88,
+    ".claude/story-memory/ledger-character-hero/varys.md": 49,
+    ".claude/story-memory/ledger-character-side/_index.md": 188
+  }
+}

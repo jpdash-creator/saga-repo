@@ -2,9 +2,11 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.2 Voice Determinants, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law)**, 31, 37 (Area 2.1 — fourteen-section character template), 39
 **Ledger Type:** Side Character — Tier B (Part 19)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
+
+**Chapter 003 record (1.1.1.003):** Reports the fourth death and the patrol's condition. Reinforces the watch to eight pairs at the cost of a month of exercises on the lower road. Sets his jokes aside and will not name an unproved route leak or allegiance.
 
 ---
 
@@ -221,6 +223,7 @@
 **Ideology Event History (Part 20 Area 3.3):**
 | Event | Type | Impact | Result |
 |---|---|---|---|
+| 1.1.1.003 | Reports the fourth death and the patrol's condition. Reinforces the watch to eight pairs at the cost of a month of exercises on the lower road. Sets his jokes aside and will not name an unproved route leak or allegiance. | 39, 43 | 9, 10, 11.3, 11.6, 12–14 |
 
 *[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
@@ -813,7 +816,7 @@
 **Sub-optimality (author-locked):** he prepares brilliantly for the war he has imagined and can be blindsided by the one that arrives, because his scenarios are his own and share his blind spots.
 
 **Costly Behavior — `B39-L36-COST-99`, THE INVENTED WAR'S BILL.** `[ASKED]`
-The exercises consume enormous resources, hours and goodwill for enemies that do not exist — blue-steel worn on invented campaigns, formations marched tired for nobody, requisitions the treasury notices every year and resents every year (`L19-SEAM-99` — the Proportional Investment friction). **Costs him:** goodwill above (the offices that fund and staff it), rest below (the formations that run it), and standing everywhere between — the office joke, carried cheerfully and paid for annually. **Paid on the page at:** not yet; Chapter Spec 1.1.1.003 (anchor 3) plans the first payment: a real need and an exercise's bill compete for the same hours (a month's exercise on the lower road given up for the doubled post), so the reader sees both ledgers.
+The exercises consume enormous resources, hours and goodwill for enemies that do not exist — blue-steel worn on invented campaigns, formations marched tired for nobody, requisitions the treasury notices every year and resents every year (`L19-SEAM-99` — the Proportional Investment friction). **Costs him:** goodwill above (the offices that fund and staff it), rest below (the formations that run it), and standing everywhere between — the office joke, carried cheerfully and paid for annually. **Paid on the page at:** 1.1.1.003 — a month of lower-road exercises gives way to the doubled watch.
 
 **Sub-Optimal Tendency — `B39-L36-SUBOPT-99`:** the author's-blind-spots error — he prepares brilliantly for the war he has imagined and can be blindsided by the one that arrives, because his scenarios are his own and share his blind spots; sole authorship (`L15-DELEG-99`) is its engine. `[ASKED]`
 **Off-Register Allowance — `B39-L36-OFFREG-01`:** none registered — no prose exists yet. Used this Section: no.
@@ -827,7 +830,7 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 |---|---|---|
 | Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | OPEN |
 | Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-99` | OPEN |
-| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
+| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | 1.1.1.003 |
 
 *The three lines are owed by the registered codes. His mask line is `B39-L13-MASK-99` (one manner in every room), which registers no public-private divergence, so Rule 39.17.1.1 owes him nothing; his humour line is `B39-L11-MECH-99` and not `B39-L11-MECH-10`, and his seam is `B39-L19-SEAM-99` and not `B39-L19-SEAM-01`, so those rules owe him nothing either. Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it.*
 
@@ -886,7 +889,9 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 | **Age-band crossing** | T-8 | — (none moved by this row) | — | Author-gated conditional `[DERIVED]` proposal — age band deliberately unestablished (§1) and Part 39 may not set one (Rule 39.2.3.2); **this row sets none**. When the author fixes his age and a band boundary is crossed: **THE GAME ACQUIRES AN HEIR** — the games do not stop (immutable); the seat changes: he begins deliberately raising officers who can build wars, not only fight his, so the craft survives its keeper. Flagged for Check #21 | Author-gated (Permanent proposed) | none pre-declared; Check #21 |
 | **Loss of the most significant registered relationship** | T-2 | `L25-OPEN-99`; `L15-ROOM-99`; `L13-DOWN-99`; `L15-DEGRADE-99` | HE FIGHTS WHERE HIS PEOPLE ARE running — command from inside the line (the relationship is provisionally identified as the sworn ranks as a class — the line itself, the registered relationship his conduct is built around; the Grand Marshal is the alternative reading; the identification is flagged for the author, not asserted) | **THE LINE BREAKS: he stops fighting from inside the line — pulled out, ordered back, or unable to make himself stand there again** `[ASKED]` | Permanent (proposed) | none pre-declared; author-ruled at Check #21 |
 
-**Unmapped-trigger note:** the Twin Host's first mobilization in three generations, any real war reaching his order, the first unfiltered error through the Grand Marshal's unchecked channel, any author classification of his realm, and any author-created household are deliberately NOT pre-mapped; each fires Gate 1 Check #21 detection class D-2 and is ruled by the author, then written back into this map (Rule 39.42.5.2).
+| **Fatal border attack on a road his order is watching, with the extra watch competing with scheduled exercises** | T-1 (combat outcome / failure to protect; resolved D-2) | `B39-L15-DEGRADE-99` | General loss response | See §14 Entry 3: the real watch takes precedence and Crowe gives a plain account of losses and unknowns. | Permanent (author-ruled evolution) | none |
+
+**Unmapped-trigger note:** the Twin Host's first mobilization in three generations, real war reaching his order outside the fatal border attack mapped above, the first unfiltered error through the Grand Marshal's unchecked channel, any author classification of his realm, and any author-created household are deliberately NOT pre-mapped; each fires Gate 1 Check #21 detection class D-2 and is ruled by the author, then written back into this map (Rule 39.42.5.2).
 **Drift count:** nothing moved at registration; 0 dimensions moved this Section (information only; Rule 39.35.1.3).
 
 ---
@@ -916,6 +921,8 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 | # | Area Ref | Trigger Event | Class | Dimension | From | To | Permanence | Reversion Condition | Authority | Date |
 |---|---|---|---|---|---|---|---|---|---|---|
 
+**Check #21 trigger note (1.1.1.003):** Jyoti ruled the unmapped D-2 trigger on 2026-12-23. The fatal lower-road attack made an extra watch compete with scheduled exercises; see §11.6 and §14 Entry 3. This permanent evolution is not a drift-count entry.
+
 **Superseded behaviors available for reversion (Part 39 P39-10):**
 | Code | Superseded value | Reverts under | Last seen |
 |---|---|---|---|
@@ -928,7 +935,7 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 
 *[Detailed form (Part 37 Area 2.1). Every field reads `none recorded at story start` until an Area changes it.]*
 
-**Emotional state:** none recorded at story start
+**Emotional state:** Grave at the report and the cancelled exercise (1.1.1.003).
 **Mental state:** none recorded at story start
 **Psychological state:** none recorded at story start (the PIS level and the named wounds stay in Section 5)
 **Physical state:** none recorded at story start
@@ -941,7 +948,7 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** 1247.1.2 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 
@@ -957,8 +964,8 @@ The exercises consume enormous resources, hours and goodwill for enemies that do
 |---|---|---|---|---|---|---|---|---|
 | 1 | Story date: not yet on the page; ruled on 2026-12-15 | Section 1, Voice Register and Prosodic Signatures, elements 1 and 3 (Part 29 Rule 29.4.4.7; Part 43) | Untestedness wording never repeats (required repeats zero, counted across all Areas); every order runs a fixed six-step sequence: enemy and never the method, last statement the enemy's move with no modal verb, question to a named officer, waiting, answer. | Tendencies: he tends to build the statement fresh; to give the enemy and leave the method, get to the enemy's move and ask what you will, waiting for a real answer. Breaks in haste, with a new or frightened officer, a plain practical matter, interruption or real doubt; a phrase may recur. | CHANGE | none (ruled before drafting) | author (2026-12-15) | Voices are traits with range; speech is not a formula. |
 | 2 | Story date: not yet on the page; ruled on 2026-12-15 | Section 1, Voice Register and Prosodic Signatures, remaining absolutes (Part 29 Rules 29.2.3.1, 29.4.4.1, 29.4.4.2, 29.4.4.5 to 29.4.4.8; Part 43) | Relationship context never modulates the three mechanisms of element 3; element 1 "fresh every time, never the same words"; rank never scales his manner; an officer trained by him cannot be given an order by anyone else without noticing what is missing; the author-locked set read as a never-repeats property and a fixed order of contents. | Tendencies with range: the three mechanisms hold in most rooms and break with haste, a new or frightened officer, a plain practical matter, interruption or real doubt, and with a friend or a child he may simply tell them; fresh wording is a tendency, a phrase may recur; his manner tends not to scale with standing while the fullness of his words does (Contraction habit line); an officer trained by him tends to notice a missing question or enemy move, less so in haste or after long absence. The ranges and the break conditions are inferred from Evolution Entry 1 and the "In a conversation" paragraph. `[AUTHOR-PENDING]` | CHANGE | none (ruled before drafting) | author (2026-12-15 ruling; wording `[AUTHOR-PENDING]` until confirmed) | The 2026-12-15 voice rewrite reached the headline lines only; the older formula statements beside it are made to agree with Entry 1. No trait added. The ruled epigram budget of zero (element 5) and the sealed material are not touched here and stay with the author. |
+| 3 | Year 1247, Ilovany, Day 2 (as shown); ruled 2026-12-23 | L15 command conduct under real loss, `B39-L15-DEGRADE-99` | Under loss the games go quiet and the orders go short; the map did not say what he does when actual losses put the watch and the drills in competition. | When an attack makes the watch on that stretch more urgent than a scheduled exercise, Crowe gives the watch the exercise time. At the briefing he sets the jokes aside, reports who is accounted for and says plainly what they do not know. | CHANGE | 1.1.1.003 | Jyoti, author, `[EVOLVE]` | He doubles the lower-road post and gives up a month of scheduled exercises on that stretch to pay for it. He reports the dead and injured without jokes and refuses to pass a guess off as knowledge. |
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
-

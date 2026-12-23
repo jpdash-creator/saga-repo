@@ -2,9 +2,11 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 28 (Area 20 — Entity Naming Law), 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — fourteen-section character template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Side Character — Tier A (Part 19)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
+
+**Chapter 003 record (1.1.1.003):** Counts the missing first. Reports his visit to the road, relay hut and hospital and separates the recovered clamp and intercepted dispatch from the unknown leak and attackers. Reports escorts, the reinforced post and daily wire checks.
 
 ---
 
@@ -207,6 +209,7 @@ Recorded as **unregistered by choice, not as omissions.** The floor of two is di
 **Ideology Event History (Part 20 Area 3.3):**
 | Event | Type | Impact | Result |
 |---|---|---|---|
+| 1.1.1.003 | Counts the missing first. Reports his visit to the road, relay hut and hospital and separates the recovered clamp and intercepted dispatch from the unknown leak and attackers. Reports escorts, the reinforced post and daily wire checks. | 39, 44 | 9, 10, 13 |
 
 *[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
@@ -921,7 +924,7 @@ The travelling eats him: absence from court, wear on the body, a political prese
 *[Detailed form (Part 37 Area 2.1; author ruling). Every field reads `none recorded at story start` until an Area changes it.]*
 
 **Emotional state:** none recorded at story start
-**Mental state:** none recorded at story start
+**Mental state:** Keeps observed evidence separate from the Court's working guesses (1.1.1.003).
 **Psychological state:** none recorded at story start (the PIS level and the named wounds stay in Section 5)
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
@@ -933,7 +936,7 @@ The travelling eats him: absence from court, wear on the body, a political prese
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** 1247.1.2 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 
@@ -951,4 +954,3 @@ The travelling eats him: absence from court, wear on the body, a political prese
 | 2 | Story date: not yet on the page; ruled on 2026-12-15 | Section 1, Voice Register and Prosodic Signatures (the absolute and formula statements left after Entry 1: elements 1 to 6, the names-not-units material at 3b, the unfinished-falsehood and refusal lines, and the epigram budget wording) | "Author-locked, and absolute" headcount; names and never units; the speech invariant across his rooms; the listener never left holding an unstated condition; the architecture never degrades; the perception never switched off; the one sentence he cannot produce; the epigram budget zero and surviving; understatement never about persons; the slots as a prohibition on a fourth position. | Tendencies with range and a break condition, in the manner of Entry 1. The headcount is a strong tendency. He tends to name people and not units and, when a dispatch or a new garrison leaves a unit number as the only handle, he asks for the names. The speech tends to hold across his rooms. The listener is seldom left holding an unstated condition. The softened falsehood almost never comes and can slip when he is exhausted or shielding someone. He is not a maker of sayings; the Rule 29.4.4.3 guide stays information only. Break conditions marked [AUTHOR-PENDING]. Immutable Part 39 anchors are cited unchanged and read as tendencies (Rule 29.4.4.5). | CHANGE | none (ruled before drafting) | author (2026-12-15) | Finishing the 2026-12-15 voice rewrite (Rules 29.2.3.x, 29.4.4.1, 29.4.4.2, 29.4.4.5 to 29.4.4.8). |
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
-

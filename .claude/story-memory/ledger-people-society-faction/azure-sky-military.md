@@ -4,8 +4,8 @@
 **Faction Type:** Subordinate crown institution — the standing military of the Azure Sky Kingdom, comprising **both** of its orders under one unified command; **not** an independent faction, and carried as its own file by **explicit author direction** rather than by independent-faction status (full record in the Creation and Threshold Note at the end of this file)
 **Scale Code (Part 22):** Not separately established — the parent state's kingdom-scale code is not inherited (see §2)
 **Faction Category (Part 22 Area 2.1):** MSF (Military and Security Force)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** 10.0
 
 > **Why this file exists (short form; full record at the end).** The author ruled, verbatim: ***"Create a complete military taxonomy which resides under the faction as a new md."*** `[ASKED]` **One** Azure Sky military file was chosen over several — covering **both orders, every formation, the full ladder, and where each named unit sits** — cross-referenced from the kingdom-state file's §7.4. Part 37 Area 1.4's provision for an author-directed faction file is satisfied by the route the rule specifies. The **§7.3 governance placement** of the Grand Marshal's office and the **§7.9 operational capacity record** stay in `azure-sky-kingdom-state.md` and are **cross-referenced here, never duplicated.**
@@ -120,6 +120,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.003 | Tregear's Skysworn answer the alarm guard's horn and save the rear. The Court hears three hurt and no patrol death. Crowe doubles the post to eight pairs, displacing a month of exercises on that stretch. A pair escorts each shard caravan below the ford, and linemen check the wire daily until the Hourline reaches it. | 22, 39, 44 | 1, 5 |
 
 *[L — updated at every command change, formation raising or disbanding, and every mobilization]*
 

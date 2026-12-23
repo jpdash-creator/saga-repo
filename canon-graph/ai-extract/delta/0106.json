@@ -1,0 +1,1042 @@
+{
+  "nodes": [
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_chapter_3",
+      "label": "Chapter 3 — The Lone Banner",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 6"
+    },
+    {
+      "id": "part_28_area_18",
+      "label": "Part 28 Area 18",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 6"
+    },
+    {
+      "id": "entity_ansel_roke",
+      "label": "Ansel Roke",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "entity_bluecleft_shard_mine",
+      "label": "Bluecleft shard mine",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "entity_skyvein_forest",
+      "label": "Skyvein Forest",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "entity_paired_banner",
+      "label": "Paired Banner",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_lone_banner",
+      "label": "Lone Banner",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 230",
+      "rationale": "A single half of the paired banner hanging alone on its double pole is read in Azure Sky as a sign of mourning"
+    },
+    {
+      "id": "entity_bluecleft_shard",
+      "label": "Bluecleft shard",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "entity_lower_road",
+      "label": "Lower Road",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_lower_ford",
+      "label": "Lower Ford",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_lower_toll_house",
+      "label": "Lower Toll-House",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "entity_hadric_stoll",
+      "label": "Hadric Stoll",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 78"
+    },
+    {
+      "id": "entity_redhaft_vanguard",
+      "label": "Redhaft Vanguard",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 80"
+    },
+    {
+      "id": "entity_wulfric_rask",
+      "label": "Wulfric Rask",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "entity_brackenhold",
+      "label": "Brackenhold",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "entity_king_osgar_brack",
+      "label": "King Osgar Brack",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "entity_azure_sky",
+      "label": "Azure Sky",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "entity_elowen_tregear",
+      "label": "Elowen Tregear",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 146"
+    },
+    {
+      "id": "entity_skysworn",
+      "label": "Skysworn",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 148"
+    },
+    {
+      "id": "entity_signet_court",
+      "label": "Signet Court",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 242"
+    },
+    {
+      "id": "entity_isolde_farrow",
+      "label": "Marshal-Lieutenant Isolde Farrow",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 244"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Valia",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 250"
+    },
+    {
+      "id": "entity_azure_guard",
+      "label": "Azure Guard",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 250"
+    },
+    {
+      "id": "entity_iron_dawn",
+      "label": "Iron Dawn",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 262"
+    },
+    {
+      "id": "entity_tamsin_holt",
+      "label": "Clerk Tamsin Holt",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 270"
+    },
+    {
+      "id": "entity_sword_court",
+      "label": "Sword Court",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 282"
+    },
+    {
+      "id": "entity_varys",
+      "label": "Varys",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 284"
+    },
+    {
+      "id": "entity_dual_signature",
+      "label": "Dual Signature",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 286",
+      "rationale": "Required by law to close royal findings and authorize any offensive step across a border"
+    },
+    {
+      "id": "entity_bramwell_cog",
+      "label": "Grand Artificer Bramwell Cog",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 292"
+    },
+    {
+      "id": "entity_hourline",
+      "label": "Hourline",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 302"
+    },
+    {
+      "id": "entity_azorion",
+      "label": "Azorion",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 302"
+    },
+    {
+      "id": "entity_aalia",
+      "label": "Aalia",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 310"
+    },
+    {
+      "id": "entity_aerie_palace",
+      "label": "Aerie Palace",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 312"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 322"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "Nine Halls",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 322"
+    },
+    {
+      "id": "entity_first_grip",
+      "label": "First Grip",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 346"
+    },
+    {
+      "id": "entity_brightwater_wash",
+      "label": "Brightwater Wash",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 346"
+    },
+    {
+      "id": "entity_sapphire_ascent",
+      "label": "Sapphire Ascent",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 346"
+    },
+    {
+      "id": "entity_ossian_kade",
+      "label": "Grand Marshal Ossian Kade",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 392"
+    },
+    {
+      "id": "entity_bastion_crowe",
+      "label": "Marshal-Lieutenant Bastion Crowe",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 396"
+    },
+    {
+      "id": "entity_aeries",
+      "label": "Aeries",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 452"
+    },
+    {
+      "id": "entity_gale",
+      "label": "Gale",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 452"
+    },
+    {
+      "id": "entity_rushing_axeblade",
+      "label": "Rushing Axeblade",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 54"
+    },
+    {
+      "id": "entity_levering_hookpull",
+      "label": "Levering Hookpull",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 56"
+    },
+    {
+      "id": "entity_shoulder_hammer",
+      "label": "Shoulder Hammer",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 58"
+    },
+    {
+      "id": "entity_hide_brace",
+      "label": "Hide Brace",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 60"
+    },
+    {
+      "id": "entity_keen_axeblade",
+      "label": "Keen Axeblade",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "entity_brawnhaft",
+      "label": "Brawnhaft",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_rubble_axefall",
+      "label": "Rubble Axefall",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_subjugating_hookback",
+      "label": "Subjugating Hookback",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_staticsnatch",
+      "label": "Staticsnatch",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 102"
+    },
+    {
+      "id": "entity_unmoving_backbrace",
+      "label": "Unmoving Backbrace",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 166"
+    },
+    {
+      "id": "entity_angled_counterguard",
+      "label": "Angled Counterguard",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 166"
+    },
+    {
+      "id": "entity_level_swipe",
+      "label": "Level Swipe",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 170"
+    },
+    {
+      "id": "entity_axefall_decree",
+      "label": "Axefall Decree",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 194"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 254"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "label": "Lower Road Bluecleft Shard Caravan Ambush",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 44",
+      "rationale": "Deniable Brackenhold border raid by twenty plain-clothes Redhaft Vanguard Warriors to seize Bluecleft shard without leaving a banner"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_wire_clamp_tap",
+      "label": "Lower Ford Relay Hut Wire Clamp",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 82",
+      "rationale": "Intercepted the toll-house route list and suppressed the border post's first dispatch for three weeks"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_withhold_gale_notice",
+      "label": "Decision: Gale Is Not Told Yet",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 452",
+      "rationale": "Varys refuses to send unconfirmed rumour to Aeries and risk spending alliance trust before identifying the raiding kingdom"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_lower_road_escort",
+      "label": "Decision: Doubled Lower-Road Post and Skysworn Flank Escort",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 414",
+      "rationale": "Eight Skysworn pairs hold the lower-road post, every shard caravan gets a Skysworn flank pair, and linemen walk the wire daily until the Hourline arrives"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_fourth_grip_width",
+      "label": "Decision: Fourth Narrower Width for First Grip",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "source_location": "§ line 364",
+      "rationale": "Five smallest children at the Nine Halls need sleeves two rows of stitching narrower to avoid binding them with torn sleeve strips"
+    }
+  ],
+  "edges": [
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_chapter_3",
+      "target": "part_28_area_18",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ansel_roke",
+      "target": "entity_bluecleft_shard_mine",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ansel_roke",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "target": "entity_lower_road",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "target": "entity_skyvein_forest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "target": "entity_bluecleft_shard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "target": "entity_lower_ford",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_wire_clamp_tap",
+      "target": "entity_lower_ford",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_wire_clamp_tap",
+      "target": "entity_lower_toll_house",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_wire_clamp_tap",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_staticsnatch",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_subjugating_hookback",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_axefall_decree",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_king_osgar_brack",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_king_osgar_brack",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_rushing_axeblade",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_levering_hookpull",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_shoulder_hammer",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_hide_brace",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_keen_axeblade",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_brawnhaft",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_rubble_axefall",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_axefall_decree",
+      "target": "entity_paired_banner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_paired_banner",
+      "target": "entity_lone_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "entity_skysworn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "entity_level_swipe",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_skysworn",
+      "target": "entity_unmoving_backbrace",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_skysworn",
+      "target": "entity_angled_counterguard",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_skysworn",
+      "target": "entity_azure_sky",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_practised_hand",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_dual_signature",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "entity_dual_signature",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "entity_sword_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_tamsin_holt",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_guard",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "entity_iron_dawn",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "entity_hourline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hourline",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_aalia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aalia",
+      "target": "entity_aerie_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "entity_first_grip",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "entity_brightwater_wash",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_first_grip",
+      "target": "entity_sapphire_ascent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brightwater_wash",
+      "target": "entity_sapphire_ascent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_fourth_grip_width",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_fourth_grip_width",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "entity_azure_sky",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bastion_crowe",
+      "target": "entity_skysworn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_caravan_ambush",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bastion_crowe",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_lower_road_escort",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_lower_road_escort",
+      "target": "entity_hourline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_withhold_gale_notice",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_withhold_gale_notice",
+      "target": "entity_aeries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_decision_withhold_gale_notice",
+      "target": "entity_gale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_he_lower_road_raid",
+      "label": "Lower Road Bluecleft Shard Ambush",
+      "nodes": [
+        "entity_wulfric_rask",
+        "entity_hadric_stoll",
+        "entity_redhaft_vanguard",
+        "entity_ansel_roke",
+        "entity_elowen_tregear",
+        "entity_skysworn"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_he_signet_court_round",
+      "label": "Signet Court Morning Round and Equipment Handoff",
+      "nodes": [
+        "entity_valia",
+        "entity_isolde_farrow",
+        "entity_bramwell_cog",
+        "entity_yun_ashvale",
+        "entity_tamsin_holt"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_003_the_lone_banner_he_raid_briefing",
+      "label": "Signet Court Briefing on the Lower Road Raid",
+      "nodes": [
+        "entity_ossian_kade",
+        "entity_bastion_crowe",
+        "entity_varys",
+        "entity_valia",
+        "entity_isolde_farrow",
+        "entity_bramwell_cog",
+        "entity_yun_ashvale"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md"
+    }
+  ],
+  "coverage": {
+    "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md": 455
+  }
+}

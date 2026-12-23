@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13):** Sub-World — Palace Audience Hall (sub-location within the Azure Sky Palace / Royal Palace of Twin Courts, Azorion)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.1
 **Subsequent Area Appearances:** none
 
@@ -63,6 +63,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.003 | The yard door admits riders and people needing care; petitions are heard at the working table, the dais unused. The miller's finding is closed at the record desk, the Hourline gives clean slips at the bench, and Holt records the decision not to tell Gale yet. | 13, 28, 39 | 1, 4 |
 
 ---
 

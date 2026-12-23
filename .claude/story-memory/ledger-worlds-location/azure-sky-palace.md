@@ -94,6 +94,7 @@
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 | 1.1.1.001 | First use of the Twin Courts Bridge (lit span overhead) and west platform (frost; the stair runs alongside above the roofs). Varys meets Ivo below, crosses to the inner doors, and passes through the household side; his earlier way out and the person behind the bar remain unknown. Hours after the paired bells, he opens the Sword Court hearing by acknowledging both lintel strips, hears Garth at floor level and gives his oral finding. | 13, 28, 29, 39 | 1, 4, 5 |
+| 1.1.1.003 | The Signet Court works at its yard door, working table, record desk and bench. The Sword Court finding comes across the covered span; Valia leaves by the yard door for the hospital. | 13, 28 | 4 |
 
 ---
 

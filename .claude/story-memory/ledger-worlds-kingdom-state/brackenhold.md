@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 16, 21, 22, 25, 28 (Area 20), 30, 31, 37
 **State Type:** Kingdom
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-11
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.3
 
 > **Depth standard.** A proportional entry under Part 37 Threshold L-2. The author chose and confirmed the MAJOR name Brackenhold on 2026-10-08 (Part 28 Area 20.4). It is a kingdom of the Nine Suns Continent, its king is Osgar Brack, and it is aggressive and expansionist. See `ledger-character-villain/osgar-brack.md`. Other fields remain open except where separately established by the author.
@@ -102,6 +102,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.003 | Reader only: Stoll's viewpoint names Brackenhold and King Osgar Brack, crowned three years earlier. The Redhaft Vanguard takes the Bluecleft chests; the Azure Sky Court has no verified attribution. | 13, 18, 22, 28 | 1, 8 |
 
 ---
 

@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 18 (Area 6 — The Villain Ledger; Rules 18.6.3.1 to 18.6.3.5), 19 (Area 1.2 — the Tier B depth of record), 20, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law), 31, 37 (Area 2.2 — Villain Ledger template; Thresholds C-1 and C-2), 39, 42 (Manual and Weapon Style Law), 43
 **Ledger Type:** Villain — Tier B (Part 18 Area 6.3; mapped by the author on 2026-10-18) — arc type `OPEN-AUTHOR`
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v2.1 — **Tier B villain; P39 PARTIAL (Tier B interview held 2026-10-18; Manual Ledger rows written and `B39-L36-SUBOPT-08` set open by the author's word, the same day)**
 
 > **FILED AS A TIER B VILLAIN, MOVED AND REGISTERED, 2026-10-18 (the author's rulings, relayed by the orchestrating command from the author's chat; Part 18 Rule 18.6.3.3; Part 37 Threshold C-2; Part 39 Rule 39.45.1.4).** The author mapped Wulfric Rask a **Tier B villain** of Brackenhold: he leads the whole Redhaft Vanguard and answers to King Osgar Brack directly, and no rank, rung or honorific of Brackenhold is set or coined (Part 28 Area 20). He is a **viewpoint holder from Chapter 005 Area 2.** This file stood as a Side Character Tier B file from 2026-10-08; it moved here with every value kept, and the side index keeps a pointer row and no second record (Part 37: one entity, one canonical file). The author held the **Tier B interview** the same day. The twelve Signatures with their Layer L34 origins, the immutable core, the two contradiction pairs (in his own words), the costly behavior and the kill state are his answers (`[ASKED]`), as are his age, soul talent, affinity, ideology, moral orientation, polarity, stability, PIS level and wounds and the replacement of the Voice Register scope. He reviewed the derived digest and accepted its recommended values for the other Layers (`[DERIVED]`, reviewed, and flagged only where a line says so). He left three things open: the Part 18 psychological archetype, the arc, and the narrative function (`OPEN-AUTHOR`). A later word of the same day set a fourth open, the Sub-Optimal Tendency `B39-L36-SUBOPT-08` (`OPEN-AUTHOR`; Section 11.3). **Standing bar:** no interior material about the king is registered or may be invented (no meeting, voice, order, doubt, memory or question of his); the king stays off the page as a person this Section; Section 4 holds Rask's stance toward the king's word and nothing more. A drafting agent who needs more stops and says so, and the author rules.
@@ -67,6 +67,8 @@
 
 **Signature Named Moves (Part 6):** none registered as a personal Signature. He uses two moves of the Brackenhold Signature manual `MAN-SIG-HAL-013`; both are manual-borne, the Manual Ledger owns every value of each move, and this entry holds no move block for either (Part 42 Rule 42.12.4.3). *Subjugating Hookback* (`MV-SIG-HAL-013-04`, Intermediate) is a hook behind the knee that takes a running man down. ***Axefall Decree*** (`MV-SIG-HAL-013-10`, Signature grade, a Cast form) is one flat sweep that costs him heaving shoulders and a lean on the haft afterwards. Register rows: `ledger-named-moves/_index.md`, the rows for *Subjugating Hookback* and ***Axefall Decree*** (Part 6 Rule 6.5.2), each pointing at the Manual Kit line below, and the Manual Kit line pointing at each row. *(`MV-SIG-HAL-013-10` is a School Move owned by the institution, Part 42 Rule 42.4.1.1, and is not a personal Signature of his; his Part 39 Signatures are at Section 11.2. The two names were renamed on 2026-10-08: old names Matched Stride Beak Trip and Whole Road Claiming Stroke.)*
 
+**Named Moves register:** `ledger-named-moves/_index.md` (Subjugating Hookback and Axefall Decree; used in 1.1.1.003).
+
 **Innate Moves (Part 6 Area 12) — REQUIRED SUBSECTION:**
 - (none registered — Species Human per Section 1)
 
@@ -81,6 +83,8 @@
 **Cultivation injuries, power limitations, or known vulnerabilities:** `OPEN-AREA`. *(The Cast stroke costs him: the shoulders heave and the haft is leaned on for a count of three. That is a world cost.)*
 
 *[L — Updated at every significant power change or Named Move event]*
+
+**Chapter 003 record (1.1.1.003):** Leads the raid on 1246.12.8. Pulls a running guard down with Subjugating Hookback and casts Axefall Decree once to open the retreat. The company takes both chests and withdraws. No kill by Rask is established.
 
 ---
 
@@ -102,6 +106,7 @@
 **Ideology Event History (Part 20 Area 3.3):**
 | Event | Type | Impact | Result |
 |---|---|---|---|
+| 1.1.1.003 | Leads the raid on 1246.12.8. Pulls a running guard down with Subjugating Hookback and casts Axefall Decree once to open the retreat. The company takes both chests and withdraws. No kill by Rask is established. | 6, 39, 44, 45 | 3, 9, 10, 13 |
 
 *[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry; no second document is kept.]*
 
@@ -527,7 +532,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 **Mental state:** none recorded at story start
 **Psychological state:** none recorded at story start (the PIS level, PIS-1 at story start, and the wounds, none, stay in Section 5)
 **Physical state:** none recorded at story start
-**Metaphysical state:** none recorded at story start
+**Metaphysical state:** Reserve visibly drained after the single Cast during the raid; later state not shown (1.1.1.003).
 **Soul state:** none recorded at story start
 **Debts and limits:** `OPEN-AREA`
 
@@ -536,7 +541,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** 1246.12.8 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 

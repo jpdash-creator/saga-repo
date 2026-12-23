@@ -92,6 +92,7 @@ All Firmament Lock restrictions apply (technology ceiling: Tier 6). Cultivation 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 | 1.1.1.001 | The pre-dawn view crosses the kingdom’s plain below the Windward Range. At the capital’s Sword Court Garth asks for room to practise and hears the crown ask, not order, the farmer to allow the field’s use. | 13, 28, 39 | 1, 4 |
+| 1.1.1.003 | The paired banner of the Bluecleft caravan is seen on the road; a half is torn down in the raid. The surviving half is the lone banner of the Court's report. | 13, 25, 28 | 4 |
 
 ---
 
@@ -232,7 +233,6 @@ None is placed in the kingdom. The registry rows of `_index.md` for the kingdom 
 ## Collective Behavior Code (Part 39 Layer L19) (B/L)
 
 **Code Status:** Not yet registered
-
 
 
 

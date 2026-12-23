@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 11, 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Region, site (a shard mine and its yard). A mine is not one of the sixteen tiers and is not a landform listed in Part 13 Area 2.6; the rule for a landform not listed records it as a Sub-World Region and names its kind in the Classification cell.
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. The mine itself is not described: no shaft, building, yard or worker at work is set; it is known by what it sends down the lower road and the people who go with it. Every axis not set reads not established, and nothing is inferred.
@@ -57,6 +57,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.003 | Raiders take the shard caravan's head chests. Four of the caravan die, including the clerk. Roke survives and is taken to the kingdom hospital. | 13, 28, 41 | 1, 4 |
 
 ---
 

@@ -2,9 +2,11 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 21, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law)**, 31, 37 (Area 2.1 — fourteen-section character template), 39
 **Ledger Type:** Side Character — Tier A (Part 19)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
+
+**Chapter 003 record (1.1.1.003):** Tests the relay collar with Valia and sees the first clean Hourline slips. Presents ninety First Grip sleeves and sixty bottles of Brightwater Wash. Offers possible explanations for the leak, not a finding.
 
 ---
 
@@ -236,6 +238,7 @@
 **Ideology Event History (Part 20 Area 3.3):**
 | Event | Type | Impact | Result |
 |---|---|---|---|
+| 1.1.1.003 | Tests the relay collar with Valia and sees the first clean Hourline slips. Presents ninety First Grip sleeves and sixty bottles of Brightwater Wash. Offers possible explanations for the leak, not a finding. | 28, 39 | 9, 10, 13 |
 
 *[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
@@ -983,7 +986,7 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 *[Detailed form (Part 37 Area 2.1). Every field reads `none recorded at story start` until an Area changes it.]*
 
 **Emotional state:** none recorded at story start
-**Mental state:** none recorded at story start
+**Mental state:** The first clean slips are proven at the bench; the deeper inner bevel is to go on the lathe (1.1.1.003).
 **Psychological state:** none recorded at story start (the PIS level and the named wounds stay in Section 5)
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
@@ -995,7 +998,7 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** 1247.1.2 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 
@@ -1015,4 +1018,3 @@ Working years ahead of what the kingdom can absorb means much of his best work s
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
-

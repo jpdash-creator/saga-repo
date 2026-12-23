@@ -1,0 +1,1683 @@
+{
+  "nodes": [
+    {
+      "id": "entity_hadric_stoll",
+      "label": "Hadric Stoll",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "source_location": "§ line 63"
+    },
+    {
+      "id": "entity_redhaft_vanguard",
+      "label": "The Redhaft Vanguard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_osgar_brack",
+      "label": "King Osgar Brack",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "source_location": "§ line 90"
+    },
+    {
+      "id": "entity_wulfric_rask",
+      "label": "Wulfric Rask",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_brackenhold",
+      "label": "Brackenhold",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "entity_staticsnatch",
+      "label": "Staticsnatch (MV-INT-HAL-004-09)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "entity_subjugating_hookback",
+      "label": "Subjugating Hookback (MV-SIG-HAL-013-04)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "entity_axefall_decree",
+      "label": "Axefall Decree (MV-SIG-HAL-013-10)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "entity_man_sig_hal_013",
+      "label": "MAN-SIG-HAL-013 (Brackenhold Signature Manual)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 75"
+    },
+    {
+      "id": "entity_brawnhaft",
+      "label": "Brawnhaft (MV-INT-HAL-011-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 91"
+    },
+    {
+      "id": "entity_rubble_axefall",
+      "label": "Rubble Axefall (MV-INT-HAL-011-05)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_rushing_axeblade",
+      "label": "Rushing Axeblade (MV-INT-HAL-012-03)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 87"
+    },
+    {
+      "id": "entity_levering_hookpull",
+      "label": "Levering Hookpull (MV-INT-HAL-005-10)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "entity_shoulder_hammer",
+      "label": "Shoulder Hammer (CMV-BAS-BDY-001-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 89"
+    },
+    {
+      "id": "entity_hide_brace",
+      "label": "Hide Brace (CMV-BAS-BDY-001-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 90"
+    },
+    {
+      "id": "entity_unmoving_backbrace",
+      "label": "Unmoving Backbrace (MV-INT-SHD-004-03)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 96"
+    },
+    {
+      "id": "entity_angled_counterguard",
+      "label": "Angled Counterguard (MV-BAS-SAB-012-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 97"
+    },
+    {
+      "id": "entity_level_swipe",
+      "label": "Level Swipe (MV-BAS-SAB-012-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "entity_keen_axeblade",
+      "label": "Keen Axeblade (MV-INT-HAL-011-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 123"
+    },
+    {
+      "id": "entity_chaprachup",
+      "label": "Chaprachup",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "entity_chalakudhaal",
+      "label": "Chalakudhaal",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "entity_lustrous_foible",
+      "label": "Lustrous Foible (PER-VRS-01-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand (CMV-ADV-HEA-006-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "entity_burnished_envelop",
+      "label": "Burnished Envelop (PER-VRS-01-04)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "entity_watchful_restoration",
+      "label": "Watchful Restoration (CMV-ADV-HEA-006-08)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 99"
+    },
+    {
+      "id": "entity_skyveil",
+      "label": "Skyveil",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 125"
+    },
+    {
+      "id": "entity_thornweft",
+      "label": "Thornweft",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 126"
+    },
+    {
+      "id": "entity_ironhush",
+      "label": "Ironhush",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 127"
+    },
+    {
+      "id": "entity_hourline",
+      "label": "Hourline",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 128"
+    },
+    {
+      "id": "entity_first_grip",
+      "label": "First Grip",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 129"
+    },
+    {
+      "id": "entity_brightwater_wash",
+      "label": "Brightwater Wash",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 130"
+    },
+    {
+      "id": "entity_kite_line",
+      "label": "Kite Line",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 131"
+    },
+    {
+      "id": "entity_olympus_suppression_seal",
+      "label": "Olympus Suppression Seal",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 132"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom (Ruling State)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_azure_crafters_concord",
+      "label": "Azure Crafters' Concord",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "The Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_aster_house",
+      "label": "Aster House",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_azure_sky_military",
+      "label": "The Azure Sky Military",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_gale_kingdom",
+      "label": "Gale Kingdom (Ruling State)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "entity_gale_kingdom_military",
+      "label": "The Gale Kingdom Military",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "entity_northern_accord_expeditionary_wing",
+      "label": "Northern Accord Expeditionary Wing",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 42"
+    },
+    {
+      "id": "entity_fallen_moon_sect",
+      "label": "Fallen Moon Sect",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "entity_full_moon_sect",
+      "label": "Full Moon Sect",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "entity_dark_moon_sect",
+      "label": "Dark Moon Sect",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 46"
+    },
+    {
+      "id": "entity_varys",
+      "label": "King Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 87"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Princess Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_ossian_kade",
+      "label": "Grand Marshal Ossian Kade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_maren_cole",
+      "label": "Chancellor Maren Cole",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_bramwell_cog",
+      "label": "Grand Artificer Bramwell Cog",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_selene_marrow",
+      "label": "Vice Artificer Selene Marrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_doran_fell",
+      "label": "Doran Fell",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_isolde_farrow",
+      "label": "Marshal-Lieutenant Isolde Farrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_bastion_crowe",
+      "label": "Bastion Crowe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_tamsin_holt",
+      "label": "Tamsin Holt",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_corin_vale",
+      "label": "Sword-Sergeant Corin Vale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_edran_voss",
+      "label": "Vice Chancellor Edran Voss",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 247"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Head Elder Kellan Rothe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 9"
+    },
+    {
+      "id": "entity_elowen_tregear",
+      "label": "Elowen Tregear",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 123"
+    },
+    {
+      "id": "entity_skysworn",
+      "label": "The Skysworn",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 25"
+    },
+    {
+      "id": "entity_azure_guard",
+      "label": "The Azure Guard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 25"
+    },
+    {
+      "id": "entity_twin_host",
+      "label": "The Twin Host",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 25"
+    },
+    {
+      "id": "entity_ember_reach_watch",
+      "label": "The Ember Reach Watch",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 25"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_lyraen_heights",
+      "label": "Lyraen Heights",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_windward_reach",
+      "label": "Windward Reach",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_bison",
+      "label": "Bison",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "entity_hercules",
+      "label": "Hercules",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 90"
+    },
+    {
+      "id": "entity_max_pryce",
+      "label": "Max Pryce",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 110"
+    },
+    {
+      "id": "entity_gunnar_stavik",
+      "label": "Gunnar Stavik",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 135"
+    },
+    {
+      "id": "entity_aeries",
+      "label": "Aeries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 137"
+    },
+    {
+      "id": "entity_aalia",
+      "label": "Aalia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 138"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_villain_wulfric_rask_ideology_profile",
+      "label": "Wulfric Rask Villain Ideology Profile (LBI + OMI, Communal, Polarity-3, IS-1)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 93",
+      "rationale": "Core Belief: The king's word is the whole of the order, and I carry it exactly; standing bar forbids inventing interior material about King Osgar Brack."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_villain_wulfric_rask_current_condition",
+      "label": "Wulfric Rask Current Condition (1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 527"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_villain_osgar_brack_ideology_profile",
+      "label": "Osgar Brack Villain Ideology Profile (OPEN-AUTHOR)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "source_location": "§ line 74",
+      "rationale": "Brackenhold's aggressive and expansionist posture is not entered as a Part 20 category because Part 39 never sets an ideology."
+    },
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_named_move_register",
+      "label": "Named-Move Register and Move-Naming Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 1",
+      "rationale": "Single generic register of every Named Move with pointers to user entries; Basic/Intermediate italic, Advanced+ bold-italic; manual-borne moves enter on first prose appearance."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "label": "Faction Ledger Registry and CS%/TS% Tracking",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "label": "Azure Sky Kingdom Collective Behavior Code (L19)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 241",
+      "rationale": "Five author-locked provisions: THE READINESS, THE KIT THAT IS NEVER USED, THE BALANCE (both halves), and THE FORMS ARE KEPT; rank-blind question 'and if it came tomorrow'."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_first_blood_evolution",
+      "label": "Collective Code Evolution — THE READINESS (First Blood of the Peace, 1.1.1.003)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 334",
+      "rationale": "Lower-road raid deaths are the first blood of the peace; nobody makes the old joke, readiness remains earnest, no muster called, offensive cross-border action requires dual signature."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_forms_are_kept_evolution",
+      "label": "Collective Code Evolution — THE FORMS ARE KEPT (Official Register, 1.1.1.001)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 332"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_rulings",
+      "label": "Azure Sky Military Taxonomy and Ten Author Rulings",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "source_location": "§ line 13",
+      "rationale": "Standard rung names (squad through division) separate from proper formation names; Wing is company scale (112-144); cultivation bands by command tier (Senior L5 floor to Champion 3)."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_nine_halls_amendments",
+      "label": "Nine Halls Amendments (2026-10-17 and 2026-10-20)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 13",
+      "rationale": "Quiet only in cultivation/meditation areas; SHOWN NOT TOLD dropped; Ashvale is Headmaster of Sapphire Ascent; Kellan Rothe is Head Elder with no cultivation authority; Teacher addresses instructors."
+    },
+    {
+      "id": "part_6",
+      "label": "Part 6 — Cultivation Move Taxonomy Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_18",
+      "label": "Part 18 — Villain Ledger Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_20",
+      "label": "Part 20 — Villain Ideology Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "source_location": "§ line 76"
+    },
+    {
+      "id": "part_22",
+      "label": "Part 22 — Faction Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28 — Entity Naming Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "source_location": "§ line 132"
+    },
+    {
+      "id": "part_30",
+      "label": "Part 30 — Phase & Canon Lock Law (P30-L8)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37 — Ledger Schema Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 — Character Behavioral Signature Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 241"
+    },
+    {
+      "id": "part_42",
+      "label": "Part 42 — Manual and Weapon Style Law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "check_20",
+      "label": "Check #20",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "source_location": "§ line 69"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 243"
+    },
+    {
+      "id": "command_run_canon_audit",
+      "label": "[RUN CANON AUDIT] (C-10)",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "command_status",
+      "label": "[STATUS] (C-13)",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "command_consequence_audit",
+      "label": "[CONSEQUENCE AUDIT] (C-18)",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_osgar_brack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_wulfric_rask",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_staticsnatch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "entity_brawnhaft",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "part_18",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hadric_stoll",
+      "target": "check_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_osgar_brack",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_villain_osgar_brack_ideology_profile",
+      "target": "entity_osgar_brack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_villain_osgar_brack_ideology_profile",
+      "target": "part_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_villain_osgar_brack_ideology_profile",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/osgar-brack.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_osgar_brack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_man_sig_hal_013",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_subjugating_hookback",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "entity_axefall_decree",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_subjugating_hookback",
+      "target": "entity_man_sig_hal_013",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_axefall_decree",
+      "target": "entity_man_sig_hal_013",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_villain_wulfric_rask_ideology_profile",
+      "target": "entity_wulfric_rask",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_villain_wulfric_rask_ideology_profile",
+      "target": "part_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_villain_wulfric_rask_current_condition",
+      "target": "entity_wulfric_rask",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "part_18",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_wulfric_rask",
+      "target": "part_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hourline",
+      "target": "entity_bramwell_cog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_first_grip",
+      "target": "entity_bramwell_cog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brightwater_wash",
+      "target": "entity_bramwell_cog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_olympus_suppression_seal",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_olympus_suppression_seal",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_olympus_suppression_seal",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_olympus_suppression_seal",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-items/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_move_register",
+      "target": "part_6",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_move_register",
+      "target": "part_37",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_named_moves__index_named_move_register",
+      "target": "part_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chaprachup",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chalakudhaal",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lustrous_foible",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_burnished_envelop",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_practised_hand",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_watchful_restoration",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_rushing_axeblade",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_levering_hookpull",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_shoulder_hammer",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_shoulder_hammer",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hide_brace",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hide_brace",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_rubble_axefall",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_keen_axeblade",
+      "target": "entity_redhaft_vanguard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_unmoving_backbrace",
+      "target": "entity_elowen_tregear",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_unmoving_backbrace",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_angled_counterguard",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_level_swipe",
+      "target": "entity_elowen_tregear",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "part_22",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "part_37",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "command_run_canon_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "command_status",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "command_consequence_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_redhaft_vanguard",
+      "target": "entity_brackenhold",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_fallen_moon_sect",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_full_moon_sect",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_dark_moon_sect",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ossian_kade",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_maren_cole",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bramwell_cog",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_selene_marrow",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_isolde_farrow",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bastion_crowe",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_tamsin_holt",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_first_blood_evolution",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_forms_are_kept_evolution",
+      "target": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_military",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_rulings",
+      "target": "entity_azure_sky_military",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_military_ten_rulings",
+      "target": "part_22",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_northern_accord_expeditionary_wing",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_northern_accord_expeditionary_wing",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_skysworn",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_guard",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_twin_host",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ember_reach_watch",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_elowen_tregear",
+      "target": "entity_skysworn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bastion_crowe",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hourline",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_academy",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_lyraen_heights",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_windward_reach",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_nine_halls_amendments",
+      "target": "entity_nine_halls",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_brightwater_wash",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "claude_story_memory_ledger_character_villain_wulfric_rask_lower_road_raid_command",
+      "label": "Lower-Road Raid Command Chain (1.1.1.003)",
+      "nodes": [
+        "entity_osgar_brack",
+        "entity_wulfric_rask",
+        "entity_hadric_stoll",
+        "entity_redhaft_vanguard"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-villain/wulfric-rask.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_nine_halls_academy_umbrella",
+      "label": "Nine Halls Three-Academy Umbrella",
+      "nodes": [
+        "entity_nine_halls",
+        "entity_sapphire_ascent_academy",
+        "entity_lyraen_heights",
+        "entity_windward_reach"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_crown_code_core",
+      "label": "Azure Sky Ruling-State Collective Code Core",
+      "nodes": [
+        "entity_azure_sky_kingdom",
+        "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_collective_behavior_code",
+        "entity_varys",
+        "entity_valia"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-character-villain/_index.md": 14,
+    ".claude/story-memory/ledger-character-villain/osgar-brack.md": 22,
+    ".claude/story-memory/ledger-character-villain/wulfric-rask.md": 86,
+    ".claude/story-memory/ledger-named-items/_index.md": 16,
+    ".claude/story-memory/ledger-named-moves/_index.md": 161,
+    ".claude/story-memory/ledger-people-society-faction/_index.md": 53,
+    ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md": 105,
+    ".claude/story-memory/ledger-people-society-faction/azure-sky-military.md": 44,
+    ".claude/story-memory/ledger-people-society-faction/nine-halls.md": 26
+  }
+}

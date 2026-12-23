@@ -2,9 +2,11 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 17, 19, 20, 21, 22, 23, 26, 27, 28 (Area 20 — Entity Naming Law), **29 (Area 4 — Character Voice Architecture, incl. §4.4 Prosodic Voice Law; Area 16 — Relational Address and Respect Law)**, 31, 37 (Area 2.1 — fourteen-section character template), 39
 **Ledger Type:** Side Character — Tier A (Part 19)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
+
+**Chapter 003 record (1.1.1.003):** Forecasts uses for the three sleeve widths and the fresh wash and identifies the fourth width still needed. Forecasts the danger to an unescorted caravan and leaves the order to Varys.
 
 ---
 
@@ -221,6 +223,7 @@ Recorded as **unregistered by choice, not as omissions.** The usual two signatur
 **Ideology Event History (Part 20 Area 3.3):**
 | Event | Type | Impact | Result |
 |---|---|---|---|
+| 1.1.1.003 | Forecasts uses for the three sleeve widths and the fresh wash and identifies the fourth width still needed. Forecasts the danger to an unescorted caravan and leaves the order to Varys. | 28, 39 | 9, 10, 13 |
 
 *[L — Updated at every IE-3+ event or IS-state change. This section is the character's Part 20 Ideology Ledger entry (Part 20 Area 3.2) for hero, villain and side character alike; no second document is kept. A contradiction leaves the list only through a logged IE event (Part 20 Rule 20.3.7.5).]*
 
@@ -965,7 +968,7 @@ Because she guides rather than forbids, she has stood by and watched people she 
 *[Detailed form (Part 37 Area 2.1; author ruling). Every field reads `none recorded at story start` until an Area changes it.]*
 
 **Emotional state:** none recorded at story start
-**Mental state:** none recorded at story start
+**Mental state:** Narrower fourth width identified but not in the delivered crates (1.1.1.003).
 **Psychological state:** none recorded at story start (the PIS level and the named wounds stay in Section 5)
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
@@ -977,7 +980,7 @@ Because she guides rather than forbids, she has stood by and watched people she 
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** 1247.1.2 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 
@@ -995,4 +998,3 @@ Because she guides rather than forbids, she has stood by and watched people she 
 | 2 | Story date: not yet on the page; ruled on 2026-12-15 | Section 1, Voice Register and Prosodic Signatures (elements 2, 3, 4(a)); read with `B39-L29-WATCH-99`, `B39-L10-NAME-99` | After Entry 1, old formula wording still stood beside the new traits: she never supplies the answer; the one verbal act she permits herself in a teaching beat; the one time she addresses somebody without their name that person notices and feels cold; the habit is universal; length governed by the content and by nothing else; never certainty and never qualification | Each is a tendency with a range and a break. She seldom supplies the answer (breaks when the student is hurt, lost past use or frightened); the question that transfers no content is the act she tends to allow herself; withholding a name at a moment the scene has set up tends to be noticed, and an ordinary line without a name is not that event; the naming habit is common; length follows the content mostly; the unhurried tempo seldom moves certainty or adds qualification. Both immutables, the unsparing reading and the not-helping as visible effort are unchanged as conduct | CHANGE | none (ruled before drafting) | author (2026-12-15, voice residue ruling) | The 2026-12-15 rewrite reached the headline lines only; remaining formulas rewritten per Rules 29.2.3.1, 29.4.4.1, 29.4.4.2 and 29.4.4.5 to 29.4.4.8; supersedes the wording it replaces and leaves Entry 1 standing |
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
-
