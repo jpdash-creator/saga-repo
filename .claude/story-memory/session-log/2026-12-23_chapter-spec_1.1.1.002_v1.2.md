@@ -1,0 +1,3 @@
+# Chapter Spec revision and confirmation
+
+2026-12-23 | /chapter-spec revise (from review) | Chapter Spec 1.1.1.002, The Well at First Light | v1.2 CONFIRMED via [CONFIRM SPEC] | 0/5 Areas written | Author said Ready for /create-chapter. Outline review, continuity recheck and formal light audit passed. No new parent-plan departures; the existing One Sky variance leaves the Novel-Part baseline unchanged as previously ruled. The bridge look remains deferred (Chapter 008 thematic echo only); forest-edge meanings, plank ownership, and unset well, crossing and hall details remain outside the plan. Remaining Check #21 deferrals and Aegon's open off-page position are unchanged; no SKIP recorded.

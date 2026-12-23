@@ -1,10 +1,10 @@
 # Chapter Spec — Chapter 002: The Well at First Light (Ref: 1.1.1.002)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** AMENDED-PENDING-RECONFIRM
-**Spec Version:** v1.2 | **Confirmed:** v1.1 on 2026-10-07 via [CONFIRM SPEC] (the whole-build version of Chapter 002; v1.0 confirmed 2026-10-07)
+**Spec Status:** CONFIRMED
+**Spec Version:** v1.2 | **Confirmed:** v1.2 on 2026-12-23 via [CONFIRM SPEC] (v1.1 and v1.0 confirmed 2026-10-07)
 **Last Updated:** 2026-12-23 | **Last Sync:** none
-**Light Continuity Audit:** run by the Continuity Checker on 2026-10-07 on the v1.1 draft (0 FAIL; its WARNs answered by the author), then a final sweep re-read the draft before the confirm (0 FAIL; its five new WARNs answered) (Rule 3.3.1) The v1.2 review and light continuity audit are pending.
+**Light Continuity Audit:** PASS 2026-12-23 on v1.2 at `8fae859` (Part 38 Rule 3.3.1; zero blocking findings; see Section 7).
 **Built-against stamp:** `1.1.1.001` (latest completed Chapter; calendar 1247.1.1 / PD 1), 2026-12-23. Ledger entries the Chapter leans on, by name only: the two hero files `hercules` and `bison` and the hero index; the species entry `minotaur`; the place entries `azure-sky-kingdom`, `nine-suns-continent`, `greenhollow-cross` and `skyvein-forest` and the location index; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves` (the item register holds the tree entries it already covers; no Named Move row is used here); the monster index `ledger-character-monster` (a person of any species is not entered there: the Minotaur is a species and Bison a hero); the side-character index; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
 
 ---
@@ -737,3 +737,4 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Area 01 to Area 02, Lowen's request and the cask** — Audit: The author settled this request as the Area 01 turn and retained Lowen at Tier D (`ledger-character-side/_tier-d.md`, Lowen Wray entry and 2026-10-07 note). Kitto's request delivers that same need; neither approval extends to a new consequential act.
 - **Whole spec, amendment log (Part 38 Rule 3.5.1)** — Audit: Trigger: the 2026-12-23 continuity review and author rulings A–E. Changed: the exact Tier D scope, Area 04's first reading for Enyd, the bridge hand-off and the address rule; the accompanying bookkeeping aligns the review baseline, ledgers and inherited notes without editing those sources. v1.2 remains `AMENDED-PENDING-RECONFIRM`.
 - **Header planned debuts and Area 03 cast** — Audit (2026-12-23): Applied the two copy edits from the continuity recheck: separated Longsaw Mill and Kitto Hale and gave Neot's Tier D ruling its own sentence. No plan or ruling changed.
+- **Whole spec, review and confirmation** — Audit: Full review passed, author says ready for /create-chapter (2026-12-23). Outline-planner review: PASS on `6322ce7` (six warnings addressed). Continuity recheck: PASS on `90782fe` (all four prior failures cleared; two copy edits applied). Formal Part 38 light audit: PASS on `8fae859` (zero blocking findings; the current Novel-Part entry is the comparison baseline). The author gave `[CONFIRM SPEC]` for Chapter Spec 1.1.1.002 v1.2 on 2026-12-23. No new parent-plan departure: the existing One Sky variance retains the author's choice to leave the Novel-Part entry as the baseline.
