@@ -281,7 +281,7 @@ The factor bowed, visibly relieved, and stepped back toward the record desk.
 
 Before the next petitioner could be called, a runner from the Sword Court, ***Senior Level 7 Low***, came briskly through the far door from the covered span carrying a sealed folio. He handed it to Isolde, who passed it across the table to Valia without a word.
 
-It was the king's finding from the previous morning, the miller's petition from Day 1, written out in clean black ink and signed in Varys's own hand. Valia read every line from top to bottom, checking the dates and the terms against the law. Only when she was satisfied did she take the blue wax stick from the tray, warm it over the small brass spirit lamp, and press her signet beside the king's ink.
+It was the king's finding from the previous morning, the miller's petition heard on Orvil, written out in clean black ink and signed in Varys's own hand. Valia read every line from top to bottom, checking the dates and the terms against the law. Only when she was satisfied did she take the blue wax stick from the tray, warm it over the small brass spirit lamp, and press her signet beside the king's ink.
 
 *"Dual signature complete,"* Valia said, sliding the folio down the table to the record desk. *"Close it, Tamsin."*
 
@@ -289,7 +289,7 @@ Tamsin Holt blotted the ink, entered the date and the two signatures into the bo
 
 * * *
 
-The light had shifted toward late morning when Valia crossed to the shared workbench along the north wall. Grand Artificer Bramwell Cog stood there in his leather apron, his ***Ruler Level 2 Low*** presence steady with quiet focus as he turned a small brass relay collar between his thumb and forefinger.
+The light had climbed higher across the hall when Valia crossed to the shared workbench along the north wall. Grand Artificer Bramwell Cog stood there in his leather apron, his ***Ruler Level 2 Low*** presence steady with quiet focus as he turned a small brass relay collar between his thumb and forefinger.
 
 There was no rank at the workbench. Tools lay out in clean rows on oiled timber: calipers, brass gauges, files, and lengths of drawn iron wire coiled on wooden spools. When Valia stepped up beside him, Cog did not bow or step back; he held the brass piece out so the light caught the inner groove.
 

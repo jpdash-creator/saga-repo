@@ -1,0 +1,153 @@
+{
+  "chapter": "1.1.1.003",
+  "session": "chapter-003-revise",
+  "date": "2026-12-23",
+  "status": "pending-ai-pass",
+  "baseline": "098ad90a0255f8f395275dd4447c144f94337753",
+  "author_rulings": [
+    {
+      "author": "Jyoti",
+      "decision": "Approved the time cue correction for writing and asked to replace the narration's Day 1 label with the weekday; keep the review scoped to the changed items for this revision."
+    }
+  ],
+  "reports": [
+    {
+      "name": "scoped Gate 1 recheck",
+      "status": "PASS as relayed in handoff; no separate report supplied"
+    },
+    {
+      "name": "chapter-003-revision-readback.log",
+      "archive": "files/verified-reads/ch003/chapter-003-revision-readback.log"
+    }
+  ],
+  "notes": [
+    "The create Gate 2 record is historical; its prior prose, spec and other modified-file blobs are not current evidence. No whole-source read is certified by this scoped revision. AI coverage is not yet available."
+  ],
+  "records": [
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",
+      "blob_sha": "3ef70ff9bef3b82625c6cb7acecbf3f5995261eb",
+      "ranges": [
+        [
+          282,
+          294
+        ],
+        [
+          308,
+          311
+        ]
+      ],
+      "findings": [
+        "Orvil replaces the previous date label; the higher light at the bench precedes the final before-mid-morning cue."
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "evidence-only",
+      "provenance": "Direct source check during scoped revision."
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md",
+      "blob_sha": "2a2107932be0bfcd0f08dafeea255289f4946aa8",
+      "ranges": [
+        [
+          467,
+          467
+        ],
+        [
+          686,
+          686
+        ],
+        [
+          943,
+          944
+        ]
+      ],
+      "findings": [
+        "Spec matches the second skip and records the revised word counts and author-authorized variance."
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "evidence-only",
+      "provenance": "Direct source check during scoped revision."
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "df0767c127dd2067695410b44e6469706a063566",
+      "ranges": [
+        [
+          76,
+          76
+        ]
+      ],
+      "findings": [
+        "Phase Day 1 is Orvil."
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "evidence-only",
+      "provenance": "Direct source check during scoped revision."
+    }
+  ],
+  "changed_paths": {
+    "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md": {
+      "old_blob_sha": "7f9bcf8989e5179300474ac8151d68194efde7e1",
+      "new_blob_sha": "3ef70ff9bef3b82625c6cb7acecbf3f5995261eb",
+      "changed_ranges_after": [
+        [
+          284,
+          284
+        ],
+        [
+          292,
+          292
+        ]
+      ]
+    },
+    "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.docx": {
+      "old_blob_sha": "87403efa39b0c1f0a893964d2006694956382e06",
+      "new_blob_sha": "f89d02ce887f5b86c8c9f682bfd43102814840af",
+      "changed_ranges_after": [],
+      "notes": "Binary; builder paragraph readback only."
+    },
+    ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md": {
+      "old_blob_sha": "90a38adc4b5075c2387a51c8c82fb54a6242480a",
+      "new_blob_sha": "2a2107932be0bfcd0f08dafeea255289f4946aa8",
+      "changed_ranges_after": [
+        [
+          467,
+          467
+        ],
+        [
+          686,
+          686
+        ],
+        [
+          944,
+          944
+        ]
+      ]
+    },
+    ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md": {
+      "old_blob_sha": "a47a6d175509264b44b8474f26b1f28ac85b5259",
+      "new_blob_sha": "e2bda8109c15439065e8ae90559392fb3a44fd89",
+      "changed_ranges_after": [
+        [
+          100,
+          100
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          200,
+          200
+        ]
+      ]
+    }
+  }
+}

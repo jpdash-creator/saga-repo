@@ -2987,7 +2987,7 @@ Advancement Depth Requirement	references DD-2 Infrastructure Depth	.claude/skill
 Advancement Depth Requirement	references DD-3 Practitioner Depth	.claude/skills/technology-growth-law/SKILL.md:230
 Advancement Depth Requirement	stated-at	.claude/skills/technology-growth-law/SKILL.md:230
 Advancement-Ready State	stated-at	.claude/skills/technology-growth-law/SKILL.md:242
-Advisory notes table	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:153
+Advisory notes table	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:154
 Aegon Conditional Drift Map	cites Gate 1 Check #21	.claude/story-memory/ledger-character-hero/aegon.md:1093
 Aegon Conditional Drift Map	references First Awakening (S1 to S2 boundary, about age 9)	.claude/story-memory/ledger-character-hero/aegon.md:1093
 Aegon Conditional Drift Map	references First PIS-5 event drift	.claude/story-memory/ledger-character-hero/aegon.md:1093
@@ -3705,9 +3705,9 @@ Ancestral remembrance through cultivation — B39-L20-FAITH-99	stated-at	.claude
 Anchor Against Anchor	stated-at	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:249
 Anchor Floor reading is information only	references guardrail-threshold-consultation	.claude/commands/next-section.md:275
 Anchor Floor reading is information only	stated-at	.claude/commands/next-section.md:275
-Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	cites Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:122
-Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	shares_data_with Section 1 Low/Anchor/High targets (Part 35 Area 3.2) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:122
-Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:122
+Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	cites Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:123
+Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	shares_data_with Section 1 Low/Anchor/High targets (Part 35 Area 3.2) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:123
+Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:123
 Anchor Type Defaults table	stated-at	.claude/skills/narration-novel-book-structure-law/SKILL.md:284
 Anchor address 'Chancellor' / 'Chancellor Cole'	stated-at	.claude/story-memory/ledger-character-side/maren-cole.md:301
 Anchor: 'Grand Marshal' / 'Grand Marshal Kade'	stated-at	.claude/story-memory/ledger-character-side/ossian-kade.md:294
@@ -11116,30 +11116,30 @@ CDL-2 Area Score block (4.1a)	stated-at	.claude/skills/narration-content-density
 CDL-2 Chapter-Level Aggregate Block (4.2)	references CDL-2 Area Score block (4.1a)	.claude/skills/narration-content-density-law/SKILL.md:356
 CDL-2 Chapter-Level Aggregate Block (4.2)	references Section Running Aggregate — provisional through first Chapter completion	.claude/skills/narration-content-density-law/SKILL.md:356
 CDL-2 Chapter-Level Aggregate Block (4.2)	stated-at	.claude/skills/narration-content-density-law/SKILL.md:356
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites Part 35 Area 3 Phase 1 Section × Category Content Density Target Table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites Part 35 Area 3.2	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-content-density-law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-threshold-consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	implements Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Advisory notes table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references CDL2-P9 floor: about 100 words makes a category meaningful	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Category density: eleven categories as lenses, not buckets (CDL2-P2/P5)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Every number is a guide post, not a physical law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Findings routed to orchestrating command for author consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Fixed reading conventions for category definitions	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references No level fails a Section; Area level is record-and-display	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Per-Area scores table (empty)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word count method: narrative body tokens only	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word-count-weighted Section aggregate formula	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.001 CDL-2 Score (6,751 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 CDL-2 Score (8,594 words, revised)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.003 CDL-2 Score (10,364 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites Part 35 Area 3 Phase 1 Section × Category Content Density Target Table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites Part 35 Area 3.2	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-content-density-law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-threshold-consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	implements Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Advisory notes table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references CDL2-P9 floor: about 100 words makes a category meaningful	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Category density: eleven categories as lenses, not buckets (CDL2-P2/P5)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Every number is a guide post, not a physical law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Findings routed to orchestrating command for author consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Fixed reading conventions for category definitions	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references No level fails a Section; Area level is record-and-display	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Per-Area scores table (empty)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word count method: narrative body tokens only	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Word-count-weighted Section aggregate formula	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.001 CDL-2 Score (6,751 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.001 CDL-2 Score Record (6,751 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 CDL-2 Score (8,594 words, revised)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.003 CDL-2 Score (10,364 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Section Override Protocol	shares_data_with Section Tracker file (cdl2-density-tracking)	.claude/skills/narration-content-density-law/SKILL.md:236
 CDL-2 Section Override Protocol	stated-at	.claude/skills/narration-content-density-law/SKILL.md:236
 CDL-2 Section aggregate and Anchor Floor as guide posts	cites guardrail-threshold-consultation	.claude/commands/status.md:76
@@ -20546,8 +20546,8 @@ Find Tier D person by Grep of name; never read table whole	stated-at	.claude/sto
 Findings and open questions Q1-Q12 (Q3, Q5, Q11 open)	rationale_for Amendment 1: Signature identity binding scope; School Moves (Rule 9.1.1)	.claude/skills/manual-and-weapon-style-law/SKILL.md
 Findings and open questions Q1-Q12 (Q3, Q5, Q11 open)	references Manual Kit pointer line in character ledger Section 3	.claude/skills/manual-and-weapon-style-law/SKILL.md
 Findings and open questions Q1-Q12 (Q3, Q5, Q11 open)	stated-at	.claude/skills/manual-and-weapon-style-law/SKILL.md
-Findings routed to orchestrating command for author consultation	cites guardrail-threshold-consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:162
-Findings routed to orchestrating command for author consultation	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:162
+Findings routed to orchestrating command for author consultation	cites guardrail-threshold-consultation	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:163
+Findings routed to orchestrating command for author consultation	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:163
 Fire Town / Fire Mountain (Phase 2 anchor)	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:790
 Fire affinity	stated-at	.claude/story-memory/ledger-worlds-location/ember-reach.md:17
 Fire cultivation and industrial thermal technology integration	references Fire affinity	.claude/story-memory/ledger-worlds-location/ember-reach.md:17
@@ -21115,8 +21115,8 @@ Forms immutable at first Area use (constituents, office-nouns, register system, 
 Forms of address	conceptually_related_to Unset OPEN-AUTHOR fields stay unset (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:115
 Forms of address	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:115
 Forward note: hall staff roster OPEN-AREA	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:862
-Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	shares_data_with Section 1 Low/Anchor/High targets (Part 35 Area 3.2) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:171
-Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:171
+Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	shares_data_with Section 1 Low/Anchor/High targets (Part 35 Area 3.2) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:172
+Forward projection: none until confirmed Chapter Spec; Readings A strict and B residual	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:172
 Found manual is an individual item	shares_data_with Personal manual file pair	.claude/skills/manual-and-weapon-style-law/SKILL.md:640
 Found manual is an individual item	stated-at	.claude/skills/manual-and-weapon-style-law/SKILL.md:640
 Foundation yard Collective Behavior Code (registered 2026-10-17)	cites Nine Halls	.claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md:86
@@ -30093,8 +30093,8 @@ No kingdom-wide edict without the counter-sign of both sovereigns	stated-at	.cla
 No known trade: use the known function in the matter (A16.4a case 2; derived)	stated-at	.claude/story-memory/ledger-character-side/selene-marrow.md:313
 No ladder of its own (Rule 40.3.1.1)	cites Part 3 Cultivation, Power, and Lifespan Law	.claude/skills/character-monster-law/SKILL.md:120
 No ladder of its own (Rule 40.3.1.1)	stated-at	.claude/skills/character-monster-law/SKILL.md:120
-No level fails a Section; Area level is record-and-display	shares_data_with Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:117
-No level fails a Section; Area level is record-and-display	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:117
+No level fails a Section; Area level is record-and-display	shares_data_with Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:118
+No level fails a Section; Area level is record-and-display	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:118
 No link to Phase 1 villain or Third Faction	stated-at	.claude/story-memory/ledger-character-villain/the-man.md:11
 No manual kit (Part 42 Rule 42.11.7.1)	cites Part 42 Manual and Weapon Style Law	.claude/story-memory/ledger-character-hero/varya.md:212
 No manual kit (Part 42 Rule 42.11.7.1)	stated-at	.claude/story-memory/ledger-character-hero/varya.md:212
@@ -33181,7 +33181,7 @@ Per-Area Spec Read Set	stated-at	.claude/guardrails/ledger/guardrail-story-spec-
 Per-Area read set (Rule 9.9.2)	stated-at	.claude/commands/next-area.md:50
 Per-Area record rows	shares_data_with Section running aggregate tracker file	.claude/agents/area-scorer.md:160
 Per-Area record rows	stated-at	.claude/agents/area-scorer.md:160
-Per-Area scores table (empty)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:103
+Per-Area scores table (empty)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:104
 Per-Area write execution order (Rule 6.5.1)	references Part 2 Area 8 Post-Area Audit Completeness Indicator Law	.claude/skills/narration-novel-book-structure-law/SKILL.md:835
 Per-Area write execution order (Rule 6.5.1)	references guardrail-audit-gate-law.md	.claude/skills/narration-novel-book-structure-law/SKILL.md:835
 Per-Area write execution order (Rule 6.5.1)	references guardrail-ledger-update-law.md	.claude/skills/narration-novel-book-structure-law/SKILL.md:835
@@ -37730,7 +37730,7 @@ Rule 2.4.6 Scene anchors and continuation	stated-at	.claude/skills/spec-story-sp
 Rule 2.4.7 Viewpoint per Area and Dual-POV	references Rule 2.4.12 Scene Map	.claude/skills/spec-story-specification-law/SKILL.md:404
 Rule 2.4.7 Viewpoint per Area and Dual-POV	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:404
 Rule 2.4.8 Planned time skips	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:407
-Rule 2.4.8 — In-scene time skips	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:467
+Rule 2.4.8 — In-scene time skips	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md
 Rule 2.4.9 Area status	references Gate 1 Check #21	.claude/skills/spec-story-specification-law/SKILL.md:410
 Rule 2.4.9 Area status	references Rule 3.6.1 As-built spec sync at Gate 2	.claude/skills/spec-story-specification-law/SKILL.md:410
 Rule 2.4.9 Area status	stated-at	.claude/skills/spec-story-specification-law/SKILL.md:410
@@ -41500,8 +41500,8 @@ Sect-held Moon affinity is a ledger-only reference forbidden in Phase 1	referenc
 Sect-held Moon affinity is a ledger-only reference forbidden in Phase 1	stated-at	.claude/story-memory/ledger-worlds-location/northern-frozen-marches.md:35
 Section & Phase Epigraph Consultation	references Part 30 Novel Macro Story Law	.claude/commands/section-spec.md:470
 Section & Phase Epigraph Consultation	stated-at	.claude/commands/section-spec.md:470
-Section 1 Aggregate History	shares_data_with CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:192
-Section 1 Aggregate History	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:192
+Section 1 Aggregate History	shares_data_with CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:193
+Section 1 Aggregate History	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:193
 Section 1 Azure Sky and Gale	references Azure Sky Kingdom	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
 Section 1 Azure Sky and Gale	references Border village (Greenhollow Cross)	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
 Section 1 Azure Sky and Gale	references First Awakening at Section 1 to 2 boundary (Skin Stage)	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
@@ -41565,8 +41565,8 @@ Section 1 Identity Baseline (age 8, born Year 1238)	references Gale Kingdom	.cla
 Section 1 Identity Baseline (age 8, born Year 1238)	stated-at	.claude/story-memory/ledger-character-hero/aegon.md:13
 Section 1 Identity Baseline: age 34, Gale Kingdom origin	references Gale Kingdom	.claude/story-memory/ledger-character-hero/aeries.md:13
 Section 1 Identity Baseline: age 34, Gale Kingdom origin	stated-at	.claude/story-memory/ledger-character-hero/aeries.md:13
-Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	cites Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:133
-Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:133
+Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	cites Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:134
+Section 1 Low/Anchor/High targets (Part 35 Area 3.2)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:134
 Section 1 Spec (1.1 — CONFIRMED v1.10)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:94
 Section 1 Spec (1.1)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md
 Section 1 public human guise; Minotaur transformation deferred to Section 2 or later (Chapter 002 retained Spec, author ruling)	cites Minotaur species ledger (minotaur.md)	.claude/story-memory/ledger-character-hero/bison.md:26
@@ -41575,11 +41575,11 @@ Section 1 public human guise; Minotaur transformation deferred to Section 2 or l
 Section 1 raid and early battle amendments (2026-10-18, 10-22, 10-31)	references Brackenhold	.claude/skills/narration-novel-macro-story-law/SKILL.md:450
 Section 1 raid and early battle amendments (2026-10-18, 10-22, 10-31)	references Northern Accord Expeditionary Wing	.claude/skills/narration-novel-macro-story-law/SKILL.md:450
 Section 1 raid and early battle amendments (2026-10-18, 10-22, 10-31)	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:450
-Section 1 running aggregate (advisory)	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-Section 1 running aggregate (advisory)	references Burnished Envelop	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-Section 1 running aggregate (advisory)	references Part 35 Area 2.2 — word-count weighted aggregate	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-Section 1 running aggregate (advisory)	references Practised Hand	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
-Section 1 running aggregate (advisory)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:113
+Section 1 running aggregate (advisory)	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+Section 1 running aggregate (advisory)	references Burnished Envelop	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+Section 1 running aggregate (advisory)	references Part 35 Area 2.2 — word-count weighted aggregate	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+Section 1 running aggregate (advisory)	references Practised Hand	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+Section 1 running aggregate (advisory)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 Section 1 — Azure Sky and Gale	references Azure Sky Kingdom	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:5
 Section 1 — Azure Sky and Gale	references Azure Sky Kingdom (inferred)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md:3
 Section 1 — Azure Sky and Gale	references Gale Kingdom	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:5

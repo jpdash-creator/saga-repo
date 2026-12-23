@@ -97,6 +97,7 @@ The method used for every figure in this file is stated so a second pass can be 
      *First Grip* sleeves, *Brightwater Wash* bottles and wire-clamp forensics across A04–A06.
      POLITICAL & FACTION (26%) and INFORMATION & INTRIGUE (23%) reflect the deniable border
      raid, wire-clamp leak, Signet Court governance and Varys's ruling not to tell Gale yet.
+   - **Revision to 1.1.1.003 (2026-12-23):** Area 04 is now 1,680 words and the Chapter is 10,365 words. The two wording changes did not receive a new CDL-2 score; percentages and category counts remain from the original score.
 
 ---
 
@@ -106,13 +107,13 @@ The method used for every figure in this file is stated so a second pass can be 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1.1.1.001 | 6,751 | 8% | 5% | 11% | 17% | 67% | 37% | 9% | 27% | 9% | 2% | 21% | AT OR ABOVE (10 meaningful; primary Lore 67%) | 0 (2 distinct) | 2026-12-23 | N |
 | 1.1.1.002 (whole-built Chapter, 5 Area blocks) | 1.1.1.002 | 8,594 | 1% | 0% | 6% | 13% | 59% | 38% | 10% | 27% | 16% | 4% | 2% | AT OR ABOVE (7 meaningful; primary Lore 59%) | 1 (0 distinct) | 2026-12-23 | Y |
-| 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 1.1.1.003 | 10,364 | 47% | 20% | 13% | 17% | 35% | 44% | 23% | 22% | 14% | 4% | 26% | AT OR ABOVE (10 meaningful; primary Combat 47%) | 0 (14 distinct) | 2026-12-24 | N |
+| 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 1.1.1.003 | 10,365 | 47% | 20% | 13% | 17% | 35% | 44% | 23% | 22% | 14% | 4% | 26% | AT OR ABOVE (10 meaningful; primary Combat 47%) | 0 (14 distinct) | 2026-12-24 | Y |
 
 ---
 
 ## Section 1 running aggregate
 
-Three completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words), `1.1.1.002` (5 Area blocks, 8,594 words, revised) and `1.1.1.003` (6 Area blocks, 10,364 words) — 25,709 words total across 15 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
+Three completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words), `1.1.1.002` (5 Area blocks, 8,594 words, revised) and `1.1.1.003` (6 Area blocks, 10,365 words, revised) — 25,710 words total across 15 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
 
 **Enforcement grain.** Part 35's pyramid puts **Level 2 (Area) at record-and-display with no
 enforcement**, and **CDL2-P3** frees individual Areas from carrying any specific percentage.
@@ -196,3 +197,4 @@ projected figures show direction, not fact.
 | 2026-12-23 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1 unit (4 Area blocks) | 6,751 | First scored Chapter of Section 1 (provisional aggregate); A01 1,729 / A02 1,680 / A03 1,680 / A04 1,662; 2 distinct Named Moves (*Burnished Envelop*, *Practised Hand*); COMBAT 8.48% rounds to 8%. |
 | 2026-12-23 | 1.1.1.002 (whole-built Chapter, 5 Area blocks, revised) | 2 units (9 Area blocks) | 15,345 | Revised second scored Chapter of Section 1 (replaces prior 8,601-word pass; non-provisional aggregate); A01 1,839 / A02 1,711 / A03 1,697 / A04 1,669 / A05 1,678; 0 distinct Named Moves (run = 1); Lore & World-Building ON TRACK (63%). |
 | 2026-12-24 | 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 3 units (15 Area blocks) | 25,709 | Third scored Chapter of Section 1 (non-provisional aggregate); A01 1,831 / A02 1,707 / A03 1,816 / A04 1,679 / A05 1,661 / A06 1,670; 14 distinct Named Moves (run reset to 0); ★ COMBAT crosses above 20% Anchor Floor (21.38%); ★ CULTIVATION GROWTH remains below 20% reference (10.13%, Chapter-level note). |
+| 2026-12-23 | 1.1.1.003 (whole-built Chapter, revised) | 3 units (15 Area blocks) | 25,710 | Area 04 gains one word; count update only, with no re-score. |
