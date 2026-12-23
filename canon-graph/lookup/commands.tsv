@@ -300,12 +300,8 @@
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:739
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:740
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:744
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:718
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:879
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:880
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:881
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:882
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:883
+/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:746
+/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:910
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:915
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:916
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:924
@@ -806,6 +802,7 @@
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:704
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:734
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
+/create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:926
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:689
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:714
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:751
@@ -975,7 +972,7 @@
 /ideology-audit	cites_command	.claude/skills/narration-novel-book-structure-law/SKILL.md:628
 /ideology-audit	cites_command	.claude/skills/worlds-travel-law/SKILL.md:912
 /ideology-audit	cites_command	.claude/story-memory/ledger-energy-relics-artifacts/_index.md:22
-/ideology-audit	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:765
+/ideology-audit	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:793
 /ideology-audit	cites_command	.claude/tools/manual_ledger_query.py:1072
 /ideology-audit	cites_command	.claude/tools/manual_ledger_query.py:1108
 /ideology-audit	cites_command	.claude/tools/manual_ledger_query.py:1934
@@ -1576,7 +1573,7 @@
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:24
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:690
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:691
-/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:863
+/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:894
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:870
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:871
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:897
@@ -2491,7 +2488,7 @@
 /start-story	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:791
 /start-story	cites_command	.claude/skills/worlds-location-law/SKILL.md:300
 /start-story	cites_command	.claude/story-memory/ledger-manuals/_design-cultivation-axis.md:206
-/start-story	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:763
+/start-story	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:791
 /start-story	cites_command	.claude/tools/area_docx_creator.py:927
 /start-story	cites_command	.claude/tools/manual_ledger_query.py:815
 /start-story	cites_command	.claude/tools/manual_ledger_query.py:930
