@@ -1,0 +1,1432 @@
+{
+  "nodes": [
+    {
+      "id": "entity_vaneth",
+      "label": "Vaneth",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 13"
+    },
+    {
+      "id": "entity_northern_accord_expeditionary_wing",
+      "label": "Northern Accord Expeditionary Wing",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_brannic_ost",
+      "label": "Brannic Ost",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_corin_vale",
+      "label": "Sword-Sergeant Corin Vale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_gunnar_stavik",
+      "label": "Gunnar Stavik",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 296"
+    },
+    {
+      "id": "entity_the_ninth",
+      "label": "The Ninth (Corin Vale's Squad)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 296"
+    },
+    {
+      "id": "entity_gale_kingdom",
+      "label": "Gale Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_azure_sky",
+      "label": "Azure Sky",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_aerie_plateau",
+      "label": "Aerie Plateau",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_nine_suns_continent",
+      "label": "Nine Suns Continent",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_windward_pass",
+      "label": "Windward Pass",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 295"
+    },
+    {
+      "id": "entity_twinpost",
+      "label": "Twinpost",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 295"
+    },
+    {
+      "id": "entity_lyraen_frontier",
+      "label": "Lyraen Frontier",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 378"
+    },
+    {
+      "id": "entity_tempest_valleys",
+      "label": "Tempest Valleys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 378"
+    },
+    {
+      "id": "entity_long_coast",
+      "label": "Long Coast",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 379"
+    },
+    {
+      "id": "entity_aerie_plateau_governor",
+      "label": "Aerie Plateau Governor",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 299"
+    },
+    {
+      "id": "entity_long_coast_warden",
+      "label": "Long Coast Warden",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 379"
+    },
+    {
+      "id": "entity_stone_tribunal",
+      "label": "Stone Tribunal",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 313"
+    },
+    {
+      "id": "entity_wind_council",
+      "label": "Wind-Council",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 377"
+    },
+    {
+      "id": "entity_oath_voice",
+      "label": "Oath-Voice",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 382"
+    },
+    {
+      "id": "entity_harbor_lord",
+      "label": "Harbor-Lord",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 381"
+    },
+    {
+      "id": "entity_gale_collective_behavior_code",
+      "label": "Gale Kingdom Collective Behavior Code",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_spoken_into_the_wind",
+      "label": "SPOKEN INTO THE WIND Provision",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_wind_crossing",
+      "label": "Wind Crossing Rite",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 328"
+    },
+    {
+      "id": "entity_sovereign_ascension_oath",
+      "label": "Sovereign Ascension Oath",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 364"
+    },
+    {
+      "id": "entity_wind_naming_rite",
+      "label": "Wind-Naming Rite",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 216"
+    },
+    {
+      "id": "entity_silent_vigil",
+      "label": "Silent Vigil",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 27"
+    },
+    {
+      "id": "part_16",
+      "label": "Part 16",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 17"
+    },
+    {
+      "id": "part_19",
+      "label": "Part 19",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "part_22",
+      "label": "Part 22",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 295"
+    },
+    {
+      "id": "part_23",
+      "label": "Part 23",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 296"
+    },
+    {
+      "id": "part_25",
+      "label": "Part 25",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "part_27",
+      "label": "Part 27",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 463"
+    },
+    {
+      "id": "part_28_area_20",
+      "label": "Part 28 Area 20",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_29_area_4",
+      "label": "Part 29 Area 4",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 206"
+    },
+    {
+      "id": "part_29_area_6",
+      "label": "Part 29 Area 6",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "part_29_area_16",
+      "label": "Part 29 Area 16",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 193"
+    },
+    {
+      "id": "part_30",
+      "label": "Part 30",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 307"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "part_39_area_39",
+      "label": "Part 39 Area 39",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 213"
+    },
+    {
+      "id": "check_19",
+      "label": "Check #19",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "check_20",
+      "label": "Check #20",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 22"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "label": "Tier C Voice Register Limited Scope",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 26",
+      "rationale": "Bounds Vaneth's registered speech to working life as an unranked Wing ranker and household creditor; Tier A entitlement is not claimed and unregistered rooms route to Check #21 class D-2."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_unclassified_cultivation",
+      "label": "Deliberately Unclassified Cultivation Ruling",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 33",
+      "rationale": "Standing author ruling omitting Vaneth from cultivation classification; poverty and agricultural cultivation terraces are not evidence of a cultivation condition."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_the_stated_figure",
+      "label": "Element 1: The Stated Figure (Menu Item 9)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 62",
+      "rationale": "Author-locked figures-first transaction opening (B39-L12-OPEN-99) stating quantity and purpose together in one breath followed by silence."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_silence_collision",
+      "label": "B39-L10-SILENCE-01 vs Author Ruling Collision",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 67",
+      "rationale": "Unreconciled intent collision between B39-L10-SILENCE-01 (silence as pressure) and author ruling (he has finished); narration may not assert silence as a tactic until author rules."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_fear_counting",
+      "label": "Element 2: Audible Fear Counting (Menu Item 2)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 72",
+      "rationale": "Author-locked involuntary murmur under fear (B39-L27-FEAR-99) audible only to the adjacent post-mate, unaware he is speaking aloud."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "label": "Element 3: The Water-Share Claim",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 82",
+      "rationale": "Author-locked dual-channel claim (B39-L13-DEBT-99, B39-L19-SEAM-10): formal paper filing at every posting and conversational leaking without heat, fenced against becoming a catchphrase."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_written_habit_divergence",
+      "label": "Written-Habit Divergence from SPOKEN INTO THE WIND",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 104",
+      "rationale": "Unregistered second divergence from the Gale Collective Behavior Code because Vaneth insists on written, signed, sealed disclosures after his family lost by an unpapered pledge."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_costly_correction",
+      "label": "Element 4: Costly Small-Figure Correction (Menu Items 1 & 5)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 106",
+      "rationale": "Author-locked live repeating event (B39-L19-CONFORM-01, Rule 39.23.1.2) with short sentences (item 1) and rare hedging (item 5); exactness lands as pettiness and costs standing uncounted by him."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_not_epigrammatic_ruling",
+      "label": "Marked Not Epigrammatic Author Ruling (Menu Item 6)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 132",
+      "rationale": "Author ruling setting epigram budget to zero independently of Rule 29.4.4.3 soldier default so it survives ceasing to be a soldier and bars terrace-wisdom proverbs."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_derived_determinants",
+      "label": "Element 5: Derived Prosodic Determinants (Menu Items 3, 4, 7, 8)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 144",
+      "rationale": "Derived values flagged for Check #21: arithmetic pause (item 8), quantitative questions (item 4), flat syntax with one purpose-clause nesting (item 3), and account-keeping lexicon (item 7)."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_priced_return",
+      "label": "Element 5(e): The Priced Return (CP-2)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 168",
+      "rationale": "Derived emotional-state speech pattern (B39-L12-GIFT-99, B39-L03-UNFAKE-10) where thanks arrives as stated equivalence and lands cold; drafting agents may not warm it."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_mended_thing_seal",
+      "label": "Element 5(f): The Mended Thing Speech Seal",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 173",
+      "rationale": "Seals kit-repair loyalty (B39-L13-LOYAL-99) out of Vaneth's speech because naming it would make it a debt owed to him (L34-KNOWN-02); cannot lie outright (B39-L09-CAPACITY-01)."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_pis5_state_fence",
+      "label": "Element 5(g): B39-L27-PIS5-99 State Fence",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 180",
+      "rationale": "Fences the author-locked worst-moment state (remittance lost or insufficient) with no speech register supplied; drafting agents must stop."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_pressure_rule",
+      "label": "Element 5(h): Unidirectional Pressure Rule",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 184",
+      "rationale": "Seven registered dimensions push Vaneth under pressure toward exactness, quantity, and quiet rather than volume; F5 degraded register is unavailable."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_friction_floor",
+      "label": "Friction Floor (Rule 29.4.4.4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 195",
+      "rationale": "Supplies sourced disfluencies from Layers L10 and L29 (especially B39-L27-FATIGUE-04 arithmetic slip and B39-L36-TEXTURE-04 wrong-question answer) while keeping em-dash barred."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_parent_voice_slot",
+      "label": "B39-L07-SELF-04 Parent's Voice Reserved Slot",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 203",
+      "rationale": "Self-correction uses an unnamed parent's voice reserved to Part 29 and left unruled by the author; routes to Check #21 detection class D-2."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "label": "Gale Relational Address System Applied to Vaneth",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 303",
+      "rationale": "Applies Part 29 Area 16 and gale-kingdom-state.md §G16.1-§G16.10 to Vaneth: birth name default, uncoined wind-name slot, and own-kingdom forms inside the bilateral Wing."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_spoken_acknowledgment_bar",
+      "label": "Spoken Acknowledgment Bar and Wind-Name Address Ban",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 311",
+      "rationale": "Author rulings (2026-10-18, 2026-12-13) barring spoken acknowledgments on the page and wind-names as address or in titles; wind-name required only at the three named rites."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "label": "Zone Head Counterparty Ruling (§3A)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 391",
+      "rationale": "Author ruling that pay and water administration belong to the governance-zone head's existing office (Aerie Plateau Governor for Vaneth's family; Long Coast Warden for Long Coast) with no new office coined."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_military_address_slot",
+      "label": "Military Address Cross-Reference Slot (§4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 423",
+      "rationale": "No Gale military rank form or service address is established for Vaneth; cross-references gale-kingdom-military.md §6.11 and northern-accord-expeditionary-wing.md."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_drafting_error_list",
+      "label": "Relational Address Drafting Error List (§5)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "source_location": "§ line 435",
+      "rationale": "Enumerates 8 MAJOR, CRITICAL, and MINOR error classes when drafting Vaneth's address and sworn-claim scenes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "entity_vaneth",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_aerie_plateau",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aerie_plateau",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gale_kingdom",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_northern_accord_expeditionary_wing",
+      "target": "entity_gale_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_northern_accord_expeditionary_wing",
+      "target": "entity_azure_sky",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_brannic_ost",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "entity_vaneth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "entity_the_ninth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_the_ninth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brannic_ost",
+      "target": "entity_the_ninth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gunnar_stavik",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_corin_vale",
+      "target": "entity_gunnar_stavik",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_windward_pass",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_twinpost",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "part_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "part_22",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "part_23",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "part_25",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "part_27",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_wind_naming_rite",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_silent_vigil",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_vaneth",
+      "target": "entity_gale_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gale_collective_behavior_code",
+      "target": "entity_spoken_into_the_wind",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gale_collective_behavior_code",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "part_19",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "part_29_area_4",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "part_29_area_6",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_voice_register_scope",
+      "target": "part_39_area_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_unclassified_cultivation",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_the_stated_figure",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_the_stated_figure",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_the_stated_figure",
+      "target": "check_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_silence_collision",
+      "target": "claude_story_memory_ledger_character_side_vaneth_the_stated_figure",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_silence_collision",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_fear_counting",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_fear_counting",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_fear_counting",
+      "target": "claude_story_memory_ledger_character_side_vaneth_pis5_state_fence",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "target": "entity_aerie_plateau",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "target": "entity_spoken_into_the_wind",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "target": "check_19",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_written_habit_divergence",
+      "target": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_written_habit_divergence",
+      "target": "entity_spoken_into_the_wind",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_written_habit_divergence",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_costly_correction",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_costly_correction",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_costly_correction",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_not_epigrammatic_ruling",
+      "target": "claude_story_memory_ledger_character_side_vaneth_costly_correction",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_not_epigrammatic_ruling",
+      "target": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_not_epigrammatic_ruling",
+      "target": "check_19",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_derived_determinants",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_derived_determinants",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_derived_determinants",
+      "target": "claude_story_memory_ledger_character_side_vaneth_unclassified_cultivation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_priced_return",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_mended_thing_seal",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_mended_thing_seal",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_pis5_state_fence",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_pis5_state_fence",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_pressure_rule",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_pressure_rule",
+      "target": "claude_story_memory_ledger_character_side_vaneth_fear_counting",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_friction_floor",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_friction_floor",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_friction_floor",
+      "target": "claude_story_memory_ledger_character_side_vaneth_priced_return",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_parent_voice_slot",
+      "target": "entity_vaneth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_parent_voice_slot",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_parent_voice_slot",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_parent_voice_slot",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "entity_vaneth",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "part_29_area_16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "entity_stone_tribunal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "entity_wind_council",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "entity_oath_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "target": "entity_harbor_lord",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_spoken_acknowledgment_bar",
+      "target": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_spoken_acknowledgment_bar",
+      "target": "entity_wind_crossing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_spoken_acknowledgment_bar",
+      "target": "entity_sovereign_ascension_oath",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_spoken_acknowledgment_bar",
+      "target": "entity_stone_tribunal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "target": "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "target": "entity_aerie_plateau_governor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "target": "entity_long_coast_warden",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "target": "entity_lyraen_frontier",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "target": "entity_tempest_valleys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "target": "entity_long_coast",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aerie_plateau_governor",
+      "target": "entity_aerie_plateau",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_long_coast_warden",
+      "target": "entity_long_coast",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_military_address_slot",
+      "target": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_military_address_slot",
+      "target": "entity_northern_accord_expeditionary_wing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_drafting_error_list",
+      "target": "claude_story_memory_ledger_character_side_vaneth_relational_address_standards",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_drafting_error_list",
+      "target": "claude_story_memory_ledger_character_side_vaneth_zone_head_counterparty_ruling",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_drafting_error_list",
+      "target": "claude_story_memory_ledger_character_side_vaneth_military_address_slot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_vaneth_drafting_error_list",
+      "target": "claude_story_memory_ledger_character_side_vaneth_spoken_acknowledgment_bar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_core_voice_architecture",
+      "label": "Vaneth Author-Locked Voice Register Elements",
+      "nodes": [
+        "claude_story_memory_ledger_character_side_vaneth_the_stated_figure",
+        "claude_story_memory_ledger_character_side_vaneth_fear_counting",
+        "claude_story_memory_ledger_character_side_vaneth_water_share_claim",
+        "claude_story_memory_ledger_character_side_vaneth_costly_correction"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_ninth_squad_structure",
+      "label": "The Ninth Squad Gale Pair and Wing Command",
+      "nodes": [
+        "entity_vaneth",
+        "entity_brannic_ost",
+        "entity_corin_vale",
+        "entity_the_ninth",
+        "entity_northern_accord_expeditionary_wing"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_vaneth_gale_governance_zones",
+      "label": "Gale Kingdom Four Governance Zones and Titles",
+      "nodes": [
+        "entity_aerie_plateau",
+        "entity_lyraen_frontier",
+        "entity_tempest_valleys",
+        "entity_long_coast",
+        "entity_aerie_plateau_governor",
+        "entity_long_coast_warden"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/vaneth.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-character-side/vaneth.md": 385
+  }
+}

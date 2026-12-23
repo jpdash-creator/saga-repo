@@ -1,0 +1,2878 @@
+{
+  "nodes": [
+    {
+      "id": "entity_doran_fell",
+      "label": "Doran Fell",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 406"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "label": "Doran Fell §11.1 — Part 39 Layer Register (291/291 dimensions)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 406"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "label": "Layer-register derivation evidence keys and author-pending convention",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 411"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 — Behavioral Synthesis Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 407"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_rule_39_3_3_1",
+      "label": "Rule 39.3.3.1 — cited for derivation evidence",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 411"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_rule_39_45_1_2",
+      "label": "Rule 39.45.1.2 — cited for derivation evidence",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 411"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_author_concept",
+      "label": "Author-locked character concept (evidence key C)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 411"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_prox_99",
+      "label": "B39-L01-PROX-99 — comes around the table to hear powerless petitioners",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 419"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_entry_99",
+      "label": "B39-L01-ENTRY-99 — reaches the table by crossing the floor from the south door",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 422"
+    },
+    {
+      "id": "entity_azure_sky_palace",
+      "label": "Azure Sky Palace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 412"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_petitioners_floor",
+      "label": "Petitioners’ floor",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 417"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l02_deform_99",
+      "label": "B39-L02-DEFORM-99 — reads every room as a queue",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 429"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l03_mask_99",
+      "label": "B39-L03-MASK-99 — anger presents as increased formality",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 440"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l04_chronic_99",
+      "label": "B39-L04-CHRONIC-99 — hands stiffen in the hall’s cold",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 446",
+      "rationale": "Cold is a permanent property of the building, not a fault."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_speed_99",
+      "label": "B39-L06-SPEED-99 — the smaller the docket item, the longer he takes",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 466"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_attn_99",
+      "label": "B39-L06-ATTN-99 — attention goes to whoever has waited longest",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 471"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_mem_99",
+      "label": "B39-L06-MEM-99 — private account (registered immutable, author confirmation pending)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 472"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_rule_99",
+      "label": "B39-L06-RULE-99 — custom harder than statute in forms owed to petitioners",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 473"
+    },
+    {
+      "id": "entity_azorion",
+      "label": "Azorion",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 474"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_line_99",
+      "label": "B39-L08-LINE-99 — the record is not unmade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 488",
+      "rationale": "The record is the court’s memory of people who have no other way to be remembered."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "label": "B39-L08-POWERLESS-99 — full formality for the powerless (author-locked immutable)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 490"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_1",
+      "label": "Rule 39.2.3.1 — Part 39 conduct is distinct from Part 29 speech form",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 509"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_2",
+      "label": "Rule 39.2.3.2 — Part 39 may not set classification or age band",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 450"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l10_name_99",
+      "label": "B39-L10-NAME-99 — learns and uses petitioners’ names before their matters",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 519"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29 — Character voice canon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 509"
+    },
+    {
+      "id": "part_29_area_16",
+      "label": "Part 29 Area 16 — Relational Address and Respect Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 519"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l12_notrade_99",
+      "label": "B39-L12-NOTRADE-99 — record integrity and his witness are not for trade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 533"
+    },
+    {
+      "id": "entity_king_varys",
+      "label": "King Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 545"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_relational_behavior_matrix",
+      "label": "Doran Fell §11.4a — relational behavior matrix (cited; Varys is the sole established relationship)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 556"
+    },
+    {
+      "id": "entity_signet_court",
+      "label": "Signet side of the court",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 608"
+    },
+    {
+      "id": "entity_sword_court",
+      "label": "Sword Court (sword-side record desk)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 546"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l17_stage_99",
+      "label": "B39-L17-STAGE-99 — personal and informal bonds layer dormant; no bonds established",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 582"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l18_collide_99",
+      "label": "B39-L18-COLLIDE-99 — colliding obligations favor the party without recourse",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 593"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_collective_behavior_code",
+      "label": "Azure Sky Kingdom Collective Behavior Code — registered; binds Fell",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 603"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l19_seam_99",
+      "label": "B39-L19-SEAM-99 — refuses to abbreviate protocol for small petitions",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 604"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l20_seal_99",
+      "label": "B39-L20-SEAL-99 — reads every document through before signing",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 615"
+    },
+    {
+      "id": "entity_ascending_twinship",
+      "label": "Ascending Twinship",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 619"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l21_street_99",
+      "label": "B39-L21-STREET-99 — maps Azorion by who waits where",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 623"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l23_offduty_99",
+      "label": "B39-L23-OFFDUTY-99 — lives and eats where the petitioners do",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 645"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l24_session_01",
+      "label": "L24 personal cultivation gate — realm-unclassified, no personal practice",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 655"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l25_kill_01",
+      "label": "L25 combat and first-kill gate — never fought, never killed, and no first-kill event established",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 680"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l27_pis5_99",
+      "label": "B39-L27-PIS5-99 — he is overruled (author-locked observable worst moment)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 708"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21 — author ruling / confirmation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 472"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l28_failed_99",
+      "label": "B39-L28-FAILED-99 — carries the refusal himself",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 716"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l29_queue_99",
+      "label": "B39-L29-QUEUE-99 — takes his own arrival place in line",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 724"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l31_immutable",
+      "label": "L31 — exactly two immutable signatures; private account pending author confirmation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 736"
+    },
+    {
+      "id": "part_39_area_39",
+      "label": "Part 39 Area 39 — L35 retired",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 765"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_cp_1",
+      "label": "CP-1 — The Instrument and the Partisan (confirmation pending)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 769"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_cp_2",
+      "label": "CP-2 — The Form and the Clock (confirmation pending)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 769"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_cost_99",
+      "label": "B39-L36-COST-99 / D2 — slowness on trivial-seeming matters caps his career",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 411"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_subopt_99",
+      "label": "B39-L36-SUBOPT-99 / D3 — time spent on those who cannot repay while important work waits",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 411"
+    },
+    {
+      "id": "part_43",
+      "label": "Part 43 — Character Evolution Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 947"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "label": "Doran Fell §14 — append-only evolution entries",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 945"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_evolution_append_and_reset",
+      "label": "Rules 43.4.1.3, 43.6.1.1 and 43.4.2.1 — Gate 2 Area Ref exception, author-dated reset, base plus ordered entries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 947"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_1",
+      "label": "Evolution Entry 1 — author changes speech absolutes into tendencies, preserving the care behind the form",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 953",
+      "rationale": "Voices are traits with range; speech is not a formula."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_2",
+      "label": "Evolution Entry 2 — author completes the voice rewrite, removes petition-opening style, and leaves §11 unchanged",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 954",
+      "rationale": "Breaks need a cause in the scene; petition wording follows A16.3.4."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_rule_29_4_4_7",
+      "label": "Rule 29.4.4.7 — cited for author-ruled voice range",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 953"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_gate_2",
+      "label": "Gate 2 — completes Area Ref and records ruled evolution entries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 947"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_gate_1_continuity_checker",
+      "label": "Gate 1 continuity-checker — Tier C and D evolution rulings with reasons",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "source_location": "§ line 956"
+    },
+    {
+      "id": "entity_edran_voss",
+      "label": "Edran Voss",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "label": "Edran Voss — Tier A Side Character Ledger, v1.0 P39 registered",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "part_19",
+      "label": "Part 19 — Side-character tier classification",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_28_area_20",
+      "label": "Part 28 Area 20 — Entity Naming Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_29_area_4",
+      "label": "Part 29 Area 4 — Character Voice Architecture",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_29_area_6",
+      "label": "Part 29 Area 6 — Cultural Speech Norms and Formality Registers",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_37_area_2_1",
+      "label": "Part 37 Area 2.1 — fourteen-section side-character template",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_identity_baseline",
+      "label": "Edran Voss §1 — identity baseline",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_vice_chancellor",
+      "label": "Vice Chancellor — author-selected title; runs the Chancellor’s office day-to-day",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_maren_cole",
+      "label": "Chancellor Maren Cole",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom — dual-track integrated culture",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 19"
+    },
+    {
+      "id": "entity_nine_suns_continent",
+      "label": "Nine Suns Continent",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 19"
+    },
+    {
+      "id": "entity_saha",
+      "label": "Saha",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 19"
+    },
+    {
+      "id": "entity_sol_star_system",
+      "label": "Sol Star System",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 19"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "label": "Edran Voss’s Tier A voice register",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 21"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_classification",
+      "label": "Author-set Ruler Level 1 Low, Heavenly Scale Grade 4 Silver Peak; CA 75%, TA 45%; Technology Tier unset",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_contraction_habit",
+      "label": "Contraction habit — whole words in formal company, contracts at stalls and with familiar clerks",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 27"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_ally_voice",
+      "label": "Ally Voice — governing category, flagged",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 32",
+      "rationale": "His stake and registered costs are active rather than passive support."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rival_voice",
+      "label": "Rival Voice — inapplicable",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 33",
+      "rationale": "No antagonist is established."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_mentor_voice",
+      "label": "Mentor Voice — limited to teaching clerks the arithmetic of the paying end; no leading questions",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 34",
+      "rationale": "He demonstrates corrections side by side and the author rules him not epigrammatic."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "label": "Voice register — five addressed prosodic determinants",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_1",
+      "label": "Rule 29.4.4.1 — at least two prosodic determinants",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "label": "Element 1 — market grammar in non-market exchanges, not a menu determinant",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 38",
+      "rationale": "Because few recognize the form, he usually does well and few resent it; this learned habit is not a confidence trick."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_b39_l12_open_99",
+      "label": "B39-L12-OPEN-99 — he still haggles (conduct signature cited by voice register)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+      "label": "Market move 1 — offer a term",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 48"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_counter",
+      "label": "Market move 2 — counter; yield trifles without surrendering the center",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 49"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_pause",
+      "label": "Market move 3 — long pause",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 50"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_half_turn",
+      "label": "Market move 4 — half-turn toward the door",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 51"
+    },
+    {
+      "id": "check_20",
+      "label": "Check #20 — Part 39 conduct audit",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 53"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_close_and_after",
+      "label": "B39-L12-CLOSE-99 and B39-L12-AFTER-99 — plain terms and quiet follow-up (conduct)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 53"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_non_markets",
+      "label": "Derived market renderings: condolence, compliment and dinner invitation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 55"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_b39_l12_notrade_99",
+      "label": "B39-L12-NOTRADE-99 — stored margin and Queen’s confidence never enter a bargain",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 59"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "label": "Element 2 — usually one formality band above the room, not a menu determinant",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 62",
+      "rationale": "The step makes audible the effort of maintaining a self-built position."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_formality_ladder",
+      "label": "F4 Intimate → F3 Semi-Formal → F2 Formal → F1 Ceremonial; F5 Degraded is crisis collapse, not a rung",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 67"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_formality_ceiling",
+      "label": "Formality tends to cap at high F2; in an F1 occasion it becomes extra exactness",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 69"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "label": "Element 3 — does not ask for himself and states repayment on acceptance, not a menu determinant",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_b39_l13_debt_99",
+      "label": "B39-L13-DEBT-99 — he will not borrow (author-locked immutable conduct)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_personal_debt_test",
+      "label": "Debt test — would assent leave him personally owing the listener?",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 88"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_courtesy_order",
+      "label": "B39-L15-ORDER-99 — office-owned work cast as courteous request with force of command",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_colliding_oaths",
+      "label": "B39-L18-COLLIDE-99 — referral of colliding oaths to principal; grammatical reading as escalation flagged",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_repayment_on_acceptance",
+      "label": "Repayment terms with acceptance — same day, sometimes communicated without words",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rejected_prepayment",
+      "label": "Author decision — pre-paying constructions not selected; negotiating offers are not debt avoidance",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 105"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_b39_l27_pis5_99",
+      "label": "B39-L27-PIS5-99 — He Must Ask; wording not supplied, recovery author-ruled",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 112"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "label": "Menu item 8 — deliberate silence after a finished sentence, seldom hesitation (author-locked)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36",
+      "rationale": "It is a move, not thinking time; he has already decided."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_menu_5",
+      "label": "Menu item 5 — seldom hedges (author-locked)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36",
+      "rationale": "A qualifier gives away a bargaining term for nothing."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_menu_1",
+      "label": "Menu item 1 — short offers with silence doing the rest; broader application pending",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_menu_6",
+      "label": "Menu item 6 — author-ruled not epigrammatic; none as a rule, rare exceptions pending",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36",
+      "rationale": "A polished maxim gives away an unpriced, portable line; the explicit ruling holds even outside trade."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_3",
+      "label": "Rule 29.4.4.3 — epigrams are marked events; counts above guide informational",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 142"
+    },
+    {
+      "id": "check_19",
+      "label": "Check #19 — prosody audit; epigram findings informational",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 144"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "label": "Menu item 7 — derived technical-register default, pending author confirmation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_countable_lexicon",
+      "label": "Item 7(a) — concrete trade-and-provision vocabulary before statutory abstraction",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 155"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_wear_reading",
+      "label": "B39-L02-PEOPLE-99 — he reads wear (perception signature)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 154"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_wear_reading_fence",
+      "label": "Item 7(b) — wear-reading usually shapes what he addresses, not what he says",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 159"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_lexicon_unregistered",
+      "label": "No cultivation or technology lexicon registered, and no numerical preference inferred",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 163"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "label": "Element 5(b) — body shows anger first; courtesy usually holds or climbs",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 165"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_b39_l03_anger_99",
+      "label": "B39-L03-ANGER-99 — the docks surface first in stride and shoulders",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_scarcity_reversion",
+      "label": "B39-L31-REVERT-99 — scarcity reversion is conduct, not F5 speech licence",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 170"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "label": "Items 2, 3, 4, 9 deliberately unregistered — fragments, subordination, questions, ordering",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 172"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_4",
+      "label": "Rule 29.4.4.4 — friction floor is a scene obligation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 122"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_friction_sources",
+      "label": "Friction sources — flat formula, jug reach, late hunger, laugh, pending interruption, other speakers",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 181"
+    },
+    {
+      "id": "part_29_area_10",
+      "label": "Part 29 Area 10 — PIS-driven alteration of speech at draft time",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 184"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_nonfighter_gate",
+      "label": "L25 no-fighter gate — no weapon, training or violent history; combat-speech provisions inapplicable",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 186"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_other_name",
+      "label": "B39-L08-UNSEEN-99 — the other name: anonymous provision to his old quarter, sealed from the voice register",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 187"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_2",
+      "label": "Rule 29.4.4.2 — overlap allowed; no cross-character comparison or distinctness check at derivation",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 188"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 188"
+    },
+    {
+      "id": "entity_isolde_farrow",
+      "label": "Marshal-Lieutenant Isolde Farrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 188"
+    },
+    {
+      "id": "entity_selene_marrow",
+      "label": "Vice Artificer Selene Marrow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 188"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_1_2",
+      "label": "Rule 29.4.1.2 — B/L voice edits only via logged Section 12 entry",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 191"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "label": "Check #21 queue — all derived findings plus collision, lexicon, length and superseded realm language",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "source_location": "§ line 189"
+    }
+  ],
+  "edges": [
+    {
+      "source": "entity_doran_fell",
+      "target": "entity_king_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "part_39",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_author_concept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_prox_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_entry_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l02_deform_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l03_mask_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l04_chronic_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_speed_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_rule_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l10_name_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_relational_behavior_matrix",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l12_notrade_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l17_stage_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l18_collide_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l20_seal_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l23_offduty_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l24_session_01",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l25_kill_01",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l27_pis5_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l28_failed_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "part_39_area_39",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_39_3_3_1",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_39_45_1_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_author_concept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_cost_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_subopt_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_derivation_evidence",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l27_pis5_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_entry_99",
+      "target": "entity_azure_sky_palace",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_entry_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_petitioners_floor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_prox_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_petitioners_floor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_petitioners_floor",
+      "target": "entity_sword_court",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l04_chronic_99",
+      "target": "entity_azure_sky_palace",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l02_deform_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_attn_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l02_deform_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l29_queue_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l21_street_99",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l21_street_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l02_deform_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l21_street_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l23_offduty_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_attn_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_subopt_99",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_speed_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_cost_99",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l20_seal_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_cost_99",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l01_prox_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l19_seam_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l19_seam_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l12_notrade_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_line_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l10_name_99",
+      "target": "part_29_area_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l23_offduty_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l10_name_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_1",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_layer_register",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_1",
+      "target": "part_29",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_1",
+      "target": "part_39",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_relational_behavior_matrix",
+      "target": "entity_king_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_signet_court",
+      "target": "entity_sword_court",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "entity_signet_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "entity_sword_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "entity_ascending_twinship",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_doran_fell",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_collective_behavior_code",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l24_session_01",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_39_2_3_2",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l27_pis5_99",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l27_pis5_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l28_failed_99",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l27_pis5_99",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l31_immutable",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l31_immutable",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_mem_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l31_immutable",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_line_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_b39_l06_mem_99",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_cp_1",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_author_concept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_cp_1",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_cp_2",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_author_concept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_cp_2",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_cp_2",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l19_seam_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_cp_2",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l36_cost_99",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "target": "part_43",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_evolution_append_and_reset",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_gate_1_continuity_checker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entries",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_gate_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_append_and_reset",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_gate_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_1",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_29_4_4_7",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_1",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_2",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_rule_29_4_4_7",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_2",
+      "target": "part_29_area_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_2",
+      "target": "claude_story_memory_ledger_character_side_doran_fell_evolution_entry_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "entity_edran_voss",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_19",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_39",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_29",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_28_area_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_29_area_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_29_area_6",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_29_area_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_ledger",
+      "target": "part_37_area_2_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_identity_baseline",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_vice_chancellor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_identity_baseline",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_classification",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_identity_baseline",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_identity_baseline",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_identity_baseline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_vice_chancellor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "entity_maren_cole",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_edran_voss",
+      "target": "part_28_area_20",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_vice_chancellor",
+      "target": "entity_maren_cole",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_suns_continent",
+      "target": "entity_saha",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_saha",
+      "target": "entity_sol_star_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "part_29_area_4",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_1_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_ally_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rival_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_mentor_voice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_contraction_habit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "check_19",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_classification",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_nonfighter_gate",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_other_name",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "entity_maren_cole",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "entity_isolde_farrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_voice_register",
+      "target": "entity_selene_marrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_mentor_voice",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_6",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_5",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_6",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_prosodic_signatures",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_5",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_b39_l12_open_99",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_counter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_pause",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_half_turn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_close_and_after",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_non_markets",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_b39_l12_notrade_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_market_pause",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_close_and_after",
+      "target": "check_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_b39_l12_notrade_99",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_b39_l12_notrade_99",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "target": "part_29_area_6",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_ladder",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_ceiling",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_contraction_habit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_formality_ceiling",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_ladder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_b39_l13_debt_99",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_personal_debt_test",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_courtesy_order",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_colliding_oaths",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_repayment_on_acceptance",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rejected_prepayment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_b39_l27_pis5_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_personal_debt_test",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_courtesy_order",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_personal_debt_test",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_colliding_oaths",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_colliding_oaths",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_colliding_oaths",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_personal_debt_test",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_repayment_on_acceptance",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_repayment_on_acceptance",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_rejected_prepayment",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_repayment_on_acceptance",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_rejected_prepayment",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_b39_l27_pis5_99",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_1",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_1",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_6",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_6",
+      "target": "check_19",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_6",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_5",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_countable_lexicon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_wear_reading_fence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_lexicon_unregistered",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_wear_reading_fence",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_wear_reading",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_lexicon_unregistered",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_classification",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_lexicon_unregistered",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_b39_l03_anger_99",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_scarcity_reversion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_ladder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_formality_offset",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_no_asking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_unregistered_menu",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_friction_sources",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_4",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_4",
+      "target": "part_39",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_29_area_10",
+      "target": "part_29",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_29_area_10",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_b39_l27_pis5_99",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "check_19",
+      "target": "part_29",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "check_20",
+      "target": "part_39",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_other_name",
+      "target": "check_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_other_name",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_colliding_oaths",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_lexicon_unregistered",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_menu_7",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_body_first_anger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_side_edran_voss_author_confirmation",
+      "target": "claude_story_memory_ledger_character_side_edran_voss_classification",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "claude_story_memory_ledger_character_side_doran_fell_immutable_pair",
+      "label": "Fell’s two registered immutable signatures",
+      "nodes": [
+        "claude_story_memory_ledger_character_side_doran_fell_b39_l31_immutable",
+        "claude_story_memory_ledger_character_side_doran_fell_b39_l08_powerless_99",
+        "claude_story_memory_ledger_character_side_doran_fell_b39_l06_mem_99"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".claude/story-memory/ledger-character-side/doran-fell.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_market_sequence",
+      "label": "Voss’s four-move market sequence",
+      "nodes": [
+        "claude_story_memory_ledger_character_side_edran_voss_market_structure",
+        "claude_story_memory_ledger_character_side_edran_voss_market_offer",
+        "claude_story_memory_ledger_character_side_edran_voss_market_counter",
+        "claude_story_memory_ledger_character_side_edran_voss_market_pause",
+        "claude_story_memory_ledger_character_side_edran_voss_market_half_turn"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_side_edran_voss_signature_minimum",
+      "label": "Author-locked pair that meets the prosodic minimum",
+      "nodes": [
+        "claude_story_memory_ledger_character_side_edran_voss_rule_29_4_4_1",
+        "claude_story_memory_ledger_character_side_edran_voss_menu_8",
+        "claude_story_memory_ledger_character_side_edran_voss_menu_5"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".claude/story-memory/ledger-character-side/edran-voss.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-character-side/doran-fell.md": 388,
+    ".claude/story-memory/ledger-character-side/edran-voss.md": 194
+  }
+}
