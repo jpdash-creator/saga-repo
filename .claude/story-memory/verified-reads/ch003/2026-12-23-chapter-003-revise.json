@@ -2,7 +2,7 @@
   "chapter": "1.1.1.003",
   "session": "chapter-003-revise",
   "date": "2026-12-23",
-  "status": "pending-ai-pass",
+  "status": "complete",
   "baseline": "098ad90a0255f8f395275dd4447c144f94337753",
   "author_rulings": [
     {
@@ -21,8 +21,17 @@
     }
   ],
   "notes": [
-    "The create Gate 2 record is historical; its prior prose, spec and other modified-file blobs are not current evidence. No whole-source read is certified by this scoped revision. AI coverage is not yet available."
+    "The create Gate 2 record is historical; its prior prose, spec and other modified-file blobs are not current evidence. No whole-source read is certified by this scoped revision. AI extraction coverage is recorded separately from the direct reads."
   ],
+  "ai_pass": {
+    "baseline": "bce571064b17d2779b5de76c7f60658ec2ffa024",
+    "status": "complete",
+    "reported_unread_ranges": 0,
+    "chunks": [
+      {"chunk": "0105", "input": "canon-graph/ai-extract/delta/0105.tsv", "output": "canon-graph/ai-extract/delta/0105.json", "nodes": 85, "edges": 79},
+      {"chunk": "0106", "input": "canon-graph/ai-extract/delta/0106.tsv", "output": "canon-graph/ai-extract/delta/0106.json", "nodes": 61, "edges": 61}
+    ]
+  },
   "records": [
     {
       "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md",

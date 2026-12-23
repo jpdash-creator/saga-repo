@@ -2038,9 +2038,10 @@
 3.7 Active Contradiction Resolution Law	references Rule 20.3.7.5 Contradiction cannot be administratively removed	.claude/skills/character-ideology-law/SKILL.md:445
 3.7 Active Contradiction Resolution Law	references Rule 20.3.7.6 Hero-villain contradictions related only on author ruling	.claude/skills/character-ideology-law/SKILL.md:445
 3.7 Active Contradiction Resolution Law	stated-at	.claude/skills/character-ideology-law/SKILL.md:445
-3000 words per Area at 72% budget stretch	conceptually_related_to Word band audit v1.1: 2,800 per Area at 72%	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:918
-3000 words per Area at 72% budget stretch	implements Chapter size target 18,000; Area drafts capped at 72% (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:918
-3000 words per Area at 72% budget stretch	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:918
+3000 words per Area at 72% budget stretch	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:917
+3000 words per Area at 72% budget stretch	conceptually_related_to Word band audit v1.1: 2,800 per Area at 72%	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:917
+3000 words per Area at 72% budget stretch	implements Chapter size target 18,000; Area drafts capped at 72% (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:917
+3000 words per Area at 72% budget stretch	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:917
 31.1 Technology Domain Cross-Level Dependencies matrix	cites Part 10 Area 3 Scientific Prerequisites by Technology Tier — Master Table	.claude/skills/technology-scale-law/SKILL.md:2279
 31.1 Technology Domain Cross-Level Dependencies matrix	cites Part 10 Area 4 Domain-Specific Science Tables	.claude/skills/technology-scale-law/SKILL.md:2279
 31.1 Technology Domain Cross-Level Dependencies matrix	cites Part 9 Area 4 The Advancement Prerequisite System	.claude/skills/technology-scale-law/SKILL.md:2279
@@ -4842,6 +4843,9 @@ Area 03: The Palace Wakes Around Him	stated-at	.claude/story-memory/phase-sectio
 Area 04	references Doorway acknowledgement gesture (hand to lintel carvings, shoulders)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:196
 Area 04	references Sword Court petition hearing	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:196
 Area 04	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:196
+Area 04 Behavioral Plan (Part 39)	cites Azure Sky Kingdom Ruling-State Collective Code	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:243
+Area 04 Behavioral Plan (Part 39)	implements Part 39 Character Behavioral Synthesis Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:243
+Area 04 Behavioral Plan (Part 39)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:243
 Area 04 Engagement Ledger (open square; TT-1, VC-1)	references Bone Fox	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:356
 Area 04 Engagement Ledger (open square; TT-1, VC-1)	references Crag Buck	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:356
 Area 04 Engagement Ledger (open square; TT-1, VC-1)	references Hart Bear	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:356
@@ -4946,6 +4950,8 @@ Area 04 The Ward-Walk at Dusk	references Gate 2 ledger update plan	.claude/story
 Area 04 The Ward-Walk at Dusk	references Nickvoyage	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:434
 Area 04 The Ward-Walk at Dusk	references Valia	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:434
 Area 04 The Ward-Walk at Dusk	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:434
+Area 04 Three Planned Time Skips (Rule 2.4.8)	implements Valia Costly Behavior: B39-L36-COST-99 (The Unbilled Hours)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:467
+Area 04 Three Planned Time Skips (Rule 2.4.8)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:467
 Area 04 flat procedural question	conceptually_related_to Hercules speech and conduct rules	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:640
 Area 04 flat procedural question	references Chapter 008	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:640
 Area 04 flat procedural question	references Hercules	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:640
@@ -4975,6 +4981,7 @@ Area 04 — Only the Air	references Varya	.claude/story-memory/phase-section-par
 Area 04 — Only the Air	references sapphire-ascent-academy location-form code block (line 6 classroom)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:385
 Area 04: Hands at the Yard Door	cites Gate 1 Check #21	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:454
 Area 04: Hands at the Yard Door	cites Rule 2.4.8 — In-scene time skips	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:454
+Area 04: Hands at the Yard Door	implements Area 04 Three Planned Time Skips (Rule 2.4.8)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:454
 Area 04: Hands at the Yard Door	implements Chapter 001 finding closed by dual signature and record	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:454
 Area 04: Hands at the Yard Door	references Aalia	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:454
 Area 04: Hands at the Yard Door	references Area 05: The Round at Mid-Morning	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:454
@@ -7198,6 +7205,7 @@ Azure Guard	references Azure Sky Kingdom	projects/novel-starward-saga/phase-1/se
 Azure Guard	references Azure Sky Military	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:250
 Azure Guard	references Division rung	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:250
 Azure Guard	references Ossian Kade	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:250
+Azure Guard	references Signet Court	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:250
 Azure Guard	references Technology-side oath	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:250
 Azure Guard	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:250
 Azure Guard Marshal-Lieutenancy	conceptually_related_to Skysworn	.claude/story-memory/ledger-character-side/isolde-farrow.md:16
@@ -7263,6 +7271,7 @@ Azure Sky Kingdom Relational Address System	stated-at	.claude/story-memory/ledge
 Azure Sky Kingdom Relational Address System (A16)	references Azure Sky Kingdom	.claude/story-memory/ledger-character-side/tamsin-holt.md:297
 Azure Sky Kingdom Relational Address System (A16)	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:297
 Azure Sky Kingdom Relational Address System (A16.x)	stated-at	.claude/story-memory/ledger-character-side/edran-voss.md:285
+Azure Sky Kingdom Ruling-State Collective Code	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:507
 Azure Sky Kingdom State ledger §7.4	stated-at	.claude/story-memory/ledger-character-side/corin-vale.md:14
 Azure Sky Kingdom counterpart-office doctrine (state ledger §7.10)	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:609
 Azure Sky Kingdom location ledger	cites ALCA dimension AL-10 Lore Completeness	.claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md:1
@@ -7366,8 +7375,8 @@ Azure Sky idioms, oaths and proverbs row	implements Area 19 Idiom, Oaths and Pro
 Azure Sky idioms, oaths and proverbs row	references Azure Sky Kingdom	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1488
 Azure Sky idioms, oaths and proverbs row	references Twin Oath Shrine	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1488
 Azure Sky idioms, oaths and proverbs row	stated-at	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1488
-Azure Sky kingdom	conceptually_related_to Gale posts	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:3
-Azure Sky kingdom	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:3
+Azure Sky kingdom	conceptually_related_to Gale posts	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
+Azure Sky kingdom	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
 Azure Sky military address ownership	references Isolde Farrow	.claude/story-memory/ledger-character-hero/valia.md:426
 Azure Sky military address ownership	references Ossian Kade	.claude/story-memory/ledger-character-hero/valia.md:426
 Azure Sky military address ownership	stated-at	.claude/story-memory/ledger-character-hero/valia.md:426
@@ -10320,7 +10329,7 @@ Bluecleft Mine location ledger	cites ALCA dimension AL-10 Lore Completeness	.cla
 Bluecleft Mine location ledger	references Bluecleft Mine	.claude/story-memory/ledger-worlds-location/bluecleft-mine.md:1
 Bluecleft Mine location ledger	stated-at	.claude/story-memory/ledger-worlds-location/bluecleft-mine.md:1
 Bluecleft Shard	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:20
-Bluecleft mine	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:439
+Bluecleft mine	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:688
 Bluecleft mine guard	stated-at	.claude/story-memory/ledger-character-side/_tier-d.md
 Bluecleft shard caravan	references Ansel Roke	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:170
 Bluecleft shard caravan	references Bluecleft shard mine	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:170
@@ -11123,6 +11132,7 @@ CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	cites guardrail-th
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	implements Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Advisory notes table	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Anchor Floor: flat 20 percent on Combat, Cultivation Growth, Dialogue, Lore (CDL2-P4)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references CDL2-P4 Anchor Floor (Flat >=20%)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references CDL2-P9 floor: about 100 words makes a category meaningful	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Category density: eleven categories as lenses, not buckets (CDL2-P2/P5)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	references Every number is a guide post, not a physical law	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
@@ -11139,6 +11149,7 @@ CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with C
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 CDL-2 Score (8,594 words, revised)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.002 Revised CDL-2 Score Record (8,594 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.003 CDL-2 Score (10,364 words)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
+CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	shares_data_with Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:114
 CDL-2 Section Override Protocol	shares_data_with Section Tracker file (cdl2-density-tracking)	.claude/skills/narration-content-density-law/SKILL.md:236
 CDL-2 Section Override Protocol	stated-at	.claude/skills/narration-content-density-law/SKILL.md:236
@@ -11213,6 +11224,7 @@ CDL2-P2/P5 Eleven independent lenses, not buckets	stated-at	.claude/skills/narra
 CDL2-P2/P5 Lenses Not Buckets	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:36
 CDL2-P3 Areas are free; Sections are governed	references Word-count-weighted Section aggregate formula (inferred)	.claude/skills/narration-content-density-law/SKILL.md:36
 CDL2-P3 Areas are free; Sections are governed	stated-at	.claude/skills/narration-content-density-law/SKILL.md:36
+CDL2-P4 Anchor Floor (Flat >=20%)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:123
 CDL2-P4 Four Universal Anchor Floors at 20 percent	references Category 1 COMBAT (anchor floor)	.claude/skills/narration-content-density-law/SKILL.md:39
 CDL2-P4 Four Universal Anchor Floors at 20 percent	references Category 3 CULTIVATION GROWTH (anchor floor)	.claude/skills/narration-content-density-law/SKILL.md:39
 CDL2-P4 Four Universal Anchor Floors at 20 percent	references Category 5 LORE & WORLD-BUILDING (anchor floor)	.claude/skills/narration-content-density-law/SKILL.md:39
@@ -12248,6 +12260,7 @@ Category B Defensive Relics and Passive Ward	stated-at	.claude/skills/energy-rel
 Category B: Opposed pairing	stated-at	.claude/skills/cultivation-fusion-law/SKILL.md:1004
 Category C Utility Relics	implements Eight Functional Categories (Area 5)	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:368
 Category C Utility Relics	stated-at	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:368
+Category Density (CDL2-P2/P5 Lenses)	cites Part 35 Area 2 Scoring Methodology and Enforcement Architecture	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
 Category Density (CDL2-P2/P5 Lenses)	implements Part 35 Area 2 Scoring Methodology and Enforcement Architecture	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
 Category Density (CDL2-P2/P5 Lenses)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
 Category I Scientific Knowledge Prerequisites	cites Part 10 Technology and Science Law	.claude/skills/technology-growth-law/SKILL.md:252
@@ -12590,6 +12603,23 @@ Chapter 002: Seal unnamed, Demigod omitted, dual-level rule waived	stated-at	.cl
 Chapter 003	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:31
 Chapter 003 (1.1.1.003)	references The Court's three guesses (a leak, a spy, the wire)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:498
 Chapter 003 (1.1.1.003)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:498
+Chapter 003 Gate 2 As-Built Sync & Revision Variance (2026-12-23)	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:942
+Chapter 003 Gate 2 As-Built Sync & Revision Variance (2026-12-23)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:942
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 2 Novel Book Structure Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 30 Novel Macro Story Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 37 Ledger Schema Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 41 Calendar Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 42 Manual and Weapon Style Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	cites Part 6 Cultivation Move Taxonomy Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	references /chapter-spec	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	references Aster House	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	references Gate 1 Check #21	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	references Skyvein Forest	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	references Watchful Restoration	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	references outline-planner	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
+Chapter 003 Section 7 — Audit and Settlement Notes	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:700
 Chapter 003 Spec (1.1.1.003 — COMPLETED)	references Novel-Part 1 Spec (1.1.1 — CONFIRMED v1.11) (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:109
 Chapter 003 Spec (1.1.1.003 — COMPLETED)	shares_data_with Chapter 1.1.1.003 Calendar Row (1247.1.2 / PD 2) (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:109
 Chapter 003 Spec (1.1.1.003 — COMPLETED)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:109
@@ -12657,6 +12687,12 @@ Chapter 003 entry: The Lone Banner (budget 18,000, draft at 72 percent)	referenc
 Chapter 003 entry: The Lone Banner (budget 18,000, draft at 72 percent)	references Wulfric Rask	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:65
 Chapter 003 entry: The Lone Banner (budget 18,000, draft at 72 percent)	references Yun Ashvale	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:65
 Chapter 003 entry: The Lone Banner (budget 18,000, draft at 72 percent)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:65
+Chapter 003 v1.2 Part 44 Re-Levelling (2026-10-17)	cites Part 14 World Systems Distance Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:868
+Chapter 003 v1.2 Part 44 Re-Levelling (2026-10-17)	implements Part 44 Battle Plausibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:868
+Chapter 003 v1.2 Part 44 Re-Levelling (2026-10-17)	references Elowen Tregear	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:868
+Chapter 003 v1.2 Part 44 Re-Levelling (2026-10-17)	references Gate 1 Check #23	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:868
+Chapter 003 v1.2 Part 44 Re-Levelling (2026-10-17)	references Skysworn	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:868
+Chapter 003 v1.2 Part 44 Re-Levelling (2026-10-17)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:868
 Chapter 003 v1.3 Tier D Role-Label Variance (2026-12-23)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:745
 Chapter 003 v1.3 Tier D Role-Label Variance (2026-12-23)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:583
 Chapter 003 v1.3 Tier D Role-Label Variance (2026-12-23)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:745
@@ -13344,6 +13380,15 @@ Chapter 1.1.1.003 CDL-2 Score (10,364 words)	references Practised Hand	.claude/s
 Chapter 1.1.1.003 CDL-2 Score (10,364 words)	references Signet Court	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
 Chapter 1.1.1.003 CDL-2 Score (10,364 words)	references Varys	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
 Chapter 1.1.1.003 CDL-2 Score (10,364 words)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references Axefall Decree	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references Brightwater Wash	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references CDL2-P9 Meaningful Content Floor	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references First Grip	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references Gale posts	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references Hourline	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references Practised Hand	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	references Varys	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
+Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:88
 Chapter 1.1.1.003 Calendar Row (1247.1.2 / PD 2)	stated-at	.claude/story-memory/ledger-worlds-calendar/_index.md:226
 Chapter 1.1.1.003 Date Segment 1 Flashback (1246.12.8 / PD -19)	references Chapter 1.1.1.003 Calendar Row (1247.1.2 / PD 2)	.claude/story-memory/ledger-worlds-calendar/_index.md:240
 Chapter 1.1.1.003 Date Segment 1 Flashback (1246.12.8 / PD -19)	stated-at	.claude/story-memory/ledger-worlds-calendar/_index.md:240
@@ -15270,15 +15315,24 @@ Complete mode: completion record, not closed	stated-at	.claude/commands/section-
 Completion Record (not yet written)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:961
 Completion Record (not yet written)	cites Part 38 Story Specification Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:663
 Completion Record (not yet written)	conceptually_related_to Size target 12,000 with 72 percent cap	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:413
+Completion Record (not yet written)	references Ansel Roke	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Area 06: What the Marshal Brought	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Axefall Decree	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	references Bastion Crowe	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Bluecleft mine	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Brackenhold	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Chapter Spec 001: The Capital Waking (1.1.1.001) (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:413
+Completion Record (not yet written)	references Elowen Tregear	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	references Hadric Stoll	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Keen Axeblade	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Level Swipe	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	references Osgar Brack	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	references Ossian Kade	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Redhaft Vanguard	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	references Rushing Axeblade	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	references Wulfric Rask	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	references Yun Ashvale	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
+Completion Record (not yet written)	shares_data_with Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised) (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:413
 Completion Record (not yet written)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:682
 Completion Record (not yet written)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:618
@@ -17021,6 +17075,13 @@ Decision Paralysis and Secrecy Burden	references Part 26 Area 4 Technology-Speci
 Decision Paralysis and Secrecy Burden	stated-at	.claude/skills/character-psychological-law/SKILL.md:346
 Decision to send nothing to Gale	references Gale posts	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:556
 Decision to send nothing to Gale	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:556
+Decision: Doubled Lower-Road Post and Skysworn Flank Escort	references Hourline	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:414
+Decision: Doubled Lower-Road Post and Skysworn Flank Escort	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:414
+Decision: Fourth Narrower Width for First Grip	references First Grip	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:364
+Decision: Fourth Narrower Width for First Grip	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:364
+Decision: Gale Is Not Told Yet	references Aeries	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:452
+Decision: Gale Is Not Told Yet	references Gale posts	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:452
+Decision: Gale Is Not Told Yet	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:452
 Decision: no separate azure-sky-address.md (Threshold F-1 not triggered)	cites Part 37 Ledger Schema Law	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:729
 Decision: no separate azure-sky-address.md (Threshold F-1 not triggered)	references Nine Halls Ledger	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:729
 Decision: no separate azure-sky-address.md (Threshold F-1 not triggered)	stated-at	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:729
@@ -17939,6 +18000,7 @@ Dropped code element: SHOWN, NOT TOLD	references B39-L10-CRIT-08 The Demonstrati
 Dropped code element: SHOWN, NOT TOLD	references Nine Halls	.claude/story-memory/ledger-character-side/kellan-rothe.md:33
 Dropped code element: SHOWN, NOT TOLD	stated-at	.claude/story-memory/ledger-character-side/kellan-rothe.md:33
 Dry understatement and exclusive humor — B39-L11-MECH-01 / WITH-04	stated-at	.claude/story-memory/ledger-character-hero/bison.md:830
+Dual Signature	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:286
 Dual Signature Law	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:286
 Dual signature required for any offensive step	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md
 Dual-Track Rendering Laws DT-1 to DT-4	stated-at	.claude/skills/narration-novel-thematic-law/SKILL.md:423
@@ -21907,9 +21969,9 @@ Gale patrol ground-reading; no source named	stated-at	.claude/story-memory/phase
 Gale people in Chapter 005 are all Tier D	cites Part 19 Side Character Law (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:609
 Gale people in Chapter 005 are all Tier D	conceptually_related_to Open: registrations and collective codes for Chapter 005 (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:609
 Gale people in Chapter 005 are all Tier D	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:609
-Gale posts	conceptually_related_to Closing beat: storm on the north tiles, nothing breaks (inferred)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:3
-Gale posts	references One Sky thread	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:3
-Gale posts	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:3
+Gale posts	conceptually_related_to Closing beat: storm on the north tiles, nothing breaks (inferred)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:452
+Gale posts	references One Sky thread	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:452
+Gale posts	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:452
 Gale role word for Queen's office replaced by 'the Queen'	references Aalia (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:785
 Gale role word for Queen's office replaced by 'the Queen'	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:785
 Gale role words replaced by 'the King' and 'the Queen'	references Magnus Dalsen (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1151
@@ -24125,10 +24187,10 @@ Interstellar transport Tiers 8-10	references Star gate networks (introduced Tier
 Interstellar transport Tiers 8-10	stated-at	.claude/skills/worlds-travel-law/SKILL.md:527
 Involuntary Escalation (Rule 5.5.2)	cites Part 27 Character Consequence Law	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:388
 Involuntary Escalation (Rule 5.5.2)	stated-at	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:388
-Iron Dawn	cites Part 37 Ledger Schema Law	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:262
-Iron Dawn	conceptually_related_to Nine Halls	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:262
-Iron Dawn	references Bramwell Cog	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:262
-Iron Dawn	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:262
+Iron Dawn	cites Part 37 Ledger Schema Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:455
+Iron Dawn	conceptually_related_to Nine Halls	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:455
+Iron Dawn	references Bramwell Cog	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:455
+Iron Dawn	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:455
 Iron Dawn and Nine Halls operational capacity gap	references Iron Dawn	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:174
 Iron Dawn and Nine Halls operational capacity gap	references Nine Halls	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:174
 Iron Dawn and Nine Halls operational capacity gap	stated-at	.claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md:174
@@ -24675,6 +24737,7 @@ Kind gets a full file at first Named Move, Section recurrence or sentience	cites
 Kind gets a full file at first Named Move, Section recurrence or sentience	stated-at	.claude/skills/character-monster-law/SKILL.md:233
 King Aeries	stated-at	.claude/story-memory/ledger-people-society-faction/gale-kingdom-military.md:893
 King Osgar Brack	conceptually_related_to Brackenhold	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
+King Osgar Brack	rationale_for Lower Road Bluecleft Shard Caravan Ambush	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
 King Osgar Brack	references Bluecleft Shard	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
 King Osgar Brack	references Brackenhold	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
 King Osgar Brack	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:86
@@ -26622,9 +26685,9 @@ Level 5 (Attunement)	stated-at	.claude/skills/cultivation-fusion-law/SKILL.md:10
 Level Once	cites Part 29 Dialogue and Social Interaction Law	.claude/guardrails/_index.md:119
 Level Once	stated-at	.claude/guardrails/_index.md:119
 Level Once guardrail (Canon Amendment 2026-10-31)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:915
-Level Swipe	references Elowen Tregear	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:170
-Level Swipe	references Move marking: Basic/Intermediate italic, Advanced+ bold-italic	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:170
-Level Swipe	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:170
+Level Swipe	references Elowen Tregear	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:693
+Level Swipe	references Move marking: Basic/Intermediate italic, Advanced+ bold-italic	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:693
+Level Swipe	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:693
 Level Table (Level-Once Rule)	conceptually_related_to Plan arithmetic (18,000 words, six Areas of 3,000, scene budgets, day counts) (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:70
 Level Table (Level-Once Rule)	implements Level-Once Rule (Part 29 Rule 29.12.1.3)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:70
 Level Table (Level-Once Rule)	implements Part 29 Dialogue and Social Interaction Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:70
@@ -27221,6 +27284,15 @@ Low-root Fusion mastery caps (Raw 30, Iron 35, Bronze 40)	stated-at	.claude/skil
 Lowen	stated-at	.claude/story-memory/ledger-character-hero/bison.md:689
 Lower Ford	references Lower Road	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:14
 Lower Ford	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:14
+Lower Ford Relay Hut Wire Clamp	rationale_for Lower Road Bluecleft Shard Caravan Ambush	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:82
+Lower Ford Relay Hut Wire Clamp	references Lower Ford	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:82
+Lower Ford Relay Hut Wire Clamp	shares_data_with Lower Toll-House	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:82
+Lower Ford Relay Hut Wire Clamp	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:82
+Lower Road Bluecleft Shard Caravan Ambush	references Bluecleft Shard	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:44
+Lower Road Bluecleft Shard Caravan Ambush	references Lower Ford	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:44
+Lower Road Bluecleft Shard Caravan Ambush	references Lower Road	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:44
+Lower Road Bluecleft Shard Caravan Ambush	references Skyvein Forest	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:44
+Lower Road Bluecleft Shard Caravan Ambush	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:44
 Lower Road Collective Behavior Code (None)	cites Part 39 Character Behavioral Synthesis Law	.claude/story-memory/ledger-worlds-location/lower-road.md:113
 Lower Road Collective Behavior Code (None)	references Lower Road	.claude/story-memory/ledger-worlds-location/lower-road.md:113
 Lower Road Collective Behavior Code (None)	stated-at	.claude/story-memory/ledger-worlds-location/lower-road.md:113
@@ -27228,6 +27300,7 @@ Lower Road Narrow Attack & Wire Clamp (1.1.1.003)	references Lower Ford	.claude/
 Lower Road Narrow Attack & Wire Clamp (1.1.1.003)	references Lower Road	.claude/story-memory/ledger-worlds-location/lower-road.md:60
 Lower Road Narrow Attack & Wire Clamp (1.1.1.003)	references The Relay Hut at the Lower Ford	.claude/story-memory/ledger-worlds-location/lower-road.md:60
 Lower Road Narrow Attack & Wire Clamp (1.1.1.003)	stated-at	.claude/story-memory/ledger-worlds-location/lower-road.md:60
+Lower Toll-House	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:20
 Lower-Road Post Doubled and Skysworn Escort Order	references Hourline	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:414
 Lower-Road Post Doubled and Skysworn Escort Order	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:414
 Lowfield (low outer district of Azorion)	references Azorion	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1089
@@ -32266,6 +32339,7 @@ Pair-Senior column	stated-at	.claude/story-memory/ledger-character-side/_tier-d.
 Pair-senior (structural position, not a rank)	cites Part 19 Side Character Law (inferred)	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:90
 Pair-senior (structural position, not a rank)	stated-at	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:90
 Paired Banner	conceptually_related_to Lone Banner Sign of Mourning	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:14
+Paired Banner	conceptually_related_to The Lone Banner thread (row 11, hidden hand)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:14
 Paired Banner	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:14
 Paired Banners Plaza	references Azure Sky Palace	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:51
 Paired Banners Plaza	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:51
@@ -32549,6 +32623,8 @@ Part 29 Rule 29.4.4.7 — Voice evolution citation	stated-at	.claude/story-memor
 Part 29 Rule 29.4.4.7 — voice as traits with range	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1229
 Part 29 Rule 29.4.4.7 — voice formulas become traits with range	cites Part 29 Dialogue and Social Interaction Law	.claude/story-memory/ledger-character-hero/hercules.md:1215
 Part 29 Rule 29.4.4.7 — voice formulas become traits with range	stated-at	.claude/story-memory/ledger-character-hero/hercules.md:1215
+Part 29 Speech & Contraction Amendment (2026-12-15)	implements Part 29 Dialogue and Social Interaction Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:935
+Part 29 Speech & Contraction Amendment (2026-12-15)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:935
 Part 29 Speech Canon Amendment (2026-12-15)	cites Part 29 Dialogue and Social Interaction Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:786
 Part 29 Speech Canon Amendment (2026-12-15)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:786
 Part 29 Voice Registers for full cast of 25 (Rule 29.4.4.1)	implements Part 29 Dialogue and Social Interaction Law	.claude/story-memory/ledger-character-side/_index.md:282
@@ -35461,8 +35537,8 @@ Registered concept: The Twice-Made Man	stated-at	.claude/story-memory/ledger-cha
 Registered concept: The Yardmaster at Court	rationale_for B39-L19-SEAM the untrained deference	.claude/story-memory/ledger-character-side/selene-marrow.md:421
 Registered concept: The Yardmaster at Court	rationale_for Part 39 registration: 291 dimensions, 13 Signatures	.claude/story-memory/ledger-character-side/selene-marrow.md:421
 Registered concept: The Yardmaster at Court	stated-at	.claude/story-memory/ledger-character-side/selene-marrow.md:421
-Registered concept: the Sheathed Edge	conceptually_related_to B39-L13-MASK-99 The Warm Hearth (immutable signature) (inferred)	.claude/story-memory/ledger-character-hero/valia.md:613
-Registered concept: the Sheathed Edge	stated-at	.claude/story-memory/ledger-character-hero/valia.md:613
+Registered concept: the Sheathed Edge	conceptually_related_to B39-L13-MASK-99 The Warm Hearth (immutable signature) (inferred)	.claude/story-memory/ledger-character-hero/valia.md:1035
+Registered concept: the Sheathed Edge	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1035
 Registered concept: the Table-War Master	rationale_for Part 39 registration: 36/36 layers, 291 dimensions, 13 signatures, 2 immutables (inferred)	.claude/story-memory/ledger-character-side/bastion-crowe.md:385
 Registered concept: the Table-War Master	stated-at	.claude/story-memory/ledger-character-side/bastion-crowe.md:385
 Registered concept: the Unfinished Machine coupled to Valia's innovation	rationale_for L24-SESSION The Unfinished Machine (Signature)	.claude/story-memory/ledger-character-side/bramwell-cog.md:442
@@ -41500,6 +41576,7 @@ Sect-held Moon affinity is a ledger-only reference forbidden in Phase 1	referenc
 Sect-held Moon affinity is a ledger-only reference forbidden in Phase 1	stated-at	.claude/story-memory/ledger-worlds-location/northern-frozen-marches.md:35
 Section & Phase Epigraph Consultation	references Part 30 Novel Macro Story Law	.claude/commands/section-spec.md:470
 Section & Phase Epigraph Consultation	stated-at	.claude/commands/section-spec.md:470
+Section 1 Aggregate History	references Chapter 1.1.1.003 CDL-2 Score (10,365 words, revised)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:193
 Section 1 Aggregate History	shares_data_with CDL-2 Running Aggregate Phase 1 Section 1: Azure Sky and Gale	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:193
 Section 1 Aggregate History	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:193
 Section 1 Azure Sky and Gale	references Azure Sky Kingdom	.claude/skills/narration-novel-macro-story-law/SKILL.md:425
@@ -43928,22 +44005,23 @@ Sky-Bound Craft (SBC): early atmosphere	references SBC-2 Transport Skycarrier	.c
 Sky-Bound Craft (SBC): early atmosphere	stated-at	.claude/skills/technology-vehicle-law/SKILL.md:157
 Skylight Analytic Hall	references Azure Sky Kingdom	.claude/story-memory/ledger-technology-scale/_index.md:62
 Skylight Analytic Hall	stated-at	.claude/story-memory/ledger-technology-scale/_index.md:62
-Skysworn	conceptually_related_to Azure Guard	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	conceptually_related_to Azure Sky kingdom	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	conceptually_related_to Hammer And Hilt Gate (inferred)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	conceptually_related_to Part 37 Ledger Schema Law (inferred)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	implements Angled Counterguard	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	implements Skysworn Collective Code: THE PAIR IS THE SMALLEST BODY	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	implements Unmoving Backbrace	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Angled Counterguard	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Azure Sky Kingdom	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Azure Sky Military	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Bastion Crowe	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references CMAN-ADV-HEA-006 Azorion Advanced Healing manual	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Cultivation-side oath	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Division rung	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	references Unmoving Backbrace	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
-Skysworn	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:148
+Skysworn	conceptually_related_to Azure Guard	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	conceptually_related_to Azure Sky kingdom	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	conceptually_related_to Hammer And Hilt Gate (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	conceptually_related_to Part 37 Ledger Schema Law (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	implements Angled Counterguard	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	implements Skysworn Collective Code: THE PAIR IS THE SMALLEST BODY	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	implements Unmoving Backbrace	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Angled Counterguard	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Azure Sky Kingdom	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Azure Sky Military	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Azure Sky kingdom	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Bastion Crowe	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references CMAN-ADV-HEA-006 Azorion Advanced Healing manual	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Cultivation-side oath	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Division rung	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	references Unmoving Backbrace	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
+Skysworn	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:783
 Skysworn Collective Code: THE PAIR IS THE SMALLEST BODY	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:437
 Skysworn border patrol	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:439
 Skysworn patrol Collective Behavior Code	cites Azure Sky Military Address Register	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:819
@@ -46446,10 +46524,10 @@ The Lone Banner thread	stated-at	.claude/story-memory/phase-section-part-chapter
 The Lone Banner thread	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:807
 The Lone Banner thread (raid, leak, open question)	references Chapter 003 entry (technology updates spoken in court)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:492
 The Lone Banner thread (raid, leak, open question)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:492
-The Lone Banner thread (row 11, hidden hand)	conceptually_related_to Redhaft Vanguard (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:35
-The Lone Banner thread (row 11, hidden hand)	references Azure Sky Kingdom	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:35
-The Lone Banner thread (row 11, hidden hand)	references Paired Banners tradition	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:35
-The Lone Banner thread (row 11, hidden hand)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:35
+The Lone Banner thread (row 11, hidden hand)	conceptually_related_to Redhaft Vanguard (inferred)	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:230
+The Lone Banner thread (row 11, hidden hand)	references Azure Sky Kingdom	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:230
+The Lone Banner thread (row 11, hidden hand)	references Paired Banners tradition	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:230
+The Lone Banner thread (row 11, hidden hand)	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 003 - The Lone Banner.md:230
 The Lone Banner — the hidden hand remains reader-only	cites Chapter 003	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:21
 The Lone Banner — the hidden hand remains reader-only	cites Chapter 005	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:21
 The Lone Banner — the hidden hand remains reader-only	references THE MAN	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:21
@@ -47935,8 +48013,9 @@ Tier D Registry (side-character ledger)	references Yestin Hocking	.claude/story-
 Tier D Registry (side-character ledger)	references Yrsa Wold	.claude/story-memory/ledger-character-side/_tier-d.md:1
 Tier D Registry (side-character ledger)	references Zeb Olver	.claude/story-memory/ledger-character-side/_tier-d.md:1
 Tier D Registry (side-character ledger)	stated-at	.claude/story-memory/ledger-character-side/_tier-d.md:1
-Tier D Role-Labels Ruling	implements Part 19 Side Character Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:798
-Tier D Role-Labels Ruling	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:798
+Tier D Role-Labels Ruling	cites Part 19 Side Character Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:928
+Tier D Role-Labels Ruling	implements Part 19 Side Character Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:928
+Tier D Role-Labels Ruling	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:928
 Tier D Side Villains Registry	references 2026-10-17 Threshold C-2 ruling: five named raiders Tier D, Hadric stays Tier C	.claude/story-memory/ledger-character-villain/_index.md:73
 Tier D Side Villains Registry	references Alwin Lorne	.claude/story-memory/ledger-character-villain/_index.md:73
 Tier D Side Villains Registry	references Brenn Stannard	.claude/story-memory/ledger-character-villain/_index.md:73
@@ -48852,9 +48931,15 @@ Valia Chapter 003 Record (1.1.1.003)	references Bramwell Cog	.claude/story-memor
 Valia Chapter 003 Record (1.1.1.003)	references Practised Hand	.claude/story-memory/ledger-character-hero/valia.md:11
 Valia Chapter 003 Record (1.1.1.003)	references Valia	.claude/story-memory/ledger-character-hero/valia.md:11
 Valia Chapter 003 Record (1.1.1.003)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:11
+Valia Contradiction Pair CP-1: The Hearth vs The Edge	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1037
+Valia Contradiction Pair CP-2: The Ration vs The Warmth	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1041
+Valia Contradiction Pair CP-3: The Far Date vs The Present Child	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1045
+Valia Contradiction Pair CP-4: The Trigger vs The Sheath	references Varya	.claude/story-memory/ledger-character-hero/valia.md:1049
+Valia Contradiction Pair CP-4: The Trigger vs The Sheath	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1049
 Valia Contradiction and Cost (CP-1 to CP-4, B39-L36-COST-99)	conceptually_related_to Valia	.claude/story-memory/ledger-character-hero/valia.md:1033
 Valia Contradiction and Cost (CP-1 to CP-4, B39-L36-COST-99)	references Varya	.claude/story-memory/ledger-character-hero/valia.md:1033
 Valia Contradiction and Cost (CP-1 to CP-4, B39-L36-COST-99)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1033
+Valia Costly Behavior: B39-L36-COST-99 (The Unbilled Hours)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1053
 Valia Current Condition (1247.1.2)	implements Part 37 Area 2.1 — Detailed Current Condition form	.claude/story-memory/ledger-character-hero/valia.md:1191
 Valia Current Condition (1247.1.2)	references Ansel Roke	.claude/story-memory/ledger-character-hero/valia.md:1191
 Valia Current Condition (1247.1.2)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1191
@@ -48893,9 +48978,12 @@ Valia Hero Ledger — co-equal protagonist, P39 registered; first area and on-pa
 Valia Hero Ledger — co-equal protagonist, P39 registered; first area and on-page appearance 1.1.1.001	cites Part 8 Technology Scale Law	.claude/story-memory/ledger-character-hero/valia.md:1
 Valia Hero Ledger — co-equal protagonist, P39 registered; first area and on-page appearance 1.1.1.001	references Valia	.claude/story-memory/ledger-character-hero/valia.md:1
 Valia Hero Ledger — co-equal protagonist, P39 registered; first area and on-page appearance 1.1.1.001	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1
+Valia Off-Register Allowance: B39-L36-OFFREG-99	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1059
 Valia Owed Beats (11.3a)	cites Part 39 Character Behavioral Synthesis Law	.claude/story-memory/ledger-character-hero/valia.md:1063
 Valia Owed Beats (11.3a)	references Valia Contradiction and Cost (CP-1 to CP-4, B39-L36-COST-99)	.claude/story-memory/ledger-character-hero/valia.md:1063
 Valia Owed Beats (11.3a)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1063
+Valia Sub-Optimal Tendency: B39-L36-SUBOPT-99 (Worst-First Error)	conceptually_related_to Valia Contradiction Pair CP-2: The Ration vs The Warmth	.claude/story-memory/ledger-character-hero/valia.md:1058
+Valia Sub-Optimal Tendency: B39-L36-SUBOPT-99 (Worst-First Error)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1058
 Valia and Varys §7 — governing everyday address palettes	references Valia	.claude/story-memory/ledger-character-side/tamsin-holt.md:297
 Valia and Varys §7 — governing everyday address palettes	references Varys	.claude/story-memory/ledger-character-side/tamsin-holt.md:297
 Valia and Varys §7 — governing everyday address palettes	stated-at	.claude/story-memory/ledger-character-side/tamsin-holt.md:297
@@ -50842,6 +50930,8 @@ Wing protocol: everyone uses own kingdom's forms	stated-at	.claude/story-memory/
 Wing strength 112 now (seven squads), 144 establishment, whole formation	conceptually_related_to Ruling 6: kingdoms keep divergent unit strengths, never harmonised	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:356
 Wing strength 112 now (seven squads), 144 establishment, whole formation	stated-at	.claude/story-memory/ledger-people-society-faction/azure-sky-military.md:356
 Wire / key telegraph relay	stated-at	projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md:28
+Wire Clamp Lapsed Ruling (2026-10-31)	rationale_for Chapter 003 Section 7 — Audit and Settlement Notes	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:915
+Wire Clamp Lapsed Ruling (2026-10-31)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:915
 Wire clamp at relay hut: leak and lost first dispatch (payoff lapsed 2026-10-31)	references Relay hut by the lower ford	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:604
 Wire clamp at relay hut: leak and lost first dispatch (payoff lapsed 2026-10-31)	references The old wire (guild-run telegraph)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:604
 Wire clamp at relay hut: leak and lost first dispatch (payoff lapsed 2026-10-31)	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:604
@@ -50912,7 +51002,9 @@ Word-band check (55-60% per block, 0.55T-0.72T total)	conceptually_related_to Ga
 Word-band check (55-60% per block, 0.55T-0.72T total)	stated-at	.claude/agents/continuity-checker.md:154
 Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	conceptually_related_to Gate 1 Check #10	.claude/guardrails/audit/guardrail-audit-gate-law.md:333
 Word-band check: Area block 55 to 60 percent (stretch to 72), Chapter 0.55T to 0.72T	stated-at	.claude/guardrails/audit/guardrail-audit-gate-law.md:333
+Word-count-weighted Section aggregate formula	cites Part 35 Area 4 Completeness Indicator Format	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Word-count-weighted Section aggregate formula	cites Part 35 Content Density Law (CDL-2)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
+Word-count-weighted Section aggregate formula	implements Part 35 Area 2 Scoring Methodology and Enforcement Architecture	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Word-count-weighted Section aggregate formula	shares_data_with Per-Area scores table (empty) (inferred)	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Word-count-weighted Section aggregate formula	stated-at	.claude/skills/narration-content-density-law/SKILL.md:207
 Word-count-weighted Section aggregate formula	stated-at	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
