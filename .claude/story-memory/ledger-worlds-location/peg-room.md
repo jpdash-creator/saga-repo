@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Palace Workroom (a small room on the household side of the Azure Sky Palace, within the royal seat)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-14
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 ---
@@ -57,6 +57,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | First named use: Varys looks in from the threshold. Varya works on her unfinished, unnamed mechanism, takes a cloak against the cold and resumes. Her permission is unstated; the author’s ruling of no separate location code stands. | 13, 28, 39 | 1, 4, 5 |
 
 ---
 

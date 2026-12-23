@@ -1,9 +1,9 @@
 # Chapter Spec — Chapter 001: The Capital Waking (Ref: 1.1.1.001)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** CONFIRMED
+**Spec Status:** COMPLETED
 **Spec Version:** v1.3 | **Confirmed:** 2026-12-22 via [CONFIRM SPEC]
-**Last Updated:** 2026-12-22 | **Last Sync:** none
+**Last Updated:** 2026-12-23 | **Last Sync:** Gate 2 of 1.1.1.001
 **Light Continuity Audit:** Chapter-scoped story, canon and ledger review completed on 2026-12-14. See Section 7 for the outcome and pre-draft obligations.
 **Built-against stamp:** `story start` (no completed Chapter, Novel-Part or Section; calendar 1247.1.1 / PD 1), 2026-12-07. Ledger entries the Chapter leans on, by name only: the eight hero files (`varys`, `valia`, `varya`, `aeries`, `aalia`, `aegon`, `hercules`, `bison`); the side-character file `doran-fell` and the side-character index; the place files `azorion`, `azure-sky-palace` and `nine-suns-continent`; the kingdom-state file `azure-sky-kingdom-state`; the registers `ledger-named-items` and `ledger-named-moves`; the Manual Ledger `ledger-manuals` (Part 42, skill `manual-and-weapon-style-law`; the kit rows of Varys, `PER-VRS-01`, `MAN-SIG-STS-004`, `MAN-SIG-JIA-004`, `MAN-SIG-SAB-004` and `MAN-SIG-FAL-004`, read 2026-10-05; the move row `PER-VRS-01-04`, read 2026-12-12); the distance ledger; the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`).
 
@@ -33,7 +33,7 @@ Year 1247, Ilovany, Day 1 (Phase Day 1) to Year 1247, Ilovany, Day 1 (Phase Day 
 
 **Opening hook:** A short descending sweep, a paragraph or two, carried by Varys's own registered mind: the far edge of what he can see and hear, the kingdom, Azorion, each by one thing seen or heard in use, one of them the old wire and one a cultivation sight, with no exposition and no map; then the hour on the platform, then the man, already wanting something he does not name.
 **Closing beat:** The first business at the Sword Court under way, a small petition heard in full and the king's finding given, the king's own day begun and the city loud below; the Chapter hands the reader to the other line's first light.
-**New named things met by the reader this Chapter** (planned): Varys, Azorion, the Royal Palace of Twin Courts, the Twin Courts Bridge, the Windward Range, the Azure Sky Kingdom and the calendar names Ilovany and Orvil, with the realm name Ruler and the Named Move *Burnished Envelop* (Area 01); Ivo Lathram, Aeries, Aegon and Gale (Area 02); Valia, Varya, the Peg Room and the Named Move *Practised Hand* (Area 03); the Sword Court, Nessa Pryor, Garth Maddock, Ruan Fenner and Orla, with the realm name Senior (Area 04). Information only; nothing is counted.
+**New named things met by the reader this Chapter** (as built): Varys, Azorion, the Royal Palace of Twin Courts, the Twin Courts Bridge, the Windward Range, the Azure Sky Kingdom and the calendar names Ilovany and Orvil, with the realm name Ruler and the Named Move *Burnished Envelop* (Area 01); Ivo Lathram, Aeries, Aegon and Gale (Area 02); Valia, Varya, the Peg Room and the Named Move *Practised Hand* (Area 03); the Sword Court, Nessa Pryor, Garth Maddock, Ruan Fenner and Orla, with the realm name Senior (Area 04). Information only; nothing is counted.
 **Build mode:** whole
 **Chapter pacing:** Slow
 **Chapter size target (words):** 12,000 (the sum of the four Area size targets, 3,000 each; each Area draft is written at no more than 72 percent of its target, about 2,160 words, so the finished Chapter lands at or a little under 8,640 words and not below 6,600; 72 percent is the cap and not the aim, and an Area over its cap blocks at Gate 1, so the writer aims a little under 2,160 words for each Area. A scene is paced by cutting other material, never by trimming speech to fit the size)
@@ -89,7 +89,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 | Scene ID | Area blocks | POV sequence | Scene arc | Scene pacing | Scene word budget | Visible break before | Runs in from / out to | Join state at each Area seam |
 |---|---|---|---|---|---|---|---|---|
-| S1 | 01 | Varys (Area 01) | The sweep from the far edge of his sight down to the platform, the king's hour with the one named technique, and the first light finding the stair | Slow | 3,000 (cap of 2,160 at 72 percent; the draft aims a little under) | yes | none | not applicable (one-block scene) |
+| S1 | 01 | Varys (Area 01) | The sweep from the far edge of his sight down to the platform, the king's hour with the one named technique, and the first light finding the stair | Slow | 3,000 (cap of 2,160 at 72 percent; the draft aims a little under) | no (Chapter opening) | none | not applicable (one-block scene) |
 | S2 | 02-03 | Varys (Areas 02 and 03, one POV, no break between them) | The night clerk waits at the stair's foot, the notices are taken, the old wire is met in use and Aeries's notice is read (Area 02); the scene runs on into the king's walk through the waking household side of the palace, the queen and the daughter glimpsed, ending at its last door (Area 03) | Medium (Area 02), Slow (Area 03) | 6,000 (cap of 4,320 at 72 percent; the draft aims a little under) | yes (before Area 02 only) | none | Area 02 to 03: the king, the night's business in hand and the notice folded against his ribs, crosses the courtyard to the palace's inner doors where the door-bar is being drawn |
 | S3 | 04 | Varys (Area 04) | The king takes the floor of the Sword Court, the first petition is heard in full and the king gives his finding | Medium | 3,000 (cap of 2,160 at 72 percent; the draft aims a little under) | yes | none | not applicable (one-block scene) |
 
@@ -118,7 +118,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants his hour kept whole, and under that want there is something he reaches for in the dark that the day never lets him have, which he does not name. The day pressing at the hour's edge, and the stillness he holds against the hunger, stand in the way. The stake is the one unclaimed time of his day and a cost he has never voiced. Planned turn: he leaves the platform before the light finds him. Planned outcome: win at a cost.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.001)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area opens the Chapter and the novel, is the first on-page appearance of a major character and is the first full rendering of the world (the Part 2 anchor-type defaults)
@@ -144,7 +144,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Change:** The reader has met the world through one king's reach and the man at his hour; his named technique has been shown once and not explained; the hour has ended before the light found him; one question is live.
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
-- **Planted here:** the hunger under the hour (the live question), carried by one physical tell on the platform, pays off in no Area of this Chapter and is not placed; One Sky (the same first light over two lines), carried in Chapter 002 and returning in Chapter 009; the hidden edge (row 13, held back: Varys at his hour shows no more than his level), carried in Chapters 003, 004 and 005; Messages Between the Kingdoms (the old wire met in use), carried in Area 02 and followed by the *Hourline* in Chapter 003; the Twin Courts Bridge (first use), seen again in Chapter 003
+- **Planted here:** the hunger under the hour (the live question), carried by one physical tell on the platform, pays off in no Area of this Chapter and is not placed; One Sky (the same first light over two lines), carried in Chapter 002 and returning in Chapter 009; the hidden edge (row 13, held back: Varys at his hour shows no more than his level), carried in Chapters 003, 004 and 005; Messages Between the Kingdoms (the old wire met in use), carried in Area 02 and followed by the *Hourline* in Chapter 003; the Twin Courts Bridge (first use), seen again in Chapter 003 (Written record: 1.1.1.001.)
 - **Carried or paid off here:** none (story start)
 - **Consequences landing here (optional):** none
 
@@ -154,7 +154,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Key secrets (optional):** the hunger under the hour: Varys knows it and conceals it by omission; at the start the reader does not know it and at the end the reader suspects it; no other character is shown to know it
 
 **World, setting and people**
-- **Place, in-story time, weather and light:** The west-edge upper courtyard platform of the Royal Palace of Twin Courts (`azure-sky-palace`), above Azorion (`azorion`), with the Twin Courts Bridge overhead, seen from below and built as `azorion` and `azure-sky-palace` hold it. Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the Chapter opens with *Year 1247, Ilovany, Orvil, Day 1*; Kind: present. The last dark hour to first light; the first Area of the story. Cold and clear above, the basin's haze lying low, the Windward line a dark edge at the far limit of sight, the roofs taking their first colour; the season is Spring, and the word "spring" may appear once in the Area, in lower case. The platform's stair runs along the platform's flank, open to the roofs, so that the first light on the roofs is seen from the stair.
+- **Place, in-story time, weather and light:** The west-edge upper courtyard platform of the Royal Palace of Twin Courts (`azure-sky-palace`), above Azorion (`azorion`), with the Twin Courts Bridge overhead, seen from below and built as `azorion` and `azure-sky-palace` hold it. Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the Chapter opens with *Year 1247, Ilovany, Orvil, Day 1*; Kind: present. The last dark hour to first light; the first Area of the story. Cold and clear above, the basin's haze lying low, the Windward line a dark edge at the far limit of sight, the roofs taking their first colour; the season is Spring, and the word "spring" may appear once in the Area, in lower case. The platform's stair runs along the platform's flank, open to the roofs, so that the first light on the roofs is seen from the stair. As built: *Year 1247, Ilovany, Orvil, Day 1* (Phase Day 1, present; Chapter opening date applies).
 - **Present:** Varys (`varys`), alone
 - **Debuts:** Varys; Azorion; the Royal Palace of Twin Courts and its west-edge platform; the Twin Courts Bridge; *Burnished Envelop*; the Windward Range; the Azure Sky Kingdom; the continent, met only by what the sweep touches of it, and the phrase "the continent" used at most once; the old wire
 - **Lore and world beats delivered (optional):** the narrator's voice, the promise of cultivation and technology together and one live question, all within the first paragraphs (Part 36 Rule 26.2.5); the old wire met in use; Azorion's roofs under the palace; the king's hour shown as a daily thing and never explained; the ladder of qi met in use, by Varys's own level and the runner's thin, steady qi
@@ -170,12 +170,12 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L02-DEFORM-99` (Signature), with `B39-L02-RANGE-01` (dimension) | anchor 1: the sweep, read as distance, timing, commitment and who can withdraw, at long focus | first Area of the story | — |
-| Varys | `B39-L01-STILL-99` (Signature), with `B39-L03-MASK-99` (dimension) | anchor 2: the man on the platform, still, a stillness worn like a sheathed blade; the one physical tell that carries the live question is drawn from appetite presenting as stillness, and no new habit is invented | first Area of the story | — |
-| Varys | `B39-L07-SELF-03` (dimension) | anchor 3: on the platform, in the hour, the interior goes wordless | first Area of the story | — |
-| Varys | `B39-L07-MODE-99` (Signature, immutable) | anchor 3: *Burnished Envelop* shown once, the bind felt as already taken and held steady | first Area of the story | — |
-| Varys | `B39-L36-TEXTURE-05` (dimension) | anchor 3: after the bind has ended, the next stroke started and checked | first Area of the story | — |
-| Varys | `B39-L24-SESSION-99` (Signature, immutable) | anchor 4: the hour kept whole and ended before first light finds him on the platform | first Area of the story | — |
+| Varys | `B39-L02-DEFORM-99` (Signature), with `B39-L02-RANGE-01` (dimension) | anchor 1: the sweep, read as distance, timing, commitment and who can withdraw, at long focus | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L01-STILL-99` (Signature), with `B39-L03-MASK-99` (dimension) | anchor 2: the man on the platform, still, a stillness worn like a sheathed blade; the one physical tell that carries the live question is drawn from appetite presenting as stillness, and no new habit is invented | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L07-SELF-03` (dimension) | anchor 3: on the platform, in the hour, the interior goes wordless | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L07-MODE-99` (Signature, immutable) | anchor 3: *Burnished Envelop* shown once, the bind felt as already taken and held steady | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L36-TEXTURE-05` (dimension) | anchor 3: after the bind has ended, the next stroke started and checked | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L24-SESSION-99` (Signature, immutable) | anchor 4: the hour kept whole and ended before first light finds him on the platform | first Area of the story | 1.1.1.001 |
 
 **Waiting beats planned (L29):** none; Varys is the only person present and is acting throughout
 **Contradiction or cost rendered:** Varys — Contradiction Pair 2 (the stillness against the hunger) is planted at survivable scale as the one physical tell on the platform (anchor 2). Pair 1 (the hour against the crown) is not rendered and not resolved; its collision is deliberately unwritten.
@@ -192,7 +192,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants the night's business taken in cleanly and kept short, so that the day begins at the edge of the hour. The wire's garble, and the weight that a friend's few words carry, stand in the way. The stake is a clerk's night of work, the small trust that the wire is sound, and a trace of the alliance in what the notice says and does not say. Planned turn: Aeries's word lands and a guest of the house is named in it. Planned outcome: win.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.001)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is an information beat with dialogue and one technology step (the Part 2 anchor-type defaults)
@@ -218,8 +218,8 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Change:** The old wire has been met in use and a snag put right; Aeries and Aegon are named; the guest-of-the-house arrangement is shown for the first time; Varys has the night's business in hand and a degree of ease he does not show.
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
-- **Planted here:** the old wire's honest limit (the garbled stretch of the toll-keeper's notice for the carters about the lower ford, put right from the next relay's repeat, with the clerk's line that the wire held as well as it ever holds), with the *Hourline* in Chapter 003 as the suggested payoff; Aegon in the king's house, with Aegon introduced in Chapter 004; The Alliance (a trace), carried in Chapters 003, 004 and 005
-- **Carried or paid off here:** the hour's end and the live question (planted in Area 01), carried and not paid; Messages Between the Kingdoms (planted in Area 01, the sweep), carried
+- **Planted here:** the old wire's honest limit (the garbled stretch of the toll-keeper's notice for the carters about the lower ford, put right from the next relay's repeat, with the clerk's line that the wire held as well as it ever holds), with the *Hourline* in Chapter 003 as the suggested payoff; Aegon in the king's house, with Aegon introduced in Chapter 004; The Alliance (a trace), carried in Chapters 003, 004 and 005 (Written record: 1.1.1.001.)
+- **Carried or paid off here:** the hour's end and the live question (planted in Area 01), carried and not paid; Messages Between the Kingdoms (planted in Area 01, the sweep), carried (Written record: 1.1.1.001.)
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -228,7 +228,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Key secrets (optional):** none
 
 **World, setting and people**
-- **Place, in-story time, weather and light:** The foot of the platform stair in the palace's upper courtyard (`azure-sky-palace`). Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the opening date remains in force; Kind: present. First light, minutes after Area 01. The notice's route is a Gale courier-flight to the corridor post and then the old wire to Azorion by the small hours (distance rows DIST-014 and DIST-002, provisional guides and not canon). The courtyard's grey going blue; the clerk's lamp burned low.
+- **Place, in-story time, weather and light:** The foot of the platform stair in the palace's upper courtyard (`azure-sky-palace`). Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the opening date remains in force; Kind: present. First light, minutes after Area 01. The notice's route is a Gale courier-flight to the corridor post and then the old wire to Azorion by the small hours (distance rows DIST-014 and DIST-002, provisional guides and not canon). The courtyard's grey going blue; the clerk's lamp burned low. As built: *Year 1247, Ilovany, Orvil, Day 1* (Phase Day 1, present; Chapter opening date applies).
 - **Present:** Varys (`varys`); Ivo Lathram (Tier D, the palace's night wire clerk, a new speaker); Aeries (`aeries`) by his notice only, not on the page; Aegon (`aegon`) named, not on the page
 - **Debuts:** Ivo Lathram; Aeries (by name); Aegon (by name)
 - **Lore and world beats delivered (optional):** the old wire carries short notices in hours and nothing that binds; Gale reaches it at the corridor by courier-flight; Aegon lodges in the king's house (the notice says that he is lying "in your house"); the ladder of qi met again: Ivo Lathram unawakened, Aegon not yet awakened
@@ -244,11 +244,12 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 1: absolutely still and fully oriented while the clerk reports | first Area in which it fires | — |
-| Varys | `B39-L01-GAZE-02` (dimension), with `B39-L24-TECH-04` (dimension) | anchor 2: he watches the clerk's hands as the snag is put right and reads the repeat as something he can explain | first Area in which it fires | — |
-| Varys | `B39-L03-LATENCY-02` (dimension) | anchor 3: a held beat before any response, after reading Aeries's word | first Area in which it fires | — |
-| Varys | `B39-L03-JOY-10` (dimension) | anchor 3: pleasure shows only as the absence of a habitual tension, the shoulders loosening a degree no one is meant to see | first Area in which it fires | — |
-| Varys | `B39-L15-RECV-01` (dimension) | anchor 4: silent and motionless until the report is finished, then one question | first Area in which it fires | — |
+| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 1: absolutely still and fully oriented while the clerk reports | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L01-GAZE-02` (dimension) | anchor 2: he watches the clerk’s hands and reads the corrected repeat | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L24-TECH-04` (dimension) | anchor 2: an ability to explain the wire is not separately demonstrated | not shown | — |
+| Varys | `B39-L03-LATENCY-02` (dimension) | anchor 3: a held beat before any response, after reading Aeries's word | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L03-JOY-10` (dimension) | anchor 3: pleasure shows only as the absence of a habitual tension, the shoulders loosening a degree no one is meant to see | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L15-RECV-01` (dimension) | anchor 4: silent and motionless until the report is finished, then one question | first Area in which it fires | 1.1.1.001 |
 
 **Waiting beats planned (L29):** Ivo Lathram — Tier D, none owed; Varys — none owed (he stands)
 **Contradiction or cost rendered:** none in this Area
@@ -265,7 +266,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants to cross into the kingdom's half of the day without carrying the hour into it. The household coming up around him, and the hunger's habit of showing in a reach, stand in the way. The stake is the hour's privacy and the household's unreadiness for what it would read. Planned turn: one reach begun at the swordsman's speed and checked to the king's. Planned outcome: win at a cost.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.001)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the palace's first full rendering and the first on-page glimpse of two major characters (the Part 2 anchor-type defaults for world establishment and first appearances)
@@ -291,8 +292,8 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Change:** Valia and Varya have been seen as the palace wakes; the king has been checked once and has passed into the kingdom's half of the day.
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
-- **Planted here:** Valia's full introduction, paid in Chapter 003; Varya's full introduction, paid in Chapter 004; the king's checked reach (the stillness against the hunger, at survivable scale), carried as texture with no payoff planned
-- **Carried or paid off here:** Aegon in the king's house (Area 02), carried and not shown; One Sky (the same first light), carried
+- **Planted here:** Valia's full introduction, paid in Chapter 003; Varya's full introduction, paid in Chapter 004; the king's checked reach (the stillness against the hunger, at survivable scale), carried as texture with no payoff planned (Written record: 1.1.1.001.)
+- **Carried or paid off here:** Aegon in the king's house (Area 02), carried and not shown; One Sky (the same first light), carried (Written record: 1.1.1.001.)
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -301,7 +302,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Key secrets (optional):** none
 
 **World, setting and people**
-- **Place, in-story time, weather and light:** The household's side of the palace (`azure-sky-palace`), above Azorion (`azorion`): the walk from the inner doors to the last door, with Varya's workroom, the Peg Room (`peg-room`), on it. Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the opening date remains in force; Kind: present. First light to early morning; no gap: the moment Area 02 ends. Varya is eight. The household passage is as cold as the courtyard, with kitchen steam in the cold air, the light arriving indoors by stages, and at the last door the light full on the roofs.
+- **Place, in-story time, weather and light:** The household's side of the palace (`azure-sky-palace`), above Azorion (`azorion`): the walk from the inner doors to the last door, with Varya's workroom, the Peg Room (`peg-room`), on it. Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the opening date remains in force; Kind: present. First light to early morning; no gap: the moment Area 02 ends. Varya is eight. The household passage is as cold as the courtyard, with kitchen steam in the cold air, the light arriving indoors by stages, and at the last door the light full on the roofs. As built: *Year 1247, Ilovany, Orvil, Day 1* (Phase Day 1, present; Chapter opening date applies).
 - **Present:** Varys (`varys`); Valia (`valia`) and Varya (`varya`), glimpsed, with no speech; the household's morning workers and the short queue at Valia's door as unnamed texture, none speaking; Aegon is off the page
 - **Debuts:** Valia (seen); Varya (seen); the household's side of the palace; the Peg Room (Varya's workroom)
 - **Lore and world beats delivered (optional):** the palace wakes by its household's morning work; the queen's day opens on her queue; the queen's palm closes a small hurt in passing, a healer's move shown once and glossed in one clause; the princess is already awake and at work; the ladder of qi met again: Valia well under Varys, Varya unawakened
@@ -317,12 +318,12 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L01-GAIT-01` (dimension) | anchor 1: one speed only, never seen to hurry | first Area in which it fires | — |
-| Varys | `B39-L21-KNOWN-01` (dimension) | anchor 1: a worker halts in a doorway with a tray as he passes, and he acknowledges it fully and stops with them, whatever he was doing | first Area in which it fires | — |
-| Valia | `B39-L13-MASK-99` (Signature, immutable) | anchor 2: the warm hearth, the kingdom's most open face, seen as she crosses; with `B39-L23-SLEEP-99` (dimension), first roused for the ward: up before the light, her queue already waiting at a door whose room is not shown | first Area of the story | — |
-| Varya | `B39-L24-PLACE-05` (dimension, the physical form of `B39-L19-SEAM-07`) | anchor 3: she is somewhere she was not sent, in a working place of her own, the Peg Room. Whether she has permission is unestablished | first Area of the story | — |
-| Varya | `B39-L30-ANCHOR-03` (dimension; `B39-L30-ANCHOR-10` may serve instead) | anchor 3: cold arriving suddenly and completely (the cold form of the age-band child-anchor required in each Area where she is present, Check #20 element 20-11) | first Area of the story | — |
-| Varys | `B39-L36-TEXTURE-05` (dimension) | anchor 4: a reach begun at the swordsman's speed and checked to the king's, once | second planned showing in this Chapter | — |
+| Varys | `B39-L01-GAIT-01` (dimension) | anchor 1: one speed only, never seen to hurry | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L21-KNOWN-01` (dimension) | anchor 1: a worker halts in a doorway with a tray as he passes, and he acknowledges it fully and stops with them, whatever he was doing | first Area in which it fires | 1.1.1.001 |
+| Valia | `B39-L13-MASK-99` (Signature, immutable) | anchor 2: the warm hearth, the kingdom's most open face, seen as she crosses; with `B39-L23-SLEEP-99` (dimension), first roused for the ward: up before the light, her queue already waiting at a door whose room is not shown | first Area of the story | 1.1.1.001 |
+| Varya | `B39-L24-PLACE-05` (dimension, the physical form of `B39-L19-SEAM-07`) | anchor 3: she is somewhere she was not sent, in a working place of her own, the Peg Room. Whether she has permission is unestablished | first Area of the story | 1.1.1.001 |
+| Varya | `B39-L30-ANCHOR-03` (dimension; `B39-L30-ANCHOR-10` may serve instead) | anchor 3: cold arriving suddenly and completely (the cold form of the age-band child-anchor required in each Area where she is present, Check #20 element 20-11) | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L36-TEXTURE-05` (dimension) | anchor 4: a reach begun at the swordsman's speed and checked to the king's, once | second planned showing in this Chapter | 1.1.1.001 |
 
 **Waiting beats planned (L29):** none; nobody in the glimpses is waiting, each is at work or moving through, and Varya's registered counting (`B39-L29-HANDS-06`, with `B39-L01-HANDS-06`) is the one thing Valia never sees; the short queue of unnamed people shares one collective waiting beat as texture
 **Contradiction or cost rendered:** Varys — Contradiction Pair 2 (the stillness against the hunger) at survivable scale, through the one checked reach (anchor 4)
@@ -339,7 +340,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varys wants the first matter of the day heard whole, in the forms, as the crown owes it, however small the matter. The hall's length and the petitioner's nerves stand in the way. The stake is the crown's promise that the forms are kept for the smallest matter. Planned turn: the king's finding, given aloud once the petition is done, his one turn. Planned outcome: win.
 **Viewpoint:** Varys
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.001)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a formal court exchange, with the long hall's depth carried by the setting (the Part 2 anchor-type defaults)
@@ -365,8 +366,8 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Change:** The Courts are open and the king's day is begun; the crown's forms are shown kept for a small petition, heard in full and answered with the crown's word; the long hall has been shown; the Chapter hands the reader to the other line's first light.
 
 **Setups and payoffs (optional; Planted here is required when the Closing type is cliffhanger, Rule 2.4.5)**
-- **Planted here:** the long hall and the king's floor, seen again at a distance in Chapter 003 (the sightline across the covered span); the paired bells having rung long before the king's arrival on Day One, which the Gate in Chapter 009 opens on; the farmer's leave for the open field behind the lane, carried with no payoff planned
-- **Carried or paid off here:** the hidden edge (row 13, held back): carried, and the king shows nothing of the hour in his court
+- **Planted here:** the long hall and the king's floor, seen again at a distance in Chapter 003 (the sightline across the covered span); the paired bells having rung long before the king's arrival on Day One, which the Gate in Chapter 009 opens on; the farmer's leave for the open field behind the lane, carried with no payoff planned (Written record: 1.1.1.001.)
+- **Carried or paid off here:** the hidden edge (row 13, held back): carried, and the king shows nothing of the hour in his court (Written record: 1.1.1.001.)
 - **Consequences landing here (optional):** none
 
 **Emotional line**
@@ -375,7 +376,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 - **Key secrets (optional):** none
 
 **World, setting and people**
-- **Place, in-story time, weather and light:** The Sword Court (`azure-sky-palace`), its long hall and approach as the ledger holds them; the Twin Courts Bridge and the Signet Court are not shown. Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the opening date remains in force; Kind: present. Hours after sunrise, after the two morning bells (DIST-002, a provisional guide and not canon, reads a single morning's ride as arriving before the bells); the Courts open on every working morning. The sun well up along the east pillars; the hall's air cool.
+- **Place, in-story time, weather and light:** The Sword Court (`azure-sky-palace`), its long hall and approach as the ledger holds them; the Twin Courts Bridge and the Signet Court are not shown. Year 1247, Ilovany, Day 1 (Phase Day 1), weekday Orvil; the opening date remains in force; Kind: present. Hours after sunrise, after the two morning bells (DIST-002, a provisional guide and not canon, reads a single morning's ride as arriving before the bells); the Courts open on every working morning. The sun well up along the east pillars; the hall's air cool. As built: *Year 1247, Ilovany, Orvil, Day 1* (Phase Day 1, present; Chapter opening date applies).
 - **Present:** Varys (`varys`); Nessa Pryor (Tier D, the Sword Court's floor clerk and not the clerk of record, a new speaker); Garth Maddock (Tier D, a miller, a petitioner of an ordinary trade, a new speaker); Ruan Fenner (Tier D, a young man of the lane) and Orla Maddock (Tier D, the miller's wife, called Orla in the Area), both spoken of by Garth Maddock and not on the page; the farmer who owns the open field behind the lane, spoken of and unnamed; the hall's people and the waiting petitioners as unnamed texture, none speaking. Doran Fell (`doran-fell`) is off the page and nothing about him is stated or implied.
 - **Debuts:** the Sword Court; Nessa Pryor; Garth Maddock; Ruan Fenner and Orla (by name, in speech)
 - **Lore and world beats delivered (optional):** the Courts open after the two morning bells; the king arrives last and gives the paired acknowledgement; a petitioner without office greets the king with "Your Majesty" and speaks in his own words, with no full style; the petition is heard in full in the petitioner's own words and answered by the king's finding aloud as the crown's word, which asks a landholder's leave and does not command it; the ladder of qi met in speech and narration: the clerk, the miller and his wife carry no qi, and the young man is a Senior of the lowest sort
@@ -391,10 +392,13 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Varys | `B39-L01-ENTRY-09` (dimension) | anchor 2: he arrives last by design, so that the room is assembled and readable when he walks in | first Area in which it fires | — |
-| Varys | `B39-L21-ASSEMBLY-99` (Signature) | anchor 3: he stands at the foot of the steps at petitioner level and speaking distance, the throne empty behind him | first Area of the story | — |
-| Varys | `B39-L02-PEOPLE-99` (dimension) | anchor 3: he reads the petitioner by his walk, by how he crosses the length of the hall | first Area in which it fires | — |
-| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 4: absolutely still and fully oriented while the petition is heard in full | second Area in which it fires | — |
+| Varys | `B39-L01-ENTRY-09` (dimension) | anchor 2: he arrives last by design, so that the room is assembled and readable when he walks in | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L21-ASSEMBLY-99` (Signature) | anchor 3: he stands at the foot of the steps at petitioner level and speaking distance, the throne empty behind him | first Area of the story | 1.1.1.001 |
+| Varys | `B39-L02-PEOPLE-99` (dimension) | anchor 3: he reads the petitioner by his walk, by how he crosses the length of the hall | first Area in which it fires | 1.1.1.001 |
+| Varys | `B39-L10-LISTEN-01` (dimension) | anchor 4: absolutely still and fully oriented while the petition is heard in full | second Area in which it fires | 1.1.1.001 |
+| Nessa Pryor | `B39-L10-TURN-04` (Tier D Signature) | lifts the sheet before reading the petition | first written use | 1.1.1.001 |
+| Garth Maddock | `B39-L03-CHANNEL-02` (Tier D Signature) | his voice rises on “Majesty” before his step shortens | first written use | 1.1.1.001 |
+| Varys | `B39-L15-ANNOUNCE-99` (Signature) | gives the finding at once, aloud and once | first written use | 1.1.1.001 |
 
 **Waiting beats planned (L29):** Varys — he stands (`B39-L29-WAIT-01`) while the petition is heard; the waiting petitioners share one collective waiting beat as unnamed texture; Nessa Pryor, Garth Maddock, Ruan Fenner and Orla Maddock — Tier D, none owed
 **Contradiction or cost rendered:** none in this Area; the king's finding (his one turn, `B39-L10-TURN-10` with `B39-L15-ANNOUNCE-99`) is given in this Area, the marked cut register does not fire and his epigram budget stays zero
@@ -408,7 +412,18 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 ## 6 — Completion Record
 
-not yet written
+**Final Variance Summary:** All four Areas are written on the one planned date and the three-scene structure holds. S1 has no leading break; S2 begins at the stair and continues unbroken into the household walk; S3 begins later that morning. The accepted differences and rulings are detailed in §7. Chapter total: 6,751 words (band 6,600–8,640); Areas 01–04: 1,729, 1,680, 1,680 and 1,662 words (each band 1,650–1,800).
+
+**Reader now knows (1.1.1.001):** Varys keeps a solitary pre-dawn sword hour and wants something he does not name. The wire can garble a notice and a relay repeat can put it right. Aeries's notice says that the unawakened Aegon stays with Varys for the school term. Valia quietly heals a wrist; the eight-year-old unawakened Varya has a workroom and is testing an unnamed mechanism. The Sword Court hears the whole petition; the crown asks for the farmer’s leave without ordering it and Varys personally asks Ruan to eat. The farmer’s answer and any later action by Ruan are not shown.
+
+**Chapter digest (1.1.1.001):**
+- **Area 01:** The sweep moves from the Windward Range and the runner down to the city and palace. Varys keeps the hour, uses *Burnished Envelop* once and leaves before the light reaches the platform. The unnamed want and One Sky are planted; the hidden edge stays unrevealed.
+- **Area 02:** Ivo shows the original and repeat of the garbled ford notice. Varys reads Aeries’s separate notice, learns there is nothing more about Aegon and folds it away; the bar still moves at the threshold. Messages Between the Kingdoms and the Alliance are planted; the king’s question remains open.
+- **Area 03:** The bar completes its movement at the continued seam. Varys stops for the tray, sees silent Valia heal in passing and silent Varya work in the Peg Room, then checks his reach at the last latch. Full debuts are still owed; One Sky continues.
+- **Area 04:** Well after the bells, Nessa calls the petition and Garth describes Ruan’s cut, the gate and the open field. Varys hears him from the floor and gives the finding once. Nessa calls the next name; Ruan has not picked up a sword since. The finding has no signature or record on the page; leave is not granted.
+- **Accepted variances and sameness:** Opening separator omitted; no bearing, earlier route or door-bar drawer identified. Varys reads but does not explain the repeat. Brief healing gloss, collective register addition and narrow Tier D rulings stand. Repeated dawn-light joins, even cadence, lingering slip and hall description, and the Peg Room's extended observation stand as reported.
+
+**New named things met by the reader (1.1.1.001):** Varys; Windward Range; Azure Sky Kingdom; Azorion; Royal Palace of Twin Courts; Twin Courts Bridge; Ilovany; Orvil; Ruler; *Burnished Envelop*; Ivo Lathram; Gale; Aeries; Aegon; Valia; Varya; *Practised Hand*; Peg Room; Sword Court; Nessa Pryor; Garth Maddock; Ruan Fenner (reported); Orla (reported; registered as Orla Maddock); Senior.
 
 ## 7 - Audit and Settlement Notes
 
@@ -511,7 +526,7 @@ not yet written
 
 **Names and first use**
 
-- **Header, Name-Chain (the Novel-Part 1 and Chapter 001 labels)** — Name: “The Two Mornings” and “The Capital Waking” are proposed (2026-10-05).
+- **Header, Name-Chain (the Novel-Part 1 and Chapter 001 labels)** — Name: “The Two Mornings” and “The Capital Waking” are proposed (2026-10-05). Delivered Chapter and Novel-Part display names: locked-at-Gate-1 (1.1.1.001).
 - **Area 01, Debuts (the Named Move)** — Name: established (ledger): *Burnished Envelop*, the exact name of a move of Varys's personal manual in the Manual Ledger (`PER-VRS-01-04`; the manual is in his kit); it replaces the name taken at the revision of 2026-10-05, on the author's answer of 2026-12-11. No name is proposed and no MAJOR consultation is owed, because the name is the ledger's own: an Area uses the ledger's names exactly as written (Part 42 Rule 42.13.1.9, N42-9) and the move, an Intermediate move by its Manual Ledger row, is set in italic only at every mention (Part 2 Rule 3.2.1). The scan of 2026-12-12 finds the name in the move's own row (`personal/vrs-moves.csv`) and in that row's rename record (`_rename-map/PER-VRS.csv`) only; no register, ledger or other manual holds it. The word Envelop also ends other straight-sword names of the Manual Ledger, among them *Blunt Envelop*, a pupil's move in Chapter Spec 004; the two names differ in their first word. The Round 3 name *Measuring Draw* (the author's rename of the planner's candidate "Last Measure Draw", which was never proposed as a name) was a proposal only and is dropped by the author's decision of 2026-10-05; it was never written in an Area and entered no register, and its Round 3 naming checks lapse with it. The move's row in the Manual Ledger holds `first_area` as `Not yet established` and the generic register holds no row for it; at the Gate 2 of Area 01 `first_area` is set and the move takes a full row in `ledger-named-moves` of kind `Lineage or school technique` (Part 42 Rule 42.12.5.1). The move is not entered in `varys` section 3, where the Manual Kit pointer line stands for it (Part 6 Rule 6.5.2).
 - **Area 02, Debuts, Ivo Lathram** — Name: The author named Ivo as the night wire clerk (2026-10-05). His Tier D row and code are in `ledger-character-side/_tier-d.md`. Gate 1 verifies the code and Gate 2 confirms or amends the row against the text.
 - **Area 04, Debuts, Nessa Pryor** — Name: The author named Nessa as the Sword Court floor clerk (2026-10-05). Her Tier D row and code are in `ledger-character-side/_tier-d.md`. Gate 1 verifies the code and Gate 2 confirms or amends the row against the text.
@@ -533,7 +548,7 @@ not yet written
 - **Area 04, the full style (kingdom-state open item 16)** — Deferred: Where the full style is spoken after the direction of 2026-10-06. Deferred by the author to: Chapter Spec 003, to be asked when a scene needs it (2026-10-07).
 - **Area 04, the finding's dual signature and record** — Deferred: Where, when and by whom they are made. Deferred by the author to: Chapter Spec 003, where the Signet Court's paper and seals are met (2026-10-07).
 - **Areas 01 and 03, planned Named Moves** — Audit: The Manual Ledger resolves both exact moves as Usable. Varys’s personal mentor route is recorded under Part 42 Rule 42.6.6.2, and Valia’s taught move under Rules 42.6.1.1 and 42.16.4.4. The institutional LINK-PRIOR evidence remains incomplete and gives no new holding or mastery.
-- **Area 03, the Peg Room ledger** — Audit: The current Peg Room entry says Not yet registered. Record the author’s None ruling before drafting this Area.
+- **Area 03, the Peg Room ledger** — Audit: The current Peg Room entry says Not yet registered. Record the author’s None ruling before drafting this Area. Settled at Gate 2 (1.1.1.001): the pre-draft observation is superseded; the live record already says None by the author’s ruling.
 
 **Variance and audit references**
 
@@ -550,3 +565,18 @@ not yet written
 - **Area 01, Place line (the Windward line's bearing)** — Open: OPEN-AUTHOR: whether the Windward Range still shows to the north from the platform is not ruled since the Author ruling of 2026-12-15 (`ledger-worlds-location/windward-range.md`, `ledger-worlds-distance/_index.md`). The plan's place line states no bearing: a dark edge at the far limit of sight. Light wording amendment, 2026-12-15.
 - **Areas 02 and 04, Place (distance rows)** — Variance: light amendment, wording only (2026-12-15): DIST-014 and DIST-002 are named as provisional guides and not canon, the labels the distance index carries since 2026-12-15; their bearings are OPEN-AUTHOR there and no bearing is used in this spec.
 - **Area 02, Closing type** — Settled: In response to the Chapter Spec review, the author chose to keep the door-bar ending and change the closing type to `question left open`. The turn and reveal in Aeries's notice stay in the Area body and Area 03 opens on the same scrape, with no break (2026-12-22, author [CONFIRM SPEC]).
+
+**Gate 2 as-built record — 2026-12-23, 1.1.1.001**
+
+- **Source Map (Gate 1 Check #1 / #13)** — Settled and accepted at Gate 1: the author ruled 2026-12-22 that the Part 1 Area 5.1 reference at `dependency-graph.json:744–749,934–938` is obsolete. Current authority, audit, ledger and command guardrails replace it for this read. No prose, ledger fact or manifest edge is changed by the ruling.
+- **Scene Map, S1** — Variance, accepted at Gate 1: the older cell said “yes” for visible break before; the confirmed build plan and the written opener print no leading separator. The two later separators are before S2 and S3, never between Areas 02 and 03.
+- **Area 01, Place** — Settled and accepted at Gate 1: Windward Range is a dark edge without a compass bearing; the underlying bearing remains OPEN-AUTHOR.
+- **Areas 02–03, inner doors and night exit** — Settled and accepted at Gate 1: the pre-dawn exit route and identity of the door-bar drawer are unstated; no value is added for either open field. Area 02 ends with the question left open, and Area 03 continues directly on the same moving bar.
+- **Area 02, Varys's Behavioral Plan** — Variance, accepted at Gate 1: Varys reads the corrected repeat, but the planned ability to explain the wire is not separately demonstrated.
+- **Area 02, Ivo Lathram** — Settled, accepted at Gate 1 (Jyoti, 2026-12-23; Check #20-1): repairing the garbled toll-keeper notice stands as this one narrow Tier D exception, without promotion or profile widening.
+- **Area 03, *Practised Hand* and Peg Room** — The one-clause healing gloss is the already accepted exception to no explanation (2026-10-17). The mechanism is unnamed and permission remains unstated; the author’s no-code ruling stands.
+- **Area 04, Ruan Fenner** — Settled, accepted at Gate 1 (Jyoti, 2026-12-23; Part 19): KEEP TIER D for the one reported, off-page cut. No subsequent sword use, meal or action is shown.
+- **Area 04, collective Check #21** — Settled, accepted at Gate 1 (author, 2026-12-22, `[EVOLVE]`): THE FORMS ARE KEPT gains a dated official-register ADD in the Azure Sky ruling-state faction ledger; the crown’s nonbinding request is distinguished from Varys’s personal one. No personal evolution or change to the paired acknowledgement, full hearing, dual signature or record; signature and record are not shown here and remain deferred.
+- **Joins of Areas 01–04** — sameness accepted at Gate 1: dawn light measures time or distance at the joins; the same-morning continuity holds.
+- **Areas 01–03, narration; Areas 03–04, observation** — sameness accepted at Gate 1: even sentence cadence in Areas 01–03; repeated sight constructions in the Peg Room and on the approach to the hall. Area 03 lingers on the unnamed mechanism.
+- **Areas 02 and 04, pace** — Variance, accepted at Gate 1: the slip reading and hall approach create Slow stretches within the planned Medium blocks. No event, timing or pace-field amendment was approved.

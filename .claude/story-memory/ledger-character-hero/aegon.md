@@ -2,10 +2,10 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12, incl. Area 12.3.3 Anatomical-Maturity Scaling), 7, 8, **16 (Areas 16–19 — Area 16 young-character bands, Area 17 Hybrid Sentient Governance, Area 18.5 SADS)**, 17, 20, 21, 22, 23, 26, 27, **29 (Area 4 — Character Voice Architecture and Prosodic Voice Law, incl. Rule 29.4.4.1a; Area 16 — Relational Address and Respect Law (internal subsections numbered §13.1–§13.14); Area 17 — MHDAI)**, 30, 31, **37 (Area 2.3)**, **39 (Behavioral Synthesis — Sections 11–12)**
 **Ledger Type:** Hero — Co-Equal Protagonist
-**First Area Appearance:** Not yet established — to be defined in prose
+**First Area Appearance:** 1.1.1.001 (named in Aeries’s notice; off-page)
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -315,7 +315,7 @@ Aegon inherits the Dragon-Human tri-form capability from his parents Aeries and 
 **Significant Others:** OPEN-AREA
 **Relationship History:** OPEN-AREA
 **Notable NPCs in Relational Web:** Not yet established
-**Lodging for the school term:** for the school term he lodges in Azorion, in the king's house at the Azure Sky Palace, as a guest of the house. His home stays the Aerie Palace, and he comes home for visits and holidays. The phrase is the Chapter Spec's settled answer (carried from Novel-Part Spec 1.1.1, 2026-10-05). He is never called a ward. Where in the palace he lodges, who answers for him there and how long the arrangement has run are not established (OPEN-AREA).
+**Lodging for the school term:** for the school term he lodges in Azorion, in the king's house at the Azure Sky Palace, as a guest of the house. His home stays the Aerie Palace, and he comes home for visits and holidays. The phrase is the Chapter Spec's settled answer (carried from Novel-Part Spec 1.1.1, 2026-10-05). He is never called a ward. Where in the palace he lodges, who answers for him there and how long the arrangement has run are not established (OPEN-AREA). Confirmed in Aeries’s notice (1.1.1.001).
 **Schoolmates and teachers:** at Sapphire Ascent Academy he is in the unawakened intake with Varya; his classmates include six unnamed pupils of the intake (a classmate (unnamed) each; the working names were withdrawn by the author on 2026-12-11), and his teachers include Hesta Cardew (of the unawakened) and Ben Morris (of the breath), both Tier D rows in `ledger-character-side/_tier-d.md`.
 **Address on the floor and in the Academy (author rulings, 2026-10-17 and 2026-10-20).** Everyone is addressed by name with no title (2026-10-17); the pupils' form for an instructor is "Teacher" (2026-10-20).
 
@@ -529,6 +529,8 @@ Aegon inherits the Dragon-Human tri-form capability from his parents Aeries and 
 
 ## Section 9 — Narrative Role and Arc Status (B/L)
 
+**First Chapter record (1.1.1.001):** Aeries’s notice confirms that Aegon is staying in the king’s house in Azorion for the school term as a guest, not a ward, and that his awakening is still ahead. No appearance, relocation of his home, or change of realm is shown.
+
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Initial State — Arc Archetype TBD (to be defined in prose)
 **Current Narrative Struggle Tier (Part 17):** Not yet established
@@ -594,6 +596,7 @@ Aegon inherits the Dragon-Human tri-form capability from his parents Aeries and 
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | Aeries’s notice confirms that Aegon is staying in the king’s house in Azorion for the school term as a guest, not a ward, and that his awakening is still ahead. No appearance, relocation of his home, or change of realm is shown. | 3, 24, 29 | 7, 9, 13 |
 
 ---
 
@@ -1167,7 +1170,7 @@ He gives what is asked and what is not asked, in resources he does not own (`L23
 **Mental state:** none recorded at story start
 **Psychological state:** none recorded at story start
 **Physical state:** none recorded at story start
-**Metaphysical state:** none recorded at story start
+**Metaphysical state:** Unawakened, as reported in Aeries’s notice; no change shown (1.1.1.001).
 **Soul state:** none recorded at story start
 **Debts and limits:** OPEN-AREA (author-permitted correction, 2026-12-12)
 
@@ -1176,7 +1179,7 @@ He gives what is asked and what is not asked, in resources he does not own (`L23
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** recorded in 1.1.1.001 (Year 1247, Ilovany, Orvil, Day 1)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 

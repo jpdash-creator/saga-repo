@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 31
 **Location Tier (Part 13 Area 2.1):** Sub-World — Royal Seat (within Azure Sky Kingdom, Sapphire Basin capital)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.001
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 ---
@@ -50,7 +50,7 @@
 > - **The chamber's ratification function:** dual-signature edicts are ratified here, as §5.1 and `ledger-worlds-location/azure-sky-kingdom.md` §5.3 record. The Twin Courts Bridge is where the two halves of a kingdom are reconciled, and it is also the way across.
 > - The west-edge upper courtyard platform (§5.2) is visible from above. Varys's registered pre-dawn practice there (`B39-L24-SESSION-99` THE DEFENDED HOUR) is unchanged.
 >
-> **Fixed (Part 28 Area 17.5 / Area 3.4).** Its name (the Twin Courts Bridge) and its elevation (overhead of the west-edge platform) are fixed. Seen from the platform below, it crosses the dark overhead with a flame lit in its span, yellow against the night and going thin against the white of first light. What holds the flame and who tends it are not established.
+> **Fixed (Part 28 Area 17.5 / Area 3.4).** Its name (the Twin Courts Bridge) and its elevation (overhead of the west-edge platform) are fixed. Seen from the platform below, it crosses the dark overhead with a flame lit in its span, yellow against the night and going thin against the white of first light. What holds the flame and who tends it are not established. First on-page use: 1.1.1.001.
 >
 > **On foot.** Its timber answers boots, and the boards give back a step with a hollow note; it is colder than it looks from the other side. In speech it is called the covered span. The flame hangs yellow in the middle of its roof, in its place; a cold gust coming across the roofs from the north bends it almost flat. The span has open sides and a rail in the middle of its length, over the platform, where a person stands with the basin below and the Windward Range in front. From the span the roofs of Azorion go away under it in their tiers toward the dark, and the upper courtyard lies below it. The line the children walk runs from the courtyard's east gate across its paving to the foot of the platform stair, then in under the arch of the inner doors, and is seen from the span. A gate groans below. The palace lights its lamps by hand at dusk, a taper moving from lamp to lamp. **Not established:** the span's length, its roof beyond the place of the flame, its ornament, the rail's height and make, the reconciliation chamber, and the courtyard's size beyond the east gate, the paving and the stair's foot.
 
@@ -93,6 +93,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | First use of the Twin Courts Bridge (lit span overhead) and west platform (frost; the stair runs alongside above the roofs). Varys meets Ivo below, crosses to the inner doors, and passes through the household side; his earlier way out and the person behind the bar remain unknown. Hours after the paired bells, he opens the Sword Court hearing by acknowledging both lintel strips, hears Garth at floor level and gives his oral finding. | 13, 28, 29, 39 | 1, 4, 5 |
 
 ---
 

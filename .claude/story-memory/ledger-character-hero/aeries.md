@@ -2,10 +2,10 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16 (Areas 17–19), 17, 20, 21, 22, 23, 26, 27, **29 (Area 16 — Relational Address and Respect Law)**, 30, 31, 37 (Area 2.3 — fourteen-section template), 39 (Behavioral Synthesis Law)
 **Ledger Type:** Hero — Co-Equal Protagonist
-**First Area Appearance:** Not yet established — to be defined in prose
+**First Area Appearance:** 1.1.1.001 (written notice only; off-page)
 **First On-Page Appearance:** Not yet established — to be defined in prose
 **Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -290,7 +290,7 @@ Aeries can shift between three forms:
 **Allies, Tier 1 (closest):** OPEN-AREA
 **Allies, Tier 2 (those who fight alongside):** OPEN-AREA (author-permitted correction, 2026-12-12)
 **Notable NPCs in Relational Web:** The Court he keeps, named below (Tier D rows of `ledger-character-side/_tier-d.md`)
-**Aegon's lodging, and his voice:** Varys knows his voice well, from having sat across a table from it often. His son lodges in Azorion for the school term as a guest of Varys's house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1).
+**Aegon's lodging, and his voice:** Varys knows his voice well, from having sat across a table from it often. His son lodges in Azorion for the school term as a guest of Varys's house (the Chapter Spec's settled answer, carried from Novel-Part Spec 1.1.1). Confirmed in Aeries’s notice (1.1.1.001).
 **Address ruling (author, 2026-10-18; Chapter Spec 1.1.1.005, Settled):** "Sire" and "Madam" in a private setting, "Your Majesty" in a public setting, birth names, bare rank nouns, no wind-names. The acknowledgment and the error row that made "Your Majesty" from an official a CRITICAL error are set aside. The address blocks of this Section 7 below are written to the ruling (author-permitted correction, 2026-12-12).
 **The Court he keeps:** Ranulf Skeld, steward; the Stone Vigil's watch at the Landing Stone, Gudrun Nyland and Leif Bakke among them; and Lieutenant Dagmar Sund of the Windward Host's Ridgewatch detachment. The Court is held in the open at the Stone Ring, the Court's stones; nothing is written and the record is the people who heard.
 
@@ -437,6 +437,8 @@ The Gale spoken acknowledgment and its completions (the name given back, the wor
 
 ## Section 9 — Narrative Role and Arc Status (B/L)
 
+**First Chapter record (1.1.1.001):** His written notice reaches Varys unsealed by Gale courier flight to the relay and then by wire. It reports that Aegon lodges with Varys as a school-term guest and remains unawakened; Ivo has no further word. Aeries is not physically present and his level is not disclosed.
+
 **Hero Arc Phase (Part 17):** Initial State
 **Arc Driving Question (Part 17 Area 6.2):** Not yet established — to be defined in prose
 **Current Narrative Struggle Tier (Part 17):** Not yet established — to be defined in prose
@@ -490,6 +492,7 @@ The Gale spoken acknowledgment and its completions (the name given back, the wor
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.001 | His written notice reaches Varys unsealed by Gale courier flight to the relay and then by wire. It reports that Aegon lodges with Varys as a school-term guest and remains unawakened; Ivo has no further word. Aeries is not physically present and his level is not disclosed. | 24, 29 | 7, 9 |
 
 ---
 
