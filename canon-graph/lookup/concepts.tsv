@@ -8072,7 +8072,7 @@ B39-L13-MASK-99 One degree relaxed in lower town	stated-at	.claude/story-memory/
 B39-L13-MASK-99 THE SMALLER MAN signature	stated-at	.claude/story-memory/ledger-character-hero/bison.md:48
 B39-L13-MASK-99 The Warm Hearth (immutable signature)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:753
 B39-L13-MASK-99 The Warm Hearth (immutable)	stated-at	.claude/story-memory/ledger-character-hero/valia.md:1009
-B39-L13-MASK-99 answers below his understanding	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:331
+B39-L13-MASK-99 answers below his understanding	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
 B39-L13-MASK-99 certain in public, uncertain in private	references CP-2 certainty performance	.claude/story-memory/ledger-character-side/kellan-rothe.md:643
 B39-L13-MASK-99 certain in public, uncertain in private	stated-at	.claude/story-memory/ledger-character-side/kellan-rothe.md:643
 B39-L13-MASK-99 mask shown both sides (owed, OPEN)	implements Rule 39.17.1.1 mask shown both sides	.claude/story-memory/ledger-character-side/bramwell-cog.md:859
@@ -9345,8 +9345,8 @@ B39-L36-OFFREG-99 off-register allowance	stated-at	.claude/story-memory/ledger-c
 B39-L36-OFFREG-99 off-register allowance: true works emergency	references B39-L15-DEGRADE-99 (context code)	.claude/story-memory/ledger-character-side/bramwell-cog.md:849
 B39-L36-OFFREG-99 off-register allowance: true works emergency	references B39-L21-PANIC-99 (context code)	.claude/story-memory/ledger-character-side/bramwell-cog.md:849
 B39-L36-OFFREG-99 off-register allowance: true works emergency	stated-at	.claude/story-memory/ledger-character-side/bramwell-cog.md:849
-B39-L36-OFFREG-99 reserved for Chapter 008	references Part 39 Character Behavioral Synthesis Law (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:195
-B39-L36-OFFREG-99 reserved for Chapter 008	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:195
+B39-L36-OFFREG-99 reserved for Chapter 008	references Part 39 Character Behavioral Synthesis Law (inferred)	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+B39-L36-OFFREG-99 reserved for Chapter 008	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
 B39-L36-OFFREG-99 single off-register act	references Olympus	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:311
 B39-L36-OFFREG-99 single off-register act	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:311
 B39-L36-OFFREG-99 — One off-register act per Section (Rule 39.40.2.4)	references Evolution 11 ADD — Chapter 008 unwatched hour exception; each father identified by relation as placing his son's seal	.claude/story-memory/ledger-character-hero/bison.md:1064
@@ -25906,14 +25906,14 @@ Ledger step 2026-10-17 made aster-house, foundation yard, max-pryce	references A
 Ledger step 2026-10-17 made aster-house, foundation yard, max-pryce	references Max Pryce	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:559
 Ledger step 2026-10-17 made aster-house, foundation yard, max-pryce	references Nine Halls	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:559
 Ledger step 2026-10-17 made aster-house, foundation yard, max-pryce	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:559
-Ledger work owed at the one Gate 2	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	references Alder Bridge	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	references ledger-character-side/_tier-d.md	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	references ledger-named-items register	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	shares_data_with Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	shares_data_with Hercules	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
-Ledger work owed at the one Gate 2	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:680
+Ledger work owed at the one Gate 2	cites Part 28 Novel Creative Flexibility Law	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	references /create-chapter	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	references Alder Bridge	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	references ledger-character-side/_tier-d.md	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	references ledger-named-items register	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	shares_data_with Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	shares_data_with Hercules	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Ledger work owed at the one Gate 2	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
 Ledger written at Gate 2 after CONFIRM WRITE (Rule 41.9.4.1)	references Current Position block, six fields (Rule 41.9.4.3)	.claude/skills/worlds-calendar-law/SKILL.md:404
 Ledger written at Gate 2 after CONFIRM WRITE (Rule 41.9.4.1)	shares_data_with Calendar ledger ledger-worlds-calendar/_index.md, 21st folder (Rules 41.9.1.1-2)	.claude/skills/worlds-calendar-law/SKILL.md:404
 Ledger written at Gate 2 after CONFIRM WRITE (Rule 41.9.4.1)	stated-at	.claude/skills/worlds-calendar-law/SKILL.md:404
@@ -30422,10 +30422,10 @@ Open-author items: hearing entry words, Tribunal address, perimeter members	refe
 Open-author items: hearing entry words, Tribunal address, perimeter members	stated-at	.claude/story-memory/ledger-character-hero/aalia.md:421
 Open-field marker legend (ASKED, DERIVED, AUTHOR-PENDING, MARKED SLOT)	stated-at	.claude/story-memory/ledger-society-information/_index.md:31
 Open-ring promise, courier-flights and night flight dropped	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:569
-Open: Aegon position registry row	references Aegon	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:598
-Open: Aegon position registry row	references Chapter 001 The Capital Waking	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:598
-Open: Aegon position registry row	references ledger-worlds-location/_index.md	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:598
-Open: Aegon position registry row	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:598
+Open: Aegon position registry row	references Aegon	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Open: Aegon position registry row	references Chapter 001 The Capital Waking	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Open: Aegon position registry row	references ledger-worlds-location/_index.md	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
+Open: Aegon position registry row	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
 Open: Basketscreen as a debut in Area 03	references Basketscreen	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1143
 Open: Basketscreen as a debut in Area 03	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:1143
 Open: Bison's first named move (Wind move)	references Bison	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:599
@@ -50617,7 +50617,7 @@ ledger-worlds-kingdom-state	stated-at	.claude/story-memory/phase-section-part-ch
 ledger-worlds-kingdom-state/azure-sky-kingdom.md (governance structure)	stated-at	.claude/story-memory/ledger-manuals/_index.md:136
 ledger-worlds-kingdom-state/azure-sky-kingdom.md (technology tier)	stated-at	.claude/story-memory/ledger-character-side/ossian-kade.md:164
 ledger-worlds-location	stated-at	.claude/skills/worlds-location-law/SKILL.md:829
-ledger-worlds-location/_index.md	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:598
+ledger-worlds-location/_index.md	stated-at	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md
 ledger-worlds-location/aerie-palace.md	stated-at	.claude/story-memory/ledger-people-society-faction/gale-kingdom-state.md:109
 ledger-worlds-location/gale-kingdom.md	stated-at	.claude/story-memory/ledger-people-society-faction/gale-kingdom-state.md:87
 ledger-worlds-location/greenhollow-cross.md	stated-at	.claude/skills/narration-novel-macro-story-law/SKILL.md:59
