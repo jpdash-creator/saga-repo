@@ -1,0 +1,1579 @@
+{
+  "nodes": [
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_gate_1_routed_reads",
+      "label": "Gate 1 Routed Source Reads",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 190",
+      "rationale": "Author ruling (2026-12-14) routing Gate 1 scene and check reads through canon manifest and index, expanding to whole documents on rule conflict, unresolved reference, or affecting canon change."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_full_canon_named_result_check",
+      "label": "Full-Canon Named-Result Check",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 199",
+      "rationale": "Every first full audit evaluates all applicable Parts (2-33 and 35-45) by name as Triggered, Not Triggered, or N/A; silent omission is a POST-AUDIT FAIL."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_one_area_per_invocation",
+      "label": "One-Area-Per-Invocation Rule",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 202",
+      "rationale": "Binds the Area pipeline (/next-area, /revise-area) to never batch multiple Areas through one Gate 1 to Gate 2 pass; whole-chapter commands are a separate lawful path."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_pre_area_read_mandate",
+      "label": "Pre-Area Read Mandate",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 209",
+      "rationale": "Requires re-reading all governing Parts, relevant ledgers, and the preceding Area in full before drafting under files-only discipline."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_correction_protocol",
+      "label": "Correction Protocol Loop",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 215",
+      "rationale": "Acknowledge -> Prioritize -> Revise -> Re-Audit -> Iterate on any FAIL; terminates only on Clean Audit or Irreconcilable Conflict."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "label": "Numeric Reading Is Information Not FAIL",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 218",
+      "rationale": "Countable elements in Checks #19, #16, and #20 are guide posts rather than blocking FAILs; Check #10 Area size limit (1,280-2,400 words) is the one structural word-count limit."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_own_signature_author_ruling",
+      "label": "Own-Signature Voice Departure Author Ruling",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 225",
+      "rationale": "Every departure from a speaker's recorded voice (16-G, Part 29 Rule 29.4.4.2) goes to the author to rule as an Evolution Entry under Part 43 or a slip to revise."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_no_agent_impossibility_declaration",
+      "label": "No Agent Declaration of Diminishing Returns or Structural Impossibility",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 226"
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_divergent_audit_stop",
+      "label": "Divergent Audit Verdicts Stop Loop",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 229"
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "label": "Loop Revises New Area Only",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 234",
+      "rationale": "No agent edits a written Area file directly; earlier-Area flow fixes require author approval and /revise-area, discarding the pending draft as [SKIP WRITE]."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_forced_read_discipline_manifest_reread_rule",
+      "label": "Canon Manifest Three-Checkpoint Physical Re-Read Rule",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 6",
+      "rationale": "Anti-hallucination rule requiring physical disk re-read of canon manifest JSON files at Pre-Area Read, Gate 1 Audit Pass, and Gate 2 Audit Pass."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_forced_read_discipline_spec_read_exception",
+      "label": "Per-Area Spec Read Exception (Part 38 Rule 9.9.2)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 31",
+      "rationale": "Per-Area agents read the Chapter Spec in full and only header/closing-state blocks of Novel-Part Spec, skipping Section Spec because Chapter Spec carries needed items."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+      "label": "Verified-Read Cache (Canon Amendment 2026-12-23)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 133",
+      "rationale": "Governs when a prior completed read may satisfy a Gate 1 or Gate 2 source obligation while keeping Gate 1 and Gate 2 independent."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_forced_read_discipline_blob_verification_rule",
+      "label": "Git Blob and Index Verification for Cache Hits",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 155",
+      "rationale": "Requires exact repo-relative path, matching HEAD blob and on-disk git hash-object bytes, clean index, and complete inclusive line coverage; never carries certification across blob changes."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_forced_read_discipline_whole_source_reread_trigger",
+      "label": "Possible FAIL or Check #21 Whole-Source Reread",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 164",
+      "rationale": "Any possible FAIL or Check #21 author question forces a direct whole-source reread of every implicated document before reporting."
+    },
+    {
+      "id": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_record_schema",
+      "label": "Verified-Read JSON Batch Record and Invalidation Schema",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 173",
+      "rationale": "Append-only JSON batches stored under .claude/story-memory/verified-reads/ch<NNN>/ and archived in Bot memory files/verified-reads/ch<NNN>/ after Chapter Gate 2."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "label": "Hero Character Ledger Index",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 1",
+      "rationale": "Registry of all 8 co-equal protagonist hero ledgers using the 14-section Character Ledger Template (Part 37 Area 2.3)."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero__index_mandatory_update_triggers",
+      "label": "Hero Ledger Mandatory Update Triggers",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero__index_cs_ts_tracking",
+      "label": "CS%/TS% Synergy Tracking",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero__index_phase_1_end_state_levels",
+      "label": "Phase 1 End-State Power Levels (Locked Canon)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero__index_marker_legend",
+      "label": "Hero Ledger Marker Legend ([ASKED], [DERIVED], [AUTHOR-PENDING], [MARKED SLOT])",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_bison_ledger",
+      "label": "Bison Hero Ledger",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_bison_ch002_events",
+      "label": "Bison Chapter 1.1.1.002 Canon Events",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 683"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_bison_current_condition",
+      "label": "Bison Current Condition (Section 13)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1277"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "label": "Bison Evolution Entries (Section 14, Entries 1-13)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1300",
+      "rationale": "Append-only Part 43 evolution log covering folded-away concealment habits (still water, coat, gloves), village speech ease, beast-fight exuberance, Chapter 8 unwatched hour disclosure, and voice-as-traits-with-range."
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_hercules_ledger",
+      "label": "Hercules Hero Ledger",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_hercules_ch002_events",
+      "label": "Hercules Chapter 1.1.1.002 Canon Events",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 564"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_hercules_current_condition",
+      "label": "Hercules Current Condition (Section 13)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 1172"
+    },
+    {
+      "id": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "label": "Hercules Evolution Entries (Section 14, Entries 1-14)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 1195",
+      "rationale": "Append-only Part 43 evolution log covering dry teasing of Bison, village speech ease, beast-fight exuberance, Chapter 8 unwatched hour disclosure and reversion trigger, voice-as-traits-with-range, and multi-weapon class correction."
+    },
+    {
+      "id": "command_next_area",
+      "label": "/next-area",
+      "file_type": "code",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 202"
+    },
+    {
+      "id": "command_revise_area",
+      "label": "/revise-area",
+      "file_type": "code",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 202"
+    },
+    {
+      "id": "command_create_chapter",
+      "label": "/create-chapter",
+      "file_type": "code",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 205"
+    },
+    {
+      "id": "command_revise_chapter",
+      "label": "/revise-chapter",
+      "file_type": "code",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 205"
+    },
+    {
+      "id": "command_redraft_area",
+      "label": "/redraft-area",
+      "file_type": "code",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 244"
+    },
+    {
+      "id": "command_redraft_chapter",
+      "label": "/redraft-chapter",
+      "file_type": "code",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 244"
+    },
+    {
+      "id": "check_4",
+      "label": "Check #4 (Dialogue Pattern Rule)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 223"
+    },
+    {
+      "id": "check_10",
+      "label": "Check #10 (Area Size Limit)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 221"
+    },
+    {
+      "id": "check_16",
+      "label": "Check #16 (Craft and Flow Dimensions)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 219"
+    },
+    {
+      "id": "check_17",
+      "label": "Check #17 (Entity Naming)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 223"
+    },
+    {
+      "id": "check_19",
+      "label": "Check #19 (Countable Elements)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 218"
+    },
+    {
+      "id": "check_20",
+      "label": "Check #20 (Count Elements)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 220"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21 (Author Consultation Question)",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 164"
+    },
+    {
+      "id": "agent_continuity_checker",
+      "label": "Continuity Checker",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 12"
+    },
+    {
+      "id": "agent_area_maker",
+      "label": "Area Maker",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "agent_area_scorer",
+      "label": "Area Scorer",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "agent_outline_planner",
+      "label": "Outline Planner",
+      "file_type": "concept",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "part_2",
+      "label": "Part 2",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 222"
+    },
+    {
+      "id": "part_3",
+      "label": "Part 3",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "part_6",
+      "label": "Part 6",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_6_area_12",
+      "label": "Part 6 Area 12 (Move Substrate Taxonomy)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_16",
+      "label": "Part 16 (Hybrid/Bipedal/Other Sentient Governance)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_17",
+      "label": "Part 17 (Main Character / Hero Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_17_area_6_3",
+      "label": "Part 17 Area 6.3 (Mandatory Update Triggers)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 212"
+    },
+    {
+      "id": "part_28_area_4_6",
+      "label": "Part 28 Area 4.6",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 212"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29 (Speech Register Law)",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 225"
+    },
+    {
+      "id": "part_30",
+      "label": "Part 30 (Novel Macro Story Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_31",
+      "label": "Part 31 (CS%/TS% Synergy Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "part_31_area_21",
+      "label": "Part 31 Area 21 (CS%/TS% Tracking)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_33",
+      "label": "Part 33 (Weapon Classification)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 1216"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37 (Ledger Architecture)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_37_area_2_1",
+      "label": "Part 37 Area 2.1 (Current Condition Detailed Form)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1279"
+    },
+    {
+      "id": "part_37_area_2_3",
+      "label": "Part 37 Area 2.3 (14-Section Character Ledger Template)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_37_area_5",
+      "label": "Part 37 Area 5 (OPEN-AREA / OPEN-AUTHOR Markers)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_38",
+      "label": "Part 38 (Spec Read Governance)",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "source_location": "§ line 32"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 (Behavioral Signature / Synthesis Law)",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 220"
+    },
+    {
+      "id": "part_39_area_43_3",
+      "label": "Part 39 Area 43.3",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 220"
+    },
+    {
+      "id": "part_41",
+      "label": "Part 41",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 687"
+    },
+    {
+      "id": "part_43",
+      "label": "Part 43 (Character Evolution Law)",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 225"
+    },
+    {
+      "id": "part_45",
+      "label": "Part 45",
+      "file_type": "document",
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "source_location": "§ line 200"
+    },
+    {
+      "id": "entity_varys",
+      "label": "Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 31"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 32"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_aeries",
+      "label": "Aeries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 34"
+    },
+    {
+      "id": "entity_aalia",
+      "label": "Aalia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_aegon",
+      "label": "Aegon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "entity_hercules",
+      "label": "Hercules",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 37"
+    },
+    {
+      "id": "entity_bison",
+      "label": "Bison",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_world_tree",
+      "label": "World Tree",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_olympus_suppression_seal",
+      "label": "Olympus Suppression Seal",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "source_location": "§ line 37"
+    },
+    {
+      "id": "entity_olympus",
+      "label": "Olympus",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1318"
+    },
+    {
+      "id": "entity_minotaur",
+      "label": "Minotaur",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "entity_lowen",
+      "label": "Lowen",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 689"
+    },
+    {
+      "id": "entity_neot",
+      "label": "Neot",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 687"
+    },
+    {
+      "id": "entity_newlyn",
+      "label": "Newlyn",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 687"
+    },
+    {
+      "id": "entity_ebrel",
+      "label": "Ebrel",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 568"
+    },
+    {
+      "id": "entity_greenhollow_cross",
+      "label": "Greenhollow Cross",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1284"
+    },
+    {
+      "id": "entity_hedge_well",
+      "label": "Hedge Well",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "source_location": "§ line 568"
+    },
+    {
+      "id": "entity_battering_frame",
+      "label": "Battering Frame",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1315"
+    },
+    {
+      "id": "entity_cutting_whirl",
+      "label": "Cutting Whirl",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1315"
+    },
+    {
+      "id": "entity_nandi",
+      "label": "Nandi",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "source_location": "§ line 1318"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_gate_1_routed_reads",
+      "target": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_full_canon_named_result_check",
+      "target": "part_45",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_one_area_per_invocation",
+      "target": "command_next_area",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_one_area_per_invocation",
+      "target": "command_revise_area",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_one_area_per_invocation",
+      "target": "command_create_chapter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_one_area_per_invocation",
+      "target": "command_revise_chapter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_pre_area_read_mandate",
+      "target": "part_28_area_4_6",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_correction_protocol",
+      "target": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_correction_protocol",
+      "target": "claude_guardrails_audit_guardrail_audit_gate_law_no_agent_impossibility_declaration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_correction_protocol",
+      "target": "claude_guardrails_audit_guardrail_audit_gate_law_divergent_audit_stop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_correction_protocol",
+      "target": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "check_19",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "check_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "check_20",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "part_39_area_43_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "check_10",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "part_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "check_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_numeric_reading_guide_post",
+      "target": "check_17",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_own_signature_author_ruling",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_own_signature_author_ruling",
+      "target": "part_43",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "target": "command_revise_area",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "target": "command_next_area",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "target": "command_redraft_area",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "target": "command_redraft_chapter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_audit_gate_law_loop_revises_new_area_only",
+      "target": "part_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_manifest_reread_rule",
+      "target": "agent_continuity_checker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_manifest_reread_rule",
+      "target": "check_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_spec_read_exception",
+      "target": "part_38",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_spec_read_exception",
+      "target": "agent_area_maker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_spec_read_exception",
+      "target": "agent_area_scorer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_spec_read_exception",
+      "target": "agent_outline_planner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+      "target": "agent_continuity_checker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+      "target": "claude_guardrails_audit_guardrail_forced_read_discipline_blob_verification_rule",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+      "target": "claude_guardrails_audit_guardrail_forced_read_discipline_whole_source_reread_trigger",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+      "target": "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_record_schema",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_guardrails_audit_guardrail_forced_read_discipline_whole_source_reread_trigger",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "part_37_area_2_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "part_6_area_12",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "part_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "part_17",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_mandatory_update_triggers",
+      "target": "part_17_area_6_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_mandatory_update_triggers",
+      "target": "part_31",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_cs_ts_tracking",
+      "target": "part_31_area_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_phase_1_end_state_levels",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_phase_1_end_state_levels",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_marker_legend",
+      "target": "part_37_area_5",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_marker_legend",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_marker_legend",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_aeries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_aalia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero__index_hero_ledger_index",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_world_tree",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_world_tree",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hercules",
+      "target": "entity_olympus_suppression_seal",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bison",
+      "target": "entity_olympus_suppression_seal",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ledger",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ledger",
+      "target": "entity_minotaur",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ledger",
+      "target": "part_37_area_2_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ch002_events",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ch002_events",
+      "target": "entity_neot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ch002_events",
+      "target": "entity_newlyn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ch002_events",
+      "target": "entity_lowen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_ch002_events",
+      "target": "part_41",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_current_condition",
+      "target": "entity_greenhollow_cross",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_current_condition",
+      "target": "part_37_area_2_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "part_43",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "entity_battering_frame",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "entity_cutting_whirl",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "entity_nandi",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "entity_olympus",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_ledger",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_ledger",
+      "target": "part_37_area_2_3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_ch002_events",
+      "target": "entity_hedge_well",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_ch002_events",
+      "target": "entity_ebrel",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_ch002_events",
+      "target": "entity_lowen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_ch002_events",
+      "target": "part_41",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_current_condition",
+      "target": "entity_greenhollow_cross",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_current_condition",
+      "target": "part_37_area_2_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "part_43",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "part_33",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "part_45",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "entity_olympus",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "entity_olympus_suppression_seal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hercules",
+      "target": "entity_bison",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_character_hero_bison_evolution_entries",
+      "target": "claude_story_memory_ledger_character_hero_hercules_evolution_entries",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md",
+      "weight": 0.85
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_gate_read_verification_chain",
+      "label": "Gate 1 and Gate 2 Routed and Verified-Read Verification Chain",
+      "nodes": [
+        "claude_guardrails_audit_guardrail_audit_gate_law_gate_1_routed_reads",
+        "claude_guardrails_audit_guardrail_forced_read_discipline_manifest_reread_rule",
+        "claude_guardrails_audit_guardrail_forced_read_discipline_verified_read_cache",
+        "claude_guardrails_audit_guardrail_forced_read_discipline_blob_verification_rule"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/guardrails/audit/guardrail-forced-read-discipline.md"
+    },
+    {
+      "id": "hyperedge_hercules_bison_exile_ch002",
+      "label": "Hercules and Bison Exile Cover at Greenhollow Cross (1.1.1.002)",
+      "nodes": [
+        "entity_hercules",
+        "entity_bison",
+        "entity_greenhollow_cross",
+        "entity_olympus_suppression_seal"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-character-hero/bison.md"
+    }
+  ],
+  "coverage": {
+    ".claude/guardrails/audit/guardrail-audit-gate-law.md": 63,
+    ".claude/guardrails/audit/guardrail-forced-read-discipline.md": 120,
+    ".claude/story-memory/ledger-character-hero/_index.md": 43,
+    ".claude/story-memory/ledger-character-hero/bison.md": 72,
+    ".claude/story-memory/ledger-character-hero/hercules.md": 73
+  }
+}

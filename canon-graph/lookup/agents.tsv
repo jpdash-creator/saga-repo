@@ -276,8 +276,8 @@ continuity-checker	cites_agent	.claude/skills/worlds-calendar-law/SKILL.md:416
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/aalia.md:1102
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/aegon.md:1202
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/aeries.md:1094
-continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/bison.md:1321
-continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/hercules.md:1217
+continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/bison.md:1324
+continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/hercules.md:1220
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/valia.md:1226
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/varya.md:1142
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/varys.md:1217
@@ -319,6 +319,14 @@ continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-a
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:563
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:148
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:154
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:1596
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:1613
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3670
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:3683
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:396
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:409
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:934
+continuity-checker	cites_agent	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json:951
 continuity-checker	cites_agent	.claude/tools/reset_story.py:735
 continuity-checker	cites_agent	.codex/agents/continuity-checker.toml:1
 continuity-checker	cites_agent	.codex/agents/continuity-checker.toml:4
@@ -408,8 +416,8 @@ outline-planner	cites_agent	.claude/skills/spec-story-specification-law/SKILL.md
 outline-planner	cites_agent	.claude/skills/spec-story-specification-law/SKILL.md:939
 outline-planner	cites_agent	.claude/skills/spec-story-specification-law/SKILL.md:948
 outline-planner	cites_agent	.claude/skills/worlds-calendar-law/SKILL.md:255
-outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:726
-outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:740
+outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:744
+outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:665
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:824
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:846

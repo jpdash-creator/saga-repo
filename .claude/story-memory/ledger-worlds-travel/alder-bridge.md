@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Entry Type:** Named Infrastructure
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.002
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.1
 
 > **Depth standard.** A proportional entry for a village bridge. The name is kept by the author's ruling of 2026-10-07 (Chapter Spec 1.1.1.002, Settled). The role is from the author's description of Greenhollow Cross (2026-10-06, carried in `ledger-worlds-location/greenhollow-cross.md` §5.6). Nothing here is inferred. What the bridge looks like as a place is carried in `greenhollow-cross.md` §5.8 and is cited here, not copied; this file holds what the bridge does to travellers.
@@ -42,6 +42,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.002 | First use at Greenhollow Cross: grey planks on stone legs, Pasco raises the bar and records the load on his slate. Bison resets a handcart corner at the far exit. No toll terms shown. | 15, 28, 37, 41 | Header; §§3–4 |
 
 ---
 

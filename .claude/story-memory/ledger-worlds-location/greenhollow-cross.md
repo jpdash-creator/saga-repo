@@ -3,8 +3,8 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 22, 25, 28 (Areas 17, 20), 31, 39, 41
 **Location Tier (Part 13 Area 2.1):** Tier 1 — Village (the author's own word, 2026-10-06; a timber and farm village at the border of the Azure Sky Kingdom)
 **Part 13 Classification:** OPEN-AREA — the class is set when a scene first needs it. **MAJOR entity per Part 28 Area 20.4(e)** — author-given name and author-authored description, `consulted` 2026-10-06
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.002
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.2
 
 > **Depth standard.** The author's own description of 2026-10-06 is adopted as this place's canon description and is carried word for word in Section 1 and in §5.2 to §5.7; it replaces the compact Settled summary in Chapter Spec 1.1.1.002 (the ledger governs from here). Every axis that has not been set is recorded as not established rather than filled. **Nothing here is inferred.**
@@ -67,6 +67,7 @@ Greenhollow Cross stands at the very edge of a great forest, where the last tree
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.002 | First use: Hedge Well water goes to the baker; the crossing shows Alder Bridge, Rowantree Inn and Longsaw Mill at work. The grist mill yard fills the seed cart; the lane stop and worn axle leave the cart at the wheelwright's, so seed goes by hand to the outer strip. Hedge, ditch, log slide, timber track and high ground appear from the fields. | 13, 15, 28, 37, 41 | Header; §§4, 5.2–5.10 |
 
 ---
 

@@ -1,0 +1,6796 @@
+{
+  "chapter": "1.1.1.002",
+  "session": "chapter-002-create-gate2",
+  "date": "2026-12-23",
+  "baseline": "6a5b6758bbc885776d5aad3585ada0d53bacaf43",
+  "gate2_ledger_commit": "c8b4f446d68015f1f559c311b3a41f68ec7d6553",
+  "cdl2_commit": "ae4104f63a59115c9452123c5f73d30f9e62815c",
+  "author_rulings": [
+    {
+      "scope": "Area 01 hero visibility",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+    },
+    {
+      "scope": "Area 05 planting",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+    },
+    {
+      "scope": "A — Neot",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+    },
+    {
+      "scope": "B — Newlyn",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+    },
+    {
+      "scope": "C — first readings",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+    },
+    {
+      "scope": "D — bridge look",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Defer the look; Chapter 008 returns to it as theme only."
+    },
+    {
+      "scope": "E — forms of address",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Drop Carter and Miller; use bare first names or no address."
+    },
+    {
+      "scope": "[CONFIRM WRITE]",
+      "author": "Jyoti",
+      "date": "2026-12-23",
+      "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+    }
+  ],
+  "gate2_changed_ledger_paths": [
+    {
+      "path": ".claude/story-memory/ledger-character-hero/_index.md",
+      "old_blob_sha": "7bf05a56e76d188202ee107d672886dff73e91c9",
+      "new_blob_sha": "a61b31dcce88923d7ec3f9e34724f355fef96659",
+      "changed_ranges": [
+        [
+          37,
+          38
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/bison.md",
+      "old_blob_sha": "baee4c105bba599abbee5513810d6514d7d9654a",
+      "new_blob_sha": "37b5168143ea0f681df2abcbb3f0337bf6480c29",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          687,
+          689
+        ],
+        [
+          1284,
+          1284
+        ],
+        [
+          1294,
+          1294
+        ],
+        [
+          1311,
+          1311
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "old_blob_sha": "42f96455840ca3d8c83272e79fee2d46ad518bdf",
+      "new_blob_sha": "477f065a061b5e933bee4b366e2ad7fdaedf36c4",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          568,
+          570
+        ],
+        [
+          1179,
+          1179
+        ],
+        [
+          1189,
+          1189
+        ],
+        [
+          1205,
+          1205
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+      "old_blob_sha": "52c2581f7b32767a0e0f5430c3d4ffef5e1bbf4d",
+      "new_blob_sha": "9408f00b7c28a00d170115a22911aff28ca5aef2",
+      "changed_ranges": [
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          41
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-named-items/_index.md",
+      "old_blob_sha": "4d78580b36c5b8eb14efedb8e3af6844a5ac8fc1",
+      "new_blob_sha": "369bc5a849bdd2ccb443d9b986d5aaa7cb72a0ba",
+      "changed_ranges": [
+        [
+          126,
+          126
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "old_blob_sha": "e7cb602503c430d9c088f514994bdac8b3d657a6",
+      "new_blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "changed_ranges": [
+        [
+          66,
+          66
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          236,
+          238
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "old_blob_sha": "5600c3f7b210555962f8ba8c48ae8490d79b8d43",
+      "new_blob_sha": "564270e2c5404c7c58be5b570d588ae4fc7988db",
+      "changed_ranges": [
+        [
+          83,
+          88
+        ],
+        [
+          140,
+          141
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+      "old_blob_sha": "dbc6f2daee88ea08d4ad41d4817caa6d17f29505",
+      "new_blob_sha": "86df1b59fd43cd1203588ecb7333b6e1ba336d18",
+      "changed_ranges": [
+        [
+          6,
+          7
+        ],
+        [
+          70,
+          70
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+      "old_blob_sha": "afddb848569353fed52cb1afb624745a1ba2eff1",
+      "new_blob_sha": "e1af198373666fefc1aa9365cb33fdc89bbdaa90",
+      "changed_ranges": [
+        [
+          6,
+          7
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          114,
+          114
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/_index.md",
+      "old_blob_sha": "a4ad61684ca95f25c7d56832218fd2ee7733591b",
+      "new_blob_sha": "a9b48acdac5febb09069ad9d9f20cd70f01b6743",
+      "changed_ranges": [
+        [
+          75,
+          75
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+      "old_blob_sha": "15181a7c5f87569f81a0c57c5929af697f3e8439",
+      "new_blob_sha": "6d8572f829cfbb888d067e8c595fd546b3a8425c",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          45,
+          45
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "old_blob_sha": "dc08dea7b71ab239a8044577112b4aaebc2cac80",
+      "new_blob_sha": "544112ed3799ac7ac86e8588bac4643d1012fb11",
+      "changed_ranges": [
+        [
+          94,
+          94
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          108,
+          108
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "old_blob_sha": "70eb2f5b900d1179e7dfa54fca8da4b7c50d3b91",
+      "new_blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "changed_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "old_blob_sha": "3d99f198a325c93aa333a00e501ccdce226c9a35",
+      "new_blob_sha": "5b518341f93c4aa28ebf7f30de73efe53c6a6bfc",
+      "changed_ranges": [
+        [
+          77,
+          87
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          113,
+          116
+        ],
+        [
+          126,
+          132
+        ],
+        [
+          134,
+          136
+        ],
+        [
+          184,
+          184
+        ]
+      ]
+    }
+  ],
+  "records": [
+    {
+      "path": ".claude/agents/continuity-checker.md",
+      "blob_sha": "8ee50c0ba9fa043449b3d17605634800626df4c1",
+      "ranges": [
+        [
+          1,
+          425
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/agents/continuity-checker.md",
+          "lines": [
+            [
+              1,
+              425
+            ]
+          ],
+          "finding": "`1–425` (routed Gate 1 + 24-check defs) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 155,
+        "note": "`1–425` (routed Gate 1 + 24-check defs) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "blob_sha": "fe0d6b1efb6bab0a7698729110a15d5de11aaa38",
+      "ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+          "lines": [
+            [
+              1,
+              217
+            ]
+          ],
+          "finding": "`1–217` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 156,
+        "note": "`1–217` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "blob_sha": "4ca81a6fb1cf37572797e6ad12b1b8dbde66419e",
+      "ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+          "lines": [
+            [
+              1,
+              114
+            ]
+          ],
+          "finding": "`1–114` (routed 24-check law) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 157,
+        "note": "`1–114` (routed 24-check law) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/commands/create-chapter.md",
+      "blob_sha": "e18676c3246097e168aad8c2f663072746988562",
+      "ranges": [
+        [
+          1,
+          237
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/commands/create-chapter.md",
+          "lines": [
+            [
+              1,
+              237
+            ]
+          ],
+          "finding": "`1–237` (routed Gate 1 & word-band rules) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 158,
+        "note": "`1–237` (routed Gate 1 & word-band rules) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/domain-map.json",
+      "blob_sha": "036233a8f39c684e6f8b190839f171135ec563a8",
+      "ranges": [
+        [
+          1,
+          272
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/domain-map.json",
+          "lines": [
+            [
+              1,
+              272
+            ]
+          ],
+          "finding": "`1–272` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 159,
+        "note": "`1–272` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/ledger-architecture-map.json",
+      "blob_sha": "ab07f4c179e75e50cec60d9cb6ae6f2f8a86f94b",
+      "ranges": [
+        [
+          1,
+          163
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/ledger-architecture-map.json",
+          "lines": [
+            [
+              1,
+              163
+            ]
+          ],
+          "finding": "`1–163` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 160,
+        "note": "`1–163` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "blob_sha": "dc08dea7b71ab239a8044577112b4aaebc2cac80",
+      "ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+          "lines": [
+            [
+              1,
+              116
+            ]
+          ],
+          "finding": "`1–116` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 161,
+        "note": "`1–116` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "544112ed3799ac7ac86e8588bac4643d1012fb11",
+      "changed_ranges": [
+        [
+          94,
+          94
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          108,
+          108
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+      "blob_sha": "b78fdf9efea7b47b237437d4fc1037deab0633ab",
+      "ranges": [
+        [
+          1,
+          60
+        ],
+        [
+          246,
+          270
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+          "lines": [
+            [
+              1,
+              60
+            ],
+            [
+              246,
+              270
+            ]
+          ],
+          "finding": "`1–60`, `246–270` (header + closing-state) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 162,
+        "note": "`1–60`, `246–270` (header + closing-state) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "70eb2f5b900d1179e7dfa54fca8da4b7c50d3b91",
+      "ranges": [
+        [
+          1,
+          740
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              740
+            ]
+          ],
+          "finding": "`1–740` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 163,
+        "note": "`1–740` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "changed_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ]
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
+      "blob_sha": "d23902f633cd7a5615909c14f24cd33c21353bf8",
+      "ranges": [
+        [
+          1,
+          260
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
+          "lines": [
+            [
+              1,
+              260
+            ]
+          ],
+          "finding": "`1–260` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 164,
+        "note": "`1–260` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "e7cb602503c430d9c088f514994bdac8b3d657a6",
+      "ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+          "lines": [
+            [
+              1,
+              100
+            ]
+          ],
+          "finding": "`1–100` (Current Position, Epoch, Months) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 165,
+        "note": "`1–100` (Current Position, Epoch, Months) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "changed_ranges": [
+        [
+          66,
+          66
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          236,
+          238
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+      "blob_sha": "52c2581f7b32767a0e0f5430c3d4ffef5e1bbf4d",
+      "ranges": [
+        [
+          1,
+          48
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+          "lines": [
+            [
+              1,
+              48
+            ]
+          ],
+          "finding": "`1–48` (header + all Ch 002 Tier D rows `L29–L41`) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 166,
+        "note": "`1–48` (header + all Ch 002 Tier D rows `L29–L41`) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "9408f00b7c28a00d170115a22911aff28ca5aef2",
+      "changed_ranges": [
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          41
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-named-items/_index.md",
+      "blob_sha": "4d78580b36c5b8eb14efedb8e3af6844a5ac8fc1",
+      "ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-named-items/_index.md",
+          "lines": [
+            [
+              1,
+              129
+            ]
+          ],
+          "finding": "`1–129` (register + `*Thornweft*` `L126`) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 167,
+        "note": "`1–129` (register + `*Thornweft*` `L126`) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "369bc5a849bdd2ccb443d9b986d5aaa7cb72a0ba",
+      "changed_ranges": [
+        [
+          126,
+          126
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+      "blob_sha": "15181a7c5f87569f81a0c57c5929af697f3e8439",
+      "ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+          "lines": [
+            [
+              1,
+              53
+            ]
+          ],
+          "finding": "`1–53` (full) | Direct | Complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 168,
+        "note": "`1–53` (full) | Direct | Complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "6d8572f829cfbb888d067e8c595fd546b3a8425c",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          45,
+          45
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "blob_sha": "42f96455840ca3d8c83272e79fee2d46ad518bdf",
+      "ranges": [
+        [
+          1145,
+          1210
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+          "lines": [
+            [
+              1145,
+              1210
+            ]
+          ],
+          "finding": "`1145–1210` (Sections 12–14) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 169,
+        "note": "`1145–1210` (Sections 12–14) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "477f065a061b5e933bee4b366e2ad7fdaedf36c4",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          568,
+          570
+        ],
+        [
+          1179,
+          1179
+        ],
+        [
+          1189,
+          1189
+        ],
+        [
+          1205,
+          1205
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/bison.md",
+      "blob_sha": "baee4c105bba599abbee5513810d6514d7d9654a",
+      "ranges": [
+        [
+          1250,
+          1315
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/bison.md",
+          "lines": [
+            [
+              1250,
+              1315
+            ]
+          ],
+          "finding": "`1250–1315` (Sections 12–14) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 170,
+        "note": "`1250–1315` (Sections 12–14) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "37b5168143ea0f681df2abcbb3f0337bf6480c29",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          687,
+          689
+        ],
+        [
+          1284,
+          1284
+        ],
+        [
+          1294,
+          1294
+        ],
+        [
+          1311,
+          1311
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+      "blob_sha": "dbc6f2daee88ea08d4ad41d4817caa6d17f29505",
+      "ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+          "lines": [
+            [
+              1,
+              80
+            ]
+          ],
+          "finding": "`1–80` (Sections 1–5.1) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 171,
+        "note": "`1–80` (Sections 1–5.1) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "86df1b59fd43cd1203588ecb7333b6e1ba336d18",
+      "changed_ranges": [
+        [
+          6,
+          7
+        ],
+        [
+          70,
+          70
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+      "blob_sha": "afddb848569353fed52cb1afb624745a1ba2eff1",
+      "ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+          "lines": [
+            [
+              1,
+              80
+            ]
+          ],
+          "finding": "`1–80` (Sections 1–5.1) | Direct | Complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-continuity",
+        "mode": "direct",
+        "report": "ch002-gate1-continuity-report.md",
+        "report_line": 172,
+        "note": "`1–80` (Sections 1–5.1) | Direct | Complete (routed)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "e1af198373666fefc1aa9365cb33fdc89bbdaa90",
+      "changed_ranges": [
+        [
+          6,
+          7
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          114,
+          114
+        ]
+      ]
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
+      "blob_sha": "d23902f633cd7a5615909c14f24cd33c21353bf8",
+      "ranges": [
+        [
+          1,
+          260
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 001 - The Capital Waking.md",
+          "lines": [
+            [
+              1,
+              260
+            ]
+          ],
+          "finding": "1–260 of 260 | Full"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 92,
+        "note": "1–260 of 260 | Full",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "70eb2f5b900d1179e7dfa54fca8da4b7c50d3b91",
+      "ranges": [
+        [
+          1,
+          740
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              740
+            ]
+          ],
+          "finding": "1–740 of 740 | Full"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 93,
+        "note": "1–740 of 740 | Full",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "changed_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ]
+    },
+    {
+      "path": ".claude/commands/create-chapter.md",
+      "blob_sha": "e18676c3246097e168aad8c2f663072746988562",
+      "ranges": [
+        [
+          1,
+          412
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/commands/create-chapter.md",
+          "lines": [
+            [
+              1,
+              412
+            ]
+          ],
+          "finding": "1–412 of 464 | Scoped (Preconditions, Parallel orchestration, Sequence Steps 0–10 incl. Gate 1)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 94,
+        "note": "1–412 of 464 | Scoped (Preconditions, Parallel orchestration, Sequence Steps 0–10 incl. Gate 1)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/quality/guardrail-tier0-narrative-quality.md",
+      "blob_sha": "d75bd8336d86639473412ceae8e33d3136a04ec6",
+      "ranges": [
+        [
+          1,
+          113
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/quality/guardrail-tier0-narrative-quality.md",
+          "lines": [
+            [
+              1,
+              113
+            ]
+          ],
+          "finding": "1–113 of 113 | Full"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 95,
+        "note": "1–113 of 113 | Full",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "blob_sha": "4ca81a6fb1cf37572797e6ad12b1b8dbde66419e",
+      "ranges": [
+        [
+          60,
+          139
+        ],
+        [
+          355,
+          414
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+          "lines": [
+            [
+              60,
+              139
+            ],
+            [
+              355,
+              414
+            ]
+          ],
+          "finding": "60–139, 355–414 of 415 | Scoped (Area flow review & Whole-Chapter Gate 1)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 96,
+        "note": "60–139, 355–414 of 415 | Scoped (Area flow review & Whole-Chapter Gate 1)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/agents/continuity-checker.md",
+      "blob_sha": "8ee50c0ba9fa043449b3d17605634800626df4c1",
+      "ranges": [
+        [
+          130,
+          199
+        ],
+        [
+          515,
+          564
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/agents/continuity-checker.md",
+          "lines": [
+            [
+              130,
+              199
+            ],
+            [
+              515,
+              564
+            ]
+          ],
+          "finding": "130–199, 515–564 of 815 | Scoped (Whole-Chapter Gate 1 & 16-J flow review)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 97,
+        "note": "130–199, 515–564 of 815 | Scoped (Whole-Chapter Gate 1 & 16-J flow review)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/skills/narration-novel-thematic-law/SKILL.md",
+      "blob_sha": "d65be58e86db92d2bb20bb2ada37fecdfb2c238f",
+      "ranges": [
+        [
+          748,
+          842
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-novel-thematic-law/SKILL.md",
+          "lines": [
+            [
+              748,
+              842
+            ]
+          ],
+          "finding": "748–842 of 1782 | Scoped (Dimension 16-J, 16-K, 16.3–16.4)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-flow",
+        "mode": "direct",
+        "report": "ch002-gate1-flow-review.md",
+        "report_line": 98,
+        "note": "748–842 of 1782 | Scoped (Dimension 16-J, 16-K, 16.3–16.4)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/commands/create-chapter.md",
+      "blob_sha": "e18676c3246097e168aad8c2f663072746988562",
+      "ranges": [
+        [
+          1,
+          237
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/commands/create-chapter.md",
+          "lines": [
+            [
+              1,
+              237
+            ]
+          ],
+          "finding": "`1-237` (of 464; preconditions, Step 0, Rule 39.23.1.5, drafting/editing) | direct | partial (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 15,
+        "note": "`1-237` (of 464; preconditions, Step 0, Rule 39.23.1.5, drafting/editing) | direct | partial (routed)"
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "blob_sha": "fe0d6b1efb6bab0a7698729110a15d5de11aaa38",
+      "ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+          "lines": [
+            [
+              1,
+              217
+            ]
+          ],
+          "finding": "`1-217` | direct | complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 16,
+        "note": "`1-217` | direct | complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+      "blob_sha": "a5338a66c40b4ab5c0b60ab5cd6f1005c3a24585",
+      "ranges": [
+        [
+          1,
+          176
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/quality/guardrail-behavioral-authenticity.md",
+          "lines": [
+            [
+              1,
+              176
+            ]
+          ],
+          "finding": "`1-176` | direct | complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 17,
+        "note": "`1-176` | direct | complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/quality/guardrail-level-once.md",
+      "blob_sha": "93ee92e2e64e32e60064e6a7f9534284ec684205",
+      "ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/quality/guardrail-level-once.md",
+          "lines": [
+            [
+              1,
+              29
+            ]
+          ],
+          "finding": "`1-29` | direct | complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 18,
+        "note": "`1-29` | direct | complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "70eb2f5b900d1179e7dfa54fca8da4b7c50d3b91",
+      "ranges": [
+        [
+          1,
+          740
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              740
+            ]
+          ],
+          "finding": "`1-740` | direct | complete"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 19,
+        "note": "`1-740` | direct | complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "changed_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/_index.md",
+      "blob_sha": "7bf05a56e76d188202ee107d672886dff73e91c9",
+      "ranges": [
+        [
+          1,
+          196
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/_index.md",
+          "lines": [
+            [
+              1,
+              196
+            ]
+          ],
+          "finding": "`1-196` | direct | complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 20,
+        "note": "`1-196` | direct | complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "a61b31dcce88923d7ec3f9e34724f355fef96659",
+      "changed_ranges": [
+        [
+          37,
+          38
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "blob_sha": "42f96455840ca3d8c83272e79fee2d46ad518bdf",
+      "ranges": [
+        [
+          1,
+          135
+        ],
+        [
+          311,
+          444
+        ],
+        [
+          621,
+          721
+        ],
+        [
+          931,
+          1086
+        ],
+        [
+          1130,
+          1220
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+          "lines": [
+            [
+              1,
+              135
+            ],
+            [
+              311,
+              444
+            ],
+            [
+              621,
+              721
+            ],
+            [
+              931,
+              1086
+            ],
+            [
+              1130,
+              1220
+            ]
+          ],
+          "finding": "`1-135`, `311-444`, `621-721`, `931-1086`, `1130-1220` (of 1220; §§1, 5-7, 11.1-11.4a, 11.7, 12-14) | direct | partial (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 21,
+        "note": "`1-135`, `311-444`, `621-721`, `931-1086`, `1130-1220` (of 1220; §§1, 5-7, 11.1-11.4a, 11.7, 12-14) | direct | partial (routed)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "477f065a061b5e933bee4b366e2ad7fdaedf36c4",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          568,
+          570
+        ],
+        [
+          1179,
+          1179
+        ],
+        [
+          1189,
+          1189
+        ],
+        [
+          1205,
+          1205
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/bison.md",
+      "blob_sha": "baee4c105bba599abbee5513810d6514d7d9654a",
+      "ranges": [
+        [
+          1,
+          72
+        ],
+        [
+          1100,
+          1179
+        ],
+        [
+          1220,
+          1324
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/bison.md",
+          "lines": [
+            [
+              1,
+              72
+            ],
+            [
+              1100,
+              1179
+            ],
+            [
+              1220,
+              1324
+            ]
+          ],
+          "finding": "`1-72`, `1100-1179`, `1220-1324` (of 1324; §1, 11.3-11.4a, 11.6-11.7, 12-14) | direct | partial (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 22,
+        "note": "`1-72`, `1100-1179`, `1220-1324` (of 1324; §1, 11.3-11.4a, 11.6-11.7, 12-14) | direct | partial (routed)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "37b5168143ea0f681df2abcbb3f0337bf6480c29",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          687,
+          689
+        ],
+        [
+          1284,
+          1284
+        ],
+        [
+          1294,
+          1294
+        ],
+        [
+          1311,
+          1311
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "blob_sha": "f2b37f181f4d6c75ad2c8eb756cbe8e1ffa1611c",
+      "ranges": [
+        [
+          1,
+          230
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+          "lines": [
+            [
+              1,
+              230
+            ]
+          ],
+          "finding": "`1-230` | direct | complete"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 23,
+        "note": "`1-230` | direct | complete",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+      "blob_sha": "52c2581f7b32767a0e0f5430c3d4ffef5e1bbf4d",
+      "ranges": [
+        [
+          1,
+          48
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+          "lines": [
+            [
+              1,
+              48
+            ]
+          ],
+          "finding": "`1-48` (header + all 13 Ch002 villager rows, lines `29-41`, + Ch001 rows `24-28`) | direct | partial (routed rows)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "direct",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 24,
+        "note": "`1-48` (header + all 13 Ch002 villager rows, lines `29-41`, + Ch001 rows `24-28`) | direct | partial (routed rows)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "9408f00b7c28a00d170115a22911aff28ca5aef2",
+      "changed_ranges": [
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          41
+        ]
+      ]
+    },
+    {
+      "path": ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
+      "blob_sha": "fccf3ebc4673c7d9d5f36a37bc479cb2eb970ebc",
+      "ranges": [
+        [
+          1,
+          581
+        ],
+        [
+          584,
+          609
+        ],
+        [
+          628,
+          1425
+        ],
+        [
+          1476,
+          1584
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              581
+            ],
+            [
+              584,
+              609
+            ],
+            [
+              628,
+              1425
+            ],
+            [
+              1476,
+              1584
+            ]
+          ],
+          "finding": "`1-581`, `584-609`, `628-1425`, `1476-1584` (covers Rules 29.4.4.7, 29.12.1.3, Area 16) | cache (`2026-12-22-chapter-001-gate-1-seed.json`) | complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "verified reuse or reference only",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 25,
+        "note": "`1-581`, `584-609`, `628-1425`, `1476-1584` (covers Rules 29.4.4.7, 29.12.1.3, Area 16) | cache (`2026-12-22-chapter-001-gate-1-seed.json`) | complete (routed)"
+      }
+    },
+    {
+      "path": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+      "blob_sha": "9b68a2c20a863d19185f9e8f1aa8546f1ebe5c7b",
+      "ranges": [
+        [
+          1,
+          884
+        ],
+        [
+          1339,
+          1504
+        ],
+        [
+          1811,
+          2146
+        ],
+        [
+          2499,
+          2908
+        ],
+        [
+          3061,
+          3650
+        ],
+        [
+          4001,
+          4200
+        ],
+        [
+          4981,
+          5114
+        ],
+        [
+          5238,
+          5379
+        ],
+        [
+          5594,
+          5677
+        ],
+        [
+          5690,
+          6241
+        ],
+        [
+          6297,
+          6408
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/character-behavioral-synthesis-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              884
+            ],
+            [
+              1339,
+              1504
+            ],
+            [
+              1811,
+              2146
+            ],
+            [
+              2499,
+              2908
+            ],
+            [
+              3061,
+              3650
+            ],
+            [
+              4001,
+              4200
+            ],
+            [
+              4981,
+              5114
+            ],
+            [
+              5238,
+              5379
+            ],
+            [
+              5594,
+              5677
+            ],
+            [
+              5690,
+              6241
+            ],
+            [
+              6297,
+              6408
+            ]
+          ],
+          "finding": "`1-884`, `1339-1504`, `1811-2146`, `2499-2908`, `3061-3650`, `4001-4200`, `4981-5114`, `5238-5379`, `5594-5677`, `5690-6241`, `6297-6408` (covers Rule 39.23.1.5 at L3217, Area 41.4, Area 44 Check #21 at L6160) | cache (`2026-12-22-chapter-001-gate-1-seed.json`) | complete (routed)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-people",
+        "mode": "verified reuse or reference only",
+        "report": "ch002-lane-a-grounding-report.md",
+        "report_line": 26,
+        "note": "`1-884`, `1339-1504`, `1811-2146`, `2499-2908`, `3061-3650`, `4001-4200`, `4981-5114`, `5238-5379`, `5594-5677`, `5690-6241`, `6297-6408` (covers Rule 39.23.1.5 at L3217, Area 41.4, Area 44 Check #21 at L6160) | cache (`2026-12-22-chapter-001-gate-1-seed.json`) | complete (routed)"
+      }
+    },
+    {
+      "path": ".claude/commands/create-chapter.md",
+      "blob_sha": "e18676c3246097e168aad8c2f663072746988562",
+      "ranges": [
+        [
+          1,
+          464
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/commands/create-chapter.md",
+          "lines": [
+            [
+              1,
+              464
+            ]
+          ],
+          "finding": "1–464 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 53,
+        "note": "1–464 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/guardrails/tools/guardrail-canon-graph.md",
+      "blob_sha": "37785ee309852744ab9dfd7ff295bea6fbb738bb",
+      "ranges": [
+        [
+          1,
+          101
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/guardrails/tools/guardrail-canon-graph.md",
+          "lines": [
+            [
+              1,
+              101
+            ]
+          ],
+          "finding": "1–101 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 54,
+        "note": "1–101 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "blob_sha": "fe0d6b1efb6bab0a7698729110a15d5de11aaa38",
+      "ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+          "lines": [
+            [
+              1,
+              217
+            ]
+          ],
+          "finding": "1–217 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 55,
+        "note": "1–217 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "70eb2f5b900d1179e7dfa54fca8da4b7c50d3b91",
+      "ranges": [
+        [
+          1,
+          740
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              740
+            ]
+          ],
+          "finding": "1–740 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 56,
+        "note": "1–740 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "changed_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+      "blob_sha": "8f47418672470ad191ff494e90566d862122bac3",
+      "ranges": [
+        [
+          1,
+          102
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+          "lines": [
+            [
+              1,
+              102
+            ]
+          ],
+          "finding": "1–102 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 57,
+        "note": "1–102 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "blob_sha": "5600c3f7b210555962f8ba8c48ae8490d79b8d43",
+      "ranges": [
+        [
+          1,
+          263
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/_index.md",
+          "lines": [
+            [
+              1,
+              263
+            ]
+          ],
+          "finding": "1–263 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 58,
+        "note": "1–263 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "564270e2c5404c7c58be5b570d588ae4fc7988db",
+      "changed_ranges": [
+        [
+          83,
+          88
+        ],
+        [
+          140,
+          141
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+      "blob_sha": "dbc6f2daee88ea08d4ad41d4817caa6d17f29505",
+      "ranges": [
+        [
+          1,
+          286
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+          "lines": [
+            [
+              1,
+              286
+            ]
+          ],
+          "finding": "1–286 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 59,
+        "note": "1–286 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "86df1b59fd43cd1203588ecb7333b6e1ba336d18",
+      "changed_ranges": [
+        [
+          6,
+          7
+        ],
+        [
+          70,
+          70
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+      "blob_sha": "afddb848569353fed52cb1afb624745a1ba2eff1",
+      "ranges": [
+        [
+          1,
+          196
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+          "lines": [
+            [
+              1,
+              196
+            ]
+          ],
+          "finding": "1–196 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 60,
+        "note": "1–196 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "e1af198373666fefc1aa9365cb33fdc89bbdaa90",
+      "changed_ranges": [
+        [
+          6,
+          7
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          114,
+          114
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "blob_sha": "7662d7de7b75c35f1c2bc8caa20fe3fe39bd53b7",
+      "ranges": [
+        [
+          1,
+          239
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+          "lines": [
+            [
+              1,
+              239
+            ]
+          ],
+          "finding": "1–239 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 61,
+        "note": "1–239 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/nine-suns-continent.md",
+      "blob_sha": "3cc5c7c59bfaf002538860c25f88c366c3416b57",
+      "ranges": [
+        [
+          1,
+          235
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/nine-suns-continent.md",
+          "lines": [
+            [
+              1,
+              235
+            ]
+          ],
+          "finding": "1–235 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 62,
+        "note": "1–235 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+      "blob_sha": "e069890098ddcca328bf7b7f2d6fdb21873a0733",
+      "ranges": [
+        [
+          1,
+          43
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-kingdom-state/_index.md",
+          "lines": [
+            [
+              1,
+              43
+            ]
+          ],
+          "finding": "1–43 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 63,
+        "note": "1–43 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md",
+      "blob_sha": "a6cf6aaed95e6d5246d300c55eb6a5b2e140eb98",
+      "ranges": [
+        [
+          1,
+          165
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-kingdom-state/azure-sky-kingdom.md",
+          "lines": [
+            [
+              1,
+              165
+            ]
+          ],
+          "finding": "1–165 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 64,
+        "note": "1–165 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/_index.md",
+      "blob_sha": "a4ad61684ca95f25c7d56832218fd2ee7733591b",
+      "ranges": [
+        [
+          1,
+          133
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-travel/_index.md",
+          "lines": [
+            [
+              1,
+              133
+            ]
+          ],
+          "finding": "1–133 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 65,
+        "note": "1–133 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "a9b48acdac5febb09069ad9d9f20cd70f01b6743",
+      "changed_ranges": [
+        [
+          75,
+          75
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+      "blob_sha": "15181a7c5f87569f81a0c57c5929af697f3e8439",
+      "ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+          "lines": [
+            [
+              1,
+              53
+            ]
+          ],
+          "finding": "1–53 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 66,
+        "note": "1–53 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "6d8572f829cfbb888d067e8c595fd546b3a8425c",
+      "changed_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          45,
+          45
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-people-society-civilization/_index.md",
+      "blob_sha": "609bb5b0970a9e67e56820db45ea35a52a857d8b",
+      "ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-people-society-civilization/_index.md",
+          "lines": [
+            [
+              1,
+              74
+            ]
+          ],
+          "finding": "1–74 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 67,
+        "note": "1–74 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+      "blob_sha": "f2b37f181f4d6c75ad2c8eb756cbe8e1ffa1611c",
+      "ranges": [
+        [
+          1,
+          230
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-people-society-civilization/minotaur.md",
+          "lines": [
+            [
+              1,
+              230
+            ]
+          ],
+          "finding": "1–230 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 68,
+        "note": "1–230 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "blob_sha": "2b0b2c853bed7ec22789f028b71d982295290640",
+      "ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-people-society-faction/_index.md",
+          "lines": [
+            [
+              1,
+              103
+            ]
+          ],
+          "finding": "1–103 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 69,
+        "note": "1–103 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "blob_sha": "8670cf7fe38694c5bd664bdc9ad20338677cd0d1",
+      "ranges": [
+        [
+          1,
+          734
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+          "lines": [
+            [
+              1,
+              734
+            ]
+          ],
+          "finding": "1–734 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 70,
+        "note": "1–734 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-monster/_index.md",
+      "blob_sha": "fe25d9c5b2dce75d6133b9b2c151922f7fa93399",
+      "ranges": [
+        [
+          1,
+          153
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-monster/_index.md",
+          "lines": [
+            [
+              1,
+              153
+            ]
+          ],
+          "finding": "1–153 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 71,
+        "note": "1–153 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-named-items/_index.md",
+      "blob_sha": "4d78580b36c5b8eb14efedb8e3af6844a5ac8fc1",
+      "ranges": [
+        [
+          1,
+          143
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-named-items/_index.md",
+          "lines": [
+            [
+              1,
+              143
+            ]
+          ],
+          "finding": "1–143 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 72,
+        "note": "1–143 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "369bc5a849bdd2ccb443d9b986d5aaa7cb72a0ba",
+      "changed_ranges": [
+        [
+          126,
+          126
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-named-moves/_index.md",
+      "blob_sha": "ad0ef933e89b237569d34e5560abd42d646aedf7",
+      "ranges": [
+        [
+          1,
+          173
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-named-moves/_index.md",
+          "lines": [
+            [
+              1,
+              173
+            ]
+          ],
+          "finding": "1–173 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 73,
+        "note": "1–173 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-distance/_index.md",
+      "blob_sha": "0c380ab6767cc4100d4cba95c573f6167f023d9d",
+      "ranges": [
+        [
+          1,
+          130
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-distance/_index.md",
+          "lines": [
+            [
+              1,
+              130
+            ]
+          ],
+          "finding": "1–130 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 74,
+        "note": "1–130 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-technology-scale/_index.md",
+      "blob_sha": "ca5ae0f4d07963162852ad17ab2fe1f600a2615c",
+      "ranges": [
+        [
+          1,
+          111
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-technology-scale/_index.md",
+          "lines": [
+            [
+              1,
+              111
+            ]
+          ],
+          "finding": "1–111 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 75,
+        "note": "1–111 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "e7cb602503c430d9c088f514994bdac8b3d657a6",
+      "ranges": [
+        [
+          1,
+          245
+        ]
+      ],
+      "coverage": "full",
+      "completion": "partial",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+          "lines": [
+            [
+              1,
+              245
+            ]
+          ],
+          "finding": "1–245 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 76,
+        "note": "1–245 | direct | complete (listed ranges)"
+      },
+      "needs_reread": true,
+      "new_blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "changed_ranges": [
+        [
+          66,
+          66
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          236,
+          238
+        ]
+      ]
+    },
+    {
+      "path": ".claude/skills/worlds-location-law/SKILL.md",
+      "blob_sha": "dedbf79c38414a743b39945275f24dad3b71234e",
+      "ranges": [
+        [
+          246,
+          268
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/worlds-location-law/SKILL.md",
+          "lines": [
+            [
+              246,
+              268
+            ]
+          ],
+          "finding": "246–268 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 80,
+        "note": "246–268 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/skills/worlds-travel-law/SKILL.md",
+      "blob_sha": "b281de5a885d56c95a718d17d1b5369692c603d3",
+      "ranges": [
+        [
+          27,
+          108
+        ],
+        [
+          398,
+          488
+        ],
+        [
+          773,
+          811
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/worlds-travel-law/SKILL.md",
+          "lines": [
+            [
+              27,
+              108
+            ],
+            [
+              398,
+              488
+            ],
+            [
+              773,
+              811
+            ]
+          ],
+          "finding": "27–108, 398–488, 773–811 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 83,
+        "note": "27–108, 398–488, 773–811 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/skills/character-what-is-a-character-law/SKILL.md",
+      "blob_sha": "429e486b6b684efa04d6435f6743e85095e03634",
+      "ranges": [
+        [
+          1,
+          26
+        ],
+        [
+          825,
+          934
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/character-what-is-a-character-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              26
+            ],
+            [
+              825,
+              934
+            ]
+          ],
+          "finding": "1–26, 825–934 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 85,
+        "note": "1–26, 825–934 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
+      "blob_sha": "fccf3ebc4673c7d9d5f36a37bc479cb2eb970ebc",
+      "ranges": [
+        [
+          1426,
+          1475
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
+          "lines": [
+            [
+              1426,
+              1475
+            ]
+          ],
+          "finding": "1426–1475 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 86,
+        "note": "1426–1475 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/skills/technology-vehicle-law/SKILL.md",
+      "blob_sha": "5dfcf576a04f612953f356f7f60002838fe4076e",
+      "ranges": [
+        [
+          1,
+          24
+        ],
+        [
+          87,
+          230
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/technology-vehicle-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              24
+            ],
+            [
+              87,
+              230
+            ]
+          ],
+          "finding": "1–24, 87–230 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 88,
+        "note": "1–24, 87–230 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/skills/character-monster-law/SKILL.md",
+      "blob_sha": "0382dd468ad84c61d8321a018b3f629969e8c9f4",
+      "ranges": [
+        [
+          1,
+          74
+        ],
+        [
+          361,
+          396
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/character-monster-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              74
+            ],
+            [
+              361,
+              396
+            ]
+          ],
+          "finding": "1–30, 31–74, 361–396 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 89,
+        "note": "1–30, 31–74, 361–396 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/agents/continuity-checker.md",
+      "blob_sha": "8ee50c0ba9fa043449b3d17605634800626df4c1",
+      "ranges": [
+        [
+          395,
+          407
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/agents/continuity-checker.md",
+          "lines": [
+            [
+              395,
+              407
+            ]
+          ],
+          "finding": "395–407 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 92,
+        "note": "395–407 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/skill-index.json",
+      "blob_sha": "077a29c05f63cfd135ee057038e1b5fdc97bc2b6",
+      "ranges": [
+        [
+          5028,
+          5037
+        ],
+        [
+          5039,
+          5041
+        ],
+        [
+          5822,
+          5824
+        ],
+        [
+          6674,
+          6676
+        ],
+        [
+          8653,
+          8662
+        ],
+        [
+          8664,
+          8666
+        ],
+        [
+          9177,
+          9179
+        ],
+        [
+          10226,
+          10228
+        ],
+        [
+          13842,
+          13844
+        ],
+        [
+          14355,
+          14357
+        ],
+        [
+          30423,
+          30432
+        ],
+        [
+          30647,
+          30649
+        ],
+        [
+          30735,
+          30737
+        ],
+        [
+          31266,
+          31268
+        ],
+        [
+          36957,
+          36966
+        ],
+        [
+          37053,
+          37055
+        ],
+        [
+          37160,
+          37162
+        ],
+        [
+          37444,
+          37446
+        ],
+        [
+          38613,
+          38615
+        ],
+        [
+          38824,
+          38826
+        ],
+        [
+          39197,
+          39199
+        ],
+        [
+          39307,
+          39316
+        ],
+        [
+          39605,
+          39607
+        ],
+        [
+          39980,
+          39982
+        ],
+        [
+          41077,
+          41086
+        ],
+        [
+          41088,
+          41090
+        ],
+        [
+          41181,
+          41183
+        ],
+        [
+          41262,
+          41264
+        ],
+        [
+          41724,
+          41726
+        ],
+        [
+          42297,
+          42299
+        ],
+        [
+          42537,
+          42539
+        ],
+        [
+          42856,
+          42865
+        ],
+        [
+          44824,
+          44826
+        ],
+        [
+          80612,
+          80621
+        ],
+        [
+          82238,
+          82240
+        ],
+        [
+          82436,
+          82438
+        ],
+        [
+          82560,
+          82562
+        ],
+        [
+          85798,
+          85807
+        ],
+        [
+          86000,
+          86002
+        ],
+        [
+          104606,
+          104615
+        ],
+        [
+          104617,
+          104619
+        ],
+        [
+          106680,
+          106682
+        ],
+        [
+          107699,
+          107708
+        ],
+        [
+          107935,
+          107937
+        ],
+        [
+          108144,
+          108146
+        ],
+        [
+          108322,
+          108324
+        ],
+        [
+          108510,
+          108512
+        ],
+        [
+          108737,
+          108739
+        ],
+        [
+          109293,
+          109295
+        ],
+        [
+          109753,
+          109762
+        ],
+        [
+          110233,
+          110235
+        ],
+        [
+          112377,
+          112379
+        ],
+        [
+          112620,
+          112622
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/skill-index.json",
+          "lines": [
+            [
+              5028,
+              5037
+            ],
+            [
+              5039,
+              5041
+            ],
+            [
+              5822,
+              5824
+            ],
+            [
+              6674,
+              6676
+            ],
+            [
+              8653,
+              8662
+            ],
+            [
+              8664,
+              8666
+            ],
+            [
+              9177,
+              9179
+            ],
+            [
+              10226,
+              10228
+            ],
+            [
+              13842,
+              13844
+            ],
+            [
+              14355,
+              14357
+            ],
+            [
+              30423,
+              30432
+            ],
+            [
+              30647,
+              30649
+            ],
+            [
+              30735,
+              30737
+            ],
+            [
+              31266,
+              31268
+            ],
+            [
+              36957,
+              36966
+            ],
+            [
+              37053,
+              37055
+            ],
+            [
+              37160,
+              37162
+            ],
+            [
+              37444,
+              37446
+            ],
+            [
+              38613,
+              38615
+            ],
+            [
+              38824,
+              38826
+            ],
+            [
+              39197,
+              39199
+            ],
+            [
+              39307,
+              39316
+            ],
+            [
+              39605,
+              39607
+            ],
+            [
+              39980,
+              39982
+            ],
+            [
+              41077,
+              41086
+            ],
+            [
+              41088,
+              41090
+            ],
+            [
+              41181,
+              41183
+            ],
+            [
+              41262,
+              41264
+            ],
+            [
+              41724,
+              41726
+            ],
+            [
+              42297,
+              42299
+            ],
+            [
+              42537,
+              42539
+            ],
+            [
+              42856,
+              42865
+            ],
+            [
+              44824,
+              44826
+            ],
+            [
+              80612,
+              80621
+            ],
+            [
+              82238,
+              82240
+            ],
+            [
+              82436,
+              82438
+            ],
+            [
+              82560,
+              82562
+            ],
+            [
+              85798,
+              85807
+            ],
+            [
+              86000,
+              86002
+            ],
+            [
+              104606,
+              104615
+            ],
+            [
+              104617,
+              104619
+            ],
+            [
+              106680,
+              106682
+            ],
+            [
+              107699,
+              107708
+            ],
+            [
+              107935,
+              107937
+            ],
+            [
+              108144,
+              108146
+            ],
+            [
+              108322,
+              108324
+            ],
+            [
+              108510,
+              108512
+            ],
+            [
+              108737,
+              108739
+            ],
+            [
+              109293,
+              109295
+            ],
+            [
+              109753,
+              109762
+            ],
+            [
+              110233,
+              110235
+            ],
+            [
+              112377,
+              112379
+            ],
+            [
+              112620,
+              112622
+            ]
+          ],
+          "finding": "5028–5037, 5039–5041, 5822–5824, 6674–6676, 8653–8662, 8664–8666, 9177–9179, 10226–10228, 13842–13844, 14355–14357, 30423–30432, 30647–30649, 30735–30737, 31266–31268, 36957–36966, 37053–37055, 37160–37162, 37444–37446, 38613–38615, 38824–38826, 39197–39199, 39307–39316, 39605–39607, 39980–39982, 41077–41086, 41088–41090, 41181–41183, 41262–41264, 41724–41726, 42297–42299, 42537–42539, 42856–42865, 44824–44826, 80612–80621, 82238–82240, 82436–82438, 82560–82562, 85798–85807, 86000–86002, 104606–104615, 104617–104619, 106680–106682, 107699–107708, 107935–107937, 108144–108146, 108322–108324, 108510–108512, 108737–108739, 109293–109295, 109753–109762, 110233–110235, 112377–112379, 112620–112622 | direct | complete (listed ranges)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-world",
+        "mode": "direct",
+        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report_line": 93,
+        "note": "5028–5037, 5039–5041, 5822–5824, 6674–6676, 8653–8662, 8664–8666, 9177–9179, 10226–10228, 13842–13844, 14355–14357, 30423–30432, 30647–30649, 30735–30737, 31266–31268, 36957–36966, 37053–37055, 37160–37162, 37444–37446, 38613–38615, 38824–38826, 39197–39199, 39307–39316, 39605–39607, 39980–39982, 41077–41086, 41088–41090, 41181–41183, 41262–41264, 41724–41726, 42297–42299, 42537–42539, 42856–42865, 44824–44826, 80612–80621, 82238–82240, 82436–82438, 82560–82562, 85798–85807, 86000–86002, 104606–104615, 104617–104619, 106680–106682, 107699–107708, 107935–107937, 108144–108146, 108322–108324, 108510–108512, 108737–108739, 109293–109295, 109753–109762, 110233–110235, 112377–112379, 112620–112622 | direct | complete (listed ranges)"
+      }
+    },
+    {
+      "path": ".claude/commands/create-chapter.md",
+      "blob_sha": "e18676c3246097e168aad8c2f663072746988562",
+      "ranges": [
+        [
+          1,
+          464
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/commands/create-chapter.md",
+          "lines": [
+            [
+              1,
+              464
+            ]
+          ],
+          "finding": "`1–464` | direct (full) | complete | Invalidated in ch001 cache (`7ab4d06d` -> `e18676c3`)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 18,
+        "note": "`1–464` | direct (full) | complete | Invalidated in ch001 cache (`7ab4d06d` -> `e18676c3`)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "blob_sha": "fe0d6b1efb6bab0a7698729110a15d5de11aaa38",
+      "ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+          "lines": [
+            [
+              1,
+              217
+            ]
+          ],
+          "finding": "`1–217` | direct (full) | complete | Invalidated in ch001 cache (`4ed0a13f` -> `fe0d6b1e`)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 19,
+        "note": "`1–217` | direct (full) | complete | Invalidated in ch001 cache (`4ed0a13f` -> `fe0d6b1e`)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "blob_sha": "4ca81a6fb1cf37572797e6ad12b1b8dbde66419e",
+      "ranges": [
+        [
+          1,
+          114
+        ],
+        [
+          321,
+          415
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+          "lines": [
+            [
+              1,
+              114
+            ],
+            [
+              321,
+              415
+            ]
+          ],
+          "finding": "`1–114`, `321–415` | direct (routed) | complete | Invalidated in ch001 cache (`a0c2271d` -> `4ca81a6f`); 24-check list + Whole-Chapter Gate 1"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 20,
+        "note": "`1–114`, `321–415` | direct (routed) | complete | Invalidated in ch001 cache (`a0c2271d` -> `4ca81a6f`); 24-check list + Whole-Chapter Gate 1",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+      "blob_sha": "155fafec287f08dcbc1336675ca3894f26d60c09",
+      "ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/ledger/guardrail-story-spec-law.md",
+          "lines": [
+            [
+              1,
+              46
+            ]
+          ],
+          "finding": "`1–46` | direct (routed) | complete | Spec chain, authority model, clean body, lifecycle"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 21,
+        "note": "`1–46` | direct (routed) | complete | Spec chain, authority model, clean body, lifecycle",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/quality/guardrail-level-once.md",
+      "blob_sha": "93ee92e2e64e32e60064e6a7f9534284ec684205",
+      "ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/quality/guardrail-level-once.md",
+          "lines": [
+            [
+              1,
+              29
+            ]
+          ],
+          "finding": "`1–29` | direct (full) | complete | Check #8 element 8-V"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 22,
+        "note": "`1–29` | direct (full) | complete | Check #8 element 8-V",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/quality/guardrail-plain-language.md",
+      "blob_sha": "b44d9e98780dc7e22b0dbb74f43410acc2fe94ec",
+      "ranges": [
+        [
+          1,
+          279
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/quality/guardrail-plain-language.md",
+          "lines": [
+            [
+              1,
+              279
+            ]
+          ],
+          "finding": "`1–279` | direct (routed) | complete | Directness (22-D), plain vocabulary, speech rules, Check #22 table"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 23,
+        "note": "`1–279` | direct (routed) | complete | Directness (22-D), plain vocabulary, speech rules, Check #22 table",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "blob_sha": "dc08dea7b71ab239a8044577112b4aaebc2cac80",
+      "ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+          "lines": [
+            [
+              1,
+              116
+            ]
+          ],
+          "finding": "`1–116` | direct (full) | complete | Invalidated in ch001 cache (`20149f50` -> `dc08dea7`); chain status verified"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 24,
+        "note": "`1–116` | direct (full) | complete | Invalidated in ch001 cache (`20149f50` -> `dc08dea7`); chain status verified",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "544112ed3799ac7ac86e8588bac4643d1012fb11",
+      "changed_ranges": [
+        [
+          94,
+          94
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          108,
+          108
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+      "blob_sha": "91120bacd61a0a843757616aa49d728d026ea307",
+      "ranges": [
+        [
+          1,
+          84
+        ],
+        [
+          143,
+          232
+        ],
+        [
+          301,
+          380
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md",
+          "lines": [
+            [
+              1,
+              84
+            ],
+            [
+              143,
+              232
+            ],
+            [
+              301,
+              380
+            ]
+          ],
+          "finding": "`1–84`, `143–232`, `301–380` | direct (routed) | complete | Not in ch001 cache; Header, Part 30 table, Section Arc, NP1/NP2, Threads, Arcs, Progression, Opposition, Knowledge/Reveals, Hand-off, Exclusions, Notes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 25,
+        "note": "`1–84`, `143–232`, `301–380` | direct (routed) | complete | Not in ch001 cache; Header, Part 30 table, Section Arc, NP1/NP2, Threads, Arcs, Progression, Opposition, Knowledge/Reveals, Hand-off, Exclusions, Notes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+      "blob_sha": "b78fdf9efea7b47b237437d4fc1037deab0633ab",
+      "ranges": [
+        [
+          1,
+          66
+        ],
+        [
+          177,
+          269
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md",
+          "lines": [
+            [
+              1,
+              66
+            ],
+            [
+              177,
+              269
+            ]
+          ],
+          "finding": "`1–66`, `177–269` | direct (routed) | complete | Exceeds ch001 cache (`[12,26],[246,251]`); Header, Thematic Movement, Ch 001–003 entries, Threads, Arcs, Progression, Pressure, Cut Plan, Closing State, Exclusions"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 26,
+        "note": "`1–66`, `177–269` | direct (routed) | complete | Exceeds ch001 cache (`[12,26],[246,251]`); Header, Thematic Movement, Ch 001–003 entries, Threads, Arcs, Progression, Pressure, Cut Plan, Closing State, Exclusions",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "70eb2f5b900d1179e7dfa54fca8da4b7c50d3b91",
+      "ranges": [
+        [
+          1,
+          740
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              740
+            ]
+          ],
+          "finding": "`1–740` | direct (full) | complete | Active Chapter Spec v1.2 (CONFIRMED 2026-12-23)"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 27,
+        "note": "`1–740` | direct (full) | complete | Active Chapter Spec v1.2 (CONFIRMED 2026-12-23)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "changed_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "e7cb602503c430d9c088f514994bdac8b3d657a6",
+      "ranges": [
+        [
+          1,
+          245
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+          "lines": [
+            [
+              1,
+              245
+            ]
+          ],
+          "finding": "`1–245` | direct (full) | complete | Invalidated in ch001 cache (`d9585f98` -> `e7cb6025`); Current Position + baseline tables + Events Log"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 28,
+        "note": "`1–245` | direct (full) | complete | Invalidated in ch001 cache (`d9585f98` -> `e7cb6025`); Current Position + baseline tables + Events Log",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      },
+      "needs_reread": true,
+      "new_blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "changed_ranges": [
+        [
+          66,
+          66
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          236,
+          238
+        ]
+      ]
+    },
+    {
+      "path": ".claude/skills/narration-novel-macro-story-law/SKILL.md",
+      "blob_sha": "8eb326e0e9f1b8792960e784e455cba43c96eccd",
+      "ranges": [
+        [
+          1,
+          886
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-novel-macro-story-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              886
+            ]
+          ],
+          "finding": "`1–886` | cache (full) | complete | ch001 seed (`2026-12-22-chapter-001-gate-1-seed.json`); covers Areas 1–2 (EOF)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 29,
+        "note": "`1–886` | cache (full) | complete | ch001 seed (`2026-12-22-chapter-001-gate-1-seed.json`); covers Areas 1–2 (EOF)"
+      }
+    },
+    {
+      "path": ".claude/skills/narration-novel-book-structure-law/SKILL.md",
+      "blob_sha": "fdc20da4cd300a5b2744becf55b845679a1dbd4a",
+      "ranges": [
+        [
+          1,
+          1128
+        ],
+        [
+          1178,
+          1472
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-novel-book-structure-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              1128
+            ],
+            [
+              1178,
+              1472
+            ]
+          ],
+          "finding": "`1–1128`, `1178–1472` | cache (routed) | complete | ch001 seed; covers Areas 1–7, 9–10 (Area 8 is Post-Area Audit Indicator, not needed for drafting)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 30,
+        "note": "`1–1128`, `1178–1472` | cache (routed) | complete | ch001 seed; covers Areas 1–7, 9–10 (Area 8 is Post-Area Audit Indicator, not needed for drafting)"
+      }
+    },
+    {
+      "path": ".claude/skills/narration-novel-creative-flexibility-law/SKILL.md",
+      "blob_sha": "5239d3b57055803b2fc31131ec3431e97d62a1b9",
+      "ranges": [
+        [
+          1,
+          329
+        ],
+        [
+          384,
+          522
+        ],
+        [
+          588,
+          635
+        ],
+        [
+          666,
+          1009
+        ],
+        [
+          1069,
+          1712
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-novel-creative-flexibility-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              329
+            ],
+            [
+              384,
+              522
+            ],
+            [
+              588,
+              635
+            ],
+            [
+              666,
+              1009
+            ],
+            [
+              1069,
+              1712
+            ]
+          ],
+          "finding": "`1–329`, `384–522`, `588–635`, `666–1009`, `1069–1712` | cache (routed) | complete | ch001 seed; covers Areas 1–4, 6–8, 10, 12–15, 17–20 (DCG, Naming, Depth Tests, Position Header)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 31,
+        "note": "`1–329`, `384–522`, `588–635`, `666–1009`, `1069–1712` | cache (routed) | complete | ch001 seed; covers Areas 1–4, 6–8, 10, 12–15, 17–20 (DCG, Naming, Depth Tests, Position Header)"
+      }
+    },
+    {
+      "path": ".claude/skills/narration-novel-thematic-law/SKILL.md",
+      "blob_sha": "d65be58e86db92d2bb20bb2ada37fecdfb2c238f",
+      "ranges": [
+        [
+          1,
+          219
+        ],
+        [
+          324,
+          492
+        ],
+        [
+          567,
+          1782
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-novel-thematic-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              219
+            ],
+            [
+              324,
+              492
+            ],
+            [
+              567,
+              1782
+            ]
+          ],
+          "finding": "`1–219`, `324–492`, `567–1782` | cache (routed) | complete | ch001 seed; covers Areas 1–4, 7–12, 15–27 (Flow review, Vitality, Order of Introductions, Craft)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 32,
+        "note": "`1–219`, `324–492`, `567–1782` | cache (routed) | complete | ch001 seed; covers Areas 1–4, 7–12, 15–27 (Flow review, Vitality, Order of Introductions, Craft)"
+      }
+    },
+    {
+      "path": ".claude/skills/spec-story-specification-law/SKILL.md",
+      "blob_sha": "aad442f7e201a88f8c3171d32cb50c47bb54f2f5",
+      "ranges": [
+        [
+          16,
+          33
+        ],
+        [
+          57,
+          687
+        ],
+        [
+          748,
+          998
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/spec-story-specification-law/SKILL.md",
+          "lines": [
+            [
+              16,
+              33
+            ],
+            [
+              57,
+              687
+            ],
+            [
+              748,
+              998
+            ]
+          ],
+          "finding": "`16–33`, `57–687`, `748–998` | cache (routed) | complete | ch001 seed; covers Areas 1–6, 9 (Spec chain, Scene Map, Level Table, Check #18)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 33,
+        "note": "`16–33`, `57–687`, `748–998` | cache (routed) | complete | ch001 seed; covers Areas 1–6, 9 (Spec chain, Scene Map, Level Table, Check #18)"
+      }
+    },
+    {
+      "path": ".claude/skills/worlds-calendar-law/SKILL.md",
+      "blob_sha": "3ae378da2f07d862cb6407a10a5ca722fc3b8257",
+      "ranges": [
+        [
+          1,
+          303
+        ],
+        [
+          335,
+          461
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/worlds-calendar-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              303
+            ],
+            [
+              335,
+              461
+            ]
+          ],
+          "finding": "`1–303`, `335–461` | cache (routed) | complete | ch001 seed; covers Areas 1–6, 8–10 (no festival falls on PD 1–3, so Area 7 N/A)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 34,
+        "note": "`1–303`, `335–461` | cache (routed) | complete | ch001 seed; covers Areas 1–6, 8–10 (no festival falls on PD 1–3, so Area 7 N/A)"
+      }
+    },
+    {
+      "path": ".claude/skills/cultivation-power-and-lifespan-law/SKILL.md",
+      "blob_sha": "450f042fd47ad5b47e5ee593a04924c4cf533e88",
+      "ranges": [
+        [
+          1,
+          606
+        ],
+        [
+          691,
+          973
+        ],
+        [
+          1329,
+          1496
+        ],
+        [
+          1569,
+          1697
+        ],
+        [
+          2010,
+          2106
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/cultivation-power-and-lifespan-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              606
+            ],
+            [
+              691,
+              973
+            ],
+            [
+              1329,
+              1496
+            ],
+            [
+              1569,
+              1697
+            ],
+            [
+              2010,
+              2106
+            ]
+          ],
+          "finding": "`1–606`, `691–973`, `1329–1496`, `1569–1697`, `2010–2106` (cache); `2461–2577` (direct) | cache + direct (routed) | complete | ch001 seed covers Areas 1, 3, 7, 8, 12, 16; direct read covers Area 21 (Physical Capability Envelope & Sensing)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 35,
+        "note": "`1–606`, `691–973`, `1329–1496`, `1569–1697`, `2010–2106` (cache); `2461–2577` (direct) | cache + direct (routed) | complete | ch001 seed covers Areas 1, 3, 7, 8, 12, 16; direct read covers Area 21 (Physical Capability Envelope & Sensing)"
+      }
+    },
+    {
+      "path": ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
+      "blob_sha": "fccf3ebc4673c7d9d5f36a37bc479cb2eb970ebc",
+      "ranges": [
+        [
+          1,
+          581
+        ],
+        [
+          584,
+          609
+        ],
+        [
+          628,
+          1425
+        ],
+        [
+          1476,
+          1584
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              581
+            ],
+            [
+              584,
+              609
+            ],
+            [
+              628,
+              1425
+            ],
+            [
+              1476,
+              1584
+            ]
+          ],
+          "finding": "`1–581`, `584–609`, `628–1425`, `1476–1584` (cache); `1426–1480` (direct) | cache + direct (routed) | complete | ch001 seed covers Areas 1–6, 8, 10–17, 19 (Speech, Contractions, Pattern Rule, Rule 29.12.1.3 Visibility); direct read covers Area 18 (Cross-Language & Species Speech)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 36,
+        "note": "`1–581`, `584–609`, `628–1425`, `1476–1584` (cache); `1426–1480` (direct) | cache + direct (routed) | complete | ch001 seed covers Areas 1–6, 8, 10–17, 19 (Speech, Contractions, Pattern Rule, Rule 29.12.1.3 Visibility); direct read covers Area 18 (Cross-Language & Species Speech)"
+      }
+    },
+    {
+      "path": ".claude/skills/character-monster-law/SKILL.md",
+      "blob_sha": "0382dd468ad84c61d8321a018b3f629969e8c9f4",
+      "ranges": [
+        [
+          31,
+          80
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/skills/character-monster-law/SKILL.md",
+          "lines": [
+            [
+              31,
+              80
+            ]
+          ],
+          "finding": "`31–80` | direct (routed) | complete | Area 1 (Area 1.2 / Rule 40.1.2.1: Bison/Minotaur is a person, not a monster; pigs are ordinary animals)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "direct",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 37,
+        "note": "`31–80` | direct (routed) | complete | Area 1 (Area 1.2 / Rule 40.1.2.1: Bison/Minotaur is a person, not a monster; pigs are ordinary animals)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/skills/narration-content-density-law/SKILL.md",
+      "blob_sha": "00280b0efa728d029c15d42b2debd8b2f867e3b5",
+      "ranges": [
+        [
+          1,
+          249
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": ".claude/skills/narration-content-density-law/SKILL.md",
+          "lines": [
+            [
+              1,
+              249
+            ]
+          ],
+          "finding": "`1–249` | cache (routed) | complete | ch001 seed; CDL-2 baseline (report-only)"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate1-story",
+        "mode": "verified reuse or reference only",
+        "report": "chapter-002-lane-c-grounding-report.md",
+        "report_line": 38,
+        "note": "`1–249` | cache (routed) | complete | ch001 seed; CDL-2 baseline (report-only)"
+      }
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "7cc181399fe6e1165df830622ea9e7f7a8cef2b8",
+      "ranges": [
+        [
+          1,
+          310
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+          "lines": [
+            [
+              1,
+              310
+            ]
+          ],
+          "finding": "`1–310` | Direct | Full / Complete | Yes (new)"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 74,
+        "note": "`1–310` | Direct | Full / Complete | Yes (new)",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.docx",
+      "blob_sha": "388e0e473a780e21e354cdf66a46722e77b6dc43",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "reference_only",
+      "findings": [],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 75,
+        "note": "Direct XML readback verified 151 non-empty paragraphs; DOCX has no repository text line ranges."
+      },
+      "inspection_unit": "word/document.xml"
+    },
+    {
+      "path": ".claude/commands/create-chapter.md",
+      "blob_sha": "e18676c3246097e168aad8c2f663072746988562",
+      "ranges": [
+        [
+          240,
+          413
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/commands/create-chapter.md",
+          "lines": [
+            [
+              240,
+              413
+            ]
+          ],
+          "finding": "`240–413` | Direct | Routed (Steps 4–10) / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 76,
+        "note": "`240–413` | Direct | Routed (Steps 4–10) / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+      "blob_sha": "4ca81a6fb1cf37572797e6ad12b1b8dbde66419e",
+      "ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-audit-gate-law.md",
+          "lines": [
+            [
+              1,
+              114
+            ]
+          ],
+          "finding": "`1–114` | Direct | Routed / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 77,
+        "note": "`1–114` | Direct | Routed / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+      "blob_sha": "fe0d6b1efb6bab0a7698729110a15d5de11aaa38",
+      "ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/guardrails/audit/guardrail-forced-read-discipline.md",
+          "lines": [
+            [
+              1,
+              217
+            ]
+          ],
+          "finding": "`1–217` | Direct | Full / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 78,
+        "note": "`1–217` | Direct | Full / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/dependency-graph.json",
+      "blob_sha": "43dff182cf5c71c364464d8a4b1175417f036c8d",
+      "ranges": [
+        [
+          1,
+          3837
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/dependency-graph.json",
+          "lines": [
+            [
+              1,
+              3837
+            ]
+          ],
+          "finding": "`1–3837` (full JSON parse, 548 edges) | Direct | Full / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 79,
+        "note": "`1–3837` (full JSON parse, 548 edges) | Direct | Full / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/domain-map.json",
+      "blob_sha": "036233a8f39c684e6f8b190839f171135ec563a8",
+      "ranges": [
+        [
+          1,
+          272
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/domain-map.json",
+          "lines": [
+            [
+              1,
+              272
+            ]
+          ],
+          "finding": "`1–272` | Direct | Full / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 80,
+        "note": "`1–272` | Direct | Full / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/ledger-architecture-map.json",
+      "blob_sha": "ab07f4c179e75e50cec60d9cb6ae6f2f8a86f94b",
+      "ranges": [
+        [
+          1,
+          163
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/ledger-architecture-map.json",
+          "lines": [
+            [
+              1,
+              163
+            ]
+          ],
+          "finding": "`1–163` | Direct | Full / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 81,
+        "note": "`1–163` | Direct | Full / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/canon-manifest/skill-index.json",
+      "blob_sha": "077a29c05f63cfd135ee057038e1b5fdc97bc2b6",
+      "ranges": [
+        [
+          1,
+          117353
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/canon-manifest/skill-index.json",
+          "lines": [
+            [
+              1,
+              117353
+            ]
+          ],
+          "finding": "`1–117353` (full JSON parse, 44 entries) | Direct | Full / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 82,
+        "note": "`1–117353` (full JSON parse, 44 entries) | Direct | Full / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "blob_sha": "544112ed3799ac7ac86e8588bac4643d1012fb11",
+      "ranges": [
+        [
+          91,
+          116
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+          "lines": [
+            [
+              91,
+              116
+            ]
+          ],
+          "finding": "`91–116` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 83,
+        "note": "`91–116` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "ranges": [
+        [
+          1,
+          131
+        ],
+        [
+          178,
+          185
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          254,
+          259
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          475,
+          480
+        ],
+        [
+          494,
+          505
+        ],
+        [
+          509,
+          514
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+          "lines": [
+            [
+              1,
+              131
+            ],
+            [
+              178,
+              185
+            ],
+            [
+              202,
+              202
+            ],
+            [
+              254,
+              259
+            ],
+            [
+              276,
+              276
+            ],
+            [
+              328,
+              331
+            ],
+            [
+              348,
+              348
+            ],
+            [
+              400,
+              406
+            ],
+            [
+              423,
+              423
+            ],
+            [
+              475,
+              480
+            ],
+            [
+              494,
+              505
+            ],
+            [
+              509,
+              514
+            ]
+          ],
+          "finding": "`1–131` + all `c8b4f44` hunks (`1–757` synced) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 84,
+        "note": "`1–131` + all `c8b4f44` hunks (`1–757` synced) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/_index.md",
+      "blob_sha": "a61b31dcce88923d7ec3f9e34724f355fef96659",
+      "ranges": [
+        [
+          34,
+          41
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/_index.md",
+          "lines": [
+            [
+              34,
+              41
+            ]
+          ],
+          "finding": "`34–41` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 85,
+        "note": "`34–41` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+      "blob_sha": "477f065a061b5e933bee4b366e2ad7fdaedf36c4",
+      "ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          568,
+          570
+        ],
+        [
+          1179,
+          1179
+        ],
+        [
+          1189,
+          1189
+        ],
+        [
+          1205,
+          1205
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/hercules.md",
+          "lines": [
+            [
+              5,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              568,
+              570
+            ],
+            [
+              1179,
+              1179
+            ],
+            [
+              1189,
+              1189
+            ],
+            [
+              1205,
+              1205
+            ]
+          ],
+          "finding": "Changed hunks (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 86,
+        "note": "Changed hunks (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/bison.md",
+      "blob_sha": "37b5168143ea0f681df2abcbb3f0337bf6480c29",
+      "ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          687,
+          689
+        ],
+        [
+          1284,
+          1284
+        ],
+        [
+          1294,
+          1294
+        ],
+        [
+          1311,
+          1311
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-hero/bison.md",
+          "lines": [
+            [
+              5,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              687,
+              689
+            ],
+            [
+              1284,
+              1284
+            ],
+            [
+              1294,
+              1294
+            ],
+            [
+              1311,
+              1311
+            ]
+          ],
+          "finding": "Changed hunks (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 87,
+        "note": "Changed hunks (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+      "blob_sha": "9408f00b7c28a00d170115a22911aff28ca5aef2",
+      "ranges": [
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          41
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+          "lines": [
+            [
+              29,
+              31
+            ],
+            [
+              33,
+              41
+            ]
+          ],
+          "finding": "Changed hunks + `Talan Yeo` check | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 88,
+        "note": "Changed hunks + `Talan Yeo` check | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-named-items/_index.md",
+      "blob_sha": "369bc5a849bdd2ccb443d9b986d5aaa7cb72a0ba",
+      "ranges": [
+        [
+          123,
+          129
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-named-items/_index.md",
+          "lines": [
+            [
+              123,
+              129
+            ]
+          ],
+          "finding": "`123–129` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 89,
+        "note": "`123–129` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "ranges": [
+        [
+          63,
+          69
+        ],
+        [
+          191,
+          249
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+          "lines": [
+            [
+              63,
+              69
+            ],
+            [
+              191,
+              249
+            ]
+          ],
+          "finding": "`63–69`, `191–249` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 90,
+        "note": "`63–69`, `191–249` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "blob_sha": "564270e2c5404c7c58be5b570d588ae4fc7988db",
+      "ranges": [
+        [
+          80,
+          91
+        ],
+        [
+          137,
+          144
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/_index.md",
+          "lines": [
+            [
+              80,
+              91
+            ],
+            [
+              137,
+              144
+            ]
+          ],
+          "finding": "`80–91`, `137–144` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 91,
+        "note": "`80–91`, `137–144` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+      "blob_sha": "86df1b59fd43cd1203588ecb7333b6e1ba336d18",
+      "ranges": [
+        [
+          3,
+          10
+        ],
+        [
+          67,
+          70
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/greenhollow-cross.md",
+          "lines": [
+            [
+              3,
+              10
+            ],
+            [
+              67,
+              70
+            ]
+          ],
+          "finding": "`3–10`, `67–70` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 92,
+        "note": "`3–10`, `67–70` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+      "blob_sha": "e1af198373666fefc1aa9365cb33fdc89bbdaa90",
+      "ranges": [
+        [
+          3,
+          10
+        ],
+        [
+          66,
+          69
+        ],
+        [
+          110,
+          116
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-location/skyvein-forest.md",
+          "lines": [
+            [
+              3,
+              10
+            ],
+            [
+              66,
+              69
+            ],
+            [
+              110,
+              116
+            ]
+          ],
+          "finding": "`3–10`, `66–69`, `110–116` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 93,
+        "note": "`3–10`, `66–69`, `110–116` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/_index.md",
+      "blob_sha": "a9b48acdac5febb09069ad9d9f20cd70f01b6743",
+      "ranges": [
+        [
+          72,
+          78
+        ],
+        [
+          130,
+          132
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-travel/_index.md",
+          "lines": [
+            [
+              72,
+              78
+            ],
+            [
+              130,
+              132
+            ]
+          ],
+          "finding": "`72–78`, `130–132` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 94,
+        "note": "`72–78`, `130–132` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+      "blob_sha": "6d8572f829cfbb888d067e8c595fd546b3a8425c",
+      "ranges": [
+        [
+          2,
+          9
+        ],
+        [
+          42,
+          45
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/ledger-worlds-travel/alder-bridge.md",
+          "lines": [
+            [
+              2,
+              9
+            ],
+            [
+              42,
+              45
+            ]
+          ],
+          "finding": "`2–9`, `42–45` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 95,
+        "note": "`2–9`, `42–45` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": "canon-graph/unresolved.tsv",
+      "blob_sha": "2b1912e645641e006eb9885d83323fa105c8b847",
+      "ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "coverage": "full",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": "canon-graph/unresolved.tsv",
+          "lines": [
+            [
+              1,
+              2
+            ]
+          ],
+          "finding": "`1–2` | Direct | Full / Complete | No"
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-post-write-audit",
+        "mode": "direct",
+        "report": "ch002-gate2-post-write-audit.md",
+        "report_line": 96,
+        "note": "`1–2` | Direct | Full / Complete | No",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+      "blob_sha": "7cc181399fe6e1165df830622ea9e7f7a8cef2b8",
+      "ranges": [
+        [
+          10,
+          310
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "partial",
+      "status": "reference_only",
+      "findings": [
+        {
+          "path": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 002 - The Well at First Light.md",
+          "lines": [
+            [
+              10,
+              310
+            ]
+          ],
+          "finding": "Whole Chapter scored; prose only in reading and word count. The explicit header, dates, break marks and Area marker exclusions do not constitute a separate full-source read attestation."
+        }
+      ],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate2-cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": 4,
+        "note": "Whole Chapter scored; prose only in reading and word count. The explicit header, dates, break marks and Area marker exclusions do not constitute a separate full-source read attestation."
+      }
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md",
+      "blob_sha": "ca27052b3f930d4cf7fe047f2d8308e646c3c1df",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "reference_only",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Area 01 hero visibility",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Show both effective Champion Level 8 High ranks once; keep true ranks unstated."
+        },
+        {
+          "scope": "Area 05 planting",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Plant the plank, three red posts and Thornweft curtain briefly; Thornweft counts as one tree. Leave plank ownership and post meaning unstated."
+        },
+        {
+          "scope": "A — Neot",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Neot Tier D for the exact discovery-and-credit beat; Bison diagnoses and mends the jam."
+        },
+        {
+          "scope": "B — Newlyn",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep Newlyn Tier D for his single finding clearing Neot."
+        },
+        {
+          "scope": "C — first readings",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Keep grouped first readings, show Enyd as Senior Level 1 Low once, and keep Talan conditional; he did not appear."
+        },
+        {
+          "scope": "D — bridge look",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Defer the look; Chapter 008 returns to it as theme only."
+        },
+        {
+          "scope": "E — forms of address",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Drop Carter and Miller; use bare first names or no address."
+        },
+        {
+          "scope": "[CONFIRM WRITE]",
+          "author": "Jyoti",
+          "date": "2026-12-23",
+          "decision": "Write the audited draft verbatim, retaining the Area 03 ending and the reported wind phrasing."
+        }
+      ],
+      "provenance": {
+        "lane": "gate2-cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": 5,
+        "note": "Report names the Chapter Spec but does not give exact ranges."
+      }
+    },
+    {
+      "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "blob_sha": "5b518341f93c4aa28ebf7f30de73efe53c6a6bfc",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "reference_only",
+      "findings": [],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-cdl2",
+        "mode": "direct",
+        "report": "chapter-002-cdl2-score-report.md",
+        "report_line": 6,
+        "note": "Lane explicitly updated the tracker; writing it is not a read attestation."
+      }
+    },
+    {
+      "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+      "blob_sha": "5b518341f93c4aa28ebf7f30de73efe53c6a6bfc",
+      "ranges": [
+        [
+          77,
+          87
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          113,
+          116
+        ],
+        [
+          126,
+          132
+        ],
+        [
+          134,
+          136
+        ],
+        [
+          184,
+          184
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "eligible",
+      "findings": [
+        {
+          "path": ".claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md",
+          "lines": [
+            [
+              77,
+              87
+            ],
+            [
+              96,
+              96
+            ],
+            [
+              102,
+              102
+            ],
+            [
+              113,
+              116
+            ],
+            [
+              126,
+              132
+            ],
+            [
+              134,
+              136
+            ],
+            [
+              184,
+              184
+            ]
+          ],
+          "finding": "Orchestrator read the complete ae4104f diff; tracker has one Chapter 002 row and the recomputed Section aggregate."
+        }
+      ],
+      "author_rulings": [],
+      "provenance": {
+        "lane": "gate2-tracker-diff",
+        "mode": "direct",
+        "report": "gate2-tracker-diff",
+        "report_line": null,
+        "note": "Orchestrator read the complete ae4104f diff; tracker has one Chapter 002 row and the recomputed Section aggregate.",
+        "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-hero/_index.md",
+      "blob_sha": "e0f91e571e0eec33c39083e56f22c1c39b2364c8",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [],
+      "origin_main_blob_sha": "e0f91e571e0eec33c39083e56f22c1c39b2364c8",
+      "needs_reread": true,
+      "gate2_blob_sha": "7bf05a56e76d188202ee107d672886dff73e91c9",
+      "gate2_changed_ranges": [
+        [
+          6,
+          6
+        ],
+        [
+          31,
+          34
+        ],
+        [
+          36,
+          36
+        ]
+      ],
+      "reason": "Chapter 001 Gate 2 changed this ledger/spec path.",
+      "new_blob_sha": "a61b31dcce88923d7ec3f9e34724f355fef96659",
+      "changed_ranges": [
+        [
+          37,
+          38
+        ]
+      ],
+      "provenance": {
+        "prior_batch": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+        "prior_provenance": null
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-character-side/_tier-d.md",
+      "blob_sha": "b007f46bf8d1dae38ab1b840aab8869c5ab9d752",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [
+        {
+          "scope": "Ivo Lathram's notice mending; Ruan Fenner's single off-page fence cut",
+          "author": "Jyoti",
+          "date": "2026-12-22",
+          "decision": "Keep each at Tier D for its one incident; record separately as narrow author rulings."
+        }
+      ],
+      "origin_main_blob_sha": "b007f46bf8d1dae38ab1b840aab8869c5ab9d752",
+      "needs_reread": true,
+      "gate2_blob_sha": "52c2581f7b32767a0e0f5430c3d4ffef5e1bbf4d",
+      "gate2_changed_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "reason": "Chapter 001 Gate 2 changed this ledger/spec path.",
+      "new_blob_sha": "9408f00b7c28a00d170115a22911aff28ca5aef2",
+      "changed_ranges": [
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          41
+        ]
+      ],
+      "provenance": {
+        "prior_batch": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+        "prior_provenance": null
+      }
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "blob_sha": "d9585f98ef0f4772288b168480ba3e3e8656a13a",
+      "ranges": [
+        [
+          60,
+          76
+        ]
+      ],
+      "coverage": "routed",
+      "completion": "complete",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [],
+      "provenance": {
+        "prior_batch": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+        "prior_provenance": {
+          "log_line": 294
+        }
+      },
+      "origin_main_blob_sha": "d9585f98ef0f4772288b168480ba3e3e8656a13a",
+      "needs_reread": true,
+      "gate2_blob_sha": "e7cb602503c430d9c088f514994bdac8b3d657a6",
+      "gate2_changed_ranges": [
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          224,
+          224
+        ],
+        [
+          234,
+          234
+        ]
+      ],
+      "reason": "Chapter 001 Gate 2 changed this ledger/spec path.",
+      "new_blob_sha": "770a3870ca20e35f5e6e34bfc6ba62c3e693f6dc",
+      "changed_ranges": [
+        [
+          66,
+          66
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          236,
+          238
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "blob_sha": "17d11e3adb6cc4db7386f84dd47d91764729d319",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [],
+      "provenance": {
+        "prior_batch": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+        "prior_provenance": {
+          "log_line": 306
+        }
+      },
+      "origin_main_blob_sha": "17d11e3adb6cc4db7386f84dd47d91764729d319",
+      "needs_reread": true,
+      "gate2_blob_sha": "5600c3f7b210555962f8ba8c48ae8490d79b8d43",
+      "gate2_changed_ranges": [
+        [
+          6,
+          6
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          69,
+          71
+        ],
+        [
+          73,
+          73
+        ]
+      ],
+      "reason": "Chapter 001 Gate 2 changed this ledger/spec path.",
+      "new_blob_sha": "564270e2c5404c7c58be5b570d588ae4fc7988db",
+      "changed_ranges": [
+        [
+          83,
+          88
+        ],
+        [
+          140,
+          141
+        ]
+      ]
+    },
+    {
+      "path": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "blob_sha": "20149f502ded19fd836c69cf4aade0bdffdaf7c3",
+      "ranges": [],
+      "coverage": "routed",
+      "completion": "not_recorded",
+      "status": "invalidated",
+      "findings": [],
+      "author_rulings": [],
+      "origin_main_blob_sha": "20149f502ded19fd836c69cf4aade0bdffdaf7c3",
+      "needs_reread": true,
+      "gate2_blob_sha": "81669b3099cf3dfe5cdf9135e6cf1736e9f6d55c",
+      "gate2_changed_ranges": [
+        [
+          107,
+          107
+        ]
+      ],
+      "reason": "Chapter 001 Gate 2 changed this ledger/spec path.",
+      "new_blob_sha": "544112ed3799ac7ac86e8588bac4643d1012fb11",
+      "changed_ranges": [
+        [
+          94,
+          94
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          108,
+          108
+        ]
+      ],
+      "provenance": {
+        "prior_batch": ".claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json",
+        "prior_provenance": null
+      }
+    }
+  ]
+}

@@ -3,6 +3,8 @@ files for extraction agents; `done` records them as read. `init` records the who
 Usage: python -X utf8 canon-graph/scripts/ai_delta.py plan|done|init"""
 import glob, hashlib, json, os, re, sys
 
+from graph_scope import is_project_archive
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace('\\', '/')
 AI = f'{ROOT}/canon-graph/ai-extract'
 STATE, PLAN, CAP = f'{AI}/state.json', f'{AI}/delta/plan.json', 140_000
@@ -11,7 +13,8 @@ SKIP_DIRS = {'.git', '__pycache__', 'node_modules', 'canon-manifest', 'canon-gra
 
 def covered():
     for r, dirs, fs in os.walk(ROOT):
-        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+        relative = os.path.relpath(r, ROOT)
+        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS and not is_project_archive(os.path.join(relative, d)))
         for f in sorted(fs):
             if os.path.splitext(f)[1].lower() in ('.md', '.toml', '.html', '.txt') and f != 'names.json':
                 yield os.path.relpath(os.path.join(r, f), ROOT).replace('\\', '/')
@@ -73,10 +76,11 @@ elif mode == 'done':
     missing = [c for c in plan['chunks'] if not os.path.exists(f'{AI}/delta/{c}.json')]
     if missing:
         sys.exit(f'not recorded: chunks without a result: {missing}')
-    for p in plan['files']:
+    planned_files = [p for p in plan['files'] if not is_project_archive(p)]
+    for p in planned_files:
         state[p] = hashes(p)
     save(STATE, state)
     os.remove(PLAN)
-    print('recorded', len(plan['files']), 'files')
+    print('recorded', len(planned_files), 'files')
 else:
     sys.exit(__doc__)

@@ -32,6 +32,7 @@ rule asks for it. Each command names the lookup to start from.
 
 `graph.json` is the full graph. It is committed through Git LFS and is not searchable by text; a tool with graphify
 installed may also use `graphify query`, `path` or `explain` on it.
+The graph and AI passes exclude every `_archive` directory under `projects`.
 
 ## 2. The graph points; the files decide
 

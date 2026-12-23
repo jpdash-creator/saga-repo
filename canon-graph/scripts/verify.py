@@ -1,14 +1,19 @@
 import json,csv,os,re,collections,random
+
+from graph_scope import is_project_archive
+
 os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 g=json.load(open('canon-graph/graph.json',encoding='utf-8'))
 N={n['id']:n for n in g['nodes']}; L=g['links']
 print('duplicate node ids',len(g['nodes'])-len(N))
 print('dangling links',sum(1 for l in L if l['source'] not in N or l['target'] not in N))
+archived = sum(is_project_archive(x.get('source_file', '')) for group in ('nodes', 'links', 'hyperedges') for x in g[group])
+print('graph entries sourced from project archives', archived)
 # every CSV first-column id has a row node
 miss=0; total=0
 files=[]
 for r,d,f in os.walk('.'):
-    d[:]=[x for x in d if x not in {'.git','__pycache__','canon-graph','node_modules'}]
+    d[:]=[x for x in d if x not in {'.git','__pycache__','canon-graph','node_modules'} and not is_project_archive(os.path.join(r, x))]
     files+=[os.path.join(r,x)[2:].replace('\\','/') for x in f]
 for p in files:
     if p.endswith('.csv'):
@@ -43,7 +48,7 @@ for s in idx:
         badend+=a['end_line']!=next((i-1 for i in heads if i>a['start_line']),len(t))
 print('index start lines wrong',bad)
 print('index end lines wrong',badend)
-if miss or gap or bad or badend or sum(1 for l in L if l['source'] not in N or l['target'] not in N): raise SystemExit(1)
+if archived or miss or gap or bad or badend or sum(1 for l in L if l['source'] not in N or l['target'] not in N): raise SystemExit(1)
 for rel in ('mentions','similar_wording','cites_rule','stated_at','references_id'):
     c=[l for l in L if l['relation']==rel]
     for l in random.Random(7).sample(c,3):
