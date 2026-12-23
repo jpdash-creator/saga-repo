@@ -106,7 +106,7 @@ the date of the write, Coverage `0/6 Areas`.
 |---|---|---|---|---|---|
 | phase-1/section-1/part-1/chapter-001-spec.md | 1.1.1.001 | COMPLETED | v1.3 | 2026-12-23 | 4/4 Areas |
 | phase-1/section-1/part-1/chapter-002-spec.md | 1.1.1.002 | COMPLETED | v1.2 | 2026-12-23 | 5/5 Areas |
-| phase-1/section-1/part-1/chapter-003-spec.md | 1.1.1.003 | CONFIRMED | v1.3 | 2026-12-23 | 0/6 Areas |
+| phase-1/section-1/part-1/chapter-003-spec.md | 1.1.1.003 | COMPLETED | v1.3 | 2026-12-23 | 6/6 Areas |
 | phase-1/section-1/part-1/chapter-004-spec.md | 1.1.1.004 | CONFIRMED | v1.0 | 2026-12-15 | 0/6 Areas |
 | phase-1/section-1/part-1/chapter-005-spec.md | 1.1.1.005 | CONFIRMED | v1.0 | 2026-12-15 | 0/6 Areas |
 | phase-1/section-1/part-1/chapter-006-spec.md | 1.1.1.006 | CONFIRMED | v1.0 | 2026-12-15 | 0/7 Areas |

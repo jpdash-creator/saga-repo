@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World road (Part 13 Area 2.6, "Road or Waypoint"). A road is not one of the sixteen tiers; it is a Sub-World location inside the place it runs through, and the registry labels it a Sub-World Road.
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. Every axis not set reads not established. No distance, bearing or journey time is set, and nothing is inferred. "The lower road" is a descriptor and not a proper name; the file carries that label. The lower ford, the narrow, the last toll-house and the relay hut by the ford are parts of the road and are held here (§5.2 to §5.5); the registry rows for the ford, the toll-house and the hut point at this file.
@@ -57,6 +57,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.003 | The narrow below the lower ford is attacked. A clamp on the old wire at the relay hut costs the first dispatch. The clamp is recovered, but the route leak is not explained. A reinforced post, escorts and daily wire checks follow. | 13, 28, 41 | 1, 4 |
 
 ---
 

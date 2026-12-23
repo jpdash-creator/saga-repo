@@ -1,9 +1,9 @@
 # Chapter Spec — Chapter 003: The Lone Banner (Ref: 1.1.1.003)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** CONFIRMED
+**Spec Status:** COMPLETED
 **Spec Version:** v1.3 | **Confirmed:** v1.3 on 2026-12-23 via [CONFIRM SPEC] (v1.0 confirmed 2026-10-08, v1.1 confirmed 2026-10-16, v1.2 confirmed 2026-10-17; see Section 7)
-**Last Updated:** 2026-12-23 | **Last Sync:** none
+**Last Updated:** 2026-12-23 | **Last Sync:** Gate 2 of 1.1.1.003
 **Light Continuity Audit:** PASS 2026-12-23 on v1.3 (Part 38 Rules 3.3.1–3.3.2; zero blocking findings after recheck pass 3; see Section 7).
 **Built-against stamp:** Chapters 001 and 002 completed; Chapter 002 closes at 1247.1.3 / PD 3. Novel-Part 1 and Section 1 are confirmed, not completed. Ledger entries the Chapter leans on, by name only: the hero files `valia` and `varys`; the side-character files `bramwell-cog`, `isolde-farrow`, `yun-ashvale`, `ossian-kade`, `bastion-crowe` and `tamsin-holt` and the side-character index; the place files `signet-court`, `azure-sky-palace`, `azorion` and `azure-sky-kingdom`; the faction files `azure-sky-kingdom-state`, `azure-sky-military` and `nine-halls`; the registers `ledger-named-items` and `ledger-named-moves` (each holds rows this Chapter uses, with First Area Appearance not yet established); the Manual Ledger `ledger-manuals`, by ID; the monster index `ledger-character-monster` (no monster is planned); the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Revised the same day (2026-10-08) for the author's second set of rulings, recorded in Section 7 (Deferred, Settled, Skipped, Names, Open, Variance and Audit). Revised 2026-10-17 (v1.2) against the ledger state of that day: Part 44 (Battle Plausibility Law, Canon Amendment 2026-10-17), the registered Tier C rows of Elowen Tregear, Ansel Roke and Hadric Stoll, `azure-sky-military` (with the picked-unit note and the patrol code line of 2026-10-17), `redhaft-vanguard`, `wulfric-rask` and the Manual Ledger by ID.
 
@@ -45,7 +45,7 @@ Present time: Year 1247, Ilovany, Day 2 (Phase Day 2), weekday Nuvil (Part 41 Ar
 
 **Opening hook:** A frost-hard road at dusk twenty days before Day One, a line of wagons under one banner of two halves, and a forest edge that will give up its raiders before the wagons are through the narrow.
 **Closing beat:** The Signet Court holds the facts it can trust, a lone banner and one question nobody can answer, how the raiders knew the road; the king has chosen not to tell Gale yet; and the queen has already gone to the kingdom hospital to heal the wounded guard-captain.
-**New named things met by the reader this Chapter** (planned): the calendar name Ulenor, Ansel Roke, Bluecleft, the Named Moves *Rushing Axeblade*, *Levering Hookpull*, *Shoulder Hammer* and *Hide Brace* and *Keen Axeblade* (Area 01); Hadric Stoll, Wulfric Rask, the Redhaft Vanguard, Brackenhold, King Osgar Brack and the Named Moves *Brawnhaft*, *Rubble Axefall*, *Subjugating Hookback* and *Staticsnatch* (Area 02); Elowen Tregear, the Named Moves *Unmoving Backbrace*, *Angled Counterguard*, *Level Swipe* and ***Axefall Decree*** (Area 03); Isolde Farrow, Tamsin Holt, Bramwell Cog, the Iron Dawn, Aalia, the *Hourline* and the calendar names Sanvil and Mirovil (Area 04; *Practised Hand* returns from Chapter 001); Yun Ashvale, the *First Grip*, the *Brightwater Wash* and the Skysworn (Area 05); Ossian Kade and Bastion Crowe (Area 06). The covered span, the kingdom hospital and the clamp on the wire are descriptors, not new proper names. Skyvein Forest and the calendar name Nuvil were met in Chapter 002. Information only; nothing is counted.
+**New named things met by the reader this Chapter** (as built): see the Completion Record in §6.
 
 **Level Table (Part 38 Rule 2.4.13; author rulings)**
 
@@ -53,17 +53,17 @@ Ledger paths below are relative to `.claude/story-memory/ledger-character-` (e.g
 
 | Person | Ledger reference | Current level | Level last shown in | Mention (author ruling) |
 |---|---|---|---|---|
-| Ansel Roke | side/_index.md:148,159 | Warrior Level 1 Mid | Never shown | B (Area 01) |
-| Hadric Stoll | villain/_index.md:63,102 | Warrior Level 6; sub-level open | Never shown | B (Area 02; no sub-level) |
-| Wulfric Rask | villain/wulfric-rask.md:48 | Warrior Level 9 Peak (plan baseline) | Never shown | B (Area 02) |
-| Elowen Tregear | side/_index.md:150,160 | Warrior Level 5 Peak | Never shown | B (Area 03) |
+| Ansel Roke | side/_index.md:148,159 | Warrior Level 1 Mid | 1.1.1.003 | B (Area 01) |
+| Hadric Stoll | villain/_index.md:63,102 | Warrior Level 6; sub-level open | 1.1.1.003 | B (Area 02; no sub-level) |
+| Wulfric Rask | villain/wulfric-rask.md:48 | Warrior Level 9 Peak (plan baseline) | 1.1.1.003 | B (Area 02) |
+| Elowen Tregear | side/_index.md:150,160 | Warrior Level 5 Peak | 1.1.1.003 | B (Area 03) |
 | Valia | hero/valia.md:155 | Ruler Level 1 Mid | Chapter 001 Area 03, prose line 162 | A |
-| Isolde Farrow | side/isolde-farrow.md:98 | Ruler Level 1 Mid | Never shown | B (Area 04) |
-| Bramwell Cog | side/bramwell-cog.md:187 | Ruler Level 2 Low | Never shown | B (Area 04) |
-| Tamsin Holt | side/tamsin-holt.md:212 | Senior Level 4 High | Never shown | B (Area 04) |
-| Yun Ashvale | side/yun-ashvale.md:172 | Ruler Level 2 Low | Never shown | B (Area 05) |
-| Ossian Kade | side/ossian-kade.md:158 | Ruler Level 2 Mid | Never shown | B (Area 06) |
-| Bastion Crowe | side/bastion-crowe.md:172 | Ruler Level 1 Mid | Never shown | B (Area 06) |
+| Isolde Farrow | side/isolde-farrow.md:98 | Ruler Level 1 Mid | 1.1.1.003 | B (Area 04) |
+| Bramwell Cog | side/bramwell-cog.md:187 | Ruler Level 2 Low | 1.1.1.003 | B (Area 04) |
+| Tamsin Holt | side/tamsin-holt.md:212 | Senior Level 4 High | 1.1.1.003 | B (Area 04) |
+| Yun Ashvale | side/yun-ashvale.md:172 | Ruler Level 2 Low | 1.1.1.003 | B (Area 05) |
+| Ossian Kade | side/ossian-kade.md:158 | Ruler Level 2 Mid | 1.1.1.003 | B (Area 06) |
+| Bastion Crowe | side/bastion-crowe.md:172 | Ruler Level 1 Mid | 1.1.1.003 | B (Area 06) |
 | Varys | hero/varys.md:131 | Ruler Level 3 Mid | Chapter 001 Area 01, prose line 30 | A |
 
 **Build mode:** whole
@@ -171,7 +171,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Roke wants to bring the caravan through to the lower toll-house by dusk with its chests and its people whole. The narrow, a line of attackers that fights as one body and a guard of Senior-realm fighters set against Warrior-level ones stand in his way. The stake is the lives of his guards, carters and clerks, and the chests. Planned turn: the raiders come out of the forest. Planned outcome: loss, begun.
 **Viewpoint:** Ansel Roke (Tier C, guard-captain of the Bluecleft mine, Warrior Level 1 Mid)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.003)
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is the opening of a fight, an ambush and a guard fight (the Part 2 anchor-type defaults for combat)
@@ -247,7 +247,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Ansel Roke | `B39-L08-REFLEX-10` (the one Signature set at his Tier C registration) | anchors 3 to 5: it fires once, in the call at anchor 5 | first Area in which it fires | — |
+| Ansel Roke | `B39-L08-REFLEX-10` (the one Signature set at his Tier C registration) | anchors 3 to 5: it fires once, in the call at anchor 5 | first Area in which it fires | 1.1.1.003 |
 
 **Waiting beats planned (L29):** Ansel Roke — the road watched before the attack comes out of the forest (his core Layer L29, set at registration); the Tier D speakers owe none
 **Contradiction or cost rendered:** none (a Tier C person owes none); the cost shown in the world is the first death
@@ -264,7 +264,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Stoll wants the head wagons cut out and the chests in hand before the post can answer. The guards' stubbornness and the clock stand in his way. The stake is his standing with Rask and the king, and the company's aim, which is first blood without a flag. Planned turn: the patrol's horn. Planned outcome: win so far, with the clock against it.
 **Viewpoint:** Hadric Stoll (Tier C, squad leader of the Redhaft Vanguard, Warrior Level 6)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.003)
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is the middle of a fight, the attack seen from the inside (the Part 2 anchor-type defaults for combat)
@@ -341,9 +341,9 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Hadric Stoll | `B39-L03-CHANNEL-03` (the one Signature set at his Tier C registration) | anchors 1 to 4: it fires once, in the haul-down at anchor 4 | first Area in which it fires | — |
-| Wulfric Rask | `B39-L15-ORDER-99` (THE SIGN AND THE COUNT, the Signature set at his Tier B registration) | anchor 2: in the sign and the count, seen through Stoll | first Area in which it fires | — |
-| Ansel Roke | `B39-L08-REFLEX-10` (seen from outside) | the count of the guards still on their feet, called across the field after the sweep ("I have six still on their feet, and the forest-side guard is at the wheel...") | second Area in which it fires | — |
+| Hadric Stoll | `B39-L03-CHANNEL-03` (the one Signature set at his Tier C registration) | anchors 1 to 4: it fires once, in the haul-down at anchor 4 | first Area in which it fires | 1.1.1.003 |
+| Wulfric Rask | `B39-L15-ORDER-99` (THE SIGN AND THE COUNT, the Signature set at his Tier B registration) | anchor 2: in the sign and the count, seen through Stoll | first Area in which it fires | 1.1.1.003 |
+| Ansel Roke | `B39-L08-REFLEX-10` (seen from outside) | the count of the guards still on their feet, called across the field after the sweep ("I have six still on their feet, and the forest-side guard is at the wheel...") | second Area in which it fires | 1.1.1.003 |
 
 **Waiting beats planned (L29):** Hadric Stoll — the wait at the forest edge (his core Layer L29, set at registration); the Tier D raiders owe none
 **Contradiction or cost rendered:** none planned: Stoll (Tier C) owes none; Rask (Tier B) owes the contradiction pairs and the costly behavior his registration sets, and he is seen only from outside here, so none is rendered unless his registration asks for it (the Gate 1 asks)
@@ -360,7 +360,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Tregear wants to save what can be saved, the rear wagons, the wounded and the carters, and to learn who the attackers were. The rear squad, which is about as strong as her pairs, the narrow, the clock and the raid leader waiting behind his rear squad stand in her way. The stake is the lives at the rear, the evidence left on the road, and the Skysworn's first real fight, met with the readiness the kingdom has kept. Planned turn: Rask's stroke. Planned outcome: win at a cost (the rear is saved and the head is lost).
 **Viewpoint:** Elowen Tregear (Tier C, Captain of the Skysworn, Warrior Level 5 Peak)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.003)
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is the turn and the end of a fight, a relief and a stand (the Part 2 anchor-type defaults for combat)
@@ -438,8 +438,8 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Elowen Tregear | `B39-L08-REFLEX-04` (the one Signature set at her Tier C registration) | anchors 1 to 5: it fires once, in the line set at anchor 3 | first Area in which it fires | — |
-| Wulfric Rask | `B39-L15-ORDER-99` (THE SIGN AND THE COUNT, the Signature set at his Tier B registration) | anchor 5: in the stroke and the break-off on his own signal | second Area in which it fires | — |
+| Elowen Tregear | `B39-L08-REFLEX-04` (the one Signature set at her Tier C registration) | anchors 1 to 5: it fires once, in the line set at anchor 3 | first Area in which it fires | 1.1.1.003 |
+| Wulfric Rask | `B39-L15-ORDER-99` (THE SIGN AND THE COUNT, the Signature set at his Tier B registration) | anchor 5: in the stroke and the break-off on his own signal | second Area in which it fires | 1.1.1.003 |
 
 **Waiting beats planned (L29):** Elowen Tregear — the count after the stand, held still (her core Layer L29, set at registration); the Tier D soldiers owe none
 **Contradiction or cost rendered:** none planned (Tier C persons owe none; Rask's registered pairs and costly behavior are not rendered while he is seen only from outside); the cost shown in the world is the dead, the hurt and the lost chests, and Rask's cost of the Cast stroke, shown as a trace after it (Part 44 offset (d); a cost in the world and not a drift)
@@ -456,7 +456,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Valia wants the morning's queue seen to, the worst first and everyone heard, and the tools made better by hand. Her hours, the day's order and the queue that never ends stand in the way. The stake is the day's order and the unbilled hours it costs her. Planned turn: none; the morning runs as a good morning runs, and the reader's knowledge of the road is what makes it tense. Planned outcome: win.
 **Viewpoint:** Valia
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.003)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the first full rendering of the Court and of Valia, with five duties and a first on-page appearance of three registered side characters (the Part 2 anchor-type defaults)
@@ -508,14 +508,14 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Valia | `B39-L24-AFFIN-99` (Signature), with `B39-L01-TOUCH-99` (Signature) | anchor 1: the treatment is quiet, a hand and a stillness, and the hand that reads is also the hand that welcomes | `L24-AFFIN-99` first Area in which it fires; `L01-TOUCH-99` second Area (first in 1.1.1.001.03) | — |
-| Valia | `B39-L06-DILEM-04` (Signature) | anchor 2: the worst first said aloud to the next in the queue, in words shaped to the listener, a tendency with range and no formula | first Area in which it fires | — |
-| Valia | `B39-L24-TECH-99` (Signature, the Open Bench) | anchor 2: the credit is said, and she takes it in silence and keeps working | first Area in which it fires | — |
-| Valia | `B39-L21-ASSEMBLY-99` (Signature), with `B39-L12-CLOSE-99` (dimension) | anchors 3a and 3b: the table and not the dais (3a), and she will not close the matter until the co-signature exists (3b) | first Area in which `L21-ASSEMBLY-99` fires; `L12-CLOSE-99` first | — |
-| Isolde Farrow | `B39-L15-RECV-99` (Signature), with `B39-L19-PLACE-99` (Signature) | anchor 1: the whole report received before any question, and the two registers changing at the yard door | first Area in which they fire | — |
-| Bramwell Cog | `B39-L19-RANKMOD-99` (Signature), with `B39-L12-OPEN-99` (dimension) | anchor 4a: the bench without rank, and the model on the table before the talk begins | first Area in which they fire | — |
-| Bramwell Cog | `B39-L03-JOY-99` (Signature) | anchor 4b: the unguarded grin in the instant the first slips come clean | first Area in which it fires | — |
-| Tamsin Holt | `B39-L09-OTHERS-99` (Signature, immutable), with `B39-L19-CONFORM-99` (Signature) | anchor 3b: the record made exactly where it is kept, and nothing released to any who have no right; perfect conformance with rank present and she recedes toward furniture | first Area in which they fire | — |
+| Valia | `B39-L24-AFFIN-99` (Signature), with `B39-L01-TOUCH-99` (Signature) | anchor 1: the treatment is quiet, a hand and a stillness, and the hand that reads is also the hand that welcomes | `L24-AFFIN-99` first Area in which it fires; `L01-TOUCH-99` second Area (first in 1.1.1.001.03) | 1.1.1.003 |
+| Valia | `B39-L06-DILEM-04` (Signature) | anchor 2: the worst first said aloud to the next in the queue, in words shaped to the listener, a tendency with range and no formula | first Area in which it fires | 1.1.1.003 |
+| Valia | `B39-L24-TECH-99` (Signature, the Open Bench) | anchor 2: the credit is said, and she takes it in silence and keeps working | first Area in which it fires | 1.1.1.003 |
+| Valia | `B39-L21-ASSEMBLY-99` (Signature), with `B39-L12-CLOSE-99` (dimension) | anchors 3a and 3b: the table and not the dais (3a), and she will not close the matter until the co-signature exists (3b) | first Area in which `L21-ASSEMBLY-99` fires; `L12-CLOSE-99` first | 1.1.1.003 |
+| Isolde Farrow | `B39-L15-RECV-99` (Signature), with `B39-L19-PLACE-99` (Signature) | anchor 1: the whole report received before any question, and the two registers changing at the yard door | first Area in which they fire | 1.1.1.003 |
+| Bramwell Cog | `B39-L19-RANKMOD-99` (Signature), with `B39-L12-OPEN-99` (dimension) | anchor 4a: the bench without rank, and the model on the table before the talk begins | first Area in which they fire | 1.1.1.003 |
+| Bramwell Cog | `B39-L03-JOY-99` (Signature) | anchor 4b: the unguarded grin in the instant the first slips come clean | first Area in which it fires | 1.1.1.003 |
+| Tamsin Holt | `B39-L09-OTHERS-99` (Signature, immutable), with `B39-L19-CONFORM-99` (Signature) | anchor 3b: the record made exactly where it is kept, and nothing released to any who have no right; perfect conformance with rank present and she recedes toward furniture | first Area in which they fire | 1.1.1.003 |
 
 **Waiting beats planned (L29):** Isolde Farrow — the sentry's wait at the yard door between riders, at anchor 2 (`B39-L29-WAIT-99`); Valia — idle hands that roll a bandage while a petitioner finds the words, at anchor 3a (`B39-L29-HANDS-99`); Tamsin Holt — the fed appetite, reading at the record desk between entries, at anchor 3a (`B39-L29-TOLER-99`); the Tier D persons owe none
 **Contradiction or cost rendered:** Valia, the costly behavior `B39-L36-COST-99` (THE UNBILLED HOURS), first paid on the page across the three time skips, one dimension to a skip: the reader sees the hours leave and no character remarks on them (it is also her owed beat in `valia` Section 11.3a). No pair is rendered.
@@ -532,7 +532,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Valia wants a clear table before noon and every update closed with a specific answer. The report Isolde holds, which is not hers to hear yet, and each officer's own tempo stand in the way: Cog cannot speak without an object, Yun's pace does not change, Isolde's warrant ends at a line she states. The stake is the readiness the code claims. Planned turn: the boots on the span. Planned outcome: win, then interrupted.
 **Viewpoint:** Valia
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.003)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is three short reports and a handing over, talk and objects (the Part 2 anchor-type defaults for dialogue)
@@ -584,11 +584,11 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Isolde Farrow | `B39-L06-INFO-02` (dimension), with `B39-L10-REFUSE-01` (dimension) | anchor 1: the day's delta before the day's whole, and the refusal that states whose order would be needed | first Area in which they fire | — |
-| Bramwell Cog | `B39-L21-ASSEMBLY-99` (Signature), with `B39-L09-CONCEAL-99` (Signature) | anchor 2: he tends to address the table with an object in hand and to say "we" about the work, a tendency with range and no formula | `L21-ASSEMBLY-99` second Area in which it fires; `L09-CONCEAL-99` first | — |
-| Yun Ashvale | `B39-L10-REFUSE-99` (Signature, immutable), with `B39-L06-MEM-99` (Signature) | anchor 3: she tends to describe what will happen and to leave the choice with its owner, often by name, a tendency with range and no formula | first Area in which they fire | — |
-| Valia | `B39-L10-TURN-99` (dimension), with `B39-L15-RECV-06` (dimension) | anchors 1 to 3: she hands the floor round the table like a course and asks each reporter what they recommend before she gives a view | second Area in which they fire | — |
-| Valia | `B39-L08-REFLEX-03` (dimension) | anchor 1: she asks whether the held report speaks of anyone hurt before she asks of anything else ("Does it speak of anyone hurt? If it does, I should know now and not at noon.") | first Area in which it fires (Area 06 is the second) | — |
+| Isolde Farrow | `B39-L06-INFO-02` (dimension), with `B39-L10-REFUSE-01` (dimension) | anchor 1: the day's delta before the day's whole, and the refusal that states whose order would be needed | first Area in which they fire | 1.1.1.003 |
+| Bramwell Cog | `B39-L21-ASSEMBLY-99` (Signature), with `B39-L09-CONCEAL-99` (Signature) | anchor 2: he tends to address the table with an object in hand and to say "we" about the work, a tendency with range and no formula | `L21-ASSEMBLY-99` second Area in which it fires; `L09-CONCEAL-99` first | 1.1.1.003 |
+| Yun Ashvale | `B39-L10-REFUSE-99` (Signature, immutable), with `B39-L06-MEM-99` (Signature) | anchor 3: she tends to describe what will happen and to leave the choice with its owner, often by name, a tendency with range and no formula | first Area in which they fire | 1.1.1.003 |
+| Valia | `B39-L10-TURN-99` (dimension), with `B39-L15-RECV-06` (dimension) | anchors 1 to 3: she hands the floor round the table like a course and asks each reporter what they recommend before she gives a view | second Area in which they fire | 1.1.1.003 |
+| Valia | `B39-L08-REFLEX-03` (dimension) | anchor 1: she asks whether the held report speaks of anyone hurt before she asks of anything else ("Does it speak of anyone hurt? If it does, I should know now and not at noon.") | first Area in which it fires (Area 06 is the second) | 1.1.1.003 |
 
 **Waiting beats planned (L29):** Isolde Farrow — the sentry's wait between her own turn and the next (`B39-L29-WAIT-99`); Bramwell Cog — idle hands that turn the grip while others speak (`B39-L29-HANDS-99`); Yun Ashvale — stillness while the others speak (`B39-L29-WAIT-99`)
 **Contradiction or cost rendered:** none planned
@@ -605,7 +605,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Kade wants to give the Court only the facts his hands have confirmed, labelled as confirmed, and to name what he does not know, so that the Court acts only on the first. The unconfirmed cause, the Court's need for an answer and the plain clothes, which leave no mark of a kingdom to read, stand in his way. The stake is the Court's trust in the wire and the code, and the decision whether to tell Gale. Planned turn: the king's ruling that Gale is not told yet. Planned outcome: win at a cost (the cause stays unknown).
 **Viewpoint:** Ossian Kade (Tier A, Grand Marshal, Ruler Level 2 Mid)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.003)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a report, questions and a ruling, talk (the Part 2 anchor-type defaults for dialogue)
@@ -658,16 +658,16 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Ossian Kade | `B39-L08-REFLEX-99` (Signature), with `B39-L15-ORDER-99` (Signature) | anchor 2 (the headcount question before any other word) and anchor 3a (the report in objective, means and limits, with a tendency to add no summary or softening tail) | first Area in which they fire | — |
-| Ossian Kade | `B39-L06-INFO-99` (Signature, immutable), with `B39-L09-DISCLOSE-99` (dimension) | anchor 3b: a report is a rumour until his hands confirm it, and the unconfirmed is labelled | first Area in which they fire | — |
-| Bastion Crowe | `B39-L15-ANNOUNCE-99` (Signature, immutable), with `B39-L15-DEGRADE-99` (dimension) | anchor 4: he says plainly that none of us knows, in words he has never used, and under the loss the games go quiet and the orders go short | first Area in which they fire | — |
-| Varys | `B39-L15-RECV-01` (dimension), with `B39-L21-ASSEMBLY-99` (Signature) | anchor 1 (`ASSEMBLY-99`: level with the room, no dais); anchors 3 and 4 (`RECV-01`: silent and motionless until the report is finished, then one question) | `L21-ASSEMBLY-99` second Area in which it fires (first in 1.1.1.001.04); `L15-RECV-01` second Area in which it fires | — |
-| Varys | `B39-L15-ANNOUNCE-99` (Signature) | anchor 4: the ruling given aloud, his reasons first and the verdict last | second Area in which it fires | — |
-| Valia | `B39-L08-REFLEX-03` (dimension), with `B39-L10-LISTEN-99` (dimension) | anchor 4: she asks after the wounded and the dead before the cause, the worst-hurt first, and listens while she pours | second Area in which `B39-L08-REFLEX-03` fires (first in Area 05); `B39-L10-LISTEN-99` first | — |
-| Valia | `B39-L20-URGENT-99` (dimension) | anchor 5: she leaves for the kingdom hospital in the pared register, short and unhurried, with no announcement, once the king has ruled | first Area in which it fires | — |
-| Bramwell Cog | `B39-L21-ASSEMBLY-99` (Signature) | anchor 4: the clean slip held up as the object his sentence is fastened to | second Area in which it fires | — |
-| Yun Ashvale | `B39-L10-REFUSE-99` (Signature, immutable) | anchor 4: what an unescorted caravan will meet, described and not forbidden; the choice stays with the king | second Area in which it fires | — |
-| Isolde Farrow | `B39-L10-REFUSE-01` (dimension) | anchor 3: the held report handed to its owner, her warrant stated and kept | second Area in which it fires | — |
+| Ossian Kade | `B39-L08-REFLEX-99` (Signature), with `B39-L15-ORDER-99` (Signature) | anchor 2 (the headcount question before any other word) and anchor 3a (the report in objective, means and limits, with a tendency to add no summary or softening tail) | first Area in which they fire | 1.1.1.003 |
+| Ossian Kade | `B39-L06-INFO-99` (Signature, immutable), with `B39-L09-DISCLOSE-99` (dimension) | anchor 3b: a report is a rumour until his hands confirm it, and the unconfirmed is labelled | first Area in which they fire | 1.1.1.003 |
+| Bastion Crowe | `B39-L15-ANNOUNCE-99` (Signature, immutable), with `B39-L15-DEGRADE-99` (dimension) | anchor 4: he says plainly that none of us knows, in words he has never used, and under the loss the games go quiet and the orders go short | first Area in which they fire | 1.1.1.003 |
+| Varys | `B39-L15-RECV-01` (dimension), with `B39-L21-ASSEMBLY-99` (Signature) | anchor 1 (`ASSEMBLY-99`: level with the room, no dais); anchors 3 and 4 (`RECV-01`: silent and motionless until the report is finished, then one question) | `L21-ASSEMBLY-99` second Area in which it fires (first in 1.1.1.001.04); `L15-RECV-01` second Area in which it fires | 1.1.1.003 |
+| Varys | `B39-L15-ANNOUNCE-99` (Signature) | anchor 4: the ruling given aloud, his reasons first and the verdict last | second Area in which it fires | 1.1.1.003 |
+| Valia | `B39-L08-REFLEX-03` (dimension), with `B39-L10-LISTEN-99` (dimension) | anchor 4: she asks after the wounded and the dead before the cause, the worst-hurt first, and listens while she pours | second Area in which `B39-L08-REFLEX-03` fires (first in Area 05); `B39-L10-LISTEN-99` first | 1.1.1.003 |
+| Valia | `B39-L20-URGENT-99` (dimension) | anchor 5: she leaves for the kingdom hospital in the pared register, short and unhurried, with no announcement, once the king has ruled | first Area in which it fires | 1.1.1.003 |
+| Bramwell Cog | `B39-L21-ASSEMBLY-99` (Signature) | anchor 4: the clean slip held up as the object his sentence is fastened to | second Area in which it fires | 1.1.1.003 |
+| Yun Ashvale | `B39-L10-REFUSE-99` (Signature, immutable) | anchor 4: what an unescorted caravan will meet, described and not forbidden; the choice stays with the king | second Area in which it fires | 1.1.1.003 |
+| Isolde Farrow | `B39-L10-REFUSE-01` (dimension) | anchor 3: the held report handed to its owner, her warrant stated and kept | second Area in which it fires | 1.1.1.003 |
 
 **Waiting beats planned (L29):** Ossian Kade — idle hands that find the checkable, a strap, a latch, while Crowe answers the headcount and the king looks on, at anchor 2 (`B39-L29-HANDS-99`); Bastion Crowe — a token piece in the hand that stands in for a patrol, at anchor 2 (`B39-L01-HANDS-99`); Varys — the rehearsal behind the eyes while he waits for the report to finish, at anchor 3 (`B39-L29-TOLER-99`)
 **Contradiction or cost rendered:** Bastion Crowe, the costly behavior `B39-L36-COST-99` (THE INVENTED WAR'S BILL), first paid at anchor 3, in the means slot of the report, if the Gate 1 allows: a real need and an exercise's bill compete for the same hours (a month's exercise on the lower road given up for the doubled post), and the reader sees both ledgers; it is his owed beat. No pair is rendered.
@@ -681,7 +681,21 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 ## 6 — Completion Record
 
-not yet written
+**In-story time as built:** Year 1246, Ulenor, Nuvil, Day 8 (1246.12.8 / PD -19; flashback); Year 1247, Ilovany, Nuvil, Day 2 (1247.1.2 / PD 2; present). The recorded Chapter window is PD 2; the story clock remains PD 3.
+
+**Final Variance Summary:** Six Areas, three scenes and both planned date segments. 10,364 words (band 9,900–12,960); Areas 01–06 count 1,831, 1,707, 1,816, 1,679, 1,661 and 1,670 words. Areas 01 and 03 use the permitted stretch. No blocking plan variance. The author left the optional flow notes unapplied.
+
+**Reader now knows (1.1.1.003):** Brackenhold's Redhaft Vanguard raided the Bluecleft caravan. The Court knows that four are dead, the first dispatch was intercepted, and the attackers took the head chests. It does not know the attackers' allegiance or how they knew the route. Varys calls the raid the first blood of the peace, orders no muster and leaves Gale uninformed. Valia goes to the hospital; her treatment of Roke is not shown here.
+
+**Chapter digest (1.1.1.003):**
+- **Area 01:** Roke reads the route slip, glimpses a man in a good coat and orders the caravan's defence. The alarm guard sounds the horn.
+- **Area 02:** Stoll's viewpoint identifies the Redhaft Vanguard and its king, shows the raiders' route copy, and follows their attack on the third wagon.
+- **Area 03:** Tregear answers the horn and holds the gap. *Level Swipe* stops two fighters without wounding them; the thigh cut comes separately. The patrol saves the rear, but the raiders take the head chests and leave a lone banner.
+- **Area 04:** Valia treats a yard hand, hears the timber factor and closes the earlier miller's petition by dual signature. Cog shows the first clean *Hourline* slips, and Valia seals a four-line note to Aalia.
+- **Area 05:** Isolde holds the dispatch for Kade. Cog presents ninety *First Grip* sleeves in three widths and sixty bottles of *Brightwater Wash*. Yun forecasts the need for a narrower fourth width, not present in the crates.
+- **Area 06:** Crowe reports the fourth death. Kade separates the recovered clamp and lost first dispatch from the unknown leak and allegiance. Varys leaves Gale uninformed; Holt records the ruling, and Valia departs for the hospital.
+
+**New named things met by the reader (1.1.1.003):** Ulenor; Ansel Roke; Bluecleft; Hadric Stoll; Wulfric Rask; Brackenhold; Redhaft Vanguard; Osgar Brack (named only); Elowen Tregear; Signet Court; Isolde Farrow; Bramwell Cog; Tamsin Holt; Yun Ashvale; Ossian Kade; Bastion Crowe; *Hourline*; *First Grip*; *Brightwater Wash*; *Rushing Axeblade*; *Levering Hookpull*; *Shoulder Hammer*; *Hide Brace*; *Keen Axeblade*; *Brawnhaft*; *Rubble Axefall*; *Subjugating Hookback*; *Staticsnatch*; *Unmoving Backbrace*; *Angled Counterguard*; *Level Swipe*; ***Axefall Decree***.
 
 ## 7 — Audit and Settlement Notes
 
@@ -924,3 +938,6 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 
 - **Header and Areas 01 to 06, Tier D names** — Variance: The Novel-Part entry's On the page line says unnamed Tier D speakers are named at the Chapter Spec. Chapter 003 instead uses role labels unless the author individually approves a name. The author chose to keep both parent plans as written; matching variance notes are appended to Section Spec 1.1 and Novel-Part Spec 1.1.1 (2026-12-23; Part 38 Rule 9.4.5).
 - **Whole spec, review and reconfirmation** — Audit: Full review passed, author says ready for /create-chapter (2026-12-23). The independent outline recheck (pass 2), continuity recheck (pass 3) and light continuity audit recheck (pass 3, Part 38 Rules 3.3.1–3.3.2) passed. The author gave explicit [CONFIRM SPEC] for Chapter Spec 1.1.1.003 v1.3 (2026-12-23).
+
+- **Whole spec, Gate 2 as-built sync** — Audit: On 2026-12-23, after the author's [CONFIRM WRITE], all six Area blocks were marked written against 1.1.1.003. The builder readback passed for the Markdown and Word pair. The Gate 1 audit found zero FAILs; the author ruled [EVOLVE] on Crowe's real-loss trigger and on THE READINESS and left the optional flow notes unapplied.
+- **Areas 04–06, Name Establishment** — Settled: the tracked prose establishes the Signet Court, Hourline, First Grip and Brightwater Wash in 1.1.1.003. Existing canon names and registrations are retained; no Tier D proper name is established here.

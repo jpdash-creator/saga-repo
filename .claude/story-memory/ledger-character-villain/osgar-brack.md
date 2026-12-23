@@ -87,6 +87,7 @@
 **Ideology Event History (Part 20 Area 3.3):**
 | Event | Type | Impact | Result |
 |---|---|---|---|
+| 1.1.1.003 | Named only from Stoll's viewpoint: Osgar Brack took the crown of Brackenhold three years before the lower-road raid. He is not present, and the Azure Sky Court makes no attribution to him. | 18, 22, 28 | 10 |
 
 *[L — Updated at every IE-3+ event or IS-state change]*
 

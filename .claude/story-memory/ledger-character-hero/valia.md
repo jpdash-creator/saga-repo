@@ -8,6 +8,8 @@
 **Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
+**Chapter 003 record (1.1.1.003):** Treats the injured yard hand with Practised Hand, hears the timber factor, and closes the miller's finding with both signatures. Works the collar with Cog and seals a four-line note to Aalia before hearing the raid report. Asks after Roke first and leaves for the hospital; the treatment is not shown.
+
 ---
 
 ## Section 1 — Identity Baseline (B)
@@ -593,6 +595,7 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 | 1.1.1.001 | Silent glimpse on the household side at first light. Without breaking stride, she closes an unnamed man’s small open wrist hurt with one sweep of Practised Hand and goes to the shut door, with the queue still in place. Ruler Level 1 Mid is sensed; no realm change. | 3, 6, 39, 42 | 3, 7, 9 |
+| 1.1.1.003 | Treats the injured yard hand with Practised Hand, hears the timber factor, and closes the miller's finding with both signatures. Works the collar with Cog and seals a four-line note to Aalia before hearing the raid report. Asks after Roke first and leaves for the hospital; the treatment is not shown. | 28, 39 | 9, 10, 11.3, 13 |
 
 ---
 
@@ -1050,6 +1053,8 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 **Costly Behavior — `B39-L36-COST-99`, THE UNBILLED HOURS.** `[ASKED]`
 She cannot not treat. The queue never ends; the crown pays for the miracle in her hours, and she has never billed it (`L08-COST-99`, `L21-AFTER-99`, `L23-SLEEP-99` are its daily instruments). **Costs her:** the hours — the one currency the far dates need most, spent daily into the queue; and the ledger of faces is the interest, compounding privately for years. **Paid on the page at:** not yet.
 
+**Cost shown (1.1.1.003):** Valia gives the morning to the queue and bench across the three time skips; no exhaustion or new wound is established.
+
 **Sub-Optimal Tendency — `B39-L36-SUBOPT-99`:** the worst-first error — she treats the worst case even when the middle case decides the war; and its domestic twin: the people she is genuinely warm to are quietly triaged below strangers with worse wounds. `[DERIVED — confirmed by locked CP-2]`
 **Off-Register Allowance — `B39-L36-OFFREG-99`:** occurs only before licensed eyes (the two or three), marked by their reaction, never by hers. Used this Section: no.
 
@@ -1063,7 +1068,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 |---|---|---|
 | Rule 39.12.1.2, unobserved conduct: a character above Tier C is shown behaving when they believe themselves unobserved | `B39-L08-UNSEEN-99` | OPEN |
 | Rule 39.22.1.1, the oath rendered at its cost | `B39-L18-WEIGHT-99` | OPEN |
-| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | OPEN |
+| Rule 39.40.2.2, the costly behavior | `B39-L36-COST-99` | 1.1.1.003 |
 
 *Her other registrations owe no line: `B39-L13-MASK-99` registers no public-private divergence (the sameness is the concealment), her humor is `B39-L11-MECH-99` and not `B39-L11-MECH-10`, and her seam is `B39-L19-SEAM-99` and not `B39-L19-SEAM-01`. Each line stays OPEN until an Area shows it. The Section-close report lists any still OPEN as information only; no beat is added to a scene to clear it. No line is marked shown unless the Chapter Spec plans the beat for the Area.*
 
@@ -1188,7 +1193,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 *[Detailed form (Part 37 Area 2.1). Every field reads `none recorded at story start` until an Area changes it.]*
 
 **Emotional state:** none recorded at story start
-**Mental state:** none recorded at story start
+**Mental state:** Leaves for the kingdom hospital after hearing that Roke is the worst hurt (1.1.1.003).
 **Psychological state:** none recorded at story start
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
@@ -1200,7 +1205,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** none recorded at story start
+**Last changed:** 1247.1.2 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 
@@ -1226,4 +1231,3 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
-

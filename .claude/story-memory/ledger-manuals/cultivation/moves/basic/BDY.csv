@@ -1,6 +1,6 @@
 move_id,manual_id,affinity_id,seq,name,move_type,function,form,cost_class,unlock_realm,description,status,first_area
-CMV-BAS-BDY-001-01,CMAN-BAS-BDY-001,BDY,01,Shoulder Hammer,Basic,Attack:Strike,INSTANT,MINIMAL,Warrior L1 Low,Drive the shoulder into the target's chest on a short step with the whole weight behind it.,Active,Not yet established
-CMV-BAS-BDY-001-02,CMAN-BAS-BDY-001,BDY,02,Hide Brace,Basic,Defense:Shield,INSTANT,MINIMAL,Warrior L1 Low,Harden the skin and set the feet to take a blow on the body without giving ground.,Active,Not yet established
+CMV-BAS-BDY-001-01,CMAN-BAS-BDY-001,BDY,01,Shoulder Hammer,Basic,Attack:Strike,INSTANT,MINIMAL,Warrior L1 Low,Drive the shoulder into the target's chest on a short step with the whole weight behind it.,Active,Chapter 003 — The Lone Banner (Ref: 1.1.1.003)
+CMV-BAS-BDY-001-02,CMAN-BAS-BDY-001,BDY,02,Hide Brace,Basic,Defense:Shield,INSTANT,MINIMAL,Warrior L1 Low,Harden the skin and set the feet to take a blow on the body without giving ground.,Active,Chapter 003 — The Lone Banner (Ref: 1.1.1.003)
 CMV-BAS-BDY-001-03,CMAN-BAS-BDY-001,BDY,03,Footfall Root,Basic,Mobility:Step,INSTANT,MINIMAL,Warrior L1 Low,Slide the lead foot forward without lifting the weight so balance holds for the next move.,Active,Not yet established
 CMV-BAS-BDY-001-04,CMAN-BAS-BDY-001,BDY,04,Sinew Whip,Basic,Attack:Strike,INSTANT,MINIMAL,Warrior L1 Low,Snap the arm out from the shoulder so the sinew carries the blow past the target's guard.,Active,Not yet established
 CMV-BAS-BDY-001-05,CMAN-BAS-BDY-001,BDY,05,Settling Exhale,Basic,Support:Heal,CHANNELED,LOW,Warrior L1 Low,Slow the breath and send qi into bruised muscle to ease the pain and close small hurts in yourself.,Active,Not yet established

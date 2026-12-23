@@ -8,6 +8,8 @@
 **Last Updated:** 2026-12-23
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
+**Chapter 003 record (1.1.1.003):** Stands at the working table. Rules that the deniable raid calls for no muster, any offensive cross-border step needs the Court's dual signature, and Gale is not told yet. Calls the deaths the first blood of the peace.
+
 ---
 
 ## Section 1 — Identity Baseline (B)
@@ -614,6 +616,7 @@ He receives **"Uncle Varys"** in private and **"King Varys"** in public — **CA
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 | 1.1.1.001 | Keeps his solitary pre-dawn hour on the west platform: holds and releases Burnished Envelop against no opponent and checks the free point. At the stair he receives the corrected ford slip and Aeries’s notice; nothing more came about Aegon. He folds the private notice inside his coat. He stops for a worker with a tray, glimpses Valia and Varya, and checks his reach at the final latch. Later he hears Garth’s full petition from the floor and gives the finding once: a nonbinding crown request for the farmer’s leave and a personal request that Ruan eat. There is no dual signature or record on the page. | 3, 6, 29, 39, 42, 43 | 3, 7, 9, 13 |
+| 1.1.1.003 | Stands at the working table. Rules that the deniable raid calls for no muster, any offensive cross-border step needs the Court's dual signature, and Gale is not told yet. Calls the deaths the first blood of the peace. | 28, 39 | 9, 10, 13 |
 
 
 ---
@@ -1176,7 +1179,7 @@ He over-invests in other people's breakthroughs — resources, attention, unreas
 *[Detailed form (Part 37 Area 2.1). Every field reads `none recorded at story start` until an Area changes it.]*
 
 **Emotional state:** none recorded at story start
-**Mental state:** The want beneath the defended hour remains unspoken. He knows what Aeries wrote about Aegon and that no further notice came; he has not heard the farmer’s response to the finding (1.1.1.001).
+**Mental state:** Will tell Gale himself when there is something verified; the culprit and route leak remain unknown (1.1.1.003).
 **Psychological state:** none recorded at story start
 **Physical state:** none recorded at story start
 **Metaphysical state:** none recorded at story start
@@ -1188,7 +1191,7 @@ He over-invests in other people's breakthroughs — resources, attention, unreas
 |---|---|---|---|---|---|
 | none recorded at story start | | | | | |
 
-**Last changed:** recorded in 1.1.1.001 (Year 1247, Ilovany, Orvil, Day 1)
+**Last changed:** 1247.1.2 (1.1.1.003)
 
 *[L — Written by the Post-Write Ledger Update after every Area that changes any field above, for every character the Area affects, whoever caused the change. Read by the Pre-Write Ledger Check before every Area in which the character appears. A healed wound keeps its row, marked healed with the Area ref. Each change is also a Section 10 row that names Section 13.]*
 
@@ -1217,4 +1220,3 @@ He over-invests in other people's breakthroughs — resources, attention, unreas
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
-

@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Part 22 (Areas 2.1, 2.3, 5.2, 5.4), Parts 16, 23, 25, 28 (Areas 17, 20), 30 (Laws P30-L8, P30-L9), 37 (Areas 1.4, 2.6, Threshold F-1), 39 (Area 41.4; Rules 39.23.1.1 to 39.23.1.5), 42 (Rule 42.7.2.2)
 **Faction Category (Part 22 Area 2.1):** MSF — Military and Security Forces (Part 22 Area 5). The military type of Part 22 Area 5.2 and the formation's place among Brackenhold's forces are `OPEN-AUTHOR`.
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.003
+**Last Updated:** 2026-12-23
 **Ledger Version:** 10.0
 
 > **AUTHOR-DIRECTED FACTION FILE, MADE BEFORE DRAFTING (2026-10-08).** Part 37 Threshold F-1 allows the author to direct a faction file before its first Area, and records First Area Appearance as not yet established. It is made now because Chapter Spec 1.1.1.003 puts a company of about twenty of this formation on the page together, and Part 39 Rule 39.23.1.5 makes a missing Collective Behavior Code for a group that appears together a blocking item: **the code is registered here, on the formation's own entry, from the plan facts of that Chapter, and a writer never invents it.** **"Plan baseline" in this file means a value the author confirmed in Chapter Spec 1.1.1.003 on 2026-10-08.** A spec is a planning input and not canon (Part 38 Rule 1.3.2): this file records what the formation is and how it behaves, **and no event.** Every field the plan does not give reads `OPEN-AREA` or `OPEN-AUTHOR` (Part 37 Area 5). No comparison with any other faction or code is made.
@@ -66,6 +66,7 @@
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.003 | Raids the Bluecleft caravan in plain coats with red cloth hidden at the arm, then withdraws with two head chests. Its allegiance is known to the reader, not to the Azure Sky Court. | 22, 39, 44 | 1, 5 |
 
 ---
 

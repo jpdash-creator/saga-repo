@@ -85,6 +85,18 @@ The method used for every figure in this file is stated so a second pass can be 
      repair, led by the oak-post crane repair in A03 and the worn-axle inspection in A04.
      POLITICAL & FACTION (2%) reflects only the informal lane hearing and mention of the
      hall in A04.
+   - **Added at 1.1.1.003 (whole-built Chapter, 2026-12-24):** Scored as one Chapter-level unit
+     (10,364 words across 210 narrative paragraphs in 6 Area blocks: A01 1,831; A02 1,707;
+     A03 1,816; A04 1,679; A05 1,661; A06 1,670; title block, date lines, horizontal rules,
+     break marks and `<!-- AREA NN -->` markers excluded). Areas 01–03 carry the back-dated
+     Brackenhold ambush on the lower road (COMBAT 47%, NAMED MOVES & TECHNIQUES 20% with 14
+     distinct Named Moves including *Practised Hand* in A04, resetting the Named-Move run to 0).
+     CULTIVATION GROWTH (13%) captures soul-sense readings, Warrior/Ruler realm pressure,
+     *Axefall Decree* casting drain and *Practised Hand* qi healing, with no breakthrough.
+     TECHNOLOGY (17%) captures the shared workbench, brass relay collar, *Hourline* slips,
+     *First Grip* sleeves, *Brightwater Wash* bottles and wire-clamp forensics across A04–A06.
+     POLITICAL & FACTION (26%) and INFORMATION & INTRIGUE (23%) reflect the deniable border
+     raid, wire-clamp leak, Signet Court governance and Varys's ruling not to tell Gale yet.
 
 ---
 
@@ -94,12 +106,13 @@ The method used for every figure in this file is stated so a second pass can be 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1.1.1.001 | 6,751 | 8% | 5% | 11% | 17% | 67% | 37% | 9% | 27% | 9% | 2% | 21% | AT OR ABOVE (10 meaningful; primary Lore 67%) | 0 (2 distinct) | 2026-12-23 | N |
 | 1.1.1.002 (whole-built Chapter, 5 Area blocks) | 1.1.1.002 | 8,594 | 1% | 0% | 6% | 13% | 59% | 38% | 10% | 27% | 16% | 4% | 2% | AT OR ABOVE (7 meaningful; primary Lore 59%) | 1 (0 distinct) | 2026-12-23 | Y |
+| 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 1.1.1.003 | 10,364 | 47% | 20% | 13% | 17% | 35% | 44% | 23% | 22% | 14% | 4% | 26% | AT OR ABOVE (10 meaningful; primary Combat 47%) | 0 (14 distinct) | 2026-12-24 | N |
 
 ---
 
 ## Section 1 running aggregate
 
-Two completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words) and `1.1.1.002` (5 Area blocks, 8,594 words, revised) — 15,345 words total across 9 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
+Three completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words), `1.1.1.002` (5 Area blocks, 8,594 words, revised) and `1.1.1.003` (6 Area blocks, 10,364 words) — 25,709 words total across 15 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
 
 **Enforcement grain.** Part 35's pyramid puts **Level 2 (Area) at record-and-display with no
 enforcement**, and **CDL2-P3** frees individual Areas from carrying any specific percentage.
@@ -110,10 +123,10 @@ as below the reference line.**
 
 | ★ Floor category | Aggregate | ≥20% floor | Margin | Status at this grain |
 |---|---|---|---|---|
-| ★ COMBAT | 4% (4.08%) | 20% | -16 | Below reference (Chapter-level note) |
-| ★ CULTIVATION GROWTH | 8% (8.20%) | 20% | -12 | Below reference (Chapter-level note) |
-| ★ DIALOGUE & SOCIAL | 38% (37.56%) | 20% | +18 | At or above reference |
-| ★ LORE & WORLD-BUILDING | 63% (62.52%) | 20% | +43 | At or above reference |
+| ★ COMBAT | 21% (21.38%) | 20% | +1 | At or above reference |
+| ★ CULTIVATION GROWTH | 10% (10.13%) | 20% | -10 | Below reference (Chapter-level note) |
+| ★ DIALOGUE & SOCIAL | 40% (40.16%) | 20% | +20 | At or above reference |
+| ★ LORE & WORLD-BUILDING | 51% (51.43%) | 20% | +31 | At or above reference |
 
 *The Anchor Floor line is the flat ≥20% and that is what the table uses.*
 
@@ -123,17 +136,17 @@ Section 1 targets of Part 35 Area 3.2. Status marks begin once the first Chapter
 
 | Category | Aggregate | Low | Anchor | High | Status (ON TRACK or WARN) |
 |---|---|---|---|---|---|
-| ★ COMBAT | 4% | 30% | 42% | 55% | WARN (below Low) |
-| NAMED MOVES & TECHNIQUES | 2% | 10% | 18% | 28% | WARN (below Low) |
-| ★ CULTIVATION GROWTH | 8% | 25% | 35% | 45% | WARN (below Low) |
-| TECHNOLOGY | 15% | 12% | 22% | 32% | ON TRACK |
-| ★ LORE & WORLD-BUILDING | 63% | 42% | 55% | 65% | ON TRACK |
-| ★ DIALOGUE & SOCIAL | 38% | 45% | 58% | 68% | WARN (below Low) |
-| INFORMATION & INTRIGUE | 10% | 12% | 22% | 32% | WARN (below Low) |
-| EMOTIONS | 27% | 18% | 28% | 38% | ON TRACK |
+| ★ COMBAT | 21% | 30% | 42% | 55% | WARN (below Low) |
+| NAMED MOVES & TECHNIQUES | 9% | 10% | 18% | 28% | WARN (below Low) |
+| ★ CULTIVATION GROWTH | 10% | 25% | 35% | 45% | WARN (below Low) |
+| TECHNOLOGY | 16% | 12% | 22% | 32% | ON TRACK |
+| ★ LORE & WORLD-BUILDING | 51% | 42% | 55% | 65% | ON TRACK |
+| ★ DIALOGUE & SOCIAL | 40% | 45% | 58% | 68% | WARN (below Low) |
+| INFORMATION & INTRIGUE | 15% | 12% | 22% | 32% | ON TRACK |
+| EMOTIONS | 25% | 18% | 28% | 38% | ON TRACK |
 | CHARACTER DEVELOPMENT | 13% | 18% | 28% | 38% | WARN (below Low) |
 | TRAVEL & DISCOVERY | 3% | 8% | 15% | 25% | WARN (below Low) |
-| POLITICAL & FACTION | 10% | 18% | 28% | 38% | WARN (below Low) |
+| POLITICAL & FACTION | 17% | 18% | 28% | 38% | WARN (below Low) |
 
 ---
 
@@ -182,3 +195,4 @@ projected figures show direction, not fact.
 |---|---|---|---|---|
 | 2026-12-23 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1 unit (4 Area blocks) | 6,751 | First scored Chapter of Section 1 (provisional aggregate); A01 1,729 / A02 1,680 / A03 1,680 / A04 1,662; 2 distinct Named Moves (*Burnished Envelop*, *Practised Hand*); COMBAT 8.48% rounds to 8%. |
 | 2026-12-23 | 1.1.1.002 (whole-built Chapter, 5 Area blocks, revised) | 2 units (9 Area blocks) | 15,345 | Revised second scored Chapter of Section 1 (replaces prior 8,601-word pass; non-provisional aggregate); A01 1,839 / A02 1,711 / A03 1,697 / A04 1,669 / A05 1,678; 0 distinct Named Moves (run = 1); Lore & World-Building ON TRACK (63%). |
+| 2026-12-24 | 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 3 units (15 Area blocks) | 25,709 | Third scored Chapter of Section 1 (non-provisional aggregate); A01 1,831 / A02 1,707 / A03 1,816 / A04 1,679 / A05 1,661 / A06 1,670; 14 distinct Named Moves (run reset to 0); ★ COMBAT crosses above 20% Anchor Floor (21.38%); ★ CULTIVATION GROWTH remains below 20% reference (10.13%, Chapter-level note). |
