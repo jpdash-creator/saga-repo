@@ -1,0 +1,1236 @@
+{
+  "nodes": [
+    {
+      "id": "part_22",
+      "label": "Part 22 — Faction Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 48"
+    },
+    {
+      "id": "part_23",
+      "label": "Part 23 — Affiliation Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "part_24",
+      "label": "Part 24 — Information and Secrecy Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 73"
+    },
+    {
+      "id": "part_25",
+      "label": "Part 25 — Culture and Social Architecture Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 87"
+    },
+    {
+      "id": "part_26",
+      "label": "Part 26 — Character Psychological Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "part_27",
+      "label": "Part 27 — Character Consequence Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 114"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37 — Ledger Schema Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 127"
+    },
+    {
+      "id": "part_38",
+      "label": "Part 38 — Spec Story Specification Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 145"
+    },
+    {
+      "id": "part_16",
+      "label": "Part 16 — Character Classification",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 163"
+    },
+    {
+      "id": "part_17",
+      "label": "Part 17 — Hero Character Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 163"
+    },
+    {
+      "id": "part_19",
+      "label": "Part 19 — Side Character and Tier D Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 163"
+    },
+    {
+      "id": "part_6",
+      "label": "Part 6 — Cultivation Move Taxonomy Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 7"
+    },
+    {
+      "id": "part_42",
+      "label": "Part 42 — Manual and Weapon Style Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "part_8",
+      "label": "Part 8 — Technology Scale Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "part_10",
+      "label": "Part 10 — Technology and Science Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "part_13",
+      "label": "Part 13 — World Systems and Location Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "part_14",
+      "label": "Part 14 — World Systems Distance Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 123"
+    },
+    {
+      "id": "part_15",
+      "label": "Part 15 — Travel Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 140"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 — Character Behavioral Synthesis Law",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "check_18",
+      "label": "Check #18 — Prose vs Chapter Spec",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 153"
+    },
+    {
+      "id": "check_20",
+      "label": "Check #20 — Behavioral Signature Audit",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21 — Behavioral Evolution",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 156"
+    },
+    {
+      "id": "command_create_chapter",
+      "label": "/create-chapter command",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 5"
+    },
+    {
+      "id": "entity_varys",
+      "label": "Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 97"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 99"
+    },
+    {
+      "id": "entity_aeries",
+      "label": "Aeries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "entity_aegon",
+      "label": "Aegon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "entity_ivo_lathram",
+      "label": "Ivo Lathram",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 96"
+    },
+    {
+      "id": "entity_nessa_pryor",
+      "label": "Nessa Pryor",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 111"
+    },
+    {
+      "id": "entity_garth_maddock",
+      "label": "Garth Maddock",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 106"
+    },
+    {
+      "id": "entity_ruan_fenner",
+      "label": "Ruan Fenner",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 106"
+    },
+    {
+      "id": "entity_orla_maddock",
+      "label": "Orla Maddock",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 125"
+    },
+    {
+      "id": "entity_corin_vale",
+      "label": "Corin Vale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 7"
+    },
+    {
+      "id": "entity_sword_court",
+      "label": "Sword Court",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 53"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 96"
+    },
+    {
+      "id": "entity_gale",
+      "label": "Gale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "entity_twin_courts_bridge",
+      "label": "Twin Courts Bridge",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 136"
+    },
+    {
+      "id": "entity_peg_room",
+      "label": "Peg Room",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 136"
+    },
+    {
+      "id": "entity_azure_sky_palace",
+      "label": "Azure Sky Palace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 136"
+    },
+    {
+      "id": "entity_azorion",
+      "label": "Azorion (Azure Sky City)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 5"
+    },
+    {
+      "id": "entity_windward_range",
+      "label": "Windward Range",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 5"
+    },
+    {
+      "id": "entity_nine_suns_continent",
+      "label": "Nine Suns Continent",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "entity_burnished_envelop",
+      "label": "Burnished Envelop (PER-VRS-01-04)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 137"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand (CMV-ADV-HEA-006-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 137"
+    },
+    {
+      "id": "entity_chapter_001_the_capital_waking",
+      "label": "Chapter 001 — The Capital Waking (1.1.1.001)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_collective_behavior_code_evolve",
+      "label": "Sword Court Collective Behavior Code [EVOLVE] Ruling",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 139",
+      "rationale": "Author-ruled distinction between crown request and personal request belongs to the faction Collective Behavior Code, not Varys's personal evolution log."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_warn_area02_closing",
+      "label": "WARN — Area 02 closing phrasing undercuts open private-hour question",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 167",
+      "rationale": "chapter.md:117 says he left the last scrap of the hour at the stair's foot, whereas S:211 keeps the private-hour question live across the threshold."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_warn_knowledge_map",
+      "label": "WARN — No start/end knowledge map in Chapter 001 artifacts",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 168",
+      "rationale": "Part 24 requires start/end knowledge rows when asymmetry is material; S:154 only gives a prose note for Varys's hidden hunger."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_author_question_ruan_tier_d",
+      "label": "AUTHOR QUESTION — Ruan Fenner Tier D consequence disposition",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 169",
+      "rationale": "Part 19 requires an explicit author disposition for a story-changing Tier D act; recommends KEEP THEM TIER D for the off-page fence-board cut."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_hard_expansions",
+      "label": "In-scope HARD expansions (P16/17/19/22/23/24/25/26/27/37/38)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "source_location": "§ line 161"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_guardrail_forced_read",
+      "label": "Guardrail — Forced Read Discipline",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 5"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_chapter_001_spec",
+      "label": "Chapter 001 Confirmed Spec (v1.3)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_delivery_notes",
+      "label": "Chapter 001 Delivery Notes",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_hand_keyed_wire",
+      "label": "Hand-Keyed Telegraph Wire (Type 2 Level 3)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 78"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_registry_b",
+      "label": "Registry B — Named-Place Distances and Journey Times",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 137"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_findings_none",
+      "label": "Seven-Part Scope Findings (0 FAIL, 0 WARN, 0 AUTHOR QUESTION)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "source_location": "§ line 158"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_part39_source_map",
+      "label": "Part 39 Source Map and Assigned Areas",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 9"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "label": "Part 39 Whole-Chapter Behavioral Authority and Drift Test",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 52"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_part39_area01_varys",
+      "label": "Part 39 Area 01 — Varys Alone (L01/L02/L03/L07/L19/L24/L36)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 58"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch001_reads_part39_area02_varys_ivo",
+      "label": "Part 39 Area 02 — Varys, Ivo and Wired Notice (L15-RECV-01)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "part_39_area_42",
+      "label": "Part 39 Area 42 — Conditional Drift Map",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "part_39_area_43",
+      "label": "Part 39 Area 43 — Check #20",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "part_39_area_44",
+      "label": "Part 39 Area 44 — Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "source_location": "§ line 41"
+    }
+  ],
+  "edges": [
+    {
+      "source": "part_22",
+      "target": "entity_sword_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_22",
+      "target": "part_23",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_23",
+      "target": "entity_aeries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_24",
+      "target": "entity_gale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_24",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_24",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_warn_knowledge_map",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_25",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_25",
+      "target": "entity_ivo_lathram",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_25",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_25",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_25",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_26",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_26",
+      "target": "entity_garth_maddock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_26",
+      "target": "entity_ruan_fenner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_26",
+      "target": "entity_nessa_pryor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_27",
+      "target": "entity_garth_maddock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_27",
+      "target": "entity_ruan_fenner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_27",
+      "target": "entity_orla_maddock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_27",
+      "target": "part_17",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_37",
+      "target": "entity_twin_courts_bridge",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_37",
+      "target": "entity_peg_room",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_37",
+      "target": "entity_azure_sky_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_37",
+      "target": "entity_burnished_envelop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_37",
+      "target": "entity_practised_hand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_37",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_collective_behavior_code_evolve",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_38",
+      "target": "check_18",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_38",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_38",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_warn_area02_closing",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_19",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_author_question_ruan_tier_d",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_author_question_ruan_tier_d",
+      "target": "entity_ruan_fenner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_hard_expansions",
+      "target": "part_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_hard_expansions",
+      "target": "part_17",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_hard_expansions",
+      "target": "part_19",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_collective_behavior_code_evolve",
+      "target": "entity_sword_court",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p16_17_19_22_23_24_25_26_27_37_38_collective_behavior_code_evolve",
+      "target": "check_21",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_001_the_capital_waking",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_chapter_001_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_001_the_capital_waking",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_delivery_notes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_guardrail_forced_read",
+      "target": "entity_chapter_001_the_capital_waking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "command_create_chapter",
+      "target": "entity_chapter_001_the_capital_waking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_6",
+      "target": "part_42",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_6",
+      "target": "entity_burnished_envelop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_6",
+      "target": "entity_practised_hand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_42",
+      "target": "entity_burnished_envelop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_42",
+      "target": "entity_practised_hand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varys",
+      "target": "entity_burnished_envelop",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_practised_hand",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_8",
+      "target": "part_10",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_8",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_hand_keyed_wire",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_10",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_hand_keyed_wire",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_10",
+      "target": "entity_nine_suns_continent",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_13",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_13",
+      "target": "entity_azure_sky_palace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_13",
+      "target": "entity_peg_room",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_13",
+      "target": "entity_windward_range",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_13",
+      "target": "part_15",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_14",
+      "target": "part_15",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_14",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_registry_b",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_14",
+      "target": "entity_windward_range",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_15",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_findings_none",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_findings_none",
+      "target": "entity_windward_range",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_39",
+      "target": "claude_story_memory_verified_reads_ch001_reads_part39_source_map",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_39",
+      "target": "part_39_area_42",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_39",
+      "target": "part_39_area_43",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_39",
+      "target": "part_39_area_44",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_39_area_43",
+      "target": "check_20",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_39_area_44",
+      "target": "check_21",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "target": "entity_aeries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "target": "entity_corin_vale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_whole_chapter_test",
+      "target": "part_39_area_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_area01_varys",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_area01_varys",
+      "target": "entity_azure_sky_palace",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_area02_varys_ivo",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_area02_varys_ivo",
+      "target": "entity_ivo_lathram",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_area02_varys_ivo",
+      "target": "entity_aeries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_area02_varys_ivo",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch001_reads_part39_source_map",
+      "target": "claude_story_memory_verified_reads_ch001_reads_p6_p42_p8_p10_p13_p14_p15_guardrail_forced_read",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "ch001_gate1_society_and_ledger_audit",
+      "label": "Chapter 001 Gate 1 society, psychology, consequence, ledger and spec audit",
+      "nodes": [
+        "part_22",
+        "part_23",
+        "part_24",
+        "part_25",
+        "part_26",
+        "part_27",
+        "part_37",
+        "part_38"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md"
+    },
+    {
+      "id": "ch001_gate1_moves_tech_world_audit",
+      "label": "Chapter 001 Gate 1 moves, manuals, technology and world systems audit",
+      "nodes": [
+        "part_6",
+        "part_42",
+        "part_8",
+        "part_10",
+        "part_13",
+        "part_14",
+        "part_15"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md"
+    },
+    {
+      "id": "ch001_part39_behavioral_verification",
+      "label": "Chapter 001 Part 39 behavioral synthesis verification",
+      "nodes": [
+        "part_39",
+        "check_20",
+        "check_21",
+        "entity_varys",
+        "entity_ivo_lathram",
+        "entity_aeries"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/verified-reads/ch001/reads-part39.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/verified-reads/ch001/reads-P16-17-19-22-23-24-25-26-27-37-38.md": 123,
+    ".claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md": 163,
+    ".claude/story-memory/verified-reads/ch001/reads-part39.md": 69
+  }
+}

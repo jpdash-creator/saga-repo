@@ -1,0 +1,1160 @@
+{
+  "nodes": [
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_block_b_tier_scope",
+      "label": "Ch002 Revision Gate 2 Block B Tier Scope Brackets",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "label": "Ch002 Revision Gate 2 Direct Text Read Log",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 57"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_docx_archive_verification",
+      "label": "Ch002 Revision Gate 2 DOCX and Archive Verification",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 72"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_verified_read_cache_audit",
+      "label": "Ch002 Revision Verified-Read Cache Audit (122 Records)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 80",
+      "rationale": "37 records had changed blobs including invalidated prior blobs of Chapter 002 md/docx and spec; none were reused and all active revised files were read directly."
+    },
+    {
+      "id": "part_2_area_9",
+      "label": "Part 2 Area 9 (Tier Scope Advisory)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "part_38",
+      "label": "Part 38 (Rule 38.5 Tier Scope Advisory)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "command_revise_chapter",
+      "label": "/revise-chapter Command",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "agent_continuity_checker",
+      "label": "Continuity Checker Agent",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "check_18",
+      "label": "Check #18(a)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_forced_read_discipline_guardrail",
+      "label": "Forced-Read Discipline Guardrail",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 67"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_audit_gate_law_guardrail",
+      "label": "Audit Gate Law Guardrail",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_chapter_002_spec",
+      "label": "Chapter 002 Spec (chapter-002-spec.md)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_worlds_calendar_ledger",
+      "label": "Worlds Calendar Ledger (Year 1247, Ilovany, Yevil, Day 3)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 64"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "label": "Chapter 002 Create Gate 2 CDL-2 Score Report",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_cdl2_scores",
+      "label": "Ch002 Create CDL-2 Whole-Built Score (8,601 words)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_anchor_floors",
+      "label": "Universal Anchor Floor Readings (CDL2-P4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "label": "Ch002 Create Voice and Variety Block (16-K / Part 29 DF-1 to DF-4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "part_35",
+      "label": "Part 35 (CDL-2 Content Density Law)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29 (Dialogue & Voice Rules DF-1 to DF-4)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "agent_area_scorer",
+      "label": "Area Scorer Agent",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "command_create_chapter",
+      "label": "/create-chapter Command",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_section_1_aggregate",
+      "label": "Section 1 CDL-2 Aggregate Tracker (section-1-aggregate.md)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 6"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "label": "Chapter 002 Independent Revision CDL-2 Score Report",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_tracker_patch",
+      "label": "Ch002 Revision Section 1 Tracker Patch (8,594 words / 15,345 total)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 22"
+    },
+    {
+      "id": "part_35_area_4_1a",
+      "label": "Part 35 Area 4.1a (Whole-Built Chapter CDL-2 Block)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 32"
+    },
+    {
+      "id": "part_35_area_4_2",
+      "label": "Part 35 Area 4.2 (Chapter-Level CDL-2 Aggregate Block)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 113"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_voice_variety_revised",
+      "label": "Ch002 Revision Voice and Variety Block (B39-L19-PLACE-99 Motif)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 98"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_gate2_closeout",
+      "label": "Chapter 002 Gate 2 Closeout Delivery Notes",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_hero_visibility",
+      "label": "Author Ruling: Area 01 Hero Visibility (Champion Level 8 High)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 7"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_area05_planting",
+      "label": "Author Ruling: Area 05 Planting (Plank, Three Red Posts, Thornweft)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 8"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_neot_newlyn",
+      "label": "Author Rulings A & B: Neot and Newlyn Tier D Roles",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 9"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_first_readings",
+      "label": "Author Ruling C: Grouped First Readings (Enyd Senior Level 1 Low, Talan Conditional)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_bridge_look",
+      "label": "Author Ruling D: Defer Bridge Look to Chapter 008 Theme",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 12"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_forms_of_address",
+      "label": "Author Ruling E: Drop Carter and Miller Forms of Address",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 13"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_delivery_notes_final_graph_verification",
+      "label": "Ch002 Final Graph Refresh Verification (347,816 nodes, 739,218 links)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_forced_reads_index",
+      "label": "Chapter 002 Verified Reads Index (122 Evidence Records)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/forced-reads.md",
+      "source_location": "§ line 1",
+      "rationale": "Matching blobs never substitute for live checks, changed sources, a possible FAIL, or Check #21."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_gate1_flow_review_verdict",
+      "label": "Chapter 002 Gate 1 Flow Review Verdict (Check #16 16-J FLOW HOLDS)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 10"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "label": "Seam 0: Ch 001 Area 04 Close to Ch 002 Area 01 Open (PASS)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_1",
+      "label": "Seam 1: Ch 002 Area 01 to Area 02 Continuous S4 Walk (PASS)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 25"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_2",
+      "label": "Seam 2: Ch 002 Area 02 to Area 03 Overnight Time Jump Day 2 (PASS)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 30"
+    },
+    {
+      "id": "check_16",
+      "label": "Check #16 (Dimension 16-J Flow Review)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "part_41",
+      "label": "Part 41 (Rule 41.6.1.2 Cut to Another Thread)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 21"
+    },
+    {
+      "id": "entity_section_1",
+      "label": "Section 1 — Azure Sky and Gale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "entity_chapter_001",
+      "label": "Chapter 001 — The Capital Waking (1.1.1.001)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "entity_chapter_002",
+      "label": "Chapter 002 — The Well at First Light (1.1.1.002)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "entity_chapter_008",
+      "label": "Chapter 008",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 12"
+    },
+    {
+      "id": "entity_hercules",
+      "label": "Hercules",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 89"
+    },
+    {
+      "id": "entity_bison",
+      "label": "Bison",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_lowen",
+      "label": "Lowen",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_pasco",
+      "label": "Pasco",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_jowan",
+      "label": "Jowan",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_newlyn",
+      "label": "Newlyn",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 92"
+    },
+    {
+      "id": "entity_neot",
+      "label": "Neot",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 9"
+    },
+    {
+      "id": "entity_cador",
+      "label": "Cador",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 102"
+    },
+    {
+      "id": "entity_uthno",
+      "label": "Uthno",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "source_location": "§ line 102"
+    },
+    {
+      "id": "entity_enyd",
+      "label": "Enyd",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_talan",
+      "label": "Talan",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_kitto_hale",
+      "label": "Kitto Hale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 26"
+    },
+    {
+      "id": "entity_ruan_fenner",
+      "label": "Ruan Fenner",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 21"
+    },
+    {
+      "id": "entity_greenhollow_cross",
+      "label": "Greenhollow Cross (Hedge Well)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 21"
+    },
+    {
+      "id": "entity_skyvein_forest",
+      "label": "Skyvein Forest",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 95"
+    },
+    {
+      "id": "entity_thornweft",
+      "label": "Thornweft",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_azorion",
+      "label": "Azorion",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 22"
+    },
+    {
+      "id": "entity_varys",
+      "label": "Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "source_location": "§ line 22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_block_b_tier_scope",
+      "target": "part_2_area_9",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_block_b_tier_scope",
+      "target": "part_38",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_block_b_tier_scope",
+      "target": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_chapter_002_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_block_b_tier_scope",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_chapter_002_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_worlds_calendar_ledger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "command_revise_chapter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "agent_continuity_checker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_forced_read_discipline_guardrail",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+      "target": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_audit_gate_law_guardrail",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_audit_gate_law_guardrail",
+      "target": "check_18",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_audit_gate_law_guardrail",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_docx_archive_verification",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_verified_read_cache_audit",
+      "target": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_forced_read_discipline_guardrail",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_verified_read_cache_audit",
+      "target": "claude_story_memory_verified_reads_ch002_forced_reads_index",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "target": "part_35",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "target": "agent_area_scorer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "target": "command_create_chapter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "target": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_section_1_aggregate",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_cdl2_scores",
+      "target": "entity_section_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_cdl2_scores",
+      "target": "entity_thornweft",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_anchor_floors",
+      "target": "part_35",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_lowen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_pasco",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_jowan",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_newlyn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_skyvein_forest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_voice_variety",
+      "target": "entity_chapter_001",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "target": "command_revise_chapter",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "target": "agent_area_scorer",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "target": "part_35_area_4_1a",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "target": "part_35_area_4_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+      "target": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_tracker_patch",
+      "target": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_section_1_aggregate",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_voice_variety_revised",
+      "target": "entity_cador",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_voice_variety_revised",
+      "target": "entity_uthno",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_voice_variety_revised",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_voice_variety_revised",
+      "target": "entity_skyvein_forest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_gate2_closeout",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_gate2_closeout",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_hero_visibility",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_area05_planting",
+      "target": "entity_thornweft",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_neot_newlyn",
+      "target": "entity_neot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_neot_newlyn",
+      "target": "entity_newlyn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_neot_newlyn",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_first_readings",
+      "target": "entity_enyd",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_first_readings",
+      "target": "entity_talan",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_bridge_look",
+      "target": "entity_chapter_008",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_delivery_notes_final_graph_verification",
+      "target": "entity_chapter_001",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_forced_reads_index",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/forced-reads.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_forced_reads_index",
+      "target": "claude_story_memory_verified_reads_ch002_delivery_notes_gate2_closeout",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/forced-reads.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_forced_reads_index",
+      "target": "claude_story_memory_verified_reads_ch002_gate1_flow_review_verdict",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/forced-reads.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_verdict",
+      "target": "check_16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_verdict",
+      "target": "command_create_chapter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_verdict",
+      "target": "entity_chapter_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "part_41",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "entity_chapter_001",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "entity_ruan_fenner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "entity_greenhollow_cross",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_0",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_1",
+      "target": "entity_hercules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_1",
+      "target": "entity_bison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_1",
+      "target": "entity_lowen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_1",
+      "target": "entity_kitto_hale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch002_gate1_flow_review_seam_2",
+      "target": "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_bridge_look",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "ch002_gate2_cdl2_audit_suite",
+      "label": "Chapter 002 Gate 2 Audit and CDL-2 Scoring Suite",
+      "nodes": [
+        "claude_story_memory_verified_reads_ch002_ch002_revision_gate2_post_write_audit_direct_text_reads",
+        "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_create_report",
+        "claude_story_memory_verified_reads_ch002_chapter_002_cdl2_score_report_revision_report",
+        "claude_story_memory_verified_reads_ch002_delivery_notes_gate2_closeout"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/verified-reads/ch002/forced-reads.md"
+    },
+    {
+      "id": "ch002_author_rulings_set",
+      "label": "Chapter 002 Gate 2 Author Rulings Set",
+      "nodes": [
+        "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_hero_visibility",
+        "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_area05_planting",
+        "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_neot_newlyn",
+        "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_first_readings",
+        "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_bridge_look",
+        "claude_story_memory_verified_reads_ch002_delivery_notes_ruling_forms_of_address"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/verified-reads/ch002/delivery-notes.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md": 43,
+    ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report-create.md": 96,
+    ".claude/story-memory/verified-reads/ch002/chapter-002-cdl2-score-report.md": 135,
+    ".claude/story-memory/verified-reads/ch002/delivery-notes.md": 27,
+    ".claude/story-memory/verified-reads/ch002/forced-reads.md": 7,
+    ".claude/story-memory/verified-reads/ch002/gate1-flow-review.md": 33
+  }
+}
