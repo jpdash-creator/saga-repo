@@ -721,7 +721,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 **Chapter digest (1.1.1.004):** At Aster House, Valia sustains Resolute Mending after Practised Hand fails to hold and leaves orders for Roke’s continued care. Six days later the children take up practice swords and watch the older pupils. Yun names what she saw and gives the youngest their first-year readings. Varya keeps one thing unsaid when Aegon asks if she wants the floor.
 
-**New named things met by the reader (1.1.1.004):** Aster House and its Healer Prime address; Varya addressed as Princess and Aegon as Prince; Rafe Ingram, Berta Thaxter and Ida Norcott; the foundation yard and its Head Elder; Kerra Tonkin, Bennet Kestle and Max Pryce on the floor; Hedran Wrenstave, Almet Drayfen, Ostrel Ternlow, Jorven Bramfold, Audren Fenbuck, Isbet Holtwick, Noll Tallowby, Lisset Wainsedge and Brina Cobblett; Resolute Mending and the sword-move debuts recorded in the Named Moves Register. First Grip and Practised Hand return.
+**New named things met by the reader (1.1.1.004):** Aster House and its Healer Prime address; Varya addressed as Princess and Aegon as Prince; Rafe Ingram, Berta Thaxter and Ida Norcott; the foundation yard and the Headmaster and Head Elder offices; Kerra Tonkin, Bennet Kestle and Max Pryce on the floor; Hedran Wrenstave, Almet Drayfen, Ostrel Ternlow, Jorven Bramfold, Audren Fenbuck, Isbet Holtwick, Noll Tallowby, Lisset Wainsedge and Brina Cobblett; Resolute Mending, Kerra’s bench demonstration of Midrib Stay, and the remaining sword-move debuts recorded in the Named Moves Register. First Grip and Practised Hand return.
 
 ## 7 — Audit and Settlement Notes
 

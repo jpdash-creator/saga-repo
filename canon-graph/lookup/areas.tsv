@@ -4342,6 +4342,7 @@ Part 2 Area 9	cites_area	.claude/story-memory/verified-reads/ch001/gate2-post-wr
 Part 2 Area 9	cites_area	.claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md:45
 Part 2 Area 9	cites_area	.claude/story-memory/verified-reads/ch002/gate2-post-write-audit.md:50
 Part 2 Area 9	cites_area	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:201
+Part 2 Area 9	cites_area	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
 Part 2 Area 9	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1178
 Part 20 Area 1	cites_area	.claude/commands/new-character.md:106
 Part 20 Area 1	cites_area	.claude/skills/character-behavioral-synthesis-law/SKILL.md:1651
@@ -10272,6 +10273,7 @@ Part 28 Area 18	cites_area	.claude/skills/narration-novel-creative-flexibility-l
 Part 28 Area 18	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:1149
 Part 28 Area 18	cites_area	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:141
 Part 28 Area 18	cites_area	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:142
+Part 28 Area 18	cites_area	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
 Part 28 Area 18	cites_area	.claude/tools/area_docx_creator.py:550
 Part 28 Area 18	cites_area	.claude/tools/area_docx_creator.py:957
 Part 28 Area 18	cites_area	.claude/tools/area_docx_creator.py:968
@@ -10445,8 +10447,8 @@ Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-hero/varys.md:3
 Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-hero/varys.md:438
 Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-monster/_index.md:58
 Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/_index.md:33
-Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:238
-Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:250
+Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:240
+Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:252
 Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/bastion-crowe.md:17
 Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/bastion-crowe.md:271
 Part 28 Area 20	cites_area	.claude/story-memory/ledger-character-side/bastion-crowe.md:298
@@ -10663,6 +10665,9 @@ Part 28 Area 20	cites_area	.claude/story-memory/phase-section-part-chapter-area-
 Part 28 Area 20	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:751
 Part 28 Area 20	cites_area	.claude/story-memory/verified-reads/ch002/gate1-report.md:39
 Part 28 Area 20	cites_area	.claude/story-memory/verified-reads/ch002/gate2-session-log.md:29
+Part 28 Area 20	cites_area	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:78
+Part 28 Area 20	cites_area	.claude/story-memory/verified-reads/ch004/gate1-report.md:87
+Part 28 Area 20	cites_area	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:59
 Part 28 Area 20	defines	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1524
 Part 28 Area 3	cites_area	.claude/skills/ledger-schema-law/SKILL.md:2151
 Part 28 Area 3	cites_area	.claude/skills/manual-and-weapon-style-law/SKILL.md:1190
@@ -11223,6 +11228,8 @@ Part 29 Area 16	cites_area	.claude/story-memory/ledger-people-society-faction/no
 Part 29 Area 16	cites_area	.claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md:257
 Part 29 Area 16	cites_area	.claude/story-memory/ledger-people-society-faction/northern-accord-expeditionary-wing.md:261
 Part 29 Area 16	cites_area	.claude/story-memory/verified-reads/ch003/reads-people.md:283
+Part 29 Area 16	cites_area	.claude/story-memory/verified-reads/ch004/gate1-check21-rulings.md:27
+Part 29 Area 16	cites_area	.claude/story-memory/verified-reads/ch004/reads-people.md:170
 Part 29 Area 16	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:822
 Part 29 Area 16	related Part 20 Area 1	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md
 Part 29 Area 16	related Part 20 Area 10	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md
@@ -14094,9 +14101,9 @@ Part 35 Area 2	cites_area	.claude/agents/area-scorer.md:126
 Part 35 Area 2	cites_area	.claude/agents/area-scorer.md:207
 Part 35 Area 2	cites_area	.claude/skills/narration-content-density-law/SKILL.md:191
 Part 35 Area 2	cites_area	.claude/skills/narration-content-density-law/SKILL.md:20
-Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:116
-Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:135
-Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:156
+Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:119
+Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:138
+Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:159
 Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
 Part 35 Area 2	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
 Part 35 Area 2	cites_area	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:170
@@ -14118,7 +14125,7 @@ Part 35 Area 3	cites_area	.claude/skills/narration-content-density-law/SKILL.md:
 Part 35 Area 3	cites_area	.claude/skills/narration-novel-book-structure-law/SKILL.md:1138
 Part 35 Area 3	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:351
 Part 35 Area 3	cites_area	.claude/skills/spec-story-specification-law/SKILL.md:736
-Part 35 Area 3	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:136
+Part 35 Area 3	cites_area	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:139
 Part 35 Area 3	cites_area	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:190
 Part 35 Area 3	defines	.claude/skills/narration-content-density-law/SKILL.md:250
 Part 35 Area 3	related Part 2 Area 1	.claude/skills/narration-content-density-law/SKILL.md
@@ -14286,6 +14293,7 @@ Part 36 Area 17	cites_area	.claude/story-memory/calibration/cal-vs1-formulaic-cl
 Part 36 Area 17	cites_area	.claude/story-memory/calibration/cal-vs2-uniform-cadence.md:5
 Part 36 Area 17	cites_area	.claude/story-memory/calibration/cal-vs3-meaning-stacking.md:5
 Part 36 Area 17	cites_area	.claude/story-memory/calibration/cal-vs4-frictionless-perfection.md:5
+Part 36 Area 17	cites_area	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:104
 Part 36 Area 17	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:873
 Part 36 Area 18	cites_area	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1420
 Part 36 Area 18	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:1013
@@ -14343,6 +14351,7 @@ Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:
 Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:1549
 Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:614
 Part 36 Area 20	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:785
+Part 36 Area 20	cites_area	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:42
 Part 36 Area 20	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1241
 Part 36 Area 21	cites_area	.claude/commands/threads.md:42
 Part 36 Area 21	cites_area	.claude/skills/narration-novel-thematic-law/SKILL.md:1033
@@ -14616,8 +14625,8 @@ Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_index.md:1
 Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_index.md:234
 Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_index.md:308
 Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_index.md:5
-Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:131
-Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:254
+Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:133
+Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:256
 Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/_tier-d.md:7
 Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/bastion-crowe.md:23
 Part 37 Area 2	cites_area	.claude/story-memory/ledger-character-side/bastion-crowe.md:372
@@ -16672,6 +16681,8 @@ Part 39 Area 44	cites_area	.claude/story-memory/verified-reads/ch001/forced-read
 Part 39 Area 44	cites_area	.claude/story-memory/verified-reads/ch002/gate1-report.md:43
 Part 39 Area 44	cites_area	.claude/story-memory/verified-reads/ch002/gate2-session-log.md:33
 Part 39 Area 44	cites_area	.claude/story-memory/verified-reads/ch003/reads-people.md:290
+Part 39 Area 44	cites_area	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:82
+Part 39 Area 44	cites_area	.claude/story-memory/verified-reads/ch004/gate1-report.md:91
 Part 39 Area 44	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6160
 Part 39 Area 44	related Part 16 Area 16	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39 Area 44	related Part 16 Area 2	.claude/skills/character-behavioral-synthesis-law/SKILL.md
@@ -18199,6 +18210,7 @@ Part 41 Area 5	cites_area	.claude/story-memory/phase-section-part-chapter-area-s
 Part 41 Area 5	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:24
 Part 41 Area 5	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:385
 Part 41 Area 5	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:53
+Part 41 Area 5	cites_area	.claude/story-memory/verified-reads/ch004/reads-places-world.md:176
 Part 41 Area 5	cites_area	.claude/tools/area_docx_creator.py:51
 Part 41 Area 5	cites_area	.claude/tools/chapter_builder.py:14
 Part 41 Area 5	defines	.claude/skills/worlds-calendar-law/SKILL.md:217
@@ -18260,6 +18272,9 @@ Part 41 Area 6	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:43
 Part 41 Area 6	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:444
 Part 41 Area 6	cites_area	.claude/skills/worlds-calendar-law/SKILL.md:83
 Part 41 Area 6	cites_area	.claude/story-memory/ledger-worlds-calendar/_index.md:141
+Part 41 Area 6	cites_area	.claude/story-memory/verified-reads/ch004/reads-places-world.md:120
+Part 41 Area 6	cites_area	.claude/story-memory/verified-reads/ch004/reads-places-world.md:15
+Part 41 Area 6	cites_area	.claude/story-memory/verified-reads/ch004/reads-places-world.md:64
 Part 41 Area 6	defines	.claude/skills/worlds-calendar-law/SKILL.md:274
 Part 41 Area 6	related Part 13 Area 27	.claude/skills/worlds-calendar-law/SKILL.md
 Part 41 Area 6	related Part 14 Area 2	.claude/skills/worlds-calendar-law/SKILL.md
@@ -19272,6 +19287,7 @@ Part 43 Area 8	related Part 39 Area 44	.claude/skills/character-evolution-law/SK
 Part 43 Area 8	related Part 40 Area 6	.claude/skills/character-evolution-law/SKILL.md
 Part 44 Area 1	cites_area	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:24
 Part 44 Area 1	cites_area	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:28
+Part 44 Area 1	cites_area	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
 Part 44 Area 1	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:28
 Part 44 Area 1	related Part 16 Area 16	.claude/skills/cultivation-battle-plausibility-law/SKILL.md
 Part 44 Area 1	related Part 29 Area 12	.claude/skills/cultivation-battle-plausibility-law/SKILL.md
@@ -19531,6 +19547,8 @@ Part 44 Area 9	related Part 5 Area 14	.claude/skills/cultivation-battle-plausibi
 Part 44 Area 9	related Part 5 Area 5	.claude/skills/cultivation-battle-plausibility-law/SKILL.md
 Part 45 Area 1	cites_area	.claude/skills/cultivation-situational-combat-law/SKILL.md:24
 Part 45 Area 1	cites_area	.claude/skills/cultivation-situational-combat-law/SKILL.md:28
+Part 45 Area 1	cites_area	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
+Part 45 Area 1	cites_area	.claude/story-memory/verified-reads/ch004/gate1-report.md:61
 Part 45 Area 1	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:28
 Part 45 Area 1	related Part 3 Area 12	.claude/skills/cultivation-situational-combat-law/SKILL.md
 Part 45 Area 1	related Part 3 Area 16	.claude/skills/cultivation-situational-combat-law/SKILL.md
@@ -19614,6 +19632,9 @@ Part 45 Area 12	cites_area	.claude/story-memory/phase-section-part-chapter-area-
 Part 45 Area 12	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:329
 Part 45 Area 12	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:438
 Part 45 Area 12	cites_area	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:547
+Part 45 Area 12	cites_area	.claude/story-memory/verified-reads/ch004/reads-places-world.md:178
+Part 45 Area 12	cites_area	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:41
+Part 45 Area 12	cites_area	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
 Part 45 Area 12	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:352
 Part 45 Area 12	related Part 3 Area 12	.claude/skills/cultivation-situational-combat-law/SKILL.md
 Part 45 Area 12	related Part 3 Area 16	.claude/skills/cultivation-situational-combat-law/SKILL.md

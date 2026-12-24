@@ -5,7 +5,7 @@
 **First Area Appearance:** 1.1.1.004
 **Last Updated:** 2026-12-24
 
-**First page record (1.1.1.004):** The intake takes practice swords at the rack and watches three bouts from the benches. Yun judges and teaches on the floor, and the Head Elder’s morning round passes through.
+**First page record (1.1.1.004):** The intake takes practice swords at the rack and watches three bouts from the benches. Yun judges and teaches on the floor, and the Head Elder’s morning round passes through. **Move-use pointers (1.1.1.004):** The heavier pupil facing Kerra uses *Hard Quillon*, *Foiblestay* and *Tanghusk*; the girl facing Bennet uses *Tight Quillon*, *Blunt Envelop* and *Ricasso Note*. The five use *Scudding Crossbar* and *Viselike Pommel* in the exhibited rotation without individual attribution. See `ledger-character-side/_tier-d.md` for the two opponents and `ledger-named-moves/_index.md` for the moves.
 **Ledger Version:** v1.1
 **Subsequent Area Appearances:** none
 

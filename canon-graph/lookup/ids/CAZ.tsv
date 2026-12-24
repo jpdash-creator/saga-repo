@@ -96,6 +96,12 @@ CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/ki
 CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:100
 CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:159
 CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:875
+CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:166
+CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:21
+CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:22
+CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/spec-light-audit-close.md:7
+CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:24
+CAZ-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:5
 CAZ-ADV-HEA-001	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:478
 CAZ-ADV-HEA-002	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:479
 CAZ-ADV-HEA-003	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:480
@@ -107,6 +113,9 @@ CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:
 CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:85
 CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:99
 CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:961
+CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:166
+CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:21
+CAZ-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:73
 CAZ-ADV-HEA-006	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:483
 CAZ-ADV-HEA-007	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:484
 CAZ-ADV-HRT-001	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:511
@@ -482,6 +491,12 @@ CAZ-BAS-GRV-006	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azo
 CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/ledger-character-hero/valia.md:203
 CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/kits.csv:3
 CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:875
+CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:166
+CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:21
+CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:22
+CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/spec-light-audit-close.md:7
+CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:24
+CAZ-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:5
 CAZ-BAS-HEA-001	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:460
 CAZ-BAS-HEA-002	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:461
 CAZ-BAS-HEA-003	row	.claude/story-memory/ledger-manuals/cultivation/kingdoms/azorion.csv:462

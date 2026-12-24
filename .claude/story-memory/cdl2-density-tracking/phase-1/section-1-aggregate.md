@@ -99,6 +99,8 @@ The method used for every figure in this file is stated so a second pass can be 
      raid, wire-clamp leak, Signet Court governance and Varys's ruling not to tell Gale yet.
    - **Revision to 1.1.1.003 (2026-12-23):** Area 04 is now 1,680 words and the Chapter is 10,365 words. The two wording changes did not receive a new CDL-2 score; percentages and category counts remain from the original score.
 
+   - **Added at 1.1.1.004 (whole-built Chapter, 2026-12-24):** 10,198 words across 277 narrative paragraphs in six Area blocks; the scorer excluded date lines, headings, markers and break marks. See [Chapter 004 CDL-2 report](../../verified-reads/ch004/chapter-004-cdl2-score-report.md) for evidence and Voice and Variety.
+
 ---
 
 ## Per-Area scores
@@ -108,12 +110,13 @@ The method used for every figure in this file is stated so a second pass can be 
 | 1.1.1.001 (whole-built Chapter, 4 Area blocks) | 1.1.1.001 | 6,751 | 8% | 5% | 11% | 17% | 67% | 37% | 9% | 27% | 9% | 2% | 21% | AT OR ABOVE (10 meaningful; primary Lore 67%) | 0 (2 distinct) | 2026-12-23 | N |
 | 1.1.1.002 (whole-built Chapter, 5 Area blocks) | 1.1.1.002 | 8,594 | 1% | 0% | 6% | 13% | 59% | 38% | 10% | 27% | 16% | 4% | 2% | AT OR ABOVE (7 meaningful; primary Lore 59%) | 1 (0 distinct) | 2026-12-23 | Y |
 | 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 1.1.1.003 | 10,365 | 47% | 20% | 13% | 17% | 35% | 44% | 23% | 22% | 14% | 4% | 26% | AT OR ABOVE (10 meaningful; primary Combat 47%) | 0 (14 distinct) | 2026-12-24 | Y |
+| 1.1.1.004 (whole-built Chapter, 6 Area blocks) | 1.1.1.004 | 10,198 | 58% | 31% | 19% | 7% | 40% | 43% | 5% | 24% | 20% | 9% | 4% | AT OR ABOVE (primary Combat 58%) | 0 (22 distinct) | 2026-12-24 | N |
 
 ---
 
 ## Section 1 running aggregate
 
-Three completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words), `1.1.1.002` (5 Area blocks, 8,594 words, revised) and `1.1.1.003` (6 Area blocks, 10,365 words, revised) — 25,710 words total across 15 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
+Four completed whole-built Chapters scored: `1.1.1.001` (4 Area blocks, 6,751 words), `1.1.1.002` (5 Area blocks, 8,594 words, revised), `1.1.1.003` (6 Area blocks, 10,365 words, revised), and `1.1.1.004` (6 Area blocks, 10,198 words) — 35,908 words total across 21 Area blocks. Running figures and status marks are advisory (Part 35 Areas 2.3 and 4.1).
 
 **Enforcement grain.** Part 35's pyramid puts **Level 2 (Area) at record-and-display with no
 enforcement**, and **CDL2-P3** frees individual Areas from carrying any specific percentage.
@@ -124,10 +127,10 @@ as below the reference line.**
 
 | ★ Floor category | Aggregate | ≥20% floor | Margin | Status at this grain |
 |---|---|---|---|---|
-| ★ COMBAT | 21% (21.38%) | 20% | +1 | At or above reference |
-| ★ CULTIVATION GROWTH | 10% (10.13%) | 20% | -10 | Below reference (Chapter-level note) |
-| ★ DIALOGUE & SOCIAL | 40% (40.16%) | 20% | +20 | At or above reference |
-| ★ LORE & WORLD-BUILDING | 51% (51.43%) | 20% | +31 | At or above reference |
+| ★ COMBAT | 32% (31.78%) | 20% | +12 | At or above reference |
+| ★ CULTIVATION GROWTH | 13% (12.65%) | 20% | -7 | Below reference |
+| ★ DIALOGUE & SOCIAL | 41% (40.96%) | 20% | +21 | At or above reference |
+| ★ LORE & WORLD-BUILDING | 48% (48.18%) | 20% | +28 | At or above reference |
 
 *The Anchor Floor line is the flat ≥20% and that is what the table uses.*
 
@@ -137,17 +140,17 @@ Section 1 targets of Part 35 Area 3.2. Status marks begin once the first Chapter
 
 | Category | Aggregate | Low | Anchor | High | Status (ON TRACK or WARN) |
 |---|---|---|---|---|---|
-| ★ COMBAT | 21% | 30% | 42% | 55% | WARN (below Low) |
-| NAMED MOVES & TECHNIQUES | 9% | 10% | 18% | 28% | WARN (below Low) |
-| ★ CULTIVATION GROWTH | 10% | 25% | 35% | 45% | WARN (below Low) |
-| TECHNOLOGY | 16% | 12% | 22% | 32% | ON TRACK |
-| ★ LORE & WORLD-BUILDING | 51% | 42% | 55% | 65% | ON TRACK |
-| ★ DIALOGUE & SOCIAL | 40% | 45% | 58% | 68% | WARN (below Low) |
-| INFORMATION & INTRIGUE | 15% | 12% | 22% | 32% | ON TRACK |
+| ★ COMBAT | 32% | 30% | 42% | 55% | ON TRACK |
+| NAMED MOVES & TECHNIQUES | 16% | 10% | 18% | 28% | ON TRACK |
+| ★ CULTIVATION GROWTH | 13% | 25% | 35% | 45% | WARN (below Low) |
+| TECHNOLOGY | 13% | 12% | 22% | 32% | ON TRACK |
+| ★ LORE & WORLD-BUILDING | 48% | 42% | 55% | 65% | ON TRACK |
+| ★ DIALOGUE & SOCIAL | 41% | 45% | 58% | 68% | WARN (below Low) |
+| INFORMATION & INTRIGUE | 12% | 12% | 22% | 32% | ON TRACK |
 | EMOTIONS | 25% | 18% | 28% | 38% | ON TRACK |
-| CHARACTER DEVELOPMENT | 13% | 18% | 28% | 38% | WARN (below Low) |
-| TRAVEL & DISCOVERY | 3% | 8% | 15% | 25% | WARN (below Low) |
-| POLITICAL & FACTION | 17% | 18% | 28% | 38% | WARN (below Low) |
+| CHARACTER DEVELOPMENT | 15% | 18% | 28% | 38% | WARN (below Low) |
+| TRAVEL & DISCOVERY | 5% | 8% | 15% | 25% | WARN (below Low) |
+| POLITICAL & FACTION | 13% | 18% | 28% | 38% | WARN (below Low) |
 
 ---
 
@@ -198,3 +201,4 @@ projected figures show direction, not fact.
 | 2026-12-23 | 1.1.1.002 (whole-built Chapter, 5 Area blocks, revised) | 2 units (9 Area blocks) | 15,345 | Revised second scored Chapter of Section 1 (replaces prior 8,601-word pass; non-provisional aggregate); A01 1,839 / A02 1,711 / A03 1,697 / A04 1,669 / A05 1,678; 0 distinct Named Moves (run = 1); Lore & World-Building ON TRACK (63%). |
 | 2026-12-24 | 1.1.1.003 (whole-built Chapter, 6 Area blocks) | 3 units (15 Area blocks) | 25,709 | Third scored Chapter of Section 1 (non-provisional aggregate); A01 1,831 / A02 1,707 / A03 1,816 / A04 1,679 / A05 1,661 / A06 1,670; 14 distinct Named Moves (run reset to 0); ★ COMBAT crosses above 20% Anchor Floor (21.38%); ★ CULTIVATION GROWTH remains below 20% reference (10.13%, Chapter-level note). |
 | 2026-12-23 | 1.1.1.003 (whole-built Chapter, revised) | 3 units (15 Area blocks) | 25,710 | Area 04 gains one word; count update only, with no re-score. |
+| 2026-12-24 | 1.1.1.004 (whole-built Chapter, 6 Area blocks) | 4 units (21 Area blocks) | 35,908 | 22 distinct Named Moves (run 0); Chapter Combat 58% and Named Moves 31% above High; Section Cultivation Growth 13% below the 20% reference line. |

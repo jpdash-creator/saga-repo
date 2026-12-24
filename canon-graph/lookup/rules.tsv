@@ -61,6 +61,7 @@ Part 10 Rule 7.1	defines	.claude/skills/technology-science-law/SKILL.md:510
 Part 10 Rule 7.2	defines	.claude/skills/technology-science-law/SKILL.md:514
 Part 10 Rule 7.3	defines	.claude/skills/technology-science-law/SKILL.md:527
 Part 10 Rule 7.4	defines	.claude/skills/technology-science-law/SKILL.md:537
+Part 10 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 10 Rule 7.5	defines	.claude/skills/technology-science-law/SKILL.md:550
 Part 10 Rule 8.1.1	cites_rule	.claude/skills/technology-science-law/SKILL.md:568
 Part 10 Rule 8.1.1	cites_rule	.claude/skills/technology-science-law/SKILL.md:594
@@ -339,6 +340,7 @@ Part 11 Rule 7.3	defines	.claude/skills/energy-substance-law/SKILL.md:689
 Part 11 Rule 7.3.1	cites_rule	.claude/skills/energy-substance-law/SKILL.md:698
 Part 11 Rule 7.3.1	defines	.claude/skills/energy-substance-law/SKILL.md:698
 Part 11 Rule 7.4	defines	.claude/skills/energy-substance-law/SKILL.md:726
+Part 11 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 11 Rule 7.5	defines	.claude/skills/energy-substance-law/SKILL.md:732
 Part 11 Rule 7.5.1	cites_rule	.claude/skills/energy-substance-law/SKILL.md:730
 Part 11 Rule 7.5.1	cites_rule	.claude/skills/energy-substance-law/SKILL.md:738
@@ -509,6 +511,7 @@ Part 12 Rule 7.2.7	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.
 Part 12 Rule 7.3	cites_rule_parent	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:533
 Part 12 Rule 7.3	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:537
 Part 12 Rule 7.4	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:553
+Part 12 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 12 Rule 7.5	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:568
 Part 12 Rule 8.1	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:589
 Part 12 Rule 8.2	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:595
@@ -1741,8 +1744,8 @@ Part 19 Rule 19.1.2.1	cites_rule	.claude/skills/character-side-character-law/SKI
 Part 19 Rule 19.1.2.1	cites_rule	.claude/skills/character-side-character-law/SKILL.md:68
 Part 19 Rule 19.1.2.1	cites_rule	.claude/skills/character-side-character-law/SKILL.md:70
 Part 19 Rule 19.1.2.1	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1660
-Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:234
-Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:250
+Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:236
+Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:252
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:817
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:875
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:885
@@ -1776,6 +1779,7 @@ Part 19 Rule 19.1.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter
 Part 19 Rule 19.1.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:360
 Part 19 Rule 19.1.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:369
 Part 19 Rule 19.1.2.3	cites_rule	.claude/story-memory/verified-reads/ch003/reads-people.md:296
+Part 19 Rule 19.1.2.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-people.md:160
 Part 19 Rule 19.1.2.3	defines	.claude/skills/character-side-character-law/SKILL.md:74
 Part 19 Rule 19.1.2.4	cites_rule	.claude/agents/area-maker.md:216
 Part 19 Rule 19.1.2.4	cites_rule	.claude/commands/next-area.md:112
@@ -1809,16 +1813,16 @@ Part 19 Rule 19.1.2.4	cites_rule	.claude/skills/character-villain-law/SKILL.md:4
 Part 19 Rule 19.1.2.4	cites_rule	.claude/skills/character-what-is-a-character-law/SKILL.md:50
 Part 19 Rule 19.1.2.4	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1534
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_index.md:320
-Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:230
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:232
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:234
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:236
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:238
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:240
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:242
-Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:248
+Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:244
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:250
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:252
+Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:254
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/gunnar-stavik.md:374
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-villain/_index.md:17
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-villain/_index.md:85
@@ -1834,6 +1838,7 @@ Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:582
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:733
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/verified-reads/ch003/reads-people.md:297
+Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/verified-reads/ch004/reads-people.md:36
 Part 19 Rule 19.1.2.4	defines	.claude/skills/character-side-character-law/SKILL.md:84
 Part 19 Rule 19.1.2.5	cites_rule	.claude/skills/character-side-character-law/SKILL.md:105
 Part 19 Rule 19.1.2.5	cites_rule	.claude/story-memory/verified-reads/ch003/reads-people.md:298
@@ -1965,6 +1970,7 @@ Part 19 Rule 19.9.1.3	cites_rule	.claude/skills/character-behavioral-synthesis-l
 Part 19 Rule 19.9.1.3	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:321
 Part 19 Rule 19.9.1.3	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6118
 Part 19 Rule 19.9.1.3	cites_rule	.claude/skills/character-side-character-law/SKILL.md:352
+Part 19 Rule 19.9.1.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-people.md:23
 Part 19 Rule 19.9.1.3	defines	.claude/skills/character-side-character-law/SKILL.md:352
 Part 19 Rule 19.9.2.1	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:329
 Part 19 Rule 19.9.2.1	cites_rule	.claude/skills/character-side-character-law/SKILL.md:356
@@ -2329,7 +2335,6 @@ Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-character-hero/bison.md
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-character-side/gunnar-stavik.md:64
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-character-side/max-pryce.md:206
-Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-character-side/max-pryce.md:62
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-character-side/max-pryce.md:69
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-named-items/_index.md:44
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:18
@@ -2352,6 +2357,8 @@ Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch001/forced-reads.md:687
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch001/reads-28-36-30.md:59
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:38
+Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:179
+Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:68
 Part 2 Rule 3.2.1	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:427
 Part 2 Rule 3.2.1a	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:432
 Part 2 Rule 3.2.1a	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:710
@@ -2643,6 +2650,7 @@ Part 2 Rule 6.3.4	cites_rule	.claude/skills/narration-novel-book-structure-law/S
 Part 2 Rule 6.3.4	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:785
 Part 2 Rule 6.3.4	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:792
 Part 2 Rule 6.3.4	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:239
+Part 2 Rule 6.3.4	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
 Part 2 Rule 6.3.4	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:779
 Part 2 Rule 6.3.4a	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:333
 Part 2 Rule 6.3.4a	cites_rule	.claude/skills/narration-content-density-law/SKILL.md:356
@@ -2815,6 +2823,7 @@ Part 2 Rule 7.4.3	cites_rule	.claude/skills/narration-novel-book-structure-law/S
 Part 2 Rule 7.4.3	cites_rule	.claude/tools/area_md_creator.py:472
 Part 2 Rule 7.4.3	cites_rule	.claude/tools/area_md_creator.py:7
 Part 2 Rule 7.4.3	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1088
+Part 2 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 2 Rule 7.5	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1091
 Part 2 Rule 7.5.1	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1093
 Part 2 Rule 7.5.1	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:836
@@ -2824,6 +2833,7 @@ Part 2 Rule 7.5.2	cites_rule	.claude/skills/narration-novel-book-structure-law/S
 Part 2 Rule 7.5.2	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1096
 Part 2 Rule 7.5.3	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1099
 Part 2 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:753
+Part 2 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:180
 Part 2 Rule 7.5.3	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1099
 Part 2 Rule 7.6	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1102
 Part 2 Rule 7.6.1	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1104
@@ -2856,6 +2866,7 @@ Part 2 Rule 8.2.2	defines	.claude/skills/narration-novel-book-structure-law/SKIL
 Part 2 Rule 8.2.3	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1162
 Part 2 Rule 8.2.3	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1206
 Part 2 Rule 8.2.3	cites_rule	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:16
+Part 2 Rule 8.2.3	cites_rule	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:8
 Part 2 Rule 8.2.3	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1162
 Part 2 Rule 8.3	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1165
 Part 2 Rule 8.3.1	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1163
@@ -3139,6 +3150,7 @@ Part 2 Rule 9.9.1	defines	.claude/skills/narration-novel-book-structure-law/SKIL
 Part 2 Rule 9.9.2	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:48
 Part 2 Rule 9.9.2	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1268
 Part 2 Rule 9.9.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:643
+Part 2 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:75
 Part 2 Rule 9.9.2	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1268
 Part 20 Rule 1.1	defines	.claude/skills/character-ideology-law/SKILL.md:29
 Part 20 Rule 1.2	defines	.claude/skills/character-ideology-law/SKILL.md:55
@@ -3492,6 +3504,7 @@ Part 21 Rule 7.3	defines	.claude/skills/society-civilization-law/SKILL.md:640
 Part 21 Rule 7.4	defines	.claude/skills/society-civilization-law/SKILL.md:644
 Part 21 Rule 7.4.1	cites_rule	.claude/skills/society-civilization-law/SKILL.md:648
 Part 21 Rule 7.4.1	defines	.claude/skills/society-civilization-law/SKILL.md:648
+Part 21 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 21 Rule 7.5	defines	.claude/skills/society-civilization-law/SKILL.md:650
 Part 21 Rule 9.1	defines	.claude/skills/society-civilization-law/SKILL.md:836
 Part 21 Rule 9.2	defines	.claude/skills/society-civilization-law/SKILL.md:868
@@ -3925,6 +3938,7 @@ Part 23 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 23 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:509
 Part 23 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:527
 Part 23 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:544
+Part 23 Rule 3.5.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
 Part 23 Rule 3.5.1	defines	.claude/skills/society-affiliation-law/SKILL.md:198
 Part 23 Rule 3.6	defines	.claude/skills/society-affiliation-law/SKILL.md:201
 Part 23 Rule 3.6.1	cites_rule	.claude/commands/chapter-summary.md:47
@@ -4392,6 +4406,7 @@ Part 27 Rule 7.1	defines	.claude/skills/character-consequence-law/SKILL.md:325
 Part 27 Rule 7.2	defines	.claude/skills/character-consequence-law/SKILL.md:339
 Part 27 Rule 7.3	defines	.claude/skills/character-consequence-law/SKILL.md:352
 Part 27 Rule 7.4	defines	.claude/skills/character-consequence-law/SKILL.md:378
+Part 27 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 27 Rule 7.5	defines	.claude/skills/character-consequence-law/SKILL.md:394
 Part 27 Rule 8.1	defines	.claude/skills/character-consequence-law/SKILL.md:419
 Part 27 Rule 8.2	defines	.claude/skills/character-consequence-law/SKILL.md:440
@@ -4814,6 +4829,9 @@ Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/ledger-named-items/_index.md
 Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/ledger-named-items/_index.md:91
 Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/ledger-society-information/_index.md:14
 Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/verified-reads/ch003/gate1-report.md:33
+Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:52
+Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:66
+Part 28 Rule 20.8.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:82
 Part 28 Rule 20.8.2	defines	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1617
 Part 28 Rule 20.8.3	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1625
 Part 28 Rule 20.8.3	defines	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1625
@@ -5147,6 +5165,8 @@ Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/verified-reads/ch002/read
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/verified-reads/ch003/reads-people.md:293
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:33
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:81
+Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:69
+Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
 Part 29 Rule 29.12.1.3	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:687
 Part 29 Rule 29.12.2.1	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1430
 Part 29 Rule 29.12.2.1	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:693
@@ -5244,6 +5264,7 @@ Part 29 Rule 29.2.1.1	cites_rule	.claude/skills/narration-novel-creative-flexibi
 Part 29 Rule 29.2.1.1	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:802
 Part 29 Rule 29.2.1.1	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1160
 Part 29 Rule 29.2.1.1	cites_rule	.claude/story-memory/verified-reads/ch003/gate1-report.md:118
+Part 29 Rule 29.2.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:66
 Part 29 Rule 29.2.1.1	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:69
 Part 29 Rule 29.2.1.1a	cites_rule	.agents/skills/narration-dialogue-and-social-interaction-law/SKILL.md:3
 Part 29 Rule 29.2.1.1a	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:10
@@ -5306,6 +5327,8 @@ Part 29 Rule 29.2.1.1b	cites_rule	.claude/story-memory/ledger-character-side/yun
 Part 29 Rule 29.2.1.1b	cites_rule	.claude/story-memory/ledger-character-villain/the-man.md:33
 Part 29 Rule 29.2.1.1b	cites_rule	.claude/story-memory/ledger-character-villain/the-veiled-party.md:34
 Part 29 Rule 29.2.1.1b	cites_rule	.claude/story-memory/ledger-character-villain/wulfric-rask.md:32
+Part 29 Rule 29.2.1.1b	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:64
+Part 29 Rule 29.2.1.1b	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:73
 Part 29 Rule 29.2.1.1b	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:73
 Part 29 Rule 29.2.1.1c	cites_rule	.claude/agents/area-maker.md:174
 Part 29 Rule 29.2.1.1c	cites_rule	.claude/commands/create-chapter.md:278
@@ -5360,6 +5383,10 @@ Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:91
 Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:114
 Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:8
+Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:65
+Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:74
+Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:91
+Part 29 Rule 29.2.1.1c	cites_rule	.claude/story-memory/verified-reads/ch004/reads-people.md:162
 Part 29 Rule 29.2.1.1c	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:75
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/agents/area-maker.md:186
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/guardrails/audit/guardrail-audit-gate-law.md:28
@@ -5375,6 +5402,7 @@ Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:122
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:94
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:94
+Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:82
 Part 29 Rule 29.2.1.1d	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:86
 Part 29 Rule 29.2.1.2	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:100
 Part 29 Rule 29.2.1.2	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:1584
@@ -5887,6 +5915,8 @@ Part 29 Rule 29.4.4.2	cites_rule	.claude/story-memory/ledger-character-side/ossi
 Part 29 Rule 29.4.4.2	cites_rule	.claude/story-memory/ledger-character-side/selene-marrow.md:91
 Part 29 Rule 29.4.4.2	cites_rule	.claude/story-memory/ledger-character-side/vaneth.md:213
 Part 29 Rule 29.4.4.2	cites_rule	.claude/story-memory/ledger-character-side/yun-ashvale.md:161
+Part 29 Rule 29.4.4.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:104
+Part 29 Rule 29.4.4.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:82
 Part 29 Rule 29.4.4.2	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:423
 Part 29 Rule 29.4.4.3	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5604
 Part 29 Rule 29.4.4.3	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5674
@@ -6041,6 +6071,7 @@ Part 29 Rule 29.4.4.7	cites_rule	.claude/story-memory/ledger-character-side/kell
 Part 29 Rule 29.4.4.7	cites_rule	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2297
 Part 29 Rule 29.4.4.7	cites_rule	.claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-create-gate2.json:2306
 Part 29 Rule 29.4.4.7	cites_rule	.claude/story-memory/verified-reads/ch002/reads-people.md:25
+Part 29 Rule 29.4.4.7	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:263
 Part 29 Rule 29.4.4.7	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:433
 Part 29 Rule 29.4.4.8	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:223
 Part 29 Rule 29.4.4.8	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:391
@@ -6590,6 +6621,7 @@ Part 3 Rule 7.3	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.
 Part 3 Rule 7.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:354
 Part 3 Rule 7.4	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1374
 Part 3 Rule 7.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:8
+Part 3 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 3 Rule 7.5	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1386
 Part 3 Rule 7.5.1	cites_rule	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1388
 Part 3 Rule 7.5.1	cites_rule	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:2607
@@ -6618,6 +6650,8 @@ Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:541
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:753
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:821
+Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:180
+Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:27
 Part 3 Rule 7.5.3	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1392
 Part 3 Rule 7.5.4	cites_rule	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1400
 Part 3 Rule 7.5.4	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1400
@@ -7097,6 +7131,7 @@ Part 32 Rule 7.4.1	cites_rule	.claude/skills/technology-vehicle-law/SKILL.md:490
 Part 32 Rule 7.4.1	defines	.claude/skills/technology-vehicle-law/SKILL.md:490
 Part 32 Rule 7.4.2	cites_rule	.claude/skills/technology-vehicle-law/SKILL.md:492
 Part 32 Rule 7.4.2	defines	.claude/skills/technology-vehicle-law/SKILL.md:492
+Part 32 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 32 Rule 7.5	defines	.claude/skills/technology-vehicle-law/SKILL.md:494
 Part 32 Rule 7.5.1	cites_rule	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:1083
 Part 32 Rule 7.5.1	cites_rule	.claude/skills/synergy-cultivation-technology-law/SKILL.md:1305
@@ -7690,6 +7725,7 @@ Part 36 Rule 25.2.1	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL
 Part 36 Rule 25.2.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:415
 Part 36 Rule 25.2.1	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1504
 Part 36 Rule 25.2.2	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1507
+Part 36 Rule 25.2.2	cites_rule	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:43
 Part 36 Rule 25.2.2	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1507
 Part 36 Rule 25.2.3	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1510
 Part 36 Rule 25.2.3	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1510
@@ -8641,6 +8677,7 @@ Part 38 Rule 2.3.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.
 Part 38 Rule 2.3.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:600
 Part 38 Rule 2.3.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:658
 Part 38 Rule 2.3.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:865
+Part 38 Rule 2.3.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
 Part 38 Rule 2.3.3	defines	.claude/skills/spec-story-specification-law/SKILL.md:343
 Part 38 Rule 2.3.4	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1562
 Part 38 Rule 2.3.4	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:457
@@ -8779,6 +8816,7 @@ Part 38 Rule 2.4.10	cites_rule	.claude/skills/spec-story-specification-law/SKILL
 Part 38 Rule 2.4.10	cites_rule	.claude/skills/worlds-location-law/SKILL.md:887
 Part 38 Rule 2.4.10	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:970
 Part 38 Rule 2.4.10	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:152
+Part 38 Rule 2.4.10	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:41
 Part 38 Rule 2.4.10	defines	.claude/skills/spec-story-specification-law/SKILL.md:413
 Part 38 Rule 2.4.11	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1563
 Part 38 Rule 2.4.11	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:1142
@@ -8827,6 +8865,7 @@ Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/verified-reads/ch003/gate2-p
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:210
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:17
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:80
+Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
 Part 38 Rule 2.4.12	defines	.claude/skills/spec-story-specification-law/SKILL.md:435
 Part 38 Rule 2.4.13	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:398
 Part 38 Rule 2.4.13	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:69
@@ -8851,6 +8890,9 @@ Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-a
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:748
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:767
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:771
+Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:41
+Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
+Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:11
 Part 38 Rule 2.4.13	defines	.claude/skills/spec-story-specification-law/SKILL.md:431
 Part 38 Rule 2.4.2	cites_rule	.claude/commands/chapter-spec.md:313
 Part 38 Rule 2.4.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:1210
@@ -9117,6 +9159,7 @@ Part 38 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:509
 Part 38 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:527
 Part 38 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:544
+Part 38 Rule 3.5.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
 Part 38 Rule 3.5.1	defines	.claude/skills/spec-story-specification-law/SKILL.md:547
 Part 38 Rule 3.5.2	cites_rule	.claude/agents/outline-planner.md:754
 Part 38 Rule 3.5.2	cites_rule	.claude/commands/chapter-spec.md:704
@@ -9191,6 +9234,7 @@ Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:578
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:580
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:7
+Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:22
 Part 38 Rule 3.5.2	defines	.claude/skills/spec-story-specification-law/SKILL.md:550
 Part 38 Rule 3.6	defines	.claude/skills/spec-story-specification-law/SKILL.md:553
 Part 38 Rule 3.6.1	cites_rule	.claude/agents/continuity-checker.md:609
@@ -9245,6 +9289,7 @@ Part 38 Rule 3.6.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:410
 Part 38 Rule 3.6.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:457
 Part 38 Rule 3.6.1	cites_rule	.claude/story-memory/ledger-worlds-calendar/_index.md:38
 Part 38 Rule 3.6.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:725
+Part 38 Rule 3.6.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
 Part 38 Rule 3.6.1	defines	.claude/skills/spec-story-specification-law/SKILL.md:555
 Part 38 Rule 3.7	defines	.claude/skills/spec-story-specification-law/SKILL.md:571
 Part 38 Rule 3.7.1	cites_rule	.claude/commands/chapter-spec.md:651
@@ -9383,7 +9428,7 @@ Part 38 Rule 38.2.2a	cites_rule	.claude/skills/spec-story-specification-law/SKIL
 Part 38 Rule 38.2.2a	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:321
 Part 38 Rule 38.2.2a	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:331
 Part 38 Rule 38.2.2a	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:333
-Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:230
+Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:232
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:738
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:824
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:953
@@ -9426,6 +9471,7 @@ Part 38 Rule 38.5	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 38 Rule 38.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:91
 Part 38 Rule 38.5	cites_rule	.claude/story-memory/verified-reads/ch002/ch002-revision-gate2-post-write-audit.md:45
 Part 38 Rule 38.5	cites_rule	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:199
+Part 38 Rule 38.5	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
 Part 38 Rule 38.5	defines	.claude/skills/spec-story-specification-law/SKILL.md:44
 Part 38 Rule 38.6	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:45
 Part 38 Rule 38.6	defines	.claude/skills/spec-story-specification-law/SKILL.md:45
@@ -9561,6 +9607,9 @@ Part 38 Rule 6.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.
 Part 38 Rule 6.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:654
 Part 38 Rule 6.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:679
 Part 38 Rule 6.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:781
+Part 38 Rule 6.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:20
+Part 38 Rule 6.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:79
+Part 38 Rule 6.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:88
 Part 38 Rule 6.1.1	defines	.claude/skills/spec-story-specification-law/SKILL.md:654
 Part 38 Rule 6.1.2	cites_rule	.claude/agents/outline-planner.md:181
 Part 38 Rule 6.1.2	cites_rule	.claude/commands/next-area.md:280
@@ -9607,6 +9656,8 @@ Part 38 Rule 6.1.5	cites_rule	.claude/guardrails/audit/guardrail-audit-gate-law.
 Part 38 Rule 6.1.5	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:66
 Part 38 Rule 6.1.5	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:379
 Part 38 Rule 6.1.5	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:678
+Part 38 Rule 6.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:20
+Part 38 Rule 6.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:76
 Part 38 Rule 6.1.5	defines	.claude/skills/spec-story-specification-law/SKILL.md:678
 Part 38 Rule 6.2	defines	.claude/skills/spec-story-specification-law/SKILL.md:681
 Part 38 Rule 6.2.1	cites_rule	.claude/commands/force-ledger-audit.md:224
@@ -10043,6 +10094,7 @@ Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:431
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:455
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:575
+Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:42
 Part 38 Rule 9.4.2	defines	.claude/skills/spec-story-specification-law/SKILL.md:828
 Part 38 Rule 9.4.3	cites_rule	.claude/agents/outline-planner.md:329
 Part 38 Rule 9.4.3	cites_rule	.claude/agents/outline-planner.md:342
@@ -10083,6 +10135,7 @@ Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:480
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:494
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/verified-reads/ch002/gate2-post-write-audit.md:26
+Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:14
 Part 38 Rule 9.4.3	defines	.claude/skills/spec-story-specification-law/SKILL.md:836
 Part 38 Rule 9.4.4	cites_rule	.claude/agents/outline-planner.md:439
 Part 38 Rule 9.4.4	cites_rule	.claude/agents/outline-planner.md:500
@@ -10528,6 +10581,7 @@ Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:579
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:78
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:226
+Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:75
 Part 38 Rule 9.9.2	defines	.claude/skills/spec-story-specification-law/SKILL.md:941
 Part 38 Rule 9.9.3	cites_rule	.claude/agents/continuity-checker.md:418
 Part 38 Rule 9.9.3	cites_rule	.claude/agents/outline-planner.md:321
@@ -11388,6 +11442,12 @@ Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch003/read
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch003/reads-places-world.md:13
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch003/reads-places-world.md:49
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch003/reads-places-world.md:53
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:119
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:16
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:38
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:261
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:264
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
 Part 39 Rule 39.23.1.5	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:3217
 Part 39 Rule 39.24.1.1	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:3381
 Part 39 Rule 39.24.1.1	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:3381
@@ -11590,6 +11650,7 @@ Part 39 Rule 39.3.5.1	defines	.claude/skills/character-behavioral-synthesis-law/
 Part 39 Rule 39.3.5.2	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:167
 Part 39 Rule 39.3.5.2	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:242
 Part 39 Rule 39.3.5.2	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:405
+Part 39 Rule 39.3.5.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:12
 Part 39 Rule 39.3.5.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:17
 Part 39 Rule 39.3.5.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:19
 Part 39 Rule 39.3.5.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-rerun-report.md:18
@@ -11628,15 +11689,18 @@ Part 39 Rule 39.3.5.6	cites_rule	.claude/skills/character-behavioral-synthesis-l
 Part 39 Rule 39.3.5.6	cites_rule	.claude/skills/character-monster-law/SKILL.md:391
 Part 39 Rule 39.3.5.6	cites_rule	.claude/skills/character-side-character-law/SKILL.md:148
 Part 39 Rule 39.3.5.6	cites_rule	.claude/skills/character-what-is-a-character-law/SKILL.md:50
-Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:230
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:232
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:234
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:236
-Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:254
+Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:238
+Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:256
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:8
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:858
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:637
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:754
+Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:26
+Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:30
+Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:34
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:21
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:93
 Part 39 Rule 39.3.5.6	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:97
@@ -11650,6 +11714,7 @@ Part 39 Rule 39.3.5.7	cites_rule	.claude/skills/character-behavioral-synthesis-l
 Part 39 Rule 39.3.5.7	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6119
 Part 39 Rule 39.3.5.7	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6135
 Part 39 Rule 39.3.5.7	cites_rule	.claude/skills/character-side-character-law/SKILL.md:138
+Part 39 Rule 39.3.5.7	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:26
 Part 39 Rule 39.3.5.7	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check20-1-rerun-report.md:3
 Part 39 Rule 39.3.5.7	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:241
 Part 39 Rule 39.30.1.1	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:206
@@ -11803,6 +11868,11 @@ Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:574
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:652
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:712
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:81
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:205
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:90
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-people.md:35
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:90
 Part 39 Rule 39.34.1.1	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5127
 Part 39 Rule 39.34.1.2	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:5129
 Part 39 Rule 39.34.1.2	cites_rule	.claude/story-memory/ledger-character-hero/aegon.md:1107
@@ -12227,6 +12297,7 @@ Part 39 Rule 39.4.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter
 Part 39 Rule 39.4.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:481
 Part 39 Rule 39.4.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:148
 Part 39 Rule 39.4.3.1	cites_rule	.claude/story-memory/verified-reads/ch003/reads-people.md:301
+Part 39 Rule 39.4.3.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-people.md:161
 Part 39 Rule 39.4.3.1	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:300
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:44
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/guardrails/quality/guardrail-behavioral-authenticity.md:67
@@ -12246,7 +12317,7 @@ Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/character-side-character-law/SK
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/character-what-is-a-character-law/SKILL.md:635
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1534
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:329
-Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:232
+Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:234
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:765
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:849
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:959
@@ -12699,6 +12770,7 @@ Part 39 Rule 39.46.2.3	cites_rule	.claude/commands/chapter-spec.md:550
 Part 39 Rule 39.46.2.3	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6330
 Part 39 Rule 39.46.2.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:329
 Part 39 Rule 39.46.2.3	cites_rule	.claude/story-memory/ledger-character-villain/the-veiled-party.md:201
+Part 39 Rule 39.46.2.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:41
 Part 39 Rule 39.46.2.3	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6330
 Part 39 Rule 39.46.2.4	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6339
 Part 39 Rule 39.46.2.4	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6339
@@ -13415,6 +13487,7 @@ Part 40 Rule 7.1	defines	.claude/skills/character-monster-law/SKILL.md:259
 Part 40 Rule 7.2	defines	.claude/skills/character-monster-law/SKILL.md:265
 Part 40 Rule 7.3	defines	.claude/skills/character-monster-law/SKILL.md:270
 Part 40 Rule 7.4	defines	.claude/skills/character-monster-law/SKILL.md:283
+Part 40 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 40 Rule 7.5	defines	.claude/skills/character-monster-law/SKILL.md:287
 Part 40 Rule 8.1	defines	.claude/skills/character-monster-law/SKILL.md:299
 Part 40 Rule 8.2	defines	.claude/skills/character-monster-law/SKILL.md:307
@@ -13577,6 +13650,7 @@ Part 41 Rule 41.3.1.4	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:19
 Part 41 Rule 41.3.1.4	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:77
 Part 41 Rule 41.3.1.4	cites_rule	.claude/story-memory/ledger-worlds-calendar/_index.md:119
 Part 41 Rule 41.3.1.4	cites_rule	.claude/story-memory/ledger-worlds-calendar/_index.md:76
+Part 41 Rule 41.3.1.4	cites_rule	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:37
 Part 41 Rule 41.3.1.4	defines	.claude/skills/worlds-calendar-law/SKILL.md:146
 Part 41 Rule 41.3.2.1	cites_rule	.claude/skills/ledger-schema-law/SKILL.md:2195
 Part 41 Rule 41.3.2.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:150
@@ -13683,6 +13757,7 @@ Part 41 Rule 41.5.7.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:174
 Part 41 Rule 41.5.7.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:270
 Part 41 Rule 41.5.7.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:294
 Part 41 Rule 41.5.7.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:452
+Part 41 Rule 41.5.7.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:67
 Part 41 Rule 41.5.7.1	defines	.claude/skills/worlds-calendar-law/SKILL.md:270
 Part 41 Rule 41.6.1.1	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:280
 Part 41 Rule 41.6.1.1	defines	.claude/skills/worlds-calendar-law/SKILL.md:280
@@ -13706,6 +13781,9 @@ Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch002/step0
 Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch003/gate1-report.md:39
 Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:194
 Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch003/reads-places-world.md:13
+Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:34
+Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 41 Rule 41.6.1.2	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:87
 Part 41 Rule 41.6.1.2	defines	.claude/skills/worlds-calendar-law/SKILL.md:282
 Part 41 Rule 41.6.1.3	cites_rule	.claude/skills/worlds-calendar-law/SKILL.md:284
 Part 41 Rule 41.6.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:836
@@ -14152,8 +14230,10 @@ Part 42 Rule 42.11.2.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.
 Part 42 Rule 42.11.2.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1089
 Part 42 Rule 42.11.2.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:660
 Part 42 Rule 42.11.2.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:674
+Part 42 Rule 42.11.2.2	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:23
 Part 42 Rule 42.11.2.2	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1089
 Part 42 Rule 42.11.2.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1102
+Part 42 Rule 42.11.2.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:23
 Part 42 Rule 42.11.2.3	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1102
 Part 42 Rule 42.11.3.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1106
 Part 42 Rule 42.11.3.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1106
@@ -14206,6 +14286,7 @@ Part 42 Rule 42.11.6.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKI
 Part 42 Rule 42.11.6.1	cites_rule	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
 Part 42 Rule 42.11.6.1	cites_rule	.claude/story-memory/ledger-character-villain/wulfric-rask.md:75
 Part 42 Rule 42.11.6.1	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:19
+Part 42 Rule 42.11.6.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:69
 Part 42 Rule 42.11.6.1	cites_rule	.claude/tools/manual_ledger_query.py:14
 Part 42 Rule 42.11.6.1	cites_rule	.claude/tools/manual_ledger_query.py:2399
 Part 42 Rule 42.11.6.1	cites_rule	.claude/tools/manual_ledger_query.py:2556
@@ -14228,6 +14309,10 @@ Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/ledger-character-hero/val
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:11
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:983
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:894
+Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:100
+Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:138
+Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:29
+Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/spec-healing-options.md:5
 Part 42 Rule 42.11.6.4	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1168
 Part 42 Rule 42.11.7.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1116
 Part 42 Rule 42.11.7.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1172
@@ -14419,6 +14504,7 @@ Part 42 Rule 42.12.4.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKI
 Part 42 Rule 42.12.4.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1234
 Part 42 Rule 42.12.4.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1234
 Part 42 Rule 42.12.4.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1236
+Part 42 Rule 42.12.4.2	cites_rule	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:86
 Part 42 Rule 42.12.4.2	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1236
 Part 42 Rule 42.12.4.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1128
 Part 42 Rule 42.12.4.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1240
@@ -14457,7 +14543,6 @@ Part 42 Rule 42.12.5.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKI
 Part 42 Rule 42.12.5.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1401
 Part 42 Rule 42.12.5.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1425
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/ledger-character-side/gunnar-stavik.md:64
-Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/ledger-character-side/max-pryce.md:62
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:11
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:161
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-001-spec.md:530
@@ -14465,6 +14550,7 @@ Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:103
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:222
 Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:414
+Part 42 Rule 42.12.5.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:84
 Part 42 Rule 42.12.5.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1246
 Part 42 Rule 42.12.5.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1253
 Part 42 Rule 42.12.5.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:293
@@ -14841,6 +14927,10 @@ Part 42 Rule 42.6.3.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKIL
 Part 42 Rule 42.6.3.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:529
 Part 42 Rule 42.6.3.2	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:429
 Part 42 Rule 42.6.3.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:443
+Part 42 Rule 42.6.3.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:32
+Part 42 Rule 42.6.3.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:33
+Part 42 Rule 42.6.3.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-healing-options.md:5
+Part 42 Rule 42.6.3.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:20
 Part 42 Rule 42.6.3.3	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:443
 Part 42 Rule 42.6.4.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:457
 Part 42 Rule 42.6.4.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:493
@@ -14879,6 +14969,7 @@ Part 42 Rule 42.6.6.3	defines	.claude/skills/manual-and-weapon-style-law/SKILL.m
 Part 42 Rule 42.7.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1096
 Part 42 Rule 42.7.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:537
 Part 42 Rule 42.7.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:957
+Part 42 Rule 42.7.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:23
 Part 42 Rule 42.7.1.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:537
 Part 42 Rule 42.7.1.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1096
 Part 42 Rule 42.7.1.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:549
@@ -14936,6 +15027,7 @@ Part 42 Rule 42.7.5.2	cites_rule	.claude/story-memory/ledger-manuals/eligibility
 Part 42 Rule 42.7.5.2	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:650
 Part 42 Rule 42.8.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1097
 Part 42 Rule 42.8.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:658
+Part 42 Rule 42.8.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:12
 Part 42 Rule 42.8.1.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:658
 Part 42 Rule 42.8.1.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1097
 Part 42 Rule 42.8.1.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:660
@@ -15032,6 +15124,7 @@ Part 42 Rule 7.2	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:563
 Part 42 Rule 7.3	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:601
 Part 42 Rule 7.4	cites_rule_parent	.claude/skills/manual-and-weapon-style-law/SKILL.md:295
 Part 42 Rule 7.4	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:638
+Part 42 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 42 Rule 7.5	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:646
 Part 42 Rule 8.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:656
 Part 42 Rule 8.2	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:668
@@ -15128,6 +15221,7 @@ Part 43 Rule 43.4.1.1	cites_rule	.claude/skills/character-evolution-law/SKILL.md
 Part 43 Rule 43.4.1.1	cites_rule	.claude/skills/character-monster-law/SKILL.md:200
 Part 43 Rule 43.4.1.1	cites_rule	.claude/skills/ledger-schema-law/SKILL.md:1162
 Part 43 Rule 43.4.1.1	cites_rule	.claude/story-memory/verified-reads/ch001/delivery-notes.md:7
+Part 43 Rule 43.4.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-check21-rulings.md:3
 Part 43 Rule 43.4.1.1	defines	.claude/skills/character-evolution-law/SKILL.md:96
 Part 43 Rule 43.4.1.2	cites_rule	.claude/skills/character-evolution-law/SKILL.md:98
 Part 43 Rule 43.4.1.2	defines	.claude/skills/character-evolution-law/SKILL.md:98
@@ -15702,6 +15796,9 @@ Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/ledger-manuals/eligibility
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:983
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:894
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:855
+Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:178
+Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:29
+Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:69
 Part 45 Rule 45.1.1.1	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:32
 Part 45 Rule 45.1.1.2	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:34
 Part 45 Rule 45.1.1.2	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:34
@@ -15716,6 +15813,8 @@ Part 45 Rule 45.1.1.6	defines	.claude/skills/cultivation-situational-combat-law/
 Part 45 Rule 45.1.1.7	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:44
 Part 45 Rule 45.1.1.7	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:44
 Part 45 Rule 45.1.1.8	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:46
+Part 45 Rule 45.1.1.8	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:138
+Part 45 Rule 45.1.1.8	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:94
 Part 45 Rule 45.1.1.8	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:46
 Part 45 Rule 45.1.1.9	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:241
 Part 45 Rule 45.1.1.9	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:48
@@ -15797,6 +15896,8 @@ Part 45 Rule 45.12.1.1	cites_rule	.claude/skills/spec-story-specification-law/SK
 Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:876
 Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:963
 Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:982
+Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:22
 Part 45 Rule 45.12.1.1	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md:356
 Part 45 Rule 45.12.1.2	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:358
 Part 45 Rule 45.12.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:963
@@ -16032,6 +16133,7 @@ Part 5 Rule 7.2	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md
 Part 5 Rule 7.3	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:520
 Part 5 Rule 7.4	cites_rule	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:748
 Part 5 Rule 7.4	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:531
+Part 5 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 5 Rule 7.5	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:546
 Part 5 Rule 7.6	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:555
 Part 5 Rule 7.7	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md:580
@@ -16225,6 +16327,7 @@ Part 6 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 6 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:509
 Part 6 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:527
 Part 6 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:544
+Part 6 Rule 3.5.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
 Part 6 Rule 3.5.1	defines	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:533
 Part 6 Rule 3.5.2	cites_rule	.claude/agents/outline-planner.md:754
 Part 6 Rule 3.5.2	cites_rule	.claude/commands/chapter-spec.md:704
@@ -16403,6 +16506,7 @@ Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-items/_index.md:44
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:16
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:4
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:56
+Part 6 Rule 6.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:183
 Part 6 Rule 6.5	defines	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:800
 Part 6 Rule 6.5.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1247
 Part 6 Rule 6.5.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:802
@@ -16447,7 +16551,6 @@ Part 6 Rule 6.5.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md
 Part 6 Rule 6.5.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1375
 Part 6 Rule 6.5.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:299
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/ledger-character-side/gunnar-stavik.md:64
-Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/ledger-character-side/max-pryce.md:62
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:22
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:351
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:757
@@ -16456,6 +16559,7 @@ Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:414
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:534
 Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:400
+Part 6 Rule 6.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:81
 Part 6 Rule 6.5.3	defines	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:811
 Part 6 Rule 6.5.4	cites_rule	.claude/skills/character-monster-law/SKILL.md:165
 Part 6 Rule 6.5.4	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:814
@@ -16646,6 +16750,7 @@ Part 7 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 7 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:509
 Part 7 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:527
 Part 7 Rule 3.5.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:544
+Part 7 Rule 3.5.1	cites_rule	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
 Part 7 Rule 3.5.1	defines	.claude/skills/cultivation-fusion-law/SKILL.md:328
 Part 7 Rule 3.6	defines	.claude/skills/cultivation-fusion-law/SKILL.md:330
 Part 7 Rule 3.6.1	cites_rule	.claude/commands/chapter-summary.md:47
@@ -17344,6 +17449,7 @@ Part 9 Rule 7.1	defines	.claude/skills/technology-growth-law/SKILL.md:491
 Part 9 Rule 7.2	defines	.claude/skills/technology-growth-law/SKILL.md:506
 Part 9 Rule 7.3	defines	.claude/skills/technology-growth-law/SKILL.md:519
 Part 9 Rule 7.4	defines	.claude/skills/technology-growth-law/SKILL.md:532
+Part 9 Rule 7.5	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:72
 Part 9 Rule 7.5	defines	.claude/skills/technology-growth-law/SKILL.md:551
 Part 9 Rule 7.6	defines	.claude/skills/technology-growth-law/SKILL.md:574
 Part 9 Rule 8.1	defines	.claude/skills/technology-growth-law/SKILL.md:593

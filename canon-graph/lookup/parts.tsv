@@ -757,6 +757,7 @@ Part 11	cites_part	.claude/story-memory/ledger-worlds-location/whistledeep-mine.
 Part 11	cites_part	.claude/story-memory/ledger-worlds-location/whistledeep-mine.md:82
 Part 11	cites_part	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:99
 Part 11	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
+Part 11	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:47
 Part 11	defines	.claude/skills/energy-substance-law/SKILL.md
 Part 11	depends_on_hard Part 1	.claude/skills/energy-substance-law/SKILL.md
 Part 11	depends_on_hard Part 12	.claude/skills/energy-substance-law/SKILL.md
@@ -1164,6 +1165,7 @@ Part 12	cites_part	.claude/story-memory/ledger-people-society-faction/fallen-moo
 Part 12	cites_part	.claude/story-memory/ledger-people-society-faction/full-moon-sect.md:67
 Part 12	cites_part	.claude/story-memory/ledger-people-society-faction/gale-kingdom-state.md:54
 Part 12	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:110
+Part 12	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:44
 Part 12	defines	.claude/skills/energy-relics-and-artifacts-law/SKILL.md
 Part 12	depends_on_hard Part 1	.claude/skills/energy-relics-and-artifacts-law/SKILL.md
 Part 12	depends_on_hard Part 11	.claude/skills/energy-relics-and-artifacts-law/SKILL.md
@@ -2092,6 +2094,7 @@ Part 13	cites_part	.claude/story-memory/verified-reads/ch002/gate2-session-log.m
 Part 13	cites_part	.claude/story-memory/verified-reads/ch002/reads-places-world.md:10
 Part 13	cites_part	.claude/story-memory/verified-reads/ch002/reads-places-world.md:40
 Part 13	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
+Part 13	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
 Part 13	defines	.claude/skills/worlds-location-law/SKILL.md
 Part 13	depends_on_hard Part 1	.claude/skills/worlds-location-law/SKILL.md
 Part 13	depends_on_hard Part 11	.claude/skills/worlds-location-law/SKILL.md
@@ -3247,6 +3250,8 @@ Part 16	cites_part	.claude/story-memory/verified-reads/ch002/gate2-session-log.m
 Part 16	cites_part	.claude/story-memory/verified-reads/ch002/reads-places-world.md:24
 Part 16	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:110
 Part 16	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:17
+Part 16	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
+Part 16	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:90
 Part 16	defines	.claude/skills/character-what-is-a-character-law/SKILL.md
 Part 16	depends_on_hard Part 1	.claude/skills/character-what-is-a-character-law/SKILL.md
 Part 16	depends_on_hard Part 10	.claude/skills/character-what-is-a-character-law/SKILL.md
@@ -4062,6 +4067,8 @@ Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:126
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:127
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:128
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:129
+Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:130
+Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:131
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:17
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:18
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:19
@@ -4069,7 +4076,6 @@ Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:20
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:21
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:22
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:23
-Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:230
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:232
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:234
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:236
@@ -4077,10 +4083,11 @@ Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:238
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:24
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:240
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:242
-Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:248
+Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:244
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:25
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:250
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:252
+Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:254
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:26
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:27
 Part 19	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:28
@@ -4257,6 +4264,12 @@ Part 19	cites_part	.claude/story-memory/verified-reads/ch003/reads-people.md:297
 Part 19	cites_part	.claude/story-memory/verified-reads/ch003/reads-people.md:298
 Part 19	cites_part	.claude/story-memory/verified-reads/ch003/reads-people.md:299
 Part 19	cites_part	.claude/story-memory/verified-reads/ch003/reads-people.md:300
+Part 19	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:30
+Part 19	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
+Part 19	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:135
+Part 19	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:170
+Part 19	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:23
+Part 19	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:81
 Part 19	defines	.claude/skills/character-side-character-law/SKILL.md
 Part 19	depends_on_hard Part 1	.claude/skills/character-side-character-law/SKILL.md
 Part 19	depends_on_hard Part 16	.claude/skills/character-side-character-law/SKILL.md
@@ -4674,7 +4687,6 @@ Part 2	cites_part	.claude/story-memory/ledger-character-hero/bison.md:83
 Part 2	cites_part	.claude/story-memory/ledger-character-side/gunnar-stavik.md:64
 Part 2	cites_part	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
 Part 2	cites_part	.claude/story-memory/ledger-character-side/max-pryce.md:206
-Part 2	cites_part	.claude/story-memory/ledger-character-side/max-pryce.md:62
 Part 2	cites_part	.claude/story-memory/ledger-character-side/max-pryce.md:69
 Part 2	cites_part	.claude/story-memory/ledger-named-items/_index.md:44
 Part 2	cites_part	.claude/story-memory/ledger-named-items/_index.md:45
@@ -4958,6 +4970,31 @@ Part 2	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-aud
 Part 2	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:38
 Part 2	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:4
 Part 2	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:84
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:14
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:116
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:54
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:73
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:140
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:18
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:35
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:82
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:27
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:8
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:179
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:191
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:68
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:352
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:86
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:7
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:81
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:95
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:42
+Part 2	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:5
 Part 2	cites_part	.claude/tools/area_docx_creator.py:117
 Part 2	cites_part	.claude/tools/area_docx_creator.py:156
 Part 2	cites_part	.claude/tools/area_docx_creator.py:16
@@ -9137,8 +9174,8 @@ Part 28	cites_part	.claude/story-memory/ledger-character-side/_index.md:298
 Part 28	cites_part	.claude/story-memory/ledger-character-side/_index.md:300
 Part 28	cites_part	.claude/story-memory/ledger-character-side/_index.md:322
 Part 28	cites_part	.claude/story-memory/ledger-character-side/_index.md:33
-Part 28	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:238
-Part 28	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:250
+Part 28	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:240
+Part 28	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:252
 Part 28	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:17
 Part 28	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:271
 Part 28	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:298
@@ -9883,6 +9920,22 @@ Part 28	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-au
 Part 28	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:142
 Part 28	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:203
 Part 28	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:4
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:104
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:52
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:66
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:70
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:78
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:80
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:61
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:79
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:87
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:89
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:87
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:90
+Part 28	cites_part	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:59
 Part 28	cites_part	.claude/tools/area_docx_creator.py:550
 Part 28	cites_part	.claude/tools/area_docx_creator.py:957
 Part 28	cites_part	.claude/tools/area_docx_creator.py:968
@@ -10952,6 +11005,30 @@ Part 29	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md
 Part 29	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:32
 Part 29	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:33
 Part 29	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:81
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check21-rulings.md:19
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check21-rulings.md:27
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:104
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:52
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:64
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:65
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:66
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:69
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:82
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:112
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:214
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:63
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:73
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:74
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:75
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:78
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:91
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:135
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:170
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:30
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 29	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:88
 Part 29	cites_part	.claude/tools/area_docx_creator.py:755
 Part 29	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md
 Part 29	depends_on_hard Part 1	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md
@@ -12369,6 +12446,14 @@ Part 3	cites_part	.claude/story-memory/verified-reads/ch002/reads-story-form.md:
 Part 3	cites_part	.claude/story-memory/verified-reads/ch002/reads-story-form.md:35
 Part 3	cites_part	.claude/story-memory/verified-reads/ch002/reads-story-form.md:92
 Part 3	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:16
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:83
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:180
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:26
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:27
+Part 3	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:95
 Part 3	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md
 Part 3	depends_on_hard Part 1	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md
 Part 3	depends_on_hard Part 11	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md
@@ -13602,6 +13687,12 @@ Part 30	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-au
 Part 30	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:190
 Part 30	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:277
 Part 30	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:85
+Part 30	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:72
+Part 30	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:101
+Part 30	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:81
+Part 30	cites_part	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:27
+Part 30	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:89
+Part 30	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:90
 Part 30	cites_part	.claude/tools/area_docx_creator.py:1521
 Part 30	cites_part	.claude/tools/area_docx_creator.py:1568
 Part 30	cites_part	.claude/tools/area_docx_creator.py:25
@@ -14744,11 +14835,11 @@ Part 35	cites_part	.claude/skills/spec-story-specification-law/SKILL.md:736
 Part 35	cites_part	.claude/skills/worlds-calendar-law/SKILL.md:263
 Part 35	cites_part	.claude/skills/worlds-calendar-law/SKILL.md:455
 Part 35	cites_part	.claude/skills/worlds-calendar-law/SKILL.md:478
-Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:116
-Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:118
-Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:135
-Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:136
-Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:156
+Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:119
+Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:121
+Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:138
+Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:139
+Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:159
 Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:3
 Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:33
 Part 35	cites_part	.claude/story-memory/cdl2-density-tracking/phase-1/section-1-aggregate.md:38
@@ -14780,6 +14871,10 @@ Part 35	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-au
 Part 35	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:85
 Part 35	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:25
 Part 35	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:4
+Part 35	cites_part	.claude/story-memory/verified-reads/ch004/chapter-004-cdl2-score-report.md:3
+Part 35	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:68
+Part 35	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:77
+Part 35	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:90
 Part 35	defines	.claude/skills/narration-content-density-law/SKILL.md
 Part 35	depends_on_hard Part 2	.claude/skills/narration-content-density-law/SKILL.md
 Part 35	depends_on_hard Part 30	.claude/skills/narration-content-density-law/SKILL.md
@@ -15199,6 +15294,17 @@ Part 36	cites_part	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-sc
 Part 36	cites_part	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:116
 Part 36	cites_part	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:61
 Part 36	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:104
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:77
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:61
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:91
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:17
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:41
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:42
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:43
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:5
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:56
+Part 36	cites_part	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:79
 Part 36	defines	.claude/skills/narration-novel-thematic-law/SKILL.md
 Part 36	depends_on_hard Part 29	.claude/skills/narration-novel-thematic-law/SKILL.md
 Part 36	depends_on_soft Part 11	.claude/skills/narration-novel-thematic-law/SKILL.md
@@ -15586,9 +15692,9 @@ Part 37	cites_part	.claude/story-memory/ledger-character-side/_index.md:4
 Part 37	cites_part	.claude/story-memory/ledger-character-side/_index.md:5
 Part 37	cites_part	.claude/story-memory/ledger-character-side/_index.md:75
 Part 37	cites_part	.claude/story-memory/ledger-character-side/_index.md:9
-Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:131
-Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:242
-Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:254
+Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:133
+Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:244
+Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:256
 Part 37	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:7
 Part 37	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:23
 Part 37	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:372
@@ -15872,6 +15978,7 @@ Part 37	cites_part	.claude/story-memory/verified-reads/ch003/reads-people.md:284
 Part 37	cites_part	.claude/story-memory/verified-reads/ch003/reads-places-world.md:60
 Part 37	cites_part	.claude/story-memory/verified-reads/ch003/reads-places-world.md:94
 Part 37	cites_part	.claude/story-memory/verified-reads/ch003/reads-places-world.md:95
+Part 37	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:85
 Part 37	defines	.claude/skills/ledger-schema-law/SKILL.md
 Part 37	depends_on_hard Part 1	.claude/skills/ledger-schema-law/SKILL.md
 Part 37	depends_on_hard Part 12	.claude/skills/ledger-schema-law/SKILL.md
@@ -16642,7 +16749,7 @@ Part 38	cites_part	.claude/skills/worlds-location-law/SKILL.md:957
 Part 38	cites_part	.claude/story-memory/ledger-character-monster/_index.md:44
 Part 38	cites_part	.claude/story-memory/ledger-character-side/_index.md:177
 Part 38	cites_part	.claude/story-memory/ledger-character-side/_index.md:185
-Part 38	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:230
+Part 38	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:232
 Part 38	cites_part	.claude/story-memory/ledger-character-side/gunnar-stavik.md:9
 Part 38	cites_part	.claude/story-memory/ledger-character-side/magnus-dalsen.md:9
 Part 38	cites_part	.claude/story-memory/ledger-character-side/max-pryce.md:9
@@ -16954,6 +17061,23 @@ Part 38	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-au
 Part 38	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:85
 Part 38	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:17
 Part 38	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:4
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:20
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:76
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:79
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:88
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:92
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:22
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:41
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:42
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:105
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:109
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:11
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:14
+Part 38	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:5
 Part 38	cites_part	.claude/tools/area_docx_creator.py:30
 Part 38	cites_part	.claude/tools/area_docx_creator.py:939
 Part 38	cites_part	.claude/tools/area_md_creator.py:21
@@ -17676,11 +17800,11 @@ Part 39	cites_part	.claude/story-memory/ledger-character-side/_index.md:66
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_index.md:67
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_index.md:79
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_index.md:9
-Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:230
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:232
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:234
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:236
-Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:254
+Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:238
+Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:256
 Part 39	cites_part	.claude/story-memory/ledger-character-side/_tier-d.md:7
 Part 39	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:161
 Part 39	cites_part	.claude/story-memory/ledger-character-side/bastion-crowe.md:267
@@ -18664,9 +18788,26 @@ Part 39	cites_part	.claude/story-memory/verified-reads/ch003/reads-people.md:306
 Part 39	cites_part	.claude/story-memory/verified-reads/ch003/reads-places-world.md:13
 Part 39	cites_part	.claude/story-memory/verified-reads/ch003/reads-places-world.md:53
 Part 39	cites_part	.claude/story-memory/verified-reads/ch003/step0-outline-review.md:64
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:12
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:30
 Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:27
 Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-report.md:93
 Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check20-1-rerun-report.md:3
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:82
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:18
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:205
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:90
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:91
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:135
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/reads-people.md:170
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:119
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:38
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:93
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:41
+Part 39	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:90
 Part 39	cites_part	.claude/tools/reset_story.py:70
 Part 39	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md
 Part 39	depends_on_hard Part 16	.claude/skills/character-behavioral-synthesis-law/SKILL.md
@@ -19426,6 +19567,9 @@ Part 4	cites_part	.claude/story-memory/verified-reads/ch002/ch002-revision-gate1
 Part 4	cites_part	.claude/story-memory/verified-reads/ch002/gate1-report.md:73
 Part 4	cites_part	.claude/story-memory/verified-reads/ch002/gate2-session-log.md:61
 Part 4	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:110
+Part 4	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 4	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:181
+Part 4	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:19
 Part 4	cites_part	.claude/tools/manual_ledger_query.py:1199
 Part 4	cites_part	.claude/tools/manual_ledger_query.py:1683
 Part 4	cites_part	.claude/tools/manual_ledger_query.py:259
@@ -20173,6 +20317,17 @@ Part 41	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-au
 Part 41	cites_part	.claude/story-memory/verified-reads/ch003/reads-places-world.md:13
 Part 41	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:19
 Part 41	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:4
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:34
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:37
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:120
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:15
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:176
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:64
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:20
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:94
+Part 41	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:87
 Part 41	cites_part	.claude/tools/area_docx_creator.py:51
 Part 41	cites_part	.claude/tools/area_docx_creator.py:60
 Part 41	cites_part	.claude/tools/chapter_builder.py:14
@@ -20506,6 +20661,32 @@ Part 42	cites_part	.claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10
 Part 42	cites_part	.claude/story-memory/verified-reads/ch002/reads-places-world.md:40
 Part 42	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
 Part 42	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:118
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:100
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:52
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:78
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:138
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:214
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:61
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:87
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:80
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:86
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:120
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:177
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:29
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:84
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:32
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:33
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:69
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:74
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-healing-options.md:5
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit-close.md:7
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:12
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:20
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:23
+Part 42	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:3
 Part 42	cites_part	.claude/tools/manual_ledger_query.py:1696
 Part 42	cites_part	.claude/tools/manual_ledger_query.py:1755
 Part 42	cites_part	.claude/tools/manual_ledger_query.py:2
@@ -20833,6 +21014,9 @@ Part 43	cites_part	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-
 Part 43	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
 Part 43	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:274
 Part 43	cites_part	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:85
+Part 43	cites_part	.claude/story-memory/verified-reads/ch004/gate1-check21-rulings.md:3
+Part 43	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:82
+Part 43	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:91
 Part 43	defines	.claude/skills/character-evolution-law/SKILL.md
 Part 43	depends_on_hard Part 17	.claude/skills/character-evolution-law/SKILL.md
 Part 43	depends_on_hard Part 18	.claude/skills/character-evolution-law/SKILL.md
@@ -21045,6 +21229,10 @@ Part 44	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:51
 Part 44	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:32
 Part 44	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:34
 Part 44	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:82
+Part 44	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 44	cites_part	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
+Part 44	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:84
+Part 44	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:93
 Part 44	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md
 Part 44	depends_on_hard Part 16	.claude/skills/cultivation-battle-plausibility-law/SKILL.md
 Part 44	depends_on_hard Part 3	.claude/skills/cultivation-battle-plausibility-law/SKILL.md
@@ -21158,6 +21346,29 @@ Part 45	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:52
 Part 45	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:32
 Part 45	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:35
 Part 45	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:83
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/gate1-evidence-governing-sources.md:78
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:52
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:138
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:61
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/gate1-report.md:94
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:178
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:29
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:73
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:43
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/reads-story-form.md:95
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:22
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-recheck.md:41
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:41
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:57
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:69
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:89
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/spec-light-audit.md:11
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:21
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:22
+Part 45	cites_part	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:23
 Part 45	defines	.claude/skills/cultivation-situational-combat-law/SKILL.md
 Part 45	depends_on_hard Part 3	.claude/skills/cultivation-situational-combat-law/SKILL.md
 Part 45	depends_on_hard Part 38	.claude/skills/cultivation-situational-combat-law/SKILL.md
@@ -21632,6 +21843,9 @@ Part 5	cites_part	.claude/story-memory/verified-reads/ch001/forced-reads.md:363
 Part 5	cites_part	.claude/story-memory/verified-reads/ch002/gate1-report.md:74
 Part 5	cites_part	.claude/story-memory/verified-reads/ch002/gate2-session-log.md:62
 Part 5	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
+Part 5	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 5	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:182
+Part 5	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:28
 Part 5	defines	.claude/skills/cultivation-combat-and-fight-law/SKILL.md
 Part 5	depends_on_hard Part 1	.claude/skills/cultivation-combat-and-fight-law/SKILL.md
 Part 5	depends_on_hard Part 14	.claude/skills/cultivation-combat-and-fight-law/SKILL.md
@@ -22385,6 +22599,10 @@ Part 6	cites_part	.claude/story-memory/verified-reads/ch003/gate1-report.md:109
 Part 6	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:108
 Part 6	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:39
 Part 6	cites_part	.claude/story-memory/verified-reads/ch003/reads-story-form.md:4
+Part 6	cites_part	.claude/story-memory/verified-reads/ch004/gate1-closeout.md:38
+Part 6	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:121
+Part 6	cites_part	.claude/story-memory/verified-reads/ch004/reads-places-world.md:183
+Part 6	cites_part	.claude/story-memory/verified-reads/ch004/spec-continuity-review.md:81
 Part 6	cites_part	.claude/tools/manual_ledger_query.py:1015
 Part 6	cites_part	.claude/tools/manual_ledger_query.py:1862
 Part 6	defines	.claude/skills/cultivation-move-taxonomy-law/SKILL.md
