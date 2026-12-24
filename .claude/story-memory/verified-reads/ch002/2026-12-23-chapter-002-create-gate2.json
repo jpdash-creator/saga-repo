@@ -6359,7 +6359,7 @@
       "provenance": {
         "lane": "gate2-cdl2",
         "mode": "direct",
-        "report": "chapter-002-cdl2-score-report.md",
+        "report": "chapter-002-cdl2-score-report-create.md",
         "report_line": 4,
         "note": "Whole Chapter scored; prose only in reading and word count. The explicit header, dates, break marks and Area marker exclusions do not constitute a separate full-source read attestation."
       }
@@ -6425,7 +6425,7 @@
       "provenance": {
         "lane": "gate2-cdl2",
         "mode": "direct",
-        "report": "chapter-002-cdl2-score-report.md",
+        "report": "chapter-002-cdl2-score-report-create.md",
         "report_line": 5,
         "note": "Report names the Chapter Spec but does not give exact ranges."
       }
@@ -6442,7 +6442,7 @@
       "provenance": {
         "lane": "gate2-cdl2",
         "mode": "direct",
-        "report": "chapter-002-cdl2-score-report.md",
+        "report": "chapter-002-cdl2-score-report-create.md",
         "report_line": 6,
         "note": "Lane explicitly updated the tracker; writing it is not a read attestation."
       }
