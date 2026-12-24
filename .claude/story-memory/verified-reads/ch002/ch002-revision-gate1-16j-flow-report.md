@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Gate 1 Flow & Neighbour Review — Check #16 Dimension 16-J
 **Chapter:** `1.1.1.002` — *Chapter 002: The Well at First Light* (combined revision, `/revise-chapter` Step 2)
 **Repository / Branch / HEAD:** `jpdash-creator/saga-repo` · `devin/1798009718-chapter-002` · `a4f7b470b39679ae32daca9c0f03d34900ebf3c7`

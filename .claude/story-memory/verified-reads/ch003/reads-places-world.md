@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 003 Grounding Report — Places & World (`1.1.1.003`, *The Lone Banner*)
 
 - **Mode:** Read-only grounding (Step 0). No repository files edited or committed.

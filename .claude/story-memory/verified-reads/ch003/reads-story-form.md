@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 003 Grounding Report — Story Form (`1.1.1.003`, *The Lone Banner*)
 
 **Base:** `main` at `bb03af8086fb99f356bdd438ce4e81bb968ca0d9` (clean working tree; read-only lane, zero repo edits).

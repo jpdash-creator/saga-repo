@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 1.1.1.002 (*The Well at First Light*) — Lane (a) Grounding Read Report
 
 **Repo:** `jpdash-creator/saga-repo` at `main` `6a5b6758bbc885776d5aad3585ada0d53bacaf43` (read-only; no repo writes made).

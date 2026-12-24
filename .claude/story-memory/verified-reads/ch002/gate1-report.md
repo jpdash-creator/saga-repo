@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Gate 1 — 24-Check Continuity Audit Report: Chapter 1.1.1.002 (*The Well at First Light*)
 
 **Audit Role:** Independent Gate 1 Continuity Checker (Reviewer 1 — 24-check sequence; `.claude/agents/continuity-checker.md`)

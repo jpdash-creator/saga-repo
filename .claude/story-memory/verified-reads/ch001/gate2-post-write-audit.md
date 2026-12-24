@@ -1,6 +1,3 @@
----
-last_used: 2026-12-22
----
 # Gate 2 — Post-Write Audit Report: Chapter 001 "The Capital Waking" (`1.1.1.001`)
 
 **Role:** Continuity Checker — Gate 2 Lane (1) Post-Write Audit (read-only; writes nothing to repository)  

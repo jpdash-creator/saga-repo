@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 1.1.1.002 — The Well at First Light
 ## Lane (b): place, travel, address, species, craft and items
 

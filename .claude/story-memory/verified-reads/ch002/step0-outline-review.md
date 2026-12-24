@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Step 0 Outline-Planner Verification — Chapter 1.1.1.002 (*The Well at First Light*)
 
 **Repo / Commit:** `jpdash-creator/saga-repo` @ `main` `6a5b675` (read-only; no repo files modified)  

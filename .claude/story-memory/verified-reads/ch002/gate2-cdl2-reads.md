@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 002 Gate 2 — CDL-2 read evidence
 
 **Graph lookups:** `Part 35`, `area-scorer`, `create-chapter`, `CDL-2`, `section-1-aggregate`

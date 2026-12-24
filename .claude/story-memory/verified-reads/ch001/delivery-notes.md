@@ -1,6 +1,3 @@
----
-last_used: 2026-12-22
----
 # Chapter 001 (1.1.1.001) — pending Gate 2 note
 
 This is a proposed ledger entry, not formal delivery or authorization to write. Area 04 is unchanged.

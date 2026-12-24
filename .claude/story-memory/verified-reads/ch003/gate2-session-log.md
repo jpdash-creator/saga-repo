@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # /create-chapter — Chapter 003: The Lone Banner
 
 2026-12-24 UTC | Chapter 1.1.1.003 — written as approved, [CONFIRM WRITE] given 2026-12-23 | 10,364 words (band 9,900–12,960; Areas 1,831 / 1,707 / 1,816 / 1,679 / 1,661 / 1,670) | Gate 1 PASS, 0 FAILs; flow PASS; both Check #21 author asks settled | Gate 2 independent post-write audit PASS, 0 FAILs; ledger/spec sync and independent CDL-2 recorded | Changed-files AI pass recorded.

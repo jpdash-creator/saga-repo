@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Independent CDL-2 Whole-Chapter Score Report — Chapter 003: *The Lone Banner* (`1.1.1.003`)
 
 **Branch / Commit:** `devin/1798038258-chapter-003` @ `1dd6b720b8f4e7adc90c6f6c14b0238249a8875a`

@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 003 — Independent Outline-Planner Review (Step 0)
 
 **Target:** Starward Saga Chapter 003, *The Lone Banner* (`1.1.1.003`) — Plan Mode build plan (`plan-mode.md`)  

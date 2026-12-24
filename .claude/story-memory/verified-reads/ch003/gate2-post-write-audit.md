@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Gate 2 Post-Write Audit — Chapter 003, *The Lone Banner*
 
 **Position:** Starward Saga → Phase 1, *The Roots of Becoming* → Section 1, *Azure Sky and Gale* → Novel-Part 1, *The Two Mornings* → Chapter 003, *The Lone Banner* · **1.1.1.003**  

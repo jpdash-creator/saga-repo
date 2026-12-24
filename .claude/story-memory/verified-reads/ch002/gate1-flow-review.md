@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Gate 1 Flow Review — Check #16 Dimension 16-J: Chapter 1.1.1.002 *The Well at First Light*
 
 **Role:** Independent Gate 1 Flow Reviewer (Reviewer 2 — Check #16, dimension 16-J)  

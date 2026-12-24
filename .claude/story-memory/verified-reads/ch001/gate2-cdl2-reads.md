@@ -1,6 +1,3 @@
----
-last_used: 2026-12-22
----
 # Gate 2 Lane 3 (CDL-2 Score) Verified Reads — Chapter 001 "The Capital Waking" (1.1.1.001)
 
 - **Session:** `devin-9a778a9203044d739d58ce8d0cc3acde`

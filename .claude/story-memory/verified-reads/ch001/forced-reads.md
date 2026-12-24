@@ -1,6 +1,3 @@
----
-last_used: 2026-12-22
----
 # Chapter 001 — Gate 1 forced-read log
 
 Paths are relative to the repository root. Coverage is logged only after the cited range is reviewed. Whole-file coverage requires contiguous ranges through EOF. Draft agreement refers to `chapter.md` in this directory.

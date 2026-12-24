@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 1.1.1.002 — Independent Revision CDL-2 Score Report
 
 **Graph lookups:** `revise-chapter`, `area-scorer`, `cdl2`, `CDL-2`, `section-1-aggregate`, `chapter-002-spec`, `Chapter 002` (searched in `canon-graph/lookup/`; tracked graph predates this revision, so pinned source files were read directly).

@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Gate 1 Flow Review — Check #16, Dimension 16-J
 
 - **Chapter:** Starward Saga, Chapter 003 — *The Lone Banner* (`1.1.1.003`, CONFIRMED v1.3, whole build)

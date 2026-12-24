@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 002 (1.1.1.002) — Gate 2 closeout
 
 Branch tip: a4f7b470b39679ae32daca9c0f03d34900ebf3c7. Approved chapter written verbatim; independent audit 11/11 PASS and CDL-2 recorded. No Check #21. Ledger and registry updates remain pending merge.

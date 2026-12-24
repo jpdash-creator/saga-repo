@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Gate 2 — Independent Post-Write Audit Report: Chapter 1.1.1.002 (*The Well at First Light*) — Revision
 
 **Verdict: PASS (0 FAILs · 0 Blocking Findings · Check #21: SILENT — 0 Author Questions)**

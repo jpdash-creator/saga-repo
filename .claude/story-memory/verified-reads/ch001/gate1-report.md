@@ -1,6 +1,3 @@
----
-last_used: 2026-12-22
----
 # Starward Saga — Chapter 001: The Capital Waking
 
 **Position:** Starward Saga → Phase 1: The Roots of Becoming → Section 1: Azure Sky and Gale → Novel-Part 1: The Two Mornings → Chapter 001: The Capital Waking  

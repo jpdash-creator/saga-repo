@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 003 — Area 04 revision handoff
 
 Reference: 1.1.1.003, *The Lone Banner*. Area 04 / Scene S9 only.

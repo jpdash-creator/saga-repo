@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # /create-chapter — Chapter 002: The Well at First Light
 
 2026-12-23 UTC | Chapter 1.1.1.002 — written as approved; Gate 2 lanes complete | 8,601 words (band 8,250–10,800; Areas 1,829 / 1,711 / 1,697 / 1,686 / 1,678) | Gate 1 PASS first audit, flow PASS, no Check #21 | [CONFIRM WRITE] | Post-write audit PASS (11/11; 0 FAILs, 0 Check #21); ledger/spec batch PASS, pending merge; CDL-2 scored as one whole Chapter, Section aggregate updated.

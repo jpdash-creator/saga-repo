@@ -1,6 +1,3 @@
----
-last_used: 2026-12-22
----
 # Part 39 canon read — Chapter 001, “The Capital Waking” (1.1.1.001)
 
 Part 39 — Character Behavioral Synthesis Law  

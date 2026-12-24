@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # Chapter 003 — The Lone Banner (1.1.1.003): People grounding
 
 **Verdict:** No new People-lane author decision or pre-draft character-registration blocker identified. The two R7 code records must still be written outside this lane before drafting; Check #21 is not a Step 0 verdict. No prose, ledger, spec, cache, dispatcher or repository write was performed.
