@@ -3,7 +3,7 @@ becomes a graph node with exact links, merged with the graphify AI chunks. Reads
 only canon-graph/. Usage: python -X utf8 canon_linker.py [--skip-ai]"""
 import csv, json, os, re, sys, glob, collections, hashlib
 
-from graph_scope import is_project_archive
+from graph_scope import is_character_kit_table, is_project_archive
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace('\\', '/')
 OUT = f'{ROOT}/canon-graph'
@@ -80,14 +80,18 @@ for p in csv_files:
     data = list(csv.reader(read(p).splitlines()))
     if not data or not data[0] or not data[0][0].strip().lower().endswith('_id'):
         continue  # no id column (the file node still exists)
+    is_kit = is_character_kit_table(data[0])
     for ln, row in enumerate(data[1:], start=2):
         if not row or not row[0].strip():
             continue
         key = row[0].strip()
-        i = node(f'row_{slug(key)}', key, 'document', p, f'L{ln}')
-        csv_ids.setdefault(key, i)
+        if is_kit:
+            i = node(f'row_kit_{slug(p)}_{ln}', key, 'document', p, f'L{ln}')
+        else:
+            i = node(f'row_{slug(key)}', key, 'document', p, f'L{ln}')
+            csv_ids.setdefault(key, i)
         link(file_id[p], i, 'contains', p)
-        rows.append((p, i, row[1:]))
+        rows.append((p, i, row if is_kit else row[1:]))
 for p, i, cells in rows:  # a cell that names another row's first-column id
     for c in cells:
         for tok in re.split(r'[;|,\s]+', c.strip()):
