@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12, incl. Area 12.3.3 Anatomical-Maturity Scaling), 7, 8, **16 (Areas 16–19 — Area 16 young-character bands, Area 17 Hybrid Sentient Governance, Area 18.5 SADS)**, 17, 20, 21, 22, 23, 26, 27, **29 (Area 4 — Character Voice Architecture and Prosodic Voice Law, incl. Rule 29.4.4.1a; Area 16 — Relational Address and Respect Law (internal subsections numbered §13.1–§13.14); Area 17 — MHDAI)**, 30, 31, **37 (Area 2.3)**, **39 (Behavioral Synthesis — Sections 11–12)**
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** 1.1.1.001 (named in Aeries’s notice; off-page)
-**First On-Page Appearance:** Not yet established — to be defined in prose
+**First On-Page Appearance:** 1.1.1.004
 **Also On-Page:** Not yet established — to be defined in prose
 **Last Updated:** 2026-12-24
 **Ledger Version:** v1.0 — **P39 REGISTERED**
@@ -1202,4 +1202,3 @@ He gives what is asked and what is not asked, in resources he does not own (`L23
 *Note to Entry 2 (superseded wording):* "Countable, so Check #19 can score it" lists under elements 1 and 3, including "a scene in which every tone read lands is out of register and is a Check #19 report"; "A DRAFTING AGENT HAS NO DISCRETION HERE"; "No perhaps, no it may be, no I think"; "A drafting agent must render the concession as a second unqualified sentence, never as a retreat"; "A disfluency with no emotional or situational source is itself a qualitative FAIL"; "The Friction Floor is NEVER satisfied by contractions ... never from elision"; an on-page contradiction of the signatures as "a voice-consistency failure".
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
-

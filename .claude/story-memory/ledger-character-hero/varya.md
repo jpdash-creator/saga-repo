@@ -4,7 +4,7 @@
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** 1.1.1.001
 **First On-Page Appearance:** 1.1.1.001
-**Also On-Page:** Not yet established — to be defined in prose
+**Also On-Page:** 1.1.1.004
 **Last Updated:** 2026-12-24
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
