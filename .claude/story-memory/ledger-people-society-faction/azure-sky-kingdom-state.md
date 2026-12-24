@@ -5,7 +5,7 @@
 **Scale Code (Part 22):** Kingdom-scale; sub-continental; single-world
 **FPT (Faction Power Tier):** As recorded in `ledger-worlds-kingdom-state/azure-sky-kingdom.md` Section 2 (single owner)
 **First Area Appearance:** 1.1.1.001
-**Last Updated:** 2026-12-23
+**Last Updated:** 2026-12-24
 **Ledger Version:** 10.0
 
 ---
@@ -737,3 +737,5 @@ Where no fictive kinship exists, a noble child addressing a high-rank adult fall
 ---
 
 **Changelog:** Updated 2026-10-20 (author ruling): three dated notes, on the CAT-7 bullet "Nothing below the Head Elder", on A16.4 ("Below these offices, nothing exists") and on A16.8 open item 6, that the pupils' form for an instructor of Sapphire Ascent Academy is "Teacher" (`nine-halls.md` §6.1b). No Baseline value, tag, provision or open item was changed or closed.
+
+**Healer Prime — page record (1.1.1.004):** The existing address is used on the ward floor when Valia arrives; no new form is introduced.

@@ -1,0 +1,1658 @@
+{
+  "nodes": [
+    {
+      "id": "entity_resolute_mending",
+      "label": "Resolute Mending",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 100",
+      "rationale": "Advanced healing cultivation move (CMV-ADV-HEA-001-07, CMAN-ADV-HEA-001) debuting on-page in 1.1.1.004 for Valia's sustained ward repair."
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "entity_watchful_restoration",
+      "label": "Watchful Restoration",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 99"
+    },
+    {
+      "id": "entity_burnished_envelop",
+      "label": "Burnished Envelop",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "entity_leafdash",
+      "label": "Leafdash",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "entity_foiblestay",
+      "label": "Foiblestay",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 102"
+    },
+    {
+      "id": "entity_hard_quillon",
+      "label": "Hard Quillon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 103"
+    },
+    {
+      "id": "entity_firm_glissade",
+      "label": "Firm Glissade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 104"
+    },
+    {
+      "id": "entity_tanghusk",
+      "label": "Tanghusk",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 105"
+    },
+    {
+      "id": "entity_leafhop",
+      "label": "Leafhop",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 106"
+    },
+    {
+      "id": "entity_midrib_stay",
+      "label": "Midrib Stay",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "entity_midribstrike",
+      "label": "Midribstrike",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 108"
+    },
+    {
+      "id": "entity_tight_quillon",
+      "label": "Tight Quillon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 109"
+    },
+    {
+      "id": "entity_blunt_envelop",
+      "label": "Blunt Envelop",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 110"
+    },
+    {
+      "id": "entity_leaf_pace",
+      "label": "Leaf Pace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 111"
+    },
+    {
+      "id": "entity_ricasso_note",
+      "label": "Ricasso Note",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 112"
+    },
+    {
+      "id": "entity_foiblelid",
+      "label": "Foiblelid",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 113"
+    },
+    {
+      "id": "entity_binding_riposte",
+      "label": "Binding Riposte",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 114"
+    },
+    {
+      "id": "entity_resolute_foible",
+      "label": "Resolute Foible",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 115"
+    },
+    {
+      "id": "entity_scudding_crossbar",
+      "label": "Scudding Crossbar",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 116"
+    },
+    {
+      "id": "entity_fuller_scorer",
+      "label": "Fuller Scorer",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 117"
+    },
+    {
+      "id": "entity_viselike_pommel",
+      "label": "Viselike Pommel",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 118"
+    },
+    {
+      "id": "entity_coasting_feint",
+      "label": "Coasting Feint",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 119"
+    },
+    {
+      "id": "entity_quillon_barrier",
+      "label": "Quillon Barrier",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 120"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 85"
+    },
+    {
+      "id": "entity_varys",
+      "label": "King Varys",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_kerra_tonkin",
+      "label": "Kerra Tonkin",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "entity_bennet_kestle",
+      "label": "Bennet Kestle",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 108"
+    },
+    {
+      "id": "entity_max_pryce",
+      "label": "Max Pryce",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 111"
+    },
+    {
+      "id": "entity_jago_keverne",
+      "label": "Jago Keverne",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 101"
+    },
+    {
+      "id": "entity_ostrel_ternlow",
+      "label": "Ostrel Ternlow",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 109"
+    },
+    {
+      "id": "entity_hedran_wrenstave",
+      "label": "Hedran Wrenstave",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 115"
+    },
+    {
+      "id": "entity_almet_drayfen",
+      "label": "Almet Drayfen",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 117"
+    },
+    {
+      "id": "entity_bison",
+      "label": "Bison",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 82"
+    },
+    {
+      "id": "entity_hercules",
+      "label": "Hercules",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 90"
+    },
+    {
+      "id": "entity_wulfric_rask",
+      "label": "Wulfric Rask",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "entity_corin_vale",
+      "label": "Corin Vale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 129"
+    },
+    {
+      "id": "entity_gunnar_stavik",
+      "label": "Gunnar Stavik",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 136"
+    },
+    {
+      "id": "part_42",
+      "label": "Part 42 (Move Naming and Manual Ledger Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 86"
+    },
+    {
+      "id": "claude_story_memory_ledger_named_moves__index_withdrawn_working_names",
+      "label": "Withdrawn Tier D Working Names Ruling",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "source_location": "§ line 161",
+      "rationale": "Thirteen working names for Tier D pupils were withdrawn by author on 2026-12-11; pupils stand as unnamed classmates until named."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "label": "Faction Ledger Master Registry",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "part_37",
+      "label": "Part 37 (Ledger Schema Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_22",
+      "label": "Part 22 (Faction Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_23",
+      "label": "Part 23 (Affiliation Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "part_31",
+      "label": "Part 31 (CS%/TS% Tracking Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_30",
+      "label": "Part 30 (Section & Phase Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "command_run_canon_audit",
+      "label": "[RUN CANON AUDIT] (C-10)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "command_status",
+      "label": "[STATUS] (C-13)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "command_consequence_audit",
+      "label": "[CONSEQUENCE AUDIT] (C-18)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_azure_sky_kingdom_state",
+      "label": "Azure Sky Kingdom (Ruling State)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_azure_crafters_concord",
+      "label": "Azure Crafters' Concord",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "The Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 37"
+    },
+    {
+      "id": "entity_aster_house",
+      "label": "Aster House",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 1",
+      "rationale": "Author-directed faction file (Threshold F-1): Azure Sky healing house of Azorion, led directly by Queen Valia as Healer Prime of Azorion; first appearance 1.1.1.004."
+    },
+    {
+      "id": "entity_azure_sky_military",
+      "label": "The Azure Sky Military",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_gale_kingdom_state",
+      "label": "Gale Kingdom (Ruling State)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 40"
+    },
+    {
+      "id": "entity_northern_accord_expeditionary_wing",
+      "label": "Northern Accord Expeditionary Wing",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 42"
+    },
+    {
+      "id": "entity_redhaft_vanguard",
+      "label": "The Redhaft Vanguard",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "entity_moon_sects",
+      "label": "Three Moon Sects (Fallen, Full, Dark)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "source_location": "§ line 44",
+      "rationale": "Phase 2+ forbidden entities under Part 30 Law P30-L8; co-govern Moon of Saha."
+    },
+    {
+      "id": "entity_healer_prime_of_azorion",
+      "label": "Healer Prime of Azorion",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 10"
+    },
+    {
+      "id": "entity_ansel_roke",
+      "label": "Ansel Roke",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "entity_thaxter",
+      "label": "Thaxter",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "entity_norcott",
+      "label": "Norcott",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "part_39",
+      "label": "Part 39 (Behavioral Signature & Collective Behavior Code Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28 (Entity Naming & Establishment Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29 (Address System & Voice Register Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 705"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 717"
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_area16_address_system",
+      "label": "Azure Sky Kingdom Area 16 Address System",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "source_location": "§ line 699",
+      "rationale": "Kingdom-wide address vocabulary including CAT-5 two-layer ceremonial/everyday split, Healer Prime row, and pupils' Teacher address form."
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11",
+      "rationale": "Crown's sole cultivation authority and Headmaster of Sapphire Ascent Academy."
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Head Elder Kellan Rothe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 9",
+      "rationale": "First named subordinate of the Nine Halls and Head Elder of the class of elders; holds no cultivation authority of his own."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_nine_halls_amendment_2026_10_17",
+      "label": "Nine Halls Amendment (2026-10-17)",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 13",
+      "rationale": "Drops SHOWN, NOT TOLD; restricts quiet to cultivation/meditation areas; establishes Headmaster role and class of elders; retains NOBODY IS FORCED ACROSS."
+    },
+    {
+      "id": "claude_story_memory_ledger_people_society_faction_nine_halls_amendment_2026_10_20",
+      "label": "Nine Halls of Sapphire Ascent Academy Amendment (2026-10-20)",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 15",
+      "rationale": "Establishes nine halls of Sapphire Ascent Academy, separate nine halls for Warrior/Champion level, umbrella over three academies, and Teacher address form."
+    },
+    {
+      "id": "claude_story_memory_ledger_worlds_calendar__index_story_clock",
+      "label": "Story Clock & Events Log (PD 8 / 1.1.1.004)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 60",
+      "rationale": "Current story clock stands at Year 1247, Ilovany, Orvil, Day 8 (1247.1.8 / PD 8) after Chapter 1.1.1.004 (window PD 2 to PD 8)."
+    },
+    {
+      "id": "part_41",
+      "label": "Part 41 (Calendar & Timeline Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 62"
+    },
+    {
+      "id": "entity_chapter_1_1_1_001",
+      "label": "Chapter 1.1.1.001",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 224"
+    },
+    {
+      "id": "entity_chapter_1_1_1_002",
+      "label": "Chapter 1.1.1.002",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 225"
+    },
+    {
+      "id": "entity_chapter_1_1_1_003",
+      "label": "Chapter 1.1.1.003",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 226"
+    },
+    {
+      "id": "entity_chapter_1_1_1_004",
+      "label": "Chapter 1.1.1.004",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "source_location": "§ line 227"
+    },
+    {
+      "id": "entity_sol_star_system",
+      "label": "Sol Star System",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_saha",
+      "label": "Saha",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_nine_suns_continent",
+      "label": "Nine Suns Continent",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 42"
+    },
+    {
+      "id": "entity_azure_sky_kingdom",
+      "label": "Azure Sky Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_azorion",
+      "label": "Azorion",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "source_location": "§ line 1",
+      "rationale": "Dual-track capital of Azure Sky Kingdom in Sapphire Basin on the Azor river; name encodes sky-blue surface and hawk/talon etymology."
+    },
+    {
+      "id": "entity_sapphire_basin",
+      "label": "Sapphire Basin",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "entity_azor_river",
+      "label": "The Azor",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 63"
+    },
+    {
+      "id": "entity_gale_kingdom",
+      "label": "Gale Kingdom",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "entity_brackenhold",
+      "label": "Brackenhold",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 97"
+    },
+    {
+      "id": "entity_greenhollow_cross",
+      "label": "Greenhollow Cross",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 83"
+    },
+    {
+      "id": "entity_skyvein_forest",
+      "label": "Skyvein Forest",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 84"
+    },
+    {
+      "id": "entity_bluecleft_mine",
+      "label": "Bluecleft Mine",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 93"
+    },
+    {
+      "id": "entity_kingdom_hospital",
+      "label": "The Kingdom Hospital (Aster House Ward)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md",
+      "source_location": "§ line 1",
+      "rationale": "Primary foundation academy of nine halls in Azorion under the Nine Halls, teaching from unawakened to end of Senior realm; first appearance 1.1.1.004."
+    },
+    {
+      "id": "entity_sapphire_ascent_foundation_yard",
+      "label": "The Foundation Yard of Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "source_location": "§ line 1",
+      "rationale": "Floor yard of Sapphire Ascent Academy with three white-sand rings and sixty-sword rack; Day 8 intake and three bouts occur here in 1.1.1.004."
+    },
+    {
+      "id": "entity_lyraen_heights",
+      "label": "Lyraen Heights",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_windward_reach",
+      "label": "Windward Reach",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "source_location": "§ line 11"
+    },
+    {
+      "id": "entity_azure_sky_palace",
+      "label": "Azure Sky Palace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "source_location": "§ line 69"
+    },
+    {
+      "id": "entity_hammer_and_hilt_gate",
+      "label": "The Hammer-and-Hilt Gate",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_bellway",
+      "label": "The Bellway",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_twin_oath_shrine",
+      "label": "Twin Oath Shrine",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "part_13",
+      "label": "Part 13 (Location & Cosmology Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "part_38",
+      "label": "Part 38 (Story Specification Law)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 3"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "label": "Section 1 Spec (1.1, v1.10)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 94"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "label": "Novel-Part 1 Spec (1.1.1, v1.11)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 100"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_2_spec",
+      "label": "Novel-Part 2 Spec (1.1.2, v1.0)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 101"
+    }
+  ],
+  "edges": [
+    {
+      "source": "entity_resolute_mending",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_resolute_mending",
+      "target": "entity_chapter_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_practised_hand",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_watchful_restoration",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_burnished_envelop",
+      "target": "entity_varys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_burnished_envelop",
+      "target": "part_42",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_leafdash",
+      "target": "entity_kerra_tonkin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_leafdash",
+      "target": "entity_jago_keverne",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_leafdash",
+      "target": "entity_chapter_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_firm_glissade",
+      "target": "entity_kerra_tonkin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_leafhop",
+      "target": "entity_kerra_tonkin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_midrib_stay",
+      "target": "entity_kerra_tonkin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_midribstrike",
+      "target": "entity_bennet_kestle",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_foiblelid",
+      "target": "entity_bennet_kestle",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_leaf_pace",
+      "target": "entity_bennet_kestle",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_leaf_pace",
+      "target": "entity_max_pryce",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_binding_riposte",
+      "target": "entity_max_pryce",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_coasting_feint",
+      "target": "entity_max_pryce",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_quillon_barrier",
+      "target": "entity_max_pryce",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_tight_quillon",
+      "target": "entity_ostrel_ternlow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_resolute_foible",
+      "target": "entity_hedran_wrenstave",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_fuller_scorer",
+      "target": "entity_almet_drayfen",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_scudding_crossbar",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_viselike_pommel",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-named-moves/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hard_quillon",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_foiblestay",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_tanghusk",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_blunt_envelop",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ricasso_note",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "part_37",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "part_22",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "part_23",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "part_31",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "command_run_canon_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "command_status",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction__index_faction_registry",
+      "target": "command_consequence_audit",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_moon_sects",
+      "target": "part_30",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_healer_prime_of_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_kingdom_hospital",
+      "relation": "semantically_similar_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_thaxter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_norcott",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "entity_chapter_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "part_39",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "part_37",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aster_house",
+      "target": "part_38",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom_state",
+      "target": "entity_azure_sky_military",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_area16_address_system",
+      "target": "entity_azure_sky_kingdom_state",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_area16_address_system",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_area16_address_system",
+      "target": "entity_healer_prime_of_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_area16_address_system",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_azure_sky_kingdom_state_area16_address_system",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_kellan_rothe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_lyraen_heights",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_windward_reach",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "entity_azure_sky_kingdom_state",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_nine_halls_amendment_2026_10_17",
+      "target": "entity_nine_halls",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_people_society_faction_nine_halls_amendment_2026_10_20",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_story_clock",
+      "target": "part_41",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_ledger_worlds_calendar__index_story_clock",
+      "target": "entity_chapter_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_1_1_1_001",
+      "target": "claude_story_memory_ledger_worlds_calendar__index_story_clock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_1_1_1_002",
+      "target": "claude_story_memory_ledger_worlds_calendar__index_story_clock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_1_1_1_003",
+      "target": "claude_story_memory_ledger_worlds_calendar__index_story_clock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-calendar/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_saha",
+      "target": "entity_sol_star_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_suns_continent",
+      "target": "entity_saha",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_gale_kingdom",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_brackenhold",
+      "target": "entity_nine_suns_continent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_basin",
+      "target": "entity_azure_sky_kingdom",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "entity_sapphire_basin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "entity_azor_river",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "entity_hammer_and_hilt_gate",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "entity_bellway",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "entity_twin_oath_shrine",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "part_13",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azorion",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azorion.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_palace",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_azure_sky_kingdom",
+      "target": "entity_sapphire_ascent_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_academy",
+      "target": "entity_azorion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_academy",
+      "target": "entity_chapter_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_foundation_yard",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_foundation_yard",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_foundation_yard",
+      "target": "entity_kellan_rothe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_foundation_yard",
+      "target": "entity_chapter_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_greenhollow_cross",
+      "target": "entity_skyvein_forest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bluecleft_mine",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "target": "part_38",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_1_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs__index_part_2_spec",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs__index_section_1_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_ch004_aster_house_ward",
+      "label": "Chapter 004 Aster House Ward Healing Scene",
+      "nodes": [
+        "entity_aster_house",
+        "entity_valia",
+        "entity_resolute_mending",
+        "entity_ansel_roke",
+        "entity_thaxter",
+        "entity_norcott"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/aster-house.md"
+    },
+    {
+      "id": "hyperedge_ch004_foundation_yard_intake",
+      "label": "Chapter 004 Sapphire Ascent Foundation Yard Day 8 Intake",
+      "nodes": [
+        "entity_sapphire_ascent_foundation_yard",
+        "entity_sapphire_ascent_academy",
+        "entity_yun_ashvale",
+        "entity_kellan_rothe",
+        "entity_kerra_tonkin",
+        "entity_bennet_kestle",
+        "entity_max_pryce"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md"
+    },
+    {
+      "id": "hyperedge_nine_halls_umbrella",
+      "label": "Nine Halls Three-Academy Umbrella",
+      "nodes": [
+        "entity_nine_halls",
+        "entity_sapphire_ascent_academy",
+        "entity_lyraen_heights",
+        "entity_windward_reach"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/ledger-people-society-faction/nine-halls.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/ledger-named-moves/_index.md": 87,
+    ".claude/story-memory/ledger-people-society-faction/_index.md": 53,
+    ".claude/story-memory/ledger-people-society-faction/aster-house.md": 28,
+    ".claude/story-memory/ledger-people-society-faction/azure-sky-kingdom-state.md": 59,
+    ".claude/story-memory/ledger-people-society-faction/nine-halls.md": 34,
+    ".claude/story-memory/ledger-worlds-calendar/_index.md": 71,
+    ".claude/story-memory/ledger-worlds-location/_index.md": 96,
+    ".claude/story-memory/ledger-worlds-location/azorion.md": 42,
+    ".claude/story-memory/ledger-worlds-location/azure-sky-kingdom.md": 16,
+    ".claude/story-memory/ledger-worlds-location/sapphire-ascent-academy.md": 14,
+    ".claude/story-memory/ledger-worlds-location/sapphire-ascent-foundation-yard.md": 13,
+    ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md": 20
+  }
+}

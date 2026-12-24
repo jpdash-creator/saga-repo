@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 20, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29, 31, 37 (Area 2.1 — fourteen-section character template), 39
 **Ledger Type:** Side Character — Tier B (Part 19)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-13
+**First Area Appearance:** 1.1.1.004
+**Last Updated:** 2026-12-24
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -379,6 +379,7 @@ Five office facts follow directly from that instruction and are canon: (a) his p
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.004 | Head Elder. Stops at the foundation yard with Yun Ashvale on his morning round, then continues along the rings without speaking. | 19, 29, 39 | 10 |
 
 ---
 
@@ -1111,4 +1112,3 @@ Five office facts follow directly from that instruction and are canon: (a) his p
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D. Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
-

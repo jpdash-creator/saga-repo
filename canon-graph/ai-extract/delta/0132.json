@@ -1,0 +1,1293 @@
+{
+  "nodes": [
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+      "label": "Gate 1 Evidence Audit: Kellan Rothe, Max Pryce, Nine Halls",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 10"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_verdict",
+      "label": "Gate 1 Evidence Verdict: PASS (Kellan, Max, Nine Halls, 0 conflicts)",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 51",
+      "rationale": "All three required ledger files read complete and unclipped in <=120-line chunks with 0 conflicts in chapter-004-gate1-fix.md"
+    },
+    {
+      "id": "entity_chapter_004",
+      "label": "Chapter 004 (1.1.1.004 — The Measure of a Gift)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Head Elder Kellan Rothe",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 24"
+    },
+    {
+      "id": "entity_max_pryce",
+      "label": "Max Pryce",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 30"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "Nine Halls",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 38"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 39"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_coasting_feint",
+      "label": "Coasting Feint",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_leaf_pace",
+      "label": "Leaf Pace",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_binding_riposte",
+      "label": "Binding Riposte",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_quillon_barrier",
+      "label": "Quillon Barrier",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_man_int_sts_003",
+      "label": "MAN-INT-STS-003",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_man_bas_sts_007",
+      "label": "MAN-BAS-STS-007",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 35"
+    },
+    {
+      "id": "entity_bennet",
+      "label": "Bennet",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_almet",
+      "label": "Almet",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_hedran",
+      "label": "Hedran",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_ostrel",
+      "label": "Ostrel",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_jorven",
+      "label": "Jorven",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_audren",
+      "label": "Audren",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "entity_kerra",
+      "label": "Kerra",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_collective_behavior_code",
+      "label": "Nine Halls Collective Behavior Code (amended 2026-10-17)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 41"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_nobody_forced_across",
+      "label": "NOBODY IS FORCED ACROSS Rule",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_foundation_doctrine",
+      "label": "Nine Halls Foundation Doctrine (First Winter vs Second Winter Crack)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 44"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_rung_ladder_names",
+      "label": "Nine Halls Barred Grade Vocatives and Withdrawn Working Names",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "source_location": "§ line 45"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_audit",
+      "label": "Gate 1 Evidence Lane: valia.md & yun-ashvale.md vs Chapter 004",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_verdict",
+      "label": "Gate 1 Evidence Verdict: PASS (Valia & Yun Ashvale, 0 conflicts)",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 3",
+      "rationale": "Both required ledger files read complete and unclipped with 100% coverage and 0 conflicts in chapter-004-gate1-fix.md"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Valia (Queen / Healer Prime)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 20"
+    },
+    {
+      "id": "entity_berta_thaxter",
+      "label": "Healer Berta Thaxter",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 24"
+    },
+    {
+      "id": "entity_ansel_roke",
+      "label": "Captain Ansel Roke",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 27"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand (CMV-ADV-HEA-006-02)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 30"
+    },
+    {
+      "id": "entity_resolute_mending",
+      "label": "Resolute Mending (CMV-ADV-HEA-001-07)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 30"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_worst_first_doctrine",
+      "label": "Valia Worst-First Healing Doctrine",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 24"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_quiet_apprenticeship",
+      "label": "Valia Quiet Apprenticeship Behaviour",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 28"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_closed_ruling_resolute_mending",
+      "label": "Closed Author Ruling: Valia Self-Studied L-2 Resolute Mending",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 30",
+      "rationale": "Self-studied L-2 from Academy copies at Novice grade; closed ruling not reopened"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_closed_ruling_yun_contractions",
+      "label": "Closed Author Ruling: Yun First-Year Reading Contractions",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 40",
+      "rationale": "Contractions in first-year readings at lines 539-555 are friendly hall delivery with an EVOLVE pending at Gate 2"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_academy_given_name_address",
+      "label": "Academy Foundation Yard Given-Name Address Rule",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "source_location": "§ line 44",
+      "rationale": "Princess Varya is scoped to court; on the Academy foundation yard no royal vocatives are used and B39-L10-NAME-99 governs"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_audit",
+      "label": "Gate 1 Evidence Lane Report: varya.md & aegon.md vs Chapter 004",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_verdict",
+      "label": "Gate 1 Evidence Verdict: PASS (Varya & Aegon, 0 conflicts)",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 3",
+      "rationale": "Both hero ledgers read in full unclipped in <=120-line chunks with 0 conflicts across voice, address, behaviour, level, kit, or evolution state"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Princess Varya",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "entity_aegon",
+      "label": "Prince Aegon",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 68"
+    },
+    {
+      "id": "entity_healer_norcott",
+      "label": "Healer Norcott",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 63"
+    },
+    {
+      "id": "entity_first_grip",
+      "label": "First Grip (Wooden Practice Sword Sleeve)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_closed_ruling_my_father",
+      "label": "Closed Author Ruling: Varya 'My father' Address Form",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 63",
+      "rationale": "Approved variant form at L173, also permitted by §7 CAT-1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_closed_ruling_aegon_qi_explanation",
+      "label": "Closed Author Ruling: Aegon Plain Qi Explanation at L205",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 69",
+      "rationale": "Plain explanation at L205 stays with an EVOLVE at Gate 2; not reopened"
+    },
+    {
+      "id": "check_21",
+      "label": "Check #21",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_sads_1",
+      "label": "SADS-1 Human Form Only Constraint (Aegon)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "label": "Gate 1 Flow Review — Check #16, Dimension 16-J: Chapter 1.1.1.004",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "check_16",
+      "label": "Check #16 (Dimension 16-J Flow Review)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 1"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_verdict",
+      "label": "Gate 1 Flow Review Verdict: PASS (0 blocking findings, 3 craft observations)",
+      "file_type": "rationale",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 3",
+      "rationale": "Zero blocking continuity or seam findings; word count 10,231 words (56.8% of 18,000 target, within 9,900-12,960 allowed band)"
+    },
+    {
+      "id": "agent_continuity_checker",
+      "label": "continuity-checker Agent",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 15"
+    },
+    {
+      "id": "command_create_chapter",
+      "label": "/create-chapter Command",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 15"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_guardrail_audit_gate_law",
+      "label": "guardrail-audit-gate-law",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "part_2",
+      "label": "Part 2",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_3",
+      "label": "Part 3",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_13",
+      "label": "Part 13",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_16",
+      "label": "Part 16",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_19",
+      "label": "Part 19",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_29",
+      "label": "Part 29",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "part_41",
+      "label": "Part 41 (Rule 41.6.1.2 Cut Behind Story Clock)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 34"
+    },
+    {
+      "id": "entity_chapter_003",
+      "label": "Chapter 003 (1.1.1.003 — The Lone Banner)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 23"
+    },
+    {
+      "id": "entity_rafe_ingram",
+      "label": "Rafe Ingram",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 52"
+    },
+    {
+      "id": "entity_kade",
+      "label": "Kade",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 49"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_date_lines",
+      "label": "Chapter 004 Date Lines (Year 1247, Ilovany, Nuvil Day 2 & Orvil Day 8)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 33"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_visible_breaks",
+      "label": "Chapter 004 Visible Breaks (* * * L67, --- L103, --- L109)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 36"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "label": "Seam 1: Chapter 003 Area 06 -> Chapter 004 Area 01 (PASS)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 46"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_2",
+      "label": "Seam 2: Chapter 004 Area 01 -> Area 02 (PASS)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "source_location": "§ line 57"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+      "target": "entity_chapter_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+      "target": "entity_kellan_rothe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+      "target": "entity_max_pryce",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_verdict",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_nine_halls",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_academy",
+      "target": "entity_nine_halls",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_coasting_feint",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_leaf_pace",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_binding_riposte",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_quillon_barrier",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_man_int_sts_003",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_man_bas_sts_007",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_bennet",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_almet",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_hedran",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_ostrel",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_jorven",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_audren",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_kerra",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_collective_behavior_code",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_collective_behavior_code",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_nobody_forced_across",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_collective_behavior_code",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_foundation_doctrine",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_nine_halls",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_rung_ladder_names",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_audit",
+      "target": "entity_chapter_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_audit",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_audit",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_verdict",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_audit",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_berta_thaxter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_practised_hand",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_resolute_mending",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_worst_first_doctrine",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_quiet_apprenticeship",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_closed_ruling_resolute_mending",
+      "target": "entity_resolute_mending",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_closed_ruling_yun_contractions",
+      "target": "entity_yun_ashvale",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_academy_given_name_address",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_academy_given_name_address",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_academy_given_name_address",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_collective_behavior_code",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_audit",
+      "target": "entity_chapter_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_audit",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_audit",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_verdict",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_audit",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_berta_thaxter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_healer_norcott",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_valia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_closed_ruling_my_father",
+      "target": "entity_varya",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_closed_ruling_aegon_qi_explanation",
+      "target": "entity_aegon",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "check_21",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_sads_1",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "entity_chapter_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "check_16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_verdict",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "agent_continuity_checker",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "command_create_chapter",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_flow_review_guardrail_audit_gate_law",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_2",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_3",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_13",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_16",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_19",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_28",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "part_29",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_date_lines",
+      "target": "part_41",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_flow_review_date_lines",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_flow_review_visible_breaks",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_visible_breaks",
+      "target": "entity_resolute_mending",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "target": "entity_chapter_003",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "target": "entity_chapter_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "target": "entity_rafe_ingram",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "target": "entity_kade",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_2",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_2",
+      "target": "entity_kellan_rothe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_2",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_2",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_gate1_flow_review_report",
+      "target": "claude_story_memory_verified_reads_ch004_gate1_flow_review_seam_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_ch004_gate1_evidence_lanes",
+      "label": "Chapter 004 Gate 1 Evidence & Flow Verification Suite",
+      "nodes": [
+        "claude_story_memory_verified_reads_ch004_gate1_evidence_kellan_max_ninehalls_audit",
+        "claude_story_memory_verified_reads_ch004_gate1_evidence_valia_yun_audit",
+        "claude_story_memory_verified_reads_ch004_gate1_evidence_varya_aegon_audit",
+        "claude_story_memory_verified_reads_ch004_gate1_flow_review_report"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md"
+    },
+    {
+      "id": "hyperedge_ch004_academy_yard_cast",
+      "label": "Chapter 004 Sapphire Ascent Academy Foundation Yard Cast",
+      "nodes": [
+        "entity_yun_ashvale",
+        "entity_kellan_rothe",
+        "entity_max_pryce",
+        "entity_varya",
+        "entity_aegon"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md": 42,
+    ".claude/story-memory/verified-reads/ch004/gate1-evidence-valia-yun.md": 47,
+    ".claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md": 79,
+    ".claude/story-memory/verified-reads/ch004/gate1-flow-review.md": 67
+  }
+}

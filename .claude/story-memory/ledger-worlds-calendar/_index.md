@@ -63,7 +63,7 @@ Read this first. The one row holds six fields: the story clock (the latest prese
 
 | Story clock | Last written Area | Its date and Phase Day | Open Chapter | Open Chapter's recorded window (First to Latest) | Weekday of Ilovany, Day 1 this Year |
 |---|---|---|---|---|---|
-| Year 1247, Ilovany, Yevil, Day 3 | 1.1.1.003 | 1247.1.2 / PD 2 | 1.1.1.003 | 1247.1.2 / PD 2 to 1247.1.2 / PD 2 | Orvil |
+| Year 1247, Ilovany, Orvil, Day 8 | 1.1.1.004 | 1247.1.8 / PD 8 | 1.1.1.004 | 1247.1.2 / PD 2 to 1247.1.8 / PD 8 | Orvil |
 
 ---
 
@@ -191,7 +191,7 @@ One row per Phase, written at Gate 2. First and Latest are dates, `Y.M.D / PD N`
 
 | Ref | First | Latest |
 |---|---|---|
-| 1 | 1247.1.1 / PD 1 | 1247.1.3 / PD 3 |
+| 1 | 1247.1.1 / PD 1 | 1247.1.8 / PD 8 |
 
 ---
 
@@ -201,7 +201,7 @@ One row per Section, written at Gate 2. First and Latest are dates, `Y.M.D / PD 
 
 | Ref | First | Latest | Status |
 |---|---|---|---|
-| 1.1 | 1247.1.1 / PD 1 | 1247.1.3 / PD 3 | OPEN |
+| 1.1 | 1247.1.1 / PD 1 | 1247.1.8 / PD 8 | OPEN |
 
 ---
 
@@ -211,7 +211,7 @@ One row per Novel-Part, written at Gate 2. First and Latest are dates, `Y.M.D / 
 
 | Ref | First | Latest |
 |---|---|---|
-| 1.1.1 | 1247.1.1 / PD 1 | 1247.1.3 / PD 3 |
+| 1.1.1 | 1247.1.1 / PD 1 | 1247.1.8 / PD 8 |
 
 ---
 
@@ -224,6 +224,7 @@ One row per Chapter, written at Gate 2. First and Latest are dates, `Y.M.D / PD 
 | 1.1.1.001 | 1247.1.1 / PD 1 | 1247.1.1 / PD 1 |
 | 1.1.1.002 | 1247.1.1 / PD 1 | 1247.1.3 / PD 3 |
 | 1.1.1.003 | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 |
+| 1.1.1.004 | 1247.1.2 / PD 2 | 1247.1.8 / PD 8 |
 
 ---
 
@@ -239,6 +240,8 @@ One row per Area, written at Gate 2. First and Latest are dates, `Y.M.D / PD N`.
 | 1.1.1.002 (date segment 3) | 1247.1.3 / PD 3 | 1247.1.3 / PD 3 | present |
 | 1.1.1.003 (date segment 1) | 1246.12.8 / PD -19 | 1246.12.8 / PD -19 | flashback |
 | 1.1.1.003 (date segment 2) | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 | present |
+| 1.1.1.004 (date segment 1) | 1247.1.2 / PD 2 | 1247.1.2 / PD 2 | present |
+| 1.1.1.004 (date segment 2) | 1247.1.8 / PD 8 | 1247.1.8 / PD 8 | present |
 
 
 ---

@@ -1,0 +1,303 @@
+{
+  "nodes": [
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "label": "Chapter Specs Index Table",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 103"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_001",
+      "label": "Chapter Spec 1.1.1.001 (phase-1/section-1/part-1/chapter-001-spec.md, COMPLETED, v1.3, 4/4 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_002",
+      "label": "Chapter Spec 1.1.1.002 (phase-1/section-1/part-1/chapter-002-spec.md, COMPLETED, v1.2, 5/5 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 108"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_003",
+      "label": "Chapter Spec 1.1.1.003 (phase-1/section-1/part-1/chapter-003-spec.md, COMPLETED, v1.3, 6/6 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 109"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_004",
+      "label": "Chapter Spec 1.1.1.004 (phase-1/section-1/part-1/chapter-004-spec.md, COMPLETED, v1.1, 6/6 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 110"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_005",
+      "label": "Chapter Spec 1.1.1.005 (phase-1/section-1/part-1/chapter-005-spec.md, CONFIRMED, v1.0, 0/6 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 111"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_006",
+      "label": "Chapter Spec 1.1.1.006 (phase-1/section-1/part-1/chapter-006-spec.md, CONFIRMED, v1.0, 0/7 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 112"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_007",
+      "label": "Chapter Spec 1.1.1.007 (phase-1/section-1/part-1/chapter-007-spec.md, AMENDED-PENDING-RECONFIRM, v1.1, 0/6 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 113"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_008",
+      "label": "Chapter Spec 1.1.1.008 (phase-1/section-1/part-1/chapter-008-spec.md, CONFIRMED, v1.0, 0/6 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 114"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_009",
+      "label": "Chapter Spec 1.1.1.009 (phase-1/section-1/part-1/chapter-009-spec.md, AMENDED-PENDING-RECONFIRM, v1.0, 0/8 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 115"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_2_001",
+      "label": "Chapter Spec 1.1.2.001 (phase-1/section-1/part-2/chapter-001-spec.md, CONFIRMED, v1.0, 0/6 Areas)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 116"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_completed",
+      "label": "Spec Status: COMPLETED",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 107"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_confirmed",
+      "label": "Spec Status: CONFIRMED",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 111"
+    },
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_amended_pending_reconfirm",
+      "label": "Spec Status: AMENDED-PENDING-RECONFIRM",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "source_location": "§ line 113"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_001",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_002",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_003",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_005",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_006",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_007",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_008",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_009",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_specs",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_2_001",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_001",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_completed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_002",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_completed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_003",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_completed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_004",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_completed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_005",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_confirmed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_006",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_confirmed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_007",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_amended_pending_reconfirm",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_008",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_confirmed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_009",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_amended_pending_reconfirm",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_2_001",
+      "target": "claude_story_memory_phase_section_part_chapter_area_specs_index_status_confirmed",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "claude_story_memory_phase_section_part_chapter_area_specs_index_completed_part_1_chapters",
+      "label": "Completed Phase 1 Section 1 Part 1 Chapter Specs (1.1.1.001-1.1.1.004)",
+      "nodes": [
+        "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_001",
+        "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_002",
+        "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_003",
+        "claude_story_memory_phase_section_part_chapter_area_specs_index_chapter_spec_1_1_1_004"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/phase-section-part-chapter-area-specs/_index.md": 14
+  }
+}

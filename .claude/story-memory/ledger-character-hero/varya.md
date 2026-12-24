@@ -4,8 +4,8 @@
 **Ledger Type:** Hero — Co-Equal Protagonist
 **First Area Appearance:** 1.1.1.001
 **First On-Page Appearance:** 1.1.1.001
-**Also On-Page:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-23
+**Also On-Page:** 1.1.1.004
+**Last Updated:** 2026-12-24
 **Ledger Version:** v1.0 — **P39 REGISTERED**
 
 ---
@@ -580,6 +580,7 @@ She does not tend to coin maxims, balanced antitheses, polished closing lines or
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
 | 1.1.1.001 | Silent glimpse at her table in the Peg Room; eight and unawakened. The pieces of her unnamed mechanism still do not fit. She takes her long cloak when the cold strikes and returns to the work. Varys watches from the threshold without asking about the mechanism or establishing permission. | 3, 13, 39 | 9, 13 |
+| 1.1.1.004 | Addressed as Princess Varya in the ward. Hears a fragment about the road. At the bench, counts the five’s rotation and answers Aegon with one thing unsaid, the first shown cost of B39-L36-COST-09. | 17, 29, 39, 43 | 10 |
 
 ---
 
@@ -1106,7 +1107,7 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 
 *[Detailed form (Part 37 Area 2.1). Every field reads `none recorded at story start` until an Area changes it.]*
 
-**Emotional state:** none recorded at story start
+**Emotional state:** Leaves the foundation-yard exchange with one thing unsaid to Aegon; her question about what changes before “not yet” ends remains unanswered (1.1.1.004).
 **Mental state:** none recorded at story start
 **Psychological state:** none recorded at story start
 **Physical state:** Cold at first light drove her to put on her long cloak; she resumed work. No injury shown (1.1.1.001).
@@ -1136,10 +1137,10 @@ Sustaining the dream against an immutable truth reflex is a permanent tax. It co
 | 1 | Author ruling context; ruled on 2026-10-21 | `B39-L01-BREATH-01` (Layer L01, breath; a registered immutable Signature, `[OPENS: First Awakening]`), read with `B39-L07-COUNT-02`, `B39-L01-HANDS-06` and the origin `L34-CLASS-01` | Registered and dormant: she breathes on a cultivator's count in all circumstances and the count does not break for grief or fright; an Unawakened child has no cultivation practice (Part 3 Area 1), so the dimension does not fire before the First Awakening (Section 11.1 and 11.2, row 2). | The registered Signature, its origin cell and its mark stay as they were. Beside them: an early echo, before the First Awakening. She breathes on a slow count, "in and hold and out", which she copied as a child from her mother's count at a bedside; it steadies her when she must stand and ask a hard question, and it is an even count another child can hold on to. It is a child's counted breath and no cultivation practice: no qi, no qi-breathing and no awakening is implied, and the First Awakening still opens the dimension as registered (Section 11.6, First Awakening row). | ADD | not yet shown | author | Author ruling 2026-10-21 (`[EVOLVE]`): the early echo is added to her profile, with the text above. It is not drift (Part 43 Rule 43.6.2.1); the Drift Count stays 0. |
 | 2 | Author ruling context; ruled on 2026-12-15 | Section 1, Part 29 speech register: elements 1 (attacks the hedge), 2 (formality on shame), 4 (length and fragments), 5 (no hedging), 6 (no coined sayings); read with the immutables `B39-L06-INFO-01` and `B39-L08-REFLEX-08`. | Fixed shapes and tests: the hedge attack "made countable" (her follow-up "is always a hedge word"); both shame tells "locked", "Either one alone is a half-rendering and a Check #19 report", questions "switch off"; "THE ANCHOR FIRES IMMEDIATELY AFTER THE DOMAIN", same turn or next, turns counted; "ZERO QUALIFICATION"; epigrams "ZERO", any polished line a Check #19 report; a trailing line a register error; a contraction ban in her speech; an unrecorded voice move a failure; no cross-character comparison. (See note below the table.) | The same habits held as tendencies with their breaks, as listed under "Voice as traits with range" in Section 1, fragments kept as a trait, with a Contraction habit line. The immutables stand. | CHANGE | not yet shown | author | Author ruling 2026-12-15: every registered voice written as a formula becomes traits with range (Part 29 Rule 29.4.4.7). Not drift (Part 43 Rule 43.6.2.1); the Drift Count is unchanged. |
 | 3 | Author ruling context; ruled on 2026-12-15 | Section 3 Soul Sense Range, `L24-SENSE-01`, `L25-MOVE-01` (registration notes) | No statement of when soul sense and Named Moves open. | They open at the Second Awakening, not the First: the First Awakening gives no qi, no qi sensing and no energy use (Part 3 Rule 1.2.1). Her affinity cue at the First Awakening stands (Part 4 Area 1.1, hero exception). | CHANGE | none (ledger correction) | author | Author ruling, 2026-12-15: consistency with the matching correction in `aegon.md` Evolution Entry 3. |
+| 4 | Year 1247, Ilovany, Orvil, Day 8; ruled on 2026-12-24 | Section 7, Parental and Cross-Family Address Standards (Part 29 Area 16): spoken reference to Varys in informal talk with Aegon | “Father” is her registered direct address and spoken reference; “my father” is recorded for third-person narration only. | Add “my father” as a spoken reference variant when she talks informally with Aegon about what her own father would do, beside the standing form “Father.” On the bench she says, “My father would count how many times they went round before anyone hit,” and Aegon answers about his own father. This is not direct address and changes no formal address or other parental form. | ADD | 1.1.1.004 | author | Check #21, option B: keep the line and register the spoken reference variant in the context shown. The CAT-5 ruling stands. |
 
 *Note to Entry 2, superseded wording:* "Either one alone is a half-rendering"; "the Child-Anchor Event occurs in the same speech turn as the finding, or in her next one"; "a drafting agent who writes her excited has already satisfied the Child-Anchor Requirement"; contracted forms were "a canon violation" and her youth "never written with an apostrophe"; "no cross-character comparison appears anywhere in this register, and none may be added to it" (repealed with Rule 29.4.4.2).
 
 *[L — Written by the Post-Write Ledger Update at Gate 2 once the ruling is made: the author for a hero, a Tier A or Tier B character, villain or monster, and any immutable or any departure from a speaker's own recorded voice (always); the Gate 1 continuity-checker, with its reason recorded, for Tier C and D (author-permitted correction, 2026-12-12). Entry numbers run 1, 2, 3 per character and are never reused. Reads `none recorded` until a ruling is made. An author-ruled evolution does not count as drift (Part 43 Rule 43.6.2.1). The hero-ledger edit limit does not apply to Section 14 (Part 43 Rule 43.4.3.1).]*
 
 ---
-

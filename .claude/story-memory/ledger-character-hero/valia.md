@@ -202,6 +202,8 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 
 **Earlier Healing study (Part 42 Area 16) `[ASKED]`:** By the author's ruling recorded at Chapter Spec 1.1.1.004 v1.1 reconfirmation on 2026-12-24, Valia was granted off-page access to Sapphire Ascent Academy's existing copies. She studied *The Healer's First Primer* (`CMAN-BAS-HEA-001`, `CAZ-BAS-HEA-001`; L-2, Practiced) and *The Healer's Companion Beyond the Courses* (`CMAN-ADV-HEA-001`, `CAZ-ADV-HEA-001`; L-2, Novice). The earlier Basic Healing holding meets LINK-PRIOR; its Basic Defense:Shield move *Cupped Veil* (`CMV-BAS-HEA-001-05`), learned to at least Practiced, meets LINK-GUARD. The Advanced holding includes ***Resolute Mending*** (`CMV-ADV-HEA-001-07`; §14, Evolution Entry 9). See the two VLA rows in `ledger-manuals/cultivation/kits.csv` and the Named Moves register. No move first use is established by this entry.
 
+**Named Move first on the page:** ***Resolute Mending*** (CMV-ADV-HEA-001-07) sustains Roke’s ward repair in 1.1.1.004; see ledger-named-moves/_index.md. This is use of the existing holding, not new training or a mastery change.
+
 **Known Weapon Systems (Part 33, if applicable):** Primary weapon class: Swords (canonical); Valia's extreme technology interest (92% TA) suggests her swords may incorporate technology-enhanced modifications; specific sword name(s), grade, and stats to be defined in prose; specific weapon type `[DERIVED]` from the Manual Kit (Part 42, author may override): Katana (KAT)
 **Vehicle/Transport Access (Part 32, if applicable):** Not yet established — to be defined in prose
 **Relic Inventory (Part 12):**
@@ -598,6 +600,7 @@ With him alone the gentle scalpel is **unwrapped**: the hospitable wrapping tend
 |---|---|---|---|
 | 1.1.1.001 | Silent glimpse on the household side at first light. Without breaking stride, she closes an unnamed man’s small open wrist hurt with one sweep of Practised Hand and goes to the shut door, with the queue still in place. Ruler Level 1 Mid is sensed; no realm change. | 3, 6, 39, 42 | 3, 7, 9 |
 | 1.1.1.003 | Treats the injured yard hand with Practised Hand, hears the timber factor, and closes the miller's finding with both signatures. Works the collar with Cog and seals a four-line note to Aalia before hearing the raid report. Asks after Roke first and leaves for the hospital; the treatment is not shown. | 28, 39 | 9, 10, 11.3, 13 |
+| 1.1.1.004 | Healer Prime at Aster House. Practised Hand fails to hold; she sustains Resolute Mending, leaves instructions for Roke’s water and continued bed rest, and leaves tired at dusk. No wound cause is disclosed. | 3, 6, 39, 42 | 10 |
 
 ---
 
@@ -1198,7 +1201,7 @@ She cannot not treat. The queue never ends; the crown pays for the miracle in he
 **Emotional state:** none recorded at story start
 **Mental state:** Leaves for the kingdom hospital after hearing that Roke is the worst hurt (1.1.1.003).
 **Psychological state:** none recorded at story start
-**Physical state:** none recorded at story start
+**Physical state:** Visibly tired after the ward hold; steadies herself against the rail before leaving at dusk (1.1.1.004).
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
 **Debts and limits:** OPEN-AREA *(author-permitted correction, 2026-12-12)*

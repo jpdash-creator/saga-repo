@@ -1,0 +1,5 @@
+# Chapter 004 — Build notes
+
+- **2026-12-24, Gate 1, Area 03, lines 199–201 of `chapter-004-gate1-fix.md`:** The keeper calls the salute question, “Kerra Tonkin. Both Mortal Tier 1, Blood stage?” The heavier pupil answers, “Both.” The question was previously tagged “Kerra said.” Keep the corrected speaker attribution in later copies; this changes neither the shared level nor the bout.
+- **2026-12-24, Gate 1 re-audit, Areas 03–04, lines 303–307:** The heavier pupil sits beside Kerra and rubs his wrist at the seam, as required by the confirmed Scene Map (Chapter 004 Spec, line 145). Bennet remains off-page until Area 04 and enters from the post. Backup: `chapter-004-gate1-fix-before-seam.md`. The refreshed `chapter-004-gate1-fix.diff` and measurement log include both the attribution and seam fixes. This fixes the reported #18 prose variance; #1–2 read certification is a separate audit task.
+- The three author-approved Check #21 ledger rows and the deferred Valia spec synchronization are staged separately in `ch004-gate1-evolutions-proposed.md` for Gate 2.

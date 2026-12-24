@@ -1,0 +1,1496 @@
+{
+  "nodes": [
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_per_area_matrix",
+      "label": "Per-Area Cross-Check Matrix (Ch004 Step 0)",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 30"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_step0_consultations",
+      "label": "Step 0 Consultation Questions",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 43"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_tier_d_nine_names",
+      "label": "Nine Spoken Tier D Names (Area 06)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 45",
+      "rationale": "Required by chapter-004-spec.md line 971 once pupil-name-screen.md is verified; recommended to approve all nine as a group."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_build_plan_confirmation",
+      "label": "Build-Plan Confirmation (Step 0 Close)",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 48",
+      "rationale": "Confirms the 6-Area whole-Chapter plan and retains Area 01 time skip in formal Step 1."
+    },
+    {
+      "id": "command_chapter_spec",
+      "label": "/chapter-spec revise",
+      "file_type": "code",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 50"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate1_gate2_items",
+      "label": "Draft-Dependent Gate 1 / Gate 2 Items",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 56"
+    },
+    {
+      "id": "check_21",
+      "label": "Gate 1 Check #21 Enquiries",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 58"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_name_ratio_scans",
+      "label": "Gate 1 Name & Ratio Scans",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 59",
+      "rationale": "Checks new Tier D names via manual_ledger_query.py find-name, zero reuse of withdrawn 2026-10-17 working names, Aster/ward separation, and no Max Pryce pun."
+    },
+    {
+      "id": "part_28",
+      "label": "Part 28 — Naming & Formatting Rules",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 59"
+    },
+    {
+      "id": "part_28_area_20",
+      "label": "Part 28 Area 20.3 — Name Ratio Check",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 59"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_word_band_measure",
+      "label": "Gate 1 Word-Band & Structure Measure",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 60",
+      "rationale": "Per-Area 1,650-2,160 words, Chapter total 9,900-12,960 words, 6 AREA markers, and 2 horizontal-rule breaks."
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate2_ledger_updates",
+      "label": "Gate 2 Batched Ledger Updates",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 61"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "label": "Step 0 Source Map & Unread Ranges",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 65"
+    },
+    {
+      "id": "agent_outline_planner",
+      "label": "outline-planner Agent",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 70"
+    },
+    {
+      "id": "command_create_chapter",
+      "label": "/create-chapter Command",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 71"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_guardrail_forced_read",
+      "label": "guardrail-forced-read-discipline.md",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 72"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_chapter_004_spec",
+      "label": "chapter-004-spec.md",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 74"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_part_1_spec",
+      "label": "part-1-spec.md",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 75"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_chapter_003_prose",
+      "label": "Chapter 003 — The Lone Banner",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 76"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_calendar_ledger",
+      "label": "ledger-worlds-calendar/_index.md",
+      "file_type": "document",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 77"
+    },
+    {
+      "id": "claude_story_memory_verified_reads_ch004_step0_outline_review_pupil_name_screen_missing",
+      "label": "Missing pupil-name-screen.md",
+      "file_type": "concept",
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "source_location": "§ line 83",
+      "rationale": "External file on parent VM absent on child VM; blocks final verification of the nine Tier D names."
+    },
+    {
+      "id": "part_28_area_18",
+      "label": "Part 28 Area 18 — Mandatory Chapter Header",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 4"
+    },
+    {
+      "id": "entity_chapter_004",
+      "label": "Chapter 4 — The Measure of a Gift",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 6"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_01",
+      "label": "Ch004 Area 01 — The Hurt from the Lower Road (PD 2)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 10"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_02",
+      "label": "Ch004 Area 02 — The Bench at the Rack (PD 8)",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 110"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_03",
+      "label": "Ch004 Area 03 — The First Bout",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 200"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_04",
+      "label": "Ch004 Area 04 — The Second Bout",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 314"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_05",
+      "label": "Ch004 Area 05 — The Long Bout",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 400"
+    },
+    {
+      "id": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_06",
+      "label": "Ch004 Area 06 — The Grandmaster's Word",
+      "file_type": "document",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 508"
+    },
+    {
+      "id": "entity_rafe_ingram",
+      "label": "Rafe Ingram",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_varya",
+      "label": "Princess Varya",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 14"
+    },
+    {
+      "id": "entity_valia",
+      "label": "Queen Valia (Healer Prime)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 16"
+    },
+    {
+      "id": "entity_aegon",
+      "label": "Prince Aegon",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 18"
+    },
+    {
+      "id": "entity_aster_house",
+      "label": "Aster House (Kingdom's Hospital)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 28"
+    },
+    {
+      "id": "entity_hobb_marlow",
+      "label": "Hobb Marlow",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 48"
+    },
+    {
+      "id": "entity_berta_thaxter",
+      "label": "Healer Berta Thaxter (Champion Level 8 Mid)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 50"
+    },
+    {
+      "id": "entity_ansel_roke",
+      "label": "Captain Ansel Roke",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 56"
+    },
+    {
+      "id": "entity_practised_hand",
+      "label": "Practised Hand",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 66"
+    },
+    {
+      "id": "entity_resolute_mending",
+      "label": "Resolute Mending",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 70"
+    },
+    {
+      "id": "entity_ida_norcott",
+      "label": "Healer Ida Norcott (Warrior Level 2 Mid)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 72"
+    },
+    {
+      "id": "entity_first_grip",
+      "label": "First Grip (Leather Sword Sleeves)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 104"
+    },
+    {
+      "id": "entity_yun_ashvale",
+      "label": "Grandmaster Yun Ashvale (Headmaster)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 116"
+    },
+    {
+      "id": "entity_kellan_rothe",
+      "label": "Head Elder Kellan Rothe (Ruler Level 1 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 116"
+    },
+    {
+      "id": "entity_sapphire_ascent_academy",
+      "label": "Sapphire Ascent Academy",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 122"
+    },
+    {
+      "id": "entity_foundation_yard",
+      "label": "Sapphire Ascent Foundation Yard",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 122"
+    },
+    {
+      "id": "entity_nine_halls",
+      "label": "The Nine Halls",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 122"
+    },
+    {
+      "id": "entity_max_pryce",
+      "label": "Max Pryce (Senior Level 3 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 148"
+    },
+    {
+      "id": "entity_kerra_tonkin",
+      "label": "Kerra Tonkin (Mortal Tier 1, Blood Stage)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 148"
+    },
+    {
+      "id": "entity_bennet_kestle",
+      "label": "Bennet Kestle (Senior Level 1 Mid)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 148"
+    },
+    {
+      "id": "entity_not_yet_theme",
+      "label": "'Not Yet' Motif",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 196"
+    },
+    {
+      "id": "entity_honor_duel_rules",
+      "label": "Foundation Yard Bout Rules",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 204"
+    },
+    {
+      "id": "entity_blood_stage",
+      "label": "Mortal Tier 1, Blood Stage",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 208"
+    },
+    {
+      "id": "entity_hard_quillon",
+      "label": "Hard Quillon",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 222"
+    },
+    {
+      "id": "entity_leafdash",
+      "label": "Leafdash",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 228"
+    },
+    {
+      "id": "entity_foiblestay",
+      "label": "Foiblestay",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 228"
+    },
+    {
+      "id": "entity_tanghusk",
+      "label": "Tanghusk",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 232"
+    },
+    {
+      "id": "entity_leafhop",
+      "label": "Leafhop",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 274"
+    },
+    {
+      "id": "entity_firm_glissade",
+      "label": "Firm Glissade",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 274"
+    },
+    {
+      "id": "entity_midrib_stay",
+      "label": "Midrib Stay",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 306"
+    },
+    {
+      "id": "entity_qi_in_wood",
+      "label": "First Thread (Qi in Wooden Blades)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 322"
+    },
+    {
+      "id": "entity_midribstrike",
+      "label": "Midribstrike",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 330"
+    },
+    {
+      "id": "entity_tight_quillon",
+      "label": "Tight Quillon",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 330"
+    },
+    {
+      "id": "entity_leaf_pace",
+      "label": "Leaf Pace",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 336"
+    },
+    {
+      "id": "entity_blunt_envelop",
+      "label": "Blunt Envelop",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 336"
+    },
+    {
+      "id": "entity_ricasso_note",
+      "label": "Ricasso Note",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 364"
+    },
+    {
+      "id": "entity_foiblelid",
+      "label": "Foiblelid",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 364"
+    },
+    {
+      "id": "entity_almet_drayfen",
+      "label": "Almet Drayfen (Senior Level 2 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 402"
+    },
+    {
+      "id": "entity_hedran_wrenstave",
+      "label": "Hedran Wrenstave (Senior Level 2 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 412"
+    },
+    {
+      "id": "entity_ostrel_ternlow",
+      "label": "Ostrel Ternlow (Senior Level 2 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 412"
+    },
+    {
+      "id": "entity_jorven_bramfold",
+      "label": "Jorven Bramfold (Senior Level 2 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 412"
+    },
+    {
+      "id": "entity_audren_fenbuck",
+      "label": "Audren Fenbuck (Senior Level 2 High)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 412"
+    },
+    {
+      "id": "entity_bout_of_numbers",
+      "label": "Bout of Numbers (Five-on-One Rotation)",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 412"
+    },
+    {
+      "id": "entity_fuller_scorer",
+      "label": "Fuller Scorer",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 424"
+    },
+    {
+      "id": "entity_coasting_feint",
+      "label": "Coasting Feint",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 426"
+    },
+    {
+      "id": "entity_resolute_foible",
+      "label": "Resolute Foible",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 434"
+    },
+    {
+      "id": "entity_binding_riposte",
+      "label": "Binding Riposte",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 434"
+    },
+    {
+      "id": "entity_scudding_crossbar",
+      "label": "Scudding Crossbar",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 466"
+    },
+    {
+      "id": "entity_viselike_pommel",
+      "label": "Viselike Pommel",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 466"
+    },
+    {
+      "id": "entity_quillon_barrier",
+      "label": "Quillon Barrier",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 488"
+    },
+    {
+      "id": "entity_cracked_foundation",
+      "label": "Cracked Foundation Teaching",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 536",
+      "rationale": "Yun Ashvale teaches that hurrying a foundation leaves a crack in the second winter, whereas setting it season on season gives a gift something to stand on."
+    },
+    {
+      "id": "entity_isbet_holtwick",
+      "label": "Isbet Holtwick",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 548"
+    },
+    {
+      "id": "entity_noll_tallowby",
+      "label": "Noll Tallowby",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 552"
+    },
+    {
+      "id": "entity_lisset_wainsedge",
+      "label": "Lisset Wainsedge",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 556"
+    },
+    {
+      "id": "entity_brina_cobblett",
+      "label": "Brina Cobblett",
+      "file_type": "concept",
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "source_location": "§ line 560"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_per_area_matrix",
+      "target": "entity_chapter_004",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_step0_consultations",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_tier_d_nine_names",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_step0_consultations",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_build_plan_confirmation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_tier_d_nine_names",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_pupil_name_screen_missing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_build_plan_confirmation",
+      "target": "command_chapter_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate1_gate2_items",
+      "target": "check_21",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate1_gate2_items",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_name_ratio_scans",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate1_gate2_items",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_word_band_measure",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate1_gate2_items",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate2_ledger_updates",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_name_ratio_scans",
+      "target": "part_28_area_20",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_28_area_20",
+      "target": "part_28",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate2_ledger_updates",
+      "target": "entity_resolute_mending",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate2_ledger_updates",
+      "target": "entity_aegon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate2_ledger_updates",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_calendar_ledger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_gate2_ledger_updates",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_chapter_004_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "agent_outline_planner",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "command_create_chapter",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_guardrail_forced_read",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_chapter_004_spec",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_part_1_spec",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_chapter_003_prose",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "claude_story_memory_verified_reads_ch004_step0_outline_review_source_map",
+      "target": "claude_story_memory_verified_reads_ch004_step0_outline_review_calendar_ledger",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".claude/story-memory/verified-reads/ch004/step0-outline-review.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "part_28_area_18",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "part_28_area_18",
+      "target": "part_28",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_01",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_02",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_03",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_05",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_chapter_004",
+      "target": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_06",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_01",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_rafe_ingram",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_berta_thaxter",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ida_norcott",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hobb_marlow",
+      "target": "entity_aster_house",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_practised_hand",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_resolute_mending",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_resolute_mending",
+      "target": "entity_ansel_roke",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_valia",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_02",
+      "target": "entity_foundation_yard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_foundation_yard",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_sapphire_ascent_academy",
+      "target": "entity_nine_halls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_sapphire_ascent_academy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kellan_rothe",
+      "target": "entity_yun_ashvale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_first_grip",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_varya",
+      "target": "entity_not_yet_theme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_03",
+      "target": "entity_honor_duel_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_blood_stage",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_leafdash",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_leafhop",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_firm_glissade",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_midrib_stay",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_kerra_tonkin",
+      "target": "entity_not_yet_theme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_03",
+      "target": "entity_hard_quillon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_03",
+      "target": "entity_foiblestay",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_03",
+      "target": "entity_tanghusk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_04",
+      "target": "entity_qi_in_wood",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bennet_kestle",
+      "target": "entity_qi_in_wood",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bennet_kestle",
+      "target": "entity_midribstrike",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bennet_kestle",
+      "target": "entity_leaf_pace",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bennet_kestle",
+      "target": "entity_foiblelid",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_04",
+      "target": "entity_tight_quillon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_04",
+      "target": "entity_blunt_envelop",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_04",
+      "target": "entity_ricasso_note",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_bennet_kestle",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_05",
+      "target": "entity_bout_of_numbers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_bout_of_numbers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_almet_drayfen",
+      "target": "entity_fuller_scorer",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_coasting_feint",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hedran_wrenstave",
+      "target": "entity_resolute_foible",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_leaf_pace",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_binding_riposte",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ostrel_ternlow",
+      "target": "entity_tight_quillon",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_max_pryce",
+      "target": "entity_quillon_barrier",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bout_of_numbers",
+      "target": "entity_scudding_crossbar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_bout_of_numbers",
+      "target": "entity_viselike_pommel",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_hedran_wrenstave",
+      "target": "entity_bout_of_numbers",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_almet_drayfen",
+      "target": "entity_bout_of_numbers",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_ostrel_ternlow",
+      "target": "entity_bout_of_numbers",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_jorven_bramfold",
+      "target": "entity_bout_of_numbers",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_audren_fenbuck",
+      "target": "entity_bout_of_numbers",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_bout_of_numbers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "projects_novel_starward_saga_phase_1_section_1_part_1_chapter_004_the_measure_of_a_gift_area_06",
+      "target": "entity_cracked_foundation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_cracked_foundation",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_cracked_foundation",
+      "target": "entity_max_pryce",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_isbet_holtwick",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_noll_tallowby",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_lisset_wainsedge",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_brina_cobblett",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_yun_ashvale",
+      "target": "entity_varya",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_aegon",
+      "target": "entity_not_yet_theme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    },
+    {
+      "source": "entity_cracked_foundation",
+      "target": "entity_not_yet_theme",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_five_older_pupils_rotation",
+      "label": "Five-Pupil Rotation Order vs Max Pryce",
+      "nodes": [
+        "entity_hedran_wrenstave",
+        "entity_almet_drayfen",
+        "entity_ostrel_ternlow",
+        "entity_jorven_bramfold",
+        "entity_audren_fenbuck"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md"
+    },
+    {
+      "id": "hyperedge_five_smallest_named_intake",
+      "label": "Five Smallest Pupils Named by Grandmaster Yun",
+      "nodes": [
+        "entity_isbet_holtwick",
+        "entity_noll_tallowby",
+        "entity_lisset_wainsedge",
+        "entity_brina_cobblett",
+        "entity_varya"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md"
+    },
+    {
+      "id": "hyperedge_aster_house_healing_ward",
+      "label": "Aster House Ward Healing of Captain Ansel Roke",
+      "nodes": [
+        "entity_valia",
+        "entity_berta_thaxter",
+        "entity_ida_norcott",
+        "entity_ansel_roke"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md"
+    }
+  ],
+  "coverage": {
+    ".claude/story-memory/verified-reads/ch004/step0-outline-review.md": 56,
+    "projects/novel-starward-saga/phase-1/section-1/part-1/Chapter 004 - The Measure of a Gift.md": 584
+  }
+}

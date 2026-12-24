@@ -2,8 +2,10 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28 (Areas 17 and 20), 31, 39 (Area 41.4 — location-form Collective Behavior Code)
 **Location Tier (Part 13 Area 2.1):** Sub-World — Structure (an academy of nine halls; Azorion); the Part 13 class is not set
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**First Area Appearance:** 1.1.1.004
+**Last Updated:** 2026-12-24
+
+**First page record (1.1.1.004):** Day 8 intake opens at the foundation-yard rack. The youngest watch the older pupils salute and stop on the Grandmaster’s ruling.
 **Ledger Version:** v1.2
 
 > **Why this file exists.** The author's amendment of 2026-10-20 gives the Academy nine halls, and the halls and the cultivation classroom of Hall 5 are places where two or more named people act in Chapter Spec 1.1.1.007, so their code is registered here (Part 39 Rule 39.23.1.5). The foundation yard has a file of its own. **The nine halls (§5.2) are the author's own words of 2026-10-20.** Every field the amendment does not give and no later fact has set reads `OPEN-AREA` (prose may set it, one small fact at a time, under Part 28 Area 17) or `OPEN-AUTHOR` (only the author sets it). No value is invented.
