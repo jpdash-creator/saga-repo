@@ -1,6 +1,6 @@
 import json,csv,os,re,collections,random
 
-from graph_scope import is_project_archive
+from graph_scope import is_character_kit_table, is_project_archive
 
 os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 g=json.load(open('canon-graph/graph.json',encoding='utf-8'))
@@ -11,6 +11,7 @@ archived = sum(is_project_archive(x.get('source_file', '')) for group in ('nodes
 print('graph entries sourced from project archives', archived)
 # every CSV first-column id has a row node
 miss=0; total=0
+kit_locations={(n['source_file'],n['source_location'],n['label']) for n in N.values() if n['id'].startswith('row_kit_')}
 files=[]
 for r,d,f in os.walk('.'):
     d[:]=[x for x in d if x not in {'.git','__pycache__','canon-graph','node_modules'} and not is_project_archive(os.path.join(r, x))]
@@ -19,11 +20,15 @@ for p in files:
     if p.endswith('.csv'):
         rows=list(csv.reader(open(p,encoding='utf-8-sig').read().splitlines()))
         if rows and rows[0] and rows[0][0].strip().lower().endswith('_id'):
-            for x in rows[1:]:
+            is_kit=is_character_kit_table(rows[0])
+            for ln,x in enumerate(rows[1:],start=2):
                 if x and x[0].strip():
                     total+=1
-                    k='row_'+re.sub(r'[^\w]+','_',x[0].strip().casefold()).strip('_')
-                    miss+=k not in N or N[k]['label']!=x[0].strip()
+                    if is_kit:
+                        miss+=(p,f'L{ln}',x[0].strip()) not in kit_locations
+                    else:
+                        k='row_'+re.sub(r'[^\w]+','_',x[0].strip().casefold()).strip('_')
+                        miss+=k not in N or N[k]['label']!=x[0].strip()
 print('csv rows',total,'without their own id node',miss)
 # every non-blank markdown line has a unit
 have={(n['source_file'],n['source_location']) for n in N.values() if n['id'].startswith(('s_','sec_'))}

@@ -206,7 +206,7 @@ GA-ADV-GLV-004	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:206
 GA-ADV-GLV-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:207
 GA-ADV-GLV-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:208
 GA-ADV-GLV-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:209
-GA-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:40
+GA-ADV-GLV-012	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:42
 GA-ADV-GLV-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:210
 GA-ADV-GRS-001	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:211
 GA-ADV-GRS-002	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:212
@@ -2155,7 +2155,7 @@ GA-INT-GLV-005	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2149
 GA-INT-GLV-006	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2150
 GA-INT-GLV-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2151
 GA-INT-GLV-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2152
-GA-INT-GLV-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:40
+GA-INT-GLV-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:41
 GA-INT-GLV-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2153
 GA-INT-GRN-001	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2154
 GA-INT-GRN-002	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2155
@@ -2437,7 +2437,7 @@ GA-INT-SAB-004	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2430
 GA-INT-SAB-005	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2431
 GA-INT-SAB-006	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2432
 GA-INT-SAB-007	referenced-by	.claude/story-memory/ledger-character-side/gunnar-stavik.md:69
-GA-INT-SAB-007	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:38
+GA-INT-SAB-007	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:39
 GA-INT-SAB-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2433
 GA-INT-SAB-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2434
 GA-INT-SAB-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2435
@@ -2632,7 +2632,7 @@ GA-SIG-BAX-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2623
 GA-SIG-BAX-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2624
 GA-SIG-BFS-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2625
 GA-SIG-BFS-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2626
-GA-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:15
+GA-SIG-BFS-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:16
 GA-SIG-BFS-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2627
 GA-SIG-BFS-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2628
 GA-SIG-BFS-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2629
@@ -2712,7 +2712,7 @@ GA-SIG-CTP-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2702
 GA-SIG-DAG-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2703
 GA-SIG-DAG-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2704
 GA-SIG-DAG-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2705
-GA-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:15
+GA-SIG-DAG-010	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:18
 GA-SIG-DAG-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2706
 GA-SIG-DAG-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2707
 GA-SIG-DAG-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2708
@@ -2770,12 +2770,12 @@ GA-SIG-GLV-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2759
 GA-SIG-GLV-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2760
 GA-SIG-GLV-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2761
 GA-SIG-GLV-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2762
-GA-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:11
+GA-SIG-GRS-007	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:12
 GA-SIG-GRS-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2763
 GA-SIG-GRS-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2764
-GA-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:11
+GA-SIG-GRS-009	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:13
 GA-SIG-GRS-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2765
-GA-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:11
+GA-SIG-GRS-010	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:14
 GA-SIG-GRS-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2766
 GA-SIG-GRS-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2767
 GA-SIG-GRS-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2768
@@ -2798,7 +2798,7 @@ GA-SIG-HAX-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2784
 GA-SIG-HAX-011	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2785
 GA-SIG-HAX-012	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2786
 GA-SIG-HKS-007	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2787
-GA-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:15
+GA-SIG-HKS-008	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:17
 GA-SIG-HKS-008	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2788
 GA-SIG-HKS-009	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2789
 GA-SIG-HKS-010	row	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2790
