@@ -420,7 +420,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 155,
         "note": "`1–425` (routed Gate 1 + 24-check defs) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -454,7 +454,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 156,
         "note": "`1–217` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -488,7 +488,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 157,
         "note": "`1–114` (routed 24-check law) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -522,7 +522,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 158,
         "note": "`1–237` (routed Gate 1 & word-band rules) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -556,7 +556,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 159,
         "note": "`1–272` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -590,7 +590,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 160,
         "note": "`1–163` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -624,7 +624,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 161,
         "note": "`1–116` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -682,7 +682,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 162,
         "note": "`1–60`, `246–270` (header + closing-state) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -765,7 +765,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 163,
         "note": "`1–740` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -871,7 +871,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 164,
         "note": "`1–260` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -905,7 +905,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 165,
         "note": "`1–100` (Current Position, Epoch, Months) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -967,7 +967,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 166,
         "note": "`1–48` (header + all Ch 002 Tier D rows `L29–L41`) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1013,7 +1013,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 167,
         "note": "`1–129` (register + `*Thornweft*` `L126`) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1055,7 +1055,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 168,
         "note": "`1–53` (full) | Direct | Complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1101,7 +1101,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 169,
         "note": "`1145–1210` (Sections 12–14) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1163,7 +1163,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 170,
         "note": "`1250–1315` (Sections 12–14) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1225,7 +1225,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 171,
         "note": "`1–80` (Sections 1–5.1) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1271,7 +1271,7 @@
       "provenance": {
         "lane": "gate1-continuity",
         "mode": "direct",
-        "report": "ch002-gate1-continuity-report.md",
+        "report": "gate1-report.md",
         "report_line": 172,
         "note": "`1–80` (Sections 1–5.1) | Direct | Complete (routed)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1321,7 +1321,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 92,
         "note": "1–260 of 260 | Full",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1404,7 +1404,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 93,
         "note": "1–740 of 740 | Full",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1510,7 +1510,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 94,
         "note": "1–412 of 464 | Scoped (Preconditions, Parallel orchestration, Sequence Steps 0–10 incl. Gate 1)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1544,7 +1544,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 95,
         "note": "1–113 of 113 | Full",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1586,7 +1586,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 96,
         "note": "60–139, 355–414 of 415 | Scoped (Area flow review & Whole-Chapter Gate 1)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1628,7 +1628,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 97,
         "note": "130–199, 515–564 of 815 | Scoped (Whole-Chapter Gate 1 & 16-J flow review)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1662,7 +1662,7 @@
       "provenance": {
         "lane": "gate1-flow",
         "mode": "direct",
-        "report": "ch002-gate1-flow-review.md",
+        "report": "gate1-flow-review.md",
         "report_line": 98,
         "note": "748–842 of 1782 | Scoped (Dimension 16-J, 16-K, 16.3–16.4)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1696,7 +1696,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 15,
         "note": "`1-237` (of 464; preconditions, Step 0, Rule 39.23.1.5, drafting/editing) | direct | partial (routed)"
       }
@@ -1729,7 +1729,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 16,
         "note": "`1-217` | direct | complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1763,7 +1763,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 17,
         "note": "`1-176` | direct | complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1797,7 +1797,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 18,
         "note": "`1-29` | direct | complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1880,7 +1880,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 19,
         "note": "`1-740` | direct | complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -1986,7 +1986,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 20,
         "note": "`1-196` | direct | complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -2060,7 +2060,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 21,
         "note": "`1-135`, `311-444`, `621-721`, `931-1086`, `1130-1220` (of 1220; §§1, 5-7, 11.1-11.4a, 11.7, 12-14) | direct | partial (routed)"
       },
@@ -2137,7 +2137,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 22,
         "note": "`1-72`, `1100-1179`, `1220-1324` (of 1324; §1, 11.3-11.4a, 11.6-11.7, 12-14) | direct | partial (routed)"
       },
@@ -2198,7 +2198,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 23,
         "note": "`1-230` | direct | complete",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -2232,7 +2232,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "direct",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 24,
         "note": "`1-48` (header + all 13 Ch002 villager rows, lines `29-41`, + Ch001 rows `24-28`) | direct | partial (routed rows)"
       },
@@ -2301,7 +2301,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "verified reuse or reference only",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 25,
         "note": "`1-581`, `584-609`, `628-1425`, `1476-1584` (covers Rules 29.4.4.7, 29.12.1.3, Area 16) | cache (`2026-12-22-chapter-001-gate-1-seed.json`) | complete (routed)"
       }
@@ -2414,7 +2414,7 @@
       "provenance": {
         "lane": "gate1-people",
         "mode": "verified reuse or reference only",
-        "report": "ch002-lane-a-grounding-report.md",
+        "report": "reads-people.md",
         "report_line": 26,
         "note": "`1-884`, `1339-1504`, `1811-2146`, `2499-2908`, `3061-3650`, `4001-4200`, `4981-5114`, `5238-5379`, `5594-5677`, `5690-6241`, `6297-6408` (covers Rule 39.23.1.5 at L3217, Area 41.4, Area 44 Check #21 at L6160) | cache (`2026-12-22-chapter-001-gate-1-seed.json`) | complete (routed)"
       }
@@ -2447,7 +2447,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 53,
         "note": "1–464 | direct | complete (listed ranges)"
       }
@@ -2480,7 +2480,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 54,
         "note": "1–101 | direct | complete (listed ranges)"
       }
@@ -2513,7 +2513,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 55,
         "note": "1–217 | direct | complete (listed ranges)"
       }
@@ -2595,7 +2595,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 56,
         "note": "1–740 | direct | complete (listed ranges)"
       },
@@ -2700,7 +2700,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 57,
         "note": "1–102 | direct | complete (listed ranges)"
       }
@@ -2733,7 +2733,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 58,
         "note": "1–263 | direct | complete (listed ranges)"
       },
@@ -2778,7 +2778,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 59,
         "note": "1–286 | direct | complete (listed ranges)"
       },
@@ -2823,7 +2823,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 60,
         "note": "1–196 | direct | complete (listed ranges)"
       },
@@ -2872,7 +2872,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 61,
         "note": "1–239 | direct | complete (listed ranges)"
       }
@@ -2905,7 +2905,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 62,
         "note": "1–235 | direct | complete (listed ranges)"
       }
@@ -2938,7 +2938,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 63,
         "note": "1–43 | direct | complete (listed ranges)"
       }
@@ -2971,7 +2971,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 64,
         "note": "1–165 | direct | complete (listed ranges)"
       }
@@ -3004,7 +3004,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 65,
         "note": "1–133 | direct | complete (listed ranges)"
       },
@@ -3045,7 +3045,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 66,
         "note": "1–53 | direct | complete (listed ranges)"
       },
@@ -3090,7 +3090,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 67,
         "note": "1–74 | direct | complete (listed ranges)"
       }
@@ -3123,7 +3123,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 68,
         "note": "1–230 | direct | complete (listed ranges)"
       }
@@ -3156,7 +3156,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 69,
         "note": "1–103 | direct | complete (listed ranges)"
       }
@@ -3189,7 +3189,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 70,
         "note": "1–734 | direct | complete (listed ranges)"
       }
@@ -3222,7 +3222,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 71,
         "note": "1–153 | direct | complete (listed ranges)"
       }
@@ -3255,7 +3255,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 72,
         "note": "1–143 | direct | complete (listed ranges)"
       },
@@ -3296,7 +3296,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 73,
         "note": "1–173 | direct | complete (listed ranges)"
       }
@@ -3329,7 +3329,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 74,
         "note": "1–130 | direct | complete (listed ranges)"
       }
@@ -3362,7 +3362,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 75,
         "note": "1–111 | direct | complete (listed ranges)"
       }
@@ -3395,7 +3395,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 76,
         "note": "1–245 | direct | complete (listed ranges)"
       },
@@ -3456,7 +3456,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 80,
         "note": "246–268 | direct | complete (listed ranges)"
       }
@@ -3505,7 +3505,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 83,
         "note": "27–108, 398–488, 773–811 | direct | complete (listed ranges)"
       }
@@ -3546,7 +3546,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 85,
         "note": "1–26, 825–934 | direct | complete (listed ranges)"
       }
@@ -3579,7 +3579,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 86,
         "note": "1426–1475 | direct | complete (listed ranges)"
       }
@@ -3620,7 +3620,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 88,
         "note": "1–24, 87–230 | direct | complete (listed ranges)"
       }
@@ -3661,7 +3661,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 89,
         "note": "1–30, 31–74, 361–396 | direct | complete (listed ranges)"
       }
@@ -3694,7 +3694,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 92,
         "note": "395–407 | direct | complete (listed ranges)"
       }
@@ -4143,7 +4143,7 @@
       "provenance": {
         "lane": "gate1-world",
         "mode": "direct",
-        "report": "Chapter-002-Lane-b-Grounding.md",
+        "report": "reads-places-world.md",
         "report_line": 93,
         "note": "5028–5037, 5039–5041, 5822–5824, 6674–6676, 8653–8662, 8664–8666, 9177–9179, 10226–10228, 13842–13844, 14355–14357, 30423–30432, 30647–30649, 30735–30737, 31266–31268, 36957–36966, 37053–37055, 37160–37162, 37444–37446, 38613–38615, 38824–38826, 39197–39199, 39307–39316, 39605–39607, 39980–39982, 41077–41086, 41088–41090, 41181–41183, 41262–41264, 41724–41726, 42297–42299, 42537–42539, 42856–42865, 44824–44826, 80612–80621, 82238–82240, 82436–82438, 82560–82562, 85798–85807, 86000–86002, 104606–104615, 104617–104619, 106680–106682, 107699–107708, 107935–107937, 108144–108146, 108322–108324, 108510–108512, 108737–108739, 109293–109295, 109753–109762, 110233–110235, 112377–112379, 112620–112622 | direct | complete (listed ranges)"
       }
@@ -4176,7 +4176,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 18,
         "note": "`1–464` | direct (full) | complete | Invalidated in ch001 cache (`7ab4d06d` -> `e18676c3`)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4210,7 +4210,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 19,
         "note": "`1–217` | direct (full) | complete | Invalidated in ch001 cache (`4ed0a13f` -> `fe0d6b1e`)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4252,7 +4252,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 20,
         "note": "`1–114`, `321–415` | direct (routed) | complete | Invalidated in ch001 cache (`a0c2271d` -> `4ca81a6f`); 24-check list + Whole-Chapter Gate 1",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4286,7 +4286,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 21,
         "note": "`1–46` | direct (routed) | complete | Spec chain, authority model, clean body, lifecycle",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4320,7 +4320,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 22,
         "note": "`1–29` | direct (full) | complete | Check #8 element 8-V",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4354,7 +4354,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 23,
         "note": "`1–279` | direct (routed) | complete | Directness (22-D), plain vocabulary, speech rules, Check #22 table",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4388,7 +4388,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 24,
         "note": "`1–116` | direct (full) | complete | Invalidated in ch001 cache (`20149f50` -> `dc08dea7`); chain status verified",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4454,7 +4454,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 25,
         "note": "`1–84`, `143–232`, `301–380` | direct (routed) | complete | Not in ch001 cache; Header, Part 30 table, Section Arc, NP1/NP2, Threads, Arcs, Progression, Opposition, Knowledge/Reveals, Hand-off, Exclusions, Notes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4496,7 +4496,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 26,
         "note": "`1–66`, `177–269` | direct (routed) | complete | Exceeds ch001 cache (`[12,26],[246,251]`); Header, Thematic Movement, Ch 001–003 entries, Threads, Arcs, Progression, Pressure, Cut Plan, Closing State, Exclusions",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4579,7 +4579,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 27,
         "note": "`1–740` | direct (full) | complete | Active Chapter Spec v1.2 (CONFIRMED 2026-12-23)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4685,7 +4685,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 28,
         "note": "`1–245` | direct (full) | complete | Invalidated in ch001 cache (`d9585f98` -> `e7cb6025`); Current Position + baseline tables + Events Log",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -4747,7 +4747,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 29,
         "note": "`1–886` | cache (full) | complete | ch001 seed (`2026-12-22-chapter-001-gate-1-seed.json`); covers Areas 1–2 (EOF)"
       }
@@ -4788,7 +4788,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 30,
         "note": "`1–1128`, `1178–1472` | cache (routed) | complete | ch001 seed; covers Areas 1–7, 9–10 (Area 8 is Post-Area Audit Indicator, not needed for drafting)"
       }
@@ -4853,7 +4853,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 31,
         "note": "`1–329`, `384–522`, `588–635`, `666–1009`, `1069–1712` | cache (routed) | complete | ch001 seed; covers Areas 1–4, 6–8, 10, 12–15, 17–20 (DCG, Naming, Depth Tests, Position Header)"
       }
@@ -4902,7 +4902,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 32,
         "note": "`1–219`, `324–492`, `567–1782` | cache (routed) | complete | ch001 seed; covers Areas 1–4, 7–12, 15–27 (Flow review, Vitality, Order of Introductions, Craft)"
       }
@@ -4951,7 +4951,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 33,
         "note": "`16–33`, `57–687`, `748–998` | cache (routed) | complete | ch001 seed; covers Areas 1–6, 9 (Spec chain, Scene Map, Level Table, Check #18)"
       }
@@ -4992,7 +4992,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 34,
         "note": "`1–303`, `335–461` | cache (routed) | complete | ch001 seed; covers Areas 1–6, 8–10 (no festival falls on PD 1–3, so Area 7 N/A)"
       }
@@ -5057,7 +5057,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 35,
         "note": "`1–606`, `691–973`, `1329–1496`, `1569–1697`, `2010–2106` (cache); `2461–2577` (direct) | cache + direct (routed) | complete | ch001 seed covers Areas 1, 3, 7, 8, 12, 16; direct read covers Area 21 (Physical Capability Envelope & Sensing)"
       }
@@ -5114,7 +5114,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 36,
         "note": "`1–581`, `584–609`, `628–1425`, `1476–1584` (cache); `1426–1480` (direct) | cache + direct (routed) | complete | ch001 seed covers Areas 1–6, 8, 10–17, 19 (Speech, Contractions, Pattern Rule, Rule 29.12.1.3 Visibility); direct read covers Area 18 (Cross-Language & Species Speech)"
       }
@@ -5147,7 +5147,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "direct",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 37,
         "note": "`31–80` | direct (routed) | complete | Area 1 (Area 1.2 / Rule 40.1.2.1: Bison/Minotaur is a person, not a monster; pigs are ordinary animals)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5181,7 +5181,7 @@
       "provenance": {
         "lane": "gate1-story",
         "mode": "verified reuse or reference only",
-        "report": "chapter-002-lane-c-grounding-report.md",
+        "report": "reads-story-form.md",
         "report_line": 38,
         "note": "`1–249` | cache (routed) | complete | ch001 seed; CDL-2 baseline (report-only)"
       }
@@ -5263,7 +5263,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 74,
         "note": "`1–310` | Direct | Full / Complete | Yes (new)",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5281,7 +5281,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 75,
         "note": "Direct XML readback verified 151 non-empty paragraphs; DOCX has no repository text line ranges."
       },
@@ -5315,7 +5315,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 76,
         "note": "`240–413` | Direct | Routed (Steps 4–10) / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5349,7 +5349,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 77,
         "note": "`1–114` | Direct | Routed / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5383,7 +5383,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 78,
         "note": "`1–217` | Direct | Full / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5417,7 +5417,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 79,
         "note": "`1–3837` (full JSON parse, 548 edges) | Direct | Full / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5451,7 +5451,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 80,
         "note": "`1–272` | Direct | Full / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5485,7 +5485,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 81,
         "note": "`1–163` | Direct | Full / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5519,7 +5519,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 82,
         "note": "`1–117353` (full JSON parse, 44 entries) | Direct | Full / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5553,7 +5553,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 83,
         "note": "`91–116` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5724,7 +5724,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 84,
         "note": "`1–131` + all `c8b4f44` hunks (`1–757` synced) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5758,7 +5758,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 85,
         "note": "`34–41` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5832,7 +5832,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 86,
         "note": "Changed hunks (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5906,7 +5906,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 87,
         "note": "Changed hunks (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5948,7 +5948,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 88,
         "note": "Changed hunks + `Talan Yeo` check | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -5982,7 +5982,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 89,
         "note": "`123–129` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6024,7 +6024,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 90,
         "note": "`63–69`, `191–249` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6066,7 +6066,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 91,
         "note": "`80–91`, `137–144` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6108,7 +6108,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 92,
         "note": "`3–10`, `67–70` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6158,7 +6158,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 93,
         "note": "`3–10`, `66–69`, `110–116` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6200,7 +6200,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 94,
         "note": "`72–78`, `130–132` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6242,7 +6242,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 95,
         "note": "`2–9`, `42–45` (via `c8b4f44` diff) | Direct | Routed / Complete | Yes",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
@@ -6276,7 +6276,7 @@
       "provenance": {
         "lane": "gate2-post-write-audit",
         "mode": "direct",
-        "report": "ch002-gate2-post-write-audit.md",
+        "report": "gate2-post-write-audit.md",
         "report_line": 96,
         "note": "`1–2` | Direct | Full / Complete | No",
         "unclipped_read_attestation": "Complete for the listed ranges as reported by the named lane or the Gate 2 direct readback."
