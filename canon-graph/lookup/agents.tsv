@@ -279,7 +279,7 @@ continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/aegon.
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/aeries.md:1094
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/bison.md:1324
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/hercules.md:1220
-continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/valia.md:1231
+continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/valia.md:1235
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/varya.md:1142
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-hero/varys.md:1220
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-side/bastion-crowe.md:969
@@ -309,9 +309,9 @@ continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/the
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/the-veiled-party.md:9
 continuity-checker	cites_agent	.claude/story-memory/ledger-character-villain/wulfric-rask.md:560
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:788
-continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:208
-continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:781
-continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:846
+continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:230
+continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:806
+continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:871
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:762
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:825
 continuity-checker	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:981
@@ -424,7 +424,7 @@ outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:705
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:869
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:891
-outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:698
+outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:723
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:672
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:778
 outline-planner	cites_agent	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:631
