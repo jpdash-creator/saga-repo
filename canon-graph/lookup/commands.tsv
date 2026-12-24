@@ -1709,6 +1709,7 @@
 /redraft-area	cites_command	.claude/story-memory/ledger-manuals/_design-cultivation-axis.md:206
 /redraft-area	cites_command	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:100
 /redraft-area	cites_command	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:92
+/redraft-area	cites_command	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:28
 /redraft-area	cites_command	.claude/tools/manual_ledger_query.py:1960
 /redraft-area	cites_command	.claude/tools/manual_ledger_query.py:1985
 /redraft-area	cites_command	.claude/tools/manual_ledger_query.py:1987
@@ -1807,6 +1808,7 @@
 /reset-chapter	cites_command	.claude/skills/worlds-calendar-law/SKILL.md:416
 /reset-chapter	cites_command	.claude/story-memory/ledger-manuals/_design-cultivation-axis.md:210
 /reset-chapter	cites_command	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:101
+/reset-chapter	cites_command	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:29
 /reset-chapter	cites_command	.claude/tools/manual_ledger_query.py:1330
 /reset-chapter	cites_command	.claude/tools/manual_ledger_query.py:15
 /reset-chapter	cites_command	Commands.txt:53
@@ -2301,6 +2303,7 @@
 /run-canon-audit	cites_command	.claude/story-memory/ledger-society-information/_index.md:27
 /run-canon-audit	cites_command	.claude/story-memory/ledger-worlds-location/_index.md:19
 /run-canon-audit	cites_command	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:101
+/run-canon-audit	cites_command	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:29
 /run-canon-audit	cites_command	.claude/tools/manual_ledger_query.py:1330
 /run-canon-audit	cites_command	.claude/tools/manual_ledger_query.py:758
 /run-canon-audit	cites_command	.claude/tools/manual_ledger_query.py:875

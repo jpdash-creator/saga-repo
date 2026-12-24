@@ -2357,6 +2357,7 @@ Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch001/forced-reads.md:687
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch001/reads-28-36-30.md:59
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:38
+Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:71
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:179
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:68
 Part 2 Rule 3.2.1	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:427
@@ -2833,6 +2834,7 @@ Part 2 Rule 7.5.2	cites_rule	.claude/skills/narration-novel-book-structure-law/S
 Part 2 Rule 7.5.2	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1096
 Part 2 Rule 7.5.3	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1099
 Part 2 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:753
+Part 2 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:72
 Part 2 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:180
 Part 2 Rule 7.5.3	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1099
 Part 2 Rule 7.6	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1102
@@ -3150,6 +3152,7 @@ Part 2 Rule 9.9.1	defines	.claude/skills/narration-novel-book-structure-law/SKIL
 Part 2 Rule 9.9.2	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:48
 Part 2 Rule 9.9.2	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1268
 Part 2 Rule 9.9.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:643
+Part 2 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:114
 Part 2 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:75
 Part 2 Rule 9.9.2	defines	.claude/skills/narration-novel-book-structure-law/SKILL.md:1268
 Part 20 Rule 1.1	defines	.claude/skills/character-ideology-law/SKILL.md:29
@@ -6650,6 +6653,7 @@ Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:541
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:753
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:821
+Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:72
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:180
 Part 3 Rule 7.5.3	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:27
 Part 3 Rule 7.5.3	defines	.claude/skills/cultivation-power-and-lifespan-law/SKILL.md:1392
@@ -10581,6 +10585,7 @@ Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:579
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json:78
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:226
+Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:114
 Part 38 Rule 9.9.2	cites_rule	.claude/story-memory/verified-reads/ch004/step0-outline-review.md:75
 Part 38 Rule 9.9.2	defines	.claude/skills/spec-story-specification-law/SKILL.md:941
 Part 38 Rule 9.9.3	cites_rule	.claude/agents/continuity-checker.md:418
@@ -16506,6 +16511,7 @@ Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-items/_index.md:44
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:16
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:4
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:56
+Part 6 Rule 6.5	cites_rule	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:75
 Part 6 Rule 6.5	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:183
 Part 6 Rule 6.5	defines	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:800
 Part 6 Rule 6.5.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:1247

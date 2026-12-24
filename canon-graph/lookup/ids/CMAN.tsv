@@ -1609,6 +1609,8 @@ CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:100
 CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:159
 CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:875
+CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:55
+CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:57
 CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/gate1-report.md:20
 CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-people.md:135
 CMAN-ADV-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:161
@@ -1686,6 +1688,8 @@ CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/phase-section-part-chapter-a
 CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:41
 CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch001/forced-reads.md:847
 CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md:56
+CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:55
+CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:57
 CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/gate1-report.md:20
 CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:161
 CMAN-ADV-HEA-006	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:163
@@ -7176,6 +7180,8 @@ CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/m
 CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/basic/HEA.csv:6
 CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/ledger-manuals/cultivation/moves/basic/HEA.csv:7
 CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:875
+CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:55
+CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:56
 CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:161
 CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:162
 CMAN-BAS-HEA-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:21

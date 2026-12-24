@@ -2046,6 +2046,7 @@ chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch00
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:170
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:239
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/reads-story-form.md:54
+chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:53
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:109
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:159
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-story-form.md:59
@@ -2703,6 +2704,8 @@ chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch00
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/reads-story-form.md:25
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/reads-story-form.md:66
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/step0-outline-review.md:3
+chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:112
+chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:52
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:121
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:85
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:104
@@ -3055,6 +3058,8 @@ chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:431
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:455
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:585
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:112
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:2
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/chapter-004-cdl2-score-report.md:1
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/chapter-004-cdl2-score-report.md:45
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/chapter-004-cdl2-score-report.md:46
@@ -3080,6 +3085,10 @@ chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch00
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:25
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:5
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:8
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:13
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:15
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:5
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:7
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-people.md:1
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-people.md:135
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:1
@@ -14860,6 +14869,7 @@ layer L12	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs
 layer L12	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:484
 layer L12	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:37
 layer L12	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:39
+layer L12	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:16
 layer L12	cites_layer	.claude/story-memory/verified-reads/ch004/reads-people.md:99
 layer L13	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:198
 layer L13	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:2295
@@ -15911,6 +15921,7 @@ layer L13	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-evidence-v
 layer L13	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md:64
 layer L13	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md:69
 layer L13	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-evidence-varya-aegon.md:71
+layer L13	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:16
 layer L13	cites_layer	.claude/story-memory/verified-reads/ch004/reads-people.md:98
 layer L14	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:117
 layer L14	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:152
@@ -16421,6 +16432,7 @@ layer L14	cites_layer	.claude/story-memory/verified-reads/ch001/reads-part39.md:
 layer L14	cites_layer	.claude/story-memory/verified-reads/ch002/reads-people.md:38
 layer L14	cites_layer	.claude/story-memory/verified-reads/ch002/reads-people.md:42
 layer L14	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:78
+layer L14	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:21
 layer L14	cites_layer	.claude/story-memory/verified-reads/ch004/reads-people.md:135
 layer L14	cites_layer	.claude/story-memory/verified-reads/ch004/reads-people.md:42
 layer L15	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:198
@@ -17182,6 +17194,7 @@ layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-
 layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-rerun-report.md:26
 layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-evidence-kellan-max-ninehalls.md:27
 layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:109
+layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/gate2-scoped-recheck.md:17
 layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/reads-people.md:103
 layer L15	cites_layer	.claude/story-memory/verified-reads/ch004/spec-outline-review.md:41
 layer L16	cites_layer	.claude/skills/character-behavioral-synthesis-law/SKILL.md:198
@@ -23678,6 +23691,7 @@ layer L25	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs
 layer L25	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:488
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch002/reads-people.md:41
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch003/gate1-flow-review.md:51
+layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:68
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:12
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:18
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:24
