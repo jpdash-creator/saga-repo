@@ -2,8 +2,8 @@
 
 **Governing Canon Parts:** Parts 3, 4, 5, 6 (Area 12), 7, 8, 16, 19, 22, 23, 25, 26, 27, 28 (Area 20 — Entity Naming Law), 29 (Area 4 — Character Voice Architecture, §4.3.3 Side Character Voice and §4.4 Prosodic Voice Law), 31, 37 (Area 2.1 — fourteen-section character template; Thresholds C-1 and C-2), 39, 42 (Manual and Weapon Style Law), 43, 44 (Battle Plausibility Law)
 **Ledger Type:** Side Character — Tier B (Part 19)
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**First Area Appearance:** 1.1.1.004
+**Last Updated:** 2026-12-24
 **Ledger Version:** v1.0 — **P39 PARTIAL (plan-baseline registration; Tier B interview held 2026-10-17)**
 
 > **PRE-DRAFT REGISTRATION, 2026-10-17 (Part 39 Rule 39.4.3.1, Route 1).** This file was made before any prose shows him, at the author-directed ledger step that precedes the draft of Chapter Spec 1.1.1.004, *The Measure of a Gift* (Ref: 1.1.1.004), so that he can be drafted into the Area blocks that plan him. **"Plan baseline" in this file means a value the author ruled in that Chapter Spec's build on 2026-10-17, or a code that the confirmed Chapter Spec names.** A spec is a planning input and not canon (Part 38 Rule 1.3.2): it settles what this registration holds and records no event. **Nothing here says that any bout has happened.** The registration holds only what the planned Areas show of him; every field the plan does not give reads `OPEN-AREA` (prose may set it, one small fact at a time, under Part 28 Area 17) or `OPEN-AUTHOR` (only the author sets it). No value is invented, and no comparison with any other character is made. **One gap was flagged for the author at that step and was not filled by invention:** the Chapter Spec's Area 05 Signature row says his Signatures are "set at his Tier B registration" and names no code, so no Signature was designated and his two prosodic determinants were not set. **That gap is closed by the Tier B interview of 2026-10-17, recorded in the next note.**
@@ -165,6 +165,7 @@ On the floor and in the Academy he addresses everyone by name (the author's ruli
 
 | Area Reference | Event Summary | Parts Triggered | Sections Updated |
 |---|---|---|---|
+| 1.1.1.004 | Exhibits against five Senior Level 2 High pupils. Leaves the disarmed pupil untouched, tires and asks Yun to rule. Yun calls a draw. No hidden reach or new kit is shown. | 3, 5, 6, 39, 45 | 10 |
 
 ---
 
@@ -459,7 +460,7 @@ The other rules that owe a beat (Rules 39.12.1.2, 39.15.1.1, 39.17.1.1, 39.22.1.
 **Emotional state:** none recorded at story start
 **Mental state:** none recorded at story start
 **Psychological state:** none recorded at story start (the PIS level and the named wounds stay in Section 5)
-**Physical state:** none recorded at story start
+**Physical state:** Winded after the five-pupil exhibition; no lasting injury shown (1.1.1.004).
 **Metaphysical state:** none recorded at story start
 **Soul state:** none recorded at story start
 **Debts and limits:** OPEN-AREA

@@ -303,8 +303,8 @@
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:744
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:760
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:924
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:940
-/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:941
+/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:948
+/chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:949
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:876
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:882
 /chapter-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:883
@@ -783,7 +783,7 @@
 /create-chapter	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:744
 /create-chapter	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:778
 /create-chapter	cites_command	.claude/skills/worlds-calendar-law/SKILL.md:239
-/create-chapter	cites_command	.claude/story-memory/ledger-character-side/_tier-d.md:239
+/create-chapter	cites_command	.claude/story-memory/ledger-character-side/_tier-d.md:248
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:516
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:566
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:617
@@ -798,7 +798,7 @@
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:734
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:758
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:940
-/create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:962
+/create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:970
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:689
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:714
 /create-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:751
@@ -1245,7 +1245,7 @@
 /next-chapter	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:910
 /next-chapter	cites_command	.claude/skills/worlds-location-law/SKILL.md:303
 /next-chapter	cites_command	.claude/story-memory/ledger-manuals/_design-cultivation-axis.md:206
-/next-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:917
+/next-chapter	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:925
 /next-chapter	cites_command	.claude/tools/manual_ledger_query.py:1288
 /next-chapter	cites_command	.claude/tools/manual_ledger_query.py:758
 /next-chapter	cites_command	.claude/tools/manual_ledger_query.py:896
@@ -1581,9 +1581,9 @@
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:690
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:691
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:908
-/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:895
-/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:896
-/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:922
+/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:903
+/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:904
+/part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:930
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:929
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:935
 /part-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:711
@@ -2418,9 +2418,9 @@
 /section-spec	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:89
 /section-spec	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:913
 /section-spec	cites_command	.claude/skills/spec-story-specification-law/SKILL.md:931
-/section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:893
-/section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:897
-/section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:922
+/section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:901
+/section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:905
+/section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:930
 /section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:929
 /section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:930
 /section-spec	cites_command	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:932

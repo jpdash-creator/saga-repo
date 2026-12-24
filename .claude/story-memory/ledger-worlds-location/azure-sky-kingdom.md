@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 5 — Kingdom (Sub-World)
 **Part 13 Classification:** OPEN-AREA — the Km class is set when a scene first needs it (Part 13 Area 7.1); Balanced Kingdom type (dual-track: high-level cultivation + high-level technology integration, ruled by Varys)
 **First Area Appearance:** 1.1.1.001
-**Last Updated:** 2026-12-23
+**Last Updated:** 2026-12-24
 **Ledger Version:** v1.0
 
 ---
@@ -234,6 +234,4 @@ None is placed in the kingdom. The registry rows of `_index.md` for the kingdom 
 
 **Code Status:** Not yet registered
 
-
-
-
+**Aster House and the foundation yard — page record (1.1.1.004):** The kingdom hospital is shown as Aster House’s ward. Valia is addressed as Healer Prime. The foundation yard of Sapphire Ascent Academy is shown at intake, with Yun judging and Kellan’s morning round passing through.

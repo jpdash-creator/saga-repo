@@ -2,8 +2,10 @@
 
 **Governing Canon Parts:** Parts 13, 14, 15, 21, 22, 25, 28, 31, 39 (Area 41.4 — location-form Collective Behavior Code)
 **Location Tier (Part 13):** Sub-World — Sub-Location (the floor yard of Sapphire Ascent Academy, within Azorion); the Part 13 class is not set
-**First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**First Area Appearance:** 1.1.1.004
+**Last Updated:** 2026-12-24
+
+**First page record (1.1.1.004):** The intake takes practice swords at the rack and watches three bouts from the benches. Yun judges and teaches on the floor, and the Head Elder’s morning round passes through.
 **Ledger Version:** v1.1
 **Subsequent Area Appearances:** none
 

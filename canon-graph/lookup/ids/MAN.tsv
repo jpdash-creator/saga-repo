@@ -17537,7 +17537,7 @@ MAN-BAS-STS-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:
 MAN-BAS-STS-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:106
 MAN-BAS-STS-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:107
 MAN-BAS-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:351
-MAN-BAS-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:814
+MAN-BAS-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:822
 MAN-BAS-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:702
 MAN-BAS-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:759
 MAN-BAS-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:8
@@ -17576,7 +17576,7 @@ MAN-BAS-STS-004	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:
 MAN-BAS-STS-004	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:103
 MAN-BAS-STS-004	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:105
 MAN-BAS-STS-004	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:351
-MAN-BAS-STS-004	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:814
+MAN-BAS-STS-004	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:822
 MAN-BAS-STS-004	row	.claude/story-memory/ledger-manuals/manuals/basic/STS.csv:5
 MAN-BAS-STS-005	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:29
 MAN-BAS-STS-005	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:30
@@ -17618,8 +17618,8 @@ MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:
 MAN-BAS-STS-007	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:113
 MAN-BAS-STS-007	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:443
 MAN-BAS-STS-007	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:538
-MAN-BAS-STS-007	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:814
-MAN-BAS-STS-007	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:869
+MAN-BAS-STS-007	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:822
+MAN-BAS-STS-007	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:877
 MAN-BAS-STS-007	row	.claude/story-memory/ledger-manuals/manuals/basic/STS.csv:8
 MAN-BAS-STS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:50
 MAN-BAS-STS-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/BAS-STS.csv:51
@@ -37916,6 +37916,7 @@ MAN-INT-STI-008	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/IN
 MAN-INT-STI-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2609
 MAN-INT-STI-008	referenced-by	.claude/story-memory/ledger-manuals/kingdoms/gale.csv:2523
 MAN-INT-STI-008	row	.claude/story-memory/ledger-manuals/manuals/intermediate/STI.csv:9
+MAN-INT-STS-001	referenced-by	.claude/story-memory/ledger-character-side/_tier-d.md:256
 MAN-INT-STS-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:2
 MAN-INT-STS-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:3
 MAN-INT-STS-001	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:4
@@ -37930,8 +37931,8 @@ MAN-INT-STS-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:
 MAN-INT-STS-001	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:118
 MAN-INT-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:443
 MAN-INT-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:538
-MAN-INT-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:814
-MAN-INT-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:970
+MAN-INT-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:822
+MAN-INT-STS-001	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:978
 MAN-INT-STS-001	row	.claude/story-memory/ledger-manuals/manuals/intermediate/STS.csv:2
 MAN-INT-STS-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:10
 MAN-INT-STS-002	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:11
@@ -37960,8 +37961,8 @@ MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:
 MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:119
 MAN-INT-STS-003	referenced-by	.claude/story-memory/ledger-named-moves/_index.md:120
 MAN-INT-STS-003	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:538
-MAN-INT-STS-003	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:814
-MAN-INT-STS-003	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:869
+MAN-INT-STS-003	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:822
+MAN-INT-STS-003	referenced-by	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:877
 MAN-INT-STS-003	row	.claude/story-memory/ledger-manuals/manuals/intermediate/STS.csv:4
 MAN-INT-STS-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:23
 MAN-INT-STS-004	referenced-by	.claude/story-memory/ledger-manuals/_rename-map/INT-STS.csv:24

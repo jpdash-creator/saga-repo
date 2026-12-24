@@ -4,7 +4,7 @@
 **Location Tier (Part 13 Area 2.1):** Tier 4 — Capital (within Sapphire Basin, Azure Sky Kingdom)
 **Part 13 Classification:** Dual-track capital settlement; seat of the Royal Palace of Twin Courts
 **First Area Appearance:** 1.1.1.001
-**Last Updated:** 2026-12-23
+**Last Updated:** 2026-12-24
 **Ledger Version:** v1.2
 
 ---
@@ -37,6 +37,8 @@ This is a MAJOR entity per Part 28 Area 20.4(e) (Section-scale recurring — Pha
 **Cultural Association (Part 25):** The physical and civic heart of Azure Sky Kingdom's paired-duality culture; the city hosts the Festival of the Twin Oath's central ceremony at the Twin Oath Shrine (cross-ref: ledger-worlds-location/azure-sky-kingdom.md §5.4, §5.8).
 
 ---
+
+**Aster House and the foundation yard — page record (1.1.1.004):** The ward and the Academy’s foundation yard are shown in use at their existing sites.
 
 ## Section 2 — Spatial Data (B/L)
 

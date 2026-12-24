@@ -1,9 +1,9 @@
 # Chapter Spec — Chapter 004: The Measure of a Gift (Ref: 1.1.1.004)
 
 **Governing Law:** Part 38 — Story Specification Law (spec-story-specification-law), Canon v10.0
-**Spec Status:** CONFIRMED
+**Spec Status:** COMPLETED
 **Spec Version:** v1.1 | **Confirmed:** v1.1 on 2026-12-24 via [CONFIRM SPEC] (v1.0 confirmed 2026-10-17; see Section 7).
-**Last Updated:** 2026-12-24 | **Last Sync:** none
+**Last Updated:** 2026-12-24 | **Last Sync:** Gate 2 of 1.1.1.004
 **Light Continuity Audit:** PASS on scoped closeout, 2026-12-24 (Part 38 Rules 3.3.1–3.3.2). The check and rechecks resolved the blocking findings before reconfirmation; see Section 7.
 **Built-against stamp:** 2026-12-24; Chapters 001–003 completed. Chapter 003 closes on 1247.1.2 / PD 2; the story clock remains at 1247.1.3 / PD 3. Novel-Part 1 and Section 1 are confirmed, not completed. Ledger entries the Chapter leans on, by name only: the hero files `varya`, `aegon` and `valia`; the side-character files `yun-ashvale` and `kellan-rothe` and the side-character index (the Tier C row of Ansel Roke) and `ledger-character-side/_tier-d.md` (the Tier D rows of the Chapter 003 survivors); the place files `azorion` and `azure-sky-kingdom` (section 5.5, Sapphire Ascent Academy, and section 5.16, the kingdom hospital) and the registry `ledger-worlds-location/_index.md`; the faction files `nine-halls` and `azure-sky-kingdom-state`; the registers `ledger-named-items` (the *First Grip* and the *Brightwater Wash*) and `ledger-named-moves` (the rows for *Practised Hand* and the twenty sword moves of Areas 03 to 05; ***Resolute Mending*** is registered in the Manual Ledger and Named Moves register, with first appearance Not yet established); the Manual Ledger `ledger-manuals`, by ID; the monster index `ledger-character-monster` (no monster is planned); the calendar ledger `ledger-worlds-calendar` and Part 41 (`worlds-calendar-law`). Ledger files this Chapter plans for: the faction file `aster-house`, the location file `sapphire-ascent-foundation-yard` and the character file of Max Pryce (Tier B). Rules read for the build: Part 44 (`cultivation-battle-plausibility-law`), Part 3 Rule 7.5, Part 39 Areas 4 and 41, and Part 19 Rule 19.1.2.1. This spec holds no Tier D person's name except the Signet Court runner and the two healers of Area 01, whom the author named. Where the spec and the ledger differ, the ledger stands.
 ---
@@ -45,7 +45,7 @@ Year 1247, Ilovany, Day 2 (Phase Day 2) to Year 1247, Ilovany, Day 8 (Phase Day 
 
 **Opening hook:** Two children let out of school early, walking beside the queen through the afternoon capital toward a house they have never been taken to.
 **Closing beat:** "Not yet" lands between the two children and one thing is left unsaid.
-**New named things met by the reader this Chapter** (planned): Aster House and the title Healer Prime of Azorion; the title Princess for Varya and the title Prince for Aegon, first used in prose in the ward (Area 01); the Named Move ***Resolute Mending*** (Area 01; *Practised Hand* returns from Chapters 001 and 003); the healers Berta Thaxter and Ida Norcott and the Signet Court runner Rafe Ingram (Area 01); the foundation yard of Sapphire Ascent Academy, the title Headmaster for Yun Ashvale's second office, and the Head Elder, Kellan Rothe, at a stop of his morning round (Area 02); Kerra Tonkin and the Named Moves of the first bout, *Leafdash*, *Leafhop*, *Firm Glissade*, *Hard Quillon*, *Foiblestay* and *Tanghusk*, with *Midrib Stay* (Area 03); Bennet Kestle and the Named Moves *Midribstrike*, *Leaf Pace*, *Foiblelid*, *Blunt Envelop*, *Tight Quillon* and *Ricasso Note* (Area 04); Max Pryce and the five older pupils, with the Named Moves *Binding Riposte*, *Coasting Feint* and *Quillon Barrier* and the five's *Fuller Scorer*, *Resolute Foible*, *Scudding Crossbar* and *Viselike Pommel*, while *Leaf Pace* and *Tight Quillon* return from Area 04 (Area 05). Twenty-one Named Moves are new in the Chapter and *Practised Hand* returns. No manual title and no new named item is written (the *First Grip* is in use as in Chapter 003). Information only; nothing is counted.
+**New named things met by the reader this Chapter** (as built): see the Completion Record in §6.
 **Build mode:** whole
 **Viewpoint:** Varya in all six Areas, with one short opening paragraph of Area 02 (about 150 words) in Yun Ashvale's viewpoint; Area 02 is therefore a Dual-POV Area (the author's ruling of 2026-10-17; Part 38 Rule 2.4.7)
 **Chapter pacing:** Medium (the Areas run Slow, Slow, Fast, Fast, Medium, Medium: the ward and the bench are fuller scenes, the first two bouts are quick, the long bout and the Grandmaster's word are balanced)
@@ -179,7 +179,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varya wants an exact answer: who these people are, how they came to be hurt, and the point where the grown-ups stop talking. The house's rule of giving no verdict on a patient's outcome before it holds one, the far end of the ward, her mother's busy hands and the adults' few words stand in her way. The stake is her first sight of what a wound costs and of what her mother's hands do, and her trust that an adult tells her the whole of a thing. Planned turn: ***Resolute Mending*** holds. Planned outcome: win at a cost (Roke is mended and bedridden, Valia leaves tired, and the question of the road stays unanswered).
 **Viewpoint:** Varya (hero, eight, unawakened)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.004)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area is the introduction of a new place and a recovery scene told through a child's attention (the Part 2 anchor-type defaults for world introduction and recovery)
@@ -231,16 +231,16 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Valia | `B39-L06-DILEM-04` (the worst first, said aloud) | anchor 3: at the ward's door | counted at Gate 2 | — |
-| Valia | `B39-L01-TOUCH-99` (the hand that reads) | anchor 4: the touch at the bed | counted at Gate 2 | — |
-| Valia | `B39-L24-AFFIN-99` (the rationed miracle: quiet application, no spectacle) | anchors 4 and 5: the two moves done without spectacle | counted at Gate 2 | — |
-| Valia | `B39-L03-ONSET-05` (the queued heart: feeling waits behind the last patient) | anchor 7: her tiredness arriving at dusk | counted at Gate 2 | — |
-| Valia | `B39-L12-GIFT-99` (gives disproportionately, accepts simply, refuses reciprocity gently) | anchor 6: Roke's thanks | counted at Gate 2 | — |
-| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchors 1 and 6 | counted at Gate 2 | — |
-| Varya | `B39-L01-HANDS-06` (counts something) | anchor 5: the beds and the windows | counted at Gate 2 | — |
-| Aegon | `B39-L01-BREATH-08` (an audible working breath) | anchors 2 and 3: his breath enters the hush before he does | counted at Gate 2 | — |
-| Aegon | `B39-L01-STILL-02` (never entirely still; stops only when genuinely alarmed) | anchor 5: he goes still as the hold lengthens and the colour has not yet come, the alarm at the bedside (the cause is named) | counted at Gate 2 | — |
-| Ansel Roke | `B39-L08-REFLEX-10` (counts and reports; converts the crisis to information and passes it on) | anchor 6: his question about the road | second Area in which it fires (the first was Chapter 003) | — |
+| Valia | `B39-L06-DILEM-04` (the worst first, said aloud) | anchor 3: at the ward's door | counted at Gate 2 | 1.1.1.004 |
+| Valia | `B39-L01-TOUCH-99` (the hand that reads) | anchor 4: the touch at the bed | counted at Gate 2 | 1.1.1.004 |
+| Valia | `B39-L24-AFFIN-99` (the rationed miracle: quiet application, no spectacle) | anchors 4 and 5: the two moves done without spectacle | counted at Gate 2 | 1.1.1.004 |
+| Valia | `B39-L03-ONSET-05` (the queued heart: feeling waits behind the last patient) | anchor 7: her tiredness arriving at dusk | counted at Gate 2 | 1.1.1.004 |
+| Valia | `B39-L12-GIFT-99` (gives disproportionately, accepts simply, refuses reciprocity gently) | anchor 6: Roke's thanks | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchors 1 and 6 | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L01-HANDS-06` (counts something) | anchor 5: the beds and the windows | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L01-BREATH-08` (an audible working breath) | anchors 2 and 3: his breath enters the hush before he does | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L01-STILL-02` (never entirely still; stops only when genuinely alarmed) | anchor 5: he goes still as the hold lengthens and the colour has not yet come, the alarm at the bedside (the cause is named) | counted at Gate 2 | 1.1.1.004 |
+| Ansel Roke | `B39-L08-REFLEX-10` (counts and reports; converts the crisis to information and passes it on) | anchor 6: his question about the road | second Area in which it fires (the first was Chapter 003) | 1.1.1.004 |
 
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1):** Varya: `B39-L30-ANCHOR-10` (her mother's hand on her shoulder at dusk, which she would deny needing), her exact question before the door being her Signature `B39-L06-INFO-01` and no anchor; Aegon: `B39-L30-ANCHOR-09` (he takes "the rack opens on the eighth day" as law)
 **Waiting beats planned (L29):** Varya: the count of the beds and the windows at the far end of the ward (`B39-L29-TOLER-02` and `B39-L01-HANDS-06`); the Tier D persons owe none
@@ -259,7 +259,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Varya wants to know exactly what "not yet" means and to be where her mother's work is, and she has something to prove: that she can find the point where a grown-up stops talking for herself. Aegon wants a sword in his hand on the floor and has something to prove: that the edge of the floor is not where he belongs. The intake's place at the edge of the yard (this year the youngest watch from the bench), the grown-ups' half-answers and the older pupils' ease stand in their way. The stake is their place on the floor and the footing of the friendship. Planned turn: the first pair walks to the ring and Varya's question hangs. Planned outcome: loss that teaches (they are given the bench for the day).
 **Viewpoint:** Yun Ashvale (Tier A) for the opening paragraph; Varya (hero, eight, unawakened) from the break to the end
 **Dual-POV Area:** yes: Yun Ashvale, then Varya (the author's ruling of 2026-10-17; Part 38 Rule 2.4.7)
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.004)
 
 **Plan of the Area**
 - **Pacing (planned):** Slow, because the Area introduces the two protagonists and the floor through conversation and setting, with fuller interiority (the Part 2 anchor-type defaults for dialogue and introduction, and the planner's recommendation for the author's ruling)
@@ -313,14 +313,14 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
 | Yun Ashvale | `B39-L02-PEOPLE-99` (she reads a person as a trajectory) with `B39-L07-COUNT-99` (she counts seasons: a student's age in her halls to the month) | anchor 1: her paragraph, the interior of the viewpoint (the trajectory reading is turned on the pupils and the intake, never on the Head Elder) | first Area in which either fires as an interior | — |
-| Yun Ashvale | `B39-L01-STILL-99` (the settled stillness; motion is a decision) | anchor 1: she crosses the yard without hurry | counted at Gate 2 | — |
-| Head Elder Kellan Rothe | `B39-L23-ROUTINE-01` (the morning round: every hall, same order, walking through and being seen) | anchor 1: the round makes its stop at the yard and goes on | first Area in which it fires | — |
-| Head Elder Kellan Rothe | `B39-L15-ROOM-99` (he does not hold the room: he passes through it and the room continues) | anchor 1: the yard goes on as he passes | first Area in which it fires | — |
-| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchors 5 and 6: what "not yet" means | counted at Gate 2 | — |
-| Varya | `B39-L29-TOLER-02` (idleness is a physical distress) | anchors 5 and 6: the bench | counted at Gate 2 | — |
-| Aegon | `B39-L01-STILL-02` (never entirely still) | anchors 4 to 6: his foot, his hand on the grip | counted at Gate 2 | — |
-| Aegon | `B39-L13-LOYAL-01` (presence: he is simply always there) | anchor 5: he sits where she sits and stays | counted at Gate 2 | — |
-| Aegon | `B39-L02-LEAD-04` (tone before content) | anchor 5: his reading of the grown-ups in the ward | counted at Gate 2 | — |
+| Yun Ashvale | `B39-L01-STILL-99` (the settled stillness; motion is a decision) | anchor 1: she crosses the yard without hurry | counted at Gate 2 | 1.1.1.004 |
+| Head Elder Kellan Rothe | `B39-L23-ROUTINE-01` (the morning round: every hall, same order, walking through and being seen) | anchor 1: the round makes its stop at the yard and goes on | first Area in which it fires | 1.1.1.004 |
+| Head Elder Kellan Rothe | `B39-L15-ROOM-99` (he does not hold the room: he passes through it and the room continues) | anchor 1: the yard goes on as he passes | first Area in which it fires | 1.1.1.004 |
+| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchors 5 and 6: what "not yet" means | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L29-TOLER-02` (idleness is a physical distress) | anchors 5 and 6: the bench | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L01-STILL-02` (never entirely still) | anchors 4 to 6: his foot, his hand on the grip | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L13-LOYAL-01` (presence: he is simply always there) | anchor 5: he sits where she sits and stays | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L02-LEAD-04` (tone before content) | anchor 5: his reading of the grown-ups in the ward | counted at Gate 2 | 1.1.1.004 |
 
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1):** Varya: `B39-L30-ANCHOR-04` (her question, what "not yet" means, naive and unanswerable and entirely reasonable, put to the bench and to nobody in particular); Aegon: `B39-L30-ANCHOR-06` (absolute certainty that he will be called onto the floor today, on a matter he cannot have judged); Kerra Tonkin, Bennet Kestle and Max Pryce are named in the children's talk only, are not shown and owe none in this Area
 **Behavioral Plan for the Head Elder, Kellan Rothe (Tier B, registered at full depth):** seen in anchor 1 only and speaking no word; the conduct shown is the round, with its stop at the yard, and the unheld room; no contradiction pair, costly behavior, drift or off-register act is engaged; any item of `kellan-rothe` flagged for author confirmation is raised at the Gate 1 of this Area, his first acting Area; Yun's thought about him is his name, his level and his round and nothing else, and the held items of his ledger (author lock 9; the `L14-FORBIDDEN` ask) and of `nine-halls` (open item 9) are not touched; the Head Elder holds no cultivation authority and none is shown
@@ -339,7 +339,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Kerra wants to win cleanly against an equal in stage, and the heavier pupil wants the same; the other's skill and the talk in the ring stand in each one's way. For Varya, who holds the view: she wants to know what "not yet" means and to try; the stake is her place and the floor's answer. Planned turn: the stroke that catches the forearm. Planned outcome: a close win for Kerra; for Varya a loss that teaches.
 **Viewpoint:** Varya (hero, eight, unawakened)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.004)
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is a bout, a turn and an end (the Part 2 anchor-type defaults for combat)
@@ -406,14 +406,14 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Kerra Tonkin | `B39-L08-REFLEX-03` (the one Signature set at her Tier C registration: reaches for the injured before the cause) | anchor 4: she goes first to his wrist | first Area in which it fires | — |
+| Kerra Tonkin | `B39-L08-REFLEX-03` (the one Signature set at her Tier C registration: reaches for the injured before the cause) | anchor 4: she goes first to his wrist | first Area in which it fires | 1.1.1.004 |
 | Max Pryce | `B39-L01-HANDS-04` (the hand goes to the blade, undrawn, as a place for the hand to be) | anchor 2: at the rail | first Area in which it fires | — |
 | Max Pryce | `B39-L29-WAIT-05` (leans, and finds something to lean on in any room) | anchors 2 and 3: at the rail | first Area in which it fires | — |
 | Max Pryce | `B39-L29-WATCH-02` (watches and comments, continuously) | anchor 2: his few lines on the bout | first Area in which it fires | — |
 | Max Pryce | `B39-L29-SILENCE-01` (talks to whoever is there, about anything) | anchor 2: his few lines to whoever stands beside him | first Area in which it fires | — |
-| Yun Ashvale | `B39-L01-STILL-99` (the settled stillness; motion is a decision) | anchors 1 and 4: the raised hand | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L29-WATCH-99` (the not-helping) | anchors 2 and 3: she watches and does not coach | counted at Gate 2 | — |
-| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchor 5: "Can I try?" and the question after it | counted at Gate 2 | — |
+| Yun Ashvale | `B39-L01-STILL-99` (the settled stillness; motion is a decision) | anchors 1 and 4: the raised hand | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L29-WATCH-99` (the not-helping) | anchors 2 and 3: she watches and does not coach | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchor 5: "Can I try?" and the question after it | counted at Gate 2 | 1.1.1.004 |
 
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1):** Varya: `B39-L30-ANCHOR-04` (her naive, reasonable and unanswerable "Can I try?"); Aegon: `B39-L30-ANCHOR-06` (absolute certainty, said before the first blow, that the heavier pupil will win because he is the heavier, on a matter he cannot have judged); Kerra Tonkin: `B39-L30-ANCHOR-03` (tiredness arriving suddenly and completely after the bout, as she sits at the end of the bench); Max Pryce: `B39-L30-ANCHOR-02` (his attention caught by the wrong thing at the important moment: at the rail he is watching the rack when the bout turns), one of his three registered anchors
 **Waiting beats planned (L29):** Max Pryce: he leans on whatever is near while the bout runs (`B39-L29-WAIT-05`, one of his registered picks) and fills the wait with his comment (`B39-L29-WATCH-02` and `B39-L29-SILENCE-01`); the bench peers share one collective waiting beat; the Tier D persons owe none
@@ -431,7 +431,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Bennet wants to win cleanly against an equal who carries the same first thread, and the second pupil wants the same; the other's reading of the blade and the talk in the ring stand in each one's way. For Varya, who holds the view, the stake is a second kind of bout seen and a second answer given to a child. Aegon wants to know what it is to carry qi and to hold a sword on the floor; the answer is plain and is not enough, and the stake is his want. Planned turn: the grip loosened a breath before the cut lands. Planned outcome: a close win for Bennet; for Aegon a loss that teaches.
 **Viewpoint:** Varya (hero, eight, unawakened)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.004)
 
 **Plan of the Area**
 - **Pacing (planned):** Fast, because the Area is a bout, a turn and an end (the Part 2 anchor-type defaults for combat)
@@ -499,15 +499,15 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Bennet Kestle | `B39-L08-REFLEX-02` (the one Signature set at his Tier C registration: reaches for the record) | anchor 4: he asks which touch came first | first Area in which it fires | — |
+| Bennet Kestle | `B39-L08-REFLEX-02` (the one Signature set at his Tier C registration: reaches for the record) | anchor 4: he asks which touch came first | first Area in which it fires | 1.1.1.004 |
 | Max Pryce | `B39-L01-HANDS-04` (the hand goes to the blade, undrawn) | anchor 2: at the rail | second Area in which it fires | — |
 | Max Pryce | `B39-L29-WAIT-05` (leans on whatever is near) | anchors 2 to 4: at the rail | second Area in which it fires | — |
 | Max Pryce | `B39-L29-WATCH-02` (watches and comments, continuously) | anchor 2: his few lines on the bout | second Area in which it fires | — |
 | Max Pryce | `B39-L29-SILENCE-01` (talks to whoever is there, about anything) | anchor 2: his few lines to whoever stands beside him | second Area in which it fires | — |
 | Max Pryce | `B39-L26-IMAGE-03` (runs ahead of himself: behaves as the stronger person he means to become) and `B39-L26-IMAGE-05` (anchored to one past victory that no defeat has revised) | anchor 5: how he steps into the ring | first Area in which either fires | — |
-| Aegon | `B39-L01-GAZE-01` (holds the eye without interval) | anchor 5: his question to Bennet | counted at Gate 2 | — |
-| Aegon | `B39-L01-STILL-02` (never entirely still; stops only when genuinely alarmed) | anchor 5: his small motion goes on while Bennet answers (no calm stop) | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L01-STILL-99`; `B39-L29-WATCH-99` | anchors 1 to 4: the raised hand, and no coaching | counted at Gate 2 | — |
+| Aegon | `B39-L01-GAZE-01` (holds the eye without interval) | anchor 5: his question to Bennet | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L01-STILL-02` (never entirely still; stops only when genuinely alarmed) | anchor 5: his small motion goes on while Bennet answers (no calm stop) | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L01-STILL-99`; `B39-L29-WATCH-99` | anchors 1 to 4: the raised hand, and no coaching | counted at Gate 2 | 1.1.1.004 |
 | Varya | `B39-L01-HANDS-06` (counts something) | anchors 2 and 3: the steps and the beats of the bout | counted at Gate 2 | — |
 
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1):** Varya: `B39-L30-ANCHOR-10` (as the five spread round Max and the yard goes loud, she moves along the bench toward the rail where the Grandmaster stands, and would deny she needed to); Aegon: `B39-L30-ANCHOR-11` (the specific form of his sulk, shown small after the plain answer that is not enough); Bennet Kestle: `B39-L30-ANCHOR-02` (his attention caught by the wrong thing at the important moment: at the call his eyes go to the loser's blade and not to the judge); Kerra Tonkin: `B39-L30-ANCHOR-07` (attachment to an object of no value: the worn cord on the hilt of her wooden blade, which she re-ties while the bout runs, a glimpse and no more); Max Pryce: `B39-L30-ANCHOR-06` (absolute certainty, in how he steps into the ring, that the bout will be his, on a matter he cannot have judged), one of his three registered anchors
@@ -526,7 +526,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Max wants to end the bout with a clear touch and to show what the best can do; the five want to hold the ring and give him no clear touch, by their order and their turns. The rotation of the five, the narrow ring and the length of the bout stand in each side's way. For Varya, who holds the view, the want is to understand why the best does not simply win, and the stake is her first sight of a worked order standing against a gift. For Aegon the stake is his want at its sharpest: a sword in his hand on the floor, and he is outside the ring. Planned turn: the rotation holds through the long middle and the best leans on his blade. Planned outcome: a draw, a hold at a price, with nobody the winner.
 **Viewpoint:** Varya (hero, eight, unawakened)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.004)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is a long bout told through the children's counting and talk, a balanced run between the exchanges and the floor's reading of them (the author's ruling of 2026-10-17)
@@ -595,15 +595,15 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Max Pryce | `B39-L01-HANDS-04` (the hand goes to the blade, undrawn) | anchors 1 and 4: the blade resting on his shoulder at the step; the blade he leans on in the pause | third Area in which it fires | — |
-| Max Pryce | `B39-L10-PRAISE-02` (names the good move rather than the person) | anchor 2: his talk to the five | first Area in which it fires | — |
+| Max Pryce | `B39-L01-HANDS-04` (the hand goes to the blade, undrawn) | anchors 1 and 4: the blade resting on his shoulder at the step; the blade he leans on in the pause | third Area in which it fires | 1.1.1.004 |
+| Max Pryce | `B39-L10-PRAISE-02` (names the good move rather than the person) | anchor 2: his talk to the five | first Area in which it fires | 1.1.1.004 |
 | Max Pryce | `B39-L10-INTERRUPT-02` (talks over and is talked over with equal ease) | anchors 2 and 3: his talk crossing the five's calls | first Area in which it fires | — |
 | Max Pryce | `B39-L10-FILLER-06` (reports his own state, unprompted) | anchor 4: in the pause he says how his arm feels | first Area in which it fires | — |
-| Max Pryce | `B39-L08-LINE-04` (will not strike one who cannot strike back) | anchor 4: *Quillon Barrier* twists a sword out of a grip and he does not press the pupil left disarmed | first Area in which it fires | — |
-| Max Pryce | `B39-L08-COST-08` (accepts being thought worse than he is) | anchors 2 to 4: the five read his restraint as condescension and he lets it stand | first Area in which it fires | — |
-| Max Pryce | `B39-L29-WAIT-05` (leans on whatever is near) | anchor 4: on his blade at the centre in the pause | third Area in which it fires | — |
-| Max Pryce | `B39-L25-TEMPO-07` (starts slow and accelerates; read here as an unforced opening that quickens) | anchors 2 and 3 | first Area in which it fires | — |
-| Max Pryce | `B39-L25-BUDGET-10` (fights differently early and late, and the turning point shows) | anchor 4: his breath goes, his arm slows, and the five take the front by their turns | first Area in which it fires | — |
+| Max Pryce | `B39-L08-LINE-04` (will not strike one who cannot strike back) | anchor 4: *Quillon Barrier* twists a sword out of a grip and he does not press the pupil left disarmed | first Area in which it fires | 1.1.1.004 |
+| Max Pryce | `B39-L08-COST-08` (accepts being thought worse than he is) | anchors 2 to 4: the five read his restraint as condescension and he lets it stand | first Area in which it fires | 1.1.1.004 |
+| Max Pryce | `B39-L29-WAIT-05` (leans on whatever is near) | anchor 4: on his blade at the centre in the pause | third Area in which it fires | 1.1.1.004 |
+| Max Pryce | `B39-L25-TEMPO-07` (starts slow and accelerates; read here as an unforced opening that quickens) | anchors 2 and 3 | first Area in which it fires | 1.1.1.004 |
+| Max Pryce | `B39-L25-BUDGET-10` (fights differently early and late, and the turning point shows) | anchor 4: his breath goes, his arm slows, and the five take the front by their turns | first Area in which it fires | 1.1.1.004 |
 | Max Pryce | `B39-L26-WEAKER-04` (careful: visible restraint, legible as condescension) and `B39-L26-WEAKER-05` (instructive: every encounter becomes a lesson) | anchors 2 to 4: his strokes land on guards and stop short, and his talk teaches as it goes | first Area in which either fires | — |
 | Max Pryce | `B39-L26-IMAGE-03` (behaves as the stronger person he means to become) and `B39-L26-IMAGE-05` (anchored to one past victory that no defeat has revised) | anchors 1 and 2: how he stands in the ring and what he is sure of | second Area in which either fires | — |
 | Max Pryce | `B39-L27-FATIGUE-02` (becomes talkative and slightly wrong about things) | anchor 4: the easy talk goes on and slips a little | first Area in which it fires | — |
@@ -612,11 +612,11 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 | Max Pryce | `B39-L11-WITH-07` (jokes with everyone equally) | anchor 2: with the five and the rail alike | first Area in which it fires | — |
 | Max Pryce | `B39-L11-TEASE-01` (takes teasing as affection and gives as good as he gets) | anchors 2 and 3: the floor's taunts and his answers | first Area in which it fires | — |
 | Max Pryce | `B39-L24-LEARN-09` (learns fast and shallow) | anchor 3: quick to see the five's pattern, slow to change how he spends himself | first Area in which it fires | — |
-| Yun Ashvale | `B39-L01-STILL-99` | anchors 1 and 5: the raised hand | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L29-WATCH-99` | anchors 2 to 4: she watches the whole bout and does not coach | counted at Gate 2 | — |
-| Varya | `B39-L01-HANDS-06` (counts something; the count planted in Area 01 pays here) | anchors 2 and 3: the turns | counted at Gate 2 | — |
-| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchor 3: her question about who comes next and why | counted at Gate 2 | — |
-| Aegon | `B39-L01-STILL-02` (never entirely still) | anchors 2 to 4: his foot, his hand on the grip | counted at Gate 2 | — |
+| Yun Ashvale | `B39-L01-STILL-99` | anchors 1 and 5: the raised hand | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L29-WATCH-99` | anchors 2 to 4: she watches the whole bout and does not coach | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L01-HANDS-06` (counts something; the count planted in Area 01 pays here) | anchors 2 and 3: the turns | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchor 3: her question about who comes next and why | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L01-STILL-02` (never entirely still) | anchors 2 to 4: his foot, his hand on the grip | counted at Gate 2 | 1.1.1.004 |
 
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1):** Varya: `B39-L30-ANCHOR-04` (her silent, reasonable and unanswerable question, prompted by her count: if Max is the best, why does the order matter?); Aegon: `B39-L30-ANCHOR-06` (absolute certainty, said before the salute, that Max will beat the five, on a matter he cannot have judged); Max Pryce: `B39-L30-ANCHOR-08` (play breaking through in the middle of a serious undertaking: his easy banter in the ring), one of his three registered anchors; Kerra Tonkin: `B39-L30-ANCHOR-03` (hunger arriving suddenly and completely as the long middle runs, overriding the bout for her); Bennet Kestle: `B39-L30-ANCHOR-02` (his attention caught by the wrong thing at the important moment: he watches the judge's hand and not the ring when the turn comes)
 **Waiting beats planned (L29):** Max Pryce: he leans on his blade at the centre in the pause (`B39-L29-WAIT-05`, one of his registered picks); the five share one collective beat (they hold their order in the pause); the Tier D persons owe none
@@ -635,7 +635,7 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Want, obstacle, stake:** Yun wants the floor to see that power is sought through work and order and not through haste, and she rules on no one's cultivation; the pupils' excitement after three bouts and the eagerness of the youngest stand in her way. Varya wants to know what "not yet" means and to say aloud the one thing she keeps, to the one person she cannot lie to; her keeping, the Grandmaster's refusal to supply an answer and the half-answers of grown-ups stand in her way. Aegon wants the floor, and the pull of his need to protect shows in what he says to her; his belief that help is only ever given by him stands in the way of taking any. The stake is Varya's trust that an adult tells the whole of a thing, and the footing of the friendship. Planned turn: the Grandmaster's last question lands on Varya and is left unanswered. Planned outcome: the question stays open and the unsaid thing stays unsaid (a quiet loss that teaches).
 **Viewpoint:** Varya (hero, eight, unawakened)
 **Dual-POV Area:** no
-**Area status:** PLANNED
+**Area status:** WRITTEN(1.1.1.004)
 
 **Plan of the Area**
 - **Pacing (planned):** Medium, because the Area is an address with a landing between the two children, a balanced run of speech and reaction (the author's ruling of 2026-10-17)
@@ -687,18 +687,18 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 **Signatures expected to fire:**
 | Character | Signature code | In which beat | Repetition position (information) | Fired in Area (written at Gate 2) |
 |---|---|---|---|---|
-| Yun Ashvale | `B39-L06-MEM-99` (she knows every name) | anchors 1 and 3: she names the five and the five smallest | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L10-REFUSE-99` (the unsparing truth: she describes what she sees coming and hands the choice back whole) | anchors 1 to 3: the two ways described, no permission or prohibition anywhere | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L06-HORIZON-99` (the long season) | anchor 2: the pace kept over years | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L29-WATCH-99` (the not-helping) | anchors 1 to 3: the question left unanswered and the silence not filled | counted at Gate 2 | — |
-| Yun Ashvale | `B39-L01-STILL-99` | anchors 1 and 4: she walks to the centre and back without hurry | counted at Gate 2 | — |
-| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchors 3 and 4: her question is still hers | counted at Gate 2 | — |
-| Varya | `B39-L08-REFLEX-08` (tells the truth immediately and inconveniently), against the concealment | anchor 4: every sentence she says is true and none is whole | counted at Gate 2 | — |
-| Aegon | `B39-L13-LOYAL-01` (presence: he is simply always there) | anchor 4: he stays beside her | counted at Gate 2 | — |
+| Yun Ashvale | `B39-L06-MEM-99` (she knows every name) | anchors 1 and 3: she names the five and the five smallest | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L10-REFUSE-99` (the unsparing truth: she describes what she sees coming and hands the choice back whole) | anchors 1 to 3: the two ways described, no permission or prohibition anywhere | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L06-HORIZON-99` (the long season) | anchor 2: the pace kept over years | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L29-WATCH-99` (the not-helping) | anchors 1 to 3: the question left unanswered and the silence not filled | counted at Gate 2 | 1.1.1.004 |
+| Yun Ashvale | `B39-L01-STILL-99` | anchors 1 and 4: she walks to the centre and back without hurry | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L06-INFO-01` (asks until the answer is exact) | anchors 3 and 4: her question is still hers | counted at Gate 2 | 1.1.1.004 |
+| Varya | `B39-L08-REFLEX-08` (tells the truth immediately and inconveniently), against the concealment | anchor 4: every sentence she says is true and none is whole | counted at Gate 2 | 1.1.1.004 |
+| Aegon | `B39-L13-LOYAL-01` (presence: he is simply always there) | anchor 4: he stays beside her | counted at Gate 2 | 1.1.1.004 |
 | Aegon | `B39-L02-LEAD-04` (tone before content) | anchor 4: he hears that something is left out, in her tone | counted at Gate 2 | — |
 | Max Pryce | `B39-L26-IMAGE-05` (anchored to one past victory that no defeat has revised) | anchor 1: his eyes stay on the nick in his blade while she names the five, and lift only at his own name | third Area in which it fires | — |
 | Max Pryce | `B39-L24-LEARN-09` (learns fast and shallow) | anchor 1: what she says of a gift and an order, which he hears and does not answer | second Area in which it fires | — |
-| Max Pryce | `B39-L28-AMBIG-04` (asks a specific person to rule on it and abides by her answer) | anchor 1: he takes her reading of the draw without a word against it | second Area in which it fires | — |
+| Max Pryce | `B39-L28-AMBIG-04` (asks a specific person to rule on it and abides by her answer) | anchor 1: he takes her reading of the draw without a word against it | second Area in which it fires | 1.1.1.004 |
 
 **Age-band anchor planned (L30; Part 39 Rule 39.34.1.1):** Varya: `B39-L30-ANCHOR-03` (tiredness arriving suddenly and completely at the landing, after the morning and the effort of keeping the one thing unsaid); Aegon: `B39-L30-ANCHOR-09` (he takes the Grandmaster's remark that this year the youngest watch from the bench, which she gives as a description of the year, as the law of the floor, and says "not yet" back with his want in it); Max Pryce: `B39-L30-ANCHOR-02` (his attention caught by the wrong thing at the important moment: he looks at a nick in his blade while she names the five, and lifts his eyes only at his own name); Kerra Tonkin: `B39-L30-ANCHOR-07` (the worn cord on her hilt again, re-tied while the Grandmaster speaks); Bennet Kestle: `B39-L30-ANCHOR-03` (tiredness arriving suddenly and completely at the break-up, after the long morning, as he sits down on the end of a bench)
 **Waiting beats planned (L29):** Varya: the silence after the Grandmaster's question to her, held while the yard watches (`B39-L29-TOLER-02` at its limit); Yun: the not-helping is itself her waiting beat (`B39-L29-WATCH-99`); the Tier D persons owe none
@@ -713,7 +713,15 @@ and Part 28 Rule 18.7 Position Header ranges read from while this spec is active
 
 ## 6 — Completion Record
 
-not yet written
+**In-story time as built:** Year 1247, Ilovany, Nuvil, Day 2 (1247.1.2 / PD 2; present); Year 1247, Ilovany, Orvil, Day 8 (1247.1.8 / PD 8; present). The window is PD 2 to PD 8 and the story clock moves to PD 8.
+
+**Final Variance Summary:** Six written Areas, two scenes, two visible scene breaks and the planned ward time skip. 10,198 words (allowed 9,900–12,960); Area counts 1,766 / 1,652 / 1,656 / 1,657 / 1,738 / 1,729, all in band. The keeper calls the first salute. The heavier pupil sits beside Kerra and rubs his wrist; Bennet enters in Area 04. Check #21 variants were author-settled.
+
+**Reader now knows (1.1.1.004):** Roke is mended but remains bedridden. Varya hears the question of how the road was known but not the answer. The three bouts end in wins for Kerra and Bennet and a draw against Max. At the yard, the youngest have a bench, grip and stance before they get the floor.
+
+**Chapter digest (1.1.1.004):** At Aster House, Valia sustains Resolute Mending after Practised Hand fails to hold and leaves orders for Roke’s continued care. Six days later the children take up practice swords and watch the older pupils. Yun names what she saw and gives the youngest their first-year readings. Varya keeps one thing unsaid when Aegon asks if she wants the floor.
+
+**New named things met by the reader (1.1.1.004):** Aster House and its Healer Prime address; Varya addressed as Princess and Aegon as Prince; Rafe Ingram, Berta Thaxter and Ida Norcott; the foundation yard and its Head Elder; Kerra Tonkin, Bennet Kestle and Max Pryce on the floor; Hedran Wrenstave, Almet Drayfen, Ostrel Ternlow, Jorven Bramfold, Audren Fenbuck, Isbet Holtwick, Noll Tallowby, Lisset Wainsedge and Brina Cobblett; Resolute Mending and the sword-move debuts recorded in the Named Moves Register. First Grip and Practised Hand return.
 
 ## 7 — Audit and Settlement Notes
 
@@ -975,3 +983,6 @@ This section is the audit trail of the spec (Part 38 Rule 9.10.2). It is a plain
 - **Areas 04 and 05, the move-order rule** — Variance: light amendment, wording only (2026-12-15): the plan no longer makes an Intermediate move depend on an earlier manual's move or on a step move shown on the page (Part 45 Rule 45.1.1.1; `eligibility-rules` E3; Part 42 Rule 42.11.6.4: the move-order rule is repealed 2026-10-19); the moves are shown by the scene's needs.
 - **Whole spec, voices** — Variance: light amendment, wording only (2026-12-15): Yun Ashvale's register (Section 1 of the spec's Behavioral Plan, Area 01 interior, Area 06 beats, the Characters appearing line) and Max Pryce's PSM-1 line read as tendencies with range, as `yun-ashvale` and `max-pryce` hold them; the clause that Gate 1 flags any breach is removed.
 - **Whole spec, address on the floor** — Variance: light amendment, wording only (2026-12-15): the address lines add that pupils call an instructor "Teacher" (author ruling 2026-10-20; `nine-halls` section 6.1b); Max Pryce addresses everyone by name and the grade words are never vocatives.
+
+- **Area 01, Valia’s Section 1 element 7** — The 2026-10-21 author ruling in Valia’s Evolution Entry 3 added the Twin Courts Bridge span at dusk with Varys alone to her unwrapped register. The 2026-12-11 author ruling in Entry 7 superseded the span portion: the unwrapped register is behind their door with Varys alone; the span retains her daytime register. Entry 3 stands as history. Items 5 and 8 remain deferred. No new evolution is due for this sync (1.1.1.004).
+- **Whole Chapter, Gate 1 closeout** — The keeper’s attribution and the bench seam are corrected. The three Check #21 evolutions are recorded in their owner ledgers (Yun’s contracted friendly readings, Aegon’s plain bench explanation and Varya’s informal spoken “my father”). The nine approved Tier D names and exact reviewer-selected compact codes are in the Tier D registry. The author directed adoption of the six exact reviewer corrections, and the targeted Check #20-1 rerun validated all six; three prior passes stand (1.1.1.004).
