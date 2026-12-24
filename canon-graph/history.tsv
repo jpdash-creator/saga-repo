@@ -42,6 +42,16 @@ file	line	reference
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_TL03.md	11	delta/plan.json
 .claude/story-memory/session-log/2026-12-15_run-canon-audit_UNIFIED-SUMMARY.md	116	Rule 39.45.2
 .claude/story-memory/session-log/2026-12-22_create-chapter_1.1.1.001.md	82	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/delivery-notes.md	13	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/forced-reads.md	358	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/forced-reads.md	794	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/forced-reads.md	1037	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/gate1-report.md	119	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/gate2-post-write-audit.md	24	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/gate2-post-write-audit.md	25	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/gate2-post-write-audit.md	62	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/reads-p6-p42-p8-p10-p13-p14-p15.md	3	Part 1 Area 5
+.claude/story-memory/verified-reads/ch001/reads-part39.md	80	Part 1 Area 5
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	30	home/ubuntu/attachments/0381653e-2e38-4d7c-a98f-db83f1d424e5/ch002-revision-gate1-24-check-report.md
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	37	home/ubuntu/attachments/05be3bf3-d1d7-4e98-a3ef-833a3562303c/ch002-revision-gate1-16j-flow-report.md
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	306	home/ubuntu/attachments/0381653e-2e38-4d7c-a98f-db83f1d424e5/ch002-revision-gate1-24-check-report.md
@@ -50,6 +60,9 @@ file	line	reference
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	1491	home/ubuntu/attachments/d0187b2d-0a24-4876-a152-562587566bd9/chapter-002-cdl2-score-report.md
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	1505	canon-graph/ai-extract/delta/0094.json
 .claude/story-memory/verified-reads/ch002/2026-12-23-chapter-002-revise.json	1588	canon-graph/ai-extract/delta/0095.json
+.claude/story-memory/verified-reads/ch002/gate1-flow-review.md	90	attachments/8d97be42-07ee-45cc-97d0-7a4621502ba4/Chapter_002_-_The_Well_at_First_Light.md
+.claude/story-memory/verified-reads/ch002/gate1-flow-review.md	91	attachments/142b92f4-805d-49cf-862d-d43e397e422b/gate-1-handoff.md
+.claude/story-memory/verified-reads/ch002/gate2-post-write-audit.md	64	Part 1 Area 5
 .claude/story-memory/verified-reads/ch003/2026-12-23-chapter-003-revise.json	31	canon-graph/ai-extract/delta/0105.json
 .claude/story-memory/verified-reads/ch003/2026-12-23-chapter-003-revise.json	32	canon-graph/ai-extract/delta/0106.json
 .claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json	8	files/verified-reads/ch003/chapter-003-cdl2-score-report.md
@@ -69,3 +82,14 @@ file	line	reference
 .claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json	17	canon-graph/ai-extract/delta/0102.json
 .claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json	18	canon-graph/ai-extract/delta/0103.json
 .claude/story-memory/verified-reads/ch003/2026-12-24-chapter-003-create-gate2.json	19	canon-graph/ai-extract/delta/0104.json
+.claude/story-memory/verified-reads/ch003/gate1-report.md	3	home/ubuntu/attachments/7a008d96-5dd1-4a1d-9501-e34e2e821ebd/chapter-003-edited.md
+.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md	52	canon-graph/graph.json
+.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md	56	canon-graph/report.json
+.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md	61	canon-graph/graph.json
+.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md	87	Part 1 Area 5
+.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md	99	cultivation/characters-ext.csv
+.claude/story-memory/verified-reads/ch003/reads-places-world.md	60	.claude/story-memory/ledger-people-society-faction/caravan-crew.md
+.claude/story-memory/verified-reads/ch003/reads-places-world.md	95	ledger-people-society-faction/caravan-crew.md
+.claude/story-memory/verified-reads/ch003/reads-story-form.md	41	canon-graph/scripts/refresh.py
+.claude/story-memory/verified-reads/ch003/reads-story-form.md	95	.claude/story-memory/ledger-people-society-faction/caravan-crew.md
+.claude/story-memory/verified-reads/ch003/step0-outline-review.md	64	.claude/story-memory/ledger-people-society-faction/caravan-crew.md
