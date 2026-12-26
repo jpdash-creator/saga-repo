@@ -2046,7 +2046,7 @@ chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch00
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/chapter-003-cdl2-score-report.md:170
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/gate2-post-write-audit.md:239
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/reads-story-form.md:54
-chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:53
+chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:87
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:109
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:159
 chapter_ref 1.1.1.001	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-story-form.md:59
@@ -2704,8 +2704,8 @@ chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch00
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/reads-story-form.md:25
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/reads-story-form.md:66
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch003/step0-outline-review.md:3
-chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:112
-chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:52
+chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:146
+chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:86
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate1-flow-review.md:121
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/gate2-post-write-audit.md:85
 chapter_ref 1.1.1.003	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/reads-places-world.md:104
@@ -3062,7 +3062,7 @@ chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:431
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:455
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:585
-chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:112
+chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:146
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:2
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/chapter-004-cdl2-score-report.md:1
 chapter_ref 1.1.1.004	cites_chapter_ref	.claude/story-memory/verified-reads/ch004/chapter-004-cdl2-score-report.md:45
@@ -4175,6 +4175,8 @@ law P15-9	cites_law	.claude/skills/worlds-travel-law/SKILL.md:55
 law P15-9	cites_law	.claude/skills/worlds-travel-law/SKILL.md:63
 law P16-17	cites_law	.claude/story-memory/verified-reads/ch001/2026-12-22-chapter-001-gate-1-seed.json:11
 law P16-17	cites_law	.claude/story-memory/verified-reads/ch001/forced-reads.md:454
+law P16-17	cites_law	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:24
+law P16-17	cites_law	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:25
 law P17-2	cites_law	.claude/skills/character-hero-law/SKILL.md:151
 law P18-3	cites_law	.claude/skills/character-villain-law/SKILL.md:155
 law P2-2	cites_law	.claude/skills/narration-novel-book-structure-law/SKILL.md:1186
@@ -23695,7 +23697,7 @@ layer L25	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs
 layer L25	cites_layer	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:488
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch002/reads-people.md:41
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch003/gate1-flow-review.md:51
-layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:68
+layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:102
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:12
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:18
 layer L25	cites_layer	.claude/story-memory/verified-reads/ch004/gate1-check20-1-opponents-report.md:24

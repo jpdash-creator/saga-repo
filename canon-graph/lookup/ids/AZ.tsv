@@ -1372,7 +1372,7 @@ AZ-BAS-STI-007	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1364
 AZ-BAS-STI-008	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1365
 AZ-BAS-STI-009	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1366
 AZ-BAS-STI-010	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1367
-AZ-BAS-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:66
+AZ-BAS-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:100
 AZ-BAS-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:172
 AZ-BAS-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:26
 AZ-BAS-STS-001	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:1368
@@ -2625,13 +2625,13 @@ AZ-INT-STI-005	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2606
 AZ-INT-STI-006	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2607
 AZ-INT-STI-007	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2608
 AZ-INT-STI-008	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2609
-AZ-INT-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:66
+AZ-INT-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:100
 AZ-INT-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:172
 AZ-INT-STS-001	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:28
 AZ-INT-STS-001	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2610
 AZ-INT-STS-002	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2611
 AZ-INT-STS-003	referenced-by	.claude/story-memory/ledger-manuals/character-kits.csv:36
-AZ-INT-STS-003	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:66
+AZ-INT-STS-003	referenced-by	.claude/story-memory/verified-reads/ch004/2026-12-24-chapter-004-create-gate2.json:100
 AZ-INT-STS-003	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:172
 AZ-INT-STS-003	referenced-by	.claude/story-memory/verified-reads/ch004/reads-places-world.md:28
 AZ-INT-STS-003	row	.claude/story-memory/ledger-manuals/kingdoms/azorion.csv:2612
