@@ -1,0 +1,8 @@
+# Chapter Spec revision and confirmation
+
+2026-12-26 | /chapter-spec revise (from review) | Chapter Spec 1.1.1.005, The House With No Walls | v1.1 CONFIRMED via [CONFIRM SPEC] | 0/6 Areas written | Author said Ready for /create-chapter. Independent outline recheck PASS; final scoped continuity recheck PASS.
+
+- The author amended the Novel-Part Chapter 005 raid location to Stirrup Ford on Gale's side, at the foot of the Windward Range, without an asserted border. Brackenhold's broad placement is reader-only under the 2026-12-15 map ruling; neither Gale nor the heroes learn its location or the raiders' source.
+- The author kept the Novel-Part closing beat as the baseline and approved the Chapter's direct terrace handoffs without the boy, followed by Aalia at her window. The variance is traced to Section 1.1 and Novel-Part 1.1.1. The three reserved Gale hearing formulas are omitted without settling their wording.
+- The author approved the ten Tier D names already present in the registry (Ewan Mabry off-page only), with the post-master by role and Hallgerd's grandson omitted unless needed, then by role only. The author approved the original Mention answers and the eight additional answers, including Knut Dahl's explicit exception. Both Fight Situation lines are present; Subjugating Hookback remains the author-named finish. No ledger rows or first appearances were written.
+- The exact frontier, the Highgale bearing and Stoll's stage remain unset; Gale hearing formulas, future reveal timing and how the raiders found the caravans remain deferred or open. Gate 1 checks and Gate 2 as-built ledger work remain at their own gates.
