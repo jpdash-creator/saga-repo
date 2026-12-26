@@ -1,0 +1,7 @@
+# 2026-12-26 — Chapter 005 Step 0: THE LANDING WATCH
+
+- **Artifact:** Chapter Spec 1.1.1.005, *The House With No Walls*. Light `/chapter-spec revise`: v1.1 → v1.2, CONFIRMED, 0/6 Areas. No parent-plan departure; no prose, calendar or first-appearance write.
+- **Authorization:** Author approved the four provisions (spoken watch handover, outsider routing, induction and enforcement) and gave [CONFIRM WRITE] for the pre-draft write. Earlier rulings give the Vigil’s name and remit, Captain Eirik Stavik, Marshal Magnus Dalsen and staff oversight, service to the King, Queen and Prince, and no code for Stirrup Ford, the Seam Road and the four carters with the clerk.
+- **Registration:** THE LANDING WATCH in the Gale military ledger; three separate no-code statuses in their location/crew records. No change to THE RECITAL or THE OPEN EDGE. Criticism and formal parent arm remain open.
+- **Record corrections:** Nyland → Warrior Level 7 Low; Bakke → Warrior Level 8 Mid. The author approved upper Warrior, delegating exact levels. The ledger and Chapter 005 cues align; the prose will sense each upper-Warrior band once in Area 03 without exact levels, new dialogue or advancement. Eirik Stavik’s upper-Champion baseline uses Champion Level 8 High, with first appearance unset.
+- **Downstream:** Chapter 009 still repeats the superseded Senior values; left untouched for a separately scoped sync before its reconfirmation. No Gate 2 work was done.

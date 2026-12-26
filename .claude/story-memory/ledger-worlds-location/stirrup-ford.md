@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Waypoint (a ford on the Seam Road). A ford is not one of the sixteen tiers; it is a Sub-World location inside the road it crosses, and the registry labels it a Sub-World Waypoint (the same reading as `lower-road.md` for the Lower Ford).
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-26
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. Every axis not set reads not established. No distance, bearing or journey time is set, and nothing is inferred; where the Chapter Spec's plan reads the place differently, the plan's reading is named as the plan's.
@@ -89,4 +89,4 @@ At first light a ground mist can hide the ford from the eye, though not from a W
 
 ## Collective Behavior Code (Part 39 Layer L19) (B/L)
 
-**Code Status:** Not yet registered (stub). The Chapter Spec reads no code for the ford and the road, as the planner's reading and not as the author's ruling (Chapter Spec 1.1.1.005, Skipped), so whether the ford takes a block of its own is OPEN-AUTHOR and is flagged to the author for that reason (Part 37 Area 2.4 addendum). No conduct imposed by the place is established.
+**Code Status:** None, by the author's ruling (2026-12-26, Chapter Spec 1.1.1.005). No separate conduct is imposed by the ford; THE RECITAL and the Redhaft Vanguard code apply to their respective members.

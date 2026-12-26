@@ -7,7 +7,7 @@
 **FPT (Faction Power Tier):** **Not separately rated, and none is invented.** The parent state's FPT stands at `gale-kingdom-state.md` and is **not inherited by, restated in, or evidence about** this file.
 **Faction Category (Part 22 Area 2.1):** MSF (Military and Security Force)
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-26
 **Ledger Version:** 10.0
 
 > **Why this file exists.** The author ruled, verbatim, *"Yes, same depth, same pass"* — that the Gale Kingdom is to carry **its own military taxonomy file with the full ladder**, and that **the real military terms are to be used for every rung**: *"Squad, platoon, company, battalion, regiment, brigade, division. Every kingdom uses the same standard words. Scale is never ambiguous,"* with the further direction *"Use ladder naming - do not specialize just for kingdom."* The same ruling fixed the **Northern Accord Expeditionary Wing as ONE combined bilateral formation** under **paired command**, and a further ruling settled the **Long Coast Warden** as **"One post, both hats"** — one office holding both the Fleet's command and the eastern zone's civil governance (Section 3). Two named Gale soldiers of that Wing already stand in the record (`ledger-character-side/brannic-ost.md`, `vaneth.md`), and a bilateral formation cannot be coherent with only one side built. All three rulings are tagged `[ASKED]` where they appear below; **everything built out from them is `[DERIVED]` and flagged for Check #21.**
@@ -25,7 +25,7 @@
 
 > **⚠️ THE DISTINCTION THIS FILE IS BUILT ON, STATED EARLY BECAUSE EVERY LINE BELOW DEPENDS ON IT.** The real-terms ruling governs **RUNG NAMES** — the words for unit **SIZE**. It does **not** retire the **PROPER NAMES of orders and formations**. Real armies work exactly this way: a proper name says *which body*, a rung says *how big*. The following proper names are **canon, survive unchanged, and are neither retired, renamed nor diluted anywhere in this file**: the **Stormwing Order** · the **Windward Host** · the **Long Coast Fleet** · the **Wind-Sworn Militia** · the **Stone Vigil** · the **Northern Accord Expeditionary Wing**. **One Gale word was tested as a possible size word and is reported rather than retired** — see §6.4's finding on *wings*, and open item 1 at §6.10.
 
-> **What this file does NOT do.** It **edits no character ledger** — `brannic-ost.md` and `vaneth.md` were read at Sections 1, 2 and 7 for canon consistency and **left untouched**, and **no rank is assigned to either man here** (both files record *rank not established*, and that stands). It **authors nothing of the Azure Sky Kingdom's internal military structure**, which `azure-sky-military.md` owns; the Wing is recorded from the Gale side and cross-referenced, never filled in from this side. It **creates no cultivation rank and no Dragon-Human lineage rule** — it applies the **existing** Part 22 Area 5.4 floor column and cites it, and §6.6 keeps lineage and command tier as **two separate axes**, resolving neither the royal dragon-lineage purity question nor anything else Part 3 owns. It **coins no in-world name** (Part 28 Area 20): where the structure needs a name canon has not given, the need is **flagged at §6.10 with a recommendation** and left for the author. It writes **no Collective Behavior Code** for any formation named here. *(Amended 2026-10-18: one formation code is now registered in this file, THE RECITAL, for the Whistledeep mine escort of Chapter Spec 1.1.1.005, in the section "Collective Behavior Code — the Whistledeep mine escort" after §6.11; the sentence stands for every other formation named here.)* It contains **no Voice Register and no Prosodic Signature content and implies none** (Rule 39.2.3.1). It names **no Phase 1 Forbidden Entity** (Part 30 Law P30-L8). Per the standing author ruling, it contains **no cross-character comparison anywhere.** *(**Scope clarified by the author: the no-comparison rule is CHARACTERS ONLY**, and kingdom-level comparison is permitted. This file nonetheless makes none — Gale's military is written on its own terms throughout, the shared Wing is cross-referenced rather than compared, and the strength-band divergence recorded at §6.2 is stated as this kingdom's own fact rather than measured against anyone else's.)*
+> **What this file does NOT do.** It **edits no character ledger** — `brannic-ost.md` and `vaneth.md` were read at Sections 1, 2 and 7 for canon consistency and **left untouched**, and **no rank is assigned to either man here** (both files record *rank not established*, and that stands). It **authors nothing of the Azure Sky Kingdom's internal military structure**, which `azure-sky-military.md` owns; the Wing is recorded from the Gale side and cross-referenced, never filled in from this side. It **creates no cultivation rank and no Dragon-Human lineage rule** — it applies the **existing** Part 22 Area 5.4 floor column and cites it, and §6.6 keeps lineage and command tier as **two separate axes**, resolving neither the royal dragon-lineage purity question nor anything else Part 3 owns. It **coins no in-world name** (Part 28 Area 20): where the structure needs a name canon has not given, the need is **flagged at §6.10 with a recommendation** and left for the author. This file holds two separately registered formation codes: THE RECITAL for the Whistledeep mine escort and THE LANDING WATCH for the Stone Vigil. It contains **no Voice Register and no Prosodic Signature content and implies none** (Rule 39.2.3.1). It names **no Phase 1 Forbidden Entity** (Part 30 Law P30-L8). Per the standing author ruling, it contains **no cross-character comparison anywhere.** *(**Scope clarified by the author: the no-comparison rule is CHARACTERS ONLY**, and kingdom-level comparison is permitted. This file nonetheless makes none — Gale's military is written on its own terms throughout, the shared Wing is cross-referenced rather than compared, and the strength-band divergence recorded at §6.2 is stated as this kingdom's own fact rather than measured against anyone else's.)*
 
 ---
 
@@ -110,6 +110,7 @@
 - **Torvek Gant, Yrsa Wold, Jorund Ulm, Ingrith Mott and Egil Hurn** — the five who ride the escort with her; each has a task at the halt and a cultivation level, and no rank.
 - **Dagmar Sund** — Lieutenant of the Ridgewatch detachment; called "Lieutenant" and "the lieutenant".
 - **Ivar Lund** — Corporal of the Windward Host's Flightcraft arm. **Sverre Vik** — an Airman of the Flightcraft arm. Each flies a glider.
+- **Eirik Stavik** — Captain of the Stone Vigil (Tier D; `ledger-character-side/_tier-d.md`). His cultivation belongs to the person, not to the post.
 - **Gudrun Nyland** and **Leif Bakke** — sentries of the Stone Vigil at the Landing Stone; each has a cultivation level and no rank.
 
 *[L — updated when posts are filled, members are named, or command changes hands.]*
@@ -319,11 +320,11 @@ The **Aerie Flightcraft** arm — canonically *"wind-coupled single-person glide
 - **Mobilisation is gated twice, and both gates are voices:** the **wind-sworn muster** itself, and the **Queen's counter-sign** (§6.7). **A militia regiment that has not heard both is not raised.**
 - **Under whose command a raised militia regiment falls is NOT established.** Recommendation: **the Windward Host Marshal**, as Supreme Commander of the linear chain — flagged at open item 8, not decided.
 
-**THE STONE VIGIL** — *ceremonial-plus-operational garrison of the Aerion's Landing Stone precinct* (`gale-kingdom-state.md` §7.4; `ledger-worlds-location/aerie-palace.md`).
+**THE STONE VIGIL** — *Highgale’s palace guards and the ceremonial-plus-operational garrison of Aerion’s Landing Stone precinct* (`gale-kingdom-state.md` §7.4; `ledger-worlds-location/aerie-palace.md`).
 - **Sized at a company** — 110–130, a **Captain** at Unit Command, with a Company Sergeant Major `[DERIVED]`. A precinct garrison with a standing ceremonial duty is a company's work: large enough to mount a continuous guard, small enough that one commander knows every man on it.
 - **The precinct is the founding site** — Aerion's Landing Stone, where the Gale Oath-Binding was sworn and where the Festival of the Gale Ascent ends its ceremonial flight (`gale-kingdom-state.md` §7.1; `ledger-worlds-location/gale-kingdom.md` §5.8).
 - **⚠️ ITS PARENT ARM IS NOT ESTABLISHED AND IS NOT DECIDED HERE.** Recommendation and reason at open item 8.
-- The Vigil lights its lamps at the Landing Stone at dusk, changes its watch there (two in grey going and two coming), stands watch there with its faces to the plateau, and serves as a witness of the king's hearings. Two sentries are named, Gudrun Nyland and Leif Bakke. No strength, commander or parent arm is established, so the company sizing above and open item 8 stand.
+- The Vigil lights its lamps at the Landing Stone at dusk, changes its watch there (two in grey going and two coming), stands watch there with its faces to the plateau, and serves as a witness of the king's hearings. Two sentries are named, Gudrun Nyland and Leif Bakke. The Captain is **Eirik Stavik**. The Vigil answers to **Marshal Magnus Dalsen and his staff** and serves **King Aeries, Queen Aalia and Prince Aegon**. Its roster includes Champion and Warrior guards; other post-holders are unnamed. Exact strength and formal parent arm are still open; the company estimate and the parent-arm question in open item 8 stand.
 
 **THE NORTHERN ACCORD EXPEDITIONARY WING** — **holds its own faction file**, `northern-accord-expeditionary-wing.md` (created by author ruling), which is its ledger of record. **Its rung is now COMPANY by author ruling** — *"the Wing is a company of roughly 112–144,"* **112 now and 144 at establishment, counting both kingdoms together** `[ASKED]` — and the figure is **cited here from the ruling, not set by this file.** **How that total divides between the two contingents is NOT established** `[AUTHOR-PENDING]`. §6.9 records only the Gale side's relationship to it and the constitutional consequences that fall on Gale.
 
@@ -940,6 +941,35 @@ Reading note for this matrix. *(2026-12-15: every acknowledgment cell at any dep
 
 ---
 
+## Collective Behavior Code (Part 39 Layer L19) — the Stone Vigil (B/L)
+
+**Code Status:** **Registered 2026-12-26** (pre-draft registration, Part 39 Rule 39.23.1.5; author-confirmed). Code: THE LANDING WATCH.
+
+**Members currently bound:** The Stone Vigil, Highgale’s palace guards. Named members: Captain Eirik Stavik and sentries Gudrun Nyland and Leif Bakke (`ledger-character-side/_tier-d.md`). This code does not bind the steward, ward-keepers or visitors.
+
+**Shared conduct — what every member displays:**
+- **KEEP THE PALACE WATCH.** On duty the guards stay at their assigned posts and attend to what they guard. At the Landing Stone they face the plateau (§6.5; `aerie-palace.md`).
+- **HAND OVER THE WATCH.** The outgoing guard tells the relief what needs watching before leaving. At the Stone the Vigil keeps the established paired relief and dusk lamps (§6.5; `aerie-palace.md`; spoken post handover author-confirmed).
+- **STAND WITNESS.** When assigned to the Court, the guards stand with the steward as witnesses to the king’s hearings (§6.5; `aerie-palace.md`).
+
+**Greeting and deference ritual:** At the Stone a guard need not turn away from the post to greet. Use established Gale rank or royal address when speech is called for. Guards may talk and joke when duty permits; no new salute, password or set greeting.
+
+**In-group markers:** The palace-guard uniform on duty; grey is established at the Landing Stone relief. Cut, badges and other colors are not established.
+
+**Conduct toward outsiders:** Keep the post and refer an outsider’s request to the appropriate palace or duty authority if the guard cannot answer it. The open Court keeps its existing practice; the guards gain no new admission check or power to turn petitioners away. The Vigil answers to Marshal Magnus Dalsen and his staff through the duty chain and serves King Aeries, Queen Aalia and Prince Aegon in their palace roles. This gives neither staff nor the Prince independent military command.
+
+**Conduct when the group is criticized:** `OPEN-AREA`, by the author’s ruling.
+
+**Induction conduct:** A new guard shadows an experienced guard for a watch, learns the post, who to report to and what a relief needs to hear, then hands over the post under supervision. No new oath or ceremony.
+
+**Enforcement:** The watch leader corrects an ordinary lapse directly; a repeated or serious lapse goes to Captain Eirik Stavik. No new penalty or royal approval procedure is set.
+
+**Registered deviations by member:** None for Gudrun Nyland or Leif Bakke, by the author’s ruling.
+
+*[L — updated when membership, leadership or circumstance changes the code.]*
+
+---
+
 ## Creation and Threshold Note — why one file, and why this file
 
 **Part 37 Threshold F-1 covers *"any named organization, sect, guild, alliance, **military unit**, political bloc, or formal association."*** On its face that reaches the Stormwing Order, the Windward Host, the Long Coast Fleet, the Wind-Sworn Militia, the Stone Vigil and the Expeditionary Wing — six named formations, and on a literal reading six files. **They are held in ONE file, deliberately, for three reasons.**
@@ -952,8 +982,6 @@ Reading note for this matrix. *(2026-12-15: every acknowledgment cell at any dep
 
 **How No-Duplication is honoured against the parent file.** **Stays in `gale-kingdom-state.md`:** the doctrine (§7.2), the governance organs (§7.3), the **names** of the four wind-orders and the two frontier formations (§7.4), the oath network (§7.5), the economic base (§7.6), the open obligations (§7.8), and the **Collective Behavior Code** in full — including the counter-sign resolution, which is **cited here and not restated into anything new.** **Lives here:** the rank ladder and its Part 22 Area 5.4 tier mapping, the unit ladders for all three arms, the placement of every named formation, the cadre structure, the command chain and its external authorisation gate, the unwritten-military mechanics, and the Wing's combined structure. **§7.4 of the parent file cross-references this file**, and its Expeditionary Wing description carries the combined bilateral fact.
 
-**What the parent file's own placement note left open, and what stays open.** That file's Collective Behavior Code block recorded, explicitly, that **no code is written for the Wing, the Stormwing Order, the Windward Host, the Long Coast Fleet or the Wind-Sworn Militia**, and that whether any of them carries a distinct code of its own is **not established and not decided.** **This file does not decide it either.** No Collective Behavior Code is authored here, no member is bound to anything, and no Part 39 dimension is created, altered or implied in this file or in any character file. *(Amended 2026-10-18: one Collective Behavior Code is now registered in this file, THE RECITAL, for the Whistledeep mine escort of Chapter Spec 1.1.1.005, in the section "Collective Behavior Code — the Whistledeep mine escort" just above this note, on the author's confirmation. The sentences of this note stand for every other formation named in this file, and that block adds, alters or implies no Part 39 dimension line in any character file. Whether the Stormwing Order, the Windward Host as an order, the Long Coast Fleet or the Wind-Sworn Militia carries a distinct code of its own is still not established and not decided here; the Wing's code stands in its own file.)*
+**What the parent file's own placement note left open, and what stays open.** The Wing’s code stands in its own file. Whether the Stormwing Order, the Windward Host as an order, the Long Coast Fleet or the Wind-Sworn Militia carries a distinct code of its own is still not established here. THE RECITAL for the Whistledeep mine escort and THE LANDING WATCH for the Stone Vigil do not decide those formations’ status or add Part 39 dimension lines to individual character files.
 
 ---
-
-

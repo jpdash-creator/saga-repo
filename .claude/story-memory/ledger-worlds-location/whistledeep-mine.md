@@ -3,7 +3,7 @@
 **Governing Canon Parts:** Parts 11, 13, 14, 15, 28 (Areas 17, 20), 37, 41
 **Location Tier (Part 13 Area 2.1):** Sub-World Region, site (a mine). A mine is not one of the sixteen tiers and is not a landform listed in Part 13 Area 2.6; the rule for a landform not listed records it as a Sub-World Region and names its kind in the Classification cell (the same reading as `bluecleft-mine.md`).
 **First Area Appearance:** Not yet established — to be defined in prose
-**Last Updated:** 2026-12-12
+**Last Updated:** 2026-12-26
 **Ledger Version:** v1.0
 
 > **Depth standard.** A proportional entry. The mine itself is not described: no shaft, building, yard or worker at work is set; it is known by the caravan that carries its ore down the Seam Road. Every axis not set reads not established, and nothing is inferred.
@@ -73,6 +73,8 @@ Ore of low-grade Power Crystal, the stone that holds qi, in sacks, each dull and
 ### 5.2 — The Caravan
 
 A caravan is four wagons with mules in harness, four carters and a clerk who does not fight, and an escort of a captain of the Windward Host and five of the Host. Its strongbox rides on the second wagon with Jorund Ulm on its bench and holds the cargo list and the route papers. The escort's captain halts every file at the shale ledge above Stirrup Ford, speaks her standing orders aloud and sends the file down in one file by daylight. Nothing else of the mine's people or yard is established.
+
+**Collective Behavior Code — the four carters and clerk (B/L).** **Code Status:** None, by the author's ruling (2026-12-26, Chapter Spec 1.1.1.005). The carters and clerk act as individuals. This record neither changes the mine’s location-code status nor extends THE RECITAL beyond the military escort.
 
 ### 5.3 — Open Questions (flag, do not invent)
 
