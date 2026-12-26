@@ -5,14 +5,14 @@
  "csv_row_ids": 83829,
  "ledger_names": 483,
  "nodes": 362663,
- "links": 770340,
+ "links": 770341,
  "links_by_relation": {
   "contains": 381494,
   "references_id": 111650,
   "references": 35300,
   "cites_part": 32450,
   "cites_file": 28552,
-  "mentions": 27985,
+  "mentions": 27986,
   "cites_layer": 25867,
   "stated_at": 20450,
   "cites_rule": 16610,
@@ -51,7 +51,7 @@
   "chunks": 348,
   "bad": [],
   "dropped_edges": 6,
-  "stale_concepts": 707
+  "stale_concepts": 708
  },
  "unresolved_references": 1,
  "history_references": 206,
