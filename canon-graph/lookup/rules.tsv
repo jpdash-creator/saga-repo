@@ -531,7 +531,7 @@ Part 12 Rule 9.1.1	cites_rule	.claude/commands/section-spec.md:35
 Part 12 Rule 9.1.1	cites_rule	.claude/commands/start-story.md:128
 Part 12 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 Part 12 Rule 9.1.1	cites_rule	.claude/skills/energy-relics-and-artifacts-law/SKILL.md:700
-Part 12 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 12 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 12 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 12 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 12 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -655,7 +655,7 @@ Part 13 Rule 9.1.1	cites_rule	.claude/commands/start-story.md:128
 Part 13 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 Part 13 Rule 9.1.1	cites_rule	.claude/skills/synergy-cultivation-technology-law/SKILL.md:532
 Part 13 Rule 9.1.1	cites_rule	.claude/skills/worlds-location-law/SKILL.md:380
-Part 13 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 13 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 13 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 13 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 13 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -1753,7 +1753,6 @@ Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:738
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:8
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:954
-Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:679
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:8
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:784
 Part 19 Rule 19.1.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:8
@@ -1827,8 +1826,8 @@ Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-side/gunn
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-villain/_index.md:17
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/ledger-character-villain/_index.md:85
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:236
-Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:765
-Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:849
+Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:766
+Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:850
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:319
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:603
 Part 19 Rule 19.1.2.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:677
@@ -2034,10 +2033,10 @@ Part 2 Rule 1.3.2	cites_rule	.claude/commands/threads.md:56
 Part 2 Rule 1.3.2	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:33
 Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:712
 Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:736
-Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:678
-Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:772
+Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:679
 Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:773
-Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:825
+Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:774
+Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:826
 Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:783
 Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:636
 Part 2 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:654
@@ -2347,7 +2346,7 @@ Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-are
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:843
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:936
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:757
-Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:893
+Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:900
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:995
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:103
 Part 2 Rule 3.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:823
@@ -2890,7 +2889,7 @@ Part 2 Rule 9.1.1	cites_rule	.claude/commands/section-spec.md:35
 Part 2 Rule 9.1.1	cites_rule	.claude/commands/start-story.md:128
 Part 2 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 Part 2 Rule 9.1.1	cites_rule	.claude/skills/narration-novel-book-structure-law/SKILL.md:1182
-Part 2 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 2 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 2 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 2 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 2 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -4550,7 +4549,7 @@ Part 28 Rule 18.4.4	cites_rule	.claude/skills/spec-story-specification-law/SKILL
 Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/_index.md:41
 Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:811
 Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:857
-Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:806
+Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:807
 Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:906
 Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:518
 Part 28 Rule 18.4.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:392
@@ -4715,7 +4714,7 @@ Part 28 Rule 20.4	cites_rule	.claude/story-memory/ledger-worlds-location/whistle
 Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:859
 Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:862
 Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:868
-Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:808
+Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:809
 Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:743
 Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:744
 Part 28 Rule 20.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:748
@@ -5131,8 +5130,8 @@ Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:551
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:912
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:947
-Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:121
-Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:94
+Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:122
+Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:95
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:119
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:94
 Part 29 Rule 29.12.1.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:960
@@ -5403,7 +5402,7 @@ Part 29 Rule 29.2.1.1d	cites_rule	.claude/skills/narration-dialogue-and-social-i
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:86
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:115
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:122
-Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:94
+Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:95
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:94
 Part 29 Rule 29.2.1.1d	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:82
 Part 29 Rule 29.2.1.1d	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:86
@@ -5461,7 +5460,7 @@ Part 29 Rule 29.2.1.7	cites_rule	.claude/skills/narration-novel-creative-flexibi
 Part 29 Rule 29.2.1.7	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:302
 Part 29 Rule 29.2.1.7	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:790
 Part 29 Rule 29.2.1.7	cites_rule	.claude/story-memory/ledger-character-side/vaneth.md:78
-Part 29 Rule 29.2.1.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:851
+Part 29 Rule 29.2.1.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:852
 Part 29 Rule 29.2.1.7	defines	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:110
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/agents/area-maker.md:183
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/skills/narration-dialogue-and-social-interaction-law/SKILL.md:10
@@ -5472,7 +5471,7 @@ Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:859
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:922
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:968
-Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:880
+Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:881
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:988
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:792
 Part 29 Rule 29.2.1.7a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:812
@@ -6696,10 +6695,10 @@ Part 30 Rule 1.3.2	cites_rule	.claude/commands/threads.md:56
 Part 30 Rule 1.3.2	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:33
 Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:712
 Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:736
-Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:678
-Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:772
+Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:679
 Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:773
-Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:825
+Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:774
+Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:826
 Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:783
 Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:636
 Part 30 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:654
@@ -7022,7 +7021,7 @@ Part 31 Rule 9.1.1	cites_rule	.claude/commands/section-spec.md:35
 Part 31 Rule 9.1.1	cites_rule	.claude/commands/start-story.md:128
 Part 31 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 Part 31 Rule 9.1.1	cites_rule	.claude/skills/synergy-cultivation-technology-law/SKILL.md:695
-Part 31 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 31 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 31 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 31 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 31 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -7162,7 +7161,7 @@ Part 32 Rule 9.1.1	cites_rule	.claude/commands/section-spec.md:35
 Part 32 Rule 9.1.1	cites_rule	.claude/commands/start-story.md:128
 Part 32 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 Part 32 Rule 9.1.1	cites_rule	.claude/skills/technology-vehicle-law/SKILL.md:597
-Part 32 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 32 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 32 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 32 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 32 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -7448,8 +7447,8 @@ Part 36 Rule 18.2.6	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL
 Part 36 Rule 18.2.6	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1041
 Part 36 Rule 18.2.7	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1044
 Part 36 Rule 18.2.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:236
-Part 36 Rule 18.2.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:775
-Part 36 Rule 18.2.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:859
+Part 36 Rule 18.2.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:776
+Part 36 Rule 18.2.7	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:860
 Part 36 Rule 18.2.7	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1044
 Part 36 Rule 18.2.8	cites_rule	.claude/agents/continuity-checker.md:310
 Part 36 Rule 18.2.8	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1047
@@ -7646,9 +7645,9 @@ Part 36 Rule 22.2.5	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL
 Part 36 Rule 22.2.5	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1526
 Part 36 Rule 22.2.5	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1374
 Part 36 Rule 22.2.6	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.md:1377
-Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:302
-Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:378
-Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:607
+Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:303
+Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:379
+Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:608
 Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:497
 Part 36 Rule 22.2.6	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:492
 Part 36 Rule 22.2.6	defines	.claude/skills/narration-novel-thematic-law/SKILL.md:1377
@@ -8181,10 +8180,10 @@ Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/ledger-worlds-calendar/_index
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:712
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:823
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:736
-Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:678
-Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:772
+Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:679
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:773
-Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:825
+Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:774
+Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:826
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:151
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:783
 Part 38 Rule 1.3.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:636
@@ -8688,8 +8687,8 @@ Part 38 Rule 2.3.4	cites_rule	.claude/skills/narration-novel-thematic-law/SKILL.
 Part 38 Rule 2.3.4	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:1186
 Part 38 Rule 2.3.4	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:347
 Part 38 Rule 2.3.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:227
-Part 38 Rule 2.3.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:400
-Part 38 Rule 2.3.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:553
+Part 38 Rule 2.3.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:401
+Part 38 Rule 2.3.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:554
 Part 38 Rule 2.3.4	defines	.claude/skills/spec-story-specification-law/SKILL.md:347
 Part 38 Rule 2.3.5	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:350
 Part 38 Rule 2.3.5	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:658
@@ -8849,8 +8848,8 @@ Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-a
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:749
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:802
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:897
-Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:113
-Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:691
+Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:114
+Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:692
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:111
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:795
 Part 38 Rule 2.4.12	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:116
@@ -8883,7 +8882,7 @@ Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-a
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:760
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:54
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:957
-Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:876
+Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:122
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:833
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:808
 Part 38 Rule 2.4.13	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:821
@@ -8950,11 +8949,11 @@ Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:571
 Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:663
 Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:214
-Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:311
-Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:387
-Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:464
-Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:540
-Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:616
+Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:312
+Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:388
+Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:465
+Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:541
+Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:617
 Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:192
 Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:297
 Part 38 Rule 2.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:401
@@ -9195,9 +9194,9 @@ Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:935
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:964
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:981
-Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:872
-Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:888
-Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:890
+Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:873
+Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:895
+Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:897
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:971
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:992
 Part 38 Rule 3.5.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:797
@@ -9437,7 +9436,6 @@ Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:824
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:953
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:954
-Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:679
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:784
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:104
 Part 38 Rule 38.2.2a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:637
@@ -9624,7 +9622,7 @@ Part 38 Rule 6.1.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.
 Part 38 Rule 6.1.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:663
 Part 38 Rule 6.1.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:672
 Part 38 Rule 6.1.2	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:739
-Part 38 Rule 6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:849
+Part 38 Rule 6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:850
 Part 38 Rule 6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:959
 Part 38 Rule 6.1.2	defines	.claude/skills/spec-story-specification-law/SKILL.md:663
 Part 38 Rule 6.1.3	cites_rule	.claude/agents/continuity-checker.md:365
@@ -9789,7 +9787,7 @@ Part 38 Rule 9.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.
 Part 38 Rule 9.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:931
 Part 38 Rule 9.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:934
 Part 38 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:850
-Part 38 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 38 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 38 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:778
 Part 38 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 38 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:631
@@ -9859,7 +9857,7 @@ Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-a
 Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-002-spec.md:683
 Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:702
 Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:728
-Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:669
+Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:670
 Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:775
 Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:965
 Part 38 Rule 9.10.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:969
@@ -10083,7 +10081,7 @@ Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:942
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:943
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:959
-Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:841
+Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:842
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:789
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:793
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-008-spec.md:796
@@ -10094,6 +10092,7 @@ Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:599
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:692
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:716
+Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:749
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:386
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:431
 Part 38 Rule 9.4.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:455
@@ -10123,8 +10122,8 @@ Part 38 Rule 9.4.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.
 Part 38 Rule 9.4.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:928
 Part 38 Rule 9.4.3	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:939
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:884
-Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:774
-Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:832
+Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:775
+Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:833
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:926
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:928
 Part 38 Rule 9.4.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:765
@@ -10251,6 +10250,7 @@ Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:668
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:696
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:745
+Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:751
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/chapter-001-spec.md:753
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-2/part-2-spec.md:368
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:283
@@ -10278,6 +10278,7 @@ Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-ar
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:544
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:569
 Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:583
+Part 38 Rule 9.4.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/section-1-spec.md:587
 Part 38 Rule 9.4.5	defines	.claude/skills/spec-story-specification-law/SKILL.md:851
 Part 38 Rule 9.5	defines	.claude/skills/spec-story-specification-law/SKILL.md:854
 Part 38 Rule 9.5.1	cites_rule	.claude/commands/chapter-spec.md:293
@@ -11413,8 +11414,8 @@ Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:230
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:814
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:879
-Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:772
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:773
+Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:774
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:968
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:213
 Part 39 Rule 39.23.1.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:288
@@ -11834,11 +11835,11 @@ Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapte
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:621
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:703
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:248
-Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:346
-Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:423
-Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:499
-Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:575
-Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:652
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:347
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:424
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:500
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:576
+Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:653
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:225
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:330
 Part 39 Rule 39.34.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:434
@@ -12323,8 +12324,8 @@ Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/character-what-is-a-character-l
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1534
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:329
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/ledger-character-side/_tier-d.md:234
-Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:765
-Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:849
+Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:766
+Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:850
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:959
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/verified-reads/ch001/forced-reads.md:964
 Part 39 Rule 39.4.3.1a	cites_rule	.claude/story-memory/verified-reads/ch001/reads-part39.md:7
@@ -12739,7 +12740,7 @@ Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/ledger-character-villain/
 Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/ledger-character-villain/wulfric-rask.md:9
 Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:339
 Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:847
-Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:333
+Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:334
 Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:168
 Part 39 Rule 39.45.1.4	cites_rule	.claude/story-memory/verified-reads/ch003/reads-people.md:305
 Part 39 Rule 39.45.1.4	defines	.claude/skills/character-behavioral-synthesis-law/SKILL.md:6260
@@ -12824,7 +12825,7 @@ Part 39 Rule 39.6.1.1	defines	.claude/skills/character-behavioral-synthesis-law/
 Part 39 Rule 39.6.1.2	cites_rule	.claude/agents/outline-planner.md:758
 Part 39 Rule 39.6.1.2	cites_rule	.claude/skills/character-behavioral-synthesis-law/SKILL.md:581
 Part 39 Rule 39.6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:773
-Part 39 Rule 39.6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:850
+Part 39 Rule 39.6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:851
 Part 39 Rule 39.6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:751
 Part 39 Rule 39.6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:481
 Part 39 Rule 39.6.1.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:582
@@ -14218,7 +14219,7 @@ Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/ledger-character-villain/
 Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:772
 Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:808
 Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:848
-Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:827
+Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:828
 Part 42 Rule 42.11.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:918
 Part 42 Rule 42.11.1.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1051
 Part 42 Rule 42.11.1.2	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1053
@@ -14270,7 +14271,7 @@ Part 42 Rule 42.11.4.3	cites_rule	.claude/story-memory/ledger-manuals/eligibilit
 Part 42 Rule 42.11.4.3	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1130
 Part 42 Rule 42.11.5.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1134
 Part 42 Rule 42.11.5.1	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:4
-Part 42 Rule 42.11.5.1	cites_rule_group	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:827
+Part 42 Rule 42.11.5.1	cites_rule_group	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:828
 Part 42 Rule 42.11.5.1	cites_rule_group	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:856
 Part 42 Rule 42.11.5.1	cites_rule_group	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:922
 Part 42 Rule 42.11.5.1	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1134
@@ -14281,7 +14282,7 @@ Part 42 Rule 42.11.5.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKI
 Part 42 Rule 42.11.5.3	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1138
 Part 42 Rule 42.11.5.3	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:11
 Part 42 Rule 42.11.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:808
-Part 42 Rule 42.11.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:827
+Part 42 Rule 42.11.5.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:828
 Part 42 Rule 42.11.5.3	defines	.claude/skills/manual-and-weapon-style-law/SKILL.md:1138
 Part 42 Rule 42.11.6.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1015
 Part 42 Rule 42.11.6.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1126
@@ -14313,7 +14314,7 @@ Part 42 Rule 42.11.6.4	cites_rule	.claude/skills/manual-and-weapon-style-law/SKI
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/ledger-character-hero/valia.md:201
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:11
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:983
-Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:894
+Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:901
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-re-audit.md:100
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/gate1-report.md:138
 Part 42 Rule 42.11.6.4	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:29
@@ -14478,7 +14479,7 @@ Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/ledger-named-moves/_index
 Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:98
 Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/ledger-named-moves/_index.md:99
 Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:864
-Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:816
+Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:817
 Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:88
 Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:914
 Part 42 Rule 42.12.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:747
@@ -15147,7 +15148,7 @@ Part 42 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law
 Part 42 Rule 9.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1351
 Part 42 Rule 9.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1353
 Part 42 Rule 9.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKILL.md:1355
-Part 42 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 42 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 42 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 42 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 42 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -15588,7 +15589,7 @@ Part 44 Rule 44.2.2.3	cites_rule	.claude/skills/cultivation-battle-plausibility-
 Part 44 Rule 44.2.2.3	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:276
 Part 44 Rule 44.2.2.3	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:79
 Part 44 Rule 44.2.3.1	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:83
-Part 44 Rule 44.2.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:823
+Part 44 Rule 44.2.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:824
 Part 44 Rule 44.2.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:956
 Part 44 Rule 44.2.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:979
 Part 44 Rule 44.2.3.1	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:83
@@ -15650,7 +15651,7 @@ Part 44 Rule 44.5.2.4	cites_rule	.claude/skills/cultivation-battle-plausibility-
 Part 44 Rule 44.5.2.4	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:215
 Part 44 Rule 44.5.2.5	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:217
 Part 44 Rule 44.5.2.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:184
-Part 44 Rule 44.5.2.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:174
+Part 44 Rule 44.5.2.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:173
 Part 44 Rule 44.5.2.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:252
 Part 44 Rule 44.5.2.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:148
 Part 44 Rule 44.5.2.5	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-009-spec.md:194
@@ -15659,8 +15660,8 @@ Part 44 Rule 44.5.3.1	cites_rule	.claude/skills/cultivation-battle-plausibility-
 Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:117
 Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:123
 Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:736
-Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:678
-Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:95
+Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:679
+Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:96
 Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:783
 Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:95
 Part 44 Rule 44.5.3.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:956
@@ -15695,9 +15696,9 @@ Part 44 Rule 44.6.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter
 Part 44 Rule 44.6.2.1	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:257
 Part 44 Rule 44.6.2.2	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:259
 Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:201
-Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:194
+Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:193
 Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:291
-Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:846
+Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:847
 Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:269
 Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:371
 Part 44 Rule 44.6.2.2	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:476
@@ -15715,7 +15716,7 @@ Part 44 Rule 44.6.3.1	defines	.claude/skills/cultivation-battle-plausibility-law
 Part 44 Rule 44.7.1.1	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:273
 Part 44 Rule 44.7.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:886
 Part 44 Rule 44.7.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:125
-Part 44 Rule 44.7.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:97
+Part 44 Rule 44.7.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:98
 Part 44 Rule 44.7.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:97
 Part 44 Rule 44.7.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-007-spec.md:95
 Part 44 Rule 44.7.1.1	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:273
@@ -15745,9 +15746,9 @@ Part 44 Rule 44.9.1.1	defines	.claude/skills/cultivation-battle-plausibility-law
 Part 44 Rule 44.9.2.1	cites_rule	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:325
 Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:117
 Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-003-spec.md:618
-Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:524
-Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:782
-Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:852
+Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:525
+Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:783
+Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:853
 Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/verified-reads/ch003/gate1-report.md:51
 Part 44 Rule 44.9.2.1	cites_rule	.claude/story-memory/verified-reads/ch003/reads-story-form.md:34
 Part 44 Rule 44.9.2.1	defines	.claude/skills/cultivation-battle-plausibility-law/SKILL.md:325
@@ -15799,7 +15800,7 @@ Part 45 Rule 45.1.1.1	cites_rule	.claude/skills/manual-and-weapon-style-law/SKIL
 Part 45 Rule 45.1.1.1	cites_rule	.claude/skills/narration-novel-creative-flexibility-law/SKILL.md:1059
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/ledger-manuals/eligibility-rules.md:25
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-004-spec.md:983
-Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:894
+Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:901
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:855
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:178
 Part 45 Rule 45.1.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-places-world.md:29
@@ -15898,7 +15899,8 @@ Part 45 Rule 45.11.5.9	defines	.claude/skills/cultivation-situational-combat-law
 Part 45 Rule 45.12.1.1	cites_rule	.claude/skills/cultivation-situational-combat-law/SKILL.md:356
 Part 45 Rule 45.12.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:534
 Part 45 Rule 45.12.1.1	cites_rule	.claude/skills/spec-story-specification-law/SKILL.md:742
-Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:876
+Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:198
+Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:296
 Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:963
 Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:982
 Part 45 Rule 45.12.1.1	cites_rule	.claude/story-memory/verified-reads/ch004/reads-story-form.md:49
@@ -16633,7 +16635,7 @@ Part 6 Rule 9.1.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.
 Part 6 Rule 9.1.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:361
 Part 6 Rule 9.1.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:869
 Part 6 Rule 9.1.1	cites_rule	.claude/skills/cultivation-move-taxonomy-law/SKILL.md:950
-Part 6 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 6 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 6 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 6 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 6 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
@@ -16890,7 +16892,7 @@ Part 7 Rule 9.1.1	cites_rule	.claude/commands/section-spec.md:35
 Part 7 Rule 9.1.1	cites_rule	.claude/commands/start-story.md:128
 Part 7 Rule 9.1.1	cites_rule	.claude/guardrails/ledger/guardrail-story-spec-law.md:41
 Part 7 Rule 9.1.1	cites_rule	.claude/skills/cultivation-fusion-law/SKILL.md:661
-Part 7 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:844
+Part 7 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-005-spec.md:845
 Part 7 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/chapter-006-spec.md:952
 Part 7 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:431
 Part 7 Rule 9.1.1	cites_rule	.claude/story-memory/phase-section-part-chapter-area-specs/phase-1/section-1/part-1/part-1-spec.md:562
