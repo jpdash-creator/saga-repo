@@ -1,13 +1,13 @@
 {
  "files": 3440,
  "csv_files": 2560,
- "sentence_units": 197278,
+ "sentence_units": 197281,
  "csv_row_ids": 83829,
  "ledger_names": 483,
- "nodes": 362572,
+ "nodes": 362575,
  "links": 770136,
  "links_by_relation": {
-  "contains": 381406,
+  "contains": 381409,
   "references_id": 111650,
   "references": 35300,
   "cites_part": 32450,
@@ -20,7 +20,7 @@
   "cites_area": 12628,
   "duplicate_wording": 11007,
   "cites": 8481,
-  "similar_wording": 6593,
+  "similar_wording": 6590,
   "cites_section": 6422,
   "defined_in": 6053,
   "cites_command": 4270,
@@ -54,6 +54,6 @@
   "stale_concepts": 637
  },
  "unresolved_references": 1,
- "history_references": 204,
+ "history_references": 206,
  "expected_references": 192
 }
